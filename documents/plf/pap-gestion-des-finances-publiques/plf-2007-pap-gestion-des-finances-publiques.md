@@ -85,13 +85,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Gestion fiscale et financière de l’État et du |  | Ministre de l’économie, des finances et de | 8 253 668 221 |  | 8 137 237 861 |  | 129 083 |  |
-|  | secteur public local |  | l’industrie |  |  |  |  |  |  |
-|  | Conduite et pilotage des politiques |  | Ministre de l’économie, des finances et de | 843 822 923 |  | 775 125 806 |  | 5 193 |  |
-|  | économique, financière et industrielle |  | l’industrie |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 9 097 491 144 |  | 8 912 363 667 |  | 134 276 |
+| Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion fiscale et financière de l’État et du | Ministre de l’économie, des finances et de | 8 253 668 221 |  | 8 137 237 861 |  | 129 083 |  |
+| secteur public local | l’industrie |  |  |  |  |  |  |
+| Conduite et pilotage des politiques | Ministre de l’économie, des finances et de | 843 822 923 |  | 775 125 806 |  | 5 193 |  |
+| économique, financière et industrielle | l’industrie |  |  |  |  |  |  |
+| Totaux |  |  | 9 097 491 144 |  | 8 912 363 667 |  | 134 276 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

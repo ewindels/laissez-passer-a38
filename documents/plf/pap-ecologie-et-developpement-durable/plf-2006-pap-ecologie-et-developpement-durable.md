@@ -2149,11 +2149,11 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p050-t125 pages=50 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 178.103.497 |  | 98.627.547 |  | 79.475.950 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 212.242.971 |  | 75.368.450 |  | 136.874.521 |
-|  | Total pour le programme | 390.346.468 |  | 173.995.997 |  | 216.350.471 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 178.103.497 |  | 98.627.547 | 79.475.950 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 212.242.971 |  | 75.368.450 | 136.874.521 |
+|  | Total pour le programme | 390.346.468 |  | 173.995.997 | 216.350.471 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2687,15 +2687,15 @@ DÉVELOPPEMENT INDUSTRIEL
 <!-- tableau id=p061-t106 pages=61 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévention des risques technologiques et des pollutions |  |  | 68.030.027 |  | \+114.206.748 |  | 182.236.775 |
-| Prévention des risques naturels |  |  | 6.413.499 |  | \+7.325.621 |  | 13.739.120 |
-| Gestion des crues |  |  | 35.967.139 |  | \+17.629.872 |  | 53.597.011 |
-| Gestion des déchets et évaluation des produits |  |  | 41.514.013 |  | \+3.611.598 |  | 45.125.611 |
-| Lutte contre les pollutions de l’eau et des milieux aquatiques |  |  | 11.693.800 |  | \+6.291.160 |  | 17.984.960 |
-| Lutte contre le changement climatique |  |  | 10.377.519 |  | \+1.366.719 |  | 11.744.238 |
-|  | Total |  | 173.995.997 |  | \+150.431.718 |  | 324.427.715 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Prévention des risques technologiques et des pollutions |  | 68.030.027 |  | \+114.206.748 | 182.236.775 |
+| Prévention des risques naturels |  | 6.413.499 |  | \+7.325.621 | 13.739.120 |
+| Gestion des crues |  | 35.967.139 |  | \+17.629.872 | 53.597.011 |
+| Gestion des déchets et évaluation des produits |  | 41.514.013 |  | \+3.611.598 | 45.125.611 |
+| Lutte contre les pollutions de l’eau et des milieux aquatiques |  | 11.693.800 |  | \+6.291.160 | 17.984.960 |
+| Lutte contre le changement climatique |  | 10.377.519 |  | \+1.366.719 | 11.744.238 |
+|  | Total | 173.995.997 |  | \+150.431.718 | 324.427.715 |
 <!-- /tableau -->
 
 <!-- tableau id=p061-t312 pages=61 -->
@@ -4136,11 +4136,11 @@ Répartition par titre des crédits Natura 2000 pour l’action 4:
 <!-- tableau id=p093-t424 pages=93 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 167.353.543 |  | 137.796.639 |  | 29.556.904 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 75.822.186 |  | 16.345.383 |  | 59.476.803 |
-|  | Total pour le programme | 243.175.729 |  | 154.142.022 |  | 89.033.707 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 167.353.543 |  | 137.796.639 | 29.556.904 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 75.822.186 |  | 16.345.383 | 59.476.803 |
+|  | Total pour le programme | 243.175.729 |  | 154.142.022 | 89.033.707 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -4732,12 +4732,12 @@ Il permettra de mieux suivre l’accomplissement  des missions sur les activité
 <!-- tableau id=p103-t338 pages=103 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 04 : Incitation à la gestion durable du patrimoine naturel |  | 3.144.645 |  | 3.144.645 | 5.800.000 |  |  | 5.800.000 | 15.070.000 |  | 15.070.000 |  |
-| › Subventions pour charges de service public |  | 2.521.485 |  | 2.521.485 | 5.000.000 |  |  | 5.000.000 | 14.000.000 |  | 14.000.000 |  |
-| › Transferts ou dotations |  | 623.160 |  | 623.160 | 800.000 |  |  | 800.000 | 1.070.000 |  | 1.070.000 |  |
-| Total |  | 3.144.645 |  | 3.144.645 | 5.800.000 |  |  | 5.800.000 | 15.070.000 |  | 15.070.000 |  |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 04 : Incitation à la gestion durable du patrimoine naturel |  | 3.144.645 |  | 3.144.645 | 5.800.000 |  |  | 5.800.000 | 15.070.000 |  | 15.070.000 |
+| › Subventions pour charges de service public |  | 2.521.485 |  | 2.521.485 | 5.000.000 |  |  | 5.000.000 | 14.000.000 |  | 14.000.000 |
+| › Transferts ou dotations |  | 623.160 |  | 623.160 | 800.000 |  |  | 800.000 | 1.070.000 |  | 1.070.000 |
+| Total |  | 3.144.645 |  | 3.144.645 | 5.800.000 |  |  | 5.800.000 | 15.070.000 |  | 15.070.000 |
 <!-- /tableau -->
 
 Les transferts et dotations correspondent aux conventions d’indemnisation de dégâts des grands prédateurs.
@@ -4839,13 +4839,13 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’AGRICULTURE
 <!-- tableau id=p106-t106 pages=106 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Préservation du bon état écologique de l’eau et des milieux aquatiques |  |  | 36.664.423 |  | \+79.381.928 |  | 116.046.351 |
-| Gouvernance dans le domaine de l’eau |  |  | 7.016.000 |  | \+14.113.364 |  | 21.129.364 |
-| Développement du réseau des espaces réglementés au titre de la nature et des paysages |  |  | 44.129.430 |  | \+13.584.204 |  | 57.713.634 |
-| Incitation à la gestion durable du patrimoine naturel |  |  | 66.332.169 |  | \+50.009.805 |  | 116.341.974 |
-|  | Total |  | 154.142.022 |  | \+157.089.301 |  | 311.231.323 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Préservation du bon état écologique de l’eau et des milieux aquatiques |  | 36.664.423 |  | \+79.381.928 | 116.046.351 |
+| Gouvernance dans le domaine de l’eau |  | 7.016.000 |  | \+14.113.364 | 21.129.364 |
+| Développement du réseau des espaces réglementés au titre de la nature et des paysages |  | 44.129.430 |  | \+13.584.204 | 57.713.634 |
+| Incitation à la gestion durable du patrimoine naturel |  | 66.332.169 |  | \+50.009.805 | 116.341.974 |
+|  | Total | 154.142.022 |  | \+157.089.301 | 311.231.323 |
 <!-- /tableau -->
 
 <!-- tableau id=p106-t299 pages=106 -->
@@ -6418,11 +6418,11 @@ La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 <!-- tableau id=p142-t125 pages=142 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 287.516.333 |  | 281.684.612 |  | 5.831.721 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.513.010 |  | 5.771.538 |  | 26.741.472 |
-|  | Total pour le programme | 320.029.343 |  | 287.456.150 |  | 32.573.193 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 287.516.333 |  | 281.684.612 | 5.831.721 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.513.010 |  | 5.771.538 | 26.741.472 |
+|  | Total pour le programme | 320.029.343 |  | 287.456.150 | 32.573.193 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -6488,17 +6488,17 @@ POLLUTIONS
 <!-- tableau id=p144-t106 pages=144 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement durable |  |  | 9.161.321 | \+16.065.337 | -3.432.041 |  | 21.794.617 |
-| Connaissance environnementale |  |  | 2.846.000 | \+11.368.872 |  |  | 14.214.872 |
-| Action internationale |  |  | 2.558.292 | \+3.352.091 |  |  | 5.910.383 |
-| Qualité de la réglementation et efficacité de la police de l’environnement |  |  | 1.057.249 | \+4.332.746 |  |  | 5.389.995 |
-| Management et soutien |  |  | 264.205.080 | -58.000.269 | -206.204.811 |  | 0 |
-| Information et communication |  |  | 2.068.707 | \+5.572.428 | -3.056.454 |  | 4.584.681 |
-| Evaluation et expertise |  |  | 3.628.210 | \+17.100.302 | -2.602.202 |  | 18.126.310 |
-| Commission nationale du débat public |  |  | 1.931.291 | \+208.493 |  |  | 2.139.784 |
-|  | Total |  | 287.456.150 | 0 | -215.295.508 |  | 72.160.642 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Développement durable |  | 9.161.321 | \+16.065.337 | -3.432.041 | 21.794.617 |
+| Connaissance environnementale |  | 2.846.000 | \+11.368.872 |  | 14.214.872 |
+| Action internationale |  | 2.558.292 | \+3.352.091 |  | 5.910.383 |
+| Qualité de la réglementation et efficacité de la police de l’environnement |  | 1.057.249 | \+4.332.746 |  | 5.389.995 |
+| Management et soutien |  | 264.205.080 | -58.000.269 | -206.204.811 | 0 |
+| Information et communication |  | 2.068.707 | \+5.572.428 | -3.056.454 | 4.584.681 |
+| Evaluation et expertise |  | 3.628.210 | \+17.100.302 | -2.602.202 | 18.126.310 |
+| Commission nationale du débat public |  | 1.931.291 | \+208.493 |  | 2.139.784 |
+|  | Total | 287.456.150 | 0 | -215.295.508 | 72.160.642 |
 <!-- /tableau -->
 
 <!-- tableau id=p144-t335 pages=144 -->

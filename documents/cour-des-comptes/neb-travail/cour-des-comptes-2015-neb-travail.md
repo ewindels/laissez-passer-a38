@@ -1930,11 +1930,11 @@ En revanche, le programme 103 ne porte pas de contributions spécifiques de l’
 <!-- tableau id=p070-t412 pages=70 -->
 Tableau n° 33 :  Plans conjoncturels en faveur de la formation professionnelle des demandeurs d’emploi (2013-2015)
 
-|  |  | 2013 |  | 2014 |  | 2015 | 2015 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Objet du plan | 30 000 formations prioritaires sur les secteurs qui recrutent |  | 100 000 formations prioritaires sur les secteurs qui recrutent |  | 40 000 formations supplémentaires dans le cadre du plan « Tout pour l’emploi dans les TPE » |  | Abondement du compte personnel de formation de 60 000 demandeurs d’emploi à hauteur de 100 heures |
-| › Résultats | 38 922 inscriptions enregistrées fin 2013 36 745 entrées effectives en formation |  | 112 3016 inscriptions à fin 2014 101 152 entrées effectives en formation |  |  |  |  |
-| › Moyens mobilisés | - FPSPP : 100 M€ - Etat : 50 M€ - Régions : 50 M€ - AGEFIPH : 15 M€ |  | - FPSPP : 100 M€ + financements engagés par les OPCA - Etat : 50 M€ - Pôle emploi (autofinancement) : 50 M€ |  | - FPSPP : 31,7 M€ mobilisables par Pôle emploi + 41,5 M€ - OPCA : 13,8 M€ - Pôle emploi : 35 M€ |  | - FPSPP : 78 M€ maximum refinancés à Pôle emploi et aux régions |
+|  |  | 2013 |  | 2014 |  | 2015 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Objet du plan | 30 000 formations prioritaires sur les secteurs qui recrutent |  | 100 000 formations prioritaires sur les secteurs qui recrutent |  | 40 000 formations supplémentaires dans le cadre du plan « Tout pour l’emploi dans les TPE » | Abondement du compte personnel de formation de 60 000 demandeurs d’emploi à hauteur de 100 heures |
+| › Résultats | 38 922 inscriptions enregistrées fin 2013 36 745 entrées effectives en formation |  | 112 3016 inscriptions à fin 2014 101 152 entrées effectives en formation |  |  |  |
+| › Moyens mobilisés | - FPSPP : 100 M€ - Etat : 50 M€ - Régions : 50 M€ - AGEFIPH : 15 M€ |  | - FPSPP : 100 M€ + financements engagés par les OPCA - Etat : 50 M€ - Pôle emploi (autofinancement) : 50 M€ |  | - FPSPP : 31,7 M€ mobilisables par Pôle emploi + 41,5 M€ - OPCA : 13,8 M€ - Pôle emploi : 35 M€ | - FPSPP : 78 M€ maximum refinancés à Pôle emploi et aux régions |
 <!-- /tableau -->
 
 Source : DGEFP
@@ -1970,22 +1970,22 @@ En 2015, le PLF prévoyait une dotation de 23,50 M€ pour le même objet, mais 
 <!-- tableau id=p072-t206 pages=72 -->
 Tableau n° 34 : L’extinction de la dotation générale de décentralisation en matière de formation professionnelle
 
-| En M€ (crédits consommés) | Exéc. | 2012 › Exéc. | Exéc. | 2013 › Exéc. | Exéc. | 2014 › Exéc. | LFI | 2015 › LFI |  | 2015 › Exéc. | 2015 › Exéc. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Primes d’apprentissage |  | 801,43 |  | 551,4247 |  | 263,64 |  | 23,50 |  |  | 0,00 |
-| Aménagement du territoire |  | 10,66 |  | 10,66 |  |  |  |  |  |  |  |
-| Compensation de la revalorisation de la rémunération des stagiaires |  | 9,23 |  | 9,23 |  |  |  |  |  |  |  |
-| Apprentissage à Mayotte |  | 6,23 |  | 6,07 |  | Fiscalité transférée |  |  |  |  |  |
-| Actions décentralisées en faveur des jeunes (loi quinquennale du 20 décembre 1993) |  | 870,39 |  | 870,39 |  |  |  |  | Fiscalité transférée |  |  |
-| Frais de gestion de l’ASP liés à la décentralisation des actions |  |  |  |  |  |  |  |  |  |  |  |
-| qualifiantes et pré-qualifiantes (loi quinquennale du 20 décembre 1993) |  | 5,07 |  | 5,07 |  |  |  |  |  |  |  |
-| Total DGD |  | 1 703,01 |  | 1 452,82 |  | 263,64 |  | 23,50 |  |  | 0,00 |
-| Débudgétisation du programme 103 vers le CAS FNDMA |  | - |  | 250,00 |  | 50,00 |  | - |  |  | - |
-| Fiscalité transférée aux régions dans le cadre du pacte de confiance et de responsabilité | - |  | - |  | 3 | 901,07 (dont |  | Cf. article 41 de la |  |  |  |
-|  |  |  |  |  |  | 00 de TICPE) |  | LFI pour 2014 |  |  |  |
-| TICPE transférée au titre du financement des primes à l’apprentissage |  | - |  | - |  | 148,70 |  | 255,60 |  |  | 280,00 |
-| Coût total de la compensation aux régions des primes à l’apprentissage |  | 801,43 |  | 551,42 |  | 462,34 |  | 279,1 |  |  | 280,00 |
-| Impact prévisionnel de la reconfiguration du crédit d’impôt |  | - |  | - |  | 120 |  |  |  |  | 200 |
+| En M€ (crédits consommés) | Exéc. | 2012 › Exéc. | Exéc. | 2013 › Exéc. | Exéc. | 2014 › Exéc. | LFI | 2015 › LFI |  | 2015 › Exéc. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Primes d’apprentissage |  | 801,43 |  | 551,4247 |  | 263,64 |  | 23,50 |  | 0,00 |
+| Aménagement du territoire |  | 10,66 |  | 10,66 |  |  |  |  |  |  |
+| Compensation de la revalorisation de la rémunération des stagiaires |  | 9,23 |  | 9,23 |  |  |  |  |  |  |
+| Apprentissage à Mayotte |  | 6,23 |  | 6,07 |  | Fiscalité transférée |  |  |  |  |
+| Actions décentralisées en faveur des jeunes (loi quinquennale du 20 décembre 1993) |  | 870,39 |  | 870,39 |  |  |  |  | Fiscalité transférée |  |
+| Frais de gestion de l’ASP liés à la décentralisation des actions |  |  |  |  |  |  |  |  |  |  |
+| qualifiantes et pré-qualifiantes (loi quinquennale du 20 décembre 1993) |  | 5,07 |  | 5,07 |  |  |  |  |  |  |
+| Total DGD |  | 1 703,01 |  | 1 452,82 |  | 263,64 |  | 23,50 |  | 0,00 |
+| Débudgétisation du programme 103 vers le CAS FNDMA |  | - |  | 250,00 |  | 50,00 |  | - |  | - |
+| Fiscalité transférée aux régions dans le cadre du pacte de confiance et de responsabilité | - |  | - |  | 3 | 901,07 (dont |  | Cf. article 41 de la |  |  |
+|  |  |  |  |  |  | 00 de TICPE) |  | LFI pour 2014 |  |  |
+| TICPE transférée au titre du financement des primes à l’apprentissage |  | - |  | - |  | 148,70 |  | 255,60 |  | 280,00 |
+| Coût total de la compensation aux régions des primes à l’apprentissage |  | 801,43 |  | 551,42 |  | 462,34 |  | 279,1 |  | 280,00 |
+| Impact prévisionnel de la reconfiguration du crédit d’impôt |  | - |  | - |  | 120 |  |  |  | 200 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après DGEFP et direction du Budget
@@ -2019,17 +2019,17 @@ Au titre de la mission Travail et emploi, l’AFPA a reçu les fonds suivants de
 <!-- tableau id=p074-t206 pages=74 -->
 Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
 
-| En M€ | En M€ | AE | 2010 › AE | 2010 › CP | 2010 › CP | AE | 2011 › AE | 2011 › CP | 2011 › CP | AE | 2012 | 2012 › CP | 2012 › CP | AE | 2013 | 2013 › CP | 2013 › CP | AE | 2014 | 2014 › CP | 2014 › CP | AE | 2015 | 2015 › CP | 2015 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 102 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › PASP |  |  | 71,57 |  | 71,57 |  | 58,15 |  | 57,91 |  | - |  | 0,14 |  | - 0,08 |  | 0,02 |  | - |  | - |  | - |  | - |
-| › Mise en situation d’emploi – publics fragiles ou spécifiques |  |  | 76,56 |  | 52,96 |  | 141,21 |  | 93,81 |  | 25,12 |  | 33,76 |  | 29,57 |  | 18,27 |  | 12,12 |  | 24,76 |  | - 0,54 |  | 15,64 |
-| Programme 103 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Investissements (CPER) |  |  | 11,11 |  | 11,15 |  | 20,76 |  | 5,18 |  | 9,93 |  | 8,36 |  | 10,65 |  | 8,71 |  | 10,71 |  | 10,71 |  | 0,19 |  | 19,34 |
-| › PASP |  |  | 56,55 |  | 59,32 |  | 91,05 |  | 57,32 |  | 75,35 |  | 86,80 |  | 7,07 |  | 24,89 |  | 76,56 |  | 76,90 |  | 95,60 |  | 89,21 |
-| › Rémunération des stagiaires |  |  | 91,07 |  | 97,72 |  | 50,06 |  | 50,05 |  | 1,26 |  | 1,26 |  | 8,62 |  | 8,62 |  | 2,18 |  | 2,18 |  | 0,68 |  | 0,68 |
-| › Appui aux mutations économiques |  |  | - |  | - |  | - |  | - |  | - |  | - |  | 3,68 |  | 0,65 |  | 5,15 |  | 3,50 |  | 13,3 |  | 3,87 |
-|  | Total |  | 306,85 |  | 292,73 |  | 361,23 |  | 264,28 |  | 111,66 |  | 130,31 |  | 59,51 |  | 61,17 |  | 105,87 |  | 118,06 |  | 109,22 |  | 128,74 |
+| En M€ | En M€ | AE | 2010 › AE | 2010 › CP | AE | 2011 › AE | 2011 › CP | AE | 2012 | 2012 › CP | AE | 2013 | 2013 › CP | AE | 2014 | 2014 › CP | AE | 2015 | 2015 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Programme 102 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › PASP |  |  | 71,57 | 71,57 |  | 58,15 | 57,91 |  | - | 0,14 |  | - 0,08 | 0,02 |  | - | - |  | - | - |
+| › Mise en situation d’emploi – publics fragiles ou spécifiques |  |  | 76,56 | 52,96 |  | 141,21 | 93,81 |  | 25,12 | 33,76 |  | 29,57 | 18,27 |  | 12,12 | 24,76 |  | - 0,54 | 15,64 |
+| Programme 103 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Investissements (CPER) |  |  | 11,11 | 11,15 |  | 20,76 | 5,18 |  | 9,93 | 8,36 |  | 10,65 | 8,71 |  | 10,71 | 10,71 |  | 0,19 | 19,34 |
+| › PASP |  |  | 56,55 | 59,32 |  | 91,05 | 57,32 |  | 75,35 | 86,80 |  | 7,07 | 24,89 |  | 76,56 | 76,90 |  | 95,60 | 89,21 |
+| › Rémunération des stagiaires |  |  | 91,07 | 97,72 |  | 50,06 | 50,05 |  | 1,26 | 1,26 |  | 8,62 | 8,62 |  | 2,18 | 2,18 |  | 0,68 | 0,68 |
+| › Appui aux mutations économiques |  |  | - | - |  | - | - |  | - | - |  | 3,68 | 0,65 |  | 5,15 | 3,50 |  | 13,3 | 3,87 |
+|  | Total |  | 306,85 | 292,73 |  | 361,23 | 264,28 |  | 111,66 | 130,31 |  | 59,51 | 61,17 |  | 105,87 | 118,06 |  | 109,22 | 128,74 |
 <!-- /tableau -->
 
 NB : En 2012 et 2013, la ponction de trésorerie opérée sur le FPSPP a financé une partie importante des dépenses de l’AFPA à la charge de l’Etat (débudgétisation temporaire). Source : DGEFP

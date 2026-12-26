@@ -1163,15 +1163,15 @@ L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à
 <!-- tableau id=p039-t213 pages=39 -->
 01 – Régimes de retraite et de sécurité sociale des marins
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 801 946 399 | 801 946 399 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 11 394 716 | 11 394 716 | 0 |  | 0 |
-| › Subventions pour charges de service public | 11 394 716 | 11 394 716 | 0 |  | 0 |
-| › Dépenses d’intervention | 790 551 683 | 790 551 683 | 0 |  | 0 |
-| › Transferts aux ménages | 788 401 683 | 788 401 683 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 150 000 | 2 150 000 | 0 |  | 0 |
-| Total | 801 946 399 | 801 946 399 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 801 946 399 | 801 946 399 | 0 | 0 |
+| › Dépenses de fonctionnement | 11 394 716 | 11 394 716 | 0 | 0 |
+| › Subventions pour charges de service public | 11 394 716 | 11 394 716 | 0 | 0 |
+| › Dépenses d’intervention | 790 551 683 | 790 551 683 | 0 | 0 |
+| › Transferts aux ménages | 788 401 683 | 788 401 683 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 150 000 | 2 150 000 | 0 | 0 |
+| Total | 801 946 399 | 801 946 399 | 0 | 0 |
 <!-- /tableau -->
 
 En tant que régime de retraite des marins, l’ENIM sert des pensions de retraite après les avoir liquidées sur la base des durées et catégories de services validables de chaque futur pensionné. Les moyens financiers concourent au financement de toutes les pensions de marins et d’ayants droit de la métropole, des départements d’outre-mer ainsi que des collectivités d’outre-mer. Ces pensions sont liquidées et mises en paiement par l’ENIM. De même, l’ENIM liquide les cotisations « retraite » des marins et armateurs et recouvre une partie de ces cotisations. En effet, dès 2020, le recouvrement des cotisations relatives à la métropole a été partiellement assuré par l’Urssaf Poitou-Charentes à titre expérimental, en application de l’article 18 de la loi n° 2019-1146 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 et du décret n° 2019-1517 du 30 décembre 2019 relatif aux déclarations, au recouvrement des cotisations et aux contrôles effectués au titre de l’assurance vieillesse et de la prévoyance du régime spécial des marins. Depuis le 1er janvier 2021 une très grande partie du recouvrement des cotisations (pour la métropole et les DOM) est assurée par l’Urssaf Poitou Charentes (via la Déclaration Sociale Nominative). L’ENIM bénéficie également de compensations, transferts, prises en charge de cotisations par l’État et produits divers qui viennent s’ajouter aux produits des cotisations spécifiques au régime (près de 10 % des recettes).
@@ -1847,12 +1847,12 @@ Les bénéficiaires sont les agents permanents ayant appartenu au statut du pers
 <!-- tableau id=p059-t262 pages=59 -->
 05 – Caisse de retraites du personnel de la Comédie Française
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 772 091 | 4 772 091 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 772 091 | 4 772 091 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 772 091 | 4 772 091 | 0 |  | 0 |
-| Total | 4 772 091 | 4 772 091 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 772 091 | 4 772 091 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 772 091 | 4 772 091 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 772 091 | 4 772 091 | 0 | 0 |
+| Total | 4 772 091 | 4 772 091 | 0 | 0 |
 <!-- /tableau -->
 
 La Caisse de retraites du personnel de la Comédie-Française (CRPCF), régi par le décret n° 68-960 du 11 octobre 1968, est un établissement d’utilité publique chargé de la gestion du régime spécial de retraite des artistes aux appointements et des employés à traitement fixe de la Comédie-Française (CF).

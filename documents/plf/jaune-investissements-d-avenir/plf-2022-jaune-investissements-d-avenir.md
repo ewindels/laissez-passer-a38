@@ -1514,14 +1514,14 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p045-t372 pages=45 -->
 • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
-| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,4 |  |
-|  | Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 76,4 |  |
-|  | Idex |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Initiatives d'excellence en formations innovantes in | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
-|  | Idex |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 134,1 |
+| Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,4 |  |
+| Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 76,4 |  |
+| Idex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Initiatives d'excellence en formations innovantes in | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
+| Idex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 134,1 |
 <!-- /tableau -->
 
 (ii) État d’avancement

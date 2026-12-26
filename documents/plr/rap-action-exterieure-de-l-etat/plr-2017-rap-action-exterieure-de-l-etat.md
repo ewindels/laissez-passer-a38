@@ -2008,15 +2008,15 @@ Aucune dépense n’est intervenue sur 2016 et 2017 sur le programme 105. Ce pro
 La version 2 du portail interministériel de la correspondance diplomatique a pour objectif d’offrir une meilleure ergonomie, de nouvelles fonctionnalités et une amélioration dans le traitement des archives. Elle intègre également des mesures de sécurité face aux risques de vulnérabilité.
 
 <!-- tableau id=p056-t321 pages=56 -->
-| Année de lancement du projet › Financement › Zone fonctionnelle principale | 2014 › Programme 105 - Soutien › Action | Programme 105 - Soutien › Diplomatique | Programme 105 - Soutien › Diplomatique | Programme 105 - Soutien › Diplomatique |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| COÛT ET DURÉE DU PROJET |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Coût détaillé par nature |  |  |  |  |  |  |  |  |  |  |  |  |  | (en millions d’euros) |  |  |
-| › 2014 et années précédentes | 2015 Exécution |  |  | 2016 Exécution |  | 2017 Prévision |  | 2017 Exécution |  | 2018 Prévision PAP 2018 |  | 2019 et années suivantes |  |  | Total |  |
-| › AE CP | AE |  | CP | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP |  | AE | CP |
-| › Hors Titre 2 | 1,1 |  | 1,1 | 1,5 | 1,4 | 1,5 | 1,5 | 2,4 | 2,4 | 2,2 | 2,2 | 1,5 | 1,6 |  | 8,7 | 8,7 |
-| › Titre 2 | 0,2 |  | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,3 | 0,3 | 0,3 | 0,3 | 0,4 | 0,4 |  | 1,4 | 1,4 |
-| Total | 1,3 |  | 1,3 | 1,7 | 1,6 | 1,7 | 1,7 | 2,7 | 2,7 | 2,5 | 2,5 | 1,9 |  | 2 | 10,1 | 10,1 |
+| Année de lancement du projet › Financement › Zone fonctionnelle principale | 2014 › Programme 105 - Soutien › Action | Programme 105 - Soutien › Diplomatique | Programme 105 - Soutien › Diplomatique |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| COÛT ET DURÉE DU PROJET |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Coût détaillé par nature |  |  |  |  |  |  |  |  |  |  |  |  | (en millions d’euros) |  |  |
+| › 2014 et années précédentes | 2015 Exécution |  | 2016 Exécution |  | 2017 Prévision |  | 2017 Exécution |  | 2018 Prévision PAP 2018 |  | 2019 et années suivantes |  |  | Total |  |
+| › AE CP | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP |  | AE | CP |
+| › Hors Titre 2 | 1,1 | 1,1 | 1,5 | 1,4 | 1,5 | 1,5 | 2,4 | 2,4 | 2,2 | 2,2 | 1,5 | 1,6 |  | 8,7 | 8,7 |
+| › Titre 2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,3 | 0,3 | 0,3 | 0,3 | 0,4 | 0,4 |  | 1,4 | 1,4 |
+| Total | 1,3 | 1,3 | 1,7 | 1,6 | 1,7 | 1,7 | 2,7 | 2,7 | 2,5 | 2,5 | 1,9 |  | 2 | 10,1 | 10,1 |
 <!-- /tableau -->
 
 <!-- tableau id=p056-t534 pages=56 -->

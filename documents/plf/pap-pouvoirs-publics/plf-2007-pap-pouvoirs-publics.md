@@ -668,12 +668,12 @@ e) Service Administratif et financier : 6 personnes dont :
 2 hôtesses – catégorie B – détachées des Postes et télécommunications 6 femmes de ménage à temps partiel E – Conseillers et Rapporteurs : 12 personnes rémunérées à titre secondaire 2 conseillers techniques, 10 rapporteurs-adjoints (5 Conseillers référendaires et 5 Maîtres des requêtes) EFFECTIFS PAR CATEGORIES
 
 <!-- tableau id=p040-t489 pages=40 -->
-| Personnels | Personnels | Année 2002 | Année 2002 | Année 2003 | Année 2003 | Année 2004 | Année 2004 | Année 2005 | Année 2005 | Année 2006 | Année 2006 |  | Projection › Année 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A |  |  | 16 |  | 16 |  | 16 |  | 18 |  | 18 |  | 18 |
-| Catégorie B |  |  | 19 |  | 20 |  | 20 |  | 19 |  | 18 | 17 en mars |  |
-| Catégorie C |  |  | 21 |  | 23 |  | 23 |  | 20 |  | 19 |  | 19 |
-|  | Total des effectifs |  | 56 |  | 59 |  | 59 |  | 57 |  | 55 |  | 54 |
+| Personnels | Personnels | Année 2002 | Année 2003 | Année 2004 | Année 2005 | Année 2006 |  | Projection › Année 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  | 16 | 16 | 16 | 18 | 18 |  | 18 |
+| Catégorie B |  | 19 | 20 | 20 | 19 | 18 | 17 en mars |  |
+| Catégorie C |  | 21 | 23 | 23 | 20 | 19 |  | 19 |
+|  | Total des effectifs | 56 | 59 | 59 | 57 | 55 |  | 54 |
 <!-- /tableau -->
 
 <!-- p. 41 -->

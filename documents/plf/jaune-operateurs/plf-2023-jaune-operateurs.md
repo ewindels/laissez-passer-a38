@@ -1940,53 +1940,53 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- entete-page: 58 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p058-t119 pages=58 -->
-| Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement | (en milliers d'euros) › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| P215 - Conduite et pilotage des politiques de l'agriculture |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 1 392 | 1 392 | 1 375 |  | 1 375 |
-| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 217 |  | 217 |
-| INI - Institution nationale des Invalides |  |  |  |  |  |
-| P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec |  | la Nation |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 12 985 | 12 985 | 13 705 |  | 13 705 |
-| Dotations en fonds propres (titre 7 – catégorie 72) | 7 800 | 7 460 | 0 |  | 0 |
-| INP - Institut national du patrimoine |  |  |  |  |  |
-| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 7 314 | 7 314 | 7 633 |  | 7 633 |
-| Dotations en fonds propres (titre 7 – catégorie 72) | 98 | 98 | 0 |  | 0 |
-| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 98 |  | 98 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et | environnement |  |  |  |  |
-| P113 - Paysages, eau et biodiversité \| P142 - Enseignement supérieur et recherche agricoles Recherches scientifiques et technologiques pluridisciplinaires \| P181 - Prévention des risques |  | \| P162 - Interventions territoriales de l'État \| P172 - \| P206 - Sécurité et qualité sanitaires de l'alimentation |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 828 168 | 828 168 | 869 513 |  | 869 513 |
-| Transferts (titre 6) | 681 | 1 381 | 865 |  | 1 017 |
-| INRAP - Institut national de recherches archéologiques préventives |  |  |  |  |  |
-| P175 - Patrimoines \| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 86 489 | 86 489 | 91 275 |  | 91 275 |
-| Dotations en fonds propres (titre 7 – catégorie 72) | 1 600 | 1 600 | 0 |  | 0 |
-| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 1 600 |  | 1 600 |
-| INRIA - Institut national de recherche en informatique et en automatique |  |  |  |  |  |
-| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 182 039 | 182 039 | 191 689 |  | 191 689 |
-| INSEP - Institut national du sport, de l'expertise et de la performance |  |  |  |  |  |
-| P219 - Sport |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 23 300 | 23 300 | 23 955 |  | 23 955 |
-| Dotations en fonds propres (titre 7 – catégorie 72) | 3 000 | 1 500 | 3 700 |  | 4 172 |
-| INSERM - Institut national de la santé et de la recherche médicale |  |  |  |  |  |
-| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 677 781 | 677 781 | 710 371 |  | 710 371 |
-| INSP - Institut national du service public |  |  |  |  |  |
-| P148 - Fonction publique |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 38 384 | 38 384 | 39 137 |  | 39 137 |
-| Institut Français |  |  |  |  |  |
-| P185 - Diplomatie culturelle et d'influence |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 28 267 | 28 267 | 28 267 |  | 28 267 |
-| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle |  |  |  |  |  |
-| P155 - Conception, gestion et évaluation des politiques de l'emploi et du travail |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 13 373 | 13 373 | 12 124 |  | 12 270 |
-| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 1 250 |  | 1 103 |
-| IPEV - Institut polaire français Paul-Emile Victor |  |  |  |  |  |
-| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |
-| Subventions pour charges de service public (titre 3 – catégorie 32) | 15 191 | 15 191 | 15 191 |  | 15 191 |
-| IPP - Institut Polytechnique de Paris |  |  |  |  |  |
+| Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| P215 - Conduite et pilotage des politiques de l'agriculture |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 1 392 | 1 392 | 1 375 | 1 375 |
+| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 217 | 217 |
+| INI - Institution nationale des Invalides |  |  |  |  |
+| P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec |  | la Nation |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 12 985 | 12 985 | 13 705 | 13 705 |
+| Dotations en fonds propres (titre 7 – catégorie 72) | 7 800 | 7 460 | 0 | 0 |
+| INP - Institut national du patrimoine |  |  |  |  |
+| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 7 314 | 7 314 | 7 633 | 7 633 |
+| Dotations en fonds propres (titre 7 – catégorie 72) | 98 | 98 | 0 | 0 |
+| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 98 | 98 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et | environnement |  |  |  |
+| P113 - Paysages, eau et biodiversité \| P142 - Enseignement supérieur et recherche agricoles Recherches scientifiques et technologiques pluridisciplinaires \| P181 - Prévention des risques |  | \| P162 - Interventions territoriales de l'État \| P172 - \| P206 - Sécurité et qualité sanitaires de l'alimentation |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 828 168 | 828 168 | 869 513 | 869 513 |
+| Transferts (titre 6) | 681 | 1 381 | 865 | 1 017 |
+| INRAP - Institut national de recherches archéologiques préventives |  |  |  |  |
+| P175 - Patrimoines \| P361 - Transmission des savoirs et démocratisation de la culture |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 86 489 | 86 489 | 91 275 | 91 275 |
+| Dotations en fonds propres (titre 7 – catégorie 72) | 1 600 | 1 600 | 0 | 0 |
+| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 1 600 | 1 600 |
+| INRIA - Institut national de recherche en informatique et en automatique |  |  |  |  |
+| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 182 039 | 182 039 | 191 689 | 191 689 |
+| INSEP - Institut national du sport, de l'expertise et de la performance |  |  |  |  |
+| P219 - Sport |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 23 300 | 23 300 | 23 955 | 23 955 |
+| Dotations en fonds propres (titre 7 – catégorie 72) | 3 000 | 1 500 | 3 700 | 4 172 |
+| INSERM - Institut national de la santé et de la recherche médicale |  |  |  |  |
+| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 677 781 | 677 781 | 710 371 | 710 371 |
+| INSP - Institut national du service public |  |  |  |  |
+| P148 - Fonction publique |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 38 384 | 38 384 | 39 137 | 39 137 |
+| Institut Français |  |  |  |  |
+| P185 - Diplomatie culturelle et d'influence |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 28 267 | 28 267 | 28 267 | 28 267 |
+| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle |  |  |  |  |
+| P155 - Conception, gestion et évaluation des politiques de l'emploi et du travail |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 13 373 | 13 373 | 12 124 | 12 270 |
+| Subvention pour charges d'investissement (titre 5 – catégorie 53) | 0 | 0 | 1 250 | 1 103 |
+| IPEV - Institut polaire français Paul-Emile Victor |  |  |  |  |
+| P172 - Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |
+| Subventions pour charges de service public (titre 3 – catégorie 32) | 15 191 | 15 191 | 15 191 | 15 191 |
+| IPP - Institut Polytechnique de Paris |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 59 -->

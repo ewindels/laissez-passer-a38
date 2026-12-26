@@ -1969,10 +1969,10 @@ Les crédits consommés sur le titre 6 correspondent à la subvention versée à
 <!-- tableau id=p063-t151 pages=63 -->
 ACTION n° 05 : Remplacement
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 1 518 143 139 | 0 |  |  | 1 518 143 139 |  | 1 414 852 584 | 43 578 | 1 414 896 162 |
-| Crédits de paiement 1 518 143 139 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 1 518 143 139 |  | 1 414 852 584 | 44 595 | 1 414 897 179 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 518 143 139 | 0 |  | 1 518 143 139 | 1 414 852 584 | 43 578 | 1 414 896 162 |
+| Crédits de paiement 1 518 143 139 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 518 143 139 | 1 414 852 584 | 44 595 | 1 414 897 179 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -4820,10 +4820,10 @@ Ingénieurs pour l’école : Le dispositif « Ingénieurs pour l'école » (IPE
 <!-- tableau id=p130-t474 pages=130 -->
 ACTION n° 08 : Information et orientation
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 293 051 176 |  | 1 205 276 |  | 294 256 452 |  | 276 254 813 |  | 1 333 968 |  | 277 588 781 |
-| Crédits de paiement 293 051 176 1 205 276 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 294 256 452 |  | 276 254 813 |  | 1 342 617 |  | 277 597 430 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 293 051 176 |  | 1 205 276 | 294 256 452 | 276 254 813 | 1 333 968 | 277 588 781 |
+| Crédits de paiement 293 051 176 1 205 276 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 294 256 452 | 276 254 813 | 1 342 617 | 277 597 430 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -6967,10 +6967,10 @@ Subventions au titre des internats d’excellence : 4,6 M€ (y compris 0,1 M€
 - des subventions exceptionnelles accordées aux établissements dans lesquels des places d’internat ont été labellisés à la rentrée 2011. ACTION n° 06 : Actions partenariales
 
 <!-- tableau id=p186-t489 pages=186 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 153 347 708 |  |  | 153 347 708 | 281 |  |  |  | 159 020 766 |  | 159 021 047 |
-| Crédits de paiement 88 829 378 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 88 829 378 |  |  | 281 |  | 85 964 231 |  | 85 964 512 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 153 347 708 | 153 347 708 | 281 |  | 159 020 766 | 159 021 047 |
+| Crédits de paiement 88 829 378 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 88 829 378 |  | 281 | 85 964 231 | 85 964 512 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -8919,10 +8919,10 @@ ACTION n° 04 : Enseignement général et technologique en lycée
 <!-- tableau id=p237-t376 pages=237 -->
 ACTION n° 05 : Enseignement professionnel sous statut scolaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 760 024 538 | 0 |  |  | 760 024 538 | 645 540 877 | 4 949 | 645 545 826 |
-| Crédits de paiement 760 024 538 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 760 024 538 | 645 540 877 | 4 949 | 645 545 826 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 760 024 538 | 0 |  | 760 024 538 | 645 540 877 | 4 949 | 645 545 826 |
+| Crédits de paiement 760 024 538 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 760 024 538 | 645 540 877 | 4 949 | 645 545 826 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT

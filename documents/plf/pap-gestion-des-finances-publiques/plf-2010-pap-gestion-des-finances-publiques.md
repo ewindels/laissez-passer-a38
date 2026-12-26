@@ -6368,15 +6368,15 @@ Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- tableau id=p205-t414 pages=205 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 66 616 |  |
-|  | Mesures statutaires |  |  | 498 404 | 498 404 |
-| › | Autres |  | 01 | 183 811 | 183 811 |
-| › | Plan de qualification ministériel |  | 01 | 314 593 | 314 593 |
-|  | Mesures indemnitaires |  |  | 1 170 286 | 1 170 286 |
-| › | Autres |  | 01 | 1 170 286 | 1 170 286 |
-|  | Total |  |  | 1 735 306 | 1 668 690 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 66 616 |  |
+|  | Mesures statutaires |  | 498 404 | 498 404 |
+| › | Autres | 01 | 183 811 | 183 811 |
+| › | Plan de qualification ministériel | 01 | 314 593 | 314 593 |
+|  | Mesures indemnitaires |  | 1 170 286 | 1 170 286 |
+| › | Autres | 01 | 1 170 286 | 1 170 286 |
+|  | Total |  | 1 735 306 | 1 668 690 |
 <!-- /tableau -->
 
 Une enveloppe de 1,74 M€ a été prévue pour le programme au titre des mesures catégorielles (hors CAS). Cette enveloppe vise notamment à financer :

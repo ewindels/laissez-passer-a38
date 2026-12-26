@@ -3897,9 +3897,9 @@ Modification du contrat   le contrat n’a pas été modifié depuis sa signatur
 <!-- tableau id=p112-t170 pages=112 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 659 625 888 |  | 1 175 450 876 | 1 227 282 613 |  | 602 691 378 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 659 625 888 |  | 1 175 450 876 | 1 227 282 613 | 602 691 378 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -4701,9 +4701,9 @@ A l’occasion du rattachement de la politique de sécurité et d’éducation r
 <!-- tableau id=p134-t170 pages=134 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 8 120 384 |  | 47 776 843 | 46 793 316 |  | 9 103 911 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 8 120 384 |  | 47 776 843 | 46 793 316 | 9 103 911 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -5018,18 +5018,18 @@ T4 2014 T1 2015 T2 2015 T3 2015 TOTAL 2015
 - la constitution d’une provision à hauteur de 5 % de la masse financière des prêts cautionnés, destinée à couvrir les risques liés au cautionnement. Environ 50 % des dossiers déposés sont acceptés au cautionnement et le montant emprunté est très majoritairement de 1 200 €. Sur la base d’un objectif de cautionnement de 1 000 prêts, la dotation annuelle pour 2015 s’établit à 0,1 M€.
 
 <!-- tableau id=p142-t522 pages=142 -->
-| T4 2014 | T4 2014 | T4 2014 | T1 2015 | T2 2015 | T3 2015 | TOTAL 2015 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre de dossiers traités par réseaux accomp. |  | 500 | 500 | 500 | 500 | 2 000 |
-| Coût unitaire accompagnement social |  | 20 € | 20 € | 20 € | 20 € | 20 € |
-| Coût total lié à l'accompagnement social |  | 10 000 € | 10 000 € | 10 000 € | 10 000 € | 40 000 € |
-| Nombre de prêts cautionnés (50% des dossiers traités) |  | 250 | 250 | 250 | 250 | 1 000 |
-| Montant moyen emprunté |  | 1 200 € | 1 200 € | 1 200 € | 1 200 € | 1 200 € |
-| Masse financière des prêts cautionnés |  | 300 000 € | 300 000 € | 300 000 € | 300 000 € | 1 200 000 € |
-| Taux provision lié au cautionnement |  | 5,00% | 5,00% | 5,00% | 5,00% | 5,00% |
-| Coût total lié au provisionnement |  | 15 000 € | 15 000 € | 15 000 € | 15 000 € | 60 000 € |
-| › Coût lié au cautionnement des prêts |  | 25 000 € | 25 000 € | 25 000 € | 25 000 € | 100 000 € |
-| Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6. |  |  |  |  |  |  |
+| T4 2014 | T4 2014 | T1 2015 | T2 2015 | T3 2015 | TOTAL 2015 |
+| --- | --- | --- | --- | --- | --- |
+| Nombre de dossiers traités par réseaux accomp. | 500 | 500 | 500 | 500 | 2 000 |
+| Coût unitaire accompagnement social | 20 € | 20 € | 20 € | 20 € | 20 € |
+| Coût total lié à l'accompagnement social | 10 000 € | 10 000 € | 10 000 € | 10 000 € | 40 000 € |
+| Nombre de prêts cautionnés (50% des dossiers traités) | 250 | 250 | 250 | 250 | 1 000 |
+| Montant moyen emprunté | 1 200 € | 1 200 € | 1 200 € | 1 200 € | 1 200 € |
+| Masse financière des prêts cautionnés | 300 000 € | 300 000 € | 300 000 € | 300 000 € | 1 200 000 € |
+| Taux provision lié au cautionnement | 5,00% | 5,00% | 5,00% | 5,00% | 5,00% |
+| Coût total lié au provisionnement | 15 000 € | 15 000 € | 15 000 € | 15 000 € | 60 000 € |
+| › Coût lié au cautionnement des prêts | 25 000 € | 25 000 € | 25 000 € | 25 000 € | 100 000 € |
+| Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6. |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 143 -->

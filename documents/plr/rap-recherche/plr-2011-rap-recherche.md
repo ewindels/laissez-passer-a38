@@ -5061,9 +5061,9 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p118-t391 pages=118 -->
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
-| Catégorie | Catégorie | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dotations en fonds propres COÛTS SYNTHÉTIQUES |  |  |  | 442 811 900 |  | 325 102 977 |  | 171 378 363 |  |  | 213 910 744 |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Dotations en fonds propres COÛTS SYNTHÉTIQUES | 442 811 900 | 325 102 977 | 171 378 363 | 213 910 744 |
 <!-- /tableau -->
 
 ##### VENTILATION DE LA DÉPENSE IMMOBILIÈRE DU PROGRAMME 150
@@ -13498,14 +13498,14 @@ Le passage du PLF à la LFI se décompose de la manière suivante :
 <!-- tableau id=p288-t541 pages=288 -->
 Les mouvements réglementaires et législatifs intervenus au cours de la gestion 2011 se décomposent de la manière suivante.
 
-| Objet | Objet | Type de mouvement | Type de mouvement | Date | Date | N° JORF | N° JORF | Montant › AE | Montant › AE | Montant › CP | Montant › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Report de crédits |  | Report |  | 30/03/11 |  | - |  | 3.648.266 |  | 1.732.875 |
-|  | Taxation interministérielle (emploi) |  | LFR |  | 29/07/11 |  | 2011-900 |  | -10.505.000 |  | -10.505.000 |
-|  | Taxation interministérielle |  | LFR |  | 19/09/11 |  | 2011-1117 |  | -12.000.000 |  | -12.000.000 |
-|  | Fin de gestion |  | DA |  | 30/11/11 |  | 2011-1695 |  | -27.168.608 |  | -28.191.926 |
-|  | Bourses |  | DV |  | 09/12/11 |  | 2011-1849 |  | -41.500.000 |  | -41.500.000 |
-| TOTAL |  |  |  |  |  |  |  |  | -87.525.342 |  | -90.464.051 |
+| Objet | Objet | Type de mouvement | Date | N° JORF | Montant › AE | Montant › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Report de crédits | Report | 30/03/11 | - | 3.648.266 | 1.732.875 |
+|  | Taxation interministérielle (emploi) | LFR | 29/07/11 | 2011-900 | -10.505.000 | -10.505.000 |
+|  | Taxation interministérielle | LFR | 19/09/11 | 2011-1117 | -12.000.000 | -12.000.000 |
+|  | Fin de gestion | DA | 30/11/11 | 2011-1695 | -27.168.608 | -28.191.926 |
+|  | Bourses | DV | 09/12/11 | 2011-1849 | -41.500.000 | -41.500.000 |
+| TOTAL |  |  |  |  | -87.525.342 | -90.464.051 |
 <!-- /tableau -->
 
 <!-- p. 289 -->

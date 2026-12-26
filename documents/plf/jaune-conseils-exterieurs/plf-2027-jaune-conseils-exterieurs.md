@@ -1298,15 +1298,15 @@ Les missions de l'AMC sont articulées avec le Contrôle général des Armées e
 <!-- tableau id=p043-t234 pages=43 -->
 Consommation des crédits
 
-| Ministère des armées | 2022 | 2022 | 2023 | 2023 |  | 2024 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2025 |  |  |  |  |  |  |  |
-| › Evolution de la consommation en AE brutes (a) |  | 14 695 380 |  | 20 174 867 |  | 34 348 115 € |  |
-| 13 712 360 € |  |  |  |  |  |  |  |
-|  |  | € |  | € |  |  |  |
-| › Evolution des retraitements pris en compte (b) |  | 15 681 € |  | 1 698 237 € | 9 | 697 030 € | 992 955 € |
-| › Evolution de la consommation en AE nettes (c = a - b) |  | 14 679 699 |  | 18 476 630 |  | 24 651 085 € |  |
-|  |  | € |  | € |  |  |  |
+| Ministère des armées | 2022 | 2023 |  | 2024 |  |
+| --- | --- | --- | --- | --- | --- |
+| 2025 |  |  |  |  |  |
+| › Evolution de la consommation en AE brutes (a) | 14 695 380 | 20 174 867 |  | 34 348 115 € |  |
+| 13 712 360 € |  |  |  |  |  |
+|  | € | € |  |  |  |
+| › Evolution des retraitements pris en compte (b) | 15 681 € | 1 698 237 € | 9 | 697 030 € | 992 955 € |
+| › Evolution de la consommation en AE nettes (c = a - b) | 14 679 699 | 18 476 630 |  | 24 651 085 € |  |
+|  | € | € |  |  |  |
 
 12 719 405 €
 <!-- /tableau -->
@@ -1381,18 +1381,18 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p045-t140 pages=45 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 38.02.04 - Conseil en communication |  | 580 429 € |  | 804 240 € |  | 515 341 € | 612 917 € |
-| 40.01.01 - Audit comptable et financier |  | 1 088 380 € |  | 228 607 € |  | 347 748 € | 341 420 € |
-| 40.01.02 - Conseil en stratégie et organisation |  | 4 039 823 € |  | 2 376 358 € |  | 6 810 102 € | 2 687 089 € |
-| 40.01.03 - Conseil en recrutement |  | 1 480 254 € |  | 888 260 € |  | 523 601 € | -279 739 € |
-| 40.01.06 - Conseil sur des problématiques métiers |  | 6 923 732 € |  | 8 391 495 € |  | 4 811 329 € | 4 615 652 € |
-| 40.01.13 - Etudes techniques métier |  |  |  | 4 666 788 € | 10 535 284 € |  | 4 016 026 € |
-| 40.03.01 - Conseil et expertise juridique |  | 451 702 € |  | 1 002 260 € |  | 619 341 € | 715 889 € |
-| 45.01.04 - Conseil et expertise en assurance |  | 115 379 € |  | 118 622 € |  | 488 339 € | 10 151 € |
-| TOTAL |  | 14 679 699 |  | 18 476 630 |  | 24 651 085 | 12 719 405 € |
-|  |  | € |  | € |  | € |  |
+| Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 38.02.04 - Conseil en communication | 580 429 € | 804 240 € |  | 515 341 € | 612 917 € |
+| 40.01.01 - Audit comptable et financier | 1 088 380 € | 228 607 € |  | 347 748 € | 341 420 € |
+| 40.01.02 - Conseil en stratégie et organisation | 4 039 823 € | 2 376 358 € |  | 6 810 102 € | 2 687 089 € |
+| 40.01.03 - Conseil en recrutement | 1 480 254 € | 888 260 € |  | 523 601 € | -279 739 € |
+| 40.01.06 - Conseil sur des problématiques métiers | 6 923 732 € | 8 391 495 € |  | 4 811 329 € | 4 615 652 € |
+| 40.01.13 - Etudes techniques métier |  | 4 666 788 € | 10 535 284 € |  | 4 016 026 € |
+| 40.03.01 - Conseil et expertise juridique | 451 702 € | 1 002 260 € |  | 619 341 € | 715 889 € |
+| 45.01.04 - Conseil et expertise en assurance | 115 379 € | 118 622 € |  | 488 339 € | 10 151 € |
+| TOTAL | 14 679 699 | 18 476 630 |  | 24 651 085 | 12 719 405 € |
+|  | € | € |  | € |  |
 <!-- /tableau -->
 
 ### MINARM
@@ -1689,13 +1689,13 @@ Le développement de ces capacités internes constitue ainsi un levier de réint
 <!-- tableau id=p055-t234 pages=55 -->
 Consommation des crédits
 
-| Ministères économiques et financiers | 2022 | 2022 | 2023 | 2024 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Evolution de la consommation en AE brutes (a) |  | 25 058 264 | 17 981 661 € |  | 13 700 184 € | 9 604 994 € |
-|  |  | € |  |  |  |  |
-| Evolution des retraitements pris en compte (b) |  | 5 001 035 € | 10 477 594 € |  | 8 990 671 € | 7 793 032 € |
-| Evolution de la consommation en AE nettes (c = a - b) |  | 20 057 229 | 7 504 067 € | 4 709 513 € |  | 1 811 962 € |
-|  |  | € |  |  |  |  |
+| Ministères économiques et financiers | 2022 | 2023 | 2024 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+| Evolution de la consommation en AE brutes (a) | 25 058 264 | 17 981 661 € |  | 13 700 184 € | 9 604 994 € |
+|  | € |  |  |  |  |
+| Evolution des retraitements pris en compte (b) | 5 001 035 € | 10 477 594 € |  | 8 990 671 € | 7 793 032 € |
+| Evolution de la consommation en AE nettes (c = a - b) | 20 057 229 | 7 504 067 € | 4 709 513 € |  | 1 811 962 € |
+|  | € |  |  |  |  |
 <!-- /tableau -->
 
 ### Evolution de la consommation des crédits
@@ -1760,18 +1760,18 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p056-t436 pages=56 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- |
-| 38.02.04 - Conseil en communication |  | 1 063 430 € | 1 003 075 € | 561 962 € | -26 517 € |
-| 40.01.01 - Audit comptable et financier |  | 5 399 755 € | 1 161 718 € | 765 635 € | 48 508 € |
-| 40.01.02 - Conseil en stratégie et organisation |  | 4 568 274 € | 3 815 161 € | 1 271 234 € | 1 223 107 € |
-| 40.01.03 - Conseil en recrutement |  | 715 540 € | 318 512 € | 206 315 € | 107 544 € |
-| 40.01.06 - Conseil sur des problématiques métiers |  | 2 213 725 € | 870 973 € | 1 202 867 € | 329 731 € |
-| 40.01.13 - Etudes techniques métier |  |  | 0 € | 246 344 € | 45 358 € |
-| 40.03.01 - Conseil et expertise juridique |  | 6 095 092 € | 175 983 € | 169 266 € | 128 871 € |
-| 45.01.04 - Conseil et expertise en assurance |  | 1 413 € | 158 645 € | 285 890 € | -44 640 € |
-| TOTAL |  | 20 057 229 | 7 504 067 € | 4 709 513 € | 1 811 962 € |
-|  |  | € |  |  |  |
+| Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- |
+| 38.02.04 - Conseil en communication | 1 063 430 € | 1 003 075 € | 561 962 € | -26 517 € |
+| 40.01.01 - Audit comptable et financier | 5 399 755 € | 1 161 718 € | 765 635 € | 48 508 € |
+| 40.01.02 - Conseil en stratégie et organisation | 4 568 274 € | 3 815 161 € | 1 271 234 € | 1 223 107 € |
+| 40.01.03 - Conseil en recrutement | 715 540 € | 318 512 € | 206 315 € | 107 544 € |
+| 40.01.06 - Conseil sur des problématiques métiers | 2 213 725 € | 870 973 € | 1 202 867 € | 329 731 € |
+| 40.01.13 - Etudes techniques métier |  | 0 € | 246 344 € | 45 358 € |
+| 40.03.01 - Conseil et expertise juridique | 6 095 092 € | 175 983 € | 169 266 € | 128 871 € |
+| 45.01.04 - Conseil et expertise en assurance | 1 413 € | 158 645 € | 285 890 € | -44 640 € |
+| TOTAL | 20 057 229 | 7 504 067 € | 4 709 513 € | 1 811 962 € |
+|  | € |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -2052,15 +2052,15 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p065-t620 pages=65 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 38.02.04 - Conseil en communication |  | 2 250 € |  | 800 € |  | 0 € | 1 284 € |
-| 40.01.01 - Audit comptable et financier |  |  | 0 € |  | 0 € |  | 1 450 € | 105 615 € |
-| 40.01.02 - Conseil en stratégie et organisation |  |  | 93 148 € |  | 8 390 € |  | 0 € | 89 943 € |
-| 40.01.03 - Conseil en recrutement |  |  | 12 000 € |  | 0 € |  | 9 768 € | 0 € |
-| 40.01.06 - Conseil sur des problématiques métiers |  |  | 81 003 € |  | 790 947 € |  | 198 245 € | 147 226 € |
-| 40.01.13 - Etudes techniques métier |  |  |  |  | 71 572 € |  | 62 694 € | 0 € |
-| 40.03.01 - Conseil et expertise juridique |  |  | 48 718 € |  | 7 812 € |  | 19 816 € | 7 730 € |
+| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+|  | 38.02.04 - Conseil en communication | 2 250 € | 800 € | 0 € | 1 284 € |
+| 40.01.01 - Audit comptable et financier |  | 0 € | 0 € | 1 450 € | 105 615 € |
+| 40.01.02 - Conseil en stratégie et organisation |  | 93 148 € | 8 390 € | 0 € | 89 943 € |
+| 40.01.03 - Conseil en recrutement |  | 12 000 € | 0 € | 9 768 € | 0 € |
+| 40.01.06 - Conseil sur des problématiques métiers |  | 81 003 € | 790 947 € | 198 245 € | 147 226 € |
+| 40.01.13 - Etudes techniques métier |  |  | 71 572 € | 62 694 € | 0 € |
+| 40.03.01 - Conseil et expertise juridique |  | 48 718 € | 7 812 € | 19 816 € | 7 730 € |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2236,18 +2236,18 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p071-t144 pages=71 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 38.02.04 - Conseil en communication |  | 223 165 € |  | 726 062 € |  | 706 519 € | 309 004 € |
-| 40.01.01 - Audit comptable et financier |  |  | 303 936 € |  | 285 095 € |  | 380 199 € | 143 027 € |
-|  | 40.01.02 - Conseil en stratégie et organisation |  | 7 074 147 € |  | 2 909 009 € |  | 1 518 558 € | 1 742 031 € |
-| 40.01.03 - Conseil en recrutement |  |  | 205 515 € |  | 240 676 € |  | 41 035 € | 2 663 € |
-|  | 40.01.06 - Conseil sur des problématiques métiers |  | 4 274 254 € |  | 3 884 184 € |  | 8 223 291 € | 855 539 € |
-| 40.01.13 - Etudes techniques métier |  |  |  |  | 74 393 € |  | 813 529 € | 493 266 € |
-|  | 40.03.01 - Conseil et expertise juridique |  | 439 441 € |  | 505 925 € |  | 2 430 728 € | 1 244 623 € |
-| 45.01.04 - Conseil et expertise en assurance |  |  | 52 824 € |  | 44 648 € |  | 42 937 € | 289 956 € |
-| TOTAL |  |  | 12 573 282 | 8 669 992 € |  |  | 14 156 796 € | 5 080 110 € |
-|  |  |  | € |  |  |  |  |  |
+| Natures d'achat - Groupes de marchandises | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 38.02.04 - Conseil en communication | 223 165 € |  | 726 062 € | 706 519 € | 309 004 € |
+| 40.01.01 - Audit comptable et financier |  | 303 936 € |  | 285 095 € | 380 199 € | 143 027 € |
+|  | 40.01.02 - Conseil en stratégie et organisation | 7 074 147 € |  | 2 909 009 € | 1 518 558 € | 1 742 031 € |
+| 40.01.03 - Conseil en recrutement |  | 205 515 € |  | 240 676 € | 41 035 € | 2 663 € |
+|  | 40.01.06 - Conseil sur des problématiques métiers | 4 274 254 € |  | 3 884 184 € | 8 223 291 € | 855 539 € |
+| 40.01.13 - Etudes techniques métier |  |  |  | 74 393 € | 813 529 € | 493 266 € |
+|  | 40.03.01 - Conseil et expertise juridique | 439 441 € |  | 505 925 € | 2 430 728 € | 1 244 623 € |
+| 45.01.04 - Conseil et expertise en assurance |  | 52 824 € |  | 44 648 € | 42 937 € | 289 956 € |
+| TOTAL |  | 12 573 282 | 8 669 992 € |  | 14 156 796 € | 5 080 110 € |
+|  |  | € |  |  |  |  |
 <!-- /tableau -->
 
 ### Évolution des consommations d’AE par nature d’achat
@@ -2738,15 +2738,15 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 <!-- tableau id=p087-t164 pages=87 -->
 Consommation des crédits
 
-| Ministères sociaux | 2022 | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- |
-| Evolution de la consommation en AE brutes (a) |  | 24 194 480 | 9 243 871 € | 7 699 550 € |  |
-|  |  |  |  |  | 5 570 794 € |
-|  |  | € |  |  |  |
-| Evolution des retraitements pris en compte (b) |  | 0 € | 3 410 459 € | 1 140 444 € | 321 224 € |
-| Evolution de la consommation en AE nettes (c = a - b) |  | 24 194 480 | 5 833 412 € | 6 559 106 € |  |
-|  |  |  |  |  | 5 249 570 € |
-|  |  | € |  |  |  |
+| Ministères sociaux | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- |
+| Evolution de la consommation en AE brutes (a) | 24 194 480 | 9 243 871 € | 7 699 550 € |  |
+|  |  |  |  | 5 570 794 € |
+|  | € |  |  |  |
+| Evolution des retraitements pris en compte (b) | 0 € | 3 410 459 € | 1 140 444 € | 321 224 € |
+| Evolution de la consommation en AE nettes (c = a - b) | 24 194 480 | 5 833 412 € | 6 559 106 € |  |
+|  |  |  |  | 5 249 570 € |
+|  | € |  |  |  |
 <!-- /tableau -->
 
 ### Evolution de la consommation des crédits
@@ -3104,17 +3104,17 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p099-t164 pages=99 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 | 2025 |
-| --- | --- | --- | --- | --- | --- |
-| 38.02.04 - Conseil en communication 276 932 € 314 053 € 92 275 € 14 475 € |  |  |  |  |  |
-| 40.01.01 - Audit comptable et financier 4 500 € 0 € 0 € 0 € |  |  |  |  |  |
-| 14 330 979 40.01.02 - Conseil en stratégie et organisation € 5 874 430 € 4 319 496 € 2 005 786 € |  |  |  |  |  |
-| 40.01.03 - Conseil en recrutement 40 800 € 27 000 € 25 740 € 0 € |  |  |  |  |  |
-| › -5 347 770 40.01.06 - Conseil sur des problématiques métiers 7 808 579 € 490 876 € -239 277 € € |  |  |  |  |  |
-| › 40.01.13 - Etudes techniques métier 145 338 € 779 585 € 359 223 € |  |  |  |  |  |
-| › 40.03.01 - Conseil et expertise juridique 109 609 € 379 379 € 167 855 € 259 229 € |  |  |  |  |  |
-| 45.01.04 - Conseil et expertise en assurance 9 720 € 313 € 0 € 0 € |  |  |  |  |  |
-| TOTAL 22 581 119 € 1 392 744 € 5 875 828 € 2 399 436 € |  |  |  |  |  |
+| Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- |
+| 38.02.04 - Conseil en communication 276 932 € 314 053 € 92 275 € 14 475 € |  |  |  |  |
+| 40.01.01 - Audit comptable et financier 4 500 € 0 € 0 € 0 € |  |  |  |  |
+| 14 330 979 40.01.02 - Conseil en stratégie et organisation € 5 874 430 € 4 319 496 € 2 005 786 € |  |  |  |  |
+| 40.01.03 - Conseil en recrutement 40 800 € 27 000 € 25 740 € 0 € |  |  |  |  |
+| › -5 347 770 40.01.06 - Conseil sur des problématiques métiers 7 808 579 € 490 876 € -239 277 € € |  |  |  |  |
+| › 40.01.13 - Etudes techniques métier 145 338 € 779 585 € 359 223 € |  |  |  |  |
+| › 40.03.01 - Conseil et expertise juridique 109 609 € 379 379 € 167 855 € 259 229 € |  |  |  |  |
+| 45.01.04 - Conseil et expertise en assurance 9 720 € 313 € 0 € 0 € |  |  |  |  |
+| TOTAL 22 581 119 € 1 392 744 € 5 875 828 € 2 399 436 € |  |  |  |  |
 <!-- /tableau -->
 
 ### Évolution des consommations d’AE par nature d’achat crédits interministériels
@@ -10890,28 +10890,28 @@ Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayan
 <!-- tableau id=p708-t151 pages=708 -->
 Le tableau suivant apporte des précisions sur les prestataires des commandes passées en 2024 et en 2025 auprès de l’Union des groupements d’achats publics (UGAP) :
 
-| Exercice gagé | Ministère | N° commande | gagé | Montant en-gagé | Titulaire du marché | Titulaire du marché | Objet du marché | Objet du marché | SIREN |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2024 | MC | 1512277692 | 162 110 € |  | SARL ORGANIDEM |  |  | Prestations de transfert d'entreprises | 422500660 |
-| › (déménagement) |  |  |  |  |  |  |  |  |  |
-| 2024 MEFSIN 1512399871 164 332 € PRICE WATERHOUSE COOPERS AD- Marchés de prestations intellectuelles 338112733 VISORY (stratégie) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MTECT | 1512451454 | 124 202 € |  |  | PRICE WATERHOUSE COOPERS AD- |  | Marchés de prestations intellectuelles | 338112733 |
-| ›› |  |  |  |  |  | VISORY |  | (stratégie) |  |
-| 2024 MTECT 1512524040 199 435 € PRICE WATERHOUSE COOPERS AD- Marchés de prestations intellectuelles 338112733 VISORY (stratégie) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MTECT | 1512531348 | 132 217 € |  |  | CAPGEMINI TECHNOLOGY SER- |  | Prestations Intellectuelles Informatique | 479766842 |
-| ›› |  |  |  |  |  | VICES |  | (AMOA) |  |
-| 2024 MTECT 1512560948 279 268 € GRANT THORNTON Marchés de prestations intellectuelles 632013843 (Finances) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MTECT | 1512561116 | 114 114 € |  |  | PRICE WATERHOUSE COOPERS AD- |  | Marchés de prestations intellectuelles | 338112733 |
-| ›› |  |  |  |  |  | VISORY |  | (stratégie) |  |
-| 2024 MEFSIN 1512578811 149 273 € EUROGROUP CONSULTING Marchés de prestations intellectuelles 323912998 (organisation-RH) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MTSS | 1512662304 | 156 712 € |  | EUROGROUP CONSULTING |  |  | Marchés de prestations intellectuelles | 323912998 |
-| ›› |  |  |  |  |  |  |  | (organisation-RH) |  |
-| 2024 MEFSIN 1512671568 112 584 € COLLIERS INTERNATIONAL Marchés de prestations intellectuelles 344443296 FRANCE (Immobilier) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MIOM | 1512689488 | 118 223 € |  |  | CAPGEMINI TECHNOLOGY SER- |  | Prestations Intellectuelles Informatique | 479766842 |
-| ›› |  |  |  |  |  | VICES |  | (AMOA) |  |
-| 2024 MTECT 1512682620 279 696 € EUROGROUP CONSULTING Marchés de prestations intellectuelles 323912998 (organisation-RH) |  |  |  |  |  |  |  |  |  |
-| › 2024 | MEFSIN | 1512726670 | 119 564 € |  |  | COLLIERS INTERNATIONAL |  | Marchés de prestations intellectuelles | 344443296 |
-| ›› |  |  |  |  |  | FRANCE |  | (conseil immobilier) |  |
+| Exercice gagé | Ministère | N° commande | gagé | Montant en-gagé | Titulaire du marché | Titulaire du marché | Objet du marché | SIREN |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2024 | MC | 1512277692 | 162 110 € |  | SARL ORGANIDEM |  | Prestations de transfert d'entreprises | 422500660 |
+| › (déménagement) |  |  |  |  |  |  |  |  |
+| 2024 MEFSIN 1512399871 164 332 € PRICE WATERHOUSE COOPERS AD- Marchés de prestations intellectuelles 338112733 VISORY (stratégie) |  |  |  |  |  |  |  |  |
+| › 2024 | MTECT | 1512451454 | 124 202 € |  |  | PRICE WATERHOUSE COOPERS AD- | Marchés de prestations intellectuelles | 338112733 |
+| ›› |  |  |  |  |  | VISORY | (stratégie) |  |
+| 2024 MTECT 1512524040 199 435 € PRICE WATERHOUSE COOPERS AD- Marchés de prestations intellectuelles 338112733 VISORY (stratégie) |  |  |  |  |  |  |  |  |
+| › 2024 | MTECT | 1512531348 | 132 217 € |  |  | CAPGEMINI TECHNOLOGY SER- | Prestations Intellectuelles Informatique | 479766842 |
+| ›› |  |  |  |  |  | VICES | (AMOA) |  |
+| 2024 MTECT 1512560948 279 268 € GRANT THORNTON Marchés de prestations intellectuelles 632013843 (Finances) |  |  |  |  |  |  |  |  |
+| › 2024 | MTECT | 1512561116 | 114 114 € |  |  | PRICE WATERHOUSE COOPERS AD- | Marchés de prestations intellectuelles | 338112733 |
+| ›› |  |  |  |  |  | VISORY | (stratégie) |  |
+| 2024 MEFSIN 1512578811 149 273 € EUROGROUP CONSULTING Marchés de prestations intellectuelles 323912998 (organisation-RH) |  |  |  |  |  |  |  |  |
+| › 2024 | MTSS | 1512662304 | 156 712 € |  | EUROGROUP CONSULTING |  | Marchés de prestations intellectuelles | 323912998 |
+| ›› |  |  |  |  |  |  | (organisation-RH) |  |
+| 2024 MEFSIN 1512671568 112 584 € COLLIERS INTERNATIONAL Marchés de prestations intellectuelles 344443296 FRANCE (Immobilier) |  |  |  |  |  |  |  |  |
+| › 2024 | MIOM | 1512689488 | 118 223 € |  |  | CAPGEMINI TECHNOLOGY SER- | Prestations Intellectuelles Informatique | 479766842 |
+| ›› |  |  |  |  |  | VICES | (AMOA) |  |
+| 2024 MTECT 1512682620 279 696 € EUROGROUP CONSULTING Marchés de prestations intellectuelles 323912998 (organisation-RH) |  |  |  |  |  |  |  |  |
+| › 2024 | MEFSIN | 1512726670 | 119 564 € |  |  | COLLIERS INTERNATIONAL | Marchés de prestations intellectuelles | 344443296 |
+| ›› |  |  |  |  |  | FRANCE | (conseil immobilier) |  |
 <!-- /tableau -->
 
 <!-- p. 709 -->

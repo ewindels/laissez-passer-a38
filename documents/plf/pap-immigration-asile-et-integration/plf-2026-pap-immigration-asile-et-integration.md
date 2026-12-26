@@ -1507,17 +1507,17 @@ Dans la continuité du cadre financier pluriannuel 2021-2027, cette nouvelle pro
 <!-- tableau id=p048-t540 pages=48 -->
 03 – Lutte contre l'immigration irrégulière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 435 794 915 | 327 872 824 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 136 985 667 | 139 563 222 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 136 985 667 | 139 563 222 | 0 |  | 0 |
-| › Dépenses d’investissement | 266 714 995 | 156 215 349 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 266 714 995 | 156 215 349 | 0 |  | 0 |
-| › Dépenses d’intervention | 32 094 253 | 32 094 253 | 0 |  | 0 |
-| › Transferts aux entreprises | 11 231 491 | 11 231 491 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 20 862 762 | 20 862 762 | 0 |  | 0 |
-| Total | 435 794 915 | 327 872 824 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 435 794 915 | 327 872 824 | 0 | 0 |
+| › Dépenses de fonctionnement | 136 985 667 | 139 563 222 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 136 985 667 | 139 563 222 | 0 | 0 |
+| › Dépenses d’investissement | 266 714 995 | 156 215 349 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 266 714 995 | 156 215 349 | 0 | 0 |
+| › Dépenses d’intervention | 32 094 253 | 32 094 253 | 0 | 0 |
+| › Transferts aux entreprises | 11 231 491 | 11 231 491 | 0 | 0 |
+| › Transferts aux autres collectivités | 20 862 762 | 20 862 762 | 0 | 0 |
+| Total | 435 794 915 | 327 872 824 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention administrative, d’alternatives à la rétention administrative et d’éloignement, ainsi que celles destinées à garantir aux étrangers l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises ou placées en rétention administrative. Elle intègre une dimension sociale et humanitaire au travers des actions conduites par l’OFII.

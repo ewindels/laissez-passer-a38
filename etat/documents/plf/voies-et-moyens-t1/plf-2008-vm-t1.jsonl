@@ -2,10 +2,8 @@
 {"controle": "chevron-seul", "tableau": "p011-t124"}
 {"controle": "chevron-seul", "tableau": "p015-t080"}
 {"controle": "en-tete-repete", "tableau": "p020-t122"}
-{"controle": "en-tete-repete", "tableau": "p030-t122"}
 {"controle": "en-tete-repete", "tableau": "p040-t122"}
 {"controle": "en-tete-repete", "tableau": "p044-t122"}
-{"controle": "en-tete-repete", "tableau": "p045-t446"}
 {"controle": "en-tete-repete", "tableau": "p048-t122"}
 {"controle": "en-tete-repete", "tableau": "p052-t104"}
 {"controle": "en-tete-repete", "tableau": "p070-t100"}
@@ -14,7 +12,6 @@
 {"controle": "en-tete-repete", "tableau": "p080-t122"}
 {"controle": "en-tete-repete", "tableau": "p094-t114"}
 {"controle": "en-tete-repete", "tableau": "p098-t107"}
-{"controle": "en-tete-repete", "tableau": "p106-t115"}
 {"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:1-impot-sur-le-revenu"}
 {"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
 {"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}

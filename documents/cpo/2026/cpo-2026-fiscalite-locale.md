@@ -991,30 +991,30 @@ Tableau 2 : Impôts et taxes perçus par les collectivités locales en 2014 et
 <!-- tableau id=p045-t191 pages=45 -->
 en 2025
 
-|  | 2014 › Md€ | 2014 › % | 2025 › Md€ | 2025 › % | Évolution (p.p.) | Évolution (p.p.) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Impôts locaux directs | 82,3 | 66% | 69,4 | 39% |  | -27,3 |
-| › TH | 20,6 | 16% | 3,0 | 2% |  | -14,8 |
-| › TH logements vacants | 0,1 | 0% | 0,1 | 0% |  | \+0,0 |
-| › TFPB | 29,3 | 24% | 43,9 | 24% |  | \+1,0 |
-| › TFPNB | 1,0 | 1% | 1,2 | 1% |  | -0,1 |
-| › CFE | 7,0 | 6% | 8,4 | 5% |  | -0,9 |
-| › CVAE | 15,9 | 13% | 0,0 | 0% |  | -12,8 |
-| › IFER | 1,4 | 1% | 2,0 | 1% |  | -0,1 |
-| › TASCOM | 0,7 | 1% | 1,0 | 1% |  | -0,0 |
-| › TEOM | 6,4 | 5% | 9,2 | 5% |  | \+0,0 |
-| › GEMAPI et TASA | 0,0 | 0% | 0,7 | 0% |  | \+0,4 |
-| Fiscalité transférée | 19,7 | 16% | 77,7 | 43% |  | \+27,5 |
-| › Fraction de TVA | 0,0 | 0% | 52,7 | 29% |  | \+29,4 |
-| › Accise sur les énergies | 10,7 | 9% | 11,9 | 7% |  | -2,0 |
-| › TSCA | 6,7 | 5% | 10,4 | 6% |  | \+0,4 |
-| › Accise sur l'électricité | 2,2 | 2% | 2,7 | 1% |  | -0,3 |
-| Autres impôts et taxes | 22,7 | 18% | 32,2 | 18% |  | -0,2 |
-| › DMTO | 9,9 | 8% | 16,7 | 9% |  | \+1,4 |
-| › Versement mobilité | 3,9 | 3% | 5,7 | 3% |  | \+0,1 |
-| › Certificats d'immatriculation | 2,1 | 2% | 2,6 | 1% |  | -0,2 |
-| › Autres | 6,9 | 6% | 7,2 | 4% |  | -1,5 |
-| Total des impôts et taxes | 124,7 | 100% | 179,3 | 100% |  |  |
+|  | 2014 › Md€ | 2014 › % | 2025 › Md€ | 2025 › % | Évolution (p.p.) |
+| --- | --- | --- | --- | --- | --- |
+| Impôts locaux directs | 82,3 | 66% | 69,4 | 39% | -27,3 |
+| › TH | 20,6 | 16% | 3,0 | 2% | -14,8 |
+| › TH logements vacants | 0,1 | 0% | 0,1 | 0% | \+0,0 |
+| › TFPB | 29,3 | 24% | 43,9 | 24% | \+1,0 |
+| › TFPNB | 1,0 | 1% | 1,2 | 1% | -0,1 |
+| › CFE | 7,0 | 6% | 8,4 | 5% | -0,9 |
+| › CVAE | 15,9 | 13% | 0,0 | 0% | -12,8 |
+| › IFER | 1,4 | 1% | 2,0 | 1% | -0,1 |
+| › TASCOM | 0,7 | 1% | 1,0 | 1% | -0,0 |
+| › TEOM | 6,4 | 5% | 9,2 | 5% | \+0,0 |
+| › GEMAPI et TASA | 0,0 | 0% | 0,7 | 0% | \+0,4 |
+| Fiscalité transférée | 19,7 | 16% | 77,7 | 43% | \+27,5 |
+| › Fraction de TVA | 0,0 | 0% | 52,7 | 29% | \+29,4 |
+| › Accise sur les énergies | 10,7 | 9% | 11,9 | 7% | -2,0 |
+| › TSCA | 6,7 | 5% | 10,4 | 6% | \+0,4 |
+| › Accise sur l'électricité | 2,2 | 2% | 2,7 | 1% | -0,3 |
+| Autres impôts et taxes | 22,7 | 18% | 32,2 | 18% | -0,2 |
+| › DMTO | 9,9 | 8% | 16,7 | 9% | \+1,4 |
+| › Versement mobilité | 3,9 | 3% | 5,7 | 3% | \+0,1 |
+| › Certificats d'immatriculation | 2,1 | 2% | 2,6 | 1% | -0,2 |
+| › Autres | 6,9 | 6% | 7,2 | 4% | -1,5 |
+| Total des impôts et taxes | 124,7 | 100% | 179,3 | 100% |  |
 <!-- /tableau -->
 
 Source : DGCL, données DGFiP, REI pour les impôts locaux et comptes de gestion pour les autres.

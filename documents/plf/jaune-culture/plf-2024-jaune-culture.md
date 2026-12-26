@@ -1994,17 +1994,17 @@ La réforme n’ayant été mise en place qu’au 1er janvier 2023, le montant d
 <!-- tableau id=p069-t424 pages=69 -->
 5.3. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
-| (en millions d'euros) | 2022 (crédits exécutés) › AE | 2022 (crédits exécutés) › AE | 2022 (crédits exécutés) › CP | 2022 (crédits exécutés) › CP | 2023 (crédits ouverts en LFI) › AE | 2023 (crédits ouverts en LFI) › AE | 2023 (crédits ouverts en LFI) › CP | 2023 (crédits ouverts en LFI) › CP | 2024 (prévision PLF) › AE | 2024 (prévision PLF) › AE | 2024 (prévision PLF) › CP | 2024 (prévision PLF) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |
-| Patrimoines |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Création |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Transmission des savoirs et démocratisation de la |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |
-| Recherche culturelle et culture scientifique |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Presse et Médias |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Livre et industries culturelles |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Contribution à l'audiovisuel public |  |  |  |  |  |  |  |  |  |  |  |  |
-| › dont titre 2 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
+| (en millions d'euros) | 2022 (crédits exécutés) › AE | 2022 (crédits exécutés) › CP | 2023 (crédits ouverts en LFI) › AE | 2023 (crédits ouverts en LFI) › CP | 2024 (prévision PLF) › AE | 2024 (prévision PLF) › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 1,75 | 1,75 | 1,75 | 1,75 | 1,75 | 1,75 |
+| Patrimoines |  |  |  |  |  |  |
+| › Création |  |  |  |  |  |  |
+| › Transmission des savoirs et démocratisation de la | 1,75 | 1,75 | 1,75 | 1,75 | 1,75 | 1,75 |
+| Recherche culturelle et culture scientifique |  |  |  |  |  |  |
+| › Presse et Médias |  |  |  |  |  |  |
+| › Livre et industries culturelles |  |  |  |  |  |  |
+| › Contribution à l'audiovisuel public |  |  |  |  |  |  |
+| › dont titre 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 #### L’école nationale supérieure de création industrielle (L’ENSCI - Les Ateliers)
@@ -2849,20 +2849,20 @@ programme (407,7M€).
 <!-- tableau id=p093-t388 pages=93 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en millions d’euros) | Organisations internationales › (en millions d’euros) | Exécution 2022 (AE=CP) | Exécution 2022 (AE=CP) | LFI 2023 (AE = CP) | LFI 2023 (AE = CP) | PLF 2024 (AE = CP) | PLF 2024 (AE = CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
-| › International Holocaust Remembrance Alliance (IHRA) |  |  | 0,030 |  | 0,060 |  | 0,060 |
-| › Institut du monde arabe (IMA) |  |  | 12,354 |  | 12,354 |  | 12,354 |
-| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) |  |  | 12,963 |  | 13,431 |  | 15,762 |
-|  | Sous-total culture |  | 25,347 |  | 25,845 |  | 28,176 |
-| Médias et presse |  |  |  |  |  |  |  |
-| › Institut pour le développement de la radiodiffusion en Asie et dans le Pacifique (AIBD) |  |  | 0,016 |  | 0,016 |  | 0,016 |
-| Patrimoines |  |  |  |  |  |  |  |
-| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPI |  |  | 0,132 |  | 0,136 |  | 0,150 |
-| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPM |  |  | 0,132 |  | 0,136 |  | 0,150 |
-|  | Sous-total patrimoines |  | 0,264 |  | 0,273 |  | 0,299 |
-| Total |  |  | 25,627 |  | 26,133 |  | 28,491 |
+| Organisations internationales › (en millions d’euros) | Organisations internationales › (en millions d’euros) | Exécution 2022 (AE=CP) | LFI 2023 (AE = CP) | PLF 2024 (AE = CP) |
+| --- | --- | --- | --- | --- |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |
+| › International Holocaust Remembrance Alliance (IHRA) |  | 0,030 | 0,060 | 0,060 |
+| › Institut du monde arabe (IMA) |  | 12,354 | 12,354 | 12,354 |
+| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) |  | 12,963 | 13,431 | 15,762 |
+|  | Sous-total culture | 25,347 | 25,845 | 28,176 |
+| Médias et presse |  |  |  |  |
+| › Institut pour le développement de la radiodiffusion en Asie et dans le Pacifique (AIBD) |  | 0,016 | 0,016 | 0,016 |
+| Patrimoines |  |  |  |  |
+| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPI |  | 0,132 | 0,136 | 0,150 |
+| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPM |  | 0,132 | 0,136 | 0,150 |
+|  | Sous-total patrimoines | 0,264 | 0,273 | 0,299 |
+| Total |  | 25,627 | 26,133 | 28,491 |
 <!-- /tableau -->
 
 <!-- p. 94 -->

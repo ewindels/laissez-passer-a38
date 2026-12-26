@@ -1795,12 +1795,12 @@ Les dépenses fiscales rattachées à la mission Défense représentent 125 M€
 <!-- tableau id=p069-t361 pages=69 -->
 Tableau n° 17 : coût budgétaire des dépenses fiscales rattachées à la mission Défense (en M€)
 
-| Dépense fiscale | Objectif | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p.) |  | 2025 (a.) | 2025 (r) | 2025 (r) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [DF 120127] Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | « Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat » | 86 | 88 | 72 | 80 | 98 | 109 |  | 105 | 126 | nd |  |
-| [DF 120144] Exonération des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l’intégrité de son territoire | « Aider les militaires » | 28 | 29 | 9 | 8 | 8 | 12 |  | 8 | 8 | nd |  |
-| Autres dépenses fiscales rattachées à la mission : 120140, 120141, 230605 |  | 8 | 7 | 5 | 5 | 4 | 4 |  | 4 | 4 | nd |  |
-| Total |  | 122 | 124 | 86 | 93 | 110 | 125 |  | 117 | 138 | nd |  |
+| Dépense fiscale | Objectif | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p.) |  | 2025 (a.) | 2025 (r) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [DF 120127] Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | « Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat » | 86 | 88 | 72 | 80 | 98 | 109 |  | 105 | 126 | nd |
+| [DF 120144] Exonération des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l’intégrité de son territoire | « Aider les militaires » | 28 | 29 | 9 | 8 | 8 | 12 |  | 8 | 8 | nd |
+| Autres dépenses fiscales rattachées à la mission : 120140, 120141, 230605 |  | 8 | 7 | 5 | 5 | 4 | 4 |  | 4 | 4 | nd |
+| Total |  | 122 | 124 | 86 | 93 | 110 | 125 |  | 117 | 138 | nd |
 <!-- /tableau -->
 
 Source : annexes aux PLF, traitement Cour des comptes P. : prévision (PAP). A. : actualisation de la prévision (évaluation des voies et moyens tome 2 pour 2026), R. : réalisation (ministère des armées et des anciens combattants).

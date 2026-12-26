@@ -4765,9 +4765,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 <!-- tableau id=p138-t170 pages=138 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
-| --- | --- | --- | --- | --- | --- |
-| 55 967 120 |  | 79 774 372 | 96 404 636 |  | 38 150 977 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
+| --- | --- | --- | --- | --- |
+| 55 967 120 |  | 79 774 372 | 96 404 636 | 38 150 977 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

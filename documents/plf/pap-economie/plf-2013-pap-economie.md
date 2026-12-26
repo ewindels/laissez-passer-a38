@@ -4301,14 +4301,14 @@ Le programme comprend 5 833 ETPT, y compris les 770 ETPT correspondant aux enqu�
 <!-- tableau id=p127-t482 pages=127 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-| (ETP) |  |  | 6 398 |
-| Effectifs gérants | 248 |  | 3,88% |
-| administrant et gérant | 133 |  | 2,08% |
-| organisant la formation | 72 |  | 1,13% |
-| consacrés aux conditions de travail | 19 |  | 0,30% |
-| consacrés au pilotage et à la politique des compétences | 24 |  | 0,38% |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+| (ETP) |  | 6 398 |
+| Effectifs gérants | 248 | 3,88% |
+| administrant et gérant | 133 | 2,08% |
+| organisant la formation | 72 | 1,13% |
+| consacrés aux conditions de travail | 19 | 0,30% |
+| consacrés au pilotage et à la politique des compétences | 24 | 0,38% |
 <!-- /tableau -->
 
 Les effectifs sont exprimés en ETP et non en effectifs physiques. Il est important de le souligner du fait de la population des enquêteurs qui sont intégrés, pour la première fois, dans le plafond d’emploi du programme et qui représentent 770 ETP pour 1 200 personnes effectives. Le ratio est en légère diminution par rapport aux données du RAP 2011, où il atteignait 3,9 %. Cette évolution résulte d’une augmentation des effectifs gérés avec l’intégration des enquêteurs dans le plafond d’emploi du programme et d’une hausse des effectifs gérants, mais plus faible en proportion, que l’augmentation des effectifs gérés.

@@ -3230,11 +3230,11 @@ La rubrique 7 « Administration publique européenne » du CFP 2021-2027 regroup
 <!-- tableau id=p109-t301 pages=109 -->
 Ventilation des plafonds annuels de la rubrique 7 de 2021 à 2027 (en M€courants)
 
-| CE en M€ courants | CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
-|  | Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
-|  | Écoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
+| CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
+| Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
+| Écoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
 <!-- /tableau -->
 
 *Accord interinstitutionnel du 16 décembre 2020, données Commission Compte tenu des enjeux budgétaires significatifs de cette rubrique, le Conseil européen, dans ses conclusions de juillet 2020, a exprimé la volonté de maitriser et moderniser les dépenses relatives à l’administration publique européenne à travers plusieurs leviers :

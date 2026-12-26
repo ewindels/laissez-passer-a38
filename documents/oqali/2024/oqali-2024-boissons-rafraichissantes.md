@@ -5955,17 +5955,17 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 158 -->
 
 <!-- tableau id=p158-t072 pages=158 -->
-| Autres boissons sans sucres ajoutes Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 3 | Matières grasses (g/100ml) › 2019 T2 8 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 2 | Sel (g/100ml) › 2019 T2 8 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | 0,0 | 0,0 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,10 | 0,00 |  |  |  |
-|  |  |  |  |  | 0,0 | 0,3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,10 | 0,03 |  |  |  |
-| 1er quartile |  | 17 | 2 |  | 0,0 0,0 | 0,0 0,0 |  | 0,0 | 0,0 |  | 3,9 | 0,5 |  | 3,6 | 0,5 |  | 0,0 | 0,0 |  | 0,10 0,10 | 0,01 0,01 |  | 0,0 | 0,0 |
-| › Mediane |  | 17 | 3 |  |  |  |  | 0,0 | 0,0 |  | 3,9 | 0,7 |  | 3,6 | 0,6 |  | 0,0 | 0,0 |  |  |  |  | 0,0 | 0,0 |
-| 3eme quartile |  | 23 | 6 |  | 0,0 | 0,1 |  | 0,0 | 0,03 |  | 5,7 | 1,3 |  | 3,6 | 1,6 |  | 0,1 | 0,1 |  | 0,10 | 0,02 |  | 0,0 | 0,0 |
-| Moyenne |  | 19 | 4 |  | 0,0 | 0,04 |  | 0,0 | 0,01 |  | 4,5 | 0,9 |  | 3,6 | 0,9 |  | 0,03 | 0,1 |  | 0,10 | 0,01 |  | 0,0 | 0,0 |
-| Ecart-type |  | 3 | 2 |  | 0,0 | 0,1 |  | 0,0 | 0,02 |  | 1,0 | 0,6 |  | 0,0 | 0,7 |  | 0,1 | 0,1 |  | 0,00 | 0,01 |  | 0,0 |  |
-| Effectif2 |  | 3 | 4 |  | 3 | 4 |  | 2 | 4 |  | 3 | 4 |  | 2 | 3 |  | 3 | 4 |  | 2 | 4 |  | 2 |  |
-| Moyenne ponderee 18 4 0,0 0,0 0,0 0,003 4,2 0,9 3,6 1,2 0,01 0,0005 0,10 0,002 0,0 1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres boissons sans sucres ajoutes Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 3 | Matières grasses (g/100ml) › 2019 T2 8 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 2 | Sel (g/100ml) › 2019 T2 8 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 0,0 | 0,0 |  |  |  |  |  |  |  |  |  | 0,10 | 0,00 |  |  |
+|  |  |  |  | 0,0 | 0,3 |  |  |  |  |  |  |  |  |  | 0,10 | 0,03 |  |  |
+| 1er quartile | 17 | 2 |  | 0,0 0,0 | 0,0 0,0 | 0,0 | 0,0 | 3,9 | 0,5 | 3,6 | 0,5 | 0,0 | 0,0 |  | 0,10 0,10 | 0,01 0,01 | 0,0 | 0,0 |
+| › Mediane | 17 | 3 |  |  |  | 0,0 | 0,0 | 3,9 | 0,7 | 3,6 | 0,6 | 0,0 | 0,0 |  |  |  | 0,0 | 0,0 |
+| 3eme quartile | 23 | 6 |  | 0,0 | 0,1 | 0,0 | 0,03 | 5,7 | 1,3 | 3,6 | 1,6 | 0,1 | 0,1 |  | 0,10 | 0,02 | 0,0 | 0,0 |
+| Moyenne | 19 | 4 |  | 0,0 | 0,04 | 0,0 | 0,01 | 4,5 | 0,9 | 3,6 | 0,9 | 0,03 | 0,1 |  | 0,10 | 0,01 | 0,0 | 0,0 |
+| Ecart-type | 3 | 2 |  | 0,0 | 0,1 | 0,0 | 0,02 | 1,0 | 0,6 | 0,0 | 0,7 | 0,1 | 0,1 |  | 0,00 | 0,01 | 0,0 |  |
+| Effectif2 | 3 | 4 |  | 3 | 4 | 2 | 4 | 3 | 4 | 2 | 3 | 3 | 4 |  | 2 | 4 | 2 |  |
+| Moyenne ponderee 18 4 0,0 0,0 0,0 0,003 4,2 0,9 3,6 1,2 0,01 0,0005 0,10 0,002 0,0 1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- tableau id=p158-t199 pages=158 -->

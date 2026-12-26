@@ -974,23 +974,23 @@ Panorama général 31
 ** TSR : taux de rendement actionnarial total du portefeuille coté entre le 30/06/2019 et le 30/06/2020. Cette baisse est due à une variation négative de la valorisation du portefeuille coté sur la période (-30,4% sur la période vs. -2,8% au 31/12/2019 sur un an), impactée par une détérioration du rendement du dividende en numéraire perçu par l’État (+0,3% sur la période vs. +1,9% au 31/12/2019 sur un an)
 
 <!-- tableau id=p035-t355 pages=35 -->
-| 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | juin 2019 - juin 2020 Variation Variation en % du du titre benchmark en % sectoriel européen | juin 2019 - juin 2020 Variation Variation en % du du titre benchmark en % sectoriel européen | 2019 Variation en Variation du % du bench-titre en % mark sectoriel européen | 2019 Variation en Variation du % du bench-titre en % mark sectoriel européen | 2018 Variation en % Variation du du benchmark titre en % sectoriel euro-péen | 2018 Variation en % Variation du du benchmark titre en % sectoriel euro-péen | 2018 Variation en % Variation du du benchmark titre en % sectoriel euro-péen |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CAC 40 |  |  |  | (10,89 %) | - | \+26,37 % | - | (10,95 %) |  | - |
-| PORTEFEUILLE COTÉ |  |  | 52 288 | (30,35 %) | - | (2,84 %) | - | \+10,57 % |  | - |
-| ÉNERGIE ET NUCLÉAIRE | EDF dont FII * | 83,58 % 12,55 % | 21 296 3 197 | (25,94 %) | \+9,08 % | (28,06 %) | \+24,59 % | \+32,44 % |  | (2,11 %) |
-| › ENGIE |  | 23,64 % | 6 333 | (17,54 %) | \+9,08 % | \+18,20 % | \+24,59 % | (12,63 %) |  | (2,11 %) |
-| › Eramet |  | 25,57 % | 217 | (45,40 %) | (15,67 %) | (24,04 %) | \+16,66 % | (39,06 %) |  | (16,35 %) |
-| › INFRASTRUCTURE ADP DE TRANSPORT |  | 50,63 % | 4 580 | (41,11 %) | (6,25 %) | \+6,40 % | \+32,10 % | \+4,42 % |  | (14,64 %) |
-| › COMPAGNIES AÉRIENNES | Air France-KLM | 14,29 % | 247 | (52,28 %) | (28,15 %) | \+4,68 % | \+18,57 % | (30,19 %) |  | (16,24 %) |
-| › AÉRONAUTIQUE DÉFENSE | Airbus | 10,95 % | 5 452 | (49,05 %) | (37,73 %) | \+55,41 % | \+32,41 % | \+1,16 % |  | \+0,95 % |
-| › Safran |  | 11,23 % | 4 281 | (30,76 %) | (37,73 %) | \+30,60 % | \+32,41 % | \+22,69 % |  | \+0,95 % |
-| › Thales dont FII * |  | 25,68 % 25,68 % | 3 938 (33,84 %) 3 938 |  | (37,73 %) | (9,29 %) | \+32,41 % | \+13,48 % |  | \+0,95 % |
-| › AUTOMOBILE | Renault | 15,01 % | 1 002 | (59,16 %) | (20,10 %) | (22,68 %) | \+15,09 % | (34,99 %) |  | (28,14 %) |
-| › TÉLÉCOM | Orange | 13,39 % | 3 792 | (23,22 %) | (11,61 %) | (7,31 %) | \+0,05 % | (2,21 %) |  | (13,03 %) |
-| SERVICES FINANCIERS | CNP Assurances | - | - | (48,65 %) | (17,21 %) | (4,27 %) | \+24,44 % | (3,82 %) |  | (10,05 %) |
-| › Dexia - (actions cotées) |  |  | - | (87,73 %) | (29,54 %) | (86,73 %) | \+8,22 % | (62,78 %) |  | (28,04 %) |
-| › FDJ |  | 21,91 % | 1 149 | \+20,97 %** | (36,17 %)** | \+4,96 %** | \+3,38 %** | - |  | (16,24 %) |
+| 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | 30 juin 2020 % de Valeur de détention participation par l’État (M€) | juin 2019 - juin 2020 Variation Variation en % du du titre benchmark en % sectoriel européen | juin 2019 - juin 2020 Variation Variation en % du du titre benchmark en % sectoriel européen | 2019 Variation en Variation du % du bench-titre en % mark sectoriel européen | 2019 Variation en Variation du % du bench-titre en % mark sectoriel européen | 2018 Variation en % Variation du du benchmark titre en % sectoriel euro-péen | 2018 Variation en % Variation du du benchmark titre en % sectoriel euro-péen |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CAC 40 |  |  |  | (10,89 %) | - | \+26,37 % | - | (10,95 %) | - |
+| PORTEFEUILLE COTÉ |  |  | 52 288 | (30,35 %) | - | (2,84 %) | - | \+10,57 % | - |
+| ÉNERGIE ET NUCLÉAIRE | EDF dont FII * | 83,58 % 12,55 % | 21 296 3 197 | (25,94 %) | \+9,08 % | (28,06 %) | \+24,59 % | \+32,44 % | (2,11 %) |
+| › ENGIE |  | 23,64 % | 6 333 | (17,54 %) | \+9,08 % | \+18,20 % | \+24,59 % | (12,63 %) | (2,11 %) |
+| › Eramet |  | 25,57 % | 217 | (45,40 %) | (15,67 %) | (24,04 %) | \+16,66 % | (39,06 %) | (16,35 %) |
+| › INFRASTRUCTURE ADP DE TRANSPORT |  | 50,63 % | 4 580 | (41,11 %) | (6,25 %) | \+6,40 % | \+32,10 % | \+4,42 % | (14,64 %) |
+| › COMPAGNIES AÉRIENNES | Air France-KLM | 14,29 % | 247 | (52,28 %) | (28,15 %) | \+4,68 % | \+18,57 % | (30,19 %) | (16,24 %) |
+| › AÉRONAUTIQUE DÉFENSE | Airbus | 10,95 % | 5 452 | (49,05 %) | (37,73 %) | \+55,41 % | \+32,41 % | \+1,16 % | \+0,95 % |
+| › Safran |  | 11,23 % | 4 281 | (30,76 %) | (37,73 %) | \+30,60 % | \+32,41 % | \+22,69 % | \+0,95 % |
+| › Thales dont FII * |  | 25,68 % 25,68 % | 3 938 (33,84 %) 3 938 |  | (37,73 %) | (9,29 %) | \+32,41 % | \+13,48 % | \+0,95 % |
+| › AUTOMOBILE | Renault | 15,01 % | 1 002 | (59,16 %) | (20,10 %) | (22,68 %) | \+15,09 % | (34,99 %) | (28,14 %) |
+| › TÉLÉCOM | Orange | 13,39 % | 3 792 | (23,22 %) | (11,61 %) | (7,31 %) | \+0,05 % | (2,21 %) | (13,03 %) |
+| SERVICES FINANCIERS | CNP Assurances | - | - | (48,65 %) | (17,21 %) | (4,27 %) | \+24,44 % | (3,82 %) | (10,05 %) |
+| › Dexia - (actions cotées) |  |  | - | (87,73 %) | (29,54 %) | (86,73 %) | \+8,22 % | (62,78 %) | (28,04 %) |
+| › FDJ |  | 21,91 % | 1 149 | \+20,97 %** | (36,17 %)** | \+4,96 %** | \+3,38 %** | - | (16,24 %) |
 
 * Une part des actions EDF et Thales – représentant respectivement 12,6% et 25,7% du capital de ces sociétés au 30 juin 2020 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10 Mds€ annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018.
 <!-- /tableau -->

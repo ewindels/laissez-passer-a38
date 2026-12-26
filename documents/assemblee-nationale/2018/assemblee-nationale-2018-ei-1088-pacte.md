@@ -11743,13 +11743,13 @@ Le tableau suivant fournit quelques indications sur le nombre de sociétés impa
 <!-- tableau id=p549-t157 pages=549 -->
 Nombre et principales caractéristiques des sociétés françaises par forme juridique394
 
-|  | Type de société | Type de société | Type de société |  |  | Principales caractéristiques |  | Nombre |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Les sociétés à risques illimités395 |  | La société en nom collectif (SNC) |  |  | Société commerciale par la forme, caractérisée par un très fort intuitus personae, ses « associés en nom » sont commerçants par la loi et sont tenus au passif de la société, avec solidarité. |  | 58 697 |  |
-| › |  | Les sociétés civiles |  |  | L'obligation des associés aux dettes n'est ici pas solidaire, mais seulement conjointe. La réglementation générale de la société civile est complétée par de très nombreuses lois spéciales396. |  | 2 036 280 |  |
-| › Les sociétés à risques limités |  | La société à responsabilité limitée (SARL ou EURL) |  |  | Dans cette société commerciale règne un certain intuitus personae. Les parts sociales, à la différence des actions, ne sont pas des titres négociables. |  | 1 459 825 |  |
-| › |  | Les sociétés par actions | La société anonyme (SA). |  | Dans cette société, les associés sont actionnaires et propriétaires d'actions. Peut coter ses titres sur les marchés de capitaux. |  | 28 142 |  |
-| › |  |  |  | La société par actions simplifiée | Cette société emprunte une large partie de ses règles à la SA, dont une partie a été simplifiée ou supprimée. En |  | 681 105 |  |
+|  | Type de société | Type de société |  |  | Principales caractéristiques |  | Nombre |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Les sociétés à risques illimités395 | La société en nom collectif (SNC) |  |  | Société commerciale par la forme, caractérisée par un très fort intuitus personae, ses « associés en nom » sont commerçants par la loi et sont tenus au passif de la société, avec solidarité. |  | 58 697 |  |
+| › | Les sociétés civiles |  |  | L'obligation des associés aux dettes n'est ici pas solidaire, mais seulement conjointe. La réglementation générale de la société civile est complétée par de très nombreuses lois spéciales396. |  | 2 036 280 |  |
+| › Les sociétés à risques limités | La société à responsabilité limitée (SARL ou EURL) |  |  | Dans cette société commerciale règne un certain intuitus personae. Les parts sociales, à la différence des actions, ne sont pas des titres négociables. |  | 1 459 825 |  |
+| › | Les sociétés par actions | La société anonyme (SA). |  | Dans cette société, les associés sont actionnaires et propriétaires d'actions. Peut coter ses titres sur les marchés de capitaux. |  | 28 142 |  |
+| › |  |  | La société par actions simplifiée | Cette société emprunte une large partie de ses règles à la SA, dont une partie a été simplifiée ou supprimée. En |  | 681 105 |  |
 <!-- /tableau -->
 
 [^394]: 394 Nombre de sociétés actives sans procédure collective, selon la base de données Diane+ au 15/05/2018
@@ -12507,9 +12507,9 @@ La directive n’offre pas d’option de transposition en ce qui concerne son ch
 <!-- tableau id=p585-t548 pages=585 -->
 Comparaison entre le dispositif français et les dispositions de la directive
 
-|  | Droit français | Droit français | Disposition | Commenta |
-| --- | --- | --- | --- | --- |
-| « Politique de |  | « Art. 173, VI » | de la directive | ire |
+|  | Droit français | Disposition | Commenta |
+| --- | --- | --- | --- |
+| « Politique de | « Art. 173, VI » | de la directive | ire |
 <!-- /tableau -->
 
 <!-- p. 586 -->
@@ -12811,10 +12811,10 @@ Prises dans leur ensemble, les mesures proposées pourraient avoir une incidence
 <!-- tableau id=p603-t116 pages=603 -->
 Description des dispositions nouvelles
 
-|  | Disposition de la directive | Disposition de la directive |  | Commentaire |
-| --- | --- | --- | --- | --- |
-| Art. 1er |  | Aux fins de l’application du chapitre I ter, l’État membre compétent est défini comme suit: (…) « b) pour les conseillers en vote, l’État membre dans lequel le conseiller en vote a son siège social ou, lorsque le conseiller en vote n’a pas son siège social dans un État membre, l’État membre dans lequel le conseiller en vote a son administration centrale ou, lorsque le conseiller en vote n’a ni son siège social ni son administration centrale dans un État membre, l’État membre dans lequel le conseiller en vote est établi.» | Le champ d’application de la directive est très étendu. Les conseillers qui seront concernées par les règles françaises sont : - Les conseillers dont le siège social est situé en France ; - Les conseillers dont le siège social est situé hors d’un EM, mais dont l’administration centrale est en France ; - Les conseillers dont le siège social et l’administration centrale sont hors d’un EM, mais qui opèrent au moyen d’une « entité » en France (« au moyen d’un établissement dans l’Union, quelle que soit la forme de cet établissement. » consid. 27) La directive prévoit la superposition des compétences des EM dans le cas où une agence de conseil n’aurait ni son siège social ni son administration centrale dans un EM, mais possèderait plusieurs entités, par exemple succursale, dans plusieurs EM (dont en France). |  |
-| › |  | 6. Le chapitre I ter s’applique: c) aux conseillers en vote, dans la mesure où ils fournissent des services à des actionnaires en ce qui concerne les actions de sociétés qui ont leur | Limitation des règles aux conseillers qui fournissent des services relatifs aux actions de sociétés cotées dans un EM. |  |
+|  | Disposition de la directive |  | Commentaire |
+| --- | --- | --- | --- |
+| Art. 1er | Aux fins de l’application du chapitre I ter, l’État membre compétent est défini comme suit: (…) « b) pour les conseillers en vote, l’État membre dans lequel le conseiller en vote a son siège social ou, lorsque le conseiller en vote n’a pas son siège social dans un État membre, l’État membre dans lequel le conseiller en vote a son administration centrale ou, lorsque le conseiller en vote n’a ni son siège social ni son administration centrale dans un État membre, l’État membre dans lequel le conseiller en vote est établi.» | Le champ d’application de la directive est très étendu. Les conseillers qui seront concernées par les règles françaises sont : - Les conseillers dont le siège social est situé en France ; - Les conseillers dont le siège social est situé hors d’un EM, mais dont l’administration centrale est en France ; - Les conseillers dont le siège social et l’administration centrale sont hors d’un EM, mais qui opèrent au moyen d’une « entité » en France (« au moyen d’un établissement dans l’Union, quelle que soit la forme de cet établissement. » consid. 27) La directive prévoit la superposition des compétences des EM dans le cas où une agence de conseil n’aurait ni son siège social ni son administration centrale dans un EM, mais possèderait plusieurs entités, par exemple succursale, dans plusieurs EM (dont en France). |  |
+| › | 6. Le chapitre I ter s’applique: c) aux conseillers en vote, dans la mesure où ils fournissent des services à des actionnaires en ce qui concerne les actions de sociétés qui ont leur | Limitation des règles aux conseillers qui fournissent des services relatifs aux actions de sociétés cotées dans un EM. |  |
 <!-- /tableau -->
 
 <!-- p. 604 -->
@@ -12834,10 +12834,10 @@ Description des dispositions nouvelles
 <!-- tableau id=p604-t462 pages=604 -->
 Description des dispositions nouvelles
 
-|  | Dispositions de la directive | Dispositions de la directive |  | Commentaire |
-| --- | --- | --- | --- | --- |
-| art. 3 undecies, 1. |  | 1. Les États membres veillent à ce que les conseillers en vote rendent public le code de conduite qu’ils appliquent et font rapport sur l’application de ce code de conduite. | Application du principe comply or explain au code de bonne conduite. Il n’existe à ce jour qu’un seul code de conduite utilisé en Europe, le Best Practice Principles for Providers of Shareholder Voting Research |  |
-| › |  | Dans les cas où les conseillers en vote n’appliquent pas de code de conduite, ils fournissent une explication claire et motivée |  |  |
+|  | Dispositions de la directive |  | Commentaire |
+| --- | --- | --- | --- |
+| art. 3 undecies, 1. | 1. Les États membres veillent à ce que les conseillers en vote rendent public le code de conduite qu’ils appliquent et font rapport sur l’application de ce code de conduite. | Application du principe comply or explain au code de bonne conduite. Il n’existe à ce jour qu’un seul code de conduite utilisé en Europe, le Best Practice Principles for Providers of Shareholder Voting Research |  |
+| › | Dans les cas où les conseillers en vote n’appliquent pas de code de conduite, ils fournissent une explication claire et motivée |  |  |
 <!-- /tableau -->
 
 <!-- p. 605 -->
@@ -12889,9 +12889,9 @@ Les informations visées dans le présent paragraphe sont mises gratuitement à 
 <!-- pied-page: 607 -->
 
 <!-- tableau id=p607-t073 pages=607 -->
-|  | Dispositions de la directive | Dispositions de la directive |  | Commentaire |
-| --- | --- | --- | --- | --- |
-| art. 3 undecies, 3 |  | 3. Les États membres veillent à ce que les conseillers en vote décèlent, et communiquent sans retard à leurs clients, tout conflit d’intérêts réel ou potentiel ou toute relation commerciale pouvant influencer la préparation de leurs recherches, de leurs conseils ou de leurs recommandations de vote, ainsi que les mesures prises pour éliminer, limiter ou gérer les conflits d’intérêts réels ou potentiels. | Transparence et obligation de déceler les éventuels conflits d’intérêts. |  |
+|  | Dispositions de la directive |  | Commentaire |
+| --- | --- | --- | --- |
+| art. 3 undecies, 3 | 3. Les États membres veillent à ce que les conseillers en vote décèlent, et communiquent sans retard à leurs clients, tout conflit d’intérêts réel ou potentiel ou toute relation commerciale pouvant influencer la préparation de leurs recherches, de leurs conseils ou de leurs recommandations de vote, ainsi que les mesures prises pour éliminer, limiter ou gérer les conflits d’intérêts réels ou potentiels. | Transparence et obligation de déceler les éventuels conflits d’intérêts. |  |
 <!-- /tableau -->
 
 #### 3.2 OPTION RETENUE

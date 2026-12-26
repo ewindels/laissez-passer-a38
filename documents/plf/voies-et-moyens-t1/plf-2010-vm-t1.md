@@ -1276,13 +1276,13 @@ Le produit de la TIPP (hors transfert de recettes) se décomposerait de la faço
 <!-- entete-page: PLF 2010 TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS Voies et Moyens I Recettes fiscales 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
-| PRODUITS | PRODUITS | CONSOMMATION En Millions d'HL |  | QUOTITES Taux (en euros) |  | PRODUITS En M€ |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | -FIOUL DOMESTIQUE |  | 180,00 |  | 5,66 | 1019 |
-|  | -AUTRES PRODUITS |  |  |  |  | 93 |
-|  | TOTAL BRUT |  |  |  |  | 14908 |
-|  | -Détaxes (corse et biocarburants) afférentes à la part budgétaire de la TIPP |  |  |  |  | 0 |
-|  | Total net associé au PLF 2010 |  |  |  |  | 14908 |
+| PRODUITS | CONSOMMATION En Millions d'HL |  | QUOTITES Taux (en euros) |  | PRODUITS En M€ |
+| --- | --- | --- | --- | --- | --- |
+| -FIOUL DOMESTIQUE |  | 180,00 |  | 5,66 | 1019 |
+| -AUTRES PRODUITS |  |  |  |  | 93 |
+| TOTAL BRUT |  |  |  |  | 14908 |
+| -Détaxes (corse et biocarburants) afférentes à la part budgétaire de la TIPP |  |  |  |  | 0 |
+| Total net associé au PLF 2010 |  |  |  |  | 14908 |
 <!-- /tableau -->
 
 *Les quotités relatives à ces produits sont des quotités moyennes définies en fonction des diverses fractions de TIPP régionales applicables en 2008, pondérées par le rapport des consommations régionales / consommations totales

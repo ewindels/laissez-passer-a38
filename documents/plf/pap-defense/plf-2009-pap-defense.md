@@ -1851,17 +1851,17 @@ Total action 3 51,17
 <!-- tableau id=p057-t622 pages=57 -->
 Engagements 2008
 
-| Total action 3 Paiements associés | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total action 3 | 131,63 | 26,29 | 21,54 |  |  | 179,45 |
+| Total action 3 Paiements associés | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- | --- |
+| Total action 3 | 131,63 | 26,29 | 21,54 | 179,45 |
 <!-- /tableau -->
 
 <!-- tableau id=p057-t719 pages=57 -->
 AU TITRE DE L’EXERCICE 2009
 
-| Engagements 2009 Total action 3 Paiements associés | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total action 3 | 174,75 | 70,83 | 21,91 |  | 267,49 |
+| Engagements 2009 Total action 3 Paiements associés | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- | --- |
+| Total action 3 | 174,75 | 70,83 | 21,91 | 267,49 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -2851,9 +2851,9 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p081-t583 pages=81 -->
-| Engagements 2009 Total action 6 Paiements associés | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total action 6 | 28,777 |  |  | 6,325 | 35,102 |
+| Engagements 2009 Total action 6 Paiements associés | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total | 35,102 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- |
+| Total action 6 | 28,777 | 6,325 | 35,102 |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -5251,13 +5251,13 @@ Au titre du PLF 2009, la sous-action 13 a bénéficié d’un transfert de 1,866
 <!-- tableau id=p147-t262 pages=147 -->
 Crédits spécifiques
 
-| Catégorie de coûts | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Prévisions de crédits 2009 › CP | Volume | Volume | Unité d'œuvre | Unité d'œuvre | Ratio (en CP) | Ratio (en CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Interventions - UE |  | 1 866 000 |  | 1 866 000 |  | ND |  | Nombre de bénéficiaires |  | ND |
-| Interventions - OTAN |  |  | 54 130 000 |  | 54 130 000 |  | ND | Nombre de bénéficiaires |  |  | ND |
-| Capacités - OTAN |  |  | 52 830 000 |  | 52 830 000 |  | ND | Nombre de bénéficiaires |  |  | ND |
-| Infrastructures - OTAN |  |  | 8 400 000 |  | 8 400 000 |  | ND | Nombre de bénéficiaires |  |  | ND |
-| Total |  |  | 117 226 000 |  | 117 226 000 |  |  |  |  |  |  |
+| Catégorie de coûts | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Unité d'œuvre | Ratio (en CP) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Interventions - UE | 1 866 000 | 1 866 000 | ND |  | Nombre de bénéficiaires | ND |
+| Interventions - OTAN |  | 54 130 000 | 54 130 000 | ND | Nombre de bénéficiaires |  | ND |
+| Capacités - OTAN |  | 52 830 000 | 52 830 000 | ND | Nombre de bénéficiaires |  | ND |
+| Infrastructures - OTAN |  | 8 400 000 | 8 400 000 | ND | Nombre de bénéficiaires |  | ND |
+| Total |  | 117 226 000 | 117 226 000 |  |  |  |  |
 <!-- /tableau -->
 
 - Interventions UE : Ces crédits représentent les contributions relatives au centre satellitaire de l’Union européenne de Torrejon.
@@ -8484,9 +8484,9 @@ AU TITRE DE L’EXERCICE 2009
 <!-- tableau id=p225-t562 pages=225 -->
 Engagements 2009
 
-| Total action 6 Paiements associés | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total action 6 | 199,25 | 21,27 | 5,49 |  | 226,00 |
+| Total action 6 Paiements associés | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- | --- |
+| Total action 6 | 199,25 | 21,27 | 5,49 | 226,00 |
 <!-- /tableau -->
 
 <!-- p. 226 -->
@@ -10351,9 +10351,9 @@ AU TITRE DE L’EXERCICE 2009
 <!-- tableau id=p279-t161 pages=279 -->
 Engagements 2009
 
-| Total Paiements associés | 2009 | 2010 | 14,32 2011 Après 2011 Total | 14,32 2011 Après 2011 Total | 14,32 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 14,32 |  |  | 0,00 | 14,32 |
+| Total Paiements associés | 2009 | 2010 | 14,32 2011 Après 2011 Total | 14,32 2011 Après 2011 Total |
+| --- | --- | --- | --- | --- |
+| Total | 14,32 |  | 0,00 | 14,32 |
 <!-- /tableau -->
 
 ### ACTION n° 02 : Fonction de contrôle
@@ -10478,9 +10478,9 @@ Reste à payer fin 2007
 <!-- tableau id=p282-t365 pages=282 -->
 AU TITRE DE L’EXERCICE 2009
 
-| Engagements 2009 Total Paiements associés | 2009 | 2010 | 1,37 2011 Après 2011 Total | 1,37 2011 Après 2011 Total | 1,37 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 1,37 |  |  |  | 1,37 |
+| Engagements 2009 Total Paiements associés | 2009 | 2010 | 1,37 2011 Après 2011 Total |
+| --- | --- | --- | --- |
+| Total | 1,37 |  | 1,37 |
 <!-- /tableau -->
 
 ### ACTION n° 03 : Gestion centrale
@@ -11335,9 +11335,9 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 <!-- tableau id=p303-t282 pages=303 -->
 5.2.2 – Au titre de l’exercice 2009
 
-| Engagements Total Paiements associés | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 1,075 | 1,335 |  |  | 2,41 |
+| Engagements Total Paiements associés | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- |
+| Total | 1,075 | 1,335 | 2,41 |
 <!-- /tableau -->
 
 ### PROGRAMME : HOPITAL SAINTE ANNE
@@ -11496,9 +11496,9 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 <!-- tableau id=p306-t526 pages=306 -->
 5.2.2 – Au titre de l’exercice 2009
 
-| Engagements Total Paiements associés | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 12,38 | 12,62 |  |  | 25,00 |
+| Engagements Total Paiements associés | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- |
+| Total | 12,38 | 12,62 | 25,00 |
 <!-- /tableau -->
 
 ### PROGRAMME : A 400 M – INFRASTRUCTURE OPÉRATIONNELLE
@@ -15243,11 +15243,11 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p407-t717 pages=407 -->
 5.2.1 – Au titre des exercices antérieurs à 2009
 
-| Engagements | Reste à payer fin 2007* | Total | Total |
-| --- | --- | --- | --- |
-| SNLE-NG | 550,61 |  | 550,61 |
-| Autres | 4,21 |  | 4,21 |
-| Total | 554,82 |  | 554,82 |
+| Engagements | Reste à payer fin 2007* | Total |
+| --- | --- | --- |
+| SNLE-NG | 550,61 | 550,61 |
+| Autres | 4,21 | 4,21 |
+| Total | 554,82 | 554,82 |
 <!-- /tableau -->
 
 <!-- p. 408 -->
@@ -18851,10 +18851,10 @@ Engagements 2008 Total
 <!-- tableau id=p485-t254 pages=485 -->
 5.2.2 – Au titre de l’exercice 2009
 
-| Engagements PPT Total Paiements associés | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total |
-| --- | --- | --- | --- | --- | --- |
-| PPT |  | 22,00 | 25,00 | 18,00 | 65,00 |
-| Total |  | 22,00 | 25,00 | 18,00 | 65,00 |
+| Engagements PPT Total Paiements associés | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total |
+| --- | --- | --- | --- | --- |
+| PPT | 22,00 | 25,00 | 18,00 | 65,00 |
+| Total | 22,00 | 25,00 | 18,00 | 65,00 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 53 : Maintenir le potentiel ami et autre - Autres opérations
@@ -19951,17 +19951,17 @@ Total 311 823 564
 <!-- /tableau -->
 
 <!-- tableau id=p508-t314 pages=508 -->
-| Paiements associés | 2008 | 2009 | 2010 | 2011 | 2011 | Après 2011 | Après 2011 | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VBCI | 241,08 | 161,82 | 35,54 |  | 41,55 |  | 10,39 | 490,37 |
-| Autres ( PE & EAC) | 0,16 |  |  |  |  |  |  | 0,16 |
-| Total Engagements | 241,24 2008 | 161,82 | 35,54 |  | 41,55 |  | 10,39 | 490,53 Total |
-| VBCI | 415,60 |  |  |  |  |  |  | 415,60 |
-| Autres ( PE & EAC) | 0,04 |  |  |  |  |  |  | 0,04 |
-| Total Paiements associés | 415,64 2008 | 2009 | 2010 |  | 2011 |  | Après 2011 | 415,64 Total |
-| VBCI | 25,00 | 108,00 | 133,00 |  | 43,00 |  | 106,60 | 415,60 |
-| Autres ( PE & EAC) | 0,01 | 0,01 | 0,01 |  | 0,01 |  | 0,01 | 0,04 |
-| Total | 25,01 | 108,01 | 133,01 |  | 43,01 |  | 106,61 | 415,64 |
+| Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| VBCI | 241,08 | 161,82 | 35,54 | 41,55 | 10,39 | 490,37 |
+| Autres ( PE & EAC) | 0,16 |  |  |  |  | 0,16 |
+| Total Engagements | 241,24 2008 | 161,82 | 35,54 | 41,55 | 10,39 | 490,53 Total |
+| VBCI | 415,60 |  |  |  |  | 415,60 |
+| Autres ( PE & EAC) | 0,04 |  |  |  |  | 0,04 |
+| Total Paiements associés | 415,64 2008 | 2009 | 2010 | 2011 | Après 2011 | 415,64 Total |
+| VBCI | 25,00 | 108,00 | 133,00 | 43,00 | 106,60 | 415,60 |
+| Autres ( PE & EAC) | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 | 0,04 |
+| Total | 25,01 | 108,01 | 133,01 | 43,01 | 106,61 | 415,64 |
 <!-- /tableau -->
 
 ##### 5.2.2 – Au titre de l’exercice 2009

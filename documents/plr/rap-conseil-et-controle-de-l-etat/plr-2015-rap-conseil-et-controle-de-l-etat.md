@@ -4880,15 +4880,15 @@ Le programme 340 n'a pas été impacté par la réserve de précaution. Par aill
 <!-- tableau id=p129-t354 pages=129 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 1 |  |  |  | 2 |  |  | 3 |  |  | 4 | 5 |  | 5 - (3 + 4) |  |
-| Catégorie A + |  |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |
-| Total |  |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |
-|  | Catégorie d’emplois |  |  | Mesures de périmètre en LFI |  |  |  | Mesures de transfert en LFI |  |  | Corrections techniques |  |  | Impact des schémas d’emplois pour 2015 | dont extension en année pleine des schémas d’emplois 2014 sur 2015 |  | dont impact des schémas d’emplois 2015 sur 2015 |
-|  |  |  |  |  | 6 |  |  |  | 7 |  |  | 8 |  | (5-4)-(2-1)-(6+7+8) |  | (9) | (10) |
-| Catégorie A + |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | -1 | \+1 |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | -1 | \+1 |
+| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 1 |  |  | 2 |  |  | 3 |  |  | 4 | 5 |  | 5 - (3 + 4) |  |
+| Catégorie A + |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |
+| Total |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |
+|  | Catégorie d’emplois |  |  | Mesures de périmètre en LFI |  |  | Mesures de transfert en LFI |  |  | Corrections techniques |  |  | Impact des schémas d’emplois pour 2015 | dont extension en année pleine des schémas d’emplois 2014 sur 2015 |  | dont impact des schémas d’emplois 2015 sur 2015 |
+|  |  |  |  |  | 6 |  |  | 7 |  |  | 8 |  | (5-4)-(2-1)-(6+7+8) |  | (9) | (10) |
+| Catégorie A + |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | -1 | \+1 |
+| Total |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | -1 | \+1 |
 <!-- /tableau -->
 
 Le rapporteur général à mi-temps est rémunéré trimestriellement sous la forme de vacations. En ce qui concerne les deux rapporteurs généraux adjoints, leur rémunération est avancée par le programme 164 contre remboursement a posteriori (par facturation interne) sur les crédits du programme 340.

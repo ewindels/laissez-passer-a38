@@ -108,16 +108,16 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Aménagement, urbanisme et ingénierie |  | Ministre des transports, de l’équipement, | 85 127 737 |  | 85 127 737 |  | 250 |  |
-|  | publique |  | du tourisme et de la mer |  |  |  |  |  |  |
-|  | Information géographique et |  | Ministre des transports, de l’équipement, | 75 561 976 |  | 75 561 976 |  | 0 |  |
-|  | cartographique |  | du tourisme et de la mer |  |  |  |  |  |  |
-| › Tourisme |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 86 195 270 |  | 83 613 593 |  | 330 |  |
-| › Aménagement du territoire |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 317 197 843 |  | 300 167 843 |  | 148 |  |
-|  | Interventions territoriales de l’État |  | Premier ministre |  | 78 946 560 |  | 68 047 858 |  |  |
-|  | Totaux |  |  |  | 643 029 386 |  | 612 519 007 |  | 728 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Aménagement, urbanisme et ingénierie | Ministre des transports, de l’équipement, | 85 127 737 |  | 85 127 737 |  | 250 |  |
+|  | publique | du tourisme et de la mer |  |  |  |  |  |  |
+|  | Information géographique et | Ministre des transports, de l’équipement, | 75 561 976 |  | 75 561 976 |  | 0 |  |
+|  | cartographique | du tourisme et de la mer |  |  |  |  |  |  |
+| › Tourisme |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 86 195 270 |  | 83 613 593 |  | 330 |  |
+| › Aménagement du territoire |  | Ministre de l’intérieur et de l’aménagement du territoire | 317 197 843 |  | 300 167 843 |  | 148 |  |
+|  | Interventions territoriales de l’État | Premier ministre |  | 78 946 560 |  | 68 047 858 |  |  |
+|  | Totaux |  |  | 643 029 386 |  | 612 519 007 |  | 728 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -3028,16 +3028,16 @@ La base d’enquêtes actuellement définie à partir d’un échantillon de 14 
 L’ensemble des crédits d’intervention de cette action concerneront pour 1 % des AE et des CP les transferts aux entreprises (catégorie 62), pour 66 % des AE et 61 % des CP les transferts aux collectivités territoriales (catégorie 63), et pour 33% des AE et 38 % des CP les transferts aux autres collectivités (catégorie 64).
 
 <!-- tableau id=p102-t319 pages=102 -->
-| Dépenses d’intervention |  | Titre 6 – catégorie 62 | Titre 6 – catégorie 62 | Titre 6 – catégorie 63 | Titre 6 – catégorie 64 |  | Total (environ) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  | 0,094 | 6,127 | 3,099 |  | 9,32 |
-| Crédits de paiement |  |  | 0,123 | 7,394 | 4,656 |  | 12,173 |
-| Action « Economie du tourisme » - Dépenses | d’intervention |  |  | TOTAL AE | CP |  |  |
-| Développement des politiques touristiques |  |  |  | 1,8 |  | 1,8 |  |
-| Observation économique régionale |  |  |  | 1,7 |  | 1,7 |  |
-| Plan d’apurement des dettes |  |  |  | 0 | 7,28 |  |  |
-| Nouvelles contractualisations |  |  |  | 5,82 | 1,393 |  |  |
-| Total Titre 6 |  |  |  | 9,32 | 12,173 |  |  |
+| Dépenses d’intervention |  | Titre 6 – catégorie 62 | Titre 6 – catégorie 63 | Titre 6 – catégorie 64 |  | Total (environ) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 0,094 | 6,127 | 3,099 |  | 9,32 |
+| Crédits de paiement |  | 0,123 | 7,394 | 4,656 |  | 12,173 |
+| Action « Economie du tourisme » - Dépenses | d’intervention |  | TOTAL AE | CP |  |  |
+| Développement des politiques touristiques |  |  | 1,8 |  | 1,8 |  |
+| Observation économique régionale |  |  | 1,7 |  | 1,7 |  |
+| Plan d’apurement des dettes |  |  | 0 | 7,28 |  |  |
+| Nouvelles contractualisations |  |  | 5,82 | 1,393 |  |  |
+| Total Titre 6 |  |  | 9,32 | 12,173 |  |  |
 <!-- /tableau -->
 
 ## ACTION n° 03 : Accès aux vacances

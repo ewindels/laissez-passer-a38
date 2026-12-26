@@ -915,18 +915,18 @@ Déplaçables…
 <!-- tableau id=p017-t597 pages=17 -->
 1-De montagne 2-Ruraux peu denses 3-Méditerranéens 4-Monopolarisés 5-Multipolarisés 6-A très forte densité 7-Paris et Petite Couronne 8-DROM
 
-|  |  | Evolution ACO PVe 2024-2023 | Evolution ACO PVe 2024-2017 | Départements d'infraction › Nombre d'ACO PVe en 2024 pour 1 000 hab. | Départements d'infraction › Nombre d'ACO PVe en 2024 pour 1 000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Nombre de dépista ges alcool pour 1000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Taux de dépista ges alcool positifs | Indicateurs selon les familles de départements › Nombre de dépista ges stup pour 1000 hab. | Indicateurs selon les familles de départements › Taux de dépista ges stup positifs | Indicateurs selon les familles de départements › Nombre de points retirés pour 1000 hab. | en 2024 › Alcool et/ou stup | en 2024 › Départements de résidence › Part › Alcool et/ou stup | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | de points retirés pour des Non-respect du Stop ou du feu rouge | de points retirés pour des Non-respect du Stop ou du feu rouge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | De montagne | -1,6% | -6,4% |  | 52 | 207 | 1,2% | 35 | 6,9% | 171 |  | 11% | 51% | 16% |  | 11% |
-| 2 | Ruraux peu denses | \+1,9% | -15,4% |  | 48 | 225 | 1,4% | 26 | 9,2% | 170 |  | 11% | 57% | 13% |  | 10% |
-| 3 | Méditerranéens | -1,4% | -15,8% |  | 64 | 112 | 2,2% | 27 | 7,9% | 206 |  | 8% | 42% | 18% |  | 15% |
-| 4 | Monopolarisés | -2,4% | -4,5% |  | 50 | 110 | 1,8% | 16 | 10,3% | 156 |  | 9% | 54% | 14% |  | 13% |
-| 5 | Multipolarisés | -5,6% | -12,5% |  | 53 | 162 | 1,4% | 18 | 9,7% | 170 |  | 9% | 51% | 15% |  | 14% |
-| 6 | A très forte densité | -0,1% | -5,8% |  | 81 | 50 | 2,7% | 10 | 12,3% | 186 |  | 5% | 47% | 14% |  | 16% |
-| 7 | Paris et Petite Couronne | \+8,8% | -78,2% |  | 160 | 5 | 12,4% | 3 | 19,2% | 155 |  | 2% | 37% | 14% |  | 19% |
-| 8 | DROM | -0,5% | \+36,6% |  | 83 | 75 | 3,3% | 9 | 13,9% | 127 |  | 9% | 30% | 25% |  | 12% |
-| France métropolitaine |  | \+0,7% | -48,8% |  | 68 | 125 | 1,7% | 18 | 9,6% | 127 |  | 8% | 50% | 15% |  | 14% |
-| France métropolitaine + DROM |  | \+0,6% | -47,5% |  | 69 | 123 | 1,7% | 18 | 9,6% | 170 |  | 8% | 49% | 15% |  | 14% |
+|  |  | Evolution ACO PVe 2024-2023 | Evolution ACO PVe 2024-2017 | Départements d'infraction › Nombre d'ACO PVe en 2024 pour 1 000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Nombre de dépista ges alcool pour 1000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Taux de dépista ges alcool positifs | Indicateurs selon les familles de départements › Nombre de dépista ges stup pour 1000 hab. | Indicateurs selon les familles de départements › Taux de dépista ges stup positifs | Indicateurs selon les familles de départements › Nombre de points retirés pour 1000 hab. | en 2024 › Alcool et/ou stup | en 2024 › Départements de résidence › Part › Alcool et/ou stup | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | de points retirés pour des Non-respect du Stop ou du feu rouge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | De montagne | -1,6% | -6,4% | 52 | 207 | 1,2% | 35 | 6,9% | 171 |  | 11% | 51% | 16% | 11% |
+| 2 | Ruraux peu denses | \+1,9% | -15,4% | 48 | 225 | 1,4% | 26 | 9,2% | 170 |  | 11% | 57% | 13% | 10% |
+| 3 | Méditerranéens | -1,4% | -15,8% | 64 | 112 | 2,2% | 27 | 7,9% | 206 |  | 8% | 42% | 18% | 15% |
+| 4 | Monopolarisés | -2,4% | -4,5% | 50 | 110 | 1,8% | 16 | 10,3% | 156 |  | 9% | 54% | 14% | 13% |
+| 5 | Multipolarisés | -5,6% | -12,5% | 53 | 162 | 1,4% | 18 | 9,7% | 170 |  | 9% | 51% | 15% | 14% |
+| 6 | A très forte densité | -0,1% | -5,8% | 81 | 50 | 2,7% | 10 | 12,3% | 186 |  | 5% | 47% | 14% | 16% |
+| 7 | Paris et Petite Couronne | \+8,8% | -78,2% | 160 | 5 | 12,4% | 3 | 19,2% | 155 |  | 2% | 37% | 14% | 19% |
+| 8 | DROM | -0,5% | \+36,6% | 83 | 75 | 3,3% | 9 | 13,9% | 127 |  | 9% | 30% | 25% | 12% |
+| France métropolitaine |  | \+0,7% | -48,8% | 68 | 125 | 1,7% | 18 | 9,6% | 127 |  | 8% | 50% | 15% | 14% |
+| France métropolitaine + DROM |  | \+0,6% | -47,5% | 69 | 123 | 1,7% | 18 | 9,6% | 170 |  | 8% | 49% | 15% | 14% |
 <!-- /tableau -->
 
 Sources : Insee ; bilan démographique 2024 – populations estimées au 1er janvier 2025. DSR, ANTAI (au 11/04/2025), FO-Remontées préfectorales (au 25/03/2025) et GNDC (au 22/05/2025)

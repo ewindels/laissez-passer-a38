@@ -1084,11 +1084,11 @@ Le programme 134 « Développement des entreprises et régulation » de la missi
 <!-- tableau id=p044-t686 pages=44 -->
 Dotations du budget de l’État aux fonds de garantie de Bpifrance
 
-| Dotation budgétaire des fonds de garantie (M€) | Dotation budgétaire des fonds de garantie (M€) |  | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P134 |  | AE |  | 108 |  | - |  | - |  | - |  | - |
-| › |  | CP | 108 |  |  | - | - |  |  | - | - |  |
-| › | P363 | AE |  | - |  | 455 |  | - |  | - |  | 0 |
+| Dotation budgétaire des fonds de garantie (M€) | Dotation budgétaire des fonds de garantie (M€) |  | 2020 | 2020 | 2021 | 2022 | 2022 | 2023 | 2024 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P134 |  | AE |  | 108 | - |  | - | - |  | - |
+| › |  | CP | 108 |  | - | - |  | - | - |  |
+| › | P363 | AE |  | - | 455 |  | - | - |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1151,15 +1151,15 @@ Le financement de l’activité d’assurance-export, hors rémunération de Bpi
 <!-- tableau id=p047-t242 pages=47 -->
 Dotations budgétaires prévues dans le PLF pour 2026 pour couvrir les déficits des instruments d’assurance-export
 
-| Type d’instrument d’assurance-export | Type d’instrument d’assurance-export | Dotations budgétaires en AE=CP prévues pour 2026 (en M€) | Dotations budgétaires en AE=CP prévues pour 2026 (en M€) |
-| --- | --- | --- | --- |
-|  | Assurance prospection |  | 61.6 |
-| Garantie des cautions et préfinancements |  |  | 6 |
-|  | Garantie de change |  | 1 |
-| Assurance-crédit |  |  | 0 |
-|  | Stabilisation de taux |  | 0 |
-| Garantie pour la construction navale |  |  | 0 |
-| Total |  |  | 68.6 |
+| Type d’instrument d’assurance-export | Type d’instrument d’assurance-export | Dotations budgétaires en AE=CP prévues pour 2026 (en M€) |
+| --- | --- | --- |
+|  | Assurance prospection | 61.6 |
+| Garantie des cautions et préfinancements |  | 6 |
+|  | Garantie de change | 1 |
+| Assurance-crédit |  | 0 |
+|  | Stabilisation de taux | 0 |
+| Garantie pour la construction navale |  | 0 |
+| Total |  | 68.6 |
 <!-- /tableau -->
 
 Source : PAP pour 2026 du programme P114 - Appels en garantie de l’État (crédits évaluatifs)
@@ -1167,10 +1167,10 @@ Source : PAP pour 2026 du programme P114 - Appels en garantie de l’État (cré
 <!-- tableau id=p047-t490 pages=47 -->
 La chronique historique de la consommation d’AE et de CP sur le programme 114 pour couvrir les déficits des instruments d’assurance-export est la suivante :
 
-| Consommation de crédits budgétaires pour couvrir les déficits des instruments d’assurance-export (M€) |  | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P114 | AE |  | 46.2 |  | 46.4 |  | 47.4 |  | 74.54 |  | 80.3 |
-| › | CP | 46.2 |  |  | 46.4 | 47.4 |  |  | 74.54 | 80.3 |  |
+| Consommation de crédits budgétaires pour couvrir les déficits des instruments d’assurance-export (M€) |  | 2020 | 2020 | 2021 | 2022 | 2022 | 2023 | 2024 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P114 | AE |  | 46.2 | 46.4 |  | 47.4 | 74.54 |  | 80.3 |
+| › | CP | 46.2 |  | 46.4 | 47.4 |  | 74.54 | 80.3 |  |
 <!-- /tableau -->
 
 Source : RAP du programme P114 – Appels en garantie de l’État

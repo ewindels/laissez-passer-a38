@@ -5386,11 +5386,11 @@ d’euros)
 Par rapport aux prévisions 2007, l'exécution montre une augmentation importante des ressources totales (+ 48,4 M€ par rapport au budget prévisionnel). Le versement compensateur HT est inférieur de 2,525 M€, au budget prévisionnel, compte tenu de la régulation budgétaire appliquée.  Pour la même raison, la contribution versée pour couvrir la hausse du taux de cotisations des retraites des fonctionnaires est inférieure de 12 k€ au budget prévisionnel. Le financement des missions d'intérêt général a été effectué conformément aux prévisions. S’agissant des « autres subventions et dotations », l'exécution est légèrement supérieure à la prévision. Le montant des travaux de reconstitution post-tempêtes engagés avant 2007, notamment, est légèrement supérieur aux prévisions (+2 M€) traduisant un rattrapage des réalisations facturées au CNASEA. Les frais de garderie, payés par les collectivités locales pour la mise en oeuvre du régime forestier sont en augmentation de 1,6 M€ par rapport aux prévisions. Cette augmentation résulte mécaniquement de l'augmentation des cours du bois, dans la mesure où les frais de garderie sont calculés en fonction des ventes de l'année précédente. La forte variation des ressources propres s'explique pour l'essentiel par l'augmentation du chiffre d'affaires sur les ventes de bois, soit + 42,5 M€, par rapport aux prévisions. IFN
 
 <!-- tableau id=p166-t319 pages=166 unite="(En milliers Prévision 2007 d’euros)" -->
-| Subventions de l’État | Subventions de l’État | Autres subventions et dotations | Autres subventions et dotations | Ressources fiscales | Ressources fiscales | Ressources propres et autres | Ressources propres et autres | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 527 Exécution 2007 |  | 0 |  | 0 |  | 1 493 |  | 14 020 (En d’euros) | milliers |
-| Subventions de l’État |  | Autres subventions et dotations |  | Ressources fiscales |  | Ressources propres et autres |  | Total |  |
-| › 12 439 |  | 0 |  | 0 |  | 2 080 |  | 14 519 |  |
+| Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total | Total |
+| --- | --- | --- | --- | --- | --- |
+| 12 527 Exécution 2007 | 0 | 0 | 1 493 | 14 020 (En d’euros) | milliers |
+| Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |  |
+| › 12 439 | 0 | 0 | 2 080 | 14 519 |  |
 <!-- /tableau -->
 
 L'augmentation des ressources propres de l'IFN en 2007 est principalement due à la convention BioSoil de collecte de données pédologiques et floristiques (financée à 75% par des crédits européens).

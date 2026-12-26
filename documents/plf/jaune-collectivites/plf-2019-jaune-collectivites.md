@@ -2172,12 +2172,12 @@ Parmi les cinq programmes de la mission interministérielle « Enseignement scol
 <!-- tableau id=p083-t158 pages=83 -->
 Dans le PLF pour 2019 : 950,6 M€ en AE et 536,3 M€ en CP destinés aux collectivités
 
-|  | Objet de la mission |  | Récapitulatif des crédits en exécution 2017 | Récapitulatif des crédits en exécution 2017 |  |
-| --- | --- | --- | --- | --- | --- |
-| La mission « Travail et emploi » traduit les liens étroits entre les questions d’emploi et de formation professionnelle et celles relevant de la réglementation et des conditions de travail des salariés. |  |  |  |  |  |
-| › |  | Programmes |  |  | Montants versés aux collectivités locales en 2017 (CP en M€) |
-| ›› |  | P102 |  | 593,9 |  |
-| ›› |  | P103 |  | 277,7 |  |
+|  | Objet de la mission |  | Récapitulatif des crédits en exécution 2017 |  |
+| --- | --- | --- | --- | --- |
+| La mission « Travail et emploi » traduit les liens étroits entre les questions d’emploi et de formation professionnelle et celles relevant de la réglementation et des conditions de travail des salariés. |  |  |  |  |
+| › |  | Programmes |  | Montants versés aux collectivités locales en 2017 (CP en M€) |
+| ›› |  | P102 | 593,9 |  |
+| ›› |  | P103 | 277,7 |  |
 <!-- /tableau -->
 
 Deux programmes concentrent les crédits de la mission « Travail et Emploi » versés aux collectivités.
@@ -2583,20 +2583,20 @@ La péréquation est mise en œuvre :
 <!-- entete-page: 100 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION PLF 2019 -->
 
 <!-- tableau id=p100-t114 pages=100 -->
-| Type de péréquation | Régions | Départements | Intercommunalités | Communes | Communes |
-| --- | --- | --- | --- | --- | --- |
-| Péréquation verticale |  | Dotation de fonctionnement minimale (DFM) | Dotation d’intercommunalité |  | Dotation de solidarité urbaine et de cohésion sociale (DSU) |
-| › |  |  |  |  | Dotation de solidarité rurale |
-| ›› |  |  |  |  | (DSR) |
-| ››› |  | Dotation de péréquation urbaine (DPU) |  |  | Dotation nationale de péréquation |
-| ››› |  |  |  |  | (DNP) |
-| ››› |  |  |  |  | Fonds départemental de péréquation de la taxe professionnelle |
-| ››› |  |  |  |  | (FDPTP) |
-| ›››› Péréquation horizontale | Fonds national de péréquation des ressources perçues par les régions | Fonds de péréquation des droits de mutation à titre onéreux des départements | Fonds national de péréquation des ressources intercommunales et communales (FPIC) |  |  |
-| ›››› |  | Fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises perçue par les départements |  |  |  |
-| ›››› |  | Fonds de solidarité des départements de la région d'Île-de-France (FSDRIF) |  |  | Fonds de solidarité des communes de la région Île-de- |
-| ››› |  |  |  |  | France (FSRIF) |
-| ››› |  | Fonds de solidarité en faveur des départements |  |  | Fonds de péréquation départemental des taxes additionnelles aux droits d’enregistrement |
+| Type de péréquation | Régions | Départements | Intercommunalités | Communes |
+| --- | --- | --- | --- | --- |
+| Péréquation verticale |  | Dotation de fonctionnement minimale (DFM) | Dotation d’intercommunalité | Dotation de solidarité urbaine et de cohésion sociale (DSU) |
+| › |  |  |  | Dotation de solidarité rurale |
+| ›› |  |  |  | (DSR) |
+| ››› |  | Dotation de péréquation urbaine (DPU) |  | Dotation nationale de péréquation |
+| ››› |  |  |  | (DNP) |
+| ››› |  |  |  | Fonds départemental de péréquation de la taxe professionnelle |
+| ››› |  |  |  | (FDPTP) |
+| ›››› Péréquation horizontale | Fonds national de péréquation des ressources perçues par les régions | Fonds de péréquation des droits de mutation à titre onéreux des départements | Fonds national de péréquation des ressources intercommunales et communales (FPIC) |  |
+| ›››› |  | Fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises perçue par les départements |  |  |
+| ›››› |  | Fonds de solidarité des départements de la région d'Île-de-France (FSDRIF) |  | Fonds de solidarité des communes de la région Île-de- |
+| ››› |  |  |  | France (FSRIF) |
+| ››› |  | Fonds de solidarité en faveur des départements |  | Fonds de péréquation départemental des taxes additionnelles aux droits d’enregistrement |
 <!-- /tableau -->
 
 Tableau 32 : Les différents dispositifs de péréquation en 2019

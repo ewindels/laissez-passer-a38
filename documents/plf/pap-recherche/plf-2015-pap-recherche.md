@@ -1151,26 +1151,26 @@ Source des données : base de données Thomson Reuters-Institute for Scientific 
 La base de données bibliographiques utilisée recense les publications parues dans une sélection de journaux scientifiques d'audience internationale. Mais le calcul est limité aux sciences de la matière et de la vie, incluant les mathématiques. La mesure de la part de la production scientifique des établissements du programme dans les disciplines relevant du domaine des sciences humaines et sociales (SHS) représente un chantier international à long terme piloté par l’OST. Aussi, l’absence d’univers de référence international comparable à celui qui existe pour les sciences de la matière et de la vie ne permet pas de renseigner dans l’immédiat un indicateur de performance global. La Fondation européenne de la science (ESF), à l’initiative de la France, a lancé un plan d’action pour la création d’une base de données européenne des SHS, sur lequel l'OST s'appuiera pour proposer des indicateurs complémentaires. Commentaires Pour interpréter les résultats de la mesure, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union Européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Les citations qui sont faites aux publications de ces opérateurs par d'autres publications sont considérées comme une indication fiable de l'intérêt qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' «utilité scientifique», au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. Historique des valeurs de l’indicateur
 
 <!-- tableau id=p042-t307 pages=42 -->
-|  |  | Résultats 2005 | Résultats 2005 | Résultats 2006 | Résultats 2006 | Résultats 2007 | Résultats 2007 | Résultats 2008 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | Variation 2013p-2004 ( %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’union européenne (UE27) |  | 8,48 | % | 8,50 % |  |  | 8,46 % |  | 8,55 % | 8,59 % | 8,68 % | 8,75 % | 8,73 % | 2 % |
-| Part des publications de référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| internationale des opérateurs du programme dans la production scientifique du Monde |  | 2,86 | % | 2,81 % |  |  | 2,76 % |  | 2,76 % | 2,75 % | 2,75 % | 2,72 % | 2,60 % | -12 % |
-| Part des publications de référence internationale des opérateurs du programme dans la production de l’espace |  | 16,90 % |  | 17,10 % |  |  | 17,30 % |  | 17,90 % | 18,20 % | 18,50 % | 19,00 % | 19,10 % | 13 % |
-| France/Allemagne/Grande- |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Bretagne |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Données brutes : |  |  |  |  |  |  |  |  |  |  |  |  |  | Résultats |
-| libellé | Résultats 2004 |  | Résultats 2005 |  | Résultats 2006 |  | Résultats 2007 |  | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | 2013 |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | provisoires |
-| Nombre de publications |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| des opérateurs du programme | 25 861 |  | 26 536 |  | 27 630 |  | 28 960 |  | 30 743 | 31 492 | 32 369 | 32 725 | 33 032 | 34 000 |
-| Progression des |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| publications du programme en % |  |  | 2,6 % |  | 4,1 % |  | 4,8 % |  | 6,2 % | 2,4 % | 2,8 % | 1,1 % | 0,9 % | 2,9 % |
-| Nombre de publications de l’Union européenne (UE27) | 302 367 |  | 312 829 |  | 325 156 |  | 342 430 |  | 359 366 | 366 411 | 373 101 | 373 671 | 378 521 | 390 000 |
-| Progression des publications UE27 en % |  |  | 3,5 % |  | 3,9 % |  | 5,3 % |  | 4,9 % | 2 % | 1,8 % | 0,2 % | 1,3 % | 3 % |
-| Nombre de publications du monde | 880 322 |  | 928 111 |  | 981 771 |  | 1 047 480 |  | 1 111 937 | 1 143 100 | 1 175 451 | 1 205 161 | 1 268 080 | 1 310 000 |
-| Progression des |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| publications du monde en % |  |  | 5,4 % |  | 5,8 % |  | 6,7 % |  | 6,1 % | 2,8 % | 2,8 % | 2,5 % | 5,2 % | 3,3 % |
+|  |  | Résultats 2005 | Résultats 2005 | Résultats 2006 | Résultats 2006 | Résultats 2007 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | Variation 2013p-2004 ( %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’union européenne (UE27) |  | 8,48 | % | 8,50 % |  | 8,46 % | 8,55 % | 8,59 % | 8,68 % | 8,75 % | 8,73 % | 2 % |
+| Part des publications de référence |  |  |  |  |  |  |  |  |  |  |  |  |
+| internationale des opérateurs du programme dans la production scientifique du Monde |  | 2,86 | % | 2,81 % |  | 2,76 % | 2,76 % | 2,75 % | 2,75 % | 2,72 % | 2,60 % | -12 % |
+| Part des publications de référence internationale des opérateurs du programme dans la production de l’espace |  | 16,90 % |  | 17,10 % |  | 17,30 % | 17,90 % | 18,20 % | 18,50 % | 19,00 % | 19,10 % | 13 % |
+| France/Allemagne/Grande- |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bretagne |  |  |  |  |  |  |  |  |  |  |  |  |
+| Données brutes : |  |  |  |  |  |  |  |  |  |  |  | Résultats |
+| libellé | Résultats 2004 |  | Résultats 2005 |  | Résultats 2006 | Résultats 2007 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | 2013 |
+|  |  |  |  |  |  |  |  |  |  |  |  | provisoires |
+| Nombre de publications |  |  |  |  |  |  |  |  |  |  |  |  |
+| des opérateurs du programme | 25 861 |  | 26 536 |  | 27 630 | 28 960 | 30 743 | 31 492 | 32 369 | 32 725 | 33 032 | 34 000 |
+| Progression des |  |  |  |  |  |  |  |  |  |  |  |  |
+| publications du programme en % |  |  | 2,6 % |  | 4,1 % | 4,8 % | 6,2 % | 2,4 % | 2,8 % | 1,1 % | 0,9 % | 2,9 % |
+| Nombre de publications de l’Union européenne (UE27) | 302 367 |  | 312 829 |  | 325 156 | 342 430 | 359 366 | 366 411 | 373 101 | 373 671 | 378 521 | 390 000 |
+| Progression des publications UE27 en % |  |  | 3,5 % |  | 3,9 % | 5,3 % | 4,9 % | 2 % | 1,8 % | 0,2 % | 1,3 % | 3 % |
+| Nombre de publications du monde | 880 322 |  | 928 111 |  | 981 771 | 1 047 480 | 1 111 937 | 1 143 100 | 1 175 451 | 1 205 161 | 1 268 080 | 1 310 000 |
+| Progression des |  |  |  |  |  |  |  |  |  |  |  |  |
+| publications du monde en % |  |  | 5,4 % |  | 5,8 % | 6,7 % | 6,1 % | 2,8 % | 2,8 % | 2,5 % | 5,2 % | 3,3 % |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -5348,9 +5348,9 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- tableau id=p156-t170 pages=156 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 16 024 387 |  | 2 456 869 477 | 2 466 864 495 |  | 15 226 369 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 16 024 387 |  | 2 456 869 477 | 2 466 864 495 | 15 226 369 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -11813,9 +11813,9 @@ Un écart de 1 M€ est constaté entre la partie opérateurs et la JPE du progr
 <!-- tableau id=p364-t170 pages=364 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 565 651 872 |  | 1 620 596 188 | 1 635 733 128 |  | 542 061 994 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 565 651 872 |  | 1 620 596 188 | 1 635 733 128 | 542 061 994 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -13841,9 +13841,9 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- tableau id=p424-t170 pages=424 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 1 021 283 673 |  | 812 799 277 | 832 121 553 |  | 1 001 961 397 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 1 021 283 673 |  | 812 799 277 | 832 121 553 | 1 001 961 397 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -17022,9 +17022,9 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- tableau id=p524-t170 pages=524 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 6 820 391 |  | 212 766 946 | 124 206 946 |  | 6 820 391 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 6 820 391 |  | 212 766 946 | 124 206 946 | 6 820 391 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

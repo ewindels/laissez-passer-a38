@@ -87,12 +87,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Crédits ouverts par dotation
 
-| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Provision relative aux rémunérations |  | Ministre de l’économie, des finances | 0 |  | 0 |  |
-|  | publiques |  | et de l’industrie |  |  |  |  |
-| › Dépenses accidentelles et imprévisibles |  |  | Ministre de l’économie, des finances et de l’industrie | 487.000.000 |  | 135.000.000 |  |
-|  | Totaux |  |  |  | 487.000.000 |  | 135.000.000 |
+| Dotation | Dotation | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Provision relative aux rémunérations | Ministre de l’économie, des finances | 0 |  | 0 |  |
+|  | publiques | et de l’industrie |  |  |  |  |
+| › Dépenses accidentelles et imprévisibles |  | Ministre de l’économie, des finances et de l’industrie | 487.000.000 |  | 135.000.000 |  |
+|  | Totaux |  |  | 487.000.000 |  | 135.000.000 |
 <!-- /tableau -->
 
 <!-- p. 7 -->

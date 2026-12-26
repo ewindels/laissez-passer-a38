@@ -524,12 +524,12 @@ Par ailleurs, et comme avant 2018, les personnes assujetties à la CSG à 6,6 % 
 <!-- tableau id=p023-t274 pages=23 -->
 De même le niveau de CSG déductible du revenu imposable sera rétabli au niveau de 2017, soit 4,2 points.
 
-| Seuils applicables pour la CSG 2019 en métropole | Seuils applicables pour la CSG 2019 en métropole | Seuil de RFR N-2 | Seuil de RFR N-2 | Valeur de la demi-part supplémentaire | Valeur de la demi-part supplémentaire |
-| --- | --- | --- | --- | --- | --- |
-|  | Plafond de l'exonération de CSG |  | 11 128 € |  | 2 971 € |
-|  | Plafond du taux à 3,8 % |  | 14 548 € |  | 3 884 € |
-|  | Plafond du taux à 6,6 % |  | 22 580 € |  | 6 028 € |
-|  | Taux à 8,3% |  | > 22 580 € |  | > 6 028 € |
+| Seuils applicables pour la CSG 2019 en métropole | Seuil de RFR N-2 | Valeur de la demi-part supplémentaire |
+| --- | --- | --- |
+| Plafond de l'exonération de CSG | 11 128 € | 2 971 € |
+| Plafond du taux à 3,8 % | 14 548 € | 3 884 € |
+| Plafond du taux à 6,6 % | 22 580 € | 6 028 € |
+| Taux à 8,3% | > 22 580 € | > 6 028 € |
 <!-- /tableau -->
 
 Près de la moitié des personnes qui ont supporté la hausse de CSG de 1,7 point en seront désormais exonérées. Le nombre de foyers fiscaux bénéficiaires de la mesure est d’environ 3,8 millions (soit 5,0 millions de retraités), ce qui représente 28 % des foyers fiscaux avec au moins un retraité. Avec cette nouvelle mesure, la part des foyers fiscaux retraités concernés in fine par le taux de CSG à 8,3 % serait de 29 %. Environ 43 % des foyers fiscaux avec au moins un retraité sont déjà exonérés de CSG ou assujettis au taux réduit (3,8 %). Le coût pour les finances publiques des mesures affectant la CSG sur les revenus de remplacement est estimé à environ 1,5 Md€ (cf. détails ci-dessous) en année pleine, et 1,6  Md€ en 2019.

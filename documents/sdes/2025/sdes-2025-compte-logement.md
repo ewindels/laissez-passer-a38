@@ -1510,16 +1510,16 @@ Champ : France entière, ensemble des logements ordinaires. Source : CSL 2025 Le
 <!-- tableau id=p039-t090 pages=39 -->
 FIGURE 3.12 : charges annexes des occupants de logements ordinaires
 
-|  | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2024 | Évolution en valeur n/n-1 (en %) › 2025 | Évolution en valeur n/n-1 (en %) › 2025 | Structure en valeur › 2025 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Entretien des parties communes |  | 8,0 | 3,6 |  | 1,8 | 12,0 |
-| Petits travaux dans le logement |  | 4,2 | 1,4 |  | 0,3 | 56,3 |
-| Service d'assurances |  | 7,0 | - 2,9 |  | 7,7 | 15,2 |
-| Gardiens d'immeuble |  | 0,0 | - 0,1 |  | 0,5 | 2,1 |
-| Prestations de services* |  | 8,1 | 7,2 |  | 2,2 | 10,4 |
-| Déménagement |  | - 2,8 | - 2,7 |  | - 0,3 | 2,8 |
-| Frais de baux |  | 6,5 | - 5,2 |  | 2,9 | 1,3 |
-| Charges annexes |  | 5,1 | 1,4 |  | 1,8 | 100,0 |
+|  | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2024 | Évolution en valeur n/n-1 (en %) › 2025 | Structure en valeur › 2025 › (en %) |
+| --- | --- | --- | --- | --- |
+| Entretien des parties communes | 8,0 | 3,6 | 1,8 | 12,0 |
+| Petits travaux dans le logement | 4,2 | 1,4 | 0,3 | 56,3 |
+| Service d'assurances | 7,0 | - 2,9 | 7,7 | 15,2 |
+| Gardiens d'immeuble | 0,0 | - 0,1 | 0,5 | 2,1 |
+| Prestations de services* | 8,1 | 7,2 | 2,2 | 10,4 |
+| Déménagement | - 2,8 | - 2,7 | - 0,3 | 2,8 |
+| Frais de baux | 6,5 | - 5,2 | 2,9 | 1,3 |
+| Charges annexes | 5,1 | 1,4 | 1,8 | 100,0 |
 
 * TEOM, REOM, TB. Champ : France entière, ensemble des logements ordinaires. Source : CSL 2025
 <!-- /tableau -->
@@ -2949,19 +2949,19 @@ Source : CSL 2025 Source : CSL 2025
 <!-- tableau id=p067-t102 pages=67 -->
 FIGURE 5.19 : montant de l’avantage fiscal lié au taux réduit de TVA pour l’investissement locatif social
 
-|  | 2022/2021 | Évolutions (en %) › 2022/2021 | Évolutions (en %) › 2023/2022 | Évolutions (en %) › 2023/2022 | Évolutions (en %) › 2024/2023 | Évolutions (en %) › 2024/2023 | Évolutions (en %) › 2025/2024 | Évolutions (en %) › 2025/2024 | Montant › 2025 › (en Md€) | Structure › 2025 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PLUS |  | 6,2 |  | 4,7 |  | - 5,4 |  | - 5,2 | 490,5 | 23,8 |
-| PLAI |  | 11,5 |  | 8,7 |  | 9,9 |  | 5,4 | 537,3 | 26,0 |
-| PLS |  | - 4,9 |  | 8,2 |  | 9,3 |  | 18,0 | 333,8 | 16,2 |
-| Ensemble neuf |  | 5,6 |  | 6,7 |  | 3,2 |  | 3,9 | 1 361,6 | 66,0 |
-| PLUS |  | 6,6 |  | - 0,6 |  | 19,3 |  | 18,9 | 37,6 | 1,8 |
-| PLAI |  | 17,4 |  | 13,0 |  | 30,8 |  | 22,8 | 25,6 | 1,2 |
-| PLS |  | 10,6 |  | 18,0 |  | 8,6 |  | - 8,2 | 24,6 | 1,2 |
-| Prêts à l'amélioration (Pam/Palulos) |  | 10,3 |  | 20,9 |  | 45,8 |  | 11,6 | 427,7 | 20,7 |
-| TVA réduite sur fonds propres |  | - 2,3 |  | - 1,4 |  | 0,1 |  | 0,1 | 187,3 | 9,1 |
-| Ensemble travaux |  | 4,8 |  | 10,3 |  | 25,7 |  | 8,2 | 702,7 | 34,0 |
-| Montant total |  | 5,4 |  | 7,7 |  | 9,7 |  | 5,3 | 2 064,3 | 100,0 |
+|  | 2022/2021 | Évolutions (en %) › 2022/2021 | Évolutions (en %) › 2023/2022 | Évolutions (en %) › 2024/2023 | Évolutions (en %) › 2025/2024 | Montant › 2025 › (en Md€) | Structure › 2025 › (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PLUS |  | 6,2 | 4,7 | - 5,4 | - 5,2 | 490,5 | 23,8 |
+| PLAI |  | 11,5 | 8,7 | 9,9 | 5,4 | 537,3 | 26,0 |
+| PLS |  | - 4,9 | 8,2 | 9,3 | 18,0 | 333,8 | 16,2 |
+| Ensemble neuf |  | 5,6 | 6,7 | 3,2 | 3,9 | 1 361,6 | 66,0 |
+| PLUS |  | 6,6 | - 0,6 | 19,3 | 18,9 | 37,6 | 1,8 |
+| PLAI |  | 17,4 | 13,0 | 30,8 | 22,8 | 25,6 | 1,2 |
+| PLS |  | 10,6 | 18,0 | 8,6 | - 8,2 | 24,6 | 1,2 |
+| Prêts à l'amélioration (Pam/Palulos) |  | 10,3 | 20,9 | 45,8 | 11,6 | 427,7 | 20,7 |
+| TVA réduite sur fonds propres |  | - 2,3 | - 1,4 | 0,1 | 0,1 | 187,3 | 9,1 |
+| Ensemble travaux |  | 4,8 | 10,3 | 25,7 | 8,2 | 702,7 | 34,0 |
+| Montant total |  | 5,4 | 7,7 | 9,7 | 5,3 | 2 064,3 | 100,0 |
 <!-- /tableau -->
 
 Source : CSL 2025
@@ -3216,29 +3216,29 @@ Les prélèvements sur les producteurs de service de logement augmentent égalem
 <!-- tableau id=p078-t283 pages=78 -->
 FIGURE 6.1 : montants des prélèvements fiscaux relatifs au logement
 
-|  |  | 2023/ 2022 | Évolutions (en %) › 2023/ 2022 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2025/ 2024 | Évolutions (en %) › 2025/ 2024 | Montant › 2025 (millions d'euros) | Structure 2025 (en %) | Structure 2025 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Prélèvements sur la consommation associée au service de logement |  | - 4,2 |  | 24,4 |  | 7,8 | 28 035 |  | 27,1 |
-|  | TVA (énergie, charges) |  | 5,7 |  | 8,8 |  | 1,5 | 15 338 |  | 14,8 |
-| Autres taxes sur les produits (taxes sur l’énergie et les contrats d’assurance) |  |  | - 30,7 |  | 84,9 |  | 24,9 | 9 899 |  | 9,6 |
-| Taxe d’habitation sur les résidences secondaires |  |  | 9,7 |  | 8,8 |  | - 5,8 | 2 798 |  | 2,7 |
-|  | Prélèvements sur les producteurs de service de logement |  | 8,8 |  | 6,6 |  | 2,9 | 46 066 |  | 44,5 |
-|  | Impositions sur les revenus immobiliers* |  | 1,2 |  | 1,9 |  | 3,4 | 8 678 |  | 8,4 |
-|  | Impôt sur la fortune immobilière |  | 0,1 |  | 16,4 |  | 1,2 | 2 675 |  | 2,6 |
-|  | Taxe foncière sur les propriétés bâties |  | 11,7 |  | 7,2 |  | 3,6 | 31 590 |  | 30,5 |
-|  | Taxes sur les charges |  | 3,8 |  | 4,8 |  | 3,6 | 2 921 |  | 2,8 |
-|  | Taxes sur les logements vacants et d'habitation sur les logements vacants |  | 129,3 |  | 16,1 |  | - 52,5 | 202 |  | 0,2 |
-|  | Prélèvements sur l'investissement en logement |  | - 2,2 |  | - 12,8 |  | - 6,5 | 13 881 |  | 13,4 |
-|  | Taxes d'urbanisme |  | 3,0 |  | - 41,5 |  | - 36,5 | 423 |  | 0,4 |
-|  | TVA sur terrains (non récupérée) |  | - 4,4 |  | - 20,0 |  | - 18,2 | 789 |  | 0,8 |
-|  | TVA sur logements neufs |  | - 3,1 |  | - 17,9 |  | - 12,9 | 5 369 |  | 5,2 |
-|  | TVA sur dépenses d'amélioration et gros entretien |  | 6,0 |  | 2,1 |  | 0,2 | 5 674 |  | 5,5 |
-|  | TVA sur frais d’agence et frais de notaire |  | - 21,5 |  | - 14,9 |  | 16,6 | 1 625 |  | 1,6 |
-|  | Prélèvements sur les mutations |  | - 22,7 |  | - 15,8 |  | 18,8 | 15 447 |  | 14,9 |
-|  | DMTO bruts |  | - 22,7 |  | - 13,6 |  | 20,7 | 13 568 |  | 13,1 |
-|  | Contribution de sécurité immobilière |  | - 22,7 |  | - 13,6 |  | 20,7 | 289 |  | 0,3 |
-|  | Impôt, prélèvements sociaux et taxes sur les plus-values immobilières |  | - 22,7 |  | - 29,6 |  | 4,1 | 1 590 |  | 1,5 |
-|  | Ensemble des prélèvements |  | - 2,5 |  | 3,4 |  | 4,9 | 103 429 |  | 100,0 |
+|  |  | 2023/ 2022 | Évolutions (en %) › 2023/ 2022 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2025/ 2024 | Montant › 2025 (millions d'euros) | Structure 2025 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Prélèvements sur la consommation associée au service de logement |  | - 4,2 | 24,4 | 7,8 | 28 035 | 27,1 |
+|  | TVA (énergie, charges) |  | 5,7 | 8,8 | 1,5 | 15 338 | 14,8 |
+| Autres taxes sur les produits (taxes sur l’énergie et les contrats d’assurance) |  |  | - 30,7 | 84,9 | 24,9 | 9 899 | 9,6 |
+| Taxe d’habitation sur les résidences secondaires |  |  | 9,7 | 8,8 | - 5,8 | 2 798 | 2,7 |
+|  | Prélèvements sur les producteurs de service de logement |  | 8,8 | 6,6 | 2,9 | 46 066 | 44,5 |
+|  | Impositions sur les revenus immobiliers* |  | 1,2 | 1,9 | 3,4 | 8 678 | 8,4 |
+|  | Impôt sur la fortune immobilière |  | 0,1 | 16,4 | 1,2 | 2 675 | 2,6 |
+|  | Taxe foncière sur les propriétés bâties |  | 11,7 | 7,2 | 3,6 | 31 590 | 30,5 |
+|  | Taxes sur les charges |  | 3,8 | 4,8 | 3,6 | 2 921 | 2,8 |
+|  | Taxes sur les logements vacants et d'habitation sur les logements vacants |  | 129,3 | 16,1 | - 52,5 | 202 | 0,2 |
+|  | Prélèvements sur l'investissement en logement |  | - 2,2 | - 12,8 | - 6,5 | 13 881 | 13,4 |
+|  | Taxes d'urbanisme |  | 3,0 | - 41,5 | - 36,5 | 423 | 0,4 |
+|  | TVA sur terrains (non récupérée) |  | - 4,4 | - 20,0 | - 18,2 | 789 | 0,8 |
+|  | TVA sur logements neufs |  | - 3,1 | - 17,9 | - 12,9 | 5 369 | 5,2 |
+|  | TVA sur dépenses d'amélioration et gros entretien |  | 6,0 | 2,1 | 0,2 | 5 674 | 5,5 |
+|  | TVA sur frais d’agence et frais de notaire |  | - 21,5 | - 14,9 | 16,6 | 1 625 | 1,6 |
+|  | Prélèvements sur les mutations |  | - 22,7 | - 15,8 | 18,8 | 15 447 | 14,9 |
+|  | DMTO bruts |  | - 22,7 | - 13,6 | 20,7 | 13 568 | 13,1 |
+|  | Contribution de sécurité immobilière |  | - 22,7 | - 13,6 | 20,7 | 289 | 0,3 |
+|  | Impôt, prélèvements sociaux et taxes sur les plus-values immobilières |  | - 22,7 | - 29,6 | 4,1 | 1 590 | 1,5 |
+|  | Ensemble des prélèvements |  | - 2,5 | 3,4 | 4,9 | 103 429 | 100,0 |
 
 * CRL, IR, IS, CSG, CRDS, prélèvements sociaux, prélèvements sur les profits immobiliers des personnes domiciliées hors de France. Source : CSL 2025
 <!-- /tableau -->

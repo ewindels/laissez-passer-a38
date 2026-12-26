@@ -5810,10 +5810,10 @@ La dotation initiale de la CNCDH en LFI pour 2011 était de 0,29 M€ en AE et C
 Les crédits consommés par la CNCDH concernent par conséquent des dépenses de fonctionnement courant, nécessaires à l’activité quotidienne de l’institution (fournitures, fluides, téléphonie, frais postaux, etc.), mais également le financement d’actions entrant dans le champ des missions confiées à la CNCDH par le législateur et le pouvoir règlementaire (déplacements à l’étranger, rédaction d’études, d’avis et du rapport annuel sur le racisme, prise en charge des frais de déplacements des lauréats du Prix des droits de l’homme). ACTION n° 07 : Sécurité et protection des libertés
 
 <!-- tableau id=p164-t597 pages=164 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 1 209 315 | 499 511 | 1 708 826 | 840 118 | 226 280 | 1 066 398 |
-| Crédits de paiement EFFECTIFS |  | 1 209 315 | 499 472 | 1 708 787 | 840 118 | 263 698 | 1 103 816 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 209 315 | 499 511 | 1 708 826 | 840 118 | 226 280 | 1 066 398 |
+| Crédits de paiement EFFECTIFS | 1 209 315 | 499 472 | 1 708 787 | 840 118 | 263 698 | 1 103 816 |
 <!-- /tableau -->
 
 Le montant des crédits de titre 2 accordés en LFI 2011 pour l’action 07 « Sécurité et protection des libertés » se décompose comme suit :

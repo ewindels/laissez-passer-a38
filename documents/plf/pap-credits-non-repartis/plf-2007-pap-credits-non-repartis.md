@@ -71,12 +71,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Provision relative aux rémunérations |  | Ministre de l’économie, des finances et de | 0 |  | 0 |  |
-|  | publiques |  | l’industrie |  |  |  |  |
-| › Dépenses accidentelles et imprévisibles |  |  | Ministre de l’économie, des finances et de l’industrie | 80 000 000 |  | 80 000 000 |  |
-|  | Totaux |  |  |  | 80 000 000 |  | 80 000 000 |
+| Dotation | Dotation | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Provision relative aux rémunérations | Ministre de l’économie, des finances et de | 0 |  | 0 |  |
+|  | publiques | l’industrie |  |  |  |  |
+| › Dépenses accidentelles et imprévisibles |  | Ministre de l’économie, des finances et de l’industrie | 80 000 000 |  | 80 000 000 |  |
+|  | Totaux |  |  | 80 000 000 |  | 80 000 000 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -140,10 +140,10 @@ PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BR
 <!-- tableau id=p014-t255 pages=14 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
-| --- | --- | --- | --- |
-| 01 | Provision relative aux rémunérations publiques | 0 |  |
-| Totaux 0 |  |  |  |
+| Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
+| --- | --- | --- |
+| 01 | Provision relative aux rémunérations publiques | 0 |
+| Totaux 0 |  |  |
 <!-- /tableau -->
 
 ## 2007 / CRÉDITS DE PAIEMENT
@@ -151,10 +151,10 @@ PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BR
 <!-- tableau id=p014-t386 pages=14 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
-| --- | --- | --- | --- |
-| 01 | Provision relative aux rémunérations publiques | 0 |  |
-| Totaux 0 |  |  |  |
+| Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
+| --- | --- | --- |
+| 01 | Provision relative aux rémunérations publiques | 0 |
+| Totaux 0 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -167,10 +167,10 @@ PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BR
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
-| --- | --- | --- | --- |
-| 01 | Provision relative aux rémunérations publiques | 0 |  |
-| Totaux 0 |  |  |  |
+| Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
+| --- | --- | --- |
+| 01 | Provision relative aux rémunérations publiques | 0 |
+| Totaux 0 |  |  |
 <!-- /tableau -->
 
 ## 2006 / CRÉDITS DE PAIEMENT
@@ -178,10 +178,10 @@ PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BR
 <!-- tableau id=p015-t385 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
-| --- | --- | --- | --- |
-| 01 | Provision relative aux rémunérations publiques | 0 |  |
-| Totaux 0 |  |  |  |
+| Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
+| --- | --- | --- |
+| 01 | Provision relative aux rémunérations publiques | 0 |
+| Totaux 0 |  |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -280,10 +280,10 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- tableau id=p022-t255 pages=22 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
-| --- | --- | --- | --- |
-| 01 | Dépenses accidentelles et imprévisibles | 80 000 000 |  |
-| Totaux 80 000 000 |  |  |  |
+| Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
+| --- | --- | --- |
+| 01 | Dépenses accidentelles et imprévisibles | 80 000 000 |
+| Totaux 80 000 000 |  |  |
 <!-- /tableau -->
 
 ## 2007 / CRÉDITS DE PAIEMENT
@@ -291,10 +291,10 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- tableau id=p022-t386 pages=22 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
-| --- | --- | --- | --- |
-| 01 | Dépenses accidentelles et imprévisibles | 80 000 000 |  |
-| Totaux 80 000 000 |  |  |  |
+| Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
+| --- | --- | --- |
+| 01 | Dépenses accidentelles et imprévisibles | 80 000 000 |
+| Totaux 80 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -307,10 +307,10 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- tableau id=p023-t255 pages=23 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
-| --- | --- | --- | --- |
-| 01 | Dépenses accidentelles et imprévisibles | 463 113 546 |  |
-| Totaux 463 113 546 |  |  |  |
+| Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
+| --- | --- | --- |
+| 01 | Dépenses accidentelles et imprévisibles | 463 113 546 |
+| Totaux 463 113 546 |  |  |
 <!-- /tableau -->
 
 ## 2006 / CRÉDITS DE PAIEMENT
@@ -318,10 +318,10 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- tableau id=p023-t385 pages=23 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
-| --- | --- | --- | --- |
-| 01 | Dépenses accidentelles et imprévisibles | 111 113 546 |  |
-| Totaux 111 113 546 |  |  |  |
+| Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
+| --- | --- | --- |
+| 01 | Dépenses accidentelles et imprévisibles | 111 113 546 |
+| Totaux 111 113 546 |  |  |
 <!-- /tableau -->
 
 <!-- p. 24 -->

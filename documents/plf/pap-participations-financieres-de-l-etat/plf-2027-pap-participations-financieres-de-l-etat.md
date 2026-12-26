@@ -970,12 +970,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p043-t213 pages=43 -->
 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 214 048 530 | 1 214 048 530 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 214 048 530 | 1 214 048 530 | 0 |  | 0 |
-| › Dépenses de participations financières | 1 214 048 530 | 1 214 048 530 | 0 |  | 0 |
-| Total | 1 214 048 530 | 1 214 048 530 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 214 048 530 | 1 214 048 530 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 214 048 530 | 1 214 048 530 | 0 | 0 |
+| › Dépenses de participations financières | 1 214 048 530 | 1 214 048 530 | 0 | 0 |
+| Total | 1 214 048 530 | 1 214 048 530 | 0 | 0 |
 <!-- /tableau -->
 
 Les opérations retracées sur cette action sont mises en œuvre par l’État sur des entités qu’il contrôle dans trois cas de figure :
@@ -1054,12 +1054,12 @@ Ce niveau de crédits supplémentaires permettra ainsi de garantir un équilibre
 <!-- tableau id=p046-t599 pages=46 -->
 03 – Achats ou souscriptions de titres, parts ou droits de société
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 100 000 000 | 1 100 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 100 000 000 | 1 100 000 000 | 0 |  | 0 |
-| › Dépenses de participations financières | 1 100 000 000 | 1 100 000 000 | 0 |  | 0 |
-| Total | 1 100 000 000 | 1 100 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 100 000 000 | 1 100 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 100 000 000 | 1 100 000 000 | 0 | 0 |
+| › Dépenses de participations financières | 1 100 000 000 | 1 100 000 000 | 0 | 0 |
+| Total | 1 100 000 000 | 1 100 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’article L. 211-2, §1 du code monétaire et financier émises par des personnes morales. Entrent dans cette catégorie à titre non limitatif : les actions et parts sociales, les obligations, les bons de souscriptions, les certificats d’investissement et les titres participatifs, les valeurs donnant accès au capital ou donnant droit à l’attribution de titres de créances, ainsi que les droits détachés de l’ensemble de ces titres lorsqu’ils sont négociables ou susceptibles de l’être.
@@ -1091,12 +1091,12 @@ Pour rappel : Le 31 décembre 2024, l’État a acquis auprès de la société A
 <!-- tableau id=p048-t172 pages=48 -->
 04 – Autres investissements financiers de nature patrimoniale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 259 500 000 | 259 500 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 259 500 000 | 259 500 000 | 0 |  | 0 |
-| › Dépenses de participations financières | 259 500 000 | 259 500 000 | 0 |  | 0 |
-| Total | 259 500 000 | 259 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 259 500 000 | 259 500 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 259 500 000 | 259 500 000 | 0 | 0 |
+| › Dépenses de participations financières | 259 500 000 | 259 500 000 | 0 | 0 |
+| Total | 259 500 000 | 259 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’État peut réaliser des opérations financières qui ne sont ni des prêts ni des avances, mais qui ne peuvent pas non plus être rattachées immédiatement et directement à une de ses participations financières. Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la création d’un actif financier, l’acquisition d’un actif ou la souscription d’un engagement peuvent rentrer dans cette catégorie.
@@ -1188,12 +1188,12 @@ Doté en loi de finances de fin de gestion pour 2024 de crédits à hauteur de 5
 <!-- tableau id=p052-t405 pages=52 -->
 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 343 400 000 | 343 400 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 343 400 000 | 343 400 000 | 0 |  | 0 |
-| › Dépenses de participations financières | 343 400 000 | 343 400 000 | 0 |  | 0 |
-| Total | 343 400 000 | 343 400 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 343 400 000 | 343 400 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 343 400 000 | 343 400 000 | 0 | 0 |
+| › Dépenses de participations financières | 343 400 000 | 343 400 000 | 0 | 0 |
+| Total | 343 400 000 | 343 400 000 | 0 | 0 |
 <!-- /tableau -->
 
 À l’occasion de trois opérations de cessions de participations de l’État intervenues les 30 juin et 31 juillet 2026 pour un montant global de 2 547 M€, la question d’un remboursement partiel d’une recette encaissée sur le CAS PFE a été abordée conduisant ainsi à instruire les modalités de traitement comptable sur le CAS PFE d’un ajustement de prix de cession à la baisse.
@@ -1226,9 +1226,9 @@ Article 48 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 : 
 <!-- tableau id=p053-t529 pages=53 -->
 ACTION 06 – Versements au profit du Mécanisme européen de stabilité
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 [^1]: [1] Décision n° 2005-530 DC du 29 décembre 2005 : « […] Considérant que l’article 48 de la loi [n° 2005-1719 du 30 décembre 2005 de finances pour 2006 ] procède à l’ouverture du compte d’affectation spéciale intitulé : « Participations financières de l’État » ; que son I prévoit que ce compte retrace :[…] 2 ° En dépenses […] e) Les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a du 1 °[…] ».
@@ -1478,12 +1478,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p065-t213 pages=65 -->
 01 – Désendettement de l'État ou d'établissements publics de l'État
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 95 813 812 | 95 813 812 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 95 813 812 | 95 813 812 | 0 |  | 0 |
-| › Dépenses de participations financières | 95 813 812 | 95 813 812 | 0 |  | 0 |
-| Total | 95 813 812 | 95 813 812 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 95 813 812 | 95 813 812 | 0 | 0 |
+| › Dépenses d’opérations financières | 95 813 812 | 95 813 812 | 0 | 0 |
+| › Dépenses de participations financières | 95 813 812 | 95 813 812 | 0 | 0 |
+| Total | 95 813 812 | 95 813 812 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les opérations de gestion de passif conduites par l’État dans la perspective de restructuration de son portefeuille, d’amélioration de son bilan et, par conséquent, de sa situation patrimoniale. Les administrations publiques (APU), au sens de la comptabilité nationale, regroupent notamment l’État et certaines entités détenues par l’État qui peuvent gérer des actifs que l’on peut qualifier de « non-performants ».

@@ -408,10 +408,10 @@ Avances aux agents de l'État à l'étranger pour la prise en location d'un loge
 <!-- tableau id=p020-t346 pages=20 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 250 000 250 000 | 250 000 250 000 |
-| Total |  | 250 000 | 250 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 250 000 250 000 | 250 000 250 000 |
+| Total | 250 000 | 250 000 |
 <!-- /tableau -->
 
 Afin de faciliter et d’accélérer la prise de fonction des agents de l’État servant à l’étranger, l'article 65 de la loi de finances initiale pour 1979 a instauré en leur faveur un dispositif d’avances facilitant les démarches relatives à la location d’un logement dans les environs de leur poste d’affectation. Les dossiers de demande sont présentés par le ministère dont relève l’agent bénéficiaire. Ces avances portent intérêt à un taux de 1 % et sont remboursables par mensualités, calculées selon la durée de l’avance. Le montant de l’avance accordée est calculé en fonction du nombre de points obtenus selon le barème qui a été défini par les membres de la Commission interministérielle (CIME) :
@@ -677,10 +677,10 @@ Prêts pour le développement économique et social
 <!-- tableau id=p030-t346 pages=30 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 100 000 000 100 000 000 | 100 000 000 100 000 000 |
-| Total |  | 100 000 000 | 100 000 000 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 100 000 000 100 000 000 | 100 000 000 100 000 000 |
+| Total | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
 Ce programme a pour finalité d’autoriser une participation publique ponctuelle au plan de financement d’une entreprise par le moyen d’un prêt pour le développement économique et social, dans le cadre de l’accompagnement de sa restructuration financière et commerciale. Les prêts sont rémunérés. Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés. En effet, dans le cadre de négociations avec l’ensemble des partenaires privés de l’entreprise (actionnaires, partenaires bancaires et financiers, clients et fournisseurs) visant à apporter un appui au bénéfice d’entreprises rencontrant des difficultés, le CIRI (Comité interministériel de restructuration industrielle ) et les CODEFI (Comités départementaux d’examen des problèmes de financement des entreprises) peuvent, dans certains cas, octroyer des prêts du FDES. Dans une situation où la confiance des tiers a été altérée, les prêts du FDES peuvent permettre de restaurer une dynamique collective de soutien à l’entreprise, en complétant un tour de table financier après des négociations menées sous l’égide du CIRI et des CODEFI avec l’ensemble des partenaires privés de l’entreprise. Ils nécessitent des efforts concomitants des actionnaires ou des créanciers de l’entreprise. Ils sont donc subsidiaires mais déterminants pour l’obtention d’un accord collectif et ont un fort effet de levier sur les financements privés. Les prêts sont accordés par le Comité interministériel de restructuration industrielle et les comités départementaux d’examen des problèmes de financement des entreprises. Le pilotage de ce programme est effectué par la direction générale du Trésor, qui assure le secrétariat général du CIRI. Lorsqu’un CODEFI souhaite accorder un prêt à une entreprise, il adresse au secrétariat général du CIRI un dossier de mise en place du prêt et ce dernier indique en réponse si l’enveloppe disponible permet le financement du prêt.

@@ -297,11 +297,11 @@ Le NPNRU mobilise 14,1 Md€ de financements de l’ANRU représentant 12 Md€ 
 A la suite de la nouvelle hausse de 2 Md€ du montant du NPNRU annoncée par le Premier ministre fin janvier 2021, portant le programme à 12 Md€ en équivalent-subvention, l’avenant du 15 février 2021 a abondé de 1,4 Md€ en subventions la contribution d’Action Logement au programme. Les modalités de cette augmentation ont été précisées par la signature le 10 juillet 2021, en présence du Premier ministre, d’un avenant à la convention tripartite entre l’État, l’ANRU et Action Logement. Les contreparties obtenues par Action Logement ont également été revues à la hausse : elles sont de l’ordre de 22 000 logements en terrains et droits à construire, et 41 000 droits de réservation de logements locatifs sociaux conventionnés avec l’ANRU.
 
 <!-- tableau id=p011-t522 pages=11 -->
-| Engagements d'Action › Logement (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 | Avancement vs. objectifs (%) | Avancement vs. objectifs (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
-| Prêts |  | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |
-| Total |  | 488 |  | 520 |  | 629 |  | 648 |  | 742 |  | 3 027 |  | 2 889 |  | 105% |
+| Engagements d'Action › Logement (M€) | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2021 | Objectif 2018-2022 | Avancement vs. objectifs (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions | 476 | 475 | 445 | 390 | 324 | 2 110 | 2 110 | 100% |
+| Prêts | 12 | 45 | 184 | 258 | 418 | 917 | 779 | 118% |
+| Total | 488 | 520 | 629 | 648 | 742 | 3 027 | 2 889 | 105% |
 <!-- /tableau -->
 
 Rapport AL d’exécution de la convention quinquennale au titre des programmes de rénovation urbaine. Source : Rapport d’activité 2022 d’Action Logement.

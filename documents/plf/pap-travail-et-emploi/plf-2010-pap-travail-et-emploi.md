@@ -6855,12 +6855,12 @@ Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- tableau id=p203-t694 pages=203 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Mesures indemnitaires |  |  | 3 101 726 | 3 101 726 |
-| › | PRIMES |  | 12 | 2 501 726 | 2 501 726 |
-| › | ACCOMPAGNEMENT DES RESTRUCTURATIONS |  | 12 | 600 000 | 600 000 |
-|  | Total |  |  | 3 101 726 | 3 101 726 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Mesures indemnitaires |  | 3 101 726 | 3 101 726 |
+| › | PRIMES | 12 | 2 501 726 | 2 501 726 |
+| › | ACCOMPAGNEMENT DES RESTRUCTURATIONS | 12 | 600 000 | 600 000 |
+|  | Total |  | 3 101 726 | 3 101 726 |
 <!-- /tableau -->
 
 Les mesures catégorielles budgétées en 2010 sont les suivantes :

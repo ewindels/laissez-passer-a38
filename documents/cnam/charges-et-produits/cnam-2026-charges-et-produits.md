@@ -3414,16 +3414,16 @@ maladie
 <!-- tableau id=p111-t107 pages=111 -->
 Conditions d’ouverture de droits aux indemnités journalières maladie
 
-|  |  |  |  |  |  | Nombre d’heures / | Période de référence | Période de référence |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | Assiette de cotisations |  |  |
-| › Travailleurs salariés |  | Arrêt < à 6 mois |  | Condition de cotisations |  | 1 015 Smic horaire |  | 6 mois |
-| ›› |  |  |  | Conditions d’heures travaillées |  | 150 heures |  | 3 mois |
-| › |  | Arrêt > à 6 mois |  | Condition de cotisations |  | 2030 Smic horaire |  | 12 mois |
-| ›› |  |  |  | Conditions d’heures travaillées |  | 600 heures |  | 12 mois (365 jours) |
-| › |  |  |  | Condition d’affiliation |  | 12 mois |  |  |
-| › | Travailleurs indépendants |  | Condition d’affiliation |  | 12 mois |  |  |  |
-| › | (artisans commerçants, professions libérales) |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Nombre d’heures / | Période de référence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Assiette de cotisations |  |
+| › Travailleurs salariés |  | Arrêt < à 6 mois |  | Condition de cotisations |  | 1 015 Smic horaire | 6 mois |
+| ›› |  |  |  | Conditions d’heures travaillées |  | 150 heures | 3 mois |
+| › |  | Arrêt > à 6 mois |  | Condition de cotisations |  | 2030 Smic horaire | 12 mois |
+| ›› |  |  |  | Conditions d’heures travaillées |  | 600 heures | 12 mois (365 jours) |
+| › |  |  |  | Condition d’affiliation |  | 12 mois |  |
+| › | Travailleurs indépendants |  | Condition d’affiliation |  | 12 mois |  |  |
+| › | (artisans commerçants, professions libérales) |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ###### Calcul de l’indemnité journalière maladie
@@ -6478,23 +6478,23 @@ Ces travaux ont ainsi mis en évidence l’ampleur des risques de fraudes et les
 <!-- tableau id=p213-t086 pages=213 -->
 Tableau 26 : Résultats du premier cycle d’évaluation de la fraude portant sur 2018-2019
 
-| Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % › Montant | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % | Fourchette haute › Montant | Fourchette haute › Montant | Fourchette haute › % |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | 166 M€ |  |  | 234 M€ | 6,8% |
-|  |  | 286 M€ |  |  | 393 M€ | 6,9 % |
-|  |  | 145 M€ |  |  | 177 M€ | 4,9 % |
-|  |  | 185 M€ |  |  | 215 M€ | 3,5 % |
-| › | Médecins spécialistes | 139 M€ | 2,6 % |  | 213 M€ | 4 % |
-| ›› | Chirurgiens-dentistes | 60 M€ | 2,4 % |  | 96 M€ | 4 % |
-| › Pension invalidité Fournisseurs LPP Rentes AT/MP |  | 152 M€ | 2,3 % |  | 158 M€ | 2,5 % |
-| ›› |  | 41 M€ | 1,7 % |  | 56 M€ | 2,1 % |
-| ›› |  | 60 M€ | 1,4 % |  | 71 M€ | 1,6 % |
-| › C2S Pharmaciens |  | 24 M€ 91 M€ | 1,2 % |  | 177 M€ | 8,7 % |
-| ›› |  |  | 0,5 % |  | 105 M€ | 0,6 % |
-| ›› | Laboratoires | 9 M€ | 0,27 % |  | 13 M€ | 0,38 % |
-| ›› | EHPAD | 6 M€ | 0,1 % |  | 7 M€ | 0,1 % |
-| ›› | HAD | 8 M€ | 0,7 % |  | 11 M€ | 1 % |
-| › | SAD | 5 M€ | 0,4 % |  | 5 M€ | 0,4 % |
+| Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % › Montant | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % | Fourchette haute › Montant | Fourchette haute › % |
+| --- | --- | --- | --- | --- | --- |
+|  |  | 166 M€ |  | 234 M€ | 6,8% |
+|  |  | 286 M€ |  | 393 M€ | 6,9 % |
+|  |  | 145 M€ |  | 177 M€ | 4,9 % |
+|  |  | 185 M€ |  | 215 M€ | 3,5 % |
+| › | Médecins spécialistes | 139 M€ | 2,6 % | 213 M€ | 4 % |
+| ›› | Chirurgiens-dentistes | 60 M€ | 2,4 % | 96 M€ | 4 % |
+| › Pension invalidité Fournisseurs LPP Rentes AT/MP |  | 152 M€ | 2,3 % | 158 M€ | 2,5 % |
+| ›› |  | 41 M€ | 1,7 % | 56 M€ | 2,1 % |
+| ›› |  | 60 M€ | 1,4 % | 71 M€ | 1,6 % |
+| › C2S Pharmaciens |  | 24 M€ 91 M€ | 1,2 % | 177 M€ | 8,7 % |
+| ›› |  |  | 0,5 % | 105 M€ | 0,6 % |
+| ›› | Laboratoires | 9 M€ | 0,27 % | 13 M€ | 0,38 % |
+| ›› | EHPAD | 6 M€ | 0,1 % | 7 M€ | 0,1 % |
+| ›› | HAD | 8 M€ | 0,7 % | 11 M€ | 1 % |
+| › | SAD | 5 M€ | 0,4 % | 5 M€ | 0,4 % |
 <!-- /tableau -->
 
 LPP : liste de produits et prestations ; AT/MP : accident du travail/maladie professionnelle ; C2S : Complémentaire santé solidaire ; Ehpad : établissement d’hébergement pour personnes âgées dépendantes ; HAD : hospitalisation à domicile ; SAD : soins à domicile
@@ -6506,10 +6506,10 @@ En 2024, une deuxième phase de travaux a débuté au cours de laquelle chaque a
 <!-- tableau id=p213-t457 pages=213 -->
 Tableau 27 : Résultats des premiers travaux de réévaluation de la fraude portant sur 2022
 
-| Prestation/acteur | Prestation/acteur | Fourchette basse › Montant | Fourchette basse › % | Fourchette basse › % | Fourchette haute › Montant | Fourchette haute › Montant | Fourchette haute › % |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Infirmiers libéraux | 411 M€ |  | 5,4 % |  | 482 M€ | 6,3 % |
-|  | Complémentaire santé solidaire | 179 M€ |  | 7,7 % |  | 210 M€ | 9 % |
+| Prestation/acteur | Fourchette basse › Montant | Fourchette basse › % | Fourchette haute › Montant | Fourchette haute › % |
+| --- | --- | --- | --- | --- |
+| Infirmiers libéraux | 411 M€ | 5,4 % | 482 M€ | 6,3 % |
+| Complémentaire santé solidaire | 179 M€ | 7,7 % | 210 M€ | 9 % |
 <!-- /tableau -->
 
 ###### Source : Cnam

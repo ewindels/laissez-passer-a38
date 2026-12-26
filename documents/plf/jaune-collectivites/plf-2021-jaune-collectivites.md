@@ -2185,20 +2185,20 @@ Source : PLF pour 2021 Dans le PLF pour 2021, les AE de la mission augmentent de
 <!-- entete-page: 68 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2021 -->
 
 <!-- tableau id=p068-t129 pages=68 -->
-| PLF 2021 Mesures de périmètre du PLF 2021 En AE ; en M€ LFI 2020 (périmètre constant) PLF 2021 (périmètre courant) Programme 119 3 587 3 897 - 3 897 Dotation d'équipement des territoires ruraux (DETR) 1 046 1 046 1 046 Dotation de soutien à l'investissement des communes et de leurs groupements 570 570 570 (DSIL) Dotation pour les titres sécurisés 46 46 46 Dotation Régisseurs de police municipale 1 1 1 Dotation d'insularité 4 4 4 Dotation Biodiversité 10 10 10 Dotation protection fonctionnelle 3 3 3 Dotation politique de la ville 150 150 150 Dotations de soutien à l'investissement des départements (DSID) 212 212 212 fraction DSID appels à projet 163 163 163 fraction DSID potentiel fiscal 49 49 49 Dotations générales de décentralisation (DGD) 1 546 1 546 1 546 DGD des communes 130 130 130 DGD des départements 266 266 266 DGD des régions 914 914 914 DGD concours particuliers 236 236 236 Dotation de compensation régions frais de gestion TH 293 293 Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB 17 17 (EI) | PLF 2021 Mesures de périmètre du PLF 2021 En AE ; en M€ LFI 2020 (périmètre constant) PLF 2021 (périmètre courant) Programme 119 3 587 3 897 - 3 897 Dotation d'équipement des territoires ruraux (DETR) 1 046 1 046 1 046 Dotation de soutien à l'investissement des communes et de leurs groupements 570 570 570 (DSIL) Dotation pour les titres sécurisés 46 46 46 Dotation Régisseurs de police municipale 1 1 1 Dotation d'insularité 4 4 4 Dotation Biodiversité 10 10 10 Dotation protection fonctionnelle 3 3 3 Dotation politique de la ville 150 150 150 Dotations de soutien à l'investissement des départements (DSID) 212 212 212 fraction DSID appels à projet 163 163 163 fraction DSID potentiel fiscal 49 49 49 Dotations générales de décentralisation (DGD) 1 546 1 546 1 546 DGD des communes 130 130 130 DGD des départements 266 266 266 DGD des régions 914 914 914 DGD concours particuliers 236 236 236 Dotation de compensation régions frais de gestion TH 293 293 Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB 17 17 (EI) |
-| --- | --- |
-|  | 1 046 |
-|  | 570 |
-|  | 46 |
-|  | 1 |
-|  | 4 |
-|  | 10 |
-|  | 3 |
-|  | 150 |
-|  | 130 |
-|  | 266 |
-|  | 914 236 |
-|  | 293 17 |
+| PLF 2021 Mesures de périmètre du PLF 2021 En AE ; en M€ LFI 2020 (périmètre constant) PLF 2021 (périmètre courant) Programme 119 3 587 3 897 - 3 897 Dotation d'équipement des territoires ruraux (DETR) 1 046 1 046 1 046 Dotation de soutien à l'investissement des communes et de leurs groupements 570 570 570 (DSIL) Dotation pour les titres sécurisés 46 46 46 Dotation Régisseurs de police municipale 1 1 1 Dotation d'insularité 4 4 4 Dotation Biodiversité 10 10 10 Dotation protection fonctionnelle 3 3 3 Dotation politique de la ville 150 150 150 Dotations de soutien à l'investissement des départements (DSID) 212 212 212 fraction DSID appels à projet 163 163 163 fraction DSID potentiel fiscal 49 49 49 Dotations générales de décentralisation (DGD) 1 546 1 546 1 546 DGD des communes 130 130 130 DGD des départements 266 266 266 DGD des régions 914 914 914 DGD concours particuliers 236 236 236 Dotation de compensation régions frais de gestion TH 293 293 Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB 17 17 (EI) |
+| --- |
+| 1 046 |
+| 570 |
+| 46 |
+| 1 |
+| 4 |
+| 10 |
+| 3 |
+| 150 |
+| 130 |
+| 266 |
+| 914 236 |
+| 293 17 |
 <!-- /tableau -->
 
 Programme 122 243                                       194 0,30                                    194
@@ -3757,11 +3757,11 @@ La généralisation du revenu de solidarité active (RSA) constitue un transfert
 <!-- entete-page: 130 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2021 -->
 
 <!-- tableau id=p130-t130 pages=130 -->
-| Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA | Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA | Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA |
-| --- | --- | --- |
-|  | Transferts de Références juridiques pour le transfert de Transferts de compétences Collectivités affectataires fiscalité fiscalité |  |
-|  | Décentralisation du RMI et création du RMA TICPE Départements et Saint-Pierre-et-Miquelon Article 59 de la loi de finances pour 2004 Article 52 de la loi de finances pour 2005 (principes) TICPE Régions et collectivité de Corse Article 40 de la loi de finances pour 2006 Transferts liés à la loi relative aux libertés et (modalités de calculs) responsabilités locales (LRL) TICPE / TSCA Départements Article 52 de la loi de finances pour 2005 Décentralisation du RSA TICPE Départements et Saint-Pierre-et-Miquelon Article 51 de la loi de finances pour 2009 Formation professionnelle continue et TICPE Régions, collectivité de Corse et département de Mayotte Article 41 de la loi de finances pour 2014 apprentissage Départementalisation de Mayotte TICPE Département de Mayotte Article 39 de la loi de finances pour 2012 Régions, Département de Mayotte, Saint-Martin, Lois MAPTAM / NOTRe TICPE Article 38 I de la loi de finances pour 2016 Saint-Barthélémy, Saint-Pierre-et-Miquelon Compensation de la suppression de la "vignette" TSCA Départements Article 52 de la loi de finances pour 2005 Services départementaux d’incendie et de TSCA Départements Article 53 de la loi de finances pour 2005 secours Financement du bataillon de marins-pompiers de Article 11-II de la loi de finances rectificative TSCA Commune de Marseille la ville de Marseille pour 2006 Réforme de la fiscalité directe locale TSCA Départements Article 77 de la loi de finances pour 2010 |  |
-| Tableau 37 : Fractions de tarifs de TICPE et TSCA transférées aux collectivités territoriales Source : Direction du budget |  |  |
+| Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA | Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA |
+| --- | --- |
+|  | Transferts de Références juridiques pour le transfert de Transferts de compétences Collectivités affectataires fiscalité fiscalité |
+|  | Décentralisation du RMI et création du RMA TICPE Départements et Saint-Pierre-et-Miquelon Article 59 de la loi de finances pour 2004 Article 52 de la loi de finances pour 2005 (principes) TICPE Régions et collectivité de Corse Article 40 de la loi de finances pour 2006 Transferts liés à la loi relative aux libertés et (modalités de calculs) responsabilités locales (LRL) TICPE / TSCA Départements Article 52 de la loi de finances pour 2005 Décentralisation du RSA TICPE Départements et Saint-Pierre-et-Miquelon Article 51 de la loi de finances pour 2009 Formation professionnelle continue et TICPE Régions, collectivité de Corse et département de Mayotte Article 41 de la loi de finances pour 2014 apprentissage Départementalisation de Mayotte TICPE Département de Mayotte Article 39 de la loi de finances pour 2012 Régions, Département de Mayotte, Saint-Martin, Lois MAPTAM / NOTRe TICPE Article 38 I de la loi de finances pour 2016 Saint-Barthélémy, Saint-Pierre-et-Miquelon Compensation de la suppression de la "vignette" TSCA Départements Article 52 de la loi de finances pour 2005 Services départementaux d’incendie et de TSCA Départements Article 53 de la loi de finances pour 2005 secours Financement du bataillon de marins-pompiers de Article 11-II de la loi de finances rectificative TSCA Commune de Marseille la ville de Marseille pour 2006 Réforme de la fiscalité directe locale TSCA Départements Article 77 de la loi de finances pour 2010 |
+| Tableau 37 : Fractions de tarifs de TICPE et TSCA transférées aux collectivités territoriales Source : Direction du budget |  |
 <!-- /tableau -->
 
 - Le transfert par l’État d’une fraction de TVA aux régions leur a permis de bénéficier d’une ressource fiscale fortement dynamique (4,3 Md€ en PLF 2021). L’article 147 de la LFI pour 2017 a affecté, à compter du 1er janvier 2018, une fraction du produit net de la taxe sur la valeur ajoutée aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane. Cette nouvelle recette étant versée en substitution de la DGF perçue par les collectivités du bloc régional et de la DGD perçue par la collectivité territoriale de Corse, elle figure parmi les concours financiers de l’État aux collectivités (cf. partie 3 « Concours de l’État aux collectivités locales »), bien qu’elle ait le caractère d’une ressource fiscale transférée. Les régions bénéficient ainsi du dynamisme, particulièrement important, de cette recette fiscale. Néanmoins, avec la crise sanitaire et économique, le PLF pour 2021 prévoit un montant de TVA à destination des régions de 4,3 Md€, en baisse de – 135 M€ par rapport à la LFI pour 2020. Cette légère diminution dans un contexte de ralentissement économique important montre donc bien le dynamisme de cette ressource fiscale. Pour rappel, les transferts de TVA aux régions et aux départements au titre de la compensation des pertes de recettes dues aux récentes réformes de la fiscalité locale (impôts de production et suppression de la TH) ne sont pas considérées comme de la fiscalité transférée mais comme des recettes de fiscalité locale car elles se substituent à des ressources fiscales.

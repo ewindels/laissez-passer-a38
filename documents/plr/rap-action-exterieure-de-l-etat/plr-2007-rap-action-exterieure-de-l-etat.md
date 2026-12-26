@@ -1371,14 +1371,14 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- tableau id=p050-t314 pages=50 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-|  |  |  | 16 463 |
-| › Effectifs gérants | 409 |  | 2,48 % |
-| › administrant et gérant | nc |  |  |
-| › organisant la formation | nc |  |  |
-| › consacrés aux conditions de travail | nc |  |  |
-| › consacrés au pilotage et à la politique des compétences | nc |  |  |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+|  |  | 16 463 |
+| › Effectifs gérants | 409 | 2,48 % |
+| › administrant et gérant | nc |  |
+| › organisant la formation | nc |  |
+| › consacrés aux conditions de travail | nc |  |
+| › consacrés au pilotage et à la politique des compétences | nc |  |
 <!-- /tableau -->
 
 Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de la DGAFP. Il vise à comparer de façon fiable les ressources consacrées par les différents programmes à la gestion des ressources humaines. La méthodologie doit donc être robuste : il s’agit de l’effectif (en ETP) consacrant la majeure partie de son temps de travail à la gestion de personnels qu’il n’encadre pas, divisé par l’effectif (en ETP) inscrit au plafond d’emploi. En l’espèce, compte-tenu de la grande centralisation des fonctions de gestion des ressources humaines au ministère des affaires étrangères et européennes, l’effectif (en ETP) de la Direction des ressources humaines est divisé par l’effectif (en ETP) du plafond d’emploi. Les effectifs à l’étranger (notamment au sein des services administratifs et financiers uniques) n’effectuent qu’un petit nombre d’actes de gestion courante des agents expatriés ainsi qu’une part de la gestion des effectifs de recrutement local, et ne se consacrent généralement à la gestion des ressources humaines qu’à temps partiel. La mobilité croissante des agents d’un ministère à l’autre, le développement de conventions de délégation de gestion entre ministères, amènent chaque administration à gérer partiellement des agents qui ne sont pas inscrits à son plafond d’emploi (agents du MAEE détachés voire affectés dans d’autres administrations), et inversement à ne pas assurer la totalité de la gestion des agents qui émargent à son plafond d’emploi (militaires hors budget, agents détachés au MAEE). Cet indicateur vaut pour l’ensemble des programmes du ministère des affaires étrangères et européennes (105, 151, 185 et 209 ; le programme 115 ne comprend pas d’effectifs), même si les gérants sont tous imputés au programme 105. Compte tenu des effectifs de chaque programme, il n’est pas possible de distinguer la gestion des agents de même statut voire de même corps selon leur programme de rattachement. Ce ratio s’établit à 2,48 % en 2007, soit 409/16 463 ETP. Une approche plus détaillée, par fonction et par type de gestion, n’apparaît pas pertinente à ce stade. Elle distinguerait le type de fonctions sans rendre compte des différences structurelles qui expliquent leur poids respectif ; ainsi, la gestion des agents du MAEE est alourdie par l’absence de SIRH, et par une très forte mobilité géographique des agents, qui changent d’affectation en moyenne tous les trois ans. De même, une telle approche distinguerait les agents gérés intégralement (agents du MAEE en fonction au MAEE) des agents gérés partiellement (près de 2.500 agents émargeant au plafond d’emploi du MAEE appartiennent à d’autres administrations, soit 15 % du plafond d’emploi), mais ne rendrait pas compte des agents gérés partiellement et n’émargeant pas au plafond d’emploi (agents du MAEE détachés dans d’autres administrations, agents partiellement gérés mais situés en dehors du plafond d’emploi). Il n’est, enfin, pas possible de répartir les effectifs gestionnaires selon les types de gestion, sauf à faire des prorata arbitraires.
@@ -2309,10 +2309,10 @@ EQUIPEMENT
 Les dépenses d’équipement de l’administration centrale (250 000 € en AE et 248 120 € en CP) ont concerné l’achat de 14 véhicules auprès de l’UGAP. L’entretien et le fonctionnement du parc automobile avaient été budgétés par erreur sur le titre 5. Ils figurent dans ce rapport en titre 3. ACTION n° 07 : Réseau diplomatique
 
 <!-- tableau id=p073-t446 pages=73 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 308 787 330 | 125 456 295 |  | 434 243 625 |  | 283 268 917 |  | 121 685 559 |  | 404 954 476 |
-| Crédits de paiement 308 787 330 125 456 295 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 434 243 625 |  | 283 268 917 |  | 121 087 829 |  | 404 356 746 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 308 787 330 | 125 456 295 | 434 243 625 | 283 268 917 | 121 685 559 | 404 954 476 |
+| Crédits de paiement 308 787 330 125 456 295 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 434 243 625 | 283 268 917 | 121 087 829 | 404 356 746 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -3563,12 +3563,12 @@ Les frais de voyage pour installation, les indemnités de changement de résiden
 <!-- tableau id=p116-t535 pages=116 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement |
-| --- | --- | --- | --- |
-| Catégorie Prévision LFI Consommation Prévision LFI Consommation |  |  |  |
-| Dépenses pour immobilisations incorporelles de l’Etat Montant prévision LFI 2007 |  | 145 000 Montant consommé en 2007 | 145 000 Ecart |
-| › AE |  | 145 000 | 145 000 |
-| › CP |  | 145 000 | 145 000 |
+| Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement |
+| --- | --- | --- |
+| Catégorie Prévision LFI Consommation Prévision LFI Consommation |  |  |
+| Dépenses pour immobilisations incorporelles de l’Etat Montant prévision LFI 2007 | 145 000 Montant consommé en 2007 | 145 000 Ecart |
+| › AE | 145 000 | 145 000 |
+| › CP | 145 000 | 145 000 |
 <!-- /tableau -->
 
 Ces crédits concernent des prestations informatiques en faveur de l’AEFE, assurées par la Direction des Services Informatiques du MAEE.
@@ -5058,14 +5058,14 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- tableau id=p160-t638 pages=160 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-|  |  |  | 16 463 |
-| › Effectifs gérants | 409 |  | 2,48 % |
-| › administrant et gérant | nc |  |  |
-| › organisant la formation | nc |  |  |
-| › consacrés aux conditions de travail | nc |  |  |
-| › consacrés au pilotage et à la politique des compétences | nc |  |  |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+|  |  | 16 463 |
+| › Effectifs gérants | 409 | 2,48 % |
+| › administrant et gérant | nc |  |
+| › organisant la formation | nc |  |
+| › consacrés aux conditions de travail | nc |  |
+| › consacrés au pilotage et à la politique des compétences | nc |  |
 <!-- /tableau -->
 
 Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de la DGAFP. Il vise à comparer de façon fiable les ressources consacrées par les différents programmes à la gestion des ressources humaines. La méthodologie doit donc être robuste : il s’agit de l’effectif (en ETP) consacrant la majeure partie de son temps de travail à la gestion de personnels qu’il n’encadre pas, divisé par l’effectif (en ETP) inscrit au plafond d’emploi. En l’espèce, compte-tenu de la grande centralisation des fonctions de gestion des ressources humaines au ministère des affaires étrangères et européennes, l’effectif (en ETP) de la Direction des ressources humaines est divisé par l’effectif (en ETP) du plafond d’emploi. Les effectifs à l’étranger (notamment au sein des services administratifs et financiers uniques) n’effectuent qu’un petit nombre d’actes de gestion courante des agents expatriés ainsi qu’une part de la gestion des effectifs de recrutement local, et ne se consacrent généralement à la gestion des ressources humaines qu’à temps partiel. La mobilité croissante des agents d’un ministère à l’autre, le développement de conventions de délégation de gestion entre ministères, amènent chaque administration à gérer partiellement des agents qui ne sont pas inscrits à son plafond d’emploi (agents du MAEE détachés voire affectés dans d’autres administrations), et inversement à ne pas assurer la totalité de la gestion des agents qui émargent à son plafond d’emploi (militaires hors budget, agents détachés au MAEE). Cet indicateur vaut pour l’ensemble des programmes du ministère des affaires étrangères et européennes (105, 151, 185 et 209 ; le programme 115 ne comprend pas d’effectifs), même si les gérants sont tous imputés au programme 105. Compte tenu des effectifs de chaque programme, il n’est pas possible de distinguer la gestion des agents de même statut voire de même corps selon leur programme de rattachement. Ce ratio s’établit à 2,48 % en 2007, soit 409/16 463 ETP. Une approche plus détaillée, par fonction et par type de gestion, n’apparaît pas pertinente à ce stade. Elle distinguerait le type de fonctions sans rendre compte des différences structurelles qui expliquent leur poids respectif ; ainsi, la gestion des agents du MAEE est alourdie par l’absence de SIRH, et par une très forte mobilité géographique des agents, qui changent d’affectation en moyenne tous les trois ans. De même, une telle approche distinguerait les agents gérés intégralement (agents du MAEE en fonction au MAEE) des agents gérés partiellement (près de 2.500 agents émargeant au plafond d’emploi du MAEE appartiennent à d’autres administrations, soit 15 % du plafond d’emploi), mais ne rendrait pas compte des agents gérés partiellement et n’émargeant pas au plafond d’emploi (agents du MAEE détachés dans d’autres administrations, agents partiellement gérés mais situés en dehors du plafond d’emploi). Il n’est, enfin, pas possible de répartir les effectifs gestionnaires selon les types de gestion, sauf à faire des prorata arbitraires.

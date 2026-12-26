@@ -556,12 +556,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p026-t213 pages=26 -->
 01 – Développement et transfert
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 67 900 000 | 67 900 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 67 900 000 | 67 900 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 67 900 000 | 67 900 000 | 0 |  | 0 |
-| Total | 67 900 000 | 67 900 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 67 900 000 | 67 900 000 | 0 | 0 |
+| › Dépenses d’intervention | 67 900 000 | 67 900 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 67 900 000 | 67 900 000 | 0 | 0 |
+| Total | 67 900 000 | 67 900 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits du programme financent :
@@ -583,12 +583,12 @@ Les organismes nationaux à vocation agricole et rurale (ONVAR) sélectionnés p
 <!-- tableau id=p026-t716 pages=26 -->
 02 – Fonction support
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 30 000 | 30 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 30 000 | 30 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 30 000 | 30 000 | 0 |  | 0 |
-| Total | 30 000 | 30 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 30 000 | 30 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 30 000 | 30 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 30 000 | 30 000 | 0 | 0 |
+| Total | 30 000 | 30 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -963,12 +963,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p043-t213 pages=43 -->
 01 – Recherche appliquée et innovation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 90 570 000 | 90 570 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 90 570 000 | 90 570 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 90 570 000 | 90 570 000 | 0 |  | 0 |
-| Total | 90 570 000 | 90 570 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 90 570 000 | 90 570 000 | 0 | 0 |
+| › Dépenses d’intervention | 90 570 000 | 90 570 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 90 570 000 | 90 570 000 | 0 | 0 |
+| Total | 90 570 000 | 90 570 000 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Programmes pluriannuels de développement agricole et rural
@@ -1046,12 +1046,12 @@ Les projets commissionnés ont pour objectif de répondre de manière réactive 
 <!-- tableau id=p045-t224 pages=45 -->
 02 – Fonction support
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 500 000 | 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 500 000 | 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 500 000 | 500 000 | 0 |  | 0 |
-| Total | 500 000 | 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 500 000 | 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 500 000 | 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 500 000 | 500 000 | 0 | 0 |
+| Total | 500 000 | 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :

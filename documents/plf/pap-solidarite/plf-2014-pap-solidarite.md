@@ -893,20 +893,20 @@ La subvention de l’État inscrite au programme 304 vient compléter les recett
 <!-- tableau id=p034-t560 pages=34 -->
 Le tableau ci-dessous détaille les prévisions de recettes et dépenses du FNSA :
 
-| en M€ | en M€ | Prévision 2014 | Prévision 2014 |
-| --- | --- | --- | --- |
-|  | Dépenses |  | 2 384 |
-| dont RSA activité |  |  | 1 662 |
-| dont RSA jeunes |  |  | 26 |
-| dont RSA DOM + Mayotte |  |  | 148 |
-| dont aide personnalisée de retour à l’emploi |  |  | 35 |
-| Prime de Noël |  |  | 476 |
-| dont frais de gestion |  |  | 37 |
-|  | Ressources |  | 2 384 |
-| Dont subvention État (programme 304) |  |  | 544 |
-| dont contribution additionnelle de 1,37 % |  |  | 1 840 |
-| dont produits financiers |  |  |  |
-| Solde |  |  | 0 |
+| en M€ | en M€ | Prévision 2014 |
+| --- | --- | --- |
+|  | Dépenses | 2 384 |
+| dont RSA activité |  | 1 662 |
+| dont RSA jeunes |  | 26 |
+| dont RSA DOM + Mayotte |  | 148 |
+| dont aide personnalisée de retour à l’emploi |  | 35 |
+| Prime de Noël |  | 476 |
+| dont frais de gestion |  | 37 |
+|  | Ressources | 2 384 |
+| Dont subvention État (programme 304) |  | 544 |
+| dont contribution additionnelle de 1,37 % |  | 1 840 |
+| dont produits financiers |  |  |
+| Solde |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1736,9 +1736,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p060-t170 pages=60 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 4 432 |  | 245 636 512 | 245 636 512 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 4 432 |  | 245 636 512 | 245 636 512 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -2894,9 +2894,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
 <!-- tableau id=p094-t170 pages=94 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
-| --- | --- | --- | --- | --- | --- |
-| 48 204 176 |  | 11 174 469 442 | 11 202 481 396 |  | 0 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
+| --- | --- | --- | --- | --- |
+| 48 204 176 |  | 11 174 469 442 | 11 202 481 396 | 0 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

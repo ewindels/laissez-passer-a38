@@ -1113,14 +1113,14 @@ Enfin, le PLF 2027 porte la mise en œuvre progressive de la « convergence soci
 <!-- tableau id=p042-t455 pages=42 -->
 13 – Ingénierie, outils de la gouvernance et expérimentations
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 24 950 635 | 25 550 635 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 949 755 | 4 415 876 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 949 755 | 4 415 876 | 0 |  | 0 |
-| › Dépenses d’intervention | 21 000 880 | 21 134 759 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 21 000 880 | 21 134 759 | 0 |  | 0 |
-| Total | 24 950 635 | 25 550 635 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 24 950 635 | 25 550 635 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 949 755 | 4 415 876 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 949 755 | 4 415 876 | 0 | 0 |
+| › Dépenses d’intervention | 21 000 880 | 21 134 759 | 0 | 0 |
+| › Transferts aux autres collectivités | 21 000 880 | 21 134 759 | 0 | 0 |
+| Total | 24 950 635 | 25 550 635 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 13 visent à soutenir les pratiques innovantes portées soit par le secteur social, et notamment les acteurs associatifs, soit par des services déconcentrés œuvrant dans le champ de la lutte contre la pauvreté et de la cohésion sociale. Ils participent également au financement des développements ou des évolutions des systèmes d’information permettant la mise en œuvre des dispositifs financés par le programme 304.
@@ -1268,17 +1268,17 @@ Le versement d’une SCSP est prévu à l’article 10 de la convention cadre re
 <!-- tableau id=p047-t434 pages=47 -->
 15 – Qualification en travail social
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 177 209 | 4 177 209 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 785 026 | 2 785 026 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 785 026 | 2 785 026 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 392 183 | 1 392 183 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 392 183 | 1 392 183 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 2 651 704 | 2 651 704 | 0 |  | 0 |
-| › Dépenses de personnel | 2 651 704 | 2 651 704 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 651 704 | 2 651 704 | 0 |  | 0 |
-| Total | 6 828 913 | 6 828 913 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 177 209 | 4 177 209 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 785 026 | 2 785 026 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 785 026 | 2 785 026 | 0 | 0 |
+| › Dépenses d’intervention | 1 392 183 | 1 392 183 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 392 183 | 1 392 183 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 2 651 704 | 2 651 704 | 0 | 0 |
+| › Dépenses de personnel | 2 651 704 | 2 651 704 | 0 | 0 |
+| › Rémunérations d’activité | 2 651 704 | 2 651 704 | 0 | 0 |
+| Total | 6 828 913 | 6 828 913 | 0 | 0 |
 <!-- /tableau -->
 
 Les treize diplômes du travail social sont administrés par la Direction générale de la cohésion sociale (DGCS), responsable de la qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité. La qualification en travail social recouvre des actions de développement des ressources pédagogiques nationales et d’appui à la croissance de l’emploi social, qui se déclinent au niveau national et au niveau régional, par l’intermédiaire des services déconcentrés du ministère chargé des solidarités.
@@ -1328,13 +1328,13 @@ Ces crédits sont stables par rapport à la LFI 2026.
 <!-- tableau id=p049-t172 pages=49 -->
 16 – Protection juridique des majeurs
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 891 747 337 | 891 747 337 | 0 |  | 0 |
-| › Dépenses d’intervention | 891 747 337 | 891 747 337 | 0 |  | 0 |
-| › Transferts aux entreprises | 120 142 868 | 120 142 868 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 771 604 469 | 771 604 469 | 0 |  | 0 |
-| Total | 891 747 337 | 891 747 337 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 891 747 337 | 891 747 337 | 0 | 0 |
+| › Dépenses d’intervention | 891 747 337 | 891 747 337 | 0 | 0 |
+| › Transferts aux entreprises | 120 142 868 | 120 142 868 | 0 | 0 |
+| › Transferts aux autres collectivités | 771 604 469 | 771 604 469 | 0 | 0 |
+| Total | 891 747 337 | 891 747 337 | 0 | 0 |
 <!-- /tableau -->
 
 Ces crédits sont destinés au financement des mesures de protection juridique des majeurs (PJM), prononcées par le juge des contentieux de la protection confiées à des professionnels.
@@ -1391,16 +1391,16 @@ Ces crédits sont destinés au financement de l’« Information et soutien aux 
 <!-- tableau id=p050-t541 pages=50 -->
 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 414 622 119 | 414 622 119 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 5 401 577 | 5 401 577 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 469 117 | 469 117 | 0 |  | 0 |
-| › Subventions pour charges de service public | 4 932 460 | 4 932 460 | 0 |  | 0 |
-| › Dépenses d’intervention | 409 220 542 | 409 220 542 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 381 443 244 | 381 443 244 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 27 777 298 | 27 777 298 | 0 |  | 0 |
-| Total | 414 622 119 | 414 622 119 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 414 622 119 | 414 622 119 | 0 | 0 |
+| › Dépenses de fonctionnement | 5 401 577 | 5 401 577 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 469 117 | 469 117 | 0 | 0 |
+| › Subventions pour charges de service public | 4 932 460 | 4 932 460 | 0 | 0 |
+| › Dépenses d’intervention | 409 220 542 | 409 220 542 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 381 443 244 | 381 443 244 | 0 | 0 |
+| › Transferts aux autres collectivités | 27 777 298 | 27 777 298 | 0 | 0 |
+| Total | 414 622 119 | 414 622 119 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 17 du programme 304 financent principalement :
@@ -1668,16 +1668,16 @@ ACTION 22 – Aide exceptionnelle de solidarité 3
 <!-- tableau id=p058-t463 pages=58 -->
 23 – Pacte des Solidarités
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 248 292 359 | 248 292 359 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 497 054 | 1 497 054 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 497 054 | 1 497 054 | 0 |  | 0 |
-| › Dépenses d’intervention | 246 795 305 | 246 795 305 | 0 |  | 0 |
-| › Transferts aux ménages | 29 442 059 | 29 442 059 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 184 917 080 | 184 917 080 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 32 436 166 | 32 436 166 | 0 |  | 0 |
-| Total | 248 292 359 | 248 292 359 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 248 292 359 | 248 292 359 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 497 054 | 1 497 054 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 497 054 | 1 497 054 | 0 | 0 |
+| › Dépenses d’intervention | 246 795 305 | 246 795 305 | 0 | 0 |
+| › Transferts aux ménages | 29 442 059 | 29 442 059 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 184 917 080 | 184 917 080 | 0 | 0 |
+| › Transferts aux autres collectivités | 32 436 166 | 32 436 166 | 0 | 0 |
+| Total | 248 292 359 | 248 292 359 | 0 | 0 |
 <!-- /tableau -->
 
 Le « Pacte des solidarités », qui succède depuis 2024 à la Stratégie nationale de prévention et de lutte contre la pauvreté 2018-2022, se décline en quatre axes :
@@ -2275,14 +2275,14 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p078-t213 pages=78 -->
 12 – Allocations et aides en faveur des personnes handicapées
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 17 270 520 836 | 17 270 520 836 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 866 628 | 1 866 628 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 866 628 | 1 866 628 | 0 |  | 0 |
-| › Dépenses d’intervention | 17 268 654 208 | 17 268 654 208 | 0 |  | 0 |
-| › Transferts aux ménages | 17 268 654 208 | 17 268 654 208 | 0 |  | 0 |
-| Total | 17 270 520 836 | 17 270 520 836 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 17 270 520 836 | 17 270 520 836 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 866 628 | 1 866 628 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 866 628 | 1 866 628 | 0 | 0 |
+| › Dépenses d’intervention | 17 268 654 208 | 17 268 654 208 | 0 | 0 |
+| › Transferts aux ménages | 17 268 654 208 | 17 268 654 208 | 0 | 0 |
+| Total | 17 270 520 836 | 17 270 520 836 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 12 inscrits en PLF 2027 s’élèvent à 17,3 Md€ et couvrent :
@@ -2367,14 +2367,14 @@ La refonte du SI ESAT devrait être achevée au cours du premier semestre 2027. 
 <!-- tableau id=p081-t432 pages=81 -->
 13 – Pilotage du programme et animation des politiques inclusives
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 741 670 | 25 481 737 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 700 000 | 1 700 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 700 000 | 1 700 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 25 041 670 | 23 781 737 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 25 041 670 | 23 781 737 | 0 |  | 0 |
-| Total | 26 741 670 | 25 481 737 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 741 670 | 25 481 737 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 700 000 | 1 700 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 700 000 | 1 700 000 | 0 | 0 |
+| › Dépenses d’intervention | 25 041 670 | 23 781 737 | 0 | 0 |
+| › Transferts aux autres collectivités | 25 041 670 | 23 781 737 | 0 | 0 |
+| Total | 26 741 670 | 25 481 737 | 0 | 0 |
 <!-- /tableau -->
 
 En PLF 2027, 26,7 M€ en AE et 25,5 M€ en CP sont inscrits sur l’action 13. Les crédits inscrits sur l’action 13 concourent au financement de diverses dépenses :
@@ -2941,12 +2941,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p101-t213 pages=101 -->
 23 – Soutien du programme égalité entre les femmes et les hommes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 784 357 | 784 357 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 784 357 | 784 357 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 784 357 | 784 357 | 0 |  | 0 |
-| Total | 784 357 | 784 357 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 784 357 | 784 357 | 0 | 0 |
+| › Dépenses de fonctionnement | 784 357 | 784 357 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 784 357 | 784 357 | 0 | 0 |
+| Total | 784 357 | 784 357 | 0 | 0 |
 <!-- /tableau -->
 
 Le montant des crédits de l’action 23 s’élève à 0,8 M€ en AE et en CP. Cette action finance les dépenses de communication et de sensibilisation, essentiellement au niveau national.
@@ -3056,15 +3056,15 @@ Ces actions concourent notamment à renforcer les conventions régionales issues
 <!-- tableau id=p105-t381 pages=105 -->
 25 – Prévention et lutte contre les violences et la prostitution
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 47 528 047 | 47 528 047 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 157 680 | 157 680 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 157 680 | 157 680 | 0 |  | 0 |
-| › Dépenses d’intervention | 47 370 367 | 47 370 367 | 0 |  | 0 |
-| › Transferts aux ménages | 4 222 320 | 4 222 320 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 43 148 047 | 43 148 047 | 0 |  | 0 |
-| Total | 47 528 047 | 47 528 047 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 47 528 047 | 47 528 047 | 0 | 0 |
+| › Dépenses de fonctionnement | 157 680 | 157 680 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 157 680 | 157 680 | 0 | 0 |
+| › Dépenses d’intervention | 47 370 367 | 47 370 367 | 0 | 0 |
+| › Transferts aux ménages | 4 222 320 | 4 222 320 | 0 | 0 |
+| › Transferts aux autres collectivités | 43 148 047 | 43 148 047 | 0 | 0 |
+| Total | 47 528 047 | 47 528 047 | 0 | 0 |
 <!-- /tableau -->
 
 La prévention et la lutte contre les violences sexistes et sexuelles est une priorité nationale, notamment concrétisée par les mesures adoptées à la suite du Grenelle de lutte contre les violences conjugales et dans le cadre du premier axe du Plan « Toutes et tous égaux » 2023-2027. Le ministère chargé de l’Égalité soutient en premier lieu les associations qui portent les dispositifs d’information, d’orientation et d’accompagnement des femmes victimes de toutes formes de violences, et contribuent à la prise en charge des auteurs de violences conjugales. En 2027, la priorité sera donnée au financement de ces actions pour le repérage, l’accueil et l’orientation des victimes et leur mise en sécurité ainsi que les dispositifs locaux « d’aller vers » dans les territoires pour toucher les femmes isolées. Les crédits de l’action 25 destinés au soutien des dispositifs d’accompagnement des femmes victimes de violences intègrent le maintien du financement consacré depuis 2025 à la mise en œuvre du « Ségur pour tous ».
@@ -3143,14 +3143,14 @@ L’action 25 porte aussi les crédits destinés au financement des actions d’
 <!-- tableau id=p108-t390 pages=108 -->
 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 33 267 350 | 33 267 350 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 499 010 | 499 010 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 499 010 | 499 010 | 0 |  | 0 |
-| › Dépenses d’intervention | 32 768 340 | 32 768 340 | 0 |  | 0 |
-| › Transferts aux ménages | 32 768 340 | 32 768 340 | 0 |  | 0 |
-| Total | 33 267 350 | 33 267 350 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 33 267 350 | 33 267 350 | 0 | 0 |
+| › Dépenses de fonctionnement | 499 010 | 499 010 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 499 010 | 499 010 | 0 | 0 |
+| › Dépenses d’intervention | 32 768 340 | 32 768 340 | 0 | 0 |
+| › Transferts aux ménages | 32 768 340 | 32 768 340 | 0 | 0 |
+| Total | 33 267 350 | 33 267 350 | 0 | 0 |
 <!-- /tableau -->
 
 En PLF 2027, les crédits inscrits sur l’action 26 s’élèvent à 33,3 M€. Ils tiennent compte d’une augmentation du tendanciel de dépense à droits constants de +6,9 M€.

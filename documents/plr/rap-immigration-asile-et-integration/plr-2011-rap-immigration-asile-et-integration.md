@@ -1369,9 +1369,9 @@ ACTION n° 01 : Circulation des étrangers et politique des visas
 <!-- tableau id=p040-t357 pages=40 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement autres que celles de personnel 1 550 000 LFI 2011 : 1,55 M€ en AE et en CP Exécution 2011 : 2,48 M€ en AE et 2,44 en CP |  | 1 767 487 |  | 1 550 000 |  |  | 1 727 930 |
+| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel 1 550 000 LFI 2011 : 1,55 M€ en AE et en CP Exécution 2011 : 2,48 M€ en AE et 2,44 en CP | 1 767 487 | 1 550 000 | 1 727 930 |
 <!-- /tableau -->
 
 <!-- tableau id=p040-t477 pages=40 -->

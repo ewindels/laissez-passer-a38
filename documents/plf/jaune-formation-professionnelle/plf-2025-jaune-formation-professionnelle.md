@@ -1855,20 +1855,20 @@ Les opérations de gestion des contributions fixées par accords des branches pr
 <!-- tableau id=p071-t260 pages=71 -->
 Source : les comptes des OPCO des états statistiques et financiers COLLECTE DES CONTRIBUTIONS CONVENTIONNELLES PAR LES OPCO
 
-| Montant collecté au titre de 2023 (en M€) | Montant collecté au titre de 2023 (en M€) | Montant collecté au titre de 2023 (en M€) | Montant collecté au titre de 2022 (en M€) | Montant collecté au titre de 2022 (en M€) | % des fonds gérées | % des fonds gérées |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFDAS |  | 54 ,3 |  | 50,8 |  | 8,46 |
-| AKTO |  | 42,9 |  | 43,3 |  | 2,84 |
-| ATLAS |  | 55,2 |  | 46,0 |  | 4,10 |
-| Constructys |  | 77,2 |  | 72,2 |  | 6,21 |
-| L’Opcommerce |  | 4,1 |  | 4,2 |  | 0,41 |
-| OCAPIAT |  | 13 |  | 11,1 |  | 1,40 |
-| OPCO 2i |  | 13,2 |  | 12,6 |  | 0,84 |
-| OPCO EP |  | 86,8 |  | 84,9 |  | 4,26 |
-| Mobilités |  | 45,4 |  | 39 |  | 4,41 |
-| OPCO santé |  | 96,7 |  | 86,4 |  | 18,29 |
-| Uniformation |  | 121 |  | 117,8 |  | 36,3 |
-| TOTAL |  | 609,8 |  | 568,2 |  | 5,02 |
+| Montant collecté au titre de 2023 (en M€) | Montant collecté au titre de 2023 (en M€) | Montant collecté au titre de 2022 (en M€) | % des fonds gérées |
+| --- | --- | --- | --- |
+| AFDAS | 54 ,3 | 50,8 | 8,46 |
+| AKTO | 42,9 | 43,3 | 2,84 |
+| ATLAS | 55,2 | 46,0 | 4,10 |
+| Constructys | 77,2 | 72,2 | 6,21 |
+| L’Opcommerce | 4,1 | 4,2 | 0,41 |
+| OCAPIAT | 13 | 11,1 | 1,40 |
+| OPCO 2i | 13,2 | 12,6 | 0,84 |
+| OPCO EP | 86,8 | 84,9 | 4,26 |
+| Mobilités | 45,4 | 39 | 4,41 |
+| OPCO santé | 96,7 | 86,4 | 18,29 |
+| Uniformation | 121 | 117,8 | 36,3 |
+| TOTAL | 609,8 | 568,2 | 5,02 |
 <!-- /tableau -->
 
 Source :  états statistiques et financiers 2023 Le montant des contributions conventionnelles fixées par accords des branches professionnelles et versées par les entreprises de chaque branche concernée s’élève en 2023 à près de 610 M€ soit 5 % des fonds gérés des OPCO. Deux OPCO ont recours fortement à ces contributions conventionnelles : Uniformation avec un montant de 121 M€ correspondant à 20 % des contributions conventionnelles des 11 OPCO et 36 % de ses fonds gérés, et l’OPCO santé avec un montant de 86 M€ soit 14 % des contributions des 11 OPCO et 14,4 % de ses fonds gérés. A l’inverse, l’OPCOMMERCE et OPCO 2i ne recourent quasiment pas aux contributions conventionnelles. Cette disparité est liée aux décisions des branches d’instituer ou non des contributions supplémentaires et peut également être due au besoin de financer des formations obligatoires propres à certains secteurs d’activité, mais qui ne peuvent être financées dans le cadre du plan de développement des compétences des entreprises de moins de 50 salariés.
@@ -1881,20 +1881,20 @@ Source :  états statistiques et financiers 2023 Le montant des contributions co
 <!-- tableau id=p072-t122 pages=72 -->
 En million d’euros
 
-| Produits › 2022 | Produits › 2022 | Produits › 2022 | 2023 | % | Dont aides de l'Etat › 2022 | Dont aides de l'Etat › 2023 | Dont aides de l'Etat › % | Charges de formation › 2022 | Charges de formation › 2023 | Charges de formation › % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AFDAS |  | 26,0 | 26,1 | 0% | 0,6 | 0,6 | -201% | 22,7 | 24,1 | 6% |
-| AKTO |  | 327,0 | 259,3 | -21% | 85,0 | 145,7 | 71% | 322,5 | 253,6 | -21% |
-| ATLAS |  | 77,4 | 47,9 | -38% | 10,8 | 18,9 | 76% | 77,0 | 46,9 | -39% |
-| Constructys |  | 37,0 | 31,6 | -15% | 32,0 | 29,8 | -7% | 36,7 | 31,7 | -14% |
-| L’Opcommerce |  | 81,8 | 20,5 | -75% | -65,5 10,0 |  | -115% | 82,3 | 19,3 | -77% |
-| OCAPIAT |  | 227,8 | 210,5 | -8% | 3,1 | 8,5 | 173% | 221,6 | 217,2 | -2% |
-| OPCO 2i |  | 358,2 | 285,5 | -20% | 19,2 | 47,8 | 149% | 369,9 | 272,2 | -26% |
-| OPCO EP |  | 67,9 | 32,2 | -53% | 0,9 | 0,4 | -55% | 61,3 | 38,2 | -38% |
-| Mobilités |  | 152,5 | 158,7 | 4% | -33,3 |  | - | 147,4 | 155,0 | 5% |
-| OPCO Santé |  | 202,6 | 216,3 | 7% | -- |  | - | 193,8 | 203,4 | 5% |
-| Uniformation |  | 25,1 | 23,4 | -7% | -70,3 |  | - | 23,7 | 22,2 | -6% |
-| TOTAL |  | 1583,2 | 1312,0 | -17% | 85,0 | 365,3 | 330% | 1558,9 | 1283,8 | -18% |
+| Produits › 2022 | Produits › 2022 | 2023 | % | Dont aides de l'Etat › 2022 | Dont aides de l'Etat › 2023 | Dont aides de l'Etat › % | Charges de formation › 2022 | Charges de formation › 2023 | Charges de formation › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AFDAS | 26,0 | 26,1 | 0% | 0,6 | 0,6 | -201% | 22,7 | 24,1 | 6% |
+| AKTO | 327,0 | 259,3 | -21% | 85,0 | 145,7 | 71% | 322,5 | 253,6 | -21% |
+| ATLAS | 77,4 | 47,9 | -38% | 10,8 | 18,9 | 76% | 77,0 | 46,9 | -39% |
+| Constructys | 37,0 | 31,6 | -15% | 32,0 | 29,8 | -7% | 36,7 | 31,7 | -14% |
+| L’Opcommerce | 81,8 | 20,5 | -75% | -65,5 10,0 |  | -115% | 82,3 | 19,3 | -77% |
+| OCAPIAT | 227,8 | 210,5 | -8% | 3,1 | 8,5 | 173% | 221,6 | 217,2 | -2% |
+| OPCO 2i | 358,2 | 285,5 | -20% | 19,2 | 47,8 | 149% | 369,9 | 272,2 | -26% |
+| OPCO EP | 67,9 | 32,2 | -53% | 0,9 | 0,4 | -55% | 61,3 | 38,2 | -38% |
+| Mobilités | 152,5 | 158,7 | 4% | -33,3 |  | - | 147,4 | 155,0 | 5% |
+| OPCO Santé | 202,6 | 216,3 | 7% | -- |  | - | 193,8 | 203,4 | 5% |
+| Uniformation | 25,1 | 23,4 | -7% | -70,3 |  | - | 23,7 | 22,2 | -6% |
+| TOTAL | 1583,2 | 1312,0 | -17% | 85,0 | 365,3 | 330% | 1558,9 | 1283,8 | -18% |
 <!-- /tableau -->
 
 Source : les comptes des OPCO des états statistiques et financiers Les charges de formation de la section « versements volontaires » ont diminué en 2023 à 1,3 Md€, soit une baisse de 18 % par rapport à 2022. Cette section de financement des OPCO a été financée notamment par les contributions librement consenties par l’entreprise envers son OPCO afin de financer davantage d’actions de formation. Ces fonds ne sont pas mutualisés. Des aides diverses entrent aussi en jeu, en provenance de l’Etat à hauteur de 365 M€ en 2023, et des Régions et collectivités territoriales à hauteur de 65 M€. Les dépenses sont affectées au plan de développement des compétences, de la VAE, au titre des actions de formation des demandeurs d’emploi ou au titre des actions de reconversion ou de promotion par l’alternance. LES NOUVELLES CONVENTIONS D’OBECTIFS ET DE MOYENS AVEC L’ETAT 2023-2025
@@ -2446,27 +2446,27 @@ Alpes Côte d’Azur (-20,0 %). A l’inverse, elles progressent fortement en Gu
 <!-- tableau id=p094-t127 pages=94 -->
 TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2023 (EN M€)
 
-| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des actifs occupés | Dépenses de fonctionnement* › Autres dépenses › *** | Dépenses de rémunération | Dépenses de rémunération | Dépenses d'investissement **** | Dépenses d'investissement **** | Ensemble | Ensemble |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Auvergne-Rhône-Alpes |  | 88,0 |  | 84,7 | 0,1 | 3,3 |  | 42,4 |  | 1,6 |  | 132,0 |
-|  | Bourgogne-Franche-Comté |  | 107,9 |  | 96,6 | 2,3 | 8,9 |  | 54,1 |  | 0,0 |  | 162,0 |
-|  | Bretagne |  | 94,6 |  | 94,5 | 0,0 | 0,1 |  | 6,2 |  | 0,2 |  | 101,0 |
-|  | Centre-Val de Loire |  | 100,0 |  | 79,2 | 0,6 | 20,2 |  | 51,7 |  | 2,1 |  | 153,8 |
-|  | Corse |  | 15,5 |  | 14,6 | 0,9 | 0,0 |  | 0,1 |  | 0,1 |  | 15,7 |
-|  | Grand Est |  | 187,1 |  | 156,0 | 3,0 | 28,1 |  | 60,5 |  | 2,0 |  | 249,6 |
-|  | Hauts-de-France |  | 217,4 |  | 203,7 | 0,0 | 13,7 |  | 145,4 |  | 2,3 |  | 365,1 |
-|  | Île-de-France |  | 434,3 |  | 410,3 | 4,5 | 19,5 |  | 164,7 |  | 0,4 |  | 599,5 |
-|  | Normandie |  | 144,8 |  | 133,2 | 0,0 | 11,6 |  | 71,7 |  | 0,4 |  | 216,8 |
-|  | Nouvelle-Aquitaine |  | 153,0 |  | 146,2 | 5,2 | 1,7 |  | 79,4 |  | 0,3 |  | 232,7 |
-|  | Occitanie |  | 155,2 |  | 128,8 | 0,1 | 26,3 |  | 82,2 |  | 1,3 |  | 238,7 |
-|  | Pays de la Loire |  | 79,3 |  | 72,1 | 1,4 | 5,7 |  | 36,0 |  | 0,0 |  | 115,2 |
-|  | Provence-Alpes-Côte d'Azur |  | 64,0 |  | 43,3 | 1,5 | 19,2 |  | 40,4 |  | 0,7 |  | 105,1 |
-|  | Guadeloupe |  | 33,9 |  | 15,6 | 0,0 | 18,3 |  | 9,0 |  | 0,2 |  | 43,1 |
-|  | Guyane |  | 10,9 |  | 3,1 | 0,0 | 7,8 |  | 1,8 |  | 0,7 |  | 13,4 |
-|  | La Réunion |  | 46,6 |  | 30,7 | 0,0 | 15,9 |  | 11,8 |  | 1,6 |  | 60,0 |
-|  | Martinique |  | 18,9 |  | 18,7 | 0,0 | 0,1 |  | 0,2 |  | 2,7 |  | 21,8 |
-|  | Ensemble |  | 1951,4 |  | 1731,2 | 19,6 | 200,6 |  | 857,5 |  | 16,6 |  | 2825,4 |
-|  | Structure (en %) |  | 69,1 |  | 61,3 | 0,7 | 7,1 |  | 30,3 |  | 0,6 |  | 100,0 |
+| Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des actifs occupés | Dépenses de fonctionnement* › Autres dépenses › *** | Dépenses de rémunération | Dépenses d'investissement **** | Ensemble |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Auvergne-Rhône-Alpes | 88,0 | 84,7 | 0,1 | 3,3 | 42,4 | 1,6 | 132,0 |
+| Bourgogne-Franche-Comté | 107,9 | 96,6 | 2,3 | 8,9 | 54,1 | 0,0 | 162,0 |
+| Bretagne | 94,6 | 94,5 | 0,0 | 0,1 | 6,2 | 0,2 | 101,0 |
+| Centre-Val de Loire | 100,0 | 79,2 | 0,6 | 20,2 | 51,7 | 2,1 | 153,8 |
+| Corse | 15,5 | 14,6 | 0,9 | 0,0 | 0,1 | 0,1 | 15,7 |
+| Grand Est | 187,1 | 156,0 | 3,0 | 28,1 | 60,5 | 2,0 | 249,6 |
+| Hauts-de-France | 217,4 | 203,7 | 0,0 | 13,7 | 145,4 | 2,3 | 365,1 |
+| Île-de-France | 434,3 | 410,3 | 4,5 | 19,5 | 164,7 | 0,4 | 599,5 |
+| Normandie | 144,8 | 133,2 | 0,0 | 11,6 | 71,7 | 0,4 | 216,8 |
+| Nouvelle-Aquitaine | 153,0 | 146,2 | 5,2 | 1,7 | 79,4 | 0,3 | 232,7 |
+| Occitanie | 155,2 | 128,8 | 0,1 | 26,3 | 82,2 | 1,3 | 238,7 |
+| Pays de la Loire | 79,3 | 72,1 | 1,4 | 5,7 | 36,0 | 0,0 | 115,2 |
+| Provence-Alpes-Côte d'Azur | 64,0 | 43,3 | 1,5 | 19,2 | 40,4 | 0,7 | 105,1 |
+| Guadeloupe | 33,9 | 15,6 | 0,0 | 18,3 | 9,0 | 0,2 | 43,1 |
+| Guyane | 10,9 | 3,1 | 0,0 | 7,8 | 1,8 | 0,7 | 13,4 |
+| La Réunion | 46,6 | 30,7 | 0,0 | 15,9 | 11,8 | 1,6 | 60,0 |
+| Martinique | 18,9 | 18,7 | 0,0 | 0,1 | 0,2 | 2,7 | 21,8 |
+| Ensemble | 1951,4 | 1731,2 | 19,6 | 200,6 | 857,5 | 16,6 | 2825,4 |
+| Structure (en %) | 69,1 | 61,3 | 0,7 | 7,1 | 30,3 | 0,6 | 100,0 |
 <!-- /tableau -->
 
 Note : les données 2023 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les Régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. *** Comprend les dépenses d'orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses de formation professionnelle non ventilées par type de public. **** achats de biens durables et immobiliers, rénovations importantes. Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte. Les dépenses allouées à la formation professionnelle continue se décomposent en dépenses de fonctionnement25 (1 951 M€, soit 69,1 % du total, tableau 4), dépenses de rémunération des stagiaires (858 M€, soit 30,3 % du total) et dépenses d’investissement26 (17 M€, soit 0,6 %).
@@ -2491,26 +2491,26 @@ Enfin, les autres dépenses de fonctionnement (201 M€), qui couvrent les dépe
 <!-- tableau id=p095-t150 pages=95 -->
 POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2023
 
-| Région | Région | Montant (en M€) | Montant (en M€) | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble | Répartition par type de formation (en %) › Ensemble |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  |  | 84,7 | 45,5 |  | 6,6 |  | 47,9 |  | 100,0 |
-| + |  |  | 96,6 | 38,1 |  | 1,1 |  | 60,8 |  | 100,0 |
-| + |  |  | 94,5 | 20,5 |  | 0,0 |  | 79,5 |  | 100,0 |
-| + |  |  | 79,2 | 32,1 |  | 1,4 |  | 66,5 |  | 100,0 |
-|  |  |  | 14,6 | 100,0 |  | 0,0 |  | 0,0 |  | 100,0 |
-|  |  |  | 156,0 | 44,0 |  | 5,8 |  | 50,2 |  | 100,0 |
-|  |  |  | 203,7 | 30,8 |  | 10,5 |  | 58,7 |  | 100,0 |
-|  |  |  | 410,3 | 17,6 |  | 2,2 |  | 80,2 |  | 100,0 |
-|  |  |  | 133,2 | 47,0 |  | 1,7 |  | 51,3 |  | 100,0 |
-|  |  |  | 146,2 | 16,7 |  | 5,2 |  | 78,1 |  | 100,0 |
-|  |  |  | 128,8 | 21,7 |  | 7,5 |  | 70,8 |  | 100,0 |
-|  |  |  | 72,1 | 22,1 |  | 14,8 |  | 63,1 |  | 100,0 |
-|  |  |  | 43,3 | 1,4 |  | 19,7 |  | 78,9 |  | 100,0 |
-| Guadeloupe Guyane La Réunion Martinique |  |  | 15,6 | 0,0 |  | 9,0 |  | 91,0 |  | 100,0 |
-| + |  |  | 3,1 | 20,0 |  | 73,3 |  | 6,7 |  | 100,0 |
-| + |  |  | 30,7 | 41,7 |  | 2,0 |  | 56,3 |  | 100,0 |
-| + |  |  | 18,7 | 52,4 |  | 42,8 |  | 4,8 |  | 100,0 |
-|  | Ensemble |  | 1731,2 | 28,5 |  | 5,7 |  | 65,8 |  | 100,0 |
+| Région | Région | Montant (en M€) | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble |
+| --- | --- | --- | --- | --- | --- | --- |
+| Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 84,7 | 45,5 | 6,6 | 47,9 | 100,0 |
+| + |  | 96,6 | 38,1 | 1,1 | 60,8 | 100,0 |
+| + |  | 94,5 | 20,5 | 0,0 | 79,5 | 100,0 |
+| + |  | 79,2 | 32,1 | 1,4 | 66,5 | 100,0 |
+|  |  | 14,6 | 100,0 | 0,0 | 0,0 | 100,0 |
+|  |  | 156,0 | 44,0 | 5,8 | 50,2 | 100,0 |
+|  |  | 203,7 | 30,8 | 10,5 | 58,7 | 100,0 |
+|  |  | 410,3 | 17,6 | 2,2 | 80,2 | 100,0 |
+|  |  | 133,2 | 47,0 | 1,7 | 51,3 | 100,0 |
+|  |  | 146,2 | 16,7 | 5,2 | 78,1 | 100,0 |
+|  |  | 128,8 | 21,7 | 7,5 | 70,8 | 100,0 |
+|  |  | 72,1 | 22,1 | 14,8 | 63,1 | 100,0 |
+|  |  | 43,3 | 1,4 | 19,7 | 78,9 | 100,0 |
+| Guadeloupe Guyane La Réunion Martinique |  | 15,6 | 0,0 | 9,0 | 91,0 | 100,0 |
+| + |  | 3,1 | 20,0 | 73,3 | 6,7 | 100,0 |
+| + |  | 30,7 | 41,7 | 2,0 | 56,3 | 100,0 |
+| + |  | 18,7 | 52,4 | 42,8 | 4,8 | 100,0 |
+|  | Ensemble | 1731,2 | 28,5 | 5,7 | 65,8 | 100,0 |
 <!-- /tableau -->
 
 Note : les données 2023 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les Régions. * La Corse ne ventile pas ses dépenses de fonctionnement par type de formation. Elle alloue l’intégralité de ses dépenses à la catégorie « formation d’insertion sociale et professionnelle ». Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte. Au sein des formations destinées aux personnes en recherche d’emploi, on distingue les formations certifiantes27, les formations professionnalisantes28 et les formations d’insertion sociale et professionnelle29.
@@ -4563,19 +4563,19 @@ d’État
 Sources : Enquête annuelle Formation, DGAFP-SDessi ; Siasp, Insee. Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger. Les ministères de la Justice et de la Culture intègrent les effectifs en formation de certains EPA (établissements publics à caractère administratif), dont ceux de l'École nationale de la magistrature et du musée du Louvre, par exemple. Note : Ces données ne sont pas comparables à celles publiées l'année précédente pour 2021 en raison de changements de périmètre dans certains ministères, notamment dans l'Éducation nationale (voir Définitions et méthode). Lecture : En 2022, les agents de catégorie B ont suivi en moyenne 9,0 jours de formation, dont 5,2 jours pour de la formation statutaire et 3,8 jours pour la formation professionnelle.
 
 <!-- tableau id=p161-t510 pages=161 -->
-|  |  | Formation › Nombre de jours | statutaire › Nombre moyen de jours par agent | statutaire › Nombre moyen de jours par agent | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre moyen de jours par agent | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Femmes | 861 500 |  | 1,1 | 1 646 800 | 2,1 | 2 508 300 | 3,3 |
-| › Catégorie A | Hommes | 521 100 |  | 1,5 | 759 900 | 2,1 | 1 280 900 | 3,6 |
-|  | Ensembl e | 1 382 600 |  | 1,2 | 2 406 600 | 2,1 | 3 789 200 | 3,4 |
-|  | Femmes | 638 800 |  | 5,2 | 458 200 | 3,7 | 1 097 000 | 9,0 |
-| › Catégorie B | Hommes | 782 300 |  | 5,2 | 573 600 | 3,8 | 1 355 900 | 8,9 |
-|  | Ensembl e | 1 421 100 |  | 5,2 | 1 031 800 | 3,8 | 2 452 900 | 9,0 |
-|  | Femmes | 329 500 |  | 1,9 | 314 400 | 1,8 | 643 900 | 3,6 |
-| › Catégorie C et ouvriers d’État | Hommes | 368 900 |  | 3,7 | 308 600 | 3,1 | 677 500 | 6,7 |
-|  | Ensembl e | 698 400 |  | 2,5 | 623 100 | 2,2 | 1 321 500 | 4,7 |
-|  | Femmes | 1 829 900 |  | 1,7 | 2 419 300 | 2,3 | 4 249 200 | 4,0 |
-| › Ensemble | Hommes Ensembl e | 1 672 300 3 502 200 |  | 2,8 2,1 | 1 642 100 4 061 500 | 2,7 2,4 | 3 314 400 7 563 600 | 5,5 4,5 |
+|  |  | Formation › Nombre de jours | statutaire › Nombre moyen de jours par agent | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre moyen de jours par agent | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Femmes | 861 500 | 1,1 | 1 646 800 | 2,1 | 2 508 300 | 3,3 |
+| › Catégorie A | Hommes | 521 100 | 1,5 | 759 900 | 2,1 | 1 280 900 | 3,6 |
+|  | Ensembl e | 1 382 600 | 1,2 | 2 406 600 | 2,1 | 3 789 200 | 3,4 |
+|  | Femmes | 638 800 | 5,2 | 458 200 | 3,7 | 1 097 000 | 9,0 |
+| › Catégorie B | Hommes | 782 300 | 5,2 | 573 600 | 3,8 | 1 355 900 | 8,9 |
+|  | Ensembl e | 1 421 100 | 5,2 | 1 031 800 | 3,8 | 2 452 900 | 9,0 |
+|  | Femmes | 329 500 | 1,9 | 314 400 | 1,8 | 643 900 | 3,6 |
+| › Catégorie C et ouvriers d’État | Hommes | 368 900 | 3,7 | 308 600 | 3,1 | 677 500 | 6,7 |
+|  | Ensembl e | 698 400 | 2,5 | 623 100 | 2,2 | 1 321 500 | 4,7 |
+|  | Femmes | 1 829 900 | 1,7 | 2 419 300 | 2,3 | 4 249 200 | 4,0 |
+| › Ensemble | Hommes Ensembl e | 1 672 300 3 502 200 | 2,8 2,1 | 1 642 100 4 061 500 | 2,7 2,4 | 3 314 400 7 563 600 | 5,5 4,5 |
 <!-- /tableau -->
 
 <!-- p. 162 -->
@@ -5064,35 +5064,35 @@ La répartition des formations par durée est légèrement différente de 2022 (
 <!-- entete-page: PLF 2025 Formation professionnelle 181 -->
 
 <!-- tableau id=p181-t089 pages=181 -->
-| Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Opco | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Financement par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Entrées en 2023 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Auvergne-Rhône-Alpes |  |  | 12 800 |  |  | 54 000 |  |  | 4 300 |  |  | 1 500 |  |  | 400 |  |  | 3 000 |  |  | 33 900 |  |  | 3 200 |  |  | 113 200 |
-| › Bourgogne-Franche-Comté |  |  | 17 100 |  |  | 8 800 |  |  | 1 200 |  |  | 800 |  |  | <100 |  |  | 700 |  |  | 8 800 |  |  | 1000 |  |  | 38 400 |
-| › Bretagne |  |  | 32 800 |  |  | 9 300 |  |  | 2 900 |  |  | 1 400 |  |  | 100 |  |  | 1 400 |  |  | 12 600 |  |  | 2 300 |  |  | 62 800 |
-| › Centre-Val de Loire |  |  | 20 200 |  |  | 8 500 |  |  | 1 100 |  |  | 700 |  |  | 100 |  |  | 600 |  |  | 9 400 |  |  | 800 |  |  | 41 400 |
-| › Corse |  |  | 2 200 |  |  | 1 100 |  |  | <100 |  |  | 100 |  |  | <100 |  |  | 100 |  |  | 1 000 |  |  | 200 |  |  | 4 700 |
-| › Grand Est |  |  | 26 100 |  |  | 30 500 |  |  | 2 600 |  |  | 1 300 |  |  | 100 |  |  | 1 300 |  |  | 17 700 |  |  | 2 000 |  |  | 81 500 |
-| › Hauts-de-France |  |  | 63 500 |  |  | 24 400 |  |  | 6 400 |  |  | 4 800 |  |  | 100 |  |  | 1000 |  |  | 21 500 |  |  | 3 600 |  |  | 125 200 |
-| › Ile-de-France |  |  | 62 300 |  |  | 44 400 |  |  | 9 500 |  |  | 6 900 |  |  | 2 400 |  |  | 5 200 |  |  | 63 100 |  |  | 4 800 |  |  | 198 500 |
-| › Normandie |  |  | 24 400 |  |  | 11 800 |  |  | 2 200 |  |  | 1 000 |  |  | 100 |  |  | 700 |  |  | 11 800 |  |  | 1 400 |  |  | 53 400 |
-| › Nouvelle Aquitaine |  |  | 31 200 |  |  | 26 400 |  |  | 5 500 |  |  | 1 400 |  |  | 100 |  |  | 1 700 |  |  | 22 500 |  |  | 3 500 |  |  | 92 200 |
-| › Occitanie |  |  | 30 700 |  |  | 28 700 |  |  | 3 400 |  |  | 3 400 |  |  | 200 |  |  | 1 600 |  |  | 26 200 |  |  | 3 700 |  |  | 97 900 |
-| › Pays-de-la-Loire |  |  | 14 500 |  |  | 11 600 |  |  | 3 300 |  |  | 1 500 |  |  | 100 |  |  | 1 800 |  |  | 15 100 |  |  | 1 500 |  |  | 49 300 |
-| › Provence-Alpes-Côte d'Azur |  |  | 12 700 |  |  | 44 200 |  |  | 3 500 |  |  | 2 000 |  |  | 200 |  |  | 1 700 |  |  | 25 000 |  |  | 5 400 |  |  | 94 700 |
-| › France métropolitaine |  |  | 350 500 |  |  | 303 800 |  |  | 45 900 |  |  | 26 700 |  |  | 3 800 |  |  | 20 600 |  |  | 268 600 |  |  | 33 400 |  |  | 1 053 300 |
-| › Guadeloupe |  |  | 1 400 |  |  | 4 900 |  |  | 300 |  |  | 200 |  |  | <100 |  |  | 100 |  |  | 1 200 |  |  | 100 |  |  | 8 200 |
-| › Guyane |  |  | 900 |  |  | 4 800 |  |  | 100 |  |  | 200 |  |  | - |  |  | <100 |  |  | 400 |  |  | <100 |  |  | 6 400 |
-| › La Réunion |  |  | 6 000 |  |  | 13 300 |  |  | 500 |  |  | 800 |  |  | <100 |  |  | 200 |  |  | 3 300 |  |  | 500 |  |  | 24 500 |
-| › Martinique (5) |  |  | 100 |  |  | 7 700 |  |  | 200 |  |  | 100 |  |  | <100 |  |  | <100 |  |  | 1 100 |  |  | 100 |  |  | 9 400 |
-| › Mayotte |  |  | 600 |  |  | 1 200 |  |  | 300 |  |  | 200 |  |  | - |  |  | <100 |  |  | <100 |  |  | <100 |  |  | 2 400 |
-| › DROM |  |  | 9 000 |  |  | 31 800 |  |  | 1 500 |  |  | 1 500 |  |  | <100 |  |  | 400 |  |  | 6 000 |  |  | 700 |  |  | 50 900 |
-| › FRANCE |  |  | 359 500 |  |  | 335 600 |  |  | 47 400 |  |  | 28 100 |  |  | 3 800 |  |  | 21 000 |  |  | 274 600 |  |  | 34 100 |  |  | 1 104 200 |
-| › Part dans l’ensemble des entrées (hors CPF 43,3% non cofinancé par France Travail) |  |  |  |  |  | 40,5% |  |  | 5,7% |  |  | 3,4% |  |  | 0,5% |  |  | 2,5% |  |  | - |  |  | 4,1% |  |  | 100,0% |
-| › Entrées en 2022 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › France |  |  | 373 500 |  |  | 359 400 |  |  | 47 000 |  |  | 29 600 |  |  | 3 000 |  |  | 17 500 |  |  | 409 600 |  |  | 27 800 |  |  | 1 267300 |
-| › Part dans l’ensemble des entrées (hors CPF 43,6% non cofinancés par France Travail) |  |  |  |  |  | 41,9% |  |  | 5,5% |  |  | 3,5% |  |  | 0,3% |  |  | 2,0% |  |  | - |  |  | 3,2% |  |  | 100,0% |
-| Évolution du nombre d’entrées en -4% formation entre 2022 et 2023 |  |  |  |  |  | -7% |  |  | 1% |  |  | -5% |  |  | 28% |  |  | 20% |  |  | -33% |  |  | 24% |  |  | -13% |
+| Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Opco | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Financement par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2023 par commanditaire de la formation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Entrées en 2023 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Auvergne-Rhône-Alpes | 12 800 |  | 54 000 |  | 4 300 |  | 1 500 |  | 400 |  | 3 000 |  | 33 900 |  | 3 200 |  | 113 200 |
+| › Bourgogne-Franche-Comté | 17 100 |  | 8 800 |  | 1 200 |  | 800 |  | <100 |  | 700 |  | 8 800 |  | 1000 |  | 38 400 |
+| › Bretagne | 32 800 |  | 9 300 |  | 2 900 |  | 1 400 |  | 100 |  | 1 400 |  | 12 600 |  | 2 300 |  | 62 800 |
+| › Centre-Val de Loire | 20 200 |  | 8 500 |  | 1 100 |  | 700 |  | 100 |  | 600 |  | 9 400 |  | 800 |  | 41 400 |
+| › Corse | 2 200 |  | 1 100 |  | <100 |  | 100 |  | <100 |  | 100 |  | 1 000 |  | 200 |  | 4 700 |
+| › Grand Est | 26 100 |  | 30 500 |  | 2 600 |  | 1 300 |  | 100 |  | 1 300 |  | 17 700 |  | 2 000 |  | 81 500 |
+| › Hauts-de-France | 63 500 |  | 24 400 |  | 6 400 |  | 4 800 |  | 100 |  | 1000 |  | 21 500 |  | 3 600 |  | 125 200 |
+| › Ile-de-France | 62 300 |  | 44 400 |  | 9 500 |  | 6 900 |  | 2 400 |  | 5 200 |  | 63 100 |  | 4 800 |  | 198 500 |
+| › Normandie | 24 400 |  | 11 800 |  | 2 200 |  | 1 000 |  | 100 |  | 700 |  | 11 800 |  | 1 400 |  | 53 400 |
+| › Nouvelle Aquitaine | 31 200 |  | 26 400 |  | 5 500 |  | 1 400 |  | 100 |  | 1 700 |  | 22 500 |  | 3 500 |  | 92 200 |
+| › Occitanie | 30 700 |  | 28 700 |  | 3 400 |  | 3 400 |  | 200 |  | 1 600 |  | 26 200 |  | 3 700 |  | 97 900 |
+| › Pays-de-la-Loire | 14 500 |  | 11 600 |  | 3 300 |  | 1 500 |  | 100 |  | 1 800 |  | 15 100 |  | 1 500 |  | 49 300 |
+| › Provence-Alpes-Côte d'Azur | 12 700 |  | 44 200 |  | 3 500 |  | 2 000 |  | 200 |  | 1 700 |  | 25 000 |  | 5 400 |  | 94 700 |
+| › France métropolitaine | 350 500 |  | 303 800 |  | 45 900 |  | 26 700 |  | 3 800 |  | 20 600 |  | 268 600 |  | 33 400 |  | 1 053 300 |
+| › Guadeloupe | 1 400 |  | 4 900 |  | 300 |  | 200 |  | <100 |  | 100 |  | 1 200 |  | 100 |  | 8 200 |
+| › Guyane | 900 |  | 4 800 |  | 100 |  | 200 |  | - |  | <100 |  | 400 |  | <100 |  | 6 400 |
+| › La Réunion | 6 000 |  | 13 300 |  | 500 |  | 800 |  | <100 |  | 200 |  | 3 300 |  | 500 |  | 24 500 |
+| › Martinique (5) | 100 |  | 7 700 |  | 200 |  | 100 |  | <100 |  | <100 |  | 1 100 |  | 100 |  | 9 400 |
+| › Mayotte | 600 |  | 1 200 |  | 300 |  | 200 |  | - |  | <100 |  | <100 |  | <100 |  | 2 400 |
+| › DROM | 9 000 |  | 31 800 |  | 1 500 |  | 1 500 |  | <100 |  | 400 |  | 6 000 |  | 700 |  | 50 900 |
+| › FRANCE | 359 500 |  | 335 600 |  | 47 400 |  | 28 100 |  | 3 800 |  | 21 000 |  | 274 600 |  | 34 100 |  | 1 104 200 |
+| › Part dans l’ensemble des entrées (hors CPF 43,3% non cofinancé par France Travail) |  |  | 40,5% |  | 5,7% |  | 3,4% |  | 0,5% |  | 2,5% |  | - |  | 4,1% |  | 100,0% |
+| › Entrées en 2022 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › France | 373 500 |  | 359 400 |  | 47 000 |  | 29 600 |  | 3 000 |  | 17 500 |  | 409 600 |  | 27 800 |  | 1 267300 |
+| › Part dans l’ensemble des entrées (hors CPF 43,6% non cofinancés par France Travail) |  |  | 41,9% |  | 5,5% |  | 3,5% |  | 0,3% |  | 2,0% |  | - |  | 3,2% |  | 100,0% |
+| Évolution du nombre d’entrées en -4% formation entre 2022 et 2023 |  |  | -7% |  | 1% |  | -5% |  | 28% |  | 20% |  | -33% |  | 24% |  | -13% |
 <!-- /tableau -->
 
 <!-- p. 182 -->

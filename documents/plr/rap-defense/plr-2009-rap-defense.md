@@ -11548,10 +11548,10 @@ AU TITRE DE L’EXERCICE  2009
 <!-- tableau id=p283-t237 pages=283 -->
 ACTION n° 02 : Fonction de contrôle
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 26 906 028 | 1 374 133 |  | 28 280 161 |  | 23 059 984 |  | 413 213 |  | 23 473 197 |
-| Crédits de paiement 26 906 028 1 374 133 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 28 280 161 |  | 23 059 984 |  | 487 788 |  | 23 547 772 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 26 906 028 | 1 374 133 | 28 280 161 | 23 059 984 | 413 213 | 23 473 197 |
+| Crédits de paiement 26 906 028 1 374 133 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 28 280 161 | 23 059 984 | 487 788 | 23 547 772 |
 <!-- /tableau -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
@@ -11884,14 +11884,14 @@ Pour les produits de cessions de biens mobiliers, l’écart s’explique par un
 <!-- tableau id=p292-t311 pages=292 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux entreprises |  |  |  | -71 249 |  |  | 3 626 557 |
-| Transferts aux collectivités territoriales |  |  |  | 449 470 |  | 17 242 000 | 3 358 233 |
-| Transferts aux autres collectivités |  |  | 4 | 242 971 |  |  | 1 600 870 |
-| Catégorie | Autorisations |  |  | Crédits |  |  |  |
-|  | d’engagement |  |  | de paiement |  |  |  |
-| Transferts aux collectivités territoriales |  |  |  | 17 | 242 | 000 |  |
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Consommation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Transferts aux entreprises |  |  | -71 249 |  |  | 3 626 557 |
+| Transferts aux collectivités territoriales |  |  | 449 470 |  | 17 242 000 | 3 358 233 |
+| Transferts aux autres collectivités |  | 4 | 242 971 |  |  | 1 600 870 |
+| Catégorie | Autorisations |  | Crédits |  |  |  |
+|  | d’engagement |  | de paiement |  |  |  |
+| Transferts aux collectivités territoriales |  |  | 17 | 242 | 000 |  |
 <!-- /tableau -->
 
 ###### TRANSFERT AUX ENTREPRISES, COLLECTIVITÉS TERRITORIALES ET AUTRES COLLECTIVITES (CATÉGORIES 62, 63 ET 64)
@@ -12429,14 +12429,14 @@ L'écart enregistré entre les prévisions de consommation et la consommation co
 <!-- tableau id=p305-t151 pages=305 -->
 5.2.1 - Au titre des exercices antérieurs à 2009
 
-| Engagements | Reste à payer fin 2008* | Reste à payer fin 2008* |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLF (a ) |  | 5,29 |  |  |  | 5,29 |
-| PLR (b) |  | 5,22 |  |  |  | 5,22 |
-| Ecart (b) – (a) -0,07 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | Après 2011 | -0,07 Total |
-| PLF (a ) |  | 5,29 | 0,00 |  |  | 5,29 |
-| PLR (b) |  | 4,54 | 0,68 |  |  | 5,22 |
-| Ecart (b) – (a) |  | -0,75 | 0,68 |  |  | -0,07 |
+| Engagements | Reste à payer fin 2008* |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- |
+| PLF (a ) | 5,29 |  |  |  | 5,29 |
+| PLR (b) | 5,22 |  |  |  | 5,22 |
+| Ecart (b) – (a) -0,07 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  | 2010 | 2011 | Après 2011 | -0,07 Total |
+| PLF (a ) | 5,29 | 0,00 |  |  | 5,29 |
+| PLR (b) | 4,54 | 0,68 |  |  | 5,22 |
+| Ecart (b) – (a) | -0,75 | 0,68 |  |  | -0,07 |
 <!-- /tableau -->
 
 ###### 5.2.2 – Au titre de l’exercice 2009
@@ -12508,14 +12508,14 @@ L'écart entre prévision et consommation d'AE résulte des offres favorables ob
 <!-- tableau id=p306-t619 pages=306 -->
 5.2.1 - Au titre des exercices antérieurs à 2009
 
-| Engagements | Reste à payer fin 2008* | Reste à payer fin 2008* |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLF (a ) |  | 6,58 |  |  |  | 6,58 |
-| PLR (b) |  | 15,42 |  |  |  | 15,42 |
-| Ecart (b) – (a) 8,84 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | Après 2011 | 8,84 Total |
-| PLF (a ) |  | 5,32 | 0,83 | 0,43 | 0,00 | 6,58 |
-| PLR (b) |  | 7,98 | 7,44 | 0,00 | 0,00 | 15,42 |
-| Ecart (b) – (a) |  | 2,66 | 6,61 | -0,43 | 0,00 | 8,84 |
+| Engagements | Reste à payer fin 2008* |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- |
+| PLF (a ) | 6,58 |  |  |  | 6,58 |
+| PLR (b) | 15,42 |  |  |  | 15,42 |
+| Ecart (b) – (a) 8,84 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  | 2010 | 2011 | Après 2011 | 8,84 Total |
+| PLF (a ) | 5,32 | 0,83 | 0,43 | 0,00 | 6,58 |
+| PLR (b) | 7,98 | 7,44 | 0,00 | 0,00 | 15,42 |
+| Ecart (b) – (a) | 2,66 | 6,61 | -0,43 | 0,00 | 8,84 |
 <!-- /tableau -->
 
 <!-- p. 307 -->
@@ -12788,14 +12788,14 @@ AE CP
 <!-- tableau id=p312-t177 pages=312 -->
 Évolutions par rapport au PAP : 5.2.1 - Au titre des exercices antérieurs à 2009
 
-| Engagements | Reste à payer fin 2008* | Reste à payer fin 2008* |  |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| PLF (a ) |  | 0,00 |  |  |  |  | 0,00 |
-| PLR (b) |  | 0,37 |  |  |  |  | 0,37 |
-| Ecart (b) – (a) 0,37 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 |  | 2011 | Après 2011 | 0,37 Total |
-| PLF (a ) |  | 0,00 |  | 0,00 | 0,00 | 0,00 | 0,00 |
-| PLR (b) |  | 0,01 |  | 0,36 | 0,00 | 0,00 | 0,37 |
-| Ecart (b) – (a) |  | 0,01 |  | 0,36 | 0,00 | 0,00 | 0,37 |
+| Engagements | Reste à payer fin 2008* |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PLF (a ) | 0,00 |  |  |  |  | 0,00 |
+| PLR (b) | 0,37 |  |  |  |  | 0,37 |
+| Ecart (b) – (a) 0,37 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  | 2010 |  | 2011 | Après 2011 | 0,37 Total |
+| PLF (a ) | 0,00 |  | 0,00 | 0,00 | 0,00 | 0,00 |
+| PLR (b) | 0,01 |  | 0,36 | 0,00 | 0,00 | 0,37 |
+| Ecart (b) – (a) | 0,01 |  | 0,36 | 0,00 | 0,00 | 0,37 |
 <!-- /tableau -->
 
 ###### 5.2.2 – Au titre de l’exercice 2009
@@ -12865,14 +12865,14 @@ Les engagements 2009 correspondent aux marchés complémentaires d'études dilig
 <!-- tableau id=p313-t454 pages=313 -->
 5.2.1 - Au titre des exercices antérieurs à 2009
 
-| Engagements | Reste à payer fin 2008* | Reste à payer fin 2008* |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLF (a ) |  | 5,93 |  |  |  | 5,93 |
-| PLR (b) |  | 3,95 |  |  |  | 3,95 |
-| Ecart (b) – (a) -1,98 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | Après 2011 | -1,98 Total |
-| PLF (a ) |  | 3,00 | 2,93 | 0,00 | 0,00 | 5,93 |
-| PLR (b) |  | 1,84 | 1,26 | 0,85 | 0,00 | 3,95 |
-| Ecart (b) – (a) |  | -1,16 | -1,67 | 0,85 | 0,00 | -1,98 |
+| Engagements | Reste à payer fin 2008* |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- |
+| PLF (a ) | 5,93 |  |  |  | 5,93 |
+| PLR (b) | 3,95 |  |  |  | 3,95 |
+| Ecart (b) – (a) -1,98 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  | 2010 | 2011 | Après 2011 | -1,98 Total |
+| PLF (a ) | 3,00 | 2,93 | 0,00 | 0,00 | 5,93 |
+| PLR (b) | 1,84 | 1,26 | 0,85 | 0,00 | 3,95 |
+| Ecart (b) – (a) | -1,16 | -1,67 | 0,85 | 0,00 | -1,98 |
 <!-- /tableau -->
 
 ###### 5.2.2 – Au titre de l’exercice 2009
@@ -14029,10 +14029,10 @@ A FIN 2009 (EN M€)
 <!-- tableau id=p339-t332 pages=339 -->
 Besoins PAP 2009 Besoins recalés fin 2009 ACTION n° 09 : Communication
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 12 200 408 | 29 893 000 |  | 42 093 408 |  | 11 540 691 |  | 26 360 393 |  | 37 901 084 |
-| Crédits de paiement 12 200 408 29 893 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 42 093 408 |  | 11 540 691 |  | 31 373 575 |  | 42 914 266 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 12 200 408 | 29 893 000 | 42 093 408 | 11 540 691 | 26 360 393 | 37 901 084 |
+| Crédits de paiement 12 200 408 29 893 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 42 093 408 | 11 540 691 | 31 373 575 | 42 914 266 |
 <!-- /tableau -->
 
 ###### DÉPENSES DE FONCTIONNEMENT

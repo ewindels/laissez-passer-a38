@@ -822,15 +822,15 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p031-t493 pages=31 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Mesures statutaires |  |  | 412 255 | 412 255 |
-| › | Mesures pour le personnel civil |  | 01 | 59 919 | 59 919 |
-| › | Mesures pour le personnel militaire |  | 01 | 352 336 | 352 336 |
-|  | Mesures indemnitaires |  |  | 448 011 | 448 011 |
-| › | Mesures pour le personnel civil |  | 01 | 409 023 | 409 023 |
-| › | Mesures pour le personnel militaire |  | 01 | 38 988 | 38 988 |
-|  | Total |  |  | 860 266 | 860 266 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Mesures statutaires |  | 412 255 | 412 255 |
+| › | Mesures pour le personnel civil | 01 | 59 919 | 59 919 |
+| › | Mesures pour le personnel militaire | 01 | 352 336 | 352 336 |
+|  | Mesures indemnitaires |  | 448 011 | 448 011 |
+| › | Mesures pour le personnel civil | 01 | 409 023 | 409 023 |
+| › | Mesures pour le personnel militaire | 01 | 38 988 | 38 988 |
+|  | Total |  | 860 266 | 860 266 |
 <!-- /tableau -->
 
 ### 1. Mesures statutaires

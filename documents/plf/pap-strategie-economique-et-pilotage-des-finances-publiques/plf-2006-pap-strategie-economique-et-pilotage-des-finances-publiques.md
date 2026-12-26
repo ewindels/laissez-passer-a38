@@ -114,12 +114,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Stratégie économique et financière et |  | Ministre de l’économie, des finances | 522.823.522 |  | 412.103.522 |  | 1.528 |  |
-|  | réforme de l’État |  | et de l’industrie |  |  |  |  |  |  |
-| › Statistiques et études économiques |  |  | Ministre de l’économie, des finances et de l’industrie | 461.137.916 |  | 452.949.916 |  | 6.483 |  |
-|  | Totaux |  |  |  | 983.961.438 |  | 865.053.438 |  | 8.011 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Stratégie économique et financière et | Ministre de l’économie, des finances | 522.823.522 |  | 412.103.522 |  | 1.528 |  |
+|  | réforme de l’État | et de l’industrie |  |  |  |  |  |  |
+| › Statistiques et études économiques |  | Ministre de l’économie, des finances et de l’industrie | 461.137.916 |  | 452.949.916 |  | 6.483 |  |
+|  | Totaux |  |  | 983.961.438 |  | 865.053.438 |  | 8.011 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1436,11 +1436,11 @@ La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un 
 <!-- tableau id=p038-t601 pages=38 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 522.823.522 |  | 338.233.522 |  | 184.590.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 174.922.000 |  | 73.870.000 |  | 101.052.000 |
-|  | Total pour le programme | 697.745.522 |  | 412.103.522 |  | 285.642.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 522.823.522 |  | 338.233.522 | 184.590.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 174.922.000 |  | 73.870.000 | 101.052.000 |
+|  | Total pour le programme | 697.745.522 |  | 412.103.522 | 285.642.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1596,14 +1596,14 @@ DÉVELOPPEMENT
 <!-- tableau id=p042-t136 pages=42 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen |  |  | 200.041.282 | 0 | \+9.564.478 |  | 209.605.760 |
-| Politique des finances publiques et analyse de la performance des politiques publiques |  |  | 28.658.035 | 0 | \+8.752.796 |  | 37.410.831 |
-| Elaboration de la législation fiscale |  |  | 12.660.995 | 0 | 0 |  | 12.660.995 |
-| Modernisation de l’Etat |  |  | 52.643.890 | 0 | \+5.545.754 |  | 58.189.644 |
-| Systèmes d’information financière de l’Etat |  |  | 118.099.320 | 0 | 0 |  | 118.099.320 |
-|  | Total |  | 412.103.522 | 0 | \+23.863.028 |  | 435.966.550 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen |  | 200.041.282 | 0 | \+9.564.478 | 209.605.760 |
+| Politique des finances publiques et analyse de la performance des politiques publiques |  | 28.658.035 | 0 | \+8.752.796 | 37.410.831 |
+| Elaboration de la législation fiscale |  | 12.660.995 | 0 | 0 | 12.660.995 |
+| Modernisation de l’Etat |  | 52.643.890 | 0 | \+5.545.754 | 58.189.644 |
+| Systèmes d’information financière de l’Etat |  | 118.099.320 | 0 | 0 | 118.099.320 |
+|  | Total | 412.103.522 | 0 | \+23.863.028 | 435.966.550 |
 <!-- /tableau -->
 
 <!-- tableau id=p042-t354 pages=42 -->
@@ -2882,11 +2882,11 @@ Les dépenses immobilières du programme s’élèvent à 2,89 M€ en AE et 2,5
 <!-- tableau id=p070-t125 pages=70 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 461.137.916 |  | 444.759.916 |  | 16.378.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 14.788.800 |  | 8.190.000 |  | 6.598.800 |
-|  | Total pour le programme | 475.926.716 |  | 452.949.916 |  | 22.976.800 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 461.137.916 |  | 444.759.916 | 16.378.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 14.788.800 |  | 8.190.000 | 6.598.800 |
+|  | Total pour le programme | 475.926.716 |  | 452.949.916 | 22.976.800 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -2972,14 +2972,14 @@ Soutien
 <!-- tableau id=p072-t130 pages=72 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Infrastructure statistique |  |  | 151.177.678 | \+43.672.393 | \+13.001.690 |  | 207.851.761 |
-| Information sur les entreprises et synthèses économiques |  |  | 79.697.120 | \+23.785.549 | \+13.684.985 |  | 117.167.654 |
-| Information démographique et sociale |  |  | 97.843.017 | \+35.198.468 | \+10.478.921 |  | 143.520.406 |
-| Formation |  |  | 16.401.342 | \+5.174.349 | \+1.540.453 |  | 23.116.144 |
-| Soutien |  |  | 107.830.759 | -107.830.759 | 0 |  | 0 |
-|  | Total |  | 452.949.916 | 0 | \+38.706.049 |  | 491.655.965 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Infrastructure statistique |  | 151.177.678 | \+43.672.393 | \+13.001.690 | 207.851.761 |
+| Information sur les entreprises et synthèses économiques |  | 79.697.120 | \+23.785.549 | \+13.684.985 | 117.167.654 |
+| Information démographique et sociale |  | 97.843.017 | \+35.198.468 | \+10.478.921 | 143.520.406 |
+| Formation |  | 16.401.342 | \+5.174.349 | \+1.540.453 | 23.116.144 |
+| Soutien |  | 107.830.759 | -107.830.759 | 0 | 0 |
+|  | Total | 452.949.916 | 0 | \+38.706.049 | 491.655.965 |
 <!-- /tableau -->
 
 <!-- tableau id=p072-t302 pages=72 -->

@@ -102,13 +102,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Environnement et prospective de la politique de défense | Ministre de la défense |  | 1 699 356 440 |  | 1 664 325 790 |  | 9 116 |  |
-|  | Préparation et emploi des forces |  | Ministre de la défense |  | 20 871 507 773 |  | 21 040 233 606 |  | 294 508 |
-|  | Soutien de la politique de la défense |  | Ministre de la défense |  | 3 117 272 640 |  | 3 168 078 551 |  | 10 247 |
-|  | Équipement des forces |  | Ministre de la défense |  | 10 181 409 301 |  | 10 412 403 538 |  | 16 036 |
-|  | Totaux |  |  |  | 35 869 546 154 |  | 36 285 041 485 |  | 329 907 |
+| Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Environnement et prospective de la politique de défense | Ministre de la défense |  | 1 699 356 440 |  | 1 664 325 790 |  | 9 116 |  |
+| Préparation et emploi des forces |  | Ministre de la défense |  | 20 871 507 773 |  | 21 040 233 606 |  | 294 508 |
+| Soutien de la politique de la défense |  | Ministre de la défense |  | 3 117 272 640 |  | 3 168 078 551 |  | 10 247 |
+| Équipement des forces |  | Ministre de la défense |  | 10 181 409 301 |  | 10 412 403 538 |  | 16 036 |
+| Totaux |  |  |  | 35 869 546 154 |  | 36 285 041 485 |  | 329 907 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -8337,17 +8337,17 @@ PLF 2007 en M€
 <!-- /tableau -->
 
 <!-- tableau id=p225-t212 pages=225 -->
-| Engagements en M€ : | Engagements en M€ : › Titre 2 › 2006 | Engagements en M€ : › Titre 3 › Avant 2006* | Engagements antérieurs › Titre 3 › 2006 | Engagements antérieurs › Titre 5 › Avant 2006 2006* | à 2007 | Avant 2006* | Titre 6 › Avant 2006* |  | Titre 6 › 2006 |  | Total | Titre 2 | Engagements envisagés en › Titre 3 | Engagements envisagés en | Engagements envisagés en › Titre 5 | Engagements envisagés en › Titre 5 | Titre 6 | 2007 | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › agements - paiements effectués |  |  | au 31-12-2005 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Paiements en M€ : |  |  |  |  | Paiements sur engagements antérieurs à 2007 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 |  | Total 2007 |  | Total après 2007 |  |
-| ›› Action 2 |  |  |  |  |  | Paiements sur engagements 2007 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 |  | Total 2007 |  | Total après 2007 |  |
-| ›› Action 2 |  |  |  |  |  |  |  | Paiements totaux |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 |  | Total 2007 |  | Total après 2007 |  |
-| Action 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Engagements en M€ : | Engagements en M€ : › Titre 2 › 2006 | Engagements en M€ : › Titre 3 › Avant 2006* | Engagements antérieurs › Titre 3 › 2006 | Engagements antérieurs › Titre 5 › Avant 2006 2006* | à 2007 | Avant 2006* | Titre 6 › Avant 2006* |  | Titre 6 › 2006 |  | Total | Titre 2 | Engagements envisagés en › Titre 3 | Engagements envisagés en | Engagements envisagés en › Titre 5 | Titre 6 | 2007 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › agements - paiements effectués |  |  | au 31-12-2005 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› Paiements en M€ : |  |  |  |  | Paiements sur engagements antérieurs à 2007 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 | Total 2007 |  | Total après 2007 |  |
+| ›› Action 2 |  |  |  |  |  | Paiements sur engagements 2007 |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 | Total 2007 |  | Total après 2007 |  |
+| ›› Action 2 |  |  |  |  |  |  |  | Paiements totaux |  |  |  |  |  |  |  |  |  |  |
+| ›› |  | 2006 | Titre 3 2007 | Après 2007 | 2006 |  | Titre 2007 |  | 5 | Après 2007 |  | 2006 | Titre 6 2007 | Après 2007 | Total 2007 |  | Total après 2007 |  |
+| Action 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ### ACTION 3
@@ -11884,10 +11884,10 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeu
 <!-- tableau id=p320-t178 pages=320 -->
 Programme mené en coopération européenne (comité directeur France-Belgique-Espagne-Italie) IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2003 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2004 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2005 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2006 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Cible totale |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commandes | 2 |  |  |  |  |  |  |  | 2 |
-| livraisons |  |  |  | 1 |  |  |  | 1 | 2 |
+| Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2003 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2004 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2005 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2006 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Cible totale |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Commandes | 2 |  |  |  |  |  |  | 2 |
+| livraisons |  |  |  | 1 |  |  | 1 | 2 |
 <!-- /tableau -->
 
 Mise en service opérationnel d’Hélios II A prononcée en 2005. Le tir du second satellite est prévu début 2009 et sa réception, après tests, par le ministère de la défense en juin 2009. V - ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants)
@@ -14104,11 +14104,11 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p365-t677 pages=365 -->
 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
-| Programme | Programme | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 › Total | Engagements antérieurs à 2007 › Total |  | Engagements envisagés en 2007 › Total | Engagements envisagés en 2007 › Total |  | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total Programme |  |  | 410.62 33,56 444,17 Paiements sur engagements antérieurs à 2007 |  |  |  |  |  |  | 30,04 Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  | 474,21 |
-| Avant 2006 |  |  |  | 2006 | 2007 | Après 2007 |  | Total | 2007 Après 2007 |  | Total | 2007 |  | Après 2007 | Total |  |
-| Total 371,15 |  |  |  | 21,96 | 25,43 | 25,64 |  | 444,17 | 0,43 29,60 |  | 30,03 |  | 25,86 | 55,24 |  | 81,10 |
+| Programme | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 › Total |  | Engagements envisagés en 2007 › Total | Engagements envisagés en 2007 › Total |  | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total Programme |  | 410.62 33,56 444,17 Paiements sur engagements antérieurs à 2007 |  |  |  |  |  | 30,04 Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  | 474,21 |
+| Avant 2006 |  |  | 2006 | 2007 | Après 2007 | Total | 2007 Après 2007 |  | Total | 2007 |  | Après 2007 | Total |  |
+| Total 371,15 |  |  | 21,96 | 25,43 | 25,64 | 444,17 | 0,43 29,60 |  | 30,03 |  | 25,86 | 55,24 |  | 81,10 |
 <!-- /tableau -->
 
 <!-- p. 366 -->
@@ -14676,12 +14676,12 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p376-t547 pages=376 -->
 Les montants d'AE 2007 ne tiennent pas compte des reports qui interviendront en début de gestion 2007. 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
-| Programme | Programme |  | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total | Total | Engagements envisagés en2007 | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PA2 |  |  | 20,88 269,10 |  |  |  | 289,98 |  |  | 710,90 |  | 1000,88 |  |
-| Programme | Paiements sur engagements |  |  | antérieurs à | 2007 |  | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
-|  | Avant 2006 | 2006 | 2007 | Après 2007 | Total |  | 2007 |  | Après Total 2007 | 2007 | Après 2007 | Total | Total |
-| PA2 | 0,01 | 140,00 | 90,00 | 59,97 | 289,98 |  | 0,00 |  | 710,90 710,90 | 90,00 770,87 |  | 860,87 | 1000,88 |
+| Programme | Programme |  | Engagements antérieurs à 2007 › Avant 2006 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total | Engagements envisagés en2007 | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 › Total | Total engagements fin 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA2 |  |  | 20,88 269,10 |  |  | 289,98 |  |  | 710,90 |  | 1000,88 |  |
+| Programme | Paiements sur engagements |  |  | antérieurs à | 2007 | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
+|  | Avant 2006 | 2006 | 2007 | Après 2007 | Total | 2007 |  | Après Total 2007 | 2007 | Après 2007 | Total | Total |
+| PA2 | 0,01 | 140,00 | 90,00 | 59,97 | 289,98 | 0,00 |  | 710,90 710,90 | 90,00 770,87 |  | 860,87 | 1000,88 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n°46 : Action contre la terre depuis la mer - RAFALE
@@ -15277,15 +15277,15 @@ Matériels Initiale Actuelle Raisons de la modification Sous-marins 6 6 II - CON
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier V - ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants) 2007
 
 <!-- tableau id=p389-t165 pages=389 -->
-| Événements | Événements | Événements | Événements |  | Dates Référence initiale | Dates Référence initiale | Dates Référence initiale |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Lancement du programme |  |  |  |  |  |  |  |
-| Dossier d'orientation validé |  |  |  |  | 12 novembre 2001 |  |  |
-| Livraison attendue dans l'année 2007 ou franchissement de jalon identifié |  |  |  |  |  |  |  |
-| Notification du contrat |  |  |  |  | 2006 |  |  |
-| Admission en service actif du premier sous-marin Années Avant 2002 2002 2003 2004 |  |  |  | 2005 | 2017 2006 2007 Après 2007 |  | Cible totale |
-| Commandes |  |  |  |  | 1 | 5 | 6 |
-| Livraisons |  |  |  |  |  | 6 | 6 |
+| Événements |  | Dates Référence initiale | Dates Référence initiale | Dates Référence initiale |
+| --- | --- | --- | --- | --- |
+| Lancement du programme |  |  |  |  |
+| Dossier d'orientation validé |  | 12 novembre 2001 |  |  |
+| Livraison attendue dans l'année 2007 ou franchissement de jalon identifié |  |  |  |  |
+| Notification du contrat |  | 2006 |  |  |
+| Admission en service actif du premier sous-marin Années Avant 2002 2002 2003 2004 | 2005 | 2017 2006 2007 Après 2007 |  | Cible totale |
+| Commandes |  | 1 | 5 | 6 |
+| Livraisons |  |  | 6 | 6 |
 <!-- /tableau -->
 
 AE 220
@@ -15541,12 +15541,12 @@ V - ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement 
 <!-- tableau id=p394-t528 pages=394 -->
 Les montants d’AE 2007 ne tiennent pas compte des reports qui interviendront en début de gestion 2007. 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
-|  | Programme | Programme | Avant | 2006 | Engagements antérieurs › 2006 | à 2007 | à 2007 | Total | Engagements envisagés en2007 | Engagements envisagés en2007 › Total |  | Total engagements fin 2007 › Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HORIZON |  |  |  | 1 865,71 40,40 |  |  |  | 1 906,11 |  | 53,33 |  | 1 959,44 |  |
-| Programme |  | Paiements | sur engagements |  | antérieurs à 2007 |  | Paiements sur engagements envisagés en 2007 |  |  | Paiements restants |  |  |  |
-|  |  | Avant 2006 | 2006 | 2007 | Après 2007 Total |  | 2007 | Après 2007 | Total | 2007 | Après 2007 Total |  | Total |
-| HORIZON |  | 1 576,56 | 106,20 | 63,04 | 160,31 1 906,11 |  | 0,00 | 53,33 | 53,33 | 63,04 |  | 213,63 276,68 | 1 959,44 |
+|  | Programme | Avant | 2006 | Engagements antérieurs › 2006 | à 2007 | Total | Engagements envisagés en2007 | Engagements envisagés en2007 › Total |  | Total engagements fin 2007 › Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| HORIZON |  |  | 1 865,71 40,40 |  |  | 1 906,11 |  | 53,33 |  | 1 959,44 |  |
+| Programme | Paiements | sur engagements |  | antérieurs à 2007 | Paiements sur engagements envisagés en 2007 |  |  | Paiements restants |  |  |  |
+|  | Avant 2006 | 2006 | 2007 | Après 2007 Total | 2007 | Après 2007 | Total | 2007 | Après 2007 Total |  | Total |
+| HORIZON | 1 576,56 | 106,20 | 63,04 | 160,31 1 906,11 | 0,00 | 53,33 | 53,33 | 63,04 |  | 213,63 276,68 | 1 959,44 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n°57 : Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FSAF
@@ -16944,10 +16944,10 @@ III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendri
 <!-- /tableau -->
 
 <!-- tableau id=p423-t503 pages=423 -->
-| 5.1 - Autorisations d'engagement et crédits de | 5.1 - Autorisations d'engagement et crédits de | paiement année › Programme | 2007 (M€ courants) › 2007 |
-| --- | --- | --- | --- |
-|  | AE | EC 725 | 0,00 |
-|  | CP | EC 725 | 8,29 |
+| 5.1 - Autorisations d'engagement et crédits de | paiement année › Programme | 2007 (M€ courants) › 2007 |
+| --- | --- | --- |
+| AE | EC 725 | 0,00 |
+| CP | EC 725 | 8,29 |
 <!-- /tableau -->
 
 <!-- tableau id=p423-t597 pages=423 -->
@@ -17298,12 +17298,12 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p430-t532 pages=430 -->
 Les montants d’AE 2007 ne tiennent pas compte des reports qui interviendront en début de gestion 2007. 5.2 – Utilisation des crédits de paiement au titre de l’année 2007
 
-|  | Programme | Programme |  | Avant 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total |  | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FSAF |  |  |  | 773,10 |  |  | 3,85 |  | 776,95 |  | 344,53 |  |  | 1121,48 |
-| Programme |  |  | Paiements sur engagements antérieurs à 2007 |  |  |  |  | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
-|  |  | Avant | 2006 | 2006 | 2007 | Après 2007 | Total | 2007 | Après 2007 | Total | 2007 |  | Après 2007 | Total |
-| FSAF |  |  | 139,2 | 35,1 | 82,89 | 519,76 | 776,95 | 0 | 344,53 344,53 |  | 82,89 |  | 864,30 | 947,18 |
+|  | Programme |  | Avant 2006 | Engagements antérieurs à 2007 | Engagements antérieurs à 2007 › 2006 | Engagements antérieurs à 2007 | Total |  | Engagements envisagés en2007 › Total | Engagements envisagés en2007 | Total engagements fin 2007 | Total engagements fin 2007 › Total | Total engagements fin 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FSAF |  |  | 773,10 |  |  | 3,85 |  | 776,95 |  | 344,53 |  |  | 1121,48 |
+| Programme |  | Paiements sur engagements antérieurs à 2007 |  |  |  |  | Paiements sur engagements envisagés en 2007 |  |  |  | Paiements restants |  |  |
+|  | Avant | 2006 | 2006 | 2007 | Après 2007 | Total | 2007 | Après 2007 | Total | 2007 |  | Après 2007 | Total |
+| FSAF |  | 139,2 | 35,1 | 82,89 | 519,76 | 776,95 | 0 | 344,53 344,53 |  | 82,89 |  | 864,30 | 947,18 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n°80 : Sûreté du domaine aérien et spatial
@@ -17489,11 +17489,11 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances La sous-action comprend le progra
 <!-- tableau id=p434-t422 pages=434 -->
 RDIP : Financement prévu sous forme CPE / Stratégie d’acquisition et organisation en cours de définition. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Evénements | Evénements | Evénements | Evénements | Evénements | Dates | Référence initiale | Référence initiale |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| RDIP : notification du contrat d’externalisation de mise à niveau et de la maintenance des réseaux Avant Années 2002 2003 2004 2005 2006 2002 |  |  |  |  | 2008 2007 | 2007 Après 2007 | Cible totale |
-| › Commande RDIP |  |  |  |  |  | Commande du service en 2008 |  |
-| › Livraison RDIP |  |  |  |  |  | Service à partir de 2009. |  |
+| Evénements | Dates | Référence initiale | Référence initiale |
+| --- | --- | --- | --- |
+| RDIP : notification du contrat d’externalisation de mise à niveau et de la maintenance des réseaux Avant Années 2002 2003 2004 2005 2006 2002 | 2008 2007 | 2007 Après 2007 | Cible totale |
+| › Commande RDIP |  | Commande du service en 2008 |  |
+| › Livraison RDIP |  | Service à partir de 2009. |  |
 <!-- /tableau -->
 
 <!-- tableau id=p434-t594 pages=434 -->

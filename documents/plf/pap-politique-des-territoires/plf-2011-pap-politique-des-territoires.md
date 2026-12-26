@@ -1046,14 +1046,14 @@ Le programme « Impulsion et coordination de la politique d’aménagement du te
 <!-- tableau id=p041-t150 pages=41 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | 146 |  | 0 |
-| › Effectifs gérants administrant et gérant | 5 |  |  |  | 0 |
-| › | 2,7 |  | 0,02 |  | 0 |
-| › organisant la formation consacrés aux conditions de travail | 0,8 |  | 0,01 |  | 0 |
-| › | 0 |  |  |  | 0 |
-| consacrés au pilotage et à la politique des compétences | 1,5 |  | 0,01 |  | 0 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 146 | 0 |
+| › Effectifs gérants administrant et gérant | 5 |  | 0 |
+| › | 2,7 | 0,02 | 0 |
+| › organisant la formation consacrés aux conditions de travail | 0,8 | 0,01 | 0 |
+| › | 0 |  | 0 |
+| consacrés au pilotage et à la politique des compétences | 1,5 | 0,01 | 0 |
 <!-- /tableau -->
 
 En plus de ces activités, le Service des Ressources Humaines s’occupe du reclassement et de la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement.

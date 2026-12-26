@@ -5358,35 +5358,35 @@ La durée d'assurance et la durée cotisée exigées dépendent de l’année de
 <!-- tableau id=p159-t269 pages=159 -->
 Tableau récapitulatif des conditions de départ en retraite anticipée des assurés handicapés
 
-|  | Année de naissance | Départ à la retraite à partir de | Durée d'assurance | Durée cotisée | Durée cotisée |
-| --- | --- | --- | --- | --- | --- |
-|  | 1956 - 1957 | 59 ans | 86 |  | 66 |
-|  | 1958 - 1959 - | 58 ans | 97 |  | 77 |
-|  | 1960 | 59 ans | 87 |  | 67 |
-| 1961 - 1962 - 1963 |  | 56 ans | 118 |  | 98 |
-| + |  | 57 ans | 108 |  | 88 |
-| + |  | 58 ans | 98 |  | 78 |
-| + |  | 59 ans | 88 |  | 68 |
-| 1964 - 1965 - 1966 |  | 55 ans | 129 |  | 109 |
-| + |  | 56 ans | 119 |  | 99 |
-| + |  | 57 ans | 109 |  | 89 |
-| + |  | 58 ans | 99 |  | 79 |
-|  |  | 59 ans | 89 |  | 69 |
-| 1967 - 1968 - 1969 |  | 55 ans | 130 |  | 110 |
-| + |  | 56 ans | 120 |  | 100 |
-| + |  | 57 ans | 110 |  | 90 |
-| + |  | 58 ans | 100 |  | 80 |
-|  |  | 59 ans | 90 |  | 70 |
-| 1970 - 1971 1972 |  | 55 ans | 131 |  | 111 |
-| + |  | 56 ans | 121 |  | 101 |
-| + |  | 57 ans | 111 |  | 91 |
-| + |  | 58 ans | 101 |  | 81 |
-|  |  | 59 ans | 91 |  | 71 |
-| À partir de 1973 |  | 55 ans | 132 |  | 112 |
-| + |  | 56 ans | 122 |  | 102 |
-| + |  | 57 ans | 112 |  | 92 |
-| + |  | 58 ans | 102 |  | 82 |
-|  |  | 59 ans | 92 |  | 72 |
+|  | Année de naissance | Départ à la retraite à partir de | Durée d'assurance | Durée cotisée |
+| --- | --- | --- | --- | --- |
+|  | 1956 - 1957 | 59 ans | 86 | 66 |
+|  | 1958 - 1959 - | 58 ans | 97 | 77 |
+|  | 1960 | 59 ans | 87 | 67 |
+| 1961 - 1962 - 1963 |  | 56 ans | 118 | 98 |
+| + |  | 57 ans | 108 | 88 |
+| + |  | 58 ans | 98 | 78 |
+| + |  | 59 ans | 88 | 68 |
+| 1964 - 1965 - 1966 |  | 55 ans | 129 | 109 |
+| + |  | 56 ans | 119 | 99 |
+| + |  | 57 ans | 109 | 89 |
+| + |  | 58 ans | 99 | 79 |
+|  |  | 59 ans | 89 | 69 |
+| 1967 - 1968 - 1969 |  | 55 ans | 130 | 110 |
+| + |  | 56 ans | 120 | 100 |
+| + |  | 57 ans | 110 | 90 |
+| + |  | 58 ans | 100 | 80 |
+|  |  | 59 ans | 90 | 70 |
+| 1970 - 1971 1972 |  | 55 ans | 131 | 111 |
+| + |  | 56 ans | 121 | 101 |
+| + |  | 57 ans | 111 | 91 |
+| + |  | 58 ans | 101 | 81 |
+|  |  | 59 ans | 91 | 71 |
+| À partir de 1973 |  | 55 ans | 132 | 112 |
+| + |  | 56 ans | 122 | 102 |
+| + |  | 57 ans | 112 | 92 |
+| + |  | 58 ans | 102 | 82 |
+|  |  | 59 ans | 92 | 72 |
 <!-- /tableau -->
 
 L'assuré doit justifier d'un taux d'incapacité permanente de 50 % ou d'un handicap de niveau comparable pendant toutes les durées d'assurance et cotisée exigées. La qualité de travailleur handicapé peut être prise en compte pour les périodes avant 2016.

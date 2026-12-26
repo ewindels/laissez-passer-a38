@@ -3405,14 +3405,14 @@ Action 4 : Soutien aux activités des juridictions financières
 <!-- tableau id=p105-t150 pages=105 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-| (Effectifs physiques ou ETP) |  |  | 1 830 |
-| Effectifs gérants | 44,7 |  | 2,43 % |
-| administrant et gérant | 27,1 |  | 1,47 % |
-| organisant la formation | 5,8 |  | 0,32 % |
-| consacrés aux conditions de travail | 6,8 |  | 0,37% |
-| consacrés au pilotage et à la politique des compétences | 5 |  | 0,27 % |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+| (Effectifs physiques ou ETP) |  | 1 830 |
+| Effectifs gérants | 44,7 | 2,43 % |
+| administrant et gérant | 27,1 | 1,47 % |
+| organisant la formation | 5,8 | 0,32 % |
+| consacrés aux conditions de travail | 6,8 | 0,37% |
+| consacrés au pilotage et à la politique des compétences | 5 | 0,27 % |
 <!-- /tableau -->
 
 La rubrique « administrant et gérant » intègre les agents chargés de la paie et des retraites. L’indicateur ne prend pas en compte un tiers des magistrats de la Cour, qui exercent des fonctions hors juridictions et ne sont pas comptabilisés dans le plafond d’emplois, mais qui nécessitent cependant des actes de gestion.

@@ -263,10 +263,10 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- tableau id=p016-t255 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
-| --- | --- | --- |
-| 01 |  |  |
-| Total |  |  |
+| Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
+| --- | --- |
+| 01 |  |
+| Total |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
@@ -274,10 +274,10 @@ La compensation des disparités de taxe d’apprentissage perçue dans chaque r�
 <!-- tableau id=p016-t372 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
-| --- | --- | --- |
-| 01 |  |  |
-| Total |  |  |
+| Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
+| --- | --- |
+| 01 |  |
+| Total |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -540,11 +540,11 @@ Le programme permet également de financer les actions de modernisation et de d�
 <!-- tableau id=p028-t255 pages=28 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
-| --- | --- | --- |
-| 01 |  |  |
-| 02 |  |  |
-| Total |  |  |
+| Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
+| --- | --- |
+| 01 |  |
+| 02 |  |
+| Total |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
@@ -934,11 +934,11 @@ Ce programme a principalement pour objectif de financer le « bonus » versé au
 <!-- tableau id=p043-t255 pages=43 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
-| --- | --- | --- |
-| 01 |  |  |
-| 02 |  |  |
-| Total |  |  |
+| Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2011 |
+| --- | --- |
+| 01 |  |
+| 02 |  |
+| Total |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT

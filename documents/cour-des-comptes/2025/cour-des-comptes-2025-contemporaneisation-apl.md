@@ -1551,14 +1551,14 @@ Tableau n° 18 :  statistiques sur les gagnants et les perdants de la réforme e
 <!-- tableau id=p063-t442 pages=63 -->
 Allocataires CCMSA, selon niveau de revenus
 
-|  |  | Nombre de dossiers | Nombre de dossiers | Nombre d'allocataires gagnants/perdants de la réforme › perdant intégral | Nombre d'allocataires gagnants/perdants de la réforme › perdant intégral | Nombre d'allocataires gagnants/perdants de la réforme › perdant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › perdant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › neutre | Nombre d'allocataires gagnants/perdants de la réforme › neutre | Nombre d'allocataires gagnants/perdants de la réforme › gagnant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › gagnant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › gagnant intégral | Nombre d'allocataires gagnants/perdants de la réforme › gagnant intégral | Gain ou perte (en euros) › perte | Gain ou perte (en euros) › perte | Gain ou perte (en euros) › gain | Gain ou perte (en euros) › gain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Revenus retenus pour le calcul du droit APL après BRM |  |  | 162 612 |  | 15 962 |  | 79 255 |  | 46 035 |  | 17 956 |  | 3 404 |  | -53,10 |  | 59,74 |
-|  | 0 euro à moins de 50% SMIC |  | 64 521 |  | 1 709 | 1 | 4 734 | 4 | 1 249 |  | 6 222 |  | 607 |  | -34,77 |  | 83,71 |
-| 50 % à moins de 100% SMIC |  |  | 70 381 |  | 3 475 |  | 51 850 |  | 3 907 |  | 9 312 |  | 1 837 |  | -35,72 |  | 48,15 |
-|  | 100 % à moins de 150% SMIC |  | 20 528 |  | 6 369 | 1 | 0 513 |  | 747 |  | 2 157 |  | 742 |  | -99,77 |  | 51,30 |
-| 150 % à moins de 200% SMIC |  |  | 5 428 |  | 2 853 |  | 1 997 |  | 124 |  | 251 |  | 203 |  | -119,36 |  | 38,11 |
-|  | 200 % SMIC ou plus |  | 1 754 |  | 1 556 |  | 161 |  | 8 |  | 14 |  | 15 | -1 | 42,39 |  | 56,34 |
+|  |  | Nombre de dossiers | Nombre d'allocataires gagnants/perdants de la réforme › perdant intégral | Nombre d'allocataires gagnants/perdants de la réforme › perdant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › perdant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › neutre | Nombre d'allocataires gagnants/perdants de la réforme › neutre | Nombre d'allocataires gagnants/perdants de la réforme › gagnant non intégral | Nombre d'allocataires gagnants/perdants de la réforme › gagnant intégral | Gain ou perte (en euros) › perte | Gain ou perte (en euros) › perte | Gain ou perte (en euros) › gain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Revenus retenus pour le calcul du droit APL après BRM |  | 162 612 | 15 962 |  | 79 255 |  | 46 035 | 17 956 | 3 404 |  | -53,10 | 59,74 |
+|  | 0 euro à moins de 50% SMIC | 64 521 | 1 709 | 1 | 4 734 | 4 | 1 249 | 6 222 | 607 |  | -34,77 | 83,71 |
+| 50 % à moins de 100% SMIC |  | 70 381 | 3 475 |  | 51 850 |  | 3 907 | 9 312 | 1 837 |  | -35,72 | 48,15 |
+|  | 100 % à moins de 150% SMIC | 20 528 | 6 369 | 1 | 0 513 |  | 747 | 2 157 | 742 |  | -99,77 | 51,30 |
+| 150 % à moins de 200% SMIC |  | 5 428 | 2 853 |  | 1 997 |  | 124 | 251 | 203 |  | -119,36 | 38,11 |
+|  | 200 % SMIC ou plus | 1 754 | 1 556 |  | 161 |  | 8 | 14 | 15 | -1 | 42,39 | 56,34 |
 <!-- /tableau -->
 
 Source : CCMSA

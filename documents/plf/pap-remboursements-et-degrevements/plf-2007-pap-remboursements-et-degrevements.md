@@ -75,13 +75,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Remboursements et dégrèvements |  | Ministre de l’économie, des finances et de | 62 393 000 000 |  | 62 393 000 000 |  |
-|  | d’impôts d’État (crédits évaluatifs) |  | l’industrie |  |  |  |  |
-|  | Remboursements et dégrèvements |  | Ministre de l’économie, des finances et de | 14 088 000 000 |  | 14 088 000 000 |  |
-|  | d’impôts locaux (crédits évaluatifs) |  | l’industrie |  |  |  |  |
-|  | Totaux |  |  |  | 76 481 000 000 |  | 76 481 000 000 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- |
+| Remboursements et dégrèvements | Ministre de l’économie, des finances et de | 62 393 000 000 |  | 62 393 000 000 |  |
+| d’impôts d’État (crédits évaluatifs) | l’industrie |  |  |  |  |
+| Remboursements et dégrèvements | Ministre de l’économie, des finances et de | 14 088 000 000 |  | 14 088 000 000 |  |
+| d’impôts locaux (crédits évaluatifs) | l’industrie |  |  |  |  |
+| Totaux |  |  | 76 481 000 000 |  | 76 481 000 000 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

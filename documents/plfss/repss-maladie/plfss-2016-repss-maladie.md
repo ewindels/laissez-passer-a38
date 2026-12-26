@@ -464,24 +464,24 @@ Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) ;
 <!-- tableau id=p017-t117 pages=17 -->
 LISTE DES INDICATEURS DE CADRAGE
 
-| Indicateurs | Producteurs techniques | Producteurs techniques |
-| --- | --- | --- |
-| 1 - Part de la dépense courante de santé dans le PIB | DREES |  |
-| 2 - Montant des dépenses de santé par habitant | DREES |  |
-| 3 - Principales causes de décès | DREES |  |
-| 4 - Mortalité prématurée, par genre | DREES |  |
-| 5 - Évolution du taux de mortalité infantile | DREES |  |
-| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |  |
-| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |  |
-| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |  |
-| 9 - Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, perspective internationale 9-2 - Taux de recours aux soins et consommation moyenne par âge (omnipraticiens, spécialistes, auxiliaires médicaux) | DSS CNAMTS |  |
-| 10 - Honoraires totaux des médecins libéraux | DREES |  |
-| 11 - Évolution de l'offre hospitalière | DREES |  |
-| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS |  |
-| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |  |
-| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |  |
-| 15 - Évolution des coûts moyens annuels des pathologies, traitements et événements de santé | CNAMTS |  |
-| 16 – La redistribution verticale opérée par l’assurance maladie | DREES |  |
+| Indicateurs | Producteurs techniques |
+| --- | --- |
+| 1 - Part de la dépense courante de santé dans le PIB | DREES |
+| 2 - Montant des dépenses de santé par habitant | DREES |
+| 3 - Principales causes de décès | DREES |
+| 4 - Mortalité prématurée, par genre | DREES |
+| 5 - Évolution du taux de mortalité infantile | DREES |
+| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |
+| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |
+| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |
+| 9 - Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, perspective internationale 9-2 - Taux de recours aux soins et consommation moyenne par âge (omnipraticiens, spécialistes, auxiliaires médicaux) | DSS CNAMTS |
+| 10 - Honoraires totaux des médecins libéraux | DREES |
+| 11 - Évolution de l'offre hospitalière | DREES |
+| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS |
+| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |
+| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |
+| 15 - Évolution des coûts moyens annuels des pathologies, traitements et événements de santé | CNAMTS |
+| 16 – La redistribution verticale opérée par l’assurance maladie | DREES |
 <!-- /tableau -->
 
 <!-- p. 18 -->

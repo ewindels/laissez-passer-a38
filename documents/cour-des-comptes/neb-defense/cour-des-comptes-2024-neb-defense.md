@@ -706,12 +706,12 @@ La mission Défense a également bénéficié de crédits issus du plan de rési
 <!-- tableau id=p030-t147 pages=30 -->
 Tableau n° 7 : crédits consommés par le ministère des armées dans le cadre des plans de relance et de résilience (M€)
 
-| Programme | Programme | 2021 › AE | 2021 | 2021 › CP |  | 2022 › AE | 2022 › CP | 2023 › AE | 2023 | 2023 › CP | 2024 › AE | 2024 › CP | Reste à payer |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 362 – Écologie | 196,6 |  | 4,3 | 0,2 |  | 2,6 | 0,1 |  | 4,2 | - | 25,5 | 9,7 |
-|  | 363 – Compétitivité | 158,2 |  | 50,5 | 57,4 |  | 54,8 | - |  | 7,1 | - | - | 3,2 |
-|  | 348 – Performance et résilience des bâtiments de l’État et de ses opérateurs | - | - |  | - |  | - | 9,9 | 3,8 |  | 1,8 | 7,2 | 0,7 |
-|  | Total | 354,8 |  | 54,8 | 57,2 |  | 17,4 | 1 0,0 |  | 15,1 | 1,8 | 32,7 | 38,4 |
+| Programme | 2021 › AE | 2021 | 2021 › CP |  | 2022 › AE | 2022 › CP | 2023 › AE | 2023 | 2023 › CP | 2024 › AE | 2024 › CP | Reste à payer |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 362 – Écologie | 196,6 |  | 4,3 | 0,2 |  | 2,6 | 0,1 |  | 4,2 | - | 25,5 | 9,7 |
+| 363 – Compétitivité | 158,2 |  | 50,5 | 57,4 |  | 54,8 | - |  | 7,1 | - | - | 3,2 |
+| 348 – Performance et résilience des bâtiments de l’État et de ses opérateurs | - | - |  | - |  | - | 9,9 | 3,8 |  | 1,8 | 7,2 | 0,7 |
+| Total | 354,8 |  | 54,8 | 57,2 |  | 17,4 | 1 0,0 |  | 15,1 | 1,8 | 32,7 | 38,4 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après les données du ministère des armées

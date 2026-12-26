@@ -6772,22 +6772,22 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 <!-- /tableau -->
 
 <!-- tableau id=p271-t510 pages=271 -->
-| NOM DE L'ETABLISSEMENT | Secteur public |  | Secteur privé |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| AGRICULTURE, AGROALIMENTAIRE ET FORET |  |  |  |  |  |  |
-| Secteur public |  | 22 887 |  | 13 848 |  | 36 735 |
-| Écoles ou instituts |  | 10 242 |  |  |  | 10 242 |
-| AgroParisTech - institut national des sciences et industries du vivant et de l'environnement |  | 2 146 |  |  |  | 2 146 |
-| Montpellier Sup Agro - centre international d'études supérieures en sciences agronomique |  | 1 122 |  |  |  | 1 122 |
-| Agro campus Ouest - institut supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage |  | 1 351 |  |  |  | 1 351 |
-| AgroSup Dijon - Institut national supérieur des sciences agronomiques, de l'alimentation et de l’environnement |  | 625 |  |  |  | 625 |
-| ONIRIS - école nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique |  | 1 088 |  |  |  | 1 088 |
-| Vet Agro Sup - Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement |  | 1 060 |  |  |  | 1 060 |
-| École nationale vétérinaire Maisons-Alfort |  | 743 |  |  |  | 743 |
-| École nationale vétérinaire de Toulouse |  | 766 |  |  |  | 766 |
-| Bordeaux Sciences Agro - École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine |  | 482 |  |  |  | 482 |
-| École nationale supérieure de paysage |  | 247 |  |  |  | 247 |
-| École nationale du génie de l'eau et de l'environnement de Strasbourg |  | 349 |  |  |  | 349 |
+| NOM DE L'ETABLISSEMENT | Secteur public |  | Secteur privé |  | Total |
+| --- | --- | --- | --- | --- | --- |
+| AGRICULTURE, AGROALIMENTAIRE ET FORET |  |  |  |  |  |
+| Secteur public |  | 22 887 |  | 13 848 | 36 735 |
+| Écoles ou instituts |  | 10 242 |  |  | 10 242 |
+| AgroParisTech - institut national des sciences et industries du vivant et de l'environnement |  | 2 146 |  |  | 2 146 |
+| Montpellier Sup Agro - centre international d'études supérieures en sciences agronomique |  | 1 122 |  |  | 1 122 |
+| Agro campus Ouest - institut supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage |  | 1 351 |  |  | 1 351 |
+| AgroSup Dijon - Institut national supérieur des sciences agronomiques, de l'alimentation et de l’environnement |  | 625 |  |  | 625 |
+| ONIRIS - école nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique |  | 1 088 |  |  | 1 088 |
+| Vet Agro Sup - Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement |  | 1 060 |  |  | 1 060 |
+| École nationale vétérinaire Maisons-Alfort |  | 743 |  |  | 743 |
+| École nationale vétérinaire de Toulouse |  | 766 |  |  | 766 |
+| Bordeaux Sciences Agro - École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine |  | 482 |  |  | 482 |
+| École nationale supérieure de paysage |  | 247 |  |  | 247 |
+| École nationale du génie de l'eau et de l'environnement de Strasbourg |  | 349 |  |  | 349 |
 <!-- /tableau -->
 
 <!-- p. 272 -->

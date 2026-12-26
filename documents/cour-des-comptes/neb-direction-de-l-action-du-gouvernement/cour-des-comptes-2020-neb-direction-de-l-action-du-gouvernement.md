@@ -1406,52 +1406,52 @@ Les « objectifs (2) et indicateurs (3) les plus représentatifs de la mission �
 <!-- tableau id=p057-t165 pages=57 -->
 Tableau n° 24 : Objectifs et indicateurs du programme 129
 
-| P129 › OBJECTIF 1 › INDICATEUR 1.1 | P129 › Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes › Taux d'application des lois | 2018 | Cibles 2019 2020 | Cibles 2019 2020 | Résultats 2018 2019 2020 | Résultats 2018 2019 2020 | Résultats 2018 2019 2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Sous-indicateur | Taux d'application des lois de plus de six mois promulguées depuis le début de la législature | NR | NR | NR | 94 | 95 |  |
-| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai inférieur ou égal à six mois pendant la législature | NR | NR | NR | 198 | 709 |  |
-| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai entre six et douze mois pendant la législature | NR | NR | NR | 25 | 204 |  |
-| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai supérieur à douze mois pendant la législature | NR | NR | NR | 0 | 28 |  |
-| INDICATEUR 1.2 | Taux de déficit de transposition des directives européennes | 1 | 1 | 1 | 0,5 | 0,3 |  |
-| OBJECTIF 2 | Améliorer l’information du citoyen sur les actions du Gouvernement |  |  |  |  |  |  |
-| › INDICATEUR 2.1 | Niveau d'information sur l'action du gouvernement |  |  |  |  |  |  |
-| › Sous-indicateur | Sentiment d'information sur l'action, du Gouvernement | 48 | 51 | 51 | 49 | 53 |  |
-| › Sous-indicateur | Nombre de visiteurs uniques de la "toile gouvenementale" | 42 | 55 | 100 | 45 | 58 |  |
-| › INDICATEUR 2.2 | Niveau de connaissance des citoyens sur le danger des drogues | 55 | 73 | 74 | 55 | 73 |  |
-| OBJECTIF 3 | Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies |  |  |  |  |  |  |
-| › INDICATEUR 3.1 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | 70 | 71 | 71 | 69 | 72 |  |
-| OBJECTIF 4 | Eclairer la décision politique en offrant une expertise reconnue |  |  |  |  |  |  |
-| › INDICATEUR 4.1 | Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes |  |  |  |  |  |  |
-| › Sous-indicateur | Nombre de visites sur le site de France Stratégie et organismes rattachés (en M) | 1,41 | 1,32 | 1,65 | 1,42 | 1,30 |  |
-| › Sous-indicateur | Visibilité médiatique des travaux de France Stratégie et organismes rattachés (en k) | 11 | 11,05 | 11,6 | 8,89 | 12,56 |  |
-| OBJECTIF 5 | Améliorer la sécurité et la performance des systèmes d'information de l'État |  |  |  |  |  |  |
-| › INDICATEUR 5.1 | Niveau de sécurité des systèmes d’information de l’État |  |  |  |  |  |  |
-| › Sous-indicateur | Maturité globale en sécurité des systèmes d'information de l'Etat | 2,7 | 2,8 | 2,9 | 2,7 | 2,8 |  |
-| › Sous-indicateur | Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information | 89 | 92 | 95 | 90 | 92 |  |
-| › INDICATEUR 5.2 | Niveau de maturité des systèmes d'information ministériels | 2,3 | 2,4 | - | 2,3 | 2,5 |  |
-| OBJECTIF 6 | Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers |  |  |  |  |  |  |
-| › INDICATEUR 6.1 | Ouverture et diffusion des données publiques |  |  |  |  |  |  |
-| › Sous-indicateur | Nombre de ressources en open data (site data.gouv.fr), en k | 150 | 205 | - | 197 | 211,4 |  |
-| › Sous-indicateur | Nombre de contributeurs actifs (site data.gouv.fr), en k | 26,93 | 43 | - | 35 | 49,72 |  |
-| › Sous-indicateur | Nombre de réutilisations (site data.gouv.fr) | 1 743 | 2 050 | - | 1 850 | 1 848 |  |
-| OBJECTIF 7 | Optimiser le coût et la gestion des fonctions support |  |  |  |  |  |  |
-| › INDICATEUR 7.1 | Ratio d'efficience bureautique |  |  |  |  |  |  |
-| › Sous-indicateur | Ratio d'efficience bureautique | 1359 | 1387 | 1656 | 1384 | 1255 |  |
-| › Sous-indicateur | Nombre de postes bureautiques | 5662 | 6294 | 6441 | 6188 | 6638 |  |
-| › INDICATEUR 7.2 | Efficience de la gestion immobilière |  |  |  |  |  |  |
-| › Sous-indicateur | Ratio SUN / effectifs administratifs | 14,91 | 13,79 | 13,23 | 15,14 | 14,83 |  |
-| › Sous-indicateur | Ratio entretien courant / SUB | 57,75 | 94,09 | 68,85 | 60,98 | 57,48 |  |
-| › Sous-indicateur | Ratio entretien lourd / SUB | 94,59 | 112,46 | 54,22 | 57,62 | 90,42 |  |
-| › INDICATEUR 7.3 | Ratio d'efficience de la gestion des ressources humaines |  |  |  |  |  |  |
-| › Sous-indicateur | Ratio d'efficience de la gestion des ressources humaines | 1,87 | 2,99 | 2,73 | 2,61 | 2,59 |  |
-| › Sous-indicateur | Effectifs gérés | 4893 | 3105 | 3195 | 4161 | 3449 |  |
-| › INDICATEUR 7.4 | Respect des coûts et délais des grands projets d'investissement |  |  |  |  |  |  |
-| › Sous-indicateur | Taux d'écart calendaire agrégé (projets immobiliers) | 0 | 0 | ND | 0 | NA |  |
-| › Sous-indicateur | Taux d'écart budgétaire agrégé (projets immobiliers) | 0 | 0 | ND | 12,88 | 21,62 |  |
-| › Sous-indicateur | Taux d'écart calendaire agrégé (projets informatiques) | 0 | 0 | ND | 0 | NA |  |
-| › Sous-indicateur | Taux d'écart budgétaire agrégé (projets informatiques) | -14,4 | 0 | ND | 16,5 | NA |  |
-| › INDICATEUR 7.5 | Efficience de la fonction achat | 10 | 5 | 2,5 | 6,2 | 2,2 |  |
-| › INDICATEUR 7.6 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | 3,51 | 4,67 | 4,58 | 3,87 | 4,6 |  |
+| P129 › OBJECTIF 1 › INDICATEUR 1.1 | P129 › Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes › Taux d'application des lois | 2018 | Cibles 2019 2020 | Cibles 2019 2020 | Résultats 2018 2019 2020 | Résultats 2018 2019 2020 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sous-indicateur | Taux d'application des lois de plus de six mois promulguées depuis le début de la législature | NR | NR | NR | 94 | 95 |
+| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai inférieur ou égal à six mois pendant la législature | NR | NR | NR | 198 | 709 |
+| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai entre six et douze mois pendant la législature | NR | NR | NR | 25 | 204 |
+| Sous-indicateur | Nombre cumulé de mesures appliquées dans un délai supérieur à douze mois pendant la législature | NR | NR | NR | 0 | 28 |
+| INDICATEUR 1.2 | Taux de déficit de transposition des directives européennes | 1 | 1 | 1 | 0,5 | 0,3 |
+| OBJECTIF 2 | Améliorer l’information du citoyen sur les actions du Gouvernement |  |  |  |  |  |
+| › INDICATEUR 2.1 | Niveau d'information sur l'action du gouvernement |  |  |  |  |  |
+| › Sous-indicateur | Sentiment d'information sur l'action, du Gouvernement | 48 | 51 | 51 | 49 | 53 |
+| › Sous-indicateur | Nombre de visiteurs uniques de la "toile gouvenementale" | 42 | 55 | 100 | 45 | 58 |
+| › INDICATEUR 2.2 | Niveau de connaissance des citoyens sur le danger des drogues | 55 | 73 | 74 | 55 | 73 |
+| OBJECTIF 3 | Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies |  |  |  |  |  |
+| › INDICATEUR 3.1 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | 70 | 71 | 71 | 69 | 72 |
+| OBJECTIF 4 | Eclairer la décision politique en offrant une expertise reconnue |  |  |  |  |  |
+| › INDICATEUR 4.1 | Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes |  |  |  |  |  |
+| › Sous-indicateur | Nombre de visites sur le site de France Stratégie et organismes rattachés (en M) | 1,41 | 1,32 | 1,65 | 1,42 | 1,30 |
+| › Sous-indicateur | Visibilité médiatique des travaux de France Stratégie et organismes rattachés (en k) | 11 | 11,05 | 11,6 | 8,89 | 12,56 |
+| OBJECTIF 5 | Améliorer la sécurité et la performance des systèmes d'information de l'État |  |  |  |  |  |
+| › INDICATEUR 5.1 | Niveau de sécurité des systèmes d’information de l’État |  |  |  |  |  |
+| › Sous-indicateur | Maturité globale en sécurité des systèmes d'information de l'Etat | 2,7 | 2,8 | 2,9 | 2,7 | 2,8 |
+| › Sous-indicateur | Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information | 89 | 92 | 95 | 90 | 92 |
+| › INDICATEUR 5.2 | Niveau de maturité des systèmes d'information ministériels | 2,3 | 2,4 | - | 2,3 | 2,5 |
+| OBJECTIF 6 | Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers |  |  |  |  |  |
+| › INDICATEUR 6.1 | Ouverture et diffusion des données publiques |  |  |  |  |  |
+| › Sous-indicateur | Nombre de ressources en open data (site data.gouv.fr), en k | 150 | 205 | - | 197 | 211,4 |
+| › Sous-indicateur | Nombre de contributeurs actifs (site data.gouv.fr), en k | 26,93 | 43 | - | 35 | 49,72 |
+| › Sous-indicateur | Nombre de réutilisations (site data.gouv.fr) | 1 743 | 2 050 | - | 1 850 | 1 848 |
+| OBJECTIF 7 | Optimiser le coût et la gestion des fonctions support |  |  |  |  |  |
+| › INDICATEUR 7.1 | Ratio d'efficience bureautique |  |  |  |  |  |
+| › Sous-indicateur | Ratio d'efficience bureautique | 1359 | 1387 | 1656 | 1384 | 1255 |
+| › Sous-indicateur | Nombre de postes bureautiques | 5662 | 6294 | 6441 | 6188 | 6638 |
+| › INDICATEUR 7.2 | Efficience de la gestion immobilière |  |  |  |  |  |
+| › Sous-indicateur | Ratio SUN / effectifs administratifs | 14,91 | 13,79 | 13,23 | 15,14 | 14,83 |
+| › Sous-indicateur | Ratio entretien courant / SUB | 57,75 | 94,09 | 68,85 | 60,98 | 57,48 |
+| › Sous-indicateur | Ratio entretien lourd / SUB | 94,59 | 112,46 | 54,22 | 57,62 | 90,42 |
+| › INDICATEUR 7.3 | Ratio d'efficience de la gestion des ressources humaines |  |  |  |  |  |
+| › Sous-indicateur | Ratio d'efficience de la gestion des ressources humaines | 1,87 | 2,99 | 2,73 | 2,61 | 2,59 |
+| › Sous-indicateur | Effectifs gérés | 4893 | 3105 | 3195 | 4161 | 3449 |
+| › INDICATEUR 7.4 | Respect des coûts et délais des grands projets d'investissement |  |  |  |  |  |
+| › Sous-indicateur | Taux d'écart calendaire agrégé (projets immobiliers) | 0 | 0 | ND | 0 | NA |
+| › Sous-indicateur | Taux d'écart budgétaire agrégé (projets immobiliers) | 0 | 0 | ND | 12,88 | 21,62 |
+| › Sous-indicateur | Taux d'écart calendaire agrégé (projets informatiques) | 0 | 0 | ND | 0 | NA |
+| › Sous-indicateur | Taux d'écart budgétaire agrégé (projets informatiques) | -14,4 | 0 | ND | 16,5 | NA |
+| › INDICATEUR 7.5 | Efficience de la fonction achat | 10 | 5 | 2,5 | 6,2 | 2,2 |
+| › INDICATEUR 7.6 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | 3,51 | 4,67 | 4,58 | 3,87 | 4,6 |
 <!-- /tableau -->
 
 Source : DSAF

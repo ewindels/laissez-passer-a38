@@ -1278,23 +1278,23 @@ Tableau 3-A
 <!-- tableau id=p040-t131 pages=40 -->
 Tableau 3-B
 
-| Type de dispositif |  | Unités commandés 8 | Coût unitaire | CP 2010 | CP 2010 |
-| --- | --- | --- | --- | --- | --- |
-| Radars fixes |  | 1.678 | 3.930 € |  | 6,59 M€ |
-| Radars discriminants |  | 0 | 0 € |  | 0,00 M€ |
-| Radars mobiles |  | 933 | 3.945 € |  | 3,68 M€ |
-| Feux rouges |  | 12 | 413.000 € |  | 4,96 M€ |
-|  | Sous-Total « Paiements pilotage 2010 » |  |  |  | 15,23 M€ |
-| Radars fixes – Forfait lancement nouveaux dispositifs |  |  |  |  | 0,10 M€ |
-| Radars discriminants – Forfait lancement nouveaux dispositifs |  |  |  |  | 1,15 M€ |
-| Feux rouges – Assistance à maîtrise d’ouvrage |  |  |  |  | 1,26 M€ |
-| Intérêts moratoires |  |  |  |  | 0,31 M€ |
-|  | Sous-Total « Autres paiements 2010 » |  |  |  | 2,82 M€ |
-| Radars fixes – Versement d’avance |  |  |  |  | 0,01 M€ |
-| Radars discriminants – Versement d’avance |  |  |  |  | 0,12 M€ |
-| Feux rouges – Reprise d’avance forfaitaire |  |  |  |  | - 0,66 M€ |
-|  | Sous-Total « Gestion des avances » |  |  |  | - 0,53 M€ |
-| Total - Pilotage |  |  |  |  | 17,52 M€ |
+| Type de dispositif |  | Unités commandés 8 | Coût unitaire | CP 2010 |
+| --- | --- | --- | --- | --- |
+| Radars fixes |  | 1.678 | 3.930 € | 6,59 M€ |
+| Radars discriminants |  | 0 | 0 € | 0,00 M€ |
+| Radars mobiles |  | 933 | 3.945 € | 3,68 M€ |
+| Feux rouges |  | 12 | 413.000 € | 4,96 M€ |
+|  | Sous-Total « Paiements pilotage 2010 » |  |  | 15,23 M€ |
+| Radars fixes – Forfait lancement nouveaux dispositifs |  |  |  | 0,10 M€ |
+| Radars discriminants – Forfait lancement nouveaux dispositifs |  |  |  | 1,15 M€ |
+| Feux rouges – Assistance à maîtrise d’ouvrage |  |  |  | 1,26 M€ |
+| Intérêts moratoires |  |  |  | 0,31 M€ |
+|  | Sous-Total « Autres paiements 2010 » |  |  | 2,82 M€ |
+| Radars fixes – Versement d’avance |  |  |  | 0,01 M€ |
+| Radars discriminants – Versement d’avance |  |  |  | 0,12 M€ |
+| Feux rouges – Reprise d’avance forfaitaire |  |  |  | - 0,66 M€ |
+|  | Sous-Total « Gestion des avances » |  |  | - 0,53 M€ |
+| Total - Pilotage |  |  |  | 17,52 M€ |
 <!-- /tableau -->
 
 #### Comparaison avec la JPE présentée au PLF 2010

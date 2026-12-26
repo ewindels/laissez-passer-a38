@@ -2182,18 +2182,18 @@ La subvention destinée au financement du fonctionnement du Comité local d’in
 - Centre d’études supérieures des matières premières (CESMAT) : consommation 2007 : AE = 1 147 140 € ; CP = 1 043 759 €
 
 <!-- tableau id=p065-t295 pages=65 -->
-|  |  |  |  | Prévision PAP AE (en €) | Prévision PAP AE (en €) | Prévision PAP CP (en€) | Prévision PAP CP (en€) | Réalisation AE (en €) | Réalisation AE (en €) | Réalisation CP (en €) | Réalisation CP (en €) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Conventions engagées avant le 31 décembre 2006 : |  |  |  |  |  | 1 209 211 |  | 0 |  | 991 402 |
-| › 2005 |  | CESMAT « Cycles » (paiement du solde) |  |  | 231 540 |  | 163 120 |  | 0 |  | 163 120 |
-| › 2006 |  | CESMAT « Cycles » (paiement du solde) |  |  | 231 540 |  | 774 820 |  | 0 |  | 611 700 |
-| › 2006 |  | CESMAT « Cellule centrale » (paiement du solde) |  |  | 815 600 |  | 219 963 |  | 0 |  | 199 659 |
-| › 2006 |  | Ecole de Géologie de Nancy (paiement du solde) |  |  | 17 814 |  | 16 923 |  | 0 |  | 16 923 |
-|  | Conventions engagées et réglées en 2007 : |  |  |  | 1 147 140 |  | 102 357 |  | 1 147 140 |  | 52 357 |
-| › 2007 |  | CESMAT « Cycles » |  |  | 231 540 |  | 11 577 |  | 815 600 |  | 40 780 |
-| › 2007 |  | CESMAT « Cellule centrale » |  |  | 815 600 |  | 40 780 |  | 231 540 |  | 11 577 |
-| › 2007 |  | BRGM / Cameroun |  |  | 100 000 |  | 50 000 |  | 100 000 |  | 0 |
-|  |  |  | TOTAL 2007 |  | 1 147 140 |  | 1 311 569 |  | 1 147 140 |  | 1 043 759 |
+|  |  |  |  | Prévision PAP AE (en €) | Prévision PAP CP (en€) | Réalisation AE (en €) | Réalisation CP (en €) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Conventions engagées avant le 31 décembre 2006 : |  |  |  | 1 209 211 | 0 | 991 402 |
+| › 2005 |  | CESMAT « Cycles » (paiement du solde) |  | 231 540 | 163 120 | 0 | 163 120 |
+| › 2006 |  | CESMAT « Cycles » (paiement du solde) |  | 231 540 | 774 820 | 0 | 611 700 |
+| › 2006 |  | CESMAT « Cellule centrale » (paiement du solde) |  | 815 600 | 219 963 | 0 | 199 659 |
+| › 2006 |  | Ecole de Géologie de Nancy (paiement du solde) |  | 17 814 | 16 923 | 0 | 16 923 |
+|  | Conventions engagées et réglées en 2007 : |  |  | 1 147 140 | 102 357 | 1 147 140 | 52 357 |
+| › 2007 |  | CESMAT « Cycles » |  | 231 540 | 11 577 | 815 600 | 40 780 |
+| › 2007 |  | CESMAT « Cellule centrale » |  | 815 600 | 40 780 | 231 540 | 11 577 |
+| › 2007 |  | BRGM / Cameroun |  | 100 000 | 50 000 | 100 000 | 0 |
+|  |  |  | TOTAL 2007 | 1 147 140 | 1 311 569 | 1 147 140 | 1 043 759 |
 <!-- /tableau -->
 
 En termes de consommation de crédits, le montant total des AE 2007 s’est élevé à 1 147 140 €, tandis que celui des CP est de 1 043 759 € inférieur de 267 810 € au prévisionnel. Ce montant correspond à des engagements réalisés entre 2005 et 2007. Les conventions avec le CESMAT s’étendent, en effet, sur deux exercices budgétaires et  le montant des besoins suit celui des dépenses nécessaires au fonctionnement. Plafonnées contractuellement elles  peuvent varier légèrement en fonction des besoins effectifs du Centre d’un exercice à l’autre. En 2007, comme à l’accoutumée, deux conventions ont été engagées avec le  CESMAT  : l’une de 815 600 € est dédiée au  fonctionnement des cycles et l’autre de 231 540 € destinée au fonctionnement de la cellule centrale.
@@ -2608,19 +2608,19 @@ Dépenses de fonctionnement autres que celles de personnel (catégorie 31) : Les
 <!-- tableau id=p080-t154 pages=80 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux ménages |  |  |  | 1 042 |  |  |  |
-| Transferts aux entreprises |  |  | 11 216 380 | 3 406 203 |  | 17 071 000 | 13 713 505 |
-| Transferts aux autres collectivités |  |  |  | 138 597 |  |  | 138 597 |
-| FDC et ADP prévus |  |  | 282 000 |  |  | 302 000 |  |
-|  | Dispositif |  |  | LFI 2007 | Exécution 2007 |  |  |
-|  | Constructions navales |  | AE CP | 3.970.400 6.947.500 |  | 0 8.500.684 |  |
-|  | Hors CIRI |  | AE CP | 992.600 992.500 |  | 0 0 |  |
-|  | Nouveaux modes de conversion |  | AE CP | 6.253.380 6.252.750 |  | 1.554.800 664.898 |  |
-|  | Autres modes de conversion - |  | AE | 0 |  | 0 |  |
-|  | FIL |  | CP | 2.878.250 |  | 2.695.457 |  |
-|  | TOTAL |  | AE CP | 11.216.380 17.071.000 |  | 1.554.800 11.861.039 |  |
+| Catégorie |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation |  | Crédits de paiement › Prévision LFI | Consommation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Transferts aux ménages |  |  | 1 042 |  |  |  |
+| Transferts aux entreprises |  | 11 216 380 | 3 406 203 |  | 17 071 000 | 13 713 505 |
+| Transferts aux autres collectivités |  |  | 138 597 |  |  | 138 597 |
+| FDC et ADP prévus |  | 282 000 |  |  | 302 000 |  |
+|  | Dispositif |  | LFI 2007 | Exécution 2007 |  |  |
+|  | Constructions navales | AE CP | 3.970.400 6.947.500 |  | 0 8.500.684 |  |
+|  | Hors CIRI | AE CP | 992.600 992.500 |  | 0 0 |  |
+|  | Nouveaux modes de conversion | AE CP | 6.253.380 6.252.750 |  | 1.554.800 664.898 |  |
+|  | Autres modes de conversion - | AE | 0 |  | 0 |  |
+|  | FIL | CP | 2.878.250 |  | 2.695.457 |  |
+|  | TOTAL | AE CP | 11.216.380 17.071.000 |  | 1.554.800 11.861.039 |  |
 <!-- /tableau -->
 
 Les dépenses d’intervention constatées sur cette action s’élèvent à 1 554 800 € en AE et 11 861 039 € en CP. La différence de 1 991 063 € (en AE/CP) entre les montants imputés sur cette action et les montants justifiés s’explique par une erreur d’imputation de l’intervention dans le cadre du plan de  pérennité de la réparation navale à Brest, justifié en action 2. Les dépenses d’intervention se justifient de la façon suivante :
@@ -6452,18 +6452,18 @@ Crédits consommés en 2007 (exécution retraitée) :
 <!-- /tableau -->
 
 <!-- tableau id=p189-t192 pages=189 -->
-| DÉPENSES DE PERSONNEL › Catégorie d’emplois | Emplois exprimés en Réalisation LFI › 2006 2007 | ETPT › 2006 2007 | Transferts de gestion | Réalisation | Réalisation › 2007 | Écart (après transferts) | à la LFI 2007 (après transferts) | à la LFI 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ | 638 | 715 |  |  | 666 |  |  | -49 |  | 82 246 450 |
-| Catégorie A | 5 043 5 | 340 |  |  | 5 039 |  |  | -301 |  | 366 942 957 |
-| Catégorie B | 8 175 8 | 340 |  |  | 8 134 |  |  | -206 |  | 439 837 595 |
-| Catégorie C | 8 637 8 | 118 |  |  | 8 345 |  |  | \+227 |  | 360 592 051 |
-| Totaux | 22 493 22 | 513 |  |  | 22 184 |  |  | -329 | 1 | 249 619 053 |
-|  | Autorisations d’engagement |  |  |  | Crédits de paiement |  |  |  |  |  |
-| Catégorie | Prévision LFI | Consommation |  |  | Prévision | LFI |  | Consommation |  |  |
-| Rémunérations d’activité | 867 459 470 |  | 860 801 892 |  | 867 459 470 |  |  | 860 801 892 |  |  |
-| Cotisations et contributions sociales | 385 558 583 |  | 387 468 305 |  | 385 558 583 |  |  | 387 468 305 |  |  |
-| Prestations sociales et allocations diverses | 7 787 730 |  | 8 552 352 |  | 7 787 730 |  |  | 8 552 352 |  |  |
+| DÉPENSES DE PERSONNEL › Catégorie d’emplois | Emplois exprimés en Réalisation LFI › 2006 2007 | ETPT › 2006 2007 | Transferts de gestion | Réalisation | Réalisation › 2007 | Écart (après transferts) | à la LFI 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ | 638 | 715 |  |  | 666 |  | -49 |  | 82 246 450 |
+| Catégorie A | 5 043 5 | 340 |  |  | 5 039 |  | -301 |  | 366 942 957 |
+| Catégorie B | 8 175 8 | 340 |  |  | 8 134 |  | -206 |  | 439 837 595 |
+| Catégorie C | 8 637 8 | 118 |  |  | 8 345 |  | \+227 |  | 360 592 051 |
+| Totaux | 22 493 22 | 513 |  |  | 22 184 |  | -329 | 1 | 249 619 053 |
+|  | Autorisations d’engagement |  |  |  | Crédits de paiement |  |  |  |  |
+| Catégorie | Prévision LFI | Consommation |  |  | Prévision | LFI | Consommation |  |  |
+| Rémunérations d’activité | 867 459 470 |  | 860 801 892 |  | 867 459 470 |  | 860 801 892 |  |  |
+| Cotisations et contributions sociales | 385 558 583 |  | 387 468 305 |  | 385 558 583 |  | 387 468 305 |  |  |
+| Prestations sociales et allocations diverses | 7 787 730 |  | 8 552 352 |  | 7 787 730 |  | 8 552 352 |  |  |
 <!-- /tableau -->
 
 #### ÉVOLUTION DES EMPLOIS

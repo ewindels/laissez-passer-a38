@@ -180,12 +180,12 @@ Sources : DSAF, DAF
 <!-- tableau id=p006-t194 pages=6 -->
 Présentation budgétaire de la mission en 2015
 
-| M€ › N° | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › CP | Mission Anciens combattants, mémoire et liens avec la nation › CP |
-| --- | --- | --- | --- | --- |
-| 167 | Liens entre la nation et son armée | 53,20 | 42,50 |  |
-| 169 | Reconnaissance et réparation en faveur du monde combattant | 2598,20 | 2598,20 |  |
-| 158 | Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 100,25 | 100,56 |  |
-| Total |  | 2 751,65 | 2 741,26 |  |
+| M€ › N° | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › CP |
+| --- | --- | --- | --- |
+| 167 | Liens entre la nation et son armée | 53,20 | 42,50 |
+| 169 | Reconnaissance et réparation en faveur du monde combattant | 2598,20 | 2598,20 |
+| 158 | Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 100,25 | 100,56 |
+| Total |  | 2 751,65 | 2 741,26 |
 <!-- /tableau -->
 
 A/ L’essentiel de la mission relève du ministère de la Défense (96,3%) qui dispose de deux programmes.

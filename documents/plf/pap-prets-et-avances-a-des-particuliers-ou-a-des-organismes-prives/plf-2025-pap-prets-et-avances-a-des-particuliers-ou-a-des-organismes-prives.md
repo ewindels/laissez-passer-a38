@@ -534,12 +534,12 @@ Les dépenses du programme 861 sont mises en œuvre en AE=CP.
 <!-- tableau id=p023-t213 pages=23 -->
 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 50 000 | 50 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 50 000 | 50 000 | 0 |  | 0 |
-| › Prêts et avances | 50 000 | 50 000 | 0 |  | 0 |
-| Total | 50 000 | 50 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 50 000 | 50 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 50 000 | 50 000 | 0 | 0 |
+| › Prêts et avances | 50 000 | 50 000 | 0 | 0 |
+| Total | 50 000 | 50 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les demandes d’avance sont présentées par les administrations gestionnaires des agents en poste à l’étranger et instruites par la direction générale du Trésor, après avis de la CIME (Commission Interministérielle chargée d’émettre un avis sur les opérations immobilières à l’étranger), lorsque le montant de l’avance dépasse 18 000 €. Le montant de chaque avance accordée est calculé en fonction du nombre de points obtenus selon un barème prédéfini et représente de 60 à 80 % du montant de l’avance totale demandée.
@@ -813,12 +813,12 @@ Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant 
 <!-- tableau id=p035-t213 pages=35 -->
 01 – Prêts pour le développement économique et social
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 25 000 000 | 25 000 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 25 000 000 | 25 000 000 | 0 |  | 0 |
-| › Prêts et avances | 25 000 000 | 25 000 000 | 0 |  | 0 |
-| Total | 25 000 000 | 25 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 25 000 000 | 25 000 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 25 000 000 | 25 000 000 | 0 | 0 |
+| › Prêts et avances | 25 000 000 | 25 000 000 | 0 | 0 |
+| Total | 25 000 000 | 25 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Ce programme a pour finalité d’autoriser une participation publique ponctuelle au plan de financement d’entreprises dans l’accompagnement de leur restructuration financière et industrielle. Dans le cadre de négociations avec l’ensemble des partenaires privés de l’entreprise (actionnaires, partenaires bancaires et financiers, clients et fournisseurs) visant à apporter un appui au bénéfice d’entreprises rencontrant des difficultés, le CIRI et les CODEFI peuvent, dans certains cas, octroyer des prêts du FDES. Ces prêts s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés. Dans une situation où la confiance des tiers a été altérée, les prêts du FDES peuvent restaurer une dynamique collective de soutien à l’entreprise, en complétant un tour de table financier après des négociations menées sous l’égide du CIRI et des CODEFI avec l’ensemble des partenaires privés de l’entreprise. Ils nécessitent des efforts concomitants des actionnaires ou des créanciers de l’entreprise. Ils sont donc subsidiaires mais déterminants pour l’obtention d’un accord collectif et visent à engendrer un fort effet de levier sur les financements privés. Lorsqu’un CODEFI souhaite accorder un prêt à une entreprise, il adresse un dossier de mise en place du prêt au secrétariat général du CIRI et ce dernier indique en réponse si l’enveloppe disponible permet le financement du prêt. Le secrétariat général du CIRI est assuré par la direction générale du Trésor, qui pilote ce programme.
@@ -971,9 +971,9 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p043-t213 pages=43 -->
 ACTION 01 – Soutien à la filière nickel en Nouvelle-Calédonie
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Il n’est pas prévu de dépenses ni de remboursements sur ce programme pour 2025.
@@ -1144,9 +1144,9 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p051-t213 pages=51 -->
 ACTION 01 – Prêts octroyés dans le cadre du plan Nano 2022
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Ce prêt d’un montant de 200 M€ ouvert en loi de finances pour 2020 a pour but de soutenir l’entreprise SOITEC dans la réalisation des investissements nécessaires aux activités de R&D et de déploiement industriel prévues dans le cadre du plan Nano 2022, et qui serviront à terme à l’industrialisation des technologies mises au point tout au long du programme. 189 M€ ont été versés depuis 2020 correspondant aux tirages successifs du prêt. Le prêt a une durée de douze ans à compter du 27 mars 2020. La dernière tranche de 11 M€ en CP est prévu en 2024. Il n’est pas proposé de CP en 2025. Les premiers remboursements du capital du prêt ont démarré en fin d’année 2022 et ont été enregistrés en 2023 (2,8 M€). Les intérêts sont reversés depuis 2020 (3,2 M€ depuis 2020). Les retours devraient s’intensifient à partir de 2024 (estimation de l’ordre de 10 M€).
@@ -1333,12 +1333,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p060-t227 pages=60 -->
 ACTION 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 225 500 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 225 500 000 | 0 |  | 0 |
-| › Prêts et avances | 0 | 225 500 000 | 0 |  | 0 |
-| Total | 0 | 225 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 225 500 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 225 500 000 | 0 | 0 |
+| › Prêts et avances | 0 | 225 500 000 | 0 | 0 |
+| Total | 0 | 225 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 À la fin de l’année 2023, le montant cumulé des tirages effectués sur le prêt de l’État s’élève à 1 474,1 M€. La prévision de dépense du programme est estimée à 353,4 M€ de CP en 2024, permettant ainsi de solder les décaissements au titre de l’actuel contrat de prêt.
@@ -1581,9 +1581,9 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p069-t227 pages=69 -->
 ACTION 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 ou par le conflit en Ukraine
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Le programme 877, au sein de la mission « Prêts et avances à des particuliers ou à des organismes privés », a été créé par la loi de finances rectificative n° 2 du 25 avril 2020. Il a été doté d’une enveloppe en AE et CP de 500 M€ pour financer l’octroi d’avances remboursables et de prêts à taux bonifiés avec amortissement différé. En 2021, 109,3 M€ en AE et CP ont été annulés en loi de finances rectificative n° 2 du 1er décembre 2021. L’enveloppe globale se porte donc à 390,7 M€ en AE et en CP. Il avait pour cible principale les entreprises de 50 à 250 salariés faisant face à des difficultés de liquidités qu’elles ne pouvaient pas surmonter grâce aux différents dispositifs d’urgence mis en place pendant la crise sanitaire : reports de charges fiscales et sociales, activité partielle, prêts garantis par l’État et fonds de solidarité, pour les entreprises de moins de 20 salariés.

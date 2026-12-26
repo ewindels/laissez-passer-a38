@@ -4931,14 +4931,14 @@ Le tableau répartit l’ensemble du personnel de l’administration sanitaire e
 <!-- tableau id=p179-t582 pages=179 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-| (Effectifs physiques) |  | 13813 |  | 1666 |
-| Effectifs gérants | 537 | 3,9% |  | 32,2% |
-| administrant et gérant | 298 | 2,2% |  | 17,9% |
-| organisant la formation | 123 | 0,9% |  | 7,4% |
-| consacrés aux conditions de travail | 80 | 0,6% |  | 4,8% |
-| consacrés au pilotage et à la politique des compétences | 36 | 0,3% |  | 2,2% |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+| (Effectifs physiques) |  | 13813 | 1666 |
+| Effectifs gérants | 537 | 3,9% | 32,2% |
+| administrant et gérant | 298 | 2,2% | 17,9% |
+| organisant la formation | 123 | 0,9% | 7,4% |
+| consacrés aux conditions de travail | 80 | 0,6% | 4,8% |
+| consacrés au pilotage et à la politique des compétences | 36 | 0,3% | 2,2% |
 <!-- /tableau -->
 
 L'effectif géré comprend: -l'effectif du plafond d'emplois intégralement géré de 13 813, -l'effectif du plafond correspondant aux mises à disposition sortantes (1 666). Il s'agit d'agents mis à disposition d’autres administrations ou d’opérateurs qui contribuent aux missions du secteur santé-solidarité. Les informations produites reposent sur les conventions interministérielles fixées. L'effectif géré pris en compte au dénominateur des ratios est l'effectif compris dans le plafond des emplois. Ce périmètre entraînant une réduction significative du nombre d'agents effectivement gérés (compte tenu de l'importance des effectifs gérés pour d'autres administrations – Travail, Immigration - ou d'autres organismes - soit

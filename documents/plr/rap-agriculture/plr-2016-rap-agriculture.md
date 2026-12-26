@@ -6863,9 +6863,9 @@ La programmation en LFI de 3 k€ correspond à une réserve parlementaire qui n
 <!-- tableau id=p176-t414 pages=176 -->
 ACTION N° 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement 285 525 750 Crédits de paiement 285 525 750 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 915 648 915 588 | 286 441 398 286 441 338 | 301 401 983 301 401 983 | 893 257 874 889 | 302 295 240 302 276 872 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement 285 525 750 Crédits de paiement 285 525 750 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  | 915 648 915 588 | 286 441 398 286 441 338 | 301 401 983 301 401 983 | 893 257 874 889 | 302 295 240 302 276 872 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

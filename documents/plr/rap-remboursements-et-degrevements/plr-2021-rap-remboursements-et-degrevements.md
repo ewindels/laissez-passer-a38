@@ -1874,11 +1874,11 @@ ACTION 04 – Admission en non valeur d'impôts locaux
 <!-- tableau id=p055-t186 pages=55 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation | Crédits de paiement › Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Titre 6 : Dépenses d’intervention | 484 000 000 | 491 984 665 | 484 000 000 |  | 491 985 108 |
-| Transferts aux collectivités territoriales | 484 000 000 | 491 984 665 | 484 000 000 |  | 491 985 108 |
-| 04.01 – Admission en non valeur d'impôts locaux | 484 000 000 | 491 984 665 | 484 000 000 |  | 491 985 108 |
-| Total 484 000 000 SOUS-ACTION 04.01 – Admission en non valeur d'impôts locaux |  | 491 984 665 | 484 000 000 |  | 491 985 108 |
-| La dépense s’élève à 0,5 Md€ en 2021, comme en 2020. |  |  |  |  |  |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| --- | --- | --- | --- | --- |
+| Titre 6 : Dépenses d’intervention | 484 000 000 | 491 984 665 | 484 000 000 | 491 985 108 |
+| Transferts aux collectivités territoriales | 484 000 000 | 491 984 665 | 484 000 000 | 491 985 108 |
+| 04.01 – Admission en non valeur d'impôts locaux | 484 000 000 | 491 984 665 | 484 000 000 | 491 985 108 |
+| Total 484 000 000 SOUS-ACTION 04.01 – Admission en non valeur d'impôts locaux |  | 491 984 665 | 484 000 000 | 491 985 108 |
+| La dépense s’élève à 0,5 Md€ en 2021, comme en 2020. |  |  |  |  |
 <!-- /tableau -->

@@ -89,15 +89,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Régimes sociaux et de retraite des |  | Ministre des transports, de l’équipement, | 3 289 936 911 |  | 3 289 936 911 |  |
-|  | transports terrestres |  | du tourisme et de la mer |  |  |  |  |
-|  | Régimes de retraite et de sécurité sociale |  | Ministre des transports, de l’équipement, | 718 600 000 |  | 718 600 000 |  |
-|  | des marins |  | du tourisme et de la mer |  |  |  |  |
-|  | Régime de retraite des mines, de la |  | Ministre de l’économie, des finances et de | 972 540 000 |  | 972 540 000 |  |
-|  | SEITA et divers |  | l’industrie |  |  |  |  |
-|  | Totaux |  |  |  | 4 981 076 911 |  | 4 981 076 911 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
+| --- | --- | --- | --- | --- | --- |
+| Régimes sociaux et de retraite des | Ministre des transports, de l’équipement, | 3 289 936 911 |  | 3 289 936 911 |  |
+| transports terrestres | du tourisme et de la mer |  |  |  |  |
+| Régimes de retraite et de sécurité sociale | Ministre des transports, de l’équipement, | 718 600 000 |  | 718 600 000 |  |
+| des marins | du tourisme et de la mer |  |  |  |  |
+| Régime de retraite des mines, de la | Ministre de l’économie, des finances et de | 972 540 000 |  | 972 540 000 |  |
+| SEITA et divers | l’industrie |  |  |  |  |
+| Totaux |  |  | 4 981 076 911 |  | 4 981 076 911 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

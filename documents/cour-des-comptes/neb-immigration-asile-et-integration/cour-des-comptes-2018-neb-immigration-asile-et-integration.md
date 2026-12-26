@@ -449,14 +449,14 @@ Un fort dépassement sur le programme 303 (+ 10 % en AE et + 9 % en CP hors fond
 <!-- tableau id=p025-t412 pages=25 -->
 Tableau n° 5 :  Mission IAI - LFI et exécution 2018 (en M€)
 
-| En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP | Ecart LFI/Exécution › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP | Ecart LFI/Exécution › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mission IAI | 1 466,2 | 1 506,6 | 1 524,1 | 1 554,9 | 4% |  | 3% |  | 57,91 |  | 48,35 |
-| P303 | 1 129,8 | 1 170,1 | 1 221,1 | 1 251,9 | 8% |  | 7% |  | 91,28 |  | 81,81 |
-| P104 | 336,4 | 336,5 | 303,0 | 303,0 | -10% |  | -10% |  | -33,37 |  | -33,45 |
-| Mission IAI (HFDC) | 1 350,1 | 1 380,8 | 1 439,1 | 1 467,2 | 7% |  | 6% |  | 89,01 |  | 86,37 |
-| P303 (HFDC) | 1 068,3 | 1 099,1 | 1 170,2 | 1 198,1 | 10% |  | 9% |  | 101,82 |  | 98,98 |
-| P104 (HFDC) | 281,7 | 281,7 | 268,9 | 269,1 | -5% |  | -4% |  | -12,81 |  | -12,61 |
+| En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mission IAI | 1 466,2 | 1 506,6 | 1 524,1 | 1 554,9 | 4% | 3% | 57,91 | 48,35 |
+| P303 | 1 129,8 | 1 170,1 | 1 221,1 | 1 251,9 | 8% | 7% | 91,28 | 81,81 |
+| P104 | 336,4 | 336,5 | 303,0 | 303,0 | -10% | -10% | -33,37 | -33,45 |
+| Mission IAI (HFDC) | 1 350,1 | 1 380,8 | 1 439,1 | 1 467,2 | 7% | 6% | 89,01 | 86,37 |
+| P303 (HFDC) | 1 068,3 | 1 099,1 | 1 170,2 | 1 198,1 | 10% | 9% | 101,82 | 98,98 |
+| P104 (HFDC) | 281,7 | 281,7 | 268,9 | 269,1 | -5% | -4% | -12,81 | -12,61 |
 <!-- /tableau -->
 
 Source : DGEF, février 2019

@@ -1173,15 +1173,15 @@ L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à
 <!-- tableau id=p044-t213 pages=44 -->
 01 – Régimes de retraite et de sécurité sociale des marins
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 786 911 970 | 786 911 970 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 11 166 850 | 11 166 850 | 0 |  | 0 |
-| › Subventions pour charges de service public | 11 166 850 | 11 166 850 | 0 |  | 0 |
-| › Dépenses d’intervention | 775 745 120 | 775 745 120 | 0 |  | 0 |
-| › Transferts aux ménages | 773 595 120 | 773 595 120 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 150 000 | 2 150 000 | 0 |  | 0 |
-| Total | 786 911 970 | 786 911 970 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 786 911 970 | 786 911 970 | 0 | 0 |
+| › Dépenses de fonctionnement | 11 166 850 | 11 166 850 | 0 | 0 |
+| › Subventions pour charges de service public | 11 166 850 | 11 166 850 | 0 | 0 |
+| › Dépenses d’intervention | 775 745 120 | 775 745 120 | 0 | 0 |
+| › Transferts aux ménages | 773 595 120 | 773 595 120 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 150 000 | 2 150 000 | 0 | 0 |
+| Total | 786 911 970 | 786 911 970 | 0 | 0 |
 <!-- /tableau -->
 
 En tant que régime de retraite des marins, l’ENIM sert des pensions de retraite après les avoir liquidées sur la base des durées et catégories de services validables de chaque futur pensionné. Les moyens financiers concourent au financement de toutes les pensions de marins et d’ayants droit de la métropole, des départements d’outre-mer ainsi que des collectivités d’outre-mer. Ces pensions sont liquidées et mises en paiement par l’ENIM. De même, l’ENIM liquide les cotisations « retraite » des marins et armateurs et recouvre une partie de ces cotisations. En effet, dès 2020, le recouvrement des cotisations relatives à la métropole a été partiellement assuré par l’Urssaf Poitou-Charentes à titre expérimental, en application de l’article 18 de la loi n° 2019-1146 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 et du décret n° 2019-1517 du 30 décembre 2019 relatif aux déclarations, au recouvrement des cotisations et aux contrôles effectués au titre de l’assurance vieillesse et de la prévoyance du régime spécial des marins. Depuis le 1er janvier 2021 une très grande partie du recouvrement des cotisations (pour la métropole et les DOM) est assurée par l’Urssaf Poitou Charentes (via la Déclaration Sociale Nominative). L’ENIM bénéficie également de compensations, transferts, prises en charge de cotisations par l’État et produits divers qui viennent s’ajouter aux produits des cotisations spécifiques au régime (près de 10 % des recettes).
@@ -2370,12 +2370,12 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p083-t227 pages=83 -->
 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 106 041 436 | 106 041 436 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 106 041 436 | 106 041 436 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 106 041 436 | 106 041 436 | 0 |  | 0 |
-| Total | 106 041 436 | 106 041 436 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 106 041 436 | 106 041 436 | 0 | 0 |
+| › Dépenses de fonctionnement | 106 041 436 | 106 041 436 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 106 041 436 | 106 041 436 | 0 | 0 |
+| Total | 106 041 436 | 106 041 436 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p083-t370 pages=83 -->
@@ -2407,12 +2407,12 @@ La contribution forfaitaire libératoire d’Orange et la contribution employeur
 <!-- tableau id=p084-t186 pages=84 -->
 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 524 836 379 | 524 836 379 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 524 836 379 | 524 836 379 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 524 836 379 | 524 836 379 | 0 |  | 0 |
-| Total | 524 836 379 | 524 836 379 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 524 836 379 | 524 836 379 | 0 | 0 |
+| › Dépenses de fonctionnement | 524 836 379 | 524 836 379 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 524 836 379 | 524 836 379 | 0 | 0 |
+| Total | 524 836 379 | 524 836 379 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p084-t343 pages=84 -->

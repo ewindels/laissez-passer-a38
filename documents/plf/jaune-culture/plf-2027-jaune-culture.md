@@ -147,50 +147,50 @@ Tableau 1 : Synthèse des crédits de 2025 à 2027 par grande politique culturel
 <!-- tableau id=p007-t109 pages=7 -->
 Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 2027
 
-| Ministère Programme (en millions d’euros) | 2025 (Crédits exécutés) › AE | 2025 (Crédits exécutés) › AE | 2025 (Crédits exécutés) › CP | 2025 (Crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2026 (crédits ouverts en LFI) › CP | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP | 2027 (crédits inscrits en PLF) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL |  | 9 753,06 |  | 9 752,78 |  | 9 505,81 |  | 9 483,54 |  | 9 542,43 |  | 9 584,38 |
-| Programmes du budget général |  | 9 752,79 |  | 9 752,48 |  | 9 505,49 |  | 9 483,22 |  | 9 542,12 |  | 9 584,06 |
-| Ministère de l’Agriculture et de la Souveraineté alimentaire |  | 44,34 |  | 45,70 |  | 46,59 |  | 45,79 |  | 45,24 |  | 45,24 |
-| › Enseignement technique agricole |  | 44,34 |  | 45,70 |  | 46,59 |  | 45,79 |  | 45,24 |  | 45,24 |
-| Ministère des Armées |  | 141,65 |  | 143,18 |  | 152,66 |  | 149,50 |  | 158,89 |  | 164,04 |
-| › Soutien de la politique de la défense |  | 138,81 |  | 140,85 |  | 150,69 |  | 147,67 |  | 155,08 |  | 160,23 |
-| › Préparation et emploi des forces |  | 2,84 |  | 2,33 |  | 1,97 |  | 1,82 |  | 3,81 |  | 3,81 |
-| Ministère de la Transition Ecologique et de la Cohésion des territoires |  | 236,20 |  | 239,16 |  | 157,77 |  | 154,09 |  | 159,55 |  | 158,09 |
-| › Politique de la ville |  | 24,33 |  | 24,33 |  | 24,33 |  | 24,33 |  | 24,33 |  | 24,33 |
-| › Concours financiers aux collectivités territoriales et à leurs groupements |  | 173,30 |  | 179,70 |  | 94,90 |  | 94,90 |  | 94,90 |  | 94,90 |
-| › Impulsion et coordination de la politique d'aménagement du territoire |  | 13,12 |  | 12,18 |  | 11,28 |  | 8,93 |  | 13,06 |  | 13,14 |
-| › Paysages, eau et biodiversité |  | 24,11 |  | 21,23 |  | 25,76 |  | 24,38 |  | 25,76 |  | 24,16 |
-| › Sécurité et affaires maritimes, pêche et aquaculture |  | 1,34 |  | 1,72 |  | 1,49 |  | 1,56 |  | 1,49 |  | 1,56 |
-| Ministère de la Culture |  | 4 563,93 |  | 4 561,04 |  | 4 473,70 |  | 4 447,52 |  | 4 402,20 |  | 4 372,45 |
-| › Patrimoines |  | 1 260,29 |  | 1 276,46 |  | 1 059,49 |  | 1 137,48 |  | 1 089,31 |  | 1 116,27 |
-| › Création |  | 979,07 |  | 983,47 |  | 1 068,25 |  | 997,84 |  | 1 019,23 |  | 962,96 |
-| › Soutien aux politiques du ministère de la Culture |  | 852,60 |  | 851,66 |  | 869,24 |  | 868,10 |  | 870,83 |  | 869,69 |
-| › Presse et médias |  | 350,57 |  | 350,58 |  | 363,31 |  | 362,33 |  | 363,31 |  | 362,33 |
-| › Livre et industries culturelles |  | 349,15 |  | 342,91 |  | 357,21 |  | 340,64 |  | 338,62 |  | 350,20 |
-| › Transmission des savoirs et démocratisation de la culture |  | 772,25 |  | 755,96 |  | 756,20 |  | 741,13 |  | 721,90 |  | 712,00 |
-| Ministère de l’Economie, des Finances et de la Souveraineté industrielle et numérique |  | 53,27 |  | 51,82 |  | 36,76 |  | 37,48 |  | 38,09 |  | 38,11 |
-| › Développement des entreprises et régulations |  | 38,83 |  | 39,23 |  | 24,90 |  | 24,90 |  | 25,90 |  | 25,90 |
-| › Recherche et enseignement supérieur en matière économique et industrielle |  | 1,60 |  | 1,60 |  | 1,62 |  | 1,62 |  | 1,62 |  | 1,62 |
-| › Conduite et pilotage des politiques économiques et financières |  | 12,84 |  | 10,99 |  | 10,24 |  | 10,95 |  | 10,57 |  | 10,59 |
-| Ministère de l’Education nationale et de la Jeunesse |  | 3 151,52 |  | 3 151,52 |  | 3 140,62 |  | 3 140,62 |  | 3 248,35 |  | 3 248,35 |
-| › Enseignement privé du premier et du second degré |  | 522,90 |  | 522,89 |  | 522,83 |  | 522,83 |  | 542,24 |  | 542,24 |
-| › Enseignement scolaire public du premier degré |  | 1 177,62 |  | 1 177,62 |  | 1 175,02 |  | 1 175,02 |  | 1 226,35 |  | 1 226,35 |
-| › Enseignement scolaire public du second degré |  | 1 372,57 |  | 1 372,57 |  | 1 374,74 |  | 1 374,74 |  | 1 418,28 |  | 1 418,28 |
-| › Soutien de la politique de l’éducation nationale |  | 0,00 |  | 0,00 |  | 0,89 |  | 0,89 |  | 0,98 |  | 0,98 |
-| › Vie de l’élève |  | 78,44 |  | 78,44 |  | 67,14 |  | 67,14 |  | 60,50 |  | 60,50 |
-| Ministère des Sports et de la Vie associative |  | 110,77 |  | 111,31 |  | 89,25 |  | 89,25 |  | 84,98 |  | 84,98 |
-| › Jeunesse et vie associative |  | 107,57 |  | 108,12 |  | 85,95 |  | 85,95 |  | 84,53 |  | 84,53 |
-| › Sport |  | 3,19 |  | 3,19 |  | 3,29 |  | 3,29 |  | 0,45 |  | 0,45 |
-| Ministère de l’Enseignement supérieur et de la Recherche |  | 644,81 |  | 644,75 |  | 658,11 |  | 658,11 |  | 656,76 |  | 656,76 |
-| › Formations supérieures et recherche universitaire |  | 635,09 |  | 635,09 |  | 644,80 |  | 644,80 |  | 643,95 |  | 643,95 |
-| › Recherches scientifiques et technologiques pluridisciplinaires |  | 9,72 |  | 9,66 |  | 13,31 |  | 13,31 |  | 12,81 |  | 12,81 |
-| Ministère de l’Europe et des Affaires étrangères |  | 734,92 |  | 734,39 |  | 691,38 |  | 691,38 |  | 694,81 |  | 694,81 |
-| › Action de la France en Europe et dans le monde |  | 91,55 |  | 91,55 |  | 90,05 |  | 90,05 |  | 88,85 |  | 88,85 |
-| › Diplomatie culturelle et d’influence |  | 622,04 |  | 621,51 |  | 593,74 |  | 593,74 |  | 602,89 |  | 602,89 |
-| › Solidarité à l’égard des pays en développement |  | 21,33 |  | 21,33 |  | 7,59 |  | 7,59 |  | 3,07 |  | 3,07 |
-| Ministère de l’Intérieur |  | 17,54 |  | 19,33 |  | 31,08 |  | 26,55 |  | 22,40 |  | 49,90 |
-| Administration territoriale de l’Etat |  | 8,14 |  | 8,84 |  | 19,01 |  | 18,01 |  | 22,40 |  | 49,90 |
+| Ministère Programme (en millions d’euros) | 2025 (Crédits exécutés) › AE | 2025 (Crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 9 753,06 | 9 752,78 | 9 505,81 | 9 483,54 | 9 542,43 | 9 584,38 |
+| Programmes du budget général | 9 752,79 | 9 752,48 | 9 505,49 | 9 483,22 | 9 542,12 | 9 584,06 |
+| Ministère de l’Agriculture et de la Souveraineté alimentaire | 44,34 | 45,70 | 46,59 | 45,79 | 45,24 | 45,24 |
+| › Enseignement technique agricole | 44,34 | 45,70 | 46,59 | 45,79 | 45,24 | 45,24 |
+| Ministère des Armées | 141,65 | 143,18 | 152,66 | 149,50 | 158,89 | 164,04 |
+| › Soutien de la politique de la défense | 138,81 | 140,85 | 150,69 | 147,67 | 155,08 | 160,23 |
+| › Préparation et emploi des forces | 2,84 | 2,33 | 1,97 | 1,82 | 3,81 | 3,81 |
+| Ministère de la Transition Ecologique et de la Cohésion des territoires | 236,20 | 239,16 | 157,77 | 154,09 | 159,55 | 158,09 |
+| › Politique de la ville | 24,33 | 24,33 | 24,33 | 24,33 | 24,33 | 24,33 |
+| › Concours financiers aux collectivités territoriales et à leurs groupements | 173,30 | 179,70 | 94,90 | 94,90 | 94,90 | 94,90 |
+| › Impulsion et coordination de la politique d'aménagement du territoire | 13,12 | 12,18 | 11,28 | 8,93 | 13,06 | 13,14 |
+| › Paysages, eau et biodiversité | 24,11 | 21,23 | 25,76 | 24,38 | 25,76 | 24,16 |
+| › Sécurité et affaires maritimes, pêche et aquaculture | 1,34 | 1,72 | 1,49 | 1,56 | 1,49 | 1,56 |
+| Ministère de la Culture | 4 563,93 | 4 561,04 | 4 473,70 | 4 447,52 | 4 402,20 | 4 372,45 |
+| › Patrimoines | 1 260,29 | 1 276,46 | 1 059,49 | 1 137,48 | 1 089,31 | 1 116,27 |
+| › Création | 979,07 | 983,47 | 1 068,25 | 997,84 | 1 019,23 | 962,96 |
+| › Soutien aux politiques du ministère de la Culture | 852,60 | 851,66 | 869,24 | 868,10 | 870,83 | 869,69 |
+| › Presse et médias | 350,57 | 350,58 | 363,31 | 362,33 | 363,31 | 362,33 |
+| › Livre et industries culturelles | 349,15 | 342,91 | 357,21 | 340,64 | 338,62 | 350,20 |
+| › Transmission des savoirs et démocratisation de la culture | 772,25 | 755,96 | 756,20 | 741,13 | 721,90 | 712,00 |
+| Ministère de l’Economie, des Finances et de la Souveraineté industrielle et numérique | 53,27 | 51,82 | 36,76 | 37,48 | 38,09 | 38,11 |
+| › Développement des entreprises et régulations | 38,83 | 39,23 | 24,90 | 24,90 | 25,90 | 25,90 |
+| › Recherche et enseignement supérieur en matière économique et industrielle | 1,60 | 1,60 | 1,62 | 1,62 | 1,62 | 1,62 |
+| › Conduite et pilotage des politiques économiques et financières | 12,84 | 10,99 | 10,24 | 10,95 | 10,57 | 10,59 |
+| Ministère de l’Education nationale et de la Jeunesse | 3 151,52 | 3 151,52 | 3 140,62 | 3 140,62 | 3 248,35 | 3 248,35 |
+| › Enseignement privé du premier et du second degré | 522,90 | 522,89 | 522,83 | 522,83 | 542,24 | 542,24 |
+| › Enseignement scolaire public du premier degré | 1 177,62 | 1 177,62 | 1 175,02 | 1 175,02 | 1 226,35 | 1 226,35 |
+| › Enseignement scolaire public du second degré | 1 372,57 | 1 372,57 | 1 374,74 | 1 374,74 | 1 418,28 | 1 418,28 |
+| › Soutien de la politique de l’éducation nationale | 0,00 | 0,00 | 0,89 | 0,89 | 0,98 | 0,98 |
+| › Vie de l’élève | 78,44 | 78,44 | 67,14 | 67,14 | 60,50 | 60,50 |
+| Ministère des Sports et de la Vie associative | 110,77 | 111,31 | 89,25 | 89,25 | 84,98 | 84,98 |
+| › Jeunesse et vie associative | 107,57 | 108,12 | 85,95 | 85,95 | 84,53 | 84,53 |
+| › Sport | 3,19 | 3,19 | 3,29 | 3,29 | 0,45 | 0,45 |
+| Ministère de l’Enseignement supérieur et de la Recherche | 644,81 | 644,75 | 658,11 | 658,11 | 656,76 | 656,76 |
+| › Formations supérieures et recherche universitaire | 635,09 | 635,09 | 644,80 | 644,80 | 643,95 | 643,95 |
+| › Recherches scientifiques et technologiques pluridisciplinaires | 9,72 | 9,66 | 13,31 | 13,31 | 12,81 | 12,81 |
+| Ministère de l’Europe et des Affaires étrangères | 734,92 | 734,39 | 691,38 | 691,38 | 694,81 | 694,81 |
+| › Action de la France en Europe et dans le monde | 91,55 | 91,55 | 90,05 | 90,05 | 88,85 | 88,85 |
+| › Diplomatie culturelle et d’influence | 622,04 | 621,51 | 593,74 | 593,74 | 602,89 | 602,89 |
+| › Solidarité à l’égard des pays en développement | 21,33 | 21,33 | 7,59 | 7,59 | 3,07 | 3,07 |
+| Ministère de l’Intérieur | 17,54 | 19,33 | 31,08 | 26,55 | 22,40 | 49,90 |
+| Administration territoriale de l’Etat | 8,14 | 8,84 | 19,01 | 18,01 | 22,40 | 49,90 |
 <!-- /tableau -->
 
 <!-- p. 8 -->
@@ -2490,21 +2490,21 @@ programme (555,1M€).
 <!-- tableau id=p080-t102 pages=80 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en euros) | Organisations internationales › (en euros) | Exécution 2025 (AE=CP) | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) | PLF 2027 (AE = CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
-| › International Holocaust Remembrance Alliance (IHRA) |  |  | 60 000,00 € |  | 60 000,00 € |  | 120 000,00 € |
-| ›› Institut du monde arabe (IMA) |  |  | 12 354 000,00 € |  | 12 354 000,00 € |  | 12 354 000,00 € |
-| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) |  |  | 14 368 256,00 € |  | 12 925 311,51 € |  | 12 448 510,22 € |
-|  | Sous-total transmission des savoirs |  | 26 782 256,00 € |  | 25 339 311,51 € |  | 24 922 510,22 € |
-| Médias et presse |  |  |  |  |  |  |  |
-| › Institut pour le développement de la radiodiffusion en Asie et dans le Pacifique (AIBD) |  |  | 16 000,00 € |  | 16 000,00 € |  | 16 000,00 € |
-|  | sous-total médias et presse |  | 16 000,00 € |  | 16 000,00 € |  | 16 000,00 € |
-| Patrimoines |  |  |  |  |  |  |  |
-| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPI |  |  | 149 050,00 € |  | 133 250,00 € |  | 112 923,73 € |
-| ›› Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPM |  |  | 149 050,00 € |  | 133 250,00 € |  | 118 845,76 € |
-| › | sous-total patrimoines |  | 298 100,00 € |  | 266 500,00 € |  | 231 769,49 € |
-| Total |  |  | 27 096 356,00 € |  | 25 621 811,51 € |  | 25 170 279,71 € |
+| Organisations internationales › (en euros) | Organisations internationales › (en euros) | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) |
+| --- | --- | --- | --- | --- |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |
+| › International Holocaust Remembrance Alliance (IHRA) |  | 60 000,00 € | 60 000,00 € | 120 000,00 € |
+| ›› Institut du monde arabe (IMA) |  | 12 354 000,00 € | 12 354 000,00 € | 12 354 000,00 € |
+| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) |  | 14 368 256,00 € | 12 925 311,51 € | 12 448 510,22 € |
+|  | Sous-total transmission des savoirs | 26 782 256,00 € | 25 339 311,51 € | 24 922 510,22 € |
+| Médias et presse |  |  |  |  |
+| › Institut pour le développement de la radiodiffusion en Asie et dans le Pacifique (AIBD) |  | 16 000,00 € | 16 000,00 € | 16 000,00 € |
+|  | sous-total médias et presse | 16 000,00 € | 16 000,00 € | 16 000,00 € |
+| Patrimoines |  |  |  |  |
+| › Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPI |  | 149 050,00 € | 133 250,00 € | 112 923,73 € |
+| ›› Organisation des Nations-Unies pour l’éducation, la science et la culture (UNESCO) - FPM |  | 149 050,00 € | 133 250,00 € | 118 845,76 € |
+| › | sous-total patrimoines | 298 100,00 € | 266 500,00 € | 231 769,49 € |
+| Total |  | 27 096 356,00 € | 25 621 811,51 € | 25 170 279,71 € |
 <!-- /tableau -->
 
 D’autre part, des crédits du programme 105 sont également mobilisés pour l’octroi de financements à des projets associatifs, dont certains dans le domaine culturel, via le comité des subventions du programme 105 qui se réunit plusieurs fois par an. Au total en 2025, ce sont 744 820€ qui ont été alloués à 22 associations pour contribuer au financement de projets liés à la culture, à la communication et à la transmission des savoirs.

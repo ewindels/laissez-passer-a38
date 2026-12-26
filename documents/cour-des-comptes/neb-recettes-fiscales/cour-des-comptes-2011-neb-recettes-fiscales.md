@@ -1261,13 +1261,13 @@ Cet écart est presque exclusivement imputable aux mesures prises après la LFI 
 <!-- tableau id=p042-t216 pages=42 -->
 Les encaissements de l’IS par acompte
 
-|  | Versement de solde | Versement de solde | Total | Acompte de décembre › Total | Acompte de décembre › dont 5e acompte | Acompte de décembre › dont autolimitation | Total acomptes | Total acomptes | Total | R&D › Total | R&D › dont › REIS | Total IS net pur | Total IS net pur | Total IS net total) | Total IS net total) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2007 |  | 12,9 |  | 13,6 | 3,3 | -0,7 |  | 47,5 |  | 12,1 | 11,7 |  | 48,3 |  | 50,8 |
-| 2008 |  | 13,7 |  | 10,1 | 1 | -3 |  | 46,7 |  | 13,3 | 11,1 |  | 47,1 |  | 49,2 |
-| 2009 |  | 9,7 |  | 10,8 | 2,9 | -1,3 |  | 38,1 |  | 28,6 | 17,3 |  | 19,2 |  | 20,9 |
-| 2010 |  | 10,4 |  | 11 | 3,3 | -1,4 |  | 38,4 |  | 16,9 | 11,5 |  | 31,9 |  | 32,9 |
-| 2011 |  | 10,6 |  | 11,9 | 3,5 | -1,7 |  | 41,4 |  | 13,9 | 9,7 |  | 38,1 |  | 39,1 |
+|  | Versement de solde | Total | Acompte de décembre › Total | Acompte de décembre › dont 5e acompte | Acompte de décembre › dont autolimitation | Total acomptes | Total | R&D › Total | R&D › dont › REIS | Total IS net pur | Total IS net total) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2007 | 12,9 |  | 13,6 | 3,3 | -0,7 | 47,5 |  | 12,1 | 11,7 | 48,3 | 50,8 |
+| 2008 | 13,7 |  | 10,1 | 1 | -3 | 46,7 |  | 13,3 | 11,1 | 47,1 | 49,2 |
+| 2009 | 9,7 |  | 10,8 | 2,9 | -1,3 | 38,1 |  | 28,6 | 17,3 | 19,2 | 20,9 |
+| 2010 | 10,4 |  | 11 | 3,3 | -1,4 | 38,4 |  | 16,9 | 11,5 | 31,9 | 32,9 |
+| 2011 | 10,6 |  | 11,9 | 3,5 | -1,7 | 41,4 |  | 13,9 | 9,7 | 38,1 | 39,1 |
 
 Source : direction du budget
 <!-- /tableau -->

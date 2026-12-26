@@ -6719,20 +6719,20 @@ L’indemnité de garantie individuelle de pouvoir d’achat (GIPA) a représent
 <!-- tableau id=p191-t193 pages=191 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Mesures statutaires |  |  |  | 110 186 |  | 110 186 |
-|  | 1 - Nomination en cours des conseillers d’administration (chiffrage des emplois supplémentaires) |  |  | 18 186 |  | 18 186 |  |
-|  | 2 - Poursuite intégration ATE dans le corps des éducateurs |  | 01 | 47 000 |  | 47 000 |  |
-|  | 3 - Avancement supplémentaire du corps des éducateurs au corps de chef de service éducatif (transformation de 56 emplois d’éducateurs) |  | 08 | 45 000 |  | 45 000 |  |
-|  | Mesures indemnitaires |  |  |  | 1 957 816 |  | 3 205 566 |
-|  | 1 - Protocole Jacob pour la catégorie C |  | 01 |  | 261 000 |  | 261 000 |
-|  | 2 - Indemnité d’hébergement éducatif avec extension aux unités éducatives en hébergement diversifié |  | 02 | 197 083 |  | 215 000 |  |
-|  | 3 - Ouverture progressive de 95 nouveaux postes de responsables d’untés éducatives |  | 09 | 100 240 |  | 300 721 |  |
-|  | 4 - Revalorisation indemnitaire de 3 points pour les éducateurs et les chefs de service éducatif en milieu ouvert et insertion (gain de 697 € annuels pour chaque agent) et en investigation et DT\\DIR\\ENPJJ |  | 06 | 1 269 826 |  | 2 176 845 |  |
-|  | 5 - Transformation de points NBI en indemnitaire |  | 10 |  | 13 000 |  | 52 000 |
-|  | 6 - Revalorisation indemnitaire des professeurs techniques en milieu ouvert et insertion et DT\\DIR\\ENPJJ (gain de 700 € annuels pour chaque agent) |  | 06 | 116 667 |  | 200 000 |  |
-|  | Total |  |  |  | 2 068 002 |  | 3 315 752 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mesures statutaires |  |  |  | 110 186 |  | 110 186 |
+| 1 - Nomination en cours des conseillers d’administration (chiffrage des emplois supplémentaires) |  |  | 18 186 |  | 18 186 |  |
+| 2 - Poursuite intégration ATE dans le corps des éducateurs |  | 01 | 47 000 |  | 47 000 |  |
+| 3 - Avancement supplémentaire du corps des éducateurs au corps de chef de service éducatif (transformation de 56 emplois d’éducateurs) |  | 08 | 45 000 |  | 45 000 |  |
+| Mesures indemnitaires |  |  |  | 1 957 816 |  | 3 205 566 |
+| 1 - Protocole Jacob pour la catégorie C |  | 01 |  | 261 000 |  | 261 000 |
+| 2 - Indemnité d’hébergement éducatif avec extension aux unités éducatives en hébergement diversifié |  | 02 | 197 083 |  | 215 000 |  |
+| 3 - Ouverture progressive de 95 nouveaux postes de responsables d’untés éducatives |  | 09 | 100 240 |  | 300 721 |  |
+| 4 - Revalorisation indemnitaire de 3 points pour les éducateurs et les chefs de service éducatif en milieu ouvert et insertion (gain de 697 € annuels pour chaque agent) et en investigation et DT\\DIR\\ENPJJ |  | 06 | 1 269 826 |  | 2 176 845 |  |
+| 5 - Transformation de points NBI en indemnitaire |  | 10 |  | 13 000 |  | 52 000 |
+| 6 - Revalorisation indemnitaire des professeurs techniques en milieu ouvert et insertion et DT\\DIR\\ENPJJ (gain de 700 € annuels pour chaque agent) |  | 06 | 116 667 |  | 200 000 |  |
+| Total |  |  |  | 2 068 002 |  | 3 315 752 |
 <!-- /tableau -->
 
 Précision sur les mesures statutaires :

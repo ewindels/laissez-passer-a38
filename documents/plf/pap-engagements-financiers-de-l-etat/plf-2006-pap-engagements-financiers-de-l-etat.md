@@ -121,17 +121,17 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Charge de la dette et trésorerie de l’État |  | Ministre de l’économie, des finances | 39.173.600.000 |  | 39.173.600.000 |  |
-|  | (crédits évaluatifs) |  | et de l’industrie |  |  |  |  |
-|  | Appels en garantie de l’État (crédits |  | Ministre de l’économie, des finances | 278.900.000 |  | 278.900.000 |  |
-|  | évaluatifs) |  | et de l’industrie |  |  |  |  |
-| › Épargne |  |  | Ministre de l’économie, des finances et de l’industrie | 1.200.000.000 |  | 1.200.000.000 |  |
-| › Majoration de rentes |  |  | Ministre de l’économie, des finances et de l’industrie | 237.000.000 |  | 237.000.000 |  |
-|  | Versement à la Caisse nationale |  | Ministre de l’économie, des finances | 0 |  | 0 |  |
-|  | d’allocations familiales |  | et de l’industrie |  |  |  |  |
-|  | Totaux |  |  |  | 40.889.500.000 |  | 40.889.500.000 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Charge de la dette et trésorerie de l’État | Ministre de l’économie, des finances | 39.173.600.000 |  | 39.173.600.000 |  |
+|  | (crédits évaluatifs) | et de l’industrie |  |  |  |  |
+|  | Appels en garantie de l’État (crédits | Ministre de l’économie, des finances | 278.900.000 |  | 278.900.000 |  |
+|  | évaluatifs) | et de l’industrie |  |  |  |  |
+| › Épargne |  | Ministre de l’économie, des finances et de l’industrie | 1.200.000.000 |  | 1.200.000.000 |  |
+| › Majoration de rentes |  | Ministre de l’économie, des finances et de l’industrie | 237.000.000 |  | 237.000.000 |  |
+|  | Versement à la Caisse nationale | Ministre de l’économie, des finances | 0 |  | 0 |  |
+|  | d’allocations familiales | et de l’industrie |  |  |  |  |
+|  | Totaux |  |  | 40.889.500.000 |  | 40.889.500.000 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1836,11 +1836,11 @@ Répartition des dépenses de fonctionnement de l’AFT (M€)
 <!-- tableau id=p045-t305 pages=45 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 39.173.600.000 | 39.173.600.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 |  | 0 |
-|  | Total pour le programme | 39.173.600.000 | 39.173.600.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 39.173.600.000 | 39.173.600.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 | 0 |
+|  | Total pour le programme | 39.173.600.000 | 39.173.600.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1886,12 +1886,12 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p047-t130 pages=47 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Dette négociable |  |  | 39.122.600.000 | 0 | \+2.773.029 |  | 39.125.373.029 |
-| Dette non négociable |  |  | 30.000.000 | 0 | 0 |  | 30.000.000 |
-| Trésorerie de l’Etat |  |  | 21.000.000 | 0 | \+2.773.029 |  | 23.773.029 |
-|  | Total |  | 39.173.600.000 | 0 | \+5.546.058 |  | 39.179.146.058 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Dette négociable |  | 39.122.600.000 | 0 | \+2.773.029 | 39.125.373.029 |
+| Dette non négociable |  | 30.000.000 | 0 | 0 | 30.000.000 |
+| Trésorerie de l’Etat |  | 21.000.000 | 0 | \+2.773.029 | 23.773.029 |
+|  | Total | 39.173.600.000 | 0 | \+5.546.058 | 39.179.146.058 |
 <!-- /tableau -->
 
 <!-- tableau id=p047-t261 pages=47 -->
@@ -2691,11 +2691,11 @@ Une dotation de 2,6 M€ est également prévue pour les appels en garantie émi
 <!-- tableau id=p066-t202 pages=66 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 278.900.000 |  | 278.900.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 278.900.000 |  | 278.900.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 278.900.000 |  | 278.900.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 278.900.000 |  | 278.900.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2743,14 +2743,14 @@ Autres garanties
 <!-- tableau id=p068-t130 pages=68 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Agriculture et environnement |  |  | 600.000 | 0 | 0 |  | 600.000 |
-| Soutien au domaine social, logement, santé |  |  | 300.000 | 0 | 0 |  | 300.000 |
-| Financement des entreprises et industrie |  |  | 64.000.000 | 0 | 0 |  | 64.000.000 |
-| Développement international de l’économie française |  |  | 51.000.000 | 0 | \+371.159 |  | 51.371.159 |
-| Autres garanties |  |  | 163.000.000 | 0 | 0 |  | 163.000.000 |
-|  | Total |  | 278.900.000 | 0 | \+371.159 |  | 279.271.159 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Agriculture et environnement |  | 600.000 | 0 | 0 | 600.000 |
+| Soutien au domaine social, logement, santé |  | 300.000 | 0 | 0 | 300.000 |
+| Financement des entreprises et industrie |  | 64.000.000 | 0 | 0 | 64.000.000 |
+| Développement international de l’économie française |  | 51.000.000 | 0 | \+371.159 | 51.371.159 |
+| Autres garanties |  | 163.000.000 | 0 | 0 | 163.000.000 |
+|  | Total | 278.900.000 | 0 | \+371.159 | 279.271.159 |
 <!-- /tableau -->
 
 <!-- tableau id=p068-t320 pages=68 -->
@@ -3524,11 +3524,11 @@ Synthèse des prévisions pour 2006
 <!-- tableau id=p088-t385 pages=88 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.200.000.000 |  | 1.200.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 1.200.000.000 |  | 1.200.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.200.000.000 |  | 1.200.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 1.200.000.000 |  | 1.200.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les dépenses liées à la mise en œuvre du programme Epargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante :
 <!-- /tableau -->
@@ -3757,11 +3757,11 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 <!-- tableau id=p098-t125 pages=98 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 237.000.000 |  | 237.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 237.000.000 |  | 237.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 237.000.000 |  | 237.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 237.000.000 |  | 237.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3933,11 +3933,11 @@ Compte tenu de la spécificité de la dépense que représente le montant de la 
 <!-- tableau id=p105-t401 pages=105 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 0 | 0 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 |  | 0 |
-|  | Total pour le programme | 0 | 0 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 0 | 0 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 | 0 |
+|  | Total pour le programme | 0 | 0 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

@@ -505,22 +505,22 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 Pour le premier exercice d’exécution, les ressources s’élèvent à 2 805 M€, en diminution de 371 M€ par rapport à 2017. Celles-ci sont composées de 1 661 M€ de contribution nette des entreprises (+73 M€), de 1 290 M€ de retours sur prêts (-299 M€), les annuités d’emprunt (145 M€) étant déduites.
 
 <!-- tableau id=p018-t534 pages=18 -->
-| Ressources PEEC (données provisoires) chiffres exprimés en M€ | Ressources PEEC (données provisoires) chiffres exprimés en M€ | 2016 réél | 2016 réél | 2017 réel | 2017 réel | 2018 réel | 2018 réel | Écart 2018/2017 › Valeur | Écart 2018/2017 › Valeur | Écart 2018/2017 › % | Écart 2018/2017 › % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Contribution nette des entreprises |  | 1548 |  | 1587 |  | 1661 |  | 73 |  | 4,60 % |
-| › Encaissement collecte en subvention |  |  | 1396 |  | 1420,2 |  | 1460 |  | 40 |  | 2,80 % |
-| › Encaissement collecte en prêt |  |  | 317 |  | 328,3 |  | 341 |  | 13 |  | 4,00 % |
-| › Remboursement collecte |  |  | -165 |  | -161,3 |  | -141 |  | 20 |  | -12,70 % |
-| › Reversement HLM |  |  | 0 |  | - |  | - |  |  |  |  |
-|  | Compensation État |  | 133 |  |  |  |  |  |  |  |  |
-|  | Retours sur prêts |  | 1680 |  | 1589 |  | 1290 |  | -299 |  | -18,80 % |
-| › Retours prêts PM |  |  | 627 |  | 618 |  | 607 |  | -11 |  | -1,70 % |
-| › Retours préfinancements PM |  |  | 137 |  | 100 |  | 10 |  | -90 |  | -89,50 % |
-| › Retours PP |  |  | 916 |  | 871 |  | 672 |  | -199 |  | -22,80 % |
-|  | Emprunts CDC net |  | 37 |  | - |  | -145 |  | -145 |  |  |
-| › Emprunt CDC pour logement social |  |  | 37 |  | - |  | -145 |  | -145 |  |  |
-| › Emprunt CDC pour l’AFL |  |  | - |  | - |  | 0 |  | 0 |  |  |
-| Total Ressources PEEC |  |  | 3399 |  | 3176,17 |  | 2805 |  | -371 |  | -11,70 % |
+| Ressources PEEC (données provisoires) chiffres exprimés en M€ | Ressources PEEC (données provisoires) chiffres exprimés en M€ | 2016 réél | 2017 réel | 2018 réel | Écart 2018/2017 › Valeur | Écart 2018/2017 › % |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Contribution nette des entreprises | 1548 | 1587 | 1661 | 73 | 4,60 % |
+| › Encaissement collecte en subvention |  | 1396 | 1420,2 | 1460 | 40 | 2,80 % |
+| › Encaissement collecte en prêt |  | 317 | 328,3 | 341 | 13 | 4,00 % |
+| › Remboursement collecte |  | -165 | -161,3 | -141 | 20 | -12,70 % |
+| › Reversement HLM |  | 0 | - | - |  |  |
+|  | Compensation État | 133 |  |  |  |  |
+|  | Retours sur prêts | 1680 | 1589 | 1290 | -299 | -18,80 % |
+| › Retours prêts PM |  | 627 | 618 | 607 | -11 | -1,70 % |
+| › Retours préfinancements PM |  | 137 | 100 | 10 | -90 | -89,50 % |
+| › Retours PP |  | 916 | 871 | 672 | -199 | -22,80 % |
+|  | Emprunts CDC net | 37 | - | -145 | -145 |  |
+| › Emprunt CDC pour logement social |  | 37 | - | -145 | -145 |  |
+| › Emprunt CDC pour l’AFL |  | - | - | 0 | 0 |  |
+| Total Ressources PEEC |  | 3399 | 3176,17 | 2805 | -371 | -11,70 % |
 <!-- /tableau -->
 
 Source : Action Logement, rapport d’exécution de la convention quinquennale
@@ -533,24 +533,24 @@ S’agissant des emplois, le total des emplois s’élève à 2 648,5 M€, un m
 - Les aides en faveur des personnes morales s’élèvent à 1 267,2 M€ et affichent un taux de réalisation de 88 % de l’objectif fixé par la convention quinquennale. Le logement social constitue 63 % de ces emplois avec 799 M€ d’aides. Le logement intermédiaire représente 10 % des emplois avec 120,8 M€. Les dotations en fonds propres d’Action Logement Services au profit de l’Organisme national de vente (ONV) se sont élevés à 333 M€, conformément à l’objectif de la convention quinquennale. Les fonds affectés pour la bonification des prêts de haut de bilan (PHB2.0), engagés dans le cadre de la convention de bonification signée avec la Caisse des Dépôts et l’État font l’objet d’un décaissement plus progressif que prévu initialement. Les engagements du plan Action cœur de ville, visant à lutter contre la fracture territoriale en promouvant la revitalisation des centres des villes moyennes, se sont élevés à 14 M€, en deçà de l’objectif de 126 M€ dont les crédits non engagés ont été reportés sur 2019.
 
 <!-- tableau id=p019-t294 pages=19 -->
-| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Objectif | 2018 › Objectif | 2018 › Réalisé | 2018 › Réalisé | Atteinte de l’objectif | Atteinte de l’objectif | Écart 2017 (%) | Écart 2017 (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Locatif Social (LS) |  | 795,0 |  | 799,0 |  | 101% |  | -38% |
-| Production LS |  |  | 725,0 |  | 732,1 |  | 101% |  | -33% |
-| Dotation en fonds propres PLS |  |  | 70,0 |  | 70,0 |  | 100% |  | NC |
-| Prêts amortissables PLUS/PLAI |  |  | 560,0 |  | 567,2 |  | 101% |  | -10% |
-| Structures Collectives, RHVS |  |  | 45,0 |  | 42,0 |  | 93% |  | -22% |
-| Prêts amortissables PLS |  |  | 50,0 |  | 52,9 |  | 106% |  | -71% |
-| Prêts in-fine PLAI-PLUS |  |  | NC |  | NC |  |  |  |  |
-| Outre-Mer |  |  | 20,0 |  | 15,4 |  | 77% |  | -41% |
-| Foyer de Travailleurs Migrants |  |  | 50,0 |  | 51,5 |  | 103% |  | -32% |
-| Réhabilitation |  |  | NC |  | NC |  |  |  |  |
-| Location-Accession |  |  | NC |  | NC |  |  |  |  |
-|  | Locatif Intermédiaire |  | 120,0 |  | 120,8 |  | 101% |  | -26% |
-| › Dotation en fonds propres PLI |  |  | 70,0 |  | 70,0 |  | 100% |  | -16% |
-| › Prêt PLI |  |  | 50,0 |  | 50,8 |  | 102% |  | -37% |
-|  | Fracture Territoriale |  | 126,0 |  | 14,4 |  | 11% |  | NC |
-|  | Vente HLM |  | 333,0 |  | 333,0 |  | 100% |  | NC |
+| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Objectif | 2018 › Réalisé | Atteinte de l’objectif | Écart 2017 (%) |
+| --- | --- | --- | --- | --- | --- |
+|  | Locatif Social (LS) | 795,0 | 799,0 | 101% | -38% |
+| Production LS |  | 725,0 | 732,1 | 101% | -33% |
+| Dotation en fonds propres PLS |  | 70,0 | 70,0 | 100% | NC |
+| Prêts amortissables PLUS/PLAI |  | 560,0 | 567,2 | 101% | -10% |
+| Structures Collectives, RHVS |  | 45,0 | 42,0 | 93% | -22% |
+| Prêts amortissables PLS |  | 50,0 | 52,9 | 106% | -71% |
+| Prêts in-fine PLAI-PLUS |  | NC | NC |  |  |
+| Outre-Mer |  | 20,0 | 15,4 | 77% | -41% |
+| Foyer de Travailleurs Migrants |  | 50,0 | 51,5 | 103% | -32% |
+| Réhabilitation |  | NC | NC |  |  |
+| Location-Accession |  | NC | NC |  |  |
+|  | Locatif Intermédiaire | 120,0 | 120,8 | 101% | -26% |
+| › Dotation en fonds propres PLI |  | 70,0 | 70,0 | 100% | -16% |
+| › Prêt PLI |  | 50,0 | 50,8 | 102% | -37% |
+|  | Fracture Territoriale | 126,0 | 14,4 | 11% | NC |
+|  | Vente HLM | 333,0 | 333,0 | 100% | NC |
 <!-- /tableau -->
 
 Source Action Logement (bilan 2018) – valeurs en décaissement

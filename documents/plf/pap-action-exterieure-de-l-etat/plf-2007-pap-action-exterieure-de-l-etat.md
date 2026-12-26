@@ -94,13 +94,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Action de la France en Europe et dans le monde | Ministre des affaires étrangères |  | 1 752 257 010 |  | 1 450 805 762 |  | 8 732 |  |
-|  | Rayonnement culturel et scientifique |  | Ministre des affaires étrangères |  | 526 393 507 |  | 526 393 507 |  | 1 350 |
-|  | Français à l’étranger et étrangers en | Ministre des affaires étrangères |  | 287 134 914 |  | 287 134 914 |  | 3 398 |  |
-|  | France |  |  |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 2 565 785 431 |  | 2 264 334 183 |  | 13 480 |
+| Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action de la France en Europe et dans le monde | Ministre des affaires étrangères |  | 1 752 257 010 |  | 1 450 805 762 |  | 8 732 |  |
+| Rayonnement culturel et scientifique |  | Ministre des affaires étrangères |  | 526 393 507 |  | 526 393 507 |  | 1 350 |
+| Français à l’étranger et étrangers en | Ministre des affaires étrangères |  | 287 134 914 |  | 287 134 914 |  | 3 398 |  |
+| France |  |  |  |  |  |  |  |  |
+| Totaux |  |  |  | 2 565 785 431 |  | 2 264 334 183 |  | 13 480 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

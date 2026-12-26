@@ -5076,17 +5076,17 @@ Comme le montre le tableau suivant, les « économies » annoncées pour 2013 é
 <!-- tableau id=p230-t513 pages=230 -->
 En Md€ courants
 
-|  | Soins de ville | Soins de ville |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Base (après opérations sur périmètre) , |  |  |  | 71,02 |  | 73,22 |  | 75,21 |  | 77,28 |  | 78,5 |
-| Évolution tendancielle selon PLFSS |  | Taux | 5,2 % |  | 5,0 % |  | 4,7 % |  | 4,3 % |  | 4,2 % |  |
-| › |  | Montant | 3,68 |  | 3,66 |  | 3,56 |  | 3,35 |  | 3,30 |  |
-| › Montant (avant provisions et économies) |  |  |  | 74,70 |  | 76,88 |  | 78,77 |  | 80,63 |  | 81,8 |
-| › Dépenses |  |  |  | 0,44 |  | 0,36 |  | 0,42 |  | 0,41 |  | 0,46 |
-| › Économies229 |  |  |  | -1,95 |  | -1,99 |  | -1,89 |  | -2,15 |  | -1,8 |
-| › Montant de l'objectif |  |  |  | 73,19 |  | 75,24 |  | 77,30 |  | 78,90 |  | 80,5 |
-| Évolution cible |  | Taux | 3,1 % |  | 2,8 % |  | 2,8 % |  | 2,1 % |  | 2,6 % |  |
-| › |  | Montant | 2,17 |  | 2,02 |  | 2,09 |  | 1,62 |  | 2,03 |  |
+|  | Soins de ville |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Base (après opérations sur périmètre) , |  |  | 71,02 |  | 73,22 |  | 75,21 |  | 77,28 |  | 78,5 |
+| Évolution tendancielle selon PLFSS | Taux | 5,2 % |  | 5,0 % |  | 4,7 % |  | 4,3 % |  | 4,2 % |  |
+| › | Montant | 3,68 |  | 3,66 |  | 3,56 |  | 3,35 |  | 3,30 |  |
+| › Montant (avant provisions et économies) |  |  | 74,70 |  | 76,88 |  | 78,77 |  | 80,63 |  | 81,8 |
+| › Dépenses |  |  | 0,44 |  | 0,36 |  | 0,42 |  | 0,41 |  | 0,46 |
+| › Économies229 |  |  | -1,95 |  | -1,99 |  | -1,89 |  | -2,15 |  | -1,8 |
+| › Montant de l'objectif |  |  | 73,19 |  | 75,24 |  | 77,30 |  | 78,90 |  | 80,5 |
+| Évolution cible | Taux | 3,1 % |  | 2,8 % |  | 2,8 % |  | 2,1 % |  | 2,6 % |  |
+| › | Montant | 2,17 |  | 2,02 |  | 2,09 |  | 1,62 |  | 2,03 |  |
 <!-- /tableau -->
 
 Source :   PLFSS
@@ -5146,16 +5146,16 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE-MALADIE POUR LES SOINS DE VILLE
 <!-- tableau id=p233-t204 pages=233 -->
 en M€
 
-|  | Économies directes / indirectes | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Soins de ville |  | Directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
-| › |  |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |
-| › |  |  | Diminution de la prise en charge des indemnités journalières | 150 |  | 150 |  | - |  | 20 |  | 110 |  | 20 |  |
-| › |  |  | Baisse des remboursements (médicaments et forfaits) | - |  | - |  | 220 |  | 171 |  |  |  |  |  |
-| › |  | Indirectes | Maitrise médicalisée | 575 |  | 617 |  | 550 |  | 613 |  | 740 |  | 551 |  |
-| › |  |  | Ralentissement structurel des dépenses de médicament | 80 |  | 70 |  | 70 |  | 13 |  | 145 |  | 107 |  |
-| › |  |  | Autres | 25 |  | 8 |  | 185 |  | 143 |  |  |  |  |  |
-| › |  | Total soins de ville |  | 2 070 |  | 2 036 |  | 1 725 |  | 1 687 |  | 1 835 |  | 539 |  |
+|  | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Soins de ville | Directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
+| › |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |
+| › |  | Diminution de la prise en charge des indemnités journalières | 150 |  | 150 |  | - |  | 20 |  | 110 |  | 20 |  |
+| › |  | Baisse des remboursements (médicaments et forfaits) | - |  | - |  | 220 |  | 171 |  |  |  |  |  |
+| › | Indirectes | Maitrise médicalisée | 575 |  | 617 |  | 550 |  | 613 |  | 740 |  | 551 |  |
+| › |  | Ralentissement structurel des dépenses de médicament | 80 |  | 70 |  | 70 |  | 13 |  | 145 |  | 107 |  |
+| › |  | Autres | 25 |  | 8 |  | 185 |  | 143 |  |  |  |  |  |
+| › | Total soins de ville |  | 2 070 |  | 2 036 |  | 1 725 |  | 1 687 |  | 1 835 |  | 539 |  |
 <!-- /tableau -->
 
 Source :   Cour des comptes

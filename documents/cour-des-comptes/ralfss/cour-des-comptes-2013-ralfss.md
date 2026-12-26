@@ -2231,26 +2231,26 @@ Afin de permettre de respecter le taux d’évolution de l’ONDAM 2012, fixé �
 <!-- tableau id=p104-t212 pages=104 -->
 En M€
 
-|  | Économies directes / indirectes | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| soins de ville |  | directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
-| › |  |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |
-| › |  |  | Diminution de la prise en charge des indemnités journalières | 150 |  | 150 |  | - |  | 20 |  | 110 |  | 20 |  |
-| › |  |  | Baisse des remboursements (médicaments et forfaits) | - |  | - |  | 220 |  | 171 |  |  |  |  |  |
-| + |  | indirectes | 107 Maîtrise médicalisée | 575 |  | 617 |  | 550 |  | 613 |  | 740 |  | 551 |  |
-| › |  |  | Ralentissement structurel des dépenses de médicaments108 | 80 |  | 70 |  | 70 |  | 13 |  | 145 |  | 107 |  |
-| › |  |  | Autres | 25 |  | 8 |  | 185 |  | 143 |  |  |  |  |  |
-| › |  | Total soins de ville |  | 2 070 |  | 2 036 |  | 1 725 |  | 1 687 |  | 1 835 |  | 1 539 |  |
-| › établissements de santé |  | directes | Convergence tarifaire ciblée | 100 |  | 100 |  | 150 |  | 150 |  | 150 |  | 150 |  |
-| › |  |  | Économies sur la liste des médicaments en sus109 | 30 |  | 30 |  | 45 |  | 45 |  | 40 |  | 40 |  |
-| › |  |  | Autres | 100 |  | 100 |  | 170 |  | 170 |  | 186 |  | 186 |  |
-| + |  | indirectes | Maîtrise médicalisée | 320 |  | 320 |  | - |  | - |  |  |  |  |  |
-| › |  | Total établissements de santé |  | 550 |  | 550 |  | 365 |  | 365 |  | 376 |  | 376 |  |
-| › ESMS |  | directes | Diminution des dotations | 20 |  | 20 |  | - |  | - |  | - |  | - |  |
-| › |  |  | Passage du secteur médico-social à une logique AE/CP | - |  | - |  | 300 |  | 300 |  | - |  | - |  |
-| › |  | Total établissements médico-sociaux |  | 20 |  | 20 |  | 300 |  | 300 |  | - |  | - |  |
-| Total |  |  |  | 2 640 |  |  | 2 606 |  | 2 390 |  | 2 352 |  | 2 211 |  | 1 915 |
-|  |  |  |  |  |  |  | 99 % |  |  |  | 98 % | 87 % |  |  |  |
+|  | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| soins de ville | directes | Baisse de tarifs de certains professionnels de santé | 260 |  | 217 |  | 200 |  | 202 |  | 240 |  | 188 |  |
+| › |  | Baisse de prix (médicaments et produits de santé) | 980 |  | 974 |  | 500 |  | 525 |  | 600 |  | 673 |  |
+| › |  | Diminution de la prise en charge des indemnités journalières | 150 |  | 150 |  | - |  | 20 |  | 110 |  | 20 |  |
+| › |  | Baisse des remboursements (médicaments et forfaits) | - |  | - |  | 220 |  | 171 |  |  |  |  |  |
+| + | indirectes | 107 Maîtrise médicalisée | 575 |  | 617 |  | 550 |  | 613 |  | 740 |  | 551 |  |
+| › |  | Ralentissement structurel des dépenses de médicaments108 | 80 |  | 70 |  | 70 |  | 13 |  | 145 |  | 107 |  |
+| › |  | Autres | 25 |  | 8 |  | 185 |  | 143 |  |  |  |  |  |
+| › | Total soins de ville |  | 2 070 |  | 2 036 |  | 1 725 |  | 1 687 |  | 1 835 |  | 1 539 |  |
+| › établissements de santé | directes | Convergence tarifaire ciblée | 100 |  | 100 |  | 150 |  | 150 |  | 150 |  | 150 |  |
+| › |  | Économies sur la liste des médicaments en sus109 | 30 |  | 30 |  | 45 |  | 45 |  | 40 |  | 40 |  |
+| › |  | Autres | 100 |  | 100 |  | 170 |  | 170 |  | 186 |  | 186 |  |
+| + | indirectes | Maîtrise médicalisée | 320 |  | 320 |  | - |  | - |  |  |  |  |  |
+| › | Total établissements de santé |  | 550 |  | 550 |  | 365 |  | 365 |  | 376 |  | 376 |  |
+| › ESMS | directes | Diminution des dotations | 20 |  | 20 |  | - |  | - |  | - |  | - |  |
+| › |  | Passage du secteur médico-social à une logique AE/CP | - |  | - |  | 300 |  | 300 |  | - |  | - |  |
+| › | Total établissements médico-sociaux |  | 20 |  | 20 |  | 300 |  | 300 |  | - |  | - |  |
+| Total |  |  | 2 640 |  |  | 2 606 |  | 2 390 |  | 2 352 |  | 2 211 |  | 1 915 |
+|  |  |  |  |  |  | 99 % |  |  |  | 98 % | 87 % |  |  |  |
 <!-- /tableau -->
 
 Source :   direction de la sécurité sociale
@@ -2303,17 +2303,17 @@ En 2012, les annulations de crédits étaient nécessaires pour que l’ONDAM so
 <!-- tableau id=p106-t282 pages=106 -->
 En Md€
 
-|  |  | ONDAM › 2012 | ONDAM › 2012 |
-| --- | --- | --- | --- |
-| Objectif | Taux |  | 2,5 % |
-| › | Montant |  | 171,14 |
-| › Exécution | Taux |  | 2,5 % |
-| › | Montant |  | 170,28 |
-| Annulation de crédits |  |  | 0,47 |
-| › Exécution sans annulation de crédits | Taux |  | 2,6 % |
-| › | Montant |  | 170,75 |
-| › Écart entre l’objectif et l’exécution sans annulation de crédits | Taux |  | -0,1 % |
-| › | Montant |  | 0,39 |
+|  |  | ONDAM › 2012 |
+| --- | --- | --- |
+| Objectif | Taux | 2,5 % |
+| › | Montant | 171,14 |
+| › Exécution | Taux | 2,5 % |
+| › | Montant | 170,28 |
+| Annulation de crédits |  | 0,47 |
+| › Exécution sans annulation de crédits | Taux | 2,6 % |
+| › | Montant | 170,75 |
+| › Écart entre l’objectif et l’exécution sans annulation de crédits | Taux | -0,1 % |
+| › | Montant | 0,39 |
 <!-- /tableau -->
 
 Source :  Cour des comptes
@@ -7682,20 +7682,20 @@ LA PERMANENCE DES SOINS
 <!-- tableau id=p355-t213 pages=355 -->
 En M€
 
-|  | Année | Année |  | 2001 |  | 2003 |  | 2005 |  | 2006 |  | 2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Permanence des soins ambulatoire |  | Forfaits d’astreinte | 0 |  | 56 |  | 66,4 |  | 143,6 |  | 141,6 |  |
-| › |  | Actes remboursés | 216,1 |  | 238,8 |  | 211,9 |  | 214,3 |  | 237,1 |  |
-| › |  | Subventions diverses410 | 4,4 |  | 19,4 |  | 22,5 |  | 13,7 |  | n.d. |  |
-| › |  | Dépenses totales PDSA | 220,5 |  | 314,2 |  | 300,8 |  | 370,6 |  | 393,5 |  |
-| › Services de garde et d’urgence des pharmacies411 |  | Forfaits d’astreinte | 0 |  | 0 |  | 0 |  | 8,9 |  | 38,8 |  |
-| › |  | Actes remboursés | 8,5 |  | 8,7 |  | 7,9 |  | 9,3 |  | 15,7 |  |
-| › |  | Dépenses totales pharmacies | 8,5 |  | 8,7 |  | 7,9 |  | 18,2 |  | 54,5 |  |
-| Total dépenses hors transports |  |  |  | 229 |  | 322,9 |  | 308,7 |  | 388,8 |  | 448 |
-| › Garde des transports sanitaires |  | Forfaits d’astreinte | 0 |  | 0 |  | 143,4 |  | 144,6 |  | 146,9 |  |
-| › |  | Sorties remboursées | n.d. |  | n.d. |  | 21,1 |  | 23,4 |  | 34,6 |  |
-| › |  | Total transports | n.d. |  | n.d. |  | 164,5 |  | 168,0 |  | 181,5 |  |
-| Total général |  |  |  | n.d. |  | n.d. |  | 473,2 |  | 557,8 |  | 629,5 |
+|  | Année |  | 2001 |  | 2003 |  | 2005 |  | 2006 |  | 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Permanence des soins ambulatoire | Forfaits d’astreinte | 0 |  | 56 |  | 66,4 |  | 143,6 |  | 141,6 |  |
+| › | Actes remboursés | 216,1 |  | 238,8 |  | 211,9 |  | 214,3 |  | 237,1 |  |
+| › | Subventions diverses410 | 4,4 |  | 19,4 |  | 22,5 |  | 13,7 |  | n.d. |  |
+| › | Dépenses totales PDSA | 220,5 |  | 314,2 |  | 300,8 |  | 370,6 |  | 393,5 |  |
+| › Services de garde et d’urgence des pharmacies411 | Forfaits d’astreinte | 0 |  | 0 |  | 0 |  | 8,9 |  | 38,8 |  |
+| › | Actes remboursés | 8,5 |  | 8,7 |  | 7,9 |  | 9,3 |  | 15,7 |  |
+| › | Dépenses totales pharmacies | 8,5 |  | 8,7 |  | 7,9 |  | 18,2 |  | 54,5 |  |
+| Total dépenses hors transports |  |  | 229 |  | 322,9 |  | 308,7 |  | 388,8 |  | 448 |
+| › Garde des transports sanitaires | Forfaits d’astreinte | 0 |  | 0 |  | 143,4 |  | 144,6 |  | 146,9 |  |
+| › | Sorties remboursées | n.d. |  | n.d. |  | 21,1 |  | 23,4 |  | 34,6 |  |
+| › | Total transports | n.d. |  | n.d. |  | 164,5 |  | 168,0 |  | 181,5 |  |
+| Total général |  |  | n.d. |  | n.d. |  | 473,2 |  | 557,8 |  | 629,5 |
 <!-- /tableau -->
 
 Source :  caisse nationale d’assurance maladie des travailleurs salariés

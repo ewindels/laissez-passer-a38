@@ -2326,36 +2326,36 @@ La hausse des retours français constatée en 2017 sur le second pilier s’expl
 <!-- tableau id=p070-t130 pages=70 -->
 Retours en valeur absolue, en valeur relative et en euros par habitant en 2022 au titre de la PAC
 
-| Rang | 2022 › Pays | Montant en M€ | Montant en M€ | En % du total | En % du total | Rang | 2022 › Pays | 2022 › Montant en M€ | en € / habitant |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France |  | 9 361 |  | 17,7% | 1 | Irlande | 1 550 | 306 € |
-| 2 | Espagne |  | 6 722 |  | 12,7% | 2 | Lituanie | 781 | 278 € |
-| 3 | Allemagne |  | 6 312 |  | 11,9% | 3 | Grèce | 2 878 | 275 € |
-| 4 | Italie |  | 5 566 |  | 10,5% | 4 | Lettonie | 422 | 225 € |
-| 5 | Pologne |  | 4 793 |  | 9,1% | 5 | Estonie | 284 | 185 € |
-| 7 | Roumanie |  | 2 854 |  | 5,4% | 6 | Hongrie | 699 | 72 € |
-| › 6 | Grèce |  | 2 878 |  | 5,4% | 7 | Croatie | 699 | 170 € |
-| 18 | Hongrie |  | 699 |  | 1,3% | 8 | Roumanie | 2 854 | 150 € |
-| 8 | Irlande |  | 1 550 |  | 2,9% | 9 | Bulgarie | 1 053 | 159 € |
-| 9 | Portugal |  | 1 349 |  | 2,6% | 10 | Danemark | 902 | 154 € |
-| 11 | Autriche |  | 1 123 |  | 2,1% | 11 | Finlande | 894 | 161 € |
-| 10 | Tchéquie |  | 1 207 |  | 2,3% | 12 | Espagne | 6 722 | 146 € |
-| 12 | Bulgarie |  | 1 053 |  | 2,0% | 13 | Autriche | 1 123 | 125 € |
-| 13 | Suède |  | 924 |  | 1,7% | 14 | France | 9 361 | 138 € |
-| 14 | Danemark |  | 902 |  | 1,7% | 15 | Portugal | 1 349 | 130 € |
-| 15 | Finlande |  | 894 |  | 1,7% | 16 | Slovénie | 269 | 128 € |
-| 16 | Pays-Bas |  | 827 |  | 1,6% | 17 | Slovaquie | 551 | 119 € |
-| 18 | Croatie |  | 699 |  | 1,3% | 18 | Tchéquie | 1 207 | 115 € |
-| 17 | Lituanie |  | 781 |  | 1,5% | 19 | Pologne | 4 793 | 117 € |
-| 21 | Slovaquie |  | 551 |  | 1,0% | 20 | Suède | 924 | 88 € |
-| 20 | Belgique |  | 694 |  | 1,3% | 21 | Luxembourg | 69 | 92 € |
-| 22 | Lettonie |  | 422 |  | 0,8% | 22 | Italie | 5 566 | 94 € |
-| 24 | Slovénie |  | 269 |  | 0,5% | 23 | Chypre | 66 | 72 € |
-| 23 | Estonie |  | 284 |  | 0,5% | 24 | Allemagne | 6 312 | 73 € |
-| 26 | Chypre |  | 66 |  | 0,1% | 26 | Belgique | 694 | 60 € |
-| 25 | Luxembourg |  | 69 |  | 0,1% | 27 | Pays-Bas | 827 | 47 € |
-| 27 | Malte |  | 15 |  | 0,0% | 28 | Malte | 15 | 29 € |
-| Total | EU-27 |  | 52 866 |  | 100% | TOTAL UE-27 |  | 52 866 | 112 € |
+| Rang | 2022 › Pays | Montant en M€ | En % du total | Rang | 2022 › Pays | 2022 › Montant en M€ | en € / habitant |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | France | 9 361 | 17,7% | 1 | Irlande | 1 550 | 306 € |
+| 2 | Espagne | 6 722 | 12,7% | 2 | Lituanie | 781 | 278 € |
+| 3 | Allemagne | 6 312 | 11,9% | 3 | Grèce | 2 878 | 275 € |
+| 4 | Italie | 5 566 | 10,5% | 4 | Lettonie | 422 | 225 € |
+| 5 | Pologne | 4 793 | 9,1% | 5 | Estonie | 284 | 185 € |
+| 7 | Roumanie | 2 854 | 5,4% | 6 | Hongrie | 699 | 72 € |
+| › 6 | Grèce | 2 878 | 5,4% | 7 | Croatie | 699 | 170 € |
+| 18 | Hongrie | 699 | 1,3% | 8 | Roumanie | 2 854 | 150 € |
+| 8 | Irlande | 1 550 | 2,9% | 9 | Bulgarie | 1 053 | 159 € |
+| 9 | Portugal | 1 349 | 2,6% | 10 | Danemark | 902 | 154 € |
+| 11 | Autriche | 1 123 | 2,1% | 11 | Finlande | 894 | 161 € |
+| 10 | Tchéquie | 1 207 | 2,3% | 12 | Espagne | 6 722 | 146 € |
+| 12 | Bulgarie | 1 053 | 2,0% | 13 | Autriche | 1 123 | 125 € |
+| 13 | Suède | 924 | 1,7% | 14 | France | 9 361 | 138 € |
+| 14 | Danemark | 902 | 1,7% | 15 | Portugal | 1 349 | 130 € |
+| 15 | Finlande | 894 | 1,7% | 16 | Slovénie | 269 | 128 € |
+| 16 | Pays-Bas | 827 | 1,6% | 17 | Slovaquie | 551 | 119 € |
+| 18 | Croatie | 699 | 1,3% | 18 | Tchéquie | 1 207 | 115 € |
+| 17 | Lituanie | 781 | 1,5% | 19 | Pologne | 4 793 | 117 € |
+| 21 | Slovaquie | 551 | 1,0% | 20 | Suède | 924 | 88 € |
+| 20 | Belgique | 694 | 1,3% | 21 | Luxembourg | 69 | 92 € |
+| 22 | Lettonie | 422 | 0,8% | 22 | Italie | 5 566 | 94 € |
+| 24 | Slovénie | 269 | 0,5% | 23 | Chypre | 66 | 72 € |
+| 23 | Estonie | 284 | 0,5% | 24 | Allemagne | 6 312 | 73 € |
+| 26 | Chypre | 66 | 0,1% | 26 | Belgique | 694 | 60 € |
+| 25 | Luxembourg | 69 | 0,1% | 27 | Pays-Bas | 827 | 47 € |
+| 27 | Malte | 15 | 0,0% | 28 | Malte | 15 | 29 € |
+| Total | EU-27 | 52 866 | 100% | TOTAL UE-27 |  | 52 866 | 112 € |
 <!-- /tableau -->
 
 Source : Commission européenne et Eurostat.
@@ -2450,36 +2450,36 @@ Les taux de retour du FAMI et l’IGFV, au titre des enveloppes pré-allouées, 
 <!-- tableau id=p073-t118 pages=73 -->
 Retours par État membre en valeur absolue et en valeur relative en 2022
 
-| Rang | 2022 › Pays | Montant en M€ | Montant en M€ | en % du total | en % du total | Rang | 2022 › Pays | 2022 › Montant en M€ | en € / habitant | en € / habitant |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Grèce |  | 410 |  | 15% | 1 | Malte | 70 |  | 134 € |
-| 2 | Allemagne |  | 333 |  | 12% | 2 | Chypre | 52 |  | 57 € |
-| 3 | Pologne |  | 324 |  | 12% | 3 | Luxembourg | 33 |  | 50 € |
-| 4 | Belgique |  | 251 |  | 9% | 4 | Estonie | 65 |  | 49 € |
-| 5 | Espagne |  | 235 |  | 8% | 5 | Belgique | 251 |  | 22 € |
-| 6 | Italie |  | 216 |  | 8% | 6 | Lituanie | 57 |  | 20 € |
-| 7 | France |  | 208 |  | 7% | 7 | Lettonie | 31 |  | 16 € |
-| 8 | Pays-Bas |  | 78 |  | 3% | 8 | Croatie | 42 |  | 11 € |
-| 9 | Malte |  | 70 |  | 2% | 9 | Slovénie | 22 |  | 11 € |
-| 10 | Estonie |  | 65 |  | 2% | 10 | Pologne | 324 |  | 9 € |
-| 11 | Suède |  | 60 |  | 2% | 11 | Finlande | 42 |  | 8 € |
-| 12 | Lituanie |  | 57 |  | 2% | 12 | Bulgarie | 51 |  | 7 € |
-| 13 | Roumanie |  | 53 |  | 2% | 13 | Suède | 60 |  | 6 € |
-| 14 | Autriche |  | 52 |  | 2% | 14 | Autriche | 52 |  | 6 € |
-| 15 | Chypre |  | 52 |  | 2% | 15 | Espagne | 235 |  | 5 € |
-| 16 | Bulgarie |  | 51 |  | 2% | 16 | Portugal | 51 |  | 5 € |
-| 17 | Portugal |  | 51 |  | 2% | 17 | Pays-Bas | 78 |  | 4 € |
-| 18 | Finlande |  | 42 |  | 1% | 18 | Allemagne | 333 |  | 4 € |
-| 19 | Croatie |  | 42 |  | 1% | 19 | Grèce | 410 |  | 4 € |
-| 20 | Luxembourg |  | 33 |  | 1% | 20 | Italie | 216 |  | 4 € |
-| 21 | Hongrie |  | 32 |  | 1% | 21 | Hongrie | 32 |  | 3 € |
-| 22 | Lettonie |  | 31 |  | 1% | 22 | France | 208 |  | 3 € |
-| 23 | Slovénie |  | 22 |  | 1% | 23 | Roumanie | 53 |  | 3 € |
-| 24 | Tchéquie |  | 15 |  | 1% | 24 | Danemark | 13 |  | 2 € |
-| 25 | Danemark |  | 13 |  | 0% | 25 | Slovaquie | 12 |  | 2 € |
-| 26 | Slovaquie |  | 12 |  | 0% | 26 | Irlande | 9 |  | 2 € |
-| 27 | Irlande |  | 9 |  | 0% | 27 | Tchéquie | 15 |  | 1 € |
-| Total | EU-27 |  | 2 814 |  | 100,0% | TOTAL | UE-27 | 2 814 |  | 6 € |
+| Rang | 2022 › Pays | Montant en M€ | en % du total | Rang | 2022 › Pays | 2022 › Montant en M€ | en € / habitant |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Grèce | 410 | 15% | 1 | Malte | 70 | 134 € |
+| 2 | Allemagne | 333 | 12% | 2 | Chypre | 52 | 57 € |
+| 3 | Pologne | 324 | 12% | 3 | Luxembourg | 33 | 50 € |
+| 4 | Belgique | 251 | 9% | 4 | Estonie | 65 | 49 € |
+| 5 | Espagne | 235 | 8% | 5 | Belgique | 251 | 22 € |
+| 6 | Italie | 216 | 8% | 6 | Lituanie | 57 | 20 € |
+| 7 | France | 208 | 7% | 7 | Lettonie | 31 | 16 € |
+| 8 | Pays-Bas | 78 | 3% | 8 | Croatie | 42 | 11 € |
+| 9 | Malte | 70 | 2% | 9 | Slovénie | 22 | 11 € |
+| 10 | Estonie | 65 | 2% | 10 | Pologne | 324 | 9 € |
+| 11 | Suède | 60 | 2% | 11 | Finlande | 42 | 8 € |
+| 12 | Lituanie | 57 | 2% | 12 | Bulgarie | 51 | 7 € |
+| 13 | Roumanie | 53 | 2% | 13 | Suède | 60 | 6 € |
+| 14 | Autriche | 52 | 2% | 14 | Autriche | 52 | 6 € |
+| 15 | Chypre | 52 | 2% | 15 | Espagne | 235 | 5 € |
+| 16 | Bulgarie | 51 | 2% | 16 | Portugal | 51 | 5 € |
+| 17 | Portugal | 51 | 2% | 17 | Pays-Bas | 78 | 4 € |
+| 18 | Finlande | 42 | 1% | 18 | Allemagne | 333 | 4 € |
+| 19 | Croatie | 42 | 1% | 19 | Grèce | 410 | 4 € |
+| 20 | Luxembourg | 33 | 1% | 20 | Italie | 216 | 4 € |
+| 21 | Hongrie | 32 | 1% | 21 | Hongrie | 32 | 3 € |
+| 22 | Lettonie | 31 | 1% | 22 | France | 208 | 3 € |
+| 23 | Slovénie | 22 | 1% | 23 | Roumanie | 53 | 3 € |
+| 24 | Tchéquie | 15 | 1% | 24 | Danemark | 13 | 2 € |
+| 25 | Danemark | 13 | 0% | 25 | Slovaquie | 12 | 2 € |
+| 26 | Slovaquie | 12 | 0% | 26 | Irlande | 9 | 2 € |
+| 27 | Irlande | 9 | 0% | 27 | Tchéquie | 15 | 1 € |
+| Total | EU-27 | 2 814 | 100,0% | TOTAL | UE-27 | 2 814 | 6 € |
 <!-- /tableau -->
 
 Source : Commission européenne, rapport financier 2022.
@@ -4710,11 +4710,11 @@ La rubrique 7 « Administration publique européenne » du CFP 2021-2027 regroup
 <!-- tableau id=p137-t369 pages=137 -->
 Ventilation des plafonds annuels de la rubrique 7 de 2021 à 2027 (en M€courants)
 
-| CE en M€ courants | CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
-|  | Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
-|  | Écoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
+| CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
+| Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
+| Écoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
 <!-- /tableau -->
 
 Source : Accord interinstitutionnel du 16 décembre 2020, données Commission Compte tenu des enjeux budgétaires significatifs de cette rubrique, le Conseil européen, dans ses conclusions de juillet 2020, a exprimé la volonté de maitriser et moderniser les dépenses relatives à l’administration publique européenne à travers plusieurs leviers :
@@ -5614,36 +5614,36 @@ Définition comptable
 <!-- tableau id=p165-t123 pages=165 -->
 Définition correction britannique
 
-| Solde net par État membre 2007-2013 (définition correction britannique) en M€ | 2007 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2008 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2009 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2010 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2011 › Solde net en % du RNB | 2012 › Solde net en % du RNB | 2013 › Solde net | en % du RNB | en % du RNB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Allemagne | - 7 489 -0,30% | - 8 943 -0,35% | - 9 004 -0,37% | - 10 426 -0,41% | - 10 200 -0,39% | - 13 237 -0,48% | - 15 243 |  | -0,54% |
-| Autriche | - 652 -0,24% | - 439 -0,16% | - 535 -0,20% | - 822 -0,29% | - 962 -0,32% | - 1 232 -0,40% | - 1 418 |  | -0,46% |
-| Belgique | 2 574 0,76% | 2 865 0,82% | 2 387 0,70% | 2 616 0,73% | 3 018 0,80% | 2 919 0,77% | 2 967 |  | 0,78% |
-| Bulgarie | 327 1,15% | 652 1,93% | 637 1,87% | 890 2,54% | 716 1,91% | 1 320 3,37% | 1 520 |  | 3,88% |
-| Chypre | - 16 -0,11% | - 25 -0,16% | 5 0,03% | 9 0,05% | 3 0,02% | - 29 -0,17% | 44 |  | 0,27% |
-| Danemark | - 736 -0,32% | - 702 -0,30% | - 879 -0,39% | - 697 -0,29% | - 923 -0,37% | - 1 218 -0,48% | - 1 378 |  | -0,53% |
-| Espagne | 2 962 0,29% | 1 985 0,19% | 1 374 0,13% | 3 617 0,34% | 2 438 0,23% | 3 516 0,35% | 2 554 |  | 0,25% |
-| Estonie | 223 1,52% | 222 1,45% | 582 4,30% | 674 4,86% | 350 2,31% | 784 4,72% | 768 |  | 4,31% |
-| Finlande | - 284 -0,16% | - 459 -0,25% | - 490 -0,28% | - 378 -0,21% | - 745 -0,38% | - 746 -0,39% | - 696 |  | -0,36% |
-| France | - 4 127 -0,22% | - 5 228 -0,27% | - 5 330 -0,28% | - 6 371 -0,32% | - 7 227 -0,36% | - 9 121 -0,44% | - 9 374 |  | -0,45% |
-| Grèce | 5 243 2,38% | 6 104 2,66% | 3 182 1,39% | 3 509 1,57% | 4 546 2,18% | 4 484 2,30% | 5 278 |  | 2,90% |
-| Hongrie | 1 551 1,65% | 1 043 1,05% | 2 751 3,12% | 2 725 2,92% | 4 386 4,64% | 3 253 3,54% | 4 917 |  | 5,29% |
-| Irlande | 583 0,36% | 468 0,30% | 23 0,02% | 770 0,61% | 352 0,28% | 639 0,48% | 232 |  | 0,17% |
-| Italie | - 2 946 -0,19% | - 5 236 -0,34% | - 4 478 -0,30% | - 5 151 -0,34% | - 6 614 -0,42% | - 5 696 -0,37% | - 4 443 |  | -0,29% |
-| Lettonie | 482 1,75% | 395 1,27% | 512 1,90% | 674 2,50% | 1 362 4,61% | 1 506 4,72% | 1 504 |  | 4,51% |
-| Lituanie | 784 3,84% | 825 3,61% | 1 506 7,55% | 1 355 7,39% | 731 3,62% | 952 4,28% | 795 |  | 3,41% |
-| Luxembourg | 938 3,11% | 1 128 3,79% | 1 177 4,39% | 1 288 4,35% | 1 234 4,03% | 1 236 4,23% | 1 263 |  | 4,06% |
-| Malte | 37 0,71% | 33 0,58% | 16 0,30% | 57 0,99% | 72 1,23% | 75 1,17% | 90 |  | 1,34% |
-| Pays-Bas | - 1 901 -0,33% | - 1 720 -0,29% | - 2 859 -0,51% | - 2 005 -0,34% | - 2 400 -0,39% | - 2 535 -0,42% | - 2 874 |  | -0,48% |
-| Pologne | 4 947 1,65% | 4 167 1,17% | 6 377 2,13% | 8 244 2,42% | 10 796 3,05% | 11 816 3,24% | 12 045 |  | 3,24% |
-| Portugal | 2 383 1,45% | 2 583 1,56% | 2 195 1,36% | 2 542 1,52% | 2 908 1,76% | 4 959 3,09% | 4 351 |  | 2,68% |
-| Tchéquie | 584 0,49% | 1 075 0,76% | 1 735 1,34% | 2 014 1,48% | 1 377 0,95% | 2 978 2,10% | 3 334 |  | 2,39% |
-| Roumanie | 528 0,44% | 1 491 1,10% | 1 713 1,48% | 1 200 1,00% | 1 400 1,04% | 1 972 1,53% | 4 083 |  | 2,94% |
-| Royaume-Uni | - 5 984 -0,29% | - 2 218 -0,12% | - 2 114 -0,13% | - 6 585 -0,38% | - 6 738 -0,38% | - 8 561 -0,45% | - 9 786 |  | -0,52% |
-| Slovénie | - 85 -0,25% | 82 0,22% | 253 0,73% | 413 1,16% | 478 1,36% | 561 1,61% | 416 |  | 1,19% |
-| Slovaquie | 745 1,40% | 693 1,10% | 560 0,90% | 1 327 2,04% | 1 135 1,68% | 1 568 2,26% | 1 256 |  | 1,78% |
-| Suède | - 731 -0,21% | - 1 240 -0,36% | - 977 -0,33% | - 1 372 -0,39% | - 1 497 -0,38% | - 2 107 -0,50% | - 2 421 |  | -0,56% |
-| Croatie |  |  |  |  |  |  | 45 |  | 0,11% |
+| Solde net par État membre 2007-2013 (définition correction britannique) en M€ | 2007 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2008 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2009 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2010 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2011 › Solde net en % du RNB | 2012 › Solde net en % du RNB | 2013 › Solde net | en % du RNB |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Allemagne | - 7 489 -0,30% | - 8 943 -0,35% | - 9 004 -0,37% | - 10 426 -0,41% | - 10 200 -0,39% | - 13 237 -0,48% | - 15 243 | -0,54% |
+| Autriche | - 652 -0,24% | - 439 -0,16% | - 535 -0,20% | - 822 -0,29% | - 962 -0,32% | - 1 232 -0,40% | - 1 418 | -0,46% |
+| Belgique | 2 574 0,76% | 2 865 0,82% | 2 387 0,70% | 2 616 0,73% | 3 018 0,80% | 2 919 0,77% | 2 967 | 0,78% |
+| Bulgarie | 327 1,15% | 652 1,93% | 637 1,87% | 890 2,54% | 716 1,91% | 1 320 3,37% | 1 520 | 3,88% |
+| Chypre | - 16 -0,11% | - 25 -0,16% | 5 0,03% | 9 0,05% | 3 0,02% | - 29 -0,17% | 44 | 0,27% |
+| Danemark | - 736 -0,32% | - 702 -0,30% | - 879 -0,39% | - 697 -0,29% | - 923 -0,37% | - 1 218 -0,48% | - 1 378 | -0,53% |
+| Espagne | 2 962 0,29% | 1 985 0,19% | 1 374 0,13% | 3 617 0,34% | 2 438 0,23% | 3 516 0,35% | 2 554 | 0,25% |
+| Estonie | 223 1,52% | 222 1,45% | 582 4,30% | 674 4,86% | 350 2,31% | 784 4,72% | 768 | 4,31% |
+| Finlande | - 284 -0,16% | - 459 -0,25% | - 490 -0,28% | - 378 -0,21% | - 745 -0,38% | - 746 -0,39% | - 696 | -0,36% |
+| France | - 4 127 -0,22% | - 5 228 -0,27% | - 5 330 -0,28% | - 6 371 -0,32% | - 7 227 -0,36% | - 9 121 -0,44% | - 9 374 | -0,45% |
+| Grèce | 5 243 2,38% | 6 104 2,66% | 3 182 1,39% | 3 509 1,57% | 4 546 2,18% | 4 484 2,30% | 5 278 | 2,90% |
+| Hongrie | 1 551 1,65% | 1 043 1,05% | 2 751 3,12% | 2 725 2,92% | 4 386 4,64% | 3 253 3,54% | 4 917 | 5,29% |
+| Irlande | 583 0,36% | 468 0,30% | 23 0,02% | 770 0,61% | 352 0,28% | 639 0,48% | 232 | 0,17% |
+| Italie | - 2 946 -0,19% | - 5 236 -0,34% | - 4 478 -0,30% | - 5 151 -0,34% | - 6 614 -0,42% | - 5 696 -0,37% | - 4 443 | -0,29% |
+| Lettonie | 482 1,75% | 395 1,27% | 512 1,90% | 674 2,50% | 1 362 4,61% | 1 506 4,72% | 1 504 | 4,51% |
+| Lituanie | 784 3,84% | 825 3,61% | 1 506 7,55% | 1 355 7,39% | 731 3,62% | 952 4,28% | 795 | 3,41% |
+| Luxembourg | 938 3,11% | 1 128 3,79% | 1 177 4,39% | 1 288 4,35% | 1 234 4,03% | 1 236 4,23% | 1 263 | 4,06% |
+| Malte | 37 0,71% | 33 0,58% | 16 0,30% | 57 0,99% | 72 1,23% | 75 1,17% | 90 | 1,34% |
+| Pays-Bas | - 1 901 -0,33% | - 1 720 -0,29% | - 2 859 -0,51% | - 2 005 -0,34% | - 2 400 -0,39% | - 2 535 -0,42% | - 2 874 | -0,48% |
+| Pologne | 4 947 1,65% | 4 167 1,17% | 6 377 2,13% | 8 244 2,42% | 10 796 3,05% | 11 816 3,24% | 12 045 | 3,24% |
+| Portugal | 2 383 1,45% | 2 583 1,56% | 2 195 1,36% | 2 542 1,52% | 2 908 1,76% | 4 959 3,09% | 4 351 | 2,68% |
+| Tchéquie | 584 0,49% | 1 075 0,76% | 1 735 1,34% | 2 014 1,48% | 1 377 0,95% | 2 978 2,10% | 3 334 | 2,39% |
+| Roumanie | 528 0,44% | 1 491 1,10% | 1 713 1,48% | 1 200 1,00% | 1 400 1,04% | 1 972 1,53% | 4 083 | 2,94% |
+| Royaume-Uni | - 5 984 -0,29% | - 2 218 -0,12% | - 2 114 -0,13% | - 6 585 -0,38% | - 6 738 -0,38% | - 8 561 -0,45% | - 9 786 | -0,52% |
+| Slovénie | - 85 -0,25% | 82 0,22% | 253 0,73% | 413 1,16% | 478 1,36% | 561 1,61% | 416 | 1,19% |
+| Slovaquie | 745 1,40% | 693 1,10% | 560 0,90% | 1 327 2,04% | 1 135 1,68% | 1 568 2,26% | 1 256 | 1,78% |
+| Suède | - 731 -0,21% | - 1 240 -0,36% | - 977 -0,33% | - 1 372 -0,39% | - 1 497 -0,38% | - 2 107 -0,50% | - 2 421 | -0,56% |
+| Croatie |  |  |  |  |  |  | 45 | 0,11% |
 <!-- /tableau -->
 
 <!-- tableau id=p165-t419 pages=165 -->

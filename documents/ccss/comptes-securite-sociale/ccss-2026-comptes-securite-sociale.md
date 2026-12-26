@@ -4373,10 +4373,10 @@ Les autres prestations légales, principalement tirées par l’AJPP (+14,0%), o
 <!-- tableau id=p119-t084 pages=119 -->
 En points
 
-| Prestations d'entretien Prestation d'accueil du jeune enfant (PAJE) Autres prestations | 2024 2025 2026 (p) 2027 (p) › 2,4% 1,2% -0,3% -0,5% 0,6% -0,2% 0,0% -0,9% 0,2% 0,1% 0,1% 0,0% | 2024 2025 2026 (p) 2027 (p) › 2,4% 1,2% -0,3% -0,5% 0,6% -0,2% 0,0% -0,9% 0,2% 0,1% 0,1% 0,0% | 2024 2025 2026 (p) 2027 (p) › 2,4% 1,2% -0,3% -0,5% 0,6% -0,2% 0,0% -0,9% 0,2% 0,1% 0,1% 0,0% |
-| --- | --- | --- | --- |
-| Evolution des prestations légales 3,2% 1,1% |  | -0,2% | -0,2% |
-| SS/SDEPF/6A – CNAF. |  |  |  |
+| Prestations d'entretien Prestation d'accueil du jeune enfant (PAJE) Autres prestations | 2024 2025 2026 (p) 2027 (p) › 2,4% 1,2% -0,3% -0,5% 0,6% -0,2% 0,0% -0,9% 0,2% 0,1% 0,1% 0,0% | 2024 2025 2026 (p) 2027 (p) › 2,4% 1,2% -0,3% -0,5% 0,6% -0,2% 0,0% -0,9% 0,2% 0,1% 0,1% 0,0% |
+| --- | --- | --- |
+| Evolution des prestations légales 3,2% 1,1% | -0,2% | -0,2% |
+| SS/SDEPF/6A – CNAF. |  |  |
 <!-- /tableau -->
 
 Champ : tous régimes, France entière hors Mayotte.

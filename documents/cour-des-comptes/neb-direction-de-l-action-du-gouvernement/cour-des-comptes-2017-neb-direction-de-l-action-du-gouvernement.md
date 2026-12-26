@@ -765,10 +765,10 @@ Sur la période 2015-2017, les dépenses de fonctionnement (hors amortissement e
 ###### Tableau n ° 9 : Evolution du plafond d’emploi et de son exécution (en ETPT)
 
 <!-- tableau id=p043-t219 pages=43 -->
-| Opérateurs de la mission | Exéc. 2015 | Exéc. 2015 | Exéc 2016 | Exéc 2016 | Exéc. 2017 | Exéc. 2017 | LFI 2017 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Emplois sous plafond à périmètre courant | 552 |  | 543 |  | 531 |  | 611 |
-| Emplois sous plafond à périmètre constant | 552 |  | 543 |  | 531 |  | 611 |
+| Opérateurs de la mission | Exéc. 2015 | Exéc 2016 | Exéc. 2017 | LFI 2017 |
+| --- | --- | --- | --- | --- |
+| Emplois sous plafond à périmètre courant | 552 | 543 | 531 | 611 |
+| Emplois sous plafond à périmètre constant | 552 | 543 | 531 | 611 |
 <!-- /tableau -->
 
 Source : DSAF

@@ -1334,16 +1334,16 @@ Le programme porte les emplois de différentes directions et organismes réparti
 <!-- tableau id=p047-t230 pages=47 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés |  | Effectifs intégralement gérés (inclus dans le plafond d'emplois) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- | --- | --- |
-| (ETP ou effectifs physiques) |  |  |  |  | 4786 |
-| Effectifs gérants |  |  | 114,8 |  | 2,40 % |
-| administrant et gérant |  |  | 70,1 |  | 1,46 % |
-| organisant la formation |  |  | 20,7 |  | 0,43 % |
-| consacrés aux conditions de travail |  |  | 7,7 |  | 0,16 % |
-| consacrés au pilotage et à la politique des compétences Effectifs inclus dans le plafond d’emplois |  |  | 16,3 0,34 % Effectifs hors plafond d’emplois |  |  |
-| intégralement partiellement gérés (agents gérés en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) |  |  |  | partiellement gérés (agents en détachement sortant et en MAD entrante) |
-| 90,1 % 5,6 % |  |  | 1,1 % |  | 3,3 % |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés |  | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- | --- |
+| (ETP ou effectifs physiques) |  |  | 4786 |
+| Effectifs gérants |  | 114,8 | 2,40 % |
+| administrant et gérant |  | 70,1 | 1,46 % |
+| organisant la formation |  | 20,7 | 0,43 % |
+| consacrés aux conditions de travail |  | 7,7 | 0,16 % |
+| consacrés au pilotage et à la politique des compétences Effectifs inclus dans le plafond d’emplois |  | 16,3 0,34 % Effectifs hors plafond d’emplois |  |
+| intégralement partiellement gérés (agents gérés en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) |  | partiellement gérés (agents en détachement sortant et en MAD entrante) |
+| 90,1 % 5,6 % |  | 1,1 % | 3,3 % |
 <!-- /tableau -->
 
 ### ÉLÉMENTS SALARIAUX
@@ -1528,9 +1528,9 @@ Pour une meilleure visibilité, la subvention versée au Laboratoire national de
 <!-- tableau id=p052-t170 pages=52 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 223 371 315 |  | 552 679 532 | 701 618 454 |  | 74 432 393 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 223 371 315 |  | 552 679 532 | 701 618 454 | 74 432 393 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR
@@ -3770,9 +3770,9 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 <!-- tableau id=p122-t170 pages=122 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
-| --- | --- | --- | --- | --- | --- |
-| 27 710 197 |  | 98 945 021 | 93 947 936 |  | 20 417 143 |
+| ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
+| --- | --- | --- | --- | --- |
+| 27 710 197 |  | 98 945 021 | 93 947 936 | 20 417 143 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CP À OUVRIR

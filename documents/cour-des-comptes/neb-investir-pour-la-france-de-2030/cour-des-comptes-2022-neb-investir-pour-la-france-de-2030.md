@@ -2228,47 +2228,47 @@ Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
 <!-- tableau id=p092-t120 pages=92 -->
 Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
 
-| Actions | Actions | Actions | Actions | Opérateur | Opérateur | PIA 4 (LFI 2021) | France 2030 (LFI 2022) | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Évolution | Évolution |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 424 - Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 1 |  | Programmes et équipements prioritaires de recherche |  | ANR | 3 000 | 0 |  | 3 000 |  | 3 000 |  | 0% |
-| 2 |  | Maturations de technologies |  |  | Ademe | 200 | 0 |  | 200 | 3 000 |  | 200% |  |
-| + |  |  |  |  | ANR | 700 | 20 |  | 720 |  |  |  |  |
-| + |  |  |  |  | Divers | 0 | 280 |  | 280 |  |  |  |  |
-| + |  |  |  |  | BPI | 600 | 1 200 |  | 1 800 |  |  |  |  |
-| 3 |  | Démonstration en conditions réelles |  |  | Ademe | 750 | 500 |  | 1250 | 7 500 |  | 300% |  |
-| + |  |  |  |  | ANR | 150 | 0 |  | 150 |  |  |  |  |
-| + |  |  |  |  | BPI | 900 | 2 575 |  | 3 475 |  |  |  |  |
-| + |  |  |  |  | CDC | 700 | 50 |  | 750 |  |  |  |  |
-|  |  |  |  |  | Divers |  | 1 575 |  | 1 575 |  |  |  |  |
-|  |  |  |  |  | DGAC |  | 300 |  | 300 |  |  |  |  |
-| 4 |  | Soutien au déploiement |  |  | Ademe | 1 000 | 600 |  | 1 600 | 10 460 |  | 349% |  |
-| + |  |  |  |  | ANR | 200 | 1 600 |  | 1 800 |  |  |  |  |
-| + |  |  |  |  | BPI | 1 500 | 2 810 |  | 4 310 |  |  |  |  |
-| + |  |  |  |  | Divers |  | 1 790 |  | 1 750 |  |  |  |  |
-|  |  |  |  |  | CDC | 300 | 700 |  | 1 000 |  |  |  |  |
-| 5 |  | Accélération de la croissance |  |  | divers | 1 400 | 650 |  | 2 050 | 3 500 |  | 140% |  |
-| + |  |  |  |  | BPI | 1 100 | 350 |  | 1 450 |  |  |  |  |
-| 6 |  | Industrialisation et déploiement |  |  | Ademe | 0 | 5 150 |  | 5 150 | 12 948 |  |  |  |
-| + |  |  |  |  | BPI | 0 | 5 840 |  | 5 840 |  |  |  |  |
-| + |  |  |  |  | Divers |  | 1 698 |  | 1 648 |  |  |  |  |
-| + |  |  |  |  | CDC | 0 | 310 |  | 310 |  |  |  |  |
-|  | Total |  |  |  |  | 12 500 | 27 998 |  | 40 408 |  | 40 408 |  | 323% |
-| Programme 425 - Financement structurel des écosystèmes d'innovation |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 1 |  |  | Financement structurel de l'écosystème de l'enseignement supérieur, de la recherche |  | ANR | 1 000 | 1 740 |  | 2 740 | 3 190 |  | 255% |  |
-| + |  |  |  |  | Divers |  | 260 |  | 200 |  |  |  |  |
-| + |  |  | et sa valorisation (ESRI) |  | CDC | 250 |  |  | 250 |  |  |  |  |
-| › 2 |  | Aides aux entreprises innovantes -aides de guichet |  |  | BPI | 741 | 70 |  | 770 | 3 769 |  | 134% |  |
-| + |  |  |  |  | Divers | 69 | 80 |  | 149 |  |  |  |  |
-| + |  |  | Aides aux entreprises innovantes |  | BPI | 1 500 | 850 |  | 2 350 |  |  |  |  |
-| + |  | Aides aux entreprises innovantes - PIA régionalisé |  |  | BPI | 425 |  |  | 425 |  |  |  |  |
-|  |  |  |  |  | CDC | 75 |  |  | 75 |  |  |  |  |
-| › 3 |  | Aides à l'innovation « bottom-up » |  |  | Divers |  | 1 900 |  | 1 900 | 3 000 |  |  |  |
-| + |  |  |  |  | BPI |  | 1 100 |  | 1 100 |  |  |  |  |
-| › | Total |  |  |  |  | 4 060 | 6 000 |  | 9 959 |  | 9 959 |  | 245% |
-| › | Total |  |  |  |  | 16 560 | 33 998 |  | 50 367 |  | 50 367 |  | 304% |
-|  | Dotations non consommables |  |  |  |  | 3 000 |  |  |  |  |  |  |  |
-|  | Fonds pour l’innovation et l’industrie |  |  |  |  | 479 |  |  |  |  |  |  |  |
+| Actions | Actions | Actions | Actions | Opérateur | PIA 4 (LFI 2021) | France 2030 (LFI 2022) | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Évolution | Évolution |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Programme 424 - Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |  |  |
+|  | 1 |  | Programmes et équipements prioritaires de recherche | ANR | 3 000 | 0 | 3 000 |  | 3 000 |  | 0% |
+| 2 |  | Maturations de technologies |  | Ademe | 200 | 0 | 200 | 3 000 |  | 200% |  |
+| + |  |  |  | ANR | 700 | 20 | 720 |  |  |  |  |
+| + |  |  |  | Divers | 0 | 280 | 280 |  |  |  |  |
+| + |  |  |  | BPI | 600 | 1 200 | 1 800 |  |  |  |  |
+| 3 |  | Démonstration en conditions réelles |  | Ademe | 750 | 500 | 1250 | 7 500 |  | 300% |  |
+| + |  |  |  | ANR | 150 | 0 | 150 |  |  |  |  |
+| + |  |  |  | BPI | 900 | 2 575 | 3 475 |  |  |  |  |
+| + |  |  |  | CDC | 700 | 50 | 750 |  |  |  |  |
+|  |  |  |  | Divers |  | 1 575 | 1 575 |  |  |  |  |
+|  |  |  |  | DGAC |  | 300 | 300 |  |  |  |  |
+| 4 |  | Soutien au déploiement |  | Ademe | 1 000 | 600 | 1 600 | 10 460 |  | 349% |  |
+| + |  |  |  | ANR | 200 | 1 600 | 1 800 |  |  |  |  |
+| + |  |  |  | BPI | 1 500 | 2 810 | 4 310 |  |  |  |  |
+| + |  |  |  | Divers |  | 1 790 | 1 750 |  |  |  |  |
+|  |  |  |  | CDC | 300 | 700 | 1 000 |  |  |  |  |
+| 5 |  | Accélération de la croissance |  | divers | 1 400 | 650 | 2 050 | 3 500 |  | 140% |  |
+| + |  |  |  | BPI | 1 100 | 350 | 1 450 |  |  |  |  |
+| 6 |  | Industrialisation et déploiement |  | Ademe | 0 | 5 150 | 5 150 | 12 948 |  |  |  |
+| + |  |  |  | BPI | 0 | 5 840 | 5 840 |  |  |  |  |
+| + |  |  |  | Divers |  | 1 698 | 1 648 |  |  |  |  |
+| + |  |  |  | CDC | 0 | 310 | 310 |  |  |  |  |
+|  | Total |  |  |  | 12 500 | 27 998 | 40 408 |  | 40 408 |  | 323% |
+| Programme 425 - Financement structurel des écosystèmes d'innovation |  |  |  |  |  |  |  |  |  |  |  |
+| › 1 |  |  | Financement structurel de l'écosystème de l'enseignement supérieur, de la recherche | ANR | 1 000 | 1 740 | 2 740 | 3 190 |  | 255% |  |
+| + |  |  |  | Divers |  | 260 | 200 |  |  |  |  |
+| + |  |  | et sa valorisation (ESRI) | CDC | 250 |  | 250 |  |  |  |  |
+| › 2 |  | Aides aux entreprises innovantes -aides de guichet |  | BPI | 741 | 70 | 770 | 3 769 |  | 134% |  |
+| + |  |  |  | Divers | 69 | 80 | 149 |  |  |  |  |
+| + |  |  | Aides aux entreprises innovantes | BPI | 1 500 | 850 | 2 350 |  |  |  |  |
+| + |  | Aides aux entreprises innovantes - PIA régionalisé |  | BPI | 425 |  | 425 |  |  |  |  |
+|  |  |  |  | CDC | 75 |  | 75 |  |  |  |  |
+| › 3 |  | Aides à l'innovation « bottom-up » |  | Divers |  | 1 900 | 1 900 | 3 000 |  |  |  |
+| + |  |  |  | BPI |  | 1 100 | 1 100 |  |  |  |  |
+| › | Total |  |  |  | 4 060 | 6 000 | 9 959 |  | 9 959 |  | 245% |
+| › | Total |  |  |  | 16 560 | 33 998 | 50 367 |  | 50 367 |  | 304% |
+|  | Dotations non consommables |  |  |  | 3 000 |  |  |  |  |  |  |
+|  | Fonds pour l’innovation et l’industrie |  |  |  | 479 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI

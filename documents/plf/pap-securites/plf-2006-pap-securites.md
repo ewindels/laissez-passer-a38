@@ -114,11 +114,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Police nationale |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 8.611.930.547 |  | 7.999.453.278 |  | 147.588 |  |
-|  | Gendarmerie nationale |  | Ministre de la défense |  | 6.760.568.167 |  | 6.669.009.167 |  | 100.691 |
-|  | Totaux |  |  |  | 15.372.498.714 |  | 14.668.462.445 |  | 248.279 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Police nationale |  | Ministre de l’intérieur et de l’aménagement du territoire | 8.611.930.547 |  | 7.999.453.278 |  | 147.588 |  |
+|  | Gendarmerie nationale | Ministre de la défense |  | 6.760.568.167 |  | 6.669.009.167 |  | 100.691 |
+|  | Totaux |  |  | 15.372.498.714 |  | 14.668.462.445 |  | 248.279 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -2246,11 +2246,11 @@ La contribution au budget spécial de la préfecture de police s'élève globale
 <!-- tableau id=p050-t257 pages=50 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 8.611.930.547 |  | 7.842.178.278 |  | 769.752.269 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 342.920.000 |  | 157.275.000 |  | 185.645.000 |
-|  | Total pour le programme | 8.954.850.547 |  | 7.999.453.278 |  | 955.397.269 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 8.611.930.547 |  | 7.842.178.278 | 769.752.269 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 342.920.000 |  | 157.275.000 | 185.645.000 |
+|  | Total pour le programme | 8.954.850.547 |  | 7.999.453.278 | 955.397.269 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2320,10 +2320,10 @@ L’ENSP fait partie de la mission “ sécurité ” et est rattachée à l’a
 <!-- tableau id=p052-t165 pages=52 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense › Action n° 06 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de service public |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |  |
-| Total |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |  |
+| Action intéressée / nature de la dépense › Action n° 06 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |
+| Total |  | 1 914 901 |  | 1 914 901 | 1 824 339 |  |  | 1 824 339 |  | 2 116 339 |  | 2 116 339 |
 <!-- /tableau -->
 
 Le financement de l’État permet la réalisation par l’ENSP des missions de formation et de coopération internationale.
@@ -2473,15 +2473,15 @@ CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 <!-- tableau id=p054-t106 pages=54 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Ordre public et protection de la souveraineté |  |  | 922.041.647 | \+175.292.260 | \+38.577.110 |  | 1.135.911.017 |
-| Sécurité et paix publiques |  |  | 2.649.299.476 | \+549.663.275 | \+89.370.616 |  | 3.288.333.367 |
-| Sécurité routière |  |  | 550.770.614 | \+114.494.468 | \+18.461.715 |  | 683.726.797 |
-| Police des étrangers et sûreté des transports internationaux |  |  | 534.663.821 | \+92.720.605 | \+15.059.520 |  | 642.443.946 |
-| Police judiciaire et concours à la justice |  |  | 1.998.763.477 | \+406.134.138 | \+65.543.647 |  | 2.470.441.262 |
-| Commandement, ressources humaines et logistique |  |  | 1.343.914.243 | -1.338.304.746 | -5.609.497 |  | 0 |
-|  | Total |  | 7.999.453.278 | 0 | \+221.403.111 |  | 8.220.856.389 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Ordre public et protection de la souveraineté |  | 922.041.647 | \+175.292.260 | \+38.577.110 | 1.135.911.017 |
+| Sécurité et paix publiques |  | 2.649.299.476 | \+549.663.275 | \+89.370.616 | 3.288.333.367 |
+| Sécurité routière |  | 550.770.614 | \+114.494.468 | \+18.461.715 | 683.726.797 |
+| Police des étrangers et sûreté des transports internationaux |  | 534.663.821 | \+92.720.605 | \+15.059.520 | 642.443.946 |
+| Police judiciaire et concours à la justice |  | 1.998.763.477 | \+406.134.138 | \+65.543.647 | 2.470.441.262 |
+| Commandement, ressources humaines et logistique |  | 1.343.914.243 | -1.338.304.746 | -5.609.497 | 0 |
+|  | Total | 7.999.453.278 | 0 | \+221.403.111 | 8.220.856.389 |
 <!-- /tableau -->
 
 <!-- tableau id=p054-t321 pages=54 -->
@@ -4149,11 +4149,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p091-t336 pages=91 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 6.760.568.167 | n.d.** n.d.** |  |  |  |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 6.669.009.167 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 6.760.568.167 | n.d.** n.d.** |  |  |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 6.669.009.167 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -4201,14 +4201,14 @@ Exercice des missions militaires
 <!-- tableau id=p093-t136 pages=93 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Ordre et sécurité publics |  |  | 2.734.890.300 | \+956.551.998 | \+448.981.418 |  | 4.140.423.716 |
-| Sécurité routière |  |  | 689.167.214 | \+243.485.963 | \+114.942.959 |  | 1.047.596.136 |
-| Police judiciaire et concours à la justice |  |  | 1.384.371.325 | \+486.971.927 | \+228.552.701 |  | 2.099.895.953 |
-| Commandement, ressources humaines et logistique |  |  | 1.739.185.452 | -1.739.185.452 | 0 |  | 0 |
-| Exercice des missions militaires |  |  | 121.394.876 | \+52.175.564 | \+24.328.206 |  | 197.898.646 |
-|  | Total |  | 6.669.009.167 | 0 | \+816.805.284 |  | 7.485.814.451 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Ordre et sécurité publics |  | 2.734.890.300 | \+956.551.998 | \+448.981.418 | 4.140.423.716 |
+| Sécurité routière |  | 689.167.214 | \+243.485.963 | \+114.942.959 | 1.047.596.136 |
+| Police judiciaire et concours à la justice |  | 1.384.371.325 | \+486.971.927 | \+228.552.701 | 2.099.895.953 |
+| Commandement, ressources humaines et logistique |  | 1.739.185.452 | -1.739.185.452 | 0 | 0 |
+| Exercice des missions militaires |  | 121.394.876 | \+52.175.564 | \+24.328.206 | 197.898.646 |
+|  | Total | 6.669.009.167 | 0 | \+816.805.284 | 7.485.814.451 |
 <!-- /tableau -->
 
 <!-- tableau id=p093-t317 pages=93 -->

@@ -93,13 +93,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration territoriale |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 1 655 548 199 |  | 1 615 349 269 |  | 30 228 |  |
-| › Vie politique, cultuelle et associative |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 547 579 048 |  | 381 087 481 |  | 1 485 |  |
-| › | Conduite et pilotage des politiques de |  | Ministre de l’intérieur et de l’aménagement | 517 088 711 |  | 501 421 361 |  | 3 400 |  |
-| › | l’intérieur |  | du territoire |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 2 720 215 958 |  | 2 497 858 111 |  | 35 113 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration territoriale |  | Ministre de l’intérieur et de l’aménagement du territoire | 1 655 548 199 |  | 1 615 349 269 |  | 30 228 |  |
+| › Vie politique, cultuelle et associative |  | Ministre de l’intérieur et de l’aménagement du territoire | 547 579 048 |  | 381 087 481 |  | 1 485 |  |
+| › | Conduite et pilotage des politiques de | Ministre de l’intérieur et de l’aménagement | 517 088 711 |  | 501 421 361 |  | 3 400 |  |
+| › | l’intérieur | du territoire |  |  |  |  |  |  |
+|  | Totaux |  |  | 2 720 215 958 |  | 2 497 858 111 |  | 35 113 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

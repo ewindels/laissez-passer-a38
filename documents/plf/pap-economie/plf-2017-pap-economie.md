@@ -5355,21 +5355,21 @@ Direction d’état-major, la direction générale du Trésor présente un fort 
 <!-- tableau id=p158-t153 pages=158 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois |  | Sorties dont départs Mois moyen › prévues en retraite | Sorties dont départs Mois moyen › prévues en retraite | Sorties dont départs Mois moyen › des sorties | Sorties dont départs Mois moyen › des sorties | Entrées prévues | Entrées prévues | dont primo recrutements | dont primo recrutements | Mois moyen des entrées | d’emplois du programme | Schéma d’emplois du programme |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  | 95 | 11 | 6 |  | 95 |  | 6 | 6,9 |  | 0 |
-| Catégorie A |  |  | 68 | 6 | 6 |  | 70 | 12 |  | 6,9 |  | 2 |
-| Catégorie B |  |  | 25 | 9 | 8,9 |  | 22 |  | 1 | 6,3 |  | -3 |
-| Catégorie C |  |  | 137 | 7 | 7,7 |  | 121 | 96 |  | 7,2 |  | -16 |
-| Total |  |  | 325 | 33 | 6,9 |  | 308 | 115 |  | 7 |  | -17 |
-| Le schéma d’emplois se traduit par une baisse de 17 ETP. |  |  |  |  |  |  |  |  |  |  |  |  |
-| Pour l’année 2017, l’évolution des effectifs est retracée dans les tableaux ci-après : |  |  |  |  |  |  |  |  |  |  |  |  |
-| Hypothèses de sorties |  |  |  |  |  |  |  |  |  |  |  |  |
-| (en ETP) | Catégorie A+ |  | Catégorie A | Catégorie B |  |  | Catégorie C |  |  | Total |  |  |
-| › Départs en retraite | 11 |  | 6 |  | 9 |  |  | 7 |  | 33 |  |  |
-| › Autres départs définitifs | 23 |  | 33 |  | 7 |  |  | 127 |  | 190 |  |  |
-| › Autres départs | 61 |  | 29 |  | 9 |  |  | 3 |  | 102 |  |  |
-| Total des sorties | 95 |  | 68 |  | 25 |  |  | 137 |  | 325 |  |  |
+| Catégorie d’emplois |  | Sorties dont départs Mois moyen › prévues en retraite | Sorties dont départs Mois moyen › des sorties | Sorties dont départs Mois moyen › des sorties | Entrées prévues | dont primo recrutements | dont primo recrutements | Mois moyen des entrées | d’emplois du programme | Schéma d’emplois du programme |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  | 95 | 11 | 6 | 95 |  | 6 | 6,9 |  | 0 |
+| Catégorie A |  | 68 | 6 | 6 | 70 | 12 |  | 6,9 |  | 2 |
+| Catégorie B |  | 25 | 9 | 8,9 | 22 |  | 1 | 6,3 |  | -3 |
+| Catégorie C |  | 137 | 7 | 7,7 | 121 | 96 |  | 7,2 |  | -16 |
+| Total |  | 325 | 33 | 6,9 | 308 | 115 |  | 7 |  | -17 |
+| Le schéma d’emplois se traduit par une baisse de 17 ETP. |  |  |  |  |  |  |  |  |  |  |
+| Pour l’année 2017, l’évolution des effectifs est retracée dans les tableaux ci-après : |  |  |  |  |  |  |  |  |  |  |
+| Hypothèses de sorties |  |  |  |  |  |  |  |  |  |  |
+| (en ETP) | Catégorie A+ | Catégorie A | Catégorie B |  | Catégorie C |  |  | Total |  |  |
+| › Départs en retraite | 11 | 6 |  | 9 |  | 7 |  | 33 |  |  |
+| › Autres départs définitifs | 23 | 33 |  | 7 |  | 127 |  | 190 |  |  |
+| › Autres départs | 61 | 29 |  | 9 |  | 3 |  | 102 |  |  |
+| Total des sorties | 95 | 68 |  | 25 |  | 137 |  | 325 |  |  |
 <!-- /tableau -->
 
 Toutes catégories confondues, 325 départs sont prévus, dont 33 au titre des départs à la retraite et 190 au titre des autres départs définitifs. Ceux-ci correspondent aux radiations des cadres, décès, départs à l’extérieur du ministère d’agents appartenant à une autre administration, collectivité ou établissement public accueillis au sein du programme, aux démissions de fonctionnaires et d’agents contractuels ainsi qu’aux  fins de contrat. Les 102 autres départs sont  des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité. Les dates moyennes de sortie sont estimées comme intervenant entre juin et août selon les catégories. Hypothèses d’entrées

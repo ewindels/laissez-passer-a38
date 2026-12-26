@@ -373,14 +373,14 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 <!-- tableau id=p020-t300 pages=20 -->
 Tableau n° 5 : Les recettes de la section 2 en exécution
 
-|  |  | Exéc. | 2015 › Exéc. | Prév. LFI 2016 | 2016 | 2016 › Exéc. | 2016 › Exéc. | 2016 › Écart à la LFI | 2016 › Écart à la LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cotisations salariales et patronales |  |  | 458,7 |  | 419,9 |  | 434,8 |  | 14,9 |
-| Contribution de l'État au FSPOEIE et au RATOCEM |  |  | 1 444,6 |  | 1 392,6 |  | 1 395,9 |  | 3,3 |
-| Compensation démographique |  |  | 52,1 |  | 58,0 |  | 64,1 |  | 6,1 |
-| Recettes diverses |  |  | 1,8 |  | 1,3 |  | 1,5 |  | 0,2 |
-| Autres financements : FSV, FSI, cotisations rétroactives |  |  | 0,5 |  | 1,0 |  | 0,3 |  | -0,8 |
-|  | Total des recettes |  | 1 957,6 |  | 1 872,8 |  | 1 896,6 |  | 23,8 |
+|  |  | Exéc. | 2015 › Exéc. | Prév. LFI 2016 | 2016 | 2016 › Exéc. | 2016 › Écart à la LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cotisations salariales et patronales |  |  | 458,7 |  | 419,9 | 434,8 | 14,9 |
+| Contribution de l'État au FSPOEIE et au RATOCEM |  |  | 1 444,6 |  | 1 392,6 | 1 395,9 | 3,3 |
+| Compensation démographique |  |  | 52,1 |  | 58,0 | 64,1 | 6,1 |
+| Recettes diverses |  |  | 1,8 |  | 1,3 | 1,5 | 0,2 |
+| Autres financements : FSV, FSI, cotisations rétroactives |  |  | 0,5 |  | 1,0 | 0,3 | -0,8 |
+|  | Total des recettes |  | 1 957,6 |  | 1 872,8 | 1 896,6 | 23,8 |
 <!-- /tableau -->
 
 Source : Cour des comptes
@@ -582,13 +582,13 @@ Enfin, d’autres dépenses (remboursements de trop-perçus, intérêts moratoir
 <!-- tableau id=p027-t340 pages=27 -->
 Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
 
-|  |  | Prévision › LFI 2016 | Exécution | Exécution | Écart à la LFI |
-| --- | --- | --- | --- | --- | --- |
-| Action 1 : Prestations vieillesse et invalidité |  | 1 850,9 |  | 1 831,2 | -19,7 |
-| Action 3 : Autres dépenses spécifiques |  | 1,3 |  | 0,6 | -0,6 |
-| Action 4 : Gestion du régime |  | 7,9 |  | 6,5 | -1,4 |
-| Action 5 : RATOCEM |  | 56,1 |  | 59,3 | 3,2 |
-|  | Total des dépenses | 1 916,2 |  | 1 897,6 | -18,6 |
+|  |  | Prévision › LFI 2016 | Exécution | Écart à la LFI |
+| --- | --- | --- | --- | --- |
+| Action 1 : Prestations vieillesse et invalidité |  | 1 850,9 | 1 831,2 | -19,7 |
+| Action 3 : Autres dépenses spécifiques |  | 1,3 | 0,6 | -0,6 |
+| Action 4 : Gestion du régime |  | 7,9 | 6,5 | -1,4 |
+| Action 5 : RATOCEM |  | 56,1 | 59,3 | 3,2 |
+|  | Total des dépenses | 1 916,2 | 1 897,6 | -18,6 |
 <!-- /tableau -->
 
 Source : direction du budget

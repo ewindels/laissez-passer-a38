@@ -443,12 +443,12 @@ LFI 2018 prévoyait 1 000 ETP, soit un taux d’exécution de 113,6 % intégrant
 <!-- tableau id=p026-t245 pages=26 -->
 Tableau n° 5 : Exécution du schéma d’emplois de 2017 à 2019
 
-|  | Schéma d'emplois en ETP | Exécution 2017 | Exécution 2017 | Exécution 2018 | Exécution 2018 | LFI 2019 | LFI 2019 | Exécution 2019 | Exécution 2019 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sorties totales |  |  | 8 171 |  | 9 005 |  | 6 788 |  | 8 593 |
-| dont sorties pour retraite |  |  | 1 846 | 1 992 |  |  | 1303 |  | 1 902 |
-| Entrées |  |  | 10 012 |  | 10 141 |  | 8 088 |  | 9 679 |
-| Variation des ETP (entrées moins sorties totales) |  |  | 1 841 |  | 1 136 |  | 1 300 |  | 1 086 |
+|  | Schéma d'emplois en ETP | Exécution 2017 | Exécution 2018 | Exécution 2018 | LFI 2019 | Exécution 2019 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sorties totales |  | 8 171 |  | 9 005 | 6 788 | 8 593 |
+| dont sorties pour retraite |  | 1 846 | 1 992 |  | 1303 | 1 902 |
+| Entrées |  | 10 012 |  | 10 141 | 8 088 | 9 679 |
+| Variation des ETP (entrées moins sorties totales) |  | 1 841 |  | 1 136 | 1 300 | 1 086 |
 <!-- /tableau -->
 
 Source : ministère de la justice

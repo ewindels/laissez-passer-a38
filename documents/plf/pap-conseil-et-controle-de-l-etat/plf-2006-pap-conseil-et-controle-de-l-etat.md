@@ -117,12 +117,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Conseil d’État et autres juridictions administratives | Premier ministre |  | 246.285.145 |  | 238.410.000 |  | 2.836 |  |
-|  | Conseil économique et social |  | Premier ministre |  | 35.500.863 |  | 35.500.863 |  | 162 |
-|  | Cour des comptes et autres juridictions financières | Premier ministre |  | 171.241.268 |  | 171.241.268 |  | 1.843 |  |
-|  | Totaux |  |  |  | 453.027.276 |  | 445.152.131 |  | 4.841 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conseil d’État et autres juridictions administratives | Premier ministre |  | 246.285.145 |  | 238.410.000 |  | 2.836 |  |
+| Conseil économique et social |  | Premier ministre |  | 35.500.863 |  | 35.500.863 |  | 162 |
+| Cour des comptes et autres juridictions financières | Premier ministre |  | 171.241.268 |  | 171.241.268 |  | 1.843 |  |
+| Totaux |  |  |  | 453.027.276 |  | 445.152.131 |  | 4.841 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -803,14 +803,14 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p022-t520 pages=22 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Membres du Conseil d’Etat |  |  | 204 | 219 |  | \+15 | 31.673.193 |
-| Magistrats de l’ordre administratif |  |  | 943 | 964 |  | \+21 | 99.064.856 |
-| Catégorie A |  |  | 300 | 305 |  | \+5 | 15.238.722 |
-| Catégorie B |  |  | 307 | 311 |  | \+4 | 13.330.722 |
-| Catégorie C |  |  | 1.031 | 1.037 |  | \+6 | 35.102.507 |
-|  | Total |  | 2.785 | 2.836 |  | \+51 | 194.410.000 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Membres du Conseil d’Etat |  |  | 204 | 219 | \+15 | 31.673.193 |
+| Magistrats de l’ordre administratif |  |  | 943 | 964 | \+21 | 99.064.856 |
+| Catégorie A |  |  | 300 | 305 | \+5 | 15.238.722 |
+| Catégorie B |  |  | 307 | 311 | \+4 | 13.330.722 |
+| Catégorie C |  |  | 1.031 | 1.037 | \+6 | 35.102.507 |
+|  | Total |  | 2.785 | 2.836 | \+51 | 194.410.000 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -1417,11 +1417,11 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- tableau id=p034-t574 pages=34 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 246.285.145 |  | 227.989.145 |  | 18.296.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 12.124.655 |  | 10.420.855 |  | 1.703.800 |
-|  | Total pour le programme | 258.409.800 |  | 238.410.000 |  | 19.999.800 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 246.285.145 |  | 227.989.145 | 18.296.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 12.124.655 |  | 10.420.855 | 1.703.800 |
+|  | Total pour le programme | 258.409.800 |  | 238.410.000 | 19.999.800 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1467,15 +1467,15 @@ Soutien
 <!-- tableau id=p036-t136 pages=36 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction juridictionnelle : Conseil d’État |  |  | 21.164.316 | \+9.224.961 |  |  | 30.389.277 |
-| Fonction juridictionnelle : cours administratives d’appel |  |  | 41.896.060 | \+8.586.538 |  |  | 50.482.598 |
-| Fonction juridictionnelle : tribunaux administratifs |  |  | 106.953.602 | \+26.508.195 |  |  | 133.461.797 |
-| Fonction consultative |  |  | 7.862.409 | \+3.233.016 |  |  | 11.095.425 |
-| Fonction études, expertise et services rendus aux administrations de l’État et des collectivités |  |  | 10.539.517 | \+2.441.386 |  |  | 12.980.903 |
-| Soutien |  |  | 49.994.096 | -49.994.096 |  |  | 0 |
-|  | Total |  | 238.410.000 | 0 |  |  | 238.410.000 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Fonction juridictionnelle : Conseil d’État |  | 21.164.316 | \+9.224.961 |  | 30.389.277 |
+| Fonction juridictionnelle : cours administratives d’appel |  | 41.896.060 | \+8.586.538 |  | 50.482.598 |
+| Fonction juridictionnelle : tribunaux administratifs |  | 106.953.602 | \+26.508.195 |  | 133.461.797 |
+| Fonction consultative |  | 7.862.409 | \+3.233.016 |  | 11.095.425 |
+| Fonction études, expertise et services rendus aux administrations de l’État et des collectivités |  | 10.539.517 | \+2.441.386 |  | 12.980.903 |
+| Soutien |  | 49.994.096 | -49.994.096 |  | 0 |
+|  | Total | 238.410.000 | 0 |  | 238.410.000 |
 <!-- /tableau -->
 
 ##### Observations
@@ -1897,11 +1897,11 @@ Crédits demandés pour 2006
 <!-- tableau id=p048-t301 pages=48 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 35.500.863 |  | 35.500.863 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 35.500.863 |  | 35.500.863 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 35.500.863 |  | 35.500.863 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 35.500.863 |  | 35.500.863 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2385,13 +2385,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p060-t486 pages=60 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A + |  |  | 690 | 711 |  | \+21 | 94.497.416 |
-| Catégorie A |  |  | 214 | 311 |  | \+97 | 21.685.919 |
-| Catégorie B |  |  | 163 | 336 |  | \+173 | 15.895.325 |
-| Catégorie C |  |  | 360 | 485 |  | \+125 | 17.792.608 |
-|  | Total |  | 1.427 | 1.843 |  | \+416 | 149.871.268 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A + |  |  | 690 | 711 | \+21 | 94.497.416 |
+| Catégorie A |  |  | 214 | 311 | \+97 | 21.685.919 |
+| Catégorie B |  |  | 163 | 336 | \+173 | 15.895.325 |
+| Catégorie C |  |  | 360 | 485 | \+125 | 17.792.608 |
+|  | Total |  | 1.427 | 1.843 | \+416 | 149.871.268 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2758,11 +2758,11 @@ o le ravalement de la Cour d’honneur du Palais Cambon, o la climatisation de l
 <!-- tableau id=p068-t125 pages=68 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 171.241.268 |  | 169.541.268 |  | 1.700.000 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.700.000 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 171.241.268 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 171.241.268 |  | 169.541.268 | 1.700.000 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.700.000 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 171.241.268 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -2806,13 +2806,13 @@ Soutien aux activités des juridictions financières
 <!-- tableau id=p070-t130 pages=70 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Contrôle externe et indépendant des comptes publics |  |  | 39.075.997 | \+11.250.826 |  |  | 50.326.823 |
-| Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique |  |  | 76.543.814 | \+23.643.869 |  |  | 100.187.683 |
-| Conseil et expertise |  |  | 14.987.127 | \+5.739.635 |  |  | 20.726.762 |
-| Soutien aux activités des juridictions financières |  |  | 40.634.330 | -40.634.330 |  |  | 0 |
-|  | Total |  | 171.241.268 | 0 |  |  | 171.241.268 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Contrôle externe et indépendant des comptes publics |  | 39.075.997 | \+11.250.826 |  | 50.326.823 |
+| Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique |  | 76.543.814 | \+23.643.869 |  | 100.187.683 |
+| Conseil et expertise |  | 14.987.127 | \+5.739.635 |  | 20.726.762 |
+| Soutien aux activités des juridictions financières |  | 40.634.330 | -40.634.330 |  | 0 |
+|  | Total | 171.241.268 | 0 |  | 171.241.268 |
 <!-- /tableau -->
 
 ##### Observations

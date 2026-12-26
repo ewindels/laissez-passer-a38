@@ -1,10 +1,4 @@
 {"controle": "contradiction", "tableaux": ["plf-2027-pap-participations-financieres-de-l-etat#p017-t262", "plf-2027-pap-participations-financieres-de-l-etat#p041-t254"]}
-{"controle": "en-tete-repete", "tableau": "p043-t213"}
-{"controle": "en-tete-repete", "tableau": "p046-t599"}
-{"controle": "en-tete-repete", "tableau": "p048-t172"}
-{"controle": "en-tete-repete", "tableau": "p052-t405"}
-{"controle": "en-tete-repete", "tableau": "p053-t529"}
-{"controle": "en-tete-repete", "tableau": "p065-t213"}
 {"controle": "plusieurs-montants", "tableau": "p017-t262"}
 {"controle": "rangee-coupee", "tableau": "p027-t713"}
 {"controle": "somme-des-actions", "tableau": "p017-t262"}

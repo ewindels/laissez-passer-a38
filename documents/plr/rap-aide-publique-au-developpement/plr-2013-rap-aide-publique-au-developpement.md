@@ -3285,9 +3285,9 @@ Ce mouvement de crédits au bénéfice du programme 209 se traduit par une atté
 <!-- tableau id=p094-t556 pages=94 -->
 DÉPENSES D’INVESTISSEMENT
 
-| Catégorie › Dépenses pour immobilisations corporelles de l’État Corrections d’imputation LFI 2013 › AE | Catégorie › CP | Catégorie › CP | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › -129 087 Consommation Chorus brute › AE CP | Autorisations d’engagement › Consommation › -129 087 Consommation Chorus brute › AE CP | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI › 0 Consommation corrigée › AE | Crédits de paiement › 0 Consommation corrigée › AE | Crédits de paiement › Consommation › 0 Consommation corrigée › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Non affecté 0 | 0 |  |  |  | -129 087 | 0 | 0 |  | 0 |
+| Catégorie › Dépenses pour immobilisations corporelles de l’État Corrections d’imputation LFI 2013 › AE | Catégorie › CP | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › -129 087 Consommation Chorus brute › AE CP | Autorisations d’engagement › Consommation › -129 087 Consommation Chorus brute › AE CP | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI › 0 Consommation corrigée › AE | Crédits de paiement › 0 Consommation corrigée › AE | Crédits de paiement › Consommation › 0 Consommation corrigée › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Non affecté 0 | 0 |  |  | -129 087 | 0 | 0 |  | 0 |
 <!-- /tableau -->
 
 Ce montant correspond à une remontée de fonds imputée sur un titre qui n’apparaît pas dans la maquette budgétaire du programme 209.

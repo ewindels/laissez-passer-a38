@@ -397,51 +397,51 @@ errata: []
 <!-- pied-page: 18 États financiers combinés de la branche retraite et des comptes annuels de la Caisse nationale -->
 
 <!-- tableau id=p018-t064 pages=18 unite="(en millions d'euros)" -->
-| CHARGES | Note annexe | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Evolution en % | Evolution en % |
-| --- | --- | --- | --- | --- | --- | --- |
-| CHARGES DE GESTION TECHNIQUE |  |  |  |  |  |  |
-| - Prestations sociales | Note 22.1 |  | 167 748,7 | 161 315,2 |  | 4,0 |
-| Prestations légales vieillesse | 22.1.1 |  | 167 300,1 | 160 879,9 |  | 4,0 |
-| Droits propres | 22.1.1 |  | 153 075,6 | 146 955,9 |  | 4,2 |
-| Droits dérivés | 22.1.1 |  | 14 230,9 | 13 925,9 |  | 2,2 |
-| Divers | 22.1.1 |  | -6,3 | -1,9 |  | 231,6 |
-| Prestations légales veuvage | 22.1.1 |  | 39,5 | 46,6 |  | -15,2 |
-| Prestations légales invalidité | 22.1.1 |  | 3,5 | 4,4 |  | -20,5 |
-| Prestations extra-légales : Action Sanitaire et Sociale | 22.1.2 |  | 405,6 | 384,2 |  | 5,6 |
-| Diverses prestations |  |  |  |  |  |  |
-| - Transferts entre organismes de sécurité sociale et assimilés | Note 22.2 |  | 15 077,2 | 9 068,5 |  | 66,3 |
-| Compensations | 22.2.1 |  | 12 721,2 | 6 779,1 |  | 87,7 |
-| Compensation démographique généralisée | 22.2.1.1 |  | 5 546,7 | 5 458,0 |  | 1,6 |
-| Compensation RG-ACOSS vieillesse |  |  |  |  |  |  |
-| Compensations intégrales | 22.2.1.2 |  | 6 315,8 | 487,2 |  | 1 196,3 |
-| Compensation partielle CARCEPT |  |  |  |  |  |  |
-| Compensation RG-ACOSS vieillesse (allégements généraux) | 22.2.1.3 |  | 847,7 | 753,8 |  | 12,5 |
-| Autres compensations | 22.2.1.4 |  | 11,1 | 80,2 |  | -86,2 |
-| Autres transferts | 22.2.2 |  | 2 356,0 | 2 289,4 |  | 2,9 |
-| Prise en charge de cotisations et de prestations par le FSV - régularisations ex.précédents | 22.2.2.1 |  | 0,2 | 0,1 |  | 100,0 |
-| Reversements aux régimes spéciaux de retraites | 22.2.2.2 |  | 47,1 | 50,9 |  | -7,5 |
-| Transferts CNIEG prestations | 22.2.2.3 |  | 2 308,7 | 2 238,4 |  | 3,1 |
-| - Diverses charges de gestion technique | Note 22.3 |  | 2 852,3 | 1 031,4 |  | 176,5 |
-| › Pertes sur créances irrécouvrables, frais d'assiette et de recouvrement et de dégrèvement et d'admissions en non valeur (cotisations, impôts et taxes affectés) | 22.3 |  | 2 828,8 | 1 009,9 |  | 180,1 |
-| › Pertes sur créances irrécouvrables (prestations) et autres | 22.3 |  | 22,5 | 18,5 |  | 21,6 |
-| › Participations diverses et autres charges | 22.3 |  | 1,0 | 3,0 |  | -66,7 |
-| - Dotations aux provisions, dépréciations pour charges de gestion technique | Note 22.4 |  | 1 583,2 | 1 504,0 |  | 5,3 |
-| CHARGES DE GESTION COURANTE Charges de gestion technique (I) | Note 22 |  | 187 261,5 | 172 919,1 |  | 8,3 |
-| - Contributions nationales de la branche | Note 23.1 |  | 515,3 | 503,8 |  | 2,3 |
-| - Achats et autres charges externes | Note 23.2 |  | 200,1 | 213,5 |  | -6,3 |
-| - Impôts, taxes et versements assimilés | Note 23.2 |  | 85,6 | 83,1 |  | 3,0 |
-| - Charges de personnel | Note 23.3 |  | 810,8 | 773,1 |  | 4,9 |
-| › Salaires et traitements | 23.3 |  | 564,0 | 541,0 |  | 4,3 |
-| › Charges sociales | 23.3 |  | 246,8 | 232,1 |  | 6,3 |
-| - Valeurs comptables des éléments d'actif cédés | Note 23.2 |  | 0,6 | 5,4 |  | -88,9 |
-| - Autres charges de gestion courante | Note 23.2 |  | 18,9 | 18,4 |  | 2,7 |
-| - Dotations aux amortissements, dépréciations et provisions liées aux charges de gestion courante | Note 23.2 |  | 94,5 | 99,8 |  | -5,3 |
-| Charges de gestion courante (II) | Note 23 |  | 1 725,8 | 1 697,0 |  | 1,7 |
-| Charges financières (III) | Note 26 |  | 279,0 | 193,2 |  | 44,4 |
-| Impôts sur les bénéfices et assimilés (IV) | Note 21 |  | 0,1 | 0,0 |  | 100,0 |
-| TOTAL DES CHARGES (V=I+II+III+IV) |  |  | 189 266,3 | 174 809,3 |  | 8,3 |
-| RESULTAT NET DE L'EXERCICE EXCEDENTAIRE (X=IX-V) |  |  | 0,0 | 0,0 |  | 0,0 |
-| TOTAL GENERAL (XI=IX+X) |  |  | 189 266,3 | 174 809,3 |  | 8,3 |
+| CHARGES | Note annexe | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Evolution en % |
+| --- | --- | --- | --- | --- |
+| CHARGES DE GESTION TECHNIQUE |  |  |  |  |
+| - Prestations sociales | Note 22.1 | 167 748,7 | 161 315,2 | 4,0 |
+| Prestations légales vieillesse | 22.1.1 | 167 300,1 | 160 879,9 | 4,0 |
+| Droits propres | 22.1.1 | 153 075,6 | 146 955,9 | 4,2 |
+| Droits dérivés | 22.1.1 | 14 230,9 | 13 925,9 | 2,2 |
+| Divers | 22.1.1 | -6,3 | -1,9 | 231,6 |
+| Prestations légales veuvage | 22.1.1 | 39,5 | 46,6 | -15,2 |
+| Prestations légales invalidité | 22.1.1 | 3,5 | 4,4 | -20,5 |
+| Prestations extra-légales : Action Sanitaire et Sociale | 22.1.2 | 405,6 | 384,2 | 5,6 |
+| Diverses prestations |  |  |  |  |
+| - Transferts entre organismes de sécurité sociale et assimilés | Note 22.2 | 15 077,2 | 9 068,5 | 66,3 |
+| Compensations | 22.2.1 | 12 721,2 | 6 779,1 | 87,7 |
+| Compensation démographique généralisée | 22.2.1.1 | 5 546,7 | 5 458,0 | 1,6 |
+| Compensation RG-ACOSS vieillesse |  |  |  |  |
+| Compensations intégrales | 22.2.1.2 | 6 315,8 | 487,2 | 1 196,3 |
+| Compensation partielle CARCEPT |  |  |  |  |
+| Compensation RG-ACOSS vieillesse (allégements généraux) | 22.2.1.3 | 847,7 | 753,8 | 12,5 |
+| Autres compensations | 22.2.1.4 | 11,1 | 80,2 | -86,2 |
+| Autres transferts | 22.2.2 | 2 356,0 | 2 289,4 | 2,9 |
+| Prise en charge de cotisations et de prestations par le FSV - régularisations ex.précédents | 22.2.2.1 | 0,2 | 0,1 | 100,0 |
+| Reversements aux régimes spéciaux de retraites | 22.2.2.2 | 47,1 | 50,9 | -7,5 |
+| Transferts CNIEG prestations | 22.2.2.3 | 2 308,7 | 2 238,4 | 3,1 |
+| - Diverses charges de gestion technique | Note 22.3 | 2 852,3 | 1 031,4 | 176,5 |
+| › Pertes sur créances irrécouvrables, frais d'assiette et de recouvrement et de dégrèvement et d'admissions en non valeur (cotisations, impôts et taxes affectés) | 22.3 | 2 828,8 | 1 009,9 | 180,1 |
+| › Pertes sur créances irrécouvrables (prestations) et autres | 22.3 | 22,5 | 18,5 | 21,6 |
+| › Participations diverses et autres charges | 22.3 | 1,0 | 3,0 | -66,7 |
+| - Dotations aux provisions, dépréciations pour charges de gestion technique | Note 22.4 | 1 583,2 | 1 504,0 | 5,3 |
+| CHARGES DE GESTION COURANTE Charges de gestion technique (I) | Note 22 | 187 261,5 | 172 919,1 | 8,3 |
+| - Contributions nationales de la branche | Note 23.1 | 515,3 | 503,8 | 2,3 |
+| - Achats et autres charges externes | Note 23.2 | 200,1 | 213,5 | -6,3 |
+| - Impôts, taxes et versements assimilés | Note 23.2 | 85,6 | 83,1 | 3,0 |
+| - Charges de personnel | Note 23.3 | 810,8 | 773,1 | 4,9 |
+| › Salaires et traitements | 23.3 | 564,0 | 541,0 | 4,3 |
+| › Charges sociales | 23.3 | 246,8 | 232,1 | 6,3 |
+| - Valeurs comptables des éléments d'actif cédés | Note 23.2 | 0,6 | 5,4 | -88,9 |
+| - Autres charges de gestion courante | Note 23.2 | 18,9 | 18,4 | 2,7 |
+| - Dotations aux amortissements, dépréciations et provisions liées aux charges de gestion courante | Note 23.2 | 94,5 | 99,8 | -5,3 |
+| Charges de gestion courante (II) | Note 23 | 1 725,8 | 1 697,0 | 1,7 |
+| Charges financières (III) | Note 26 | 279,0 | 193,2 | 44,4 |
+| Impôts sur les bénéfices et assimilés (IV) | Note 21 | 0,1 | 0,0 | 100,0 |
+| TOTAL DES CHARGES (V=I+II+III+IV) |  | 189 266,3 | 174 809,3 | 8,3 |
+| RESULTAT NET DE L'EXERCICE EXCEDENTAIRE (X=IX-V) |  | 0,0 | 0,0 | 0,0 |
+| TOTAL GENERAL (XI=IX+X) |  | 189 266,3 | 174 809,3 | 8,3 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -3221,53 +3221,53 @@ BILAN ANNUEL DE LA CNAV - ETABLISSEMENT PUBLIC 2025 (en millions d'euros)
 <!-- tableau id=p144-t073 pages=144 unite="(en millions d'euros)" -->
 COMPTE DE RESULTAT ANNUEL DE LA CNAV - ETABLISSEMENT PUBLIC 2025
 
-| CHARGES | Note annexe | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Evolution en % | Evolution en % |
-| --- | --- | --- | --- | --- | --- | --- |
-| CHARGES DE GESTION TECHNIQUE |  |  |  |  |  |  |
-| .- Prestations sociales | Note 22.1 |  | 33 245,2 | 32 147,4 |  | 3,4 |
-| Prestations légales vieillesse | 22.1.1 |  | 33 168,5 | 32 067,8 |  | 3,4 |
-| Droits propres | 22.1.1 |  | 30 490,3 | 29 431,9 |  | 3,6 |
-| Droits dérivés | 22.1.1 |  | 2 678,0 | 2 636,2 |  | 1,6 |
-| Divers | 22.1.1 |  | 0,2 | -0,3 |  | -166,7 |
-| Prestations légales veuvage | 22.1.1 |  | 19,9 | 25,9 |  | -23,2 |
-| Prestations légales invalidité | 22.1.1 |  | 0,1 | 0,1 |  | 0,0 |
-| Prestations extra-légales : Action Sanitaire et Sociale | 22.1.2 |  | 56,6 | 53,6 |  | 5,6 |
-| Diverses prestations |  |  |  |  |  |  |
-| .- Transferts entre organismes de sécurité sociale et assimilés | Note 22.2 |  | 15 030,1 | 9 017,6 |  | 66,7 |
-| Compensations | 22.2.1 |  | 12 721,2 | 6 779,1 |  | 87,7 |
-| Compensation démographique généralisée | 22.2.1.1 |  | 5 546,7 | 5 458,0 |  | 1,6 |
-| Compensation RG-ACOSS vieillesse |  |  |  |  |  |  |
-| Compensation spécifique entre régimes spéciaux pour le risque vieillesse |  |  |  |  |  |  |
-| Compensations intégrales | 22.2.1.2 |  | 6 315,8 | 487,2 |  | 1 196,3 |
-| Compensation RG-ACOSS vieillesse (allégements généraux) | 22.2.1.3 |  | 847,7 | 753,8 |  | 12,5 |
-| Autres compensations | 22.2.1.4 |  | 11,1 | 80,2 |  | -86,2 |
-| Autres transferts | 22.2.2 |  | 2 308,9 | 2 238,5 |  | 3,1 |
-| Prise en charge de cotisations et de prestations par le FSV - régularisations ex.précédents | 22.2.2.1 |  | 0,2 | 0,1 |  | 100,0 |
-| Reversements aux régimes spéciaux de retraites |  |  |  | 0,0 |  | 0,0 |
-| Transferts CNIEG prestations | 22.2.2.2 |  | 2 308,7 | 2 238,4 |  | 3,1 |
-| .- Diverses charges de gestion techniques | Note 22.3 |  | 136 898,2 | 130 118,6 |  | 5,2 |
-| › Dotations des fonds nationaux d'assurance vieillesse et d'action sanitaire et sociale aux entités combinées de la branche | 22.3.1-2 |  | 134 537,3 | 129 103,9 |  | 4,2 |
-| › Pertes sur créances irrécouvrables, frais d'assiette et de recouvrement et de dégrèvement et d'admissions en non valeur (cotisations, impôts et taxes affectés) |  |  | 2 357,5 | 1 009,9 |  | 133,4 |
-| › Pertes sur créances irrécouvrables (prestations) et autres |  |  | 2,4 | 1,7 |  | 41,2 |
-| › Autres charges de gestion technique |  |  | 1,0 | 3,0 |  | -66,7 |
-| .- Dotations aux provisions, dépréciations pour charges de gestion technique | Note 22.4 |  | 511,0 | 508,3 |  | 0,5 |
-| CHARGES DE GESTION COURANTE Charges de gestion technique (I) | Note 22 |  | 185 684,5 | 171 791,9 |  | 8,1 |
-| .- Dotations du fonds national de gestion administrative aux entités combinées de la branche | Note 23.1 |  | 708,6 | 695,2 |  | 1,9 |
-| .- Contributions nationales de la branche | Note 23.2 |  | 515,3 | 503,8 |  | 2,3 |
-| .- Achats et autres charges externes | Note 23.3 |  | 143,7 | 154,3 |  | -6,9 |
-| .- Impôts, taxes et versements assimilés | Note 23.3 |  | 24,2 | 22,9 |  | 5,7 |
-| .- Charges de personnel | Note 23.4 |  | 233,9 | 223,4 |  | 4,7 |
-| › Salaires et traitements | 23.4 |  | 159,5 | 152,9 |  | 4,3 |
-| › Charges sociales | 23.4 |  | 74,4 | 70,6 |  | 5,4 |
-| .- Valeurs comptables d'éléments d'actif cédés | Note 23.3 |  | 0,2 | 3,9 |  | -94,9 |
-| .- Autres charges de gestion courante | Note 23.3 |  | 17,1 | 16,6 |  | 3,0 |
-| .- Dotations aux amortissements, dépréciations et provisions liées aux charges de gestion courante | Note 23.3 |  | 61,8 | 61,3 |  | 0,8 |
-| Charges de gestion courante (II) | Note 23 |  | 1 704,8 | 1 681,5 |  | 1,4 |
-| Charges financières (III) | Note 26 |  | 277,6 | 193,1 |  | 43,8 |
-| Impôts sur les bénéfices et assimilés (IV) |  |  |  |  |  |  |
-| TOTAL DES CHARGES (V=I+II+III+IV) |  |  | 187 666,8 | 173 666,4 |  | 8,1 |
-| RESULTAT NET DE L'EXERCICE EXCEDENTAIRE (X=IX-V) |  |  | 0,0 | 0,0 |  | 0,0 |
-| TOTAL GENERAL (XI=V+X) |  |  | 187 666,8 | 173 666,4 |  | 8,1 |
+| CHARGES | Note annexe | Au 31/12/2025 Au 31/12/2024 | Au 31/12/2025 Au 31/12/2024 | Evolution en % |
+| --- | --- | --- | --- | --- |
+| CHARGES DE GESTION TECHNIQUE |  |  |  |  |
+| .- Prestations sociales | Note 22.1 | 33 245,2 | 32 147,4 | 3,4 |
+| Prestations légales vieillesse | 22.1.1 | 33 168,5 | 32 067,8 | 3,4 |
+| Droits propres | 22.1.1 | 30 490,3 | 29 431,9 | 3,6 |
+| Droits dérivés | 22.1.1 | 2 678,0 | 2 636,2 | 1,6 |
+| Divers | 22.1.1 | 0,2 | -0,3 | -166,7 |
+| Prestations légales veuvage | 22.1.1 | 19,9 | 25,9 | -23,2 |
+| Prestations légales invalidité | 22.1.1 | 0,1 | 0,1 | 0,0 |
+| Prestations extra-légales : Action Sanitaire et Sociale | 22.1.2 | 56,6 | 53,6 | 5,6 |
+| Diverses prestations |  |  |  |  |
+| .- Transferts entre organismes de sécurité sociale et assimilés | Note 22.2 | 15 030,1 | 9 017,6 | 66,7 |
+| Compensations | 22.2.1 | 12 721,2 | 6 779,1 | 87,7 |
+| Compensation démographique généralisée | 22.2.1.1 | 5 546,7 | 5 458,0 | 1,6 |
+| Compensation RG-ACOSS vieillesse |  |  |  |  |
+| Compensation spécifique entre régimes spéciaux pour le risque vieillesse |  |  |  |  |
+| Compensations intégrales | 22.2.1.2 | 6 315,8 | 487,2 | 1 196,3 |
+| Compensation RG-ACOSS vieillesse (allégements généraux) | 22.2.1.3 | 847,7 | 753,8 | 12,5 |
+| Autres compensations | 22.2.1.4 | 11,1 | 80,2 | -86,2 |
+| Autres transferts | 22.2.2 | 2 308,9 | 2 238,5 | 3,1 |
+| Prise en charge de cotisations et de prestations par le FSV - régularisations ex.précédents | 22.2.2.1 | 0,2 | 0,1 | 100,0 |
+| Reversements aux régimes spéciaux de retraites |  |  | 0,0 | 0,0 |
+| Transferts CNIEG prestations | 22.2.2.2 | 2 308,7 | 2 238,4 | 3,1 |
+| .- Diverses charges de gestion techniques | Note 22.3 | 136 898,2 | 130 118,6 | 5,2 |
+| › Dotations des fonds nationaux d'assurance vieillesse et d'action sanitaire et sociale aux entités combinées de la branche | 22.3.1-2 | 134 537,3 | 129 103,9 | 4,2 |
+| › Pertes sur créances irrécouvrables, frais d'assiette et de recouvrement et de dégrèvement et d'admissions en non valeur (cotisations, impôts et taxes affectés) |  | 2 357,5 | 1 009,9 | 133,4 |
+| › Pertes sur créances irrécouvrables (prestations) et autres |  | 2,4 | 1,7 | 41,2 |
+| › Autres charges de gestion technique |  | 1,0 | 3,0 | -66,7 |
+| .- Dotations aux provisions, dépréciations pour charges de gestion technique | Note 22.4 | 511,0 | 508,3 | 0,5 |
+| CHARGES DE GESTION COURANTE Charges de gestion technique (I) | Note 22 | 185 684,5 | 171 791,9 | 8,1 |
+| .- Dotations du fonds national de gestion administrative aux entités combinées de la branche | Note 23.1 | 708,6 | 695,2 | 1,9 |
+| .- Contributions nationales de la branche | Note 23.2 | 515,3 | 503,8 | 2,3 |
+| .- Achats et autres charges externes | Note 23.3 | 143,7 | 154,3 | -6,9 |
+| .- Impôts, taxes et versements assimilés | Note 23.3 | 24,2 | 22,9 | 5,7 |
+| .- Charges de personnel | Note 23.4 | 233,9 | 223,4 | 4,7 |
+| › Salaires et traitements | 23.4 | 159,5 | 152,9 | 4,3 |
+| › Charges sociales | 23.4 | 74,4 | 70,6 | 5,4 |
+| .- Valeurs comptables d'éléments d'actif cédés | Note 23.3 | 0,2 | 3,9 | -94,9 |
+| .- Autres charges de gestion courante | Note 23.3 | 17,1 | 16,6 | 3,0 |
+| .- Dotations aux amortissements, dépréciations et provisions liées aux charges de gestion courante | Note 23.3 | 61,8 | 61,3 | 0,8 |
+| Charges de gestion courante (II) | Note 23 | 1 704,8 | 1 681,5 | 1,4 |
+| Charges financières (III) | Note 26 | 277,6 | 193,1 | 43,8 |
+| Impôts sur les bénéfices et assimilés (IV) |  |  |  |  |
+| TOTAL DES CHARGES (V=I+II+III+IV) |  | 187 666,8 | 173 666,4 | 8,1 |
+| RESULTAT NET DE L'EXERCICE EXCEDENTAIRE (X=IX-V) |  | 0,0 | 0,0 | 0,0 |
+| TOTAL GENERAL (XI=V+X) |  | 187 666,8 | 173 666,4 | 8,1 |
 <!-- /tableau -->
 
 <!-- p. 145 -->

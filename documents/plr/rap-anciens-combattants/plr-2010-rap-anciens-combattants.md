@@ -2868,18 +2868,18 @@ Le programme 212 « Soutien de la politique de la défense » compte parmi ses i
 <!-- entete-page: 86 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p086-t118 pages=86 -->
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) | (en millions d’euros) |
-| --- | --- | --- |
-| GVT solde |  | -0,1 |
-| › GVT positif |  | 0,4 |
-| › GVT négatif |  | -0,5 |
-| Autres |  | -3,4 |
-| Total 23,5 Autres : détails |  |  |
-| › Revalorisation des OE |  | 18 284 |
-| › FNAL |  | - 64 334 |
-| › Compte Epargne Temps |  | 42 198 |
-| › Autres |  | - 3 347 382 |
-| Total |  | - 3 351 234 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
+| --- | --- |
+| GVT solde | -0,1 |
+| › GVT positif | 0,4 |
+| › GVT négatif | -0,5 |
+| Autres | -3,4 |
+| Total 23,5 Autres : détails |  |
+| › Revalorisation des OE | 18 284 |
+| › FNAL | - 64 334 |
+| › Compte Epargne Temps | 42 198 |
+| › Autres | - 3 347 382 |
+| Total | - 3 351 234 |
 <!-- /tableau -->
 
 <!-- tableau id=p086-t367 pages=86 -->
@@ -5022,26 +5022,26 @@ L’ensemble des emplois du programme 158 est regroupé sur l’action 01, et co
 <!-- tableau id=p141-t725 pages=141-142 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) | (en millions d’euros) |
-| --- | --- | --- |
-| Socle Exécution 2009 retraitée |  | 1,7 |
-| › Exécution 2009 hors CAS Pensions |  | 1,7 |
-| › Changements de périmètre du programme 2010/2009 |  |  |
-| › Débasage/rebasage dépenses non reconductibles |  |  |
-| Impact du schéma d'emplois |  | -0 |
-| › EAP schéma d'emplois de l’année n-1 |  | -0 |
-| › Schéma d'emplois de l’année n |  | -0 |
-| Mesures catégorielles |  |  |
-| Mesures générales |  | 0 |
-| › EAP augmentation du point d'indice de l’année n-1 |  | 0 |
-| › Augmentation du point d'indice de l’année n |  | 0 |
-| › GIPA |  |  |
-| › Mesures bas salaires |  |  |
-| GVT solde |  | 0 |
-| › GVT positif |  | 0 |
-| › GVT négatif |  |  |
-| Autres |  | -0 |
-| Total |  | 1,7 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
+| --- | --- |
+| Socle Exécution 2009 retraitée | 1,7 |
+| › Exécution 2009 hors CAS Pensions | 1,7 |
+| › Changements de périmètre du programme 2010/2009 |  |
+| › Débasage/rebasage dépenses non reconductibles |  |
+| Impact du schéma d'emplois | -0 |
+| › EAP schéma d'emplois de l’année n-1 | -0 |
+| › Schéma d'emplois de l’année n | -0 |
+| Mesures catégorielles |  |
+| Mesures générales | 0 |
+| › EAP augmentation du point d'indice de l’année n-1 | 0 |
+| › Augmentation du point d'indice de l’année n | 0 |
+| › GIPA |  |
+| › Mesures bas salaires |  |
+| GVT solde | 0 |
+| › GVT positif | 0 |
+| › GVT négatif |  |
+| Autres | -0 |
+| Total | 1,7 |
 <!-- /tableau -->
 
 <!-- p. 142 -->

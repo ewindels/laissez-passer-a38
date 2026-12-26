@@ -1710,57 +1710,57 @@ BUDGET GÉNÉRAL
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 71 -->
 
 <!-- tableau id=p071-t126 pages=71 unite="(En €)" -->
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | ouverts |  |  |
-|  | Stratégie des finances publiques et modernisation de |  |  |  |  |
-|  | l’État |  |  | 800 000 | 800 000 |
-|  | Facilitation et sécurisation des échanges |  |  | 400 000 | 400 000 |
-|  | Justice |  |  | 5 300 000 | 5 300 000 |
-|  | Accès au droit et à la justice |  |  | 5 300 000 | 5 300 000 |
-|  | Outre-mer | 30 000 | 30 000 | 1 100 000 | 1 100 000 |
-|  | Emploi outre-mer |  |  | 1 100 000 | 1 100 000 |
-|  | Conditions de vie outre-mer | 30 000 | 30 000 |  |  |
-|  | Politique des territoires |  |  | 900 000 | 900 000 |
-|  | Impulsion et coordination de la politique |  |  |  |  |
-|  | d’aménagement du territoire |  |  | 800 000 | 800 000 |
-|  | Interventions territoriales de l’État |  |  | 100 000 | 100 000 |
-|  | Pouvoirs publics |  |  | 47 926 | 47 926 |
-|  | Présidence de la République |  |  | 47 926 | 47 926 |
-|  | Recherche et enseignement supérieur |  |  | 24 900 000 | 24 900 000 |
-|  | Recherches scientifiques et technologiques |  |  |  |  |
-|  | pluridisciplinaires |  |  | 9 800 000 | 9 800 000 |
-|  | Recherche spatiale |  |  | 7 600 000 | 7 600 000 |
-|  | Recherche dans les domaines de l’énergie, du |  |  |  |  |
-|  | développement et de l’aménagement durables |  |  | 2 500 000 | 2 500 000 |
-|  | Recherche et enseignement supérieur en matière |  |  |  |  |
-|  | économique et industrielle |  |  | 2 000 000 | 2 000 000 |
-|  | Recherche duale (civile et militaire) |  |  | 2 800 000 | 2 800 000 |
-|  | Enseignement supérieur et recherche agricoles |  |  | 200 000 | 200 000 |
-|  | Relations avec les collectivités territoriales |  |  | 1 284 100 | 1 284 100 |
-|  | Concours spécifiques et administration |  |  | 1 284 100 | 1 284 100 |
-|  | Remboursements et dégrèvements | 482 603 000 | 482 603 000 |  |  |
-|  | Remboursements et dégrèvements d’impôts d’État |  |  |  |  |
-|  | (crédits évaluatifs) | 482 603 000 | 482 603 000 |  |  |
-|  | Santé |  |  | 1 588 000 | 1 588 000 |
-|  | Prévention, sécurité sanitaire et offre de soins |  |  | 1 588 000 | 1 588 000 |
-|  | Solidarité, insertion et égalité des chances | 11 200 | 11 200 | 60 488 | 60 488 |
-|  | Actions en faveur des familles vulnérables | 2 000 | 2 000 |  |  |
-|  | Handicap et dépendance | 9 200 | 9 200 |  |  |
-|  | Égalité entre les hommes et les femmes |  |  | 60 488 | 60 488 |
-|  | Sport, jeunesse et vie associative | 34 000 | 34 000 | 965 000 | 965 000 |
-|  | Sport | 34 000 | 34 000 |  |  |
-|  | Jeunesse et vie associative |  |  | 965 000 | 965 000 |
-|  | Travail et emploi |  |  | 200 000 | 200 000 |
-|  | Amélioration de la qualité de l’emploi et des relations |  |  |  |  |
-|  | du travail |  |  | 200 000 | 200 000 |
-|  | Ville et logement | 7 500 | 7 500 | 1 200 000 | 1 200 000 |
-|  | Prévention de l’exclusion et insertion des personnes |  |  |  |  |
-|  | vulnérables | 7 500 | 7 500 |  |  |
-|  | Développement et amélioration de l’offre de |  |  |  |  |
-|  | logement |  |  | 100 000 | 100 000 |
-|  | Politique de la ville et Grand Paris |  |  | 1 100 000 | 1 100 000 |
-|  | Totaux | 572 250 588 | 572 250 588 | 789 743 440 | 789 743 440 |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| --- | --- | --- | --- | --- |
+|  |  | ouverts |  |  |
+| Stratégie des finances publiques et modernisation de |  |  |  |  |
+| l’État |  |  | 800 000 | 800 000 |
+| Facilitation et sécurisation des échanges |  |  | 400 000 | 400 000 |
+| Justice |  |  | 5 300 000 | 5 300 000 |
+| Accès au droit et à la justice |  |  | 5 300 000 | 5 300 000 |
+| Outre-mer | 30 000 | 30 000 | 1 100 000 | 1 100 000 |
+| Emploi outre-mer |  |  | 1 100 000 | 1 100 000 |
+| Conditions de vie outre-mer | 30 000 | 30 000 |  |  |
+| Politique des territoires |  |  | 900 000 | 900 000 |
+| Impulsion et coordination de la politique |  |  |  |  |
+| d’aménagement du territoire |  |  | 800 000 | 800 000 |
+| Interventions territoriales de l’État |  |  | 100 000 | 100 000 |
+| Pouvoirs publics |  |  | 47 926 | 47 926 |
+| Présidence de la République |  |  | 47 926 | 47 926 |
+| Recherche et enseignement supérieur |  |  | 24 900 000 | 24 900 000 |
+| Recherches scientifiques et technologiques |  |  |  |  |
+| pluridisciplinaires |  |  | 9 800 000 | 9 800 000 |
+| Recherche spatiale |  |  | 7 600 000 | 7 600 000 |
+| Recherche dans les domaines de l’énergie, du |  |  |  |  |
+| développement et de l’aménagement durables |  |  | 2 500 000 | 2 500 000 |
+| Recherche et enseignement supérieur en matière |  |  |  |  |
+| économique et industrielle |  |  | 2 000 000 | 2 000 000 |
+| Recherche duale (civile et militaire) |  |  | 2 800 000 | 2 800 000 |
+| Enseignement supérieur et recherche agricoles |  |  | 200 000 | 200 000 |
+| Relations avec les collectivités territoriales |  |  | 1 284 100 | 1 284 100 |
+| Concours spécifiques et administration |  |  | 1 284 100 | 1 284 100 |
+| Remboursements et dégrèvements | 482 603 000 | 482 603 000 |  |  |
+| Remboursements et dégrèvements d’impôts d’État |  |  |  |  |
+| (crédits évaluatifs) | 482 603 000 | 482 603 000 |  |  |
+| Santé |  |  | 1 588 000 | 1 588 000 |
+| Prévention, sécurité sanitaire et offre de soins |  |  | 1 588 000 | 1 588 000 |
+| Solidarité, insertion et égalité des chances | 11 200 | 11 200 | 60 488 | 60 488 |
+| Actions en faveur des familles vulnérables | 2 000 | 2 000 |  |  |
+| Handicap et dépendance | 9 200 | 9 200 |  |  |
+| Égalité entre les hommes et les femmes |  |  | 60 488 | 60 488 |
+| Sport, jeunesse et vie associative | 34 000 | 34 000 | 965 000 | 965 000 |
+| Sport | 34 000 | 34 000 |  |  |
+| Jeunesse et vie associative |  |  | 965 000 | 965 000 |
+| Travail et emploi |  |  | 200 000 | 200 000 |
+| Amélioration de la qualité de l’emploi et des relations |  |  |  |  |
+| du travail |  |  | 200 000 | 200 000 |
+| Ville et logement | 7 500 | 7 500 | 1 200 000 | 1 200 000 |
+| Prévention de l’exclusion et insertion des personnes |  |  |  |  |
+| vulnérables | 7 500 | 7 500 |  |  |
+| Développement et amélioration de l’offre de |  |  |  |  |
+| logement |  |  | 100 000 | 100 000 |
+| Politique de la ville et Grand Paris |  |  | 1 100 000 | 1 100 000 |
+| Totaux | 572 250 588 | 572 250 588 | 789 743 440 | 789 743 440 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -1782,14 +1782,14 @@ BUDGET GÉNÉRAL
 <!-- tableau id=p074-t193 pages=74 unite="(En €)" -->
 BUDGETS ANNEXES
 
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
-| --- | --- | --- | --- | --- | --- |
-|  |  | ouvertes | ouverts |  |  |
-|  | Contrôle et exploitation aériens | 4 000 000 | 5 800 000 | 4 000 000 | 5 800 000 |
-|  | Soutien aux prestations de l’aviation civile |  | 1 800 000 | 4 000 000 |  |
-|  | Navigation aérienne |  |  |  | 5 800 000 |
-|  | Transports aériens, surveillance et certification | 4 000 000 | 4 000 000 |  |  |
-|  | Totaux | 4 000 000 | 5 800 000 | 4 000 000 | 5 800 000 |
+| Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| --- | --- | --- | --- | --- |
+|  | ouvertes | ouverts |  |  |
+| Contrôle et exploitation aériens | 4 000 000 | 5 800 000 | 4 000 000 | 5 800 000 |
+| Soutien aux prestations de l’aviation civile |  | 1 800 000 | 4 000 000 |  |
+| Navigation aérienne |  |  |  | 5 800 000 |
+| Transports aériens, surveillance et certification | 4 000 000 | 4 000 000 |  |  |
+| Totaux | 4 000 000 | 5 800 000 | 4 000 000 | 5 800 000 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -1834,20 +1834,20 @@ COMPTES D’AFFECTATION SPÉCIALE
 <!-- tableau id=p077-t193 pages=77 unite="(En €)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | ouverts |  |  |
-|  | Avances aux organismes de sécurité sociale |  |  | 3 378 150 000 | 3 378 150 000 |
-|  | Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la |  |  |  |  |
-|  | sécurité sociale |  |  | 1 431 000 000 | 1 431 000 000 |
-|  | Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 9° de l’article L. 241-6 du code de la |  |  |  |  |
-|  | sécurité sociale |  |  | 1 593 150 000 | 1 593 150 000 |
-|  | Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par |  |  |  |  |
-|  | l’article 53 de la loi de finances pour 2008 |  |  | 354 000 000 | 354 000 000 |
-|  | Prêts à des États étrangers |  |  | 461 000 000 | 4 338 000 000 |
-|  | Prêts aux États membres de l’Union européenne |  |  |  |  |
-|  | dont la monnaie est l’euro |  |  | 461 000 000 | 4 338 000 000 |
-|  | Totaux |  |  | 3 839 150 000 | 7 716 150 000 |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| --- | --- | --- | --- | --- |
+|  |  | ouverts |  |  |
+| Avances aux organismes de sécurité sociale |  |  | 3 378 150 000 | 3 378 150 000 |
+| Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la |  |  |  |  |
+| sécurité sociale |  |  | 1 431 000 000 | 1 431 000 000 |
+| Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 9° de l’article L. 241-6 du code de la |  |  |  |  |
+| sécurité sociale |  |  | 1 593 150 000 | 1 593 150 000 |
+| Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par |  |  |  |  |
+| l’article 53 de la loi de finances pour 2008 |  |  | 354 000 000 | 354 000 000 |
+| Prêts à des États étrangers |  |  | 461 000 000 | 4 338 000 000 |
+| Prêts aux États membres de l’Union européenne |  |  |  |  |
+| dont la monnaie est l’euro |  |  | 461 000 000 | 4 338 000 000 |
+| Totaux |  |  | 3 839 150 000 | 7 716 150 000 |
 <!-- /tableau -->
 
 <!-- p. 79 -->

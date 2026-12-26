@@ -3672,38 +3672,38 @@ Le Président, Signé : RICHARD FERRAND
 <!-- tableau id=p147-t241 pages=147 unite="(En milliards d’euros)" -->
 I. – Situation patrimoniale de la sécurité sociale au 31 décembre 2017
 
-| Actif | Actif | 2017 (net) | 2016 (net) | Passif | Passif | 2017 | 2017 | 2016 | 2016 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Immobilisations | 7,4 | 7,0 |  | Capitaux propres |  | -88,5 |  | -101,4 |
-|  | Immobilisations non financières ..... | 5,0 | 4,5 |  | Dotations |  | 23,7 |  | 25,9 |
-|  | Prêts, dépôts de garantie ............... | 1,5 | 1,6 |  | Régime général ....................... |  | 0,2 |  | 0,6 |
-|  | Avances/ prêts accordés à des organismes de la sphère sociale ... | 0,9 | 0,9 |  | Autres régimes........................ |  | 5,8 |  | 5,4 |
-|  |  |  |  |  | Caisse d’amortissement de |  |  |  |  |
-|  |  |  |  |  | la dette sociale CADES) ......... |  | 0,2 |  | 0,2 |
-|  |  |  |  |  | Fonds de réserve pour les |  |  |  |  |
-|  |  |  |  |  | retraites (FRR) ........................ |  | 17,6 |  | 19,7 |
-|  |  |  |  |  | Réserves |  | 18,8 |  | 16,5 |
-|  |  |  |  |  | Régime général ....................... |  | 2,9 |  | 2,6 |
-|  |  |  |  |  | Autres régimes........................ |  | 8,1 |  | 6,9 |
-|  |  |  |  |  | FRR ........................................ |  | 7,7 |  | 7,0 |
-|  |  |  |  |  | Report à nouveau |  | -143,5 |  | -155,6 |
-|  |  |  |  |  | Régime général ....................... |  | -3,4 |  | -1,3 |
-|  |  |  |  |  | Autres régimes........................ |  | -4,0 |  | -3,7 |
-|  |  |  |  |  | FSV ........................................ |  | -0,1 |  | -0,1 |
-|  |  |  |  |  | CADES ................................... |  | -136,0 |  | -150,4 |
-|  |  |  |  |  | Résultat de l’exercice 2016 |  |  |  |  |
-|  |  |  |  |  | en instance d’affectation |  | -3,6 |  |  |
-|  |  |  |  |  | FSV ........................................ |  | -3,6 |  |  |
-|  |  |  |  |  | Résultat de l’exercice |  | 12,6 |  | 8,1 |
-|  |  |  |  |  | Régime général ....................... |  | -2,2 |  | -4,1 |
-|  |  |  |  |  | Autres régimes........................ |  | 0,2 |  | 0,7 |
-|  |  |  |  |  | Fonds de solidarité vieillesse |  |  |  |  |
-|  |  |  |  |  | (FSV) ...................................... |  | -2,9 |  | -3,6 |
-|  |  |  |  |  | CADES ................................... |  | 15,0 |  | 14,4 |
-|  |  |  |  |  | FRR ........................................ |  | 2,4 |  | 0,7 |
-|  |  |  |  |  | Ecart d’estimation (réévaluation des actifs du FRR en valeur de marché) |  | 3,5 |  | 3,7 |
-|  |  |  |  |  | risques et charges Provisions pour |  | 17,2 |  | 15,8 |
-|  | Actif financier | 55,6 | 55,1 |  | Passif financier |  | 158,5 |  | 173,1 |
+| Actif | 2017 (net) | 2016 (net) | Passif | 2017 | 2016 |
+| --- | --- | --- | --- | --- | --- |
+| Immobilisations | 7,4 | 7,0 | Capitaux propres | -88,5 | -101,4 |
+| Immobilisations non financières ..... | 5,0 | 4,5 | Dotations | 23,7 | 25,9 |
+| Prêts, dépôts de garantie ............... | 1,5 | 1,6 | Régime général ....................... | 0,2 | 0,6 |
+| Avances/ prêts accordés à des organismes de la sphère sociale ... | 0,9 | 0,9 | Autres régimes........................ | 5,8 | 5,4 |
+|  |  |  | Caisse d’amortissement de |  |  |
+|  |  |  | la dette sociale CADES) ......... | 0,2 | 0,2 |
+|  |  |  | Fonds de réserve pour les |  |  |
+|  |  |  | retraites (FRR) ........................ | 17,6 | 19,7 |
+|  |  |  | Réserves | 18,8 | 16,5 |
+|  |  |  | Régime général ....................... | 2,9 | 2,6 |
+|  |  |  | Autres régimes........................ | 8,1 | 6,9 |
+|  |  |  | FRR ........................................ | 7,7 | 7,0 |
+|  |  |  | Report à nouveau | -143,5 | -155,6 |
+|  |  |  | Régime général ....................... | -3,4 | -1,3 |
+|  |  |  | Autres régimes........................ | -4,0 | -3,7 |
+|  |  |  | FSV ........................................ | -0,1 | -0,1 |
+|  |  |  | CADES ................................... | -136,0 | -150,4 |
+|  |  |  | Résultat de l’exercice 2016 |  |  |
+|  |  |  | en instance d’affectation | -3,6 |  |
+|  |  |  | FSV ........................................ | -3,6 |  |
+|  |  |  | Résultat de l’exercice | 12,6 | 8,1 |
+|  |  |  | Régime général ....................... | -2,2 | -4,1 |
+|  |  |  | Autres régimes........................ | 0,2 | 0,7 |
+|  |  |  | Fonds de solidarité vieillesse |  |  |
+|  |  |  | (FSV) ...................................... | -2,9 | -3,6 |
+|  |  |  | CADES ................................... | 15,0 | 14,4 |
+|  |  |  | FRR ........................................ | 2,4 | 0,7 |
+|  |  |  | Ecart d’estimation (réévaluation des actifs du FRR en valeur de marché) | 3,5 | 3,7 |
+|  |  |  | risques et charges Provisions pour | 17,2 | 15,8 |
+| Actif financier | 55,6 | 55,1 | Passif financier | 158,5 | 173,1 |
 <!-- /tableau -->
 
 <!-- p. 148 -->

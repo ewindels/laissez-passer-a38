@@ -2040,13 +2040,13 @@ L’avantage fiscal de la spécialisation domestique est donc maximal pour les c
 <!-- tableau id=p080-t173 pages=80 -->
 Tableau n° 23 :  Cas types d’imposition des couples à partir du barème sur les revenus de 2022
 
-|  | Type d’imposition | Revenus au barème (en euros) | Revenus au barème (en euros) | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Commune | Imposition (en euros) › Commune | Imposition (en euros) › Gain | Imposition (en euros) › Gain | Séparée | Taux d’imposition sur le revenu au barème (en %) | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Commune* | Taux d’imposition sur le revenu au barème (en %) › Commune* |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Apporteur de revenus |  | 1 | 2 |  | 1 | 2 | Couple |  | Couple |  |  | 1 | 2 |  |  | 1 | 2 |
-|  | Cas 1 | 25 000 | 0 |  | 1 564 | 0 |  | 378 |  | 1 186 |  | 6,3 |  | 0 |  | 1,5 |  |
-| Cas 2 |  | 25 000 | 25 000 |  | 1 564 | 1 564 |  | 3 128 |  | 0 |  | 6,3 | 6,3 |  |  | 1,5 | 11,0 |
-|  | Cas 3 | 50 000 | 0 |  | 8 593 | 0 |  | 3 128 |  | 5 465 |  | 17,2 |  | 0 |  | 6,3 |  |
-| Cas 4 |  | 50 000 | 25 000 |  | 8 593 | 1 564 |  | 9 686 |  | 471 |  | 17,2 | 6,3 |  |  | 6,3 | 26,2 |
+|  | Type d’imposition | Revenus au barème (en euros) | Revenus au barème (en euros) | Imposition (en euros) › Séparée | Imposition (en euros) › Séparée | Imposition (en euros) › Commune | Imposition (en euros) › Commune | Imposition (en euros) › Gain | Imposition (en euros) › Gain | Séparée | Taux d’imposition sur le revenu au barème (en %) | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Séparée | Taux d’imposition sur le revenu au barème (en %) › Commune* |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Apporteur de revenus |  | 1 | 2 | 1 | 2 | Couple |  | Couple |  |  | 1 | 2 |  | 1 | 2 |
+|  | Cas 1 | 25 000 | 0 | 1 564 | 0 |  | 378 |  | 1 186 |  | 6,3 |  | 0 | 1,5 |  |
+| Cas 2 |  | 25 000 | 25 000 | 1 564 | 1 564 |  | 3 128 |  | 0 |  | 6,3 | 6,3 |  | 1,5 | 11,0 |
+|  | Cas 3 | 50 000 | 0 | 8 593 | 0 |  | 3 128 |  | 5 465 |  | 17,2 |  | 0 | 6,3 |  |
+| Cas 4 |  | 50 000 | 25 000 | 8 593 | 1 564 |  | 9 686 |  | 471 |  | 17,2 | 6,3 |  | 6,3 | 26,2 |
 <!-- /tableau -->
 
 Source : Cour des comptes. Mise à jour Carbonnier (2021)87 * Dans le cas d’une imposition commune, le taux d’imposition du premier apporteur de ressources est celui dont il bénéficierait grâce au taux réduit si son conjoint ne travaillait pas (dans le cas 2, on a donc 378/25000=1,5%), tandis que le taux d’imposition du second apporteur de ressources correspond au supplément d’impôt lié à son entrée en emploi rapporté à son salaire (dans le cas 2, on a donc (3128-378)/25000=11%).
@@ -2228,13 +2228,13 @@ Tableau n° 25 :  Seuils de revenus à partir duquel le plafond de QF est attein
 <!-- tableau id=p088-t488 pages=88-89 -->
 mariés ou pacsés (en €)
 
-| Nombre d’enfants à charge exclusive | Nombre de parts du foyer | Nombre de parts du foyer | 1er revenu plafonné en euros › 2012 | 1er revenu plafonné en euros › 2022 | Evolution | Evolution |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 |  | 2,5 | 69 584 | 57 562 |  | -17% |
-| 2 |  | 3 | 81 042 | 62 982 |  | -22% |
-| 3 |  | 4 | 103 955 | 73 819 |  | -29% |
-| 4 |  | 5 | 126 835 | 84 659 |  | -33% |
-| 5 |  | 6 | 149 781 | 95 496 |  | -36% |
+| Nombre d’enfants à charge exclusive | Nombre de parts du foyer | 1er revenu plafonné en euros › 2012 | 1er revenu plafonné en euros › 2022 | Evolution |
+| --- | --- | --- | --- | --- |
+| 1 | 2,5 | 69 584 | 57 562 | -17% |
+| 2 | 3 | 81 042 | 62 982 | -22% |
+| 3 | 4 | 103 955 | 73 819 | -29% |
+| 4 | 5 | 126 835 | 84 659 | -33% |
+| 5 | 6 | 149 781 | 95 496 | -36% |
 <!-- /tableau -->
 
 <!-- p. 89 -->

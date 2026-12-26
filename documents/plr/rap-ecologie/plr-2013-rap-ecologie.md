@@ -765,25 +765,25 @@ Ces indicateurs mesurent le bénéfice perçu constaté ou prévisionnel par eur
 <!-- tableau id=p027-t452 pages=27 -->
 Détail des opérations mises en service dont l'intérêt socio-économique peut être calculé
 
-| Dpt |  | Voie Libellé opération | Voie Libellé opération |  | Bénéfice actualisé (en M€) | Bénéfice actualisé (en M€) |  | Investisseme nt (en M€) |  | Bénéfice actualisé par euro investi (sans unité) | Bénéfice actualisé par euro investi (sans unité) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 14 |  | RN 13 Déviation de Loucelles |  |  |  | 120,1 |  | 10,7 |  |  | 11,3 |
-| 16 |  | RN 141 Déviation de Chabanais-Etagnac |  |  |  | 16,6 |  | 41,5 |  |  | 0,4 |
-| 28 |  | RN 154 Déviation de Prunay-Allonnes |  |  |  | 44,5 |  | 23,4 |  |  | 1,9 |
-| 53 |  | RN 162 Déviation de Château-Gontier |  |  |  | 68,6 |  | 5,1 |  |  | 13,5 |
-| 57 |  | RN 52 Requalification de la déviation de Rombas |  |  |  | 2 |  | 2,4 |  |  | 0,9 |
-| 61 |  | RN 12 Doublement de la déviation d’Alençon |  |  |  | 28,9 |  | 3,6 |  |  | 7,9 |
-| 81 |  | RN 88 Déviation de Tanus-Croix de Mille |  |  |  | 6,7 |  | 22,3 |  |  | 0,3 |
-| 87 |  | RN 141 Déviation de La Barre-Le Breuil |  |  |  | 32,8 |  | 8,2 |  |  | 4,0 |
-| 88 |  | RN 57 Doublement de la déviation de Plombières |  |  |  | 17,3 |  | 13,3 |  |  | 1,3 |
-| Champs | : | Opérations de développement du réseau routier national non concédé. |  |  |  |  |  |  |  |  |  |
-| Sources | des données : Système d’informations financières de la DGITM. |  |  |  |  |  |  |  |  |  |  |
-| INDICATEUR 1.3 : Coût kilométrique de construction des |  |  |  | opérations routières mises en service |  |  |  |  |  |  |  |
-| (du point | de vue du contribuable) |  |  |  |  |  |  |  |  |  |  |
-|  |  | Unité | 2011 Réalisation | 2012 Réalisation |  | 2013 Prévision | 2013 Prévision |  | 2013 Réalisation |  | 2015 Cible |
-|  |  |  |  |  |  | PAP 2013 | actualisée PAP 2014 |  |  |  | PAP 2013 |
-| › Coût kilométrique des opérations routières M€ 2006 |  |  | 5,5 | 5,5 |  | 5,8 |  | 5,3 |  | 4,3 | <6,0 |
-| › mises en concédé |  | service sur le réseau non |  |  |  |  |  |  |  |  |  |
+| Dpt |  | Voie Libellé opération | Voie Libellé opération |  | Bénéfice actualisé (en M€) |  | Investisseme nt (en M€) |  | Bénéfice actualisé par euro investi (sans unité) | Bénéfice actualisé par euro investi (sans unité) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 |  | RN 13 Déviation de Loucelles |  |  | 120,1 |  | 10,7 |  |  | 11,3 |
+| 16 |  | RN 141 Déviation de Chabanais-Etagnac |  |  | 16,6 |  | 41,5 |  |  | 0,4 |
+| 28 |  | RN 154 Déviation de Prunay-Allonnes |  |  | 44,5 |  | 23,4 |  |  | 1,9 |
+| 53 |  | RN 162 Déviation de Château-Gontier |  |  | 68,6 |  | 5,1 |  |  | 13,5 |
+| 57 |  | RN 52 Requalification de la déviation de Rombas |  |  | 2 |  | 2,4 |  |  | 0,9 |
+| 61 |  | RN 12 Doublement de la déviation d’Alençon |  |  | 28,9 |  | 3,6 |  |  | 7,9 |
+| 81 |  | RN 88 Déviation de Tanus-Croix de Mille |  |  | 6,7 |  | 22,3 |  |  | 0,3 |
+| 87 |  | RN 141 Déviation de La Barre-Le Breuil |  |  | 32,8 |  | 8,2 |  |  | 4,0 |
+| 88 |  | RN 57 Doublement de la déviation de Plombières |  |  | 17,3 |  | 13,3 |  |  | 1,3 |
+| Champs | : | Opérations de développement du réseau routier national non concédé. |  |  |  |  |  |  |  |  |
+| Sources | des données : Système d’informations financières de la DGITM. |  |  |  |  |  |  |  |  |  |
+| INDICATEUR 1.3 : Coût kilométrique de construction des |  |  |  | opérations routières mises en service |  |  |  |  |  |  |
+| (du point | de vue du contribuable) |  |  |  |  |  |  |  |  |  |
+|  |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision | 2013 Prévision |  | 2013 Réalisation |  | 2015 Cible |
+|  |  |  |  |  | PAP 2013 | actualisée PAP 2014 |  |  |  | PAP 2013 |
+| › Coût kilométrique des opérations routières M€ 2006 |  |  | 5,5 | 5,5 | 5,8 |  | 5,3 |  | 4,3 | <6,0 |
+| › mises en concédé |  | service sur le réseau non |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -15019,20 +15019,20 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- entete-page: PLR 2013 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 417 -->
 
 <!-- tableau id=p417-t115 pages=417 unite="(en milliers d’euros)" -->
-| Destination | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des crédits prévus |  |  | 57 260 |  |  | 158 767 |  |  | 0 |  |  | 34 | 239 |  | 250 266 |
-| Total des crédits consommés CONSOLIDATION DES EMPLOIS | 53 243 DE L’OPÉRATEUR |  |  |  |  | 135 970 |  |  | 0 |  |  | 42 | 388 |  | 231 601 |
-|  |  | Réalisation 2012 |  |  |  | (1) | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |  |  |
-|  |  |  | ETP |  | ETPT |  |  | ETP | ETPT |  |  | ETP |  | ETPT |  |
-| › Emplois rémunérés par l'opérateur : |  |  | 584 |  |  | 566 |  | 630 | 629 |  |  | 618 |  | 593 |  |
-| ›› - sous plafond |  |  | 304 |  |  | 298 |  | 320 | 316 |  |  | 320 |  | 309 |  |
-| ›› - hors plafond |  |  | 280 |  |  | 268 |  | 310 | 313 |  |  | 298 |  | 284 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  |  |  | 13 |  |  |  |  |  |  |  |  |  |
-| ›› - rémunérés par l'État par ce programme |  |  |  |  |  | 8 |  |  |  |  |  |  |  |  |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  |  | 5 |  |  |  |  |  |  |  |  |  |
+| Destination | Personnel | Personnel | Personnel | Fonctionnement | Fonctionnement |  | Intervention | Intervention | Investissement | Investissement | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prévision |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Consommation |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total des crédits prévus |  |  | 57 260 |  | 158 767 |  |  | 0 |  | 34 | 239 |  | 250 266 |
+| Total des crédits consommés CONSOLIDATION DES EMPLOIS | 53 243 DE L’OPÉRATEUR |  |  |  | 135 970 |  |  | 0 |  | 42 | 388 |  | 231 601 |
+|  |  | Réalisation 2012 |  |  | (1) | Prévision 2013 (2) |  |  | Réalisation 2013 |  |  |  |  |
+|  |  |  | ETP | ETPT |  |  | ETP | ETPT |  | ETP |  | ETPT |  |
+| › Emplois rémunérés par l'opérateur : |  |  | 584 |  | 566 |  | 630 | 629 |  | 618 |  | 593 |  |
+| ›› - sous plafond |  |  | 304 |  | 298 |  | 320 | 316 |  | 320 |  | 309 |  |
+| ›› - hors plafond |  |  | 280 |  | 268 |  | 310 | 313 |  | 298 |  | 284 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  |  |  | 13 |  |  |  |  |  |  |  |  |
+| ›› - rémunérés par l'État par ce programme |  |  |  |  | 8 |  |  |  |  |  |  |  |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  |  |  | 5 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Les effectifs à fin décembre sont inférieurs à la prévision du fait de décalages dans les recrutements prévus liés à la recherche de profils spécifiques. Le plafond d’emplois est respecté.

@@ -2584,9 +2584,9 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 - au dénominateur, le produit des impôts qu’elles gèrent. En exécution 2007, le niveau de cet indicateur s’établit à :
 
 <!-- tableau id=p070-t406 pages=70 -->
-|  | UNITÉ | EVOLUTION DU RATIO | EVOLUTION DU RATIO › 2006 RÉALISATION | 2007 RÉALISATION | 2007 RÉALISATION |
-| --- | --- | --- | --- | --- | --- |
-| COÛT COMPLET DE GESTION DES IMPÔTS/ RECETTES FISCALES | % |  | 1,27 |  | 1,25 |
+|  | UNITÉ | EVOLUTION DU RATIO | EVOLUTION DU RATIO › 2006 RÉALISATION | 2007 RÉALISATION |
+| --- | --- | --- | --- | --- |
+| COÛT COMPLET DE GESTION DES IMPÔTS/ RECETTES FISCALES | % |  | 1,27 | 1,25 |
 <!-- /tableau -->
 
 <!-- p. 72 -->

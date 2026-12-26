@@ -374,10 +374,10 @@ La différence de 300 M€ entre AE et CP est liée à la constitution d’une p
 <!-- tableau id=p021-t212 pages=21 -->
 01 – Dépenses accidentelles et imprévisibles
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 425 000 000 | 125 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 425 000 000 | 125 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 425 000 000 | 125 000 000 | 0 |  | 0 |
-| Total | 425 000 000 | 125 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 425 000 000 | 125 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 425 000 000 | 125 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 425 000 000 | 125 000 000 | 0 | 0 |
+| Total | 425 000 000 | 125 000 000 | 0 | 0 |
 <!-- /tableau -->

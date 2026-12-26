@@ -13472,10 +13472,10 @@ Les prévisions d’augmentation des ventes de véhicules électriques par rappo
 <!-- tableau id=p380-t381 pages=380 -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-|  | Exécution 2019 au 30 Juin | Exécution 2019 au 30 Juin | Exécution 2019 au 30 Juin | Exécution 2019 au 30 Juin | Prévision 2020 | Prévision 2020 | Prévision 2020 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Titre 2 |  | Hors Titre 2 | Total | Titre 2 | Hors Titre 2 | Total |
-| Autorisations d'engagement 0 543 744 930 543 744 930 0 405 000 000 405 000 000 Crédits de paiement 0 543 744 930 543 744 930 0 405 000 000 405 000 000 Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules,…). |  |  |  |  |  |  |  |
+|  | Exécution 2019 au 30 Juin | Exécution 2019 au 30 Juin | Exécution 2019 au 30 Juin | Prévision 2020 | Prévision 2020 | Prévision 2020 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Titre 2 | Hors Titre 2 | Total | Titre 2 | Hors Titre 2 | Total |
+| Autorisations d'engagement 0 543 744 930 543 744 930 0 405 000 000 405 000 000 Crédits de paiement 0 543 744 930 543 744 930 0 405 000 000 405 000 000 Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules,…). |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Le parc automobile français est âgé. Les véhicules les plus anciens, dont les moteurs sont moins performants et qui ne sont pas équipés de dispositifs efficaces de réduction des émissions de particules, sont particulièrement polluants. C'est le cas des 3 millions de véhicules essence datant d'avant 1997 et des 7 millions de véhicules diesel datant d'avant 2006. Au total, ce sont 10 millions de véhicules dont il faut accélérer la mise au rebut. Le renouvellement de ce parc automobile sera un levier essentiel pour améliorer la qualité de l'air et pour réduire les émissions de gaz à effet de serre. Il contribuera aussi à la sécurité routière.

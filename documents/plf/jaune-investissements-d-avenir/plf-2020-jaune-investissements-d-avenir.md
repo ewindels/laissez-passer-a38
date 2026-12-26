@@ -1154,14 +1154,14 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p034-t289 pages=34 -->
 • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
-| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 10,8 |  |
-|  | Initiatives d'excellence en formations innovantes hors | 33 |  | 280,7 |  | 94,6 |  | 280,8 |  | 94,6 |  | 113,1 |  |
-|  | Idex |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Initiatives d'excellence en formations innovantes in | 4 |  | 48,8 |  | 0 |  | 48,8 |  | 0 |  | 3 |  |
-|  | Idex |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Total |  | 49 |  | 329,5 |  | 106,6 |  | 329,6 |  | 106,6 |  | 126,9 |
+| Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 10,8 |  |
+| Initiatives d'excellence en formations innovantes hors | 33 |  | 280,7 |  | 94,6 |  | 280,8 |  | 94,6 |  | 113,1 |  |
+| Idex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Initiatives d'excellence en formations innovantes in | 4 |  | 48,8 |  | 0 |  | 48,8 |  | 0 |  | 3 |  |
+| Idex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 49 |  | 329,5 |  | 106,6 |  | 329,6 |  | 106,6 |  | 126,9 |
 <!-- /tableau -->
 
 (ii) État d’avancement
@@ -1755,23 +1755,23 @@ Depuis 2014, s’y ajoute le financement, pour les 3 premières années, de la p
 Concernant les indicateurs des projets Carnot-filières, les résultats sont satisfaisants par rapport aux cibles prédéfinies en termes de nombres de contrats et de recettes réalisées, à l’exception des résultats sur les ETI où les résultats sont en deçà.
 
 <!-- tableau id=p050-t391 pages=50 -->
-| Indicateur | Valeur mesurée au 31/12/2018 | Valeur cible | Valeur cible |
-| --- | --- | --- | --- |
-| Recettes TPE (k€) | 12 210 | 6 392 |  |
-| Recettes PME (k€) | 34 980 | 26 044 |  |
-| Recettes ETI (k€) | 30 617 | 30 455 |  |
-| Nombre contrats TPE | 2 259 | 372 |  |
-| Nombre contrats PME | 1 829 | 984 |  |
-| Nombre contrats ETI | 923 | 752 |  |
-| Nombre TPE | 505 | 336 |  |
-| dont nouvelles TPE | 207 | 142 |  |
-| Nombre PME | 1 064 | 730 |  |
-| dont nouvelles PME | 317 | 304 |  |
-| Nombre ETI | 578 | 797 |  |
-| dont nouvelles ETI | 137 | 198 |  |
-| Nombre de droits de PI en copropriété avec des PME/ETI | 277 | 140 |  |
-| Nombre de licences d’exploitation concédées à des PME/ETI | 140 | 162 |  |
-| Montant des cessions de PI et redevances reçues des PME/ETI | 5 173 | 4 448 |  |
+| Indicateur | Valeur mesurée au 31/12/2018 | Valeur cible |
+| --- | --- | --- |
+| Recettes TPE (k€) | 12 210 | 6 392 |
+| Recettes PME (k€) | 34 980 | 26 044 |
+| Recettes ETI (k€) | 30 617 | 30 455 |
+| Nombre contrats TPE | 2 259 | 372 |
+| Nombre contrats PME | 1 829 | 984 |
+| Nombre contrats ETI | 923 | 752 |
+| Nombre TPE | 505 | 336 |
+| dont nouvelles TPE | 207 | 142 |
+| Nombre PME | 1 064 | 730 |
+| dont nouvelles PME | 317 | 304 |
+| Nombre ETI | 578 | 797 |
+| dont nouvelles ETI | 137 | 198 |
+| Nombre de droits de PI en copropriété avec des PME/ETI | 277 | 140 |
+| Nombre de licences d’exploitation concédées à des PME/ETI | 140 | 162 |
+| Montant des cessions de PI et redevances reçues des PME/ETI | 5 173 | 4 448 |
 <!-- /tableau -->
 
 ### 3. Tremplin Carnot
@@ -1786,22 +1786,22 @@ Concernant les indicateurs, les valeurs cibles ont été définies à fin 2019. 
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 51 -->
 
 <!-- tableau id=p051-t114 pages=51 -->
-| Indicateur | Valeur mesurée au 31/12/2018 | Valeur cible | Valeur cible |
-| --- | --- | --- | --- |
-| Nombre de contrats (recherche contractuelle) avec au minimum un autre institut Carnot | 7 | 22 |  |
-| Nombre d'actions de recherche et d'études (hors recherche contractuelle) avec au minimum un autre institut Carnot | 55 | 62 |  |
-| Nombre de publications de rang A dans l'année | 3 474 | 3 021 |  |
-| Nombre de déclarations d'invention déclarées dans l'année | 107 | 129 |  |
-| Nombre total de brevets prioritaires déposés dans l'année | 115 | 64 |  |
-| Nombre total de brevets prioritaires détenus en portefeuille | 299 | 294 |  |
-| Nombre total d'extensions détenues en portefeuille | 667 | 648 |  |
-| Nombre total de brevets détenus en portefeuille | 520 | 571 |  |
-| Montant des recettes de recherche contractuelle avec le monde socio-économique | 12,3 M€ | 28,3 M€ |  |
-| Dont grandes entreprises | 3,3 M€ | 9,6 M€ |  |
-| › Dont ETI | 2,6 M€ | 4 M€ |  |
-| › Dont PME | 3,0 M€ | 9,7 M€ |  |
-| › Nombre de sociétés créées dans l'année | 8 | 14 |  |
-| › Nombre de laboratoires communs créés dans l'année | 4 | 8 |  |
+| Indicateur | Valeur mesurée au 31/12/2018 | Valeur cible |
+| --- | --- | --- |
+| Nombre de contrats (recherche contractuelle) avec au minimum un autre institut Carnot | 7 | 22 |
+| Nombre d'actions de recherche et d'études (hors recherche contractuelle) avec au minimum un autre institut Carnot | 55 | 62 |
+| Nombre de publications de rang A dans l'année | 3 474 | 3 021 |
+| Nombre de déclarations d'invention déclarées dans l'année | 107 | 129 |
+| Nombre total de brevets prioritaires déposés dans l'année | 115 | 64 |
+| Nombre total de brevets prioritaires détenus en portefeuille | 299 | 294 |
+| Nombre total d'extensions détenues en portefeuille | 667 | 648 |
+| Nombre total de brevets détenus en portefeuille | 520 | 571 |
+| Montant des recettes de recherche contractuelle avec le monde socio-économique | 12,3 M€ | 28,3 M€ |
+| Dont grandes entreprises | 3,3 M€ | 9,6 M€ |
+| › Dont ETI | 2,6 M€ | 4 M€ |
+| › Dont PME | 3,0 M€ | 9,7 M€ |
+| › Nombre de sociétés créées dans l'année | 8 | 14 |
+| › Nombre de laboratoires communs créés dans l'année | 4 | 8 |
 <!-- /tableau -->
 
 ##### 2.1.3. France Brevets

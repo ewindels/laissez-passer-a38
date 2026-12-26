@@ -1547,26 +1547,26 @@ Agence nationale du sport (46,64 M€ en AE=CP)  : Cela représente une baisse -
 <!-- tableau id=p049-t172 pages=49 -->
 02 – Développement du sport de haut niveau
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 274 696 352 | 260 867 552 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 42 660 272 | 42 722 772 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 13 485 113 | 13 547 613 | 0 |  | 0 |
-| › Subventions pour charges de service public | 29 175 159 | 29 175 159 | 0 |  | 0 |
-| › Dépenses d’investissement | 5 360 632 | 7 669 332 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 163 882 | 4 472 582 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 3 196 750 | 3 196 750 | 0 |  | 0 |
-| › Dépenses d’intervention | 226 675 448 | 210 475 448 | 0 |  | 0 |
-| › Transferts aux ménages | 12 700 000 | 12 700 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 271 914 | 271 914 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 74 658 748 | 74 658 748 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 139 044 786 | 122 844 786 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 64 213 653 | 64 213 653 | 0 |  | 0 |
-| › Dépenses de personnel | 64 213 653 | 64 213 653 | 0 |  | 0 |
-| › Rémunérations d’activité | 38 269 693 | 38 269 693 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 25 543 863 | 25 543 863 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 400 097 | 400 097 | 0 |  | 0 |
-| Total | 338 910 005 | 325 081 205 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 274 696 352 | 260 867 552 | 0 | 0 |
+| › Dépenses de fonctionnement | 42 660 272 | 42 722 772 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 13 485 113 | 13 547 613 | 0 | 0 |
+| › Subventions pour charges de service public | 29 175 159 | 29 175 159 | 0 | 0 |
+| › Dépenses d’investissement | 5 360 632 | 7 669 332 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 163 882 | 4 472 582 | 0 | 0 |
+| › Subventions pour charges d'investissement | 3 196 750 | 3 196 750 | 0 | 0 |
+| › Dépenses d’intervention | 226 675 448 | 210 475 448 | 0 | 0 |
+| › Transferts aux ménages | 12 700 000 | 12 700 000 | 0 | 0 |
+| › Transferts aux entreprises | 271 914 | 271 914 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 74 658 748 | 74 658 748 | 0 | 0 |
+| › Transferts aux autres collectivités | 139 044 786 | 122 844 786 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 64 213 653 | 64 213 653 | 0 | 0 |
+| › Dépenses de personnel | 64 213 653 | 64 213 653 | 0 | 0 |
+| › Rémunérations d’activité | 38 269 693 | 38 269 693 | 0 | 0 |
+| › Cotisations et contributions sociales | 25 543 863 | 25 543 863 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 400 097 | 400 097 | 0 | 0 |
+| Total | 338 910 005 | 325 081 205 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits dévolus à cette action ont notamment vocation à soutenir la haute performance et les grands événements sportifs internationaux (GESI).
@@ -1691,21 +1691,21 @@ La subvention de fonctionnement est consacrée :
 <!-- tableau id=p054-t172 pages=54 -->
 03 – Prévention par le sport et protection des sportifs
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 25 649 345 | 25 702 608 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 805 169 | 805 169 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 605 169 | 605 169 | 0 |  | 0 |
-| › Subventions pour charges de service public | 200 000 | 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 24 844 176 | 24 897 439 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 24 744 176 | 24 797 439 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 8 114 026 | 8 114 026 | 0 |  | 0 |
-| › Dépenses de personnel | 8 114 026 | 8 114 026 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 835 752 | 4 835 752 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 227 718 | 3 227 718 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 50 556 | 50 556 | 0 |  | 0 |
-| Total | 33 763 371 | 33 816 634 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 25 649 345 | 25 702 608 | 0 | 0 |
+| › Dépenses de fonctionnement | 805 169 | 805 169 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 605 169 | 605 169 | 0 | 0 |
+| › Subventions pour charges de service public | 200 000 | 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 24 844 176 | 24 897 439 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 100 000 | 100 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 24 744 176 | 24 797 439 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 8 114 026 | 8 114 026 | 0 | 0 |
+| › Dépenses de personnel | 8 114 026 | 8 114 026 | 0 | 0 |
+| › Rémunérations d’activité | 4 835 752 | 4 835 752 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 227 718 | 3 227 718 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 50 556 | 50 556 | 0 | 0 |
+| Total | 33 763 371 | 33 816 634 | 0 | 0 |
 <!-- /tableau -->
 
 Le MSJVA, en étroite interaction avec l’ANS, consolide les actions qu’il mène pour promouvoir les activités physiques et sportives (APS). Le ministère initie des actions de prévention des accidents de sport et de protection des sportifs et veille à réduire les risques sanitaires liés aux APS, quelle que soit l’intensité de la pratique. Promotion des APS comme facteur de santé / suivi médical des sportifs
@@ -1821,20 +1821,20 @@ Les crédits d’intervention mobilisés pour cette action s’élèvent à 24,8
 <!-- tableau id=p058-t394 pages=58 -->
 04 – Promotion des métiers du sport
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 556 067 | 26 653 952 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 23 233 231 | 23 233 231 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 581 662 | 2 581 662 | 0 |  | 0 |
-| › Subventions pour charges de service public | 20 651 569 | 20 651 569 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 322 836 | 3 420 721 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 322 836 | 3 420 721 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 22 085 198 | 22 085 198 | 0 |  | 0 |
-| › Dépenses de personnel | 22 085 198 | 22 085 198 | 0 |  | 0 |
-| › Rémunérations d’activité | 13 162 212 | 13 162 212 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 8 785 379 | 8 785 379 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 137 607 | 137 607 | 0 |  | 0 |
-| Total | 48 641 265 | 48 739 150 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 556 067 | 26 653 952 | 0 | 0 |
+| › Dépenses de fonctionnement | 23 233 231 | 23 233 231 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 581 662 | 2 581 662 | 0 | 0 |
+| › Subventions pour charges de service public | 20 651 569 | 20 651 569 | 0 | 0 |
+| › Dépenses d’intervention | 3 322 836 | 3 420 721 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 322 836 | 3 420 721 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 22 085 198 | 22 085 198 | 0 | 0 |
+| › Dépenses de personnel | 22 085 198 | 22 085 198 | 0 | 0 |
+| › Rémunérations d’activité | 13 162 212 | 13 162 212 | 0 | 0 |
+| › Cotisations et contributions sociales | 8 785 379 | 8 785 379 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 137 607 | 137 607 | 0 | 0 |
+| Total | 48 641 265 | 48 739 150 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Observation des différents aspects du sport et des besoins de qualification
@@ -3046,15 +3046,15 @@ En 2026, le budget est stable par rapport à 2025.
 <!-- tableau id=p097-t277 pages=97 -->
 02 – Actions en faveur de la jeunesse et de l'éducation populaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 113 380 069 | 113 380 069 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 548 690 | 1 548 690 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 548 690 | 1 548 690 | 0 |  | 0 |
-| › Dépenses d’intervention | 111 831 379 | 111 831 379 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 835 282 | 835 282 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 110 996 097 | 110 996 097 | 0 |  | 0 |
-| Total | 113 380 069 | 113 380 069 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 113 380 069 | 113 380 069 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 548 690 | 1 548 690 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 548 690 | 1 548 690 | 0 | 0 |
+| › Dépenses d’intervention | 111 831 379 | 111 831 379 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 835 282 | 835 282 | 0 | 0 |
+| › Transferts aux autres collectivités | 110 996 097 | 110 996 097 | 0 | 0 |
+| Total | 113 380 069 | 113 380 069 | 0 | 0 |
 <!-- /tableau -->
 
 En matière de jeunesse et d’éducation populaire (JEP), l’État se mobilise, notamment à travers le programme 163, pour permettre l’accès des jeunes à une information accessible et lisible, pour favoriser la mobilité locale et internationale ainsi que l’accès à des loisirs éducatifs.
@@ -3201,12 +3201,12 @@ Ces crédits de fonctionnement sont consacrés à diverses dépenses liées aux 
 <!-- tableau id=p102-t671 pages=102 -->
 04 – Développement du service civique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 465 000 000 | 465 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 465 000 000 | 465 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 465 000 000 | 465 000 000 | 0 |  | 0 |
-| Total | 465 000 000 | 465 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 465 000 000 | 465 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 465 000 000 | 465 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 465 000 000 | 465 000 000 | 0 | 0 |
+| Total | 465 000 000 | 465 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 103 -->
@@ -3739,17 +3739,17 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p119-t213 pages=119 -->
 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 39 207 649 | 13 205 758 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 27 571 966 | 7 290 492 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 27 571 966 | 7 290 492 | 0 |  | 0 |
-| › Dépenses d’intervention | 7 635 683 | 1 915 266 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 388 306 | 348 230 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 6 247 377 | 1 567 036 | 0 |  | 0 |
-| Total | 39 207 649 | 13 205 758 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 39 207 649 | 13 205 758 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 27 571 966 | 7 290 492 | 0 | 0 |
+| › Subventions pour charges d'investissement | 27 571 966 | 7 290 492 | 0 | 0 |
+| › Dépenses d’intervention | 7 635 683 | 1 915 266 | 0 | 0 |
+| › Transferts aux entreprises | 1 388 306 | 348 230 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 6 247 377 | 1 567 036 | 0 | 0 |
+| Total | 39 207 649 | 13 205 758 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action est consacrée à la contribution financière de l’État à la SOLIDEO.

@@ -4758,14 +4758,14 @@ La sous-consommation des ETPT autorisés en LFI résulte de plusieurs facteurs :
 <!-- tableau id=p150-t226 pages=150 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-|  |  |  | 148 |
-| Effectifs gérants |  |  |  |
-| › administrant et gérant organisant la formation | 1 |  | 0,68 % |
-| ›› | 1 |  | 0,68 % |
-| ›› consacrés aux conditions de travail consacrés au pilotage et à la politique des compétences | 0 |  |  |
-| ›› | 1,5 |  | 1,01 % |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+|  |  | 148 |
+| Effectifs gérants |  |  |
+| › administrant et gérant organisant la formation | 1 | 0,68 % |
+| ›› | 1 | 0,68 % |
+| ›› consacrés aux conditions de travail consacrés au pilotage et à la politique des compétences | 0 |  |
+| ›› | 1,5 | 1,01 % |
 <!-- /tableau -->
 
 En plus de ces activités, le service des ressources humaines s’occupe de la gestion de la masse salariale, de la gestion du temps pour l’ensemble des personnels de la DIACT (congés et horaires de pointage).

@@ -1185,9 +1185,9 @@ Ces dépenses correspondent :
 1°/  aux aides dites « automatiques » aux producteurs, générées à raison de la diffusion des films en salles, à la télévision ou sur vidéogramme, et qui doivent être réinvesties dans la production d’autres œuvres. Le montant des crédits destinés à ces soutiens automatiques s’élève à 71,5 millions €. Il résulte de l’application d’un barème dégressif déterminant le montant des aides générées dont le calcul est fondé sur le produit des taxes collectées sur les différents supports de diffusion des films. Le montant des aides générées dépend notamment de différentes hypothèses économiques : niveau des recettes des films français en salles, répartition des films suivant les tranches d’entrées du barème (qui est dégressif), montant des ventes de films français aux télévisions et montant des ventes de vidéogrammes de films français ;
 
 <!-- tableau id=p049-t513 pages=49 -->
-|  | Bénéficiaires : | Nb : | Moyenne unitaire : | Montant global : | Montant global : |
-| --- | --- | --- | --- | --- | --- |
-| Aides automatiques à la production producteurs 162 441 358 Commentaire : les bénéficiaires sont les sociétés de production (moyenne des bénéficiaires des cinq dernières années). |  |  |  |  | 71 500 000 |
+|  | Bénéficiaires : | Nb : | Moyenne unitaire : | Montant global : |
+| --- | --- | --- | --- | --- |
+| Aides automatiques à la production producteurs 162 441 358 Commentaire : les bénéficiaires sont les sociétés de production (moyenne des bénéficiaires des cinq dernières années). |  |  |  | 71 500 000 |
 <!-- /tableau -->
 
 2°/  aux aides dites « sélectives » (car attribuées au cas par cas sur avis de commissions composées de professionnels du secteur) aux œuvres, qu’il s’agisse d’œuvres de long métrage (avance sur recettes, par exemple) ou de court métrage, ainsi qu’aux industries techniques. Le montant des crédits destinés à ces soutiens sélectifs s’élève à 43,48 millions €.

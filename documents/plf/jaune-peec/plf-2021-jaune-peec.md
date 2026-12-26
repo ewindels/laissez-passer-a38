@@ -505,17 +505,17 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 Pour l’année 2019, les ressources s’élèvent à 2 871 M€, en augmentation de 51 M€ par rapport à 2018. Celles-ci sont composées de 1 706 M€ de contribution nette des entreprises (+46 M€) et de 1 238 M€ de retours sur prêts (-67 M€), les annuités d’emprunt (73 M€) étant déduites.
 
 <!-- tableau id=p013-t420 pages=13 -->
-| Ressources PEEC – chiffres exprimés en M€ | Ressources PEEC – chiffres exprimés en M€ | 2018 | 2018 | 2019 | 2019 | 2019 | Écart 2019/2018 › Valeur | Écart 2019/2018 › Valeur | Écart 2019/2018 › % | Écart 2019/2018 › % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution nette des entreprises |  | 1661 |  | 1706 |  |  |  | \+46 |  | 2,8 % |
-| › Encaissement collecte en subvention |  | 1460 |  | 1489 |  |  |  | \+29 |  | 2,0 % |
-| › Encaissement collecte en prêt |  | 341 |  | 378 |  |  |  | \+37 |  | 10,7 % |
-| › Remboursement collecte |  | -141 |  | -161 |  |  |  | -20 |  | 14,1 % |
-| Retours sur prêts |  | 1305 |  | 1238 |  |  |  | -67 |  | -5,2 % |
-| › Retours prêts PM |  | 612 |  | 600 |  |  |  | -12 |  | -2,0 % |
-| › Retours prêts PP |  | 693 |  | 638 |  |  |  | -55 |  | -7,9 % |
-| Emprunts CDC |  | -145 |  | -73 |  |  |  | \+73 |  | -50,0 % |
-|  | Total Ressources PEEC |  | 2820 |  | 287 | 1 |  | \+51 |  | 1,8 % |
+| Ressources PEEC – chiffres exprimés en M€ | Ressources PEEC – chiffres exprimés en M€ | 2018 | 2018 | 2019 | 2019 | 2019 | Écart 2019/2018 › Valeur | Écart 2019/2018 › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution nette des entreprises |  | 1661 |  | 1706 |  |  | \+46 | 2,8 % |
+| › Encaissement collecte en subvention |  | 1460 |  | 1489 |  |  | \+29 | 2,0 % |
+| › Encaissement collecte en prêt |  | 341 |  | 378 |  |  | \+37 | 10,7 % |
+| › Remboursement collecte |  | -141 |  | -161 |  |  | -20 | 14,1 % |
+| Retours sur prêts |  | 1305 |  | 1238 |  |  | -67 | -5,2 % |
+| › Retours prêts PM |  | 612 |  | 600 |  |  | -12 | -2,0 % |
+| › Retours prêts PP |  | 693 |  | 638 |  |  | -55 | -7,9 % |
+| Emprunts CDC |  | -145 |  | -73 |  |  | \+73 | -50,0 % |
+|  | Total Ressources PEEC |  | 2820 |  | 287 | 1 | \+51 | 1,8 % |
 <!-- /tableau -->
 
 Source : Action Logement, rapport d’exécution de la convention quinquennale
@@ -525,23 +525,23 @@ S’agissant des emplois, le total des emplois s’élève à 2,11 Md€ en 2019
 - En 2019, les aides en faveur des personnes morales s’élèvent à 1 012 M€ et affichent un taux de réalisation de 76,5 % de l’objectif fixé par la convention quinquennale. Le logement social bénéficie de 73 % de ces emplois avec 740 M€ de financements, et le logement intermédiaire 12 % avec 121 M€ de financements.
 
 <!-- tableau id=p013-t600 pages=13 -->
-| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Réalisé | 2018 › Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | 2019 › Réalisé | Atteinte de l’objectif | Atteinte de l’objectif | Écart 2019/2018 (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Locatif Social (LS) |  |  | 799,0 |  | 720,0 |  | 740,3 |  | 103 % | -7 % |
-| Production LS |  |  | 732,1 |  | 650,0 |  | 672,8 |  | 104 % | -8 % |
-| Dotation en fonds propres PLS |  |  | 70,0 |  | 70,0 |  | 70,0 |  | 100% | 0 % |
-| Prêts amortissables PLUS/PLAI |  |  | 567,2 |  | 490,0 |  | 508,3 |  | 104 % | -10% |
-| Structures Collectives, RHVS |  |  | 42,0 |  | 40,0 |  | 41,4 |  | 104 % | -1 % |
-| Prêts amortissables PLS |  |  | 52,9 |  | 50,0 |  | 53,1 |  | 106 % | 0 % |
-| Outre-Mer |  |  | 15,4 |  | 20,0 |  | 17,5 |  | 88 % | 14 % |
-| Foyer de Travailleurs Migrants |  |  | 51,5 |  | 50,0 |  | 50,0 |  | 100 % | -3 % |
-| Locatif Intermédiaire |  |  | 120,8 |  | 120,0 |  | 121,4 |  | 101 % | 0 % |
-| › Dotation en fonds propres PLI |  |  | 70,0 |  | 70,0 |  | 70,0 |  | 100 % | 0 % |
-| › Prêt PLI |  |  | 50,8 |  | 50,0 |  | 51,4 |  | 103 % | 1 % |
-| Fracture Territoriale |  |  | 14,4 |  | 150,0 |  | 150,0* |  | 100 % | NC* |
-| Vente HLM |  |  | 333,0 |  | 333,0 |  | 0,0 |  | 0 % | -100% |
-| PHBB (bonification) |  |  | 0,0 |  | 0,0 |  | 0,0 |  | 0 % | 0 % |
-|  | Total |  | 1267,2 |  | 1323,0 |  | 1011,7 |  | 76,5 % | -20 % |
+| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Locatif Social (LS) |  | 799,0 | 720,0 | 740,3 | 103 % | -7 % |
+| Production LS |  | 732,1 | 650,0 | 672,8 | 104 % | -8 % |
+| Dotation en fonds propres PLS |  | 70,0 | 70,0 | 70,0 | 100% | 0 % |
+| Prêts amortissables PLUS/PLAI |  | 567,2 | 490,0 | 508,3 | 104 % | -10% |
+| Structures Collectives, RHVS |  | 42,0 | 40,0 | 41,4 | 104 % | -1 % |
+| Prêts amortissables PLS |  | 52,9 | 50,0 | 53,1 | 106 % | 0 % |
+| Outre-Mer |  | 15,4 | 20,0 | 17,5 | 88 % | 14 % |
+| Foyer de Travailleurs Migrants |  | 51,5 | 50,0 | 50,0 | 100 % | -3 % |
+| Locatif Intermédiaire |  | 120,8 | 120,0 | 121,4 | 101 % | 0 % |
+| › Dotation en fonds propres PLI |  | 70,0 | 70,0 | 70,0 | 100 % | 0 % |
+| › Prêt PLI |  | 50,8 | 50,0 | 51,4 | 103 % | 1 % |
+| Fracture Territoriale |  | 14,4 | 150,0 | 150,0* | 100 % | NC* |
+| Vente HLM |  | 333,0 | 333,0 | 0,0 | 0 % | -100% |
+| PHBB (bonification) |  | 0,0 | 0,0 | 0,0 | 0 % | 0 % |
+|  | Total | 1267,2 | 1323,0 | 1011,7 | 76,5 % | -20 % |
 <!-- /tableau -->
 
 Source : Action Logement (bilan 2019) et données déclarées à l’ANCOLS
@@ -555,26 +555,26 @@ Source : Action Logement (bilan 2019) et données déclarées à l’ANCOLS
 - En 2019, les aides en faveur des personnes physiques s’élèvent à 560,5 M€ et atteignent 77 % de l’objectif de la convention quinquennale. Le recul des dispositifs de prêts Accession et Travaux (- 23 % par rapport à 2018) conduit le groupe à envisager leur réforme.
 
 <!-- tableau id=p014-t145 pages=14 -->
-| Emploi PEEC Personnes Physiques (M€) | Emploi PEEC Personnes Physiques (M€) | 2018 › Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | 2019 › Réalisé | Atteinte de l’objectif | Atteinte de l’objectif | Écart 2019/2018 (%) | Écart 2019/2018 (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accession – Travaux |  | 388,5 |  | 470,0 |  | 300,5 |  | 64 % |  | -23 % |
-| Prêts accession |  | 327,1 |  | 390,0 |  | 236,9 |  | 61 % |  | -28 % |
-| Prêts travaux |  | 61,4 |  | 80,0 |  | 63,7 |  | 80 % |  | 4 % |
-| Mobilité – Recrutement |  | 119,2 |  | 123,0 |  | 127,1 |  | 103 % |  | 7 % |
-| Subvention Mobili-Pass |  | 35,9 |  | 33,0 |  | 43,7 |  | 132 % |  | 22 % |
-| Prêts Mobili Pass |  | 0,3 |  | 0 |  | 0,2 |  |  |  | -33 % |
-| Subventions Aide Mobili-jeunes |  | 82,7 |  | 90,0 |  | 83,1 |  | 92 % |  | 0 % |
-| Prêts relais mobilité |  | 0,3 |  | 0 |  | 0,0 |  | 100 % |  | -100 % |
-| Location sécurisée |  | 120,1 |  | 104,4 |  | 104,4 |  | 100 % |  | -13 % |
-| Avance Loca-Pass |  | 61,4 |  | 50,0 |  | 47,1 |  | 94 % |  | -23 % |
-| Garanties Loca-Pass |  | 33,7 |  | 20,0 |  | 24,5 |  | 123 % |  | -27 % |
-| GRL (Gestion des Risques Locatifs) - Visale |  | 25 |  | 34,0 |  | 32,4 |  | 95 % |  | 30 % |
-| Rénovation énergétique parc privé |  | 0 | Emploi transféré sur le PIV |  |  |  |  |  |  |  |
-| Aides sociales (hors ingénierie) |  | 17,8 |  | 20,0 |  | 19,0 |  | 95 % |  | 7 % |
-| Prêts aux salariés en difficulté |  | 13,3 |  |  |  | 14,0 |  |  |  | 5 % |
-| Subventions aux salariés en difficultés |  | 4,5 |  |  |  | 5,0 |  |  |  | 11 % |
-| Ingénierie sociale |  | 9,7 |  | 10,0 |  | 9,8 |  | 98 % |  | 1 % |
-|  | Personnes Physiques | 655,3 |  | 727,0 |  | 560,5 |  | 77 % |  | -14 % |
+| Emploi PEEC Personnes Physiques (M€) | Emploi PEEC Personnes Physiques (M€) | 2018 › Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Accession – Travaux |  | 388,5 |  | 470,0 | 300,5 | 64 % | -23 % |
+| Prêts accession |  | 327,1 |  | 390,0 | 236,9 | 61 % | -28 % |
+| Prêts travaux |  | 61,4 |  | 80,0 | 63,7 | 80 % | 4 % |
+| Mobilité – Recrutement |  | 119,2 |  | 123,0 | 127,1 | 103 % | 7 % |
+| Subvention Mobili-Pass |  | 35,9 |  | 33,0 | 43,7 | 132 % | 22 % |
+| Prêts Mobili Pass |  | 0,3 |  | 0 | 0,2 |  | -33 % |
+| Subventions Aide Mobili-jeunes |  | 82,7 |  | 90,0 | 83,1 | 92 % | 0 % |
+| Prêts relais mobilité |  | 0,3 |  | 0 | 0,0 | 100 % | -100 % |
+| Location sécurisée |  | 120,1 |  | 104,4 | 104,4 | 100 % | -13 % |
+| Avance Loca-Pass |  | 61,4 |  | 50,0 | 47,1 | 94 % | -23 % |
+| Garanties Loca-Pass |  | 33,7 |  | 20,0 | 24,5 | 123 % | -27 % |
+| GRL (Gestion des Risques Locatifs) - Visale |  | 25 |  | 34,0 | 32,4 | 95 % | 30 % |
+| Rénovation énergétique parc privé |  | 0 | Emploi transféré sur le PIV |  |  |  |  |
+| Aides sociales (hors ingénierie) |  | 17,8 |  | 20,0 | 19,0 | 95 % | 7 % |
+| Prêts aux salariés en difficulté |  | 13,3 |  |  | 14,0 |  | 5 % |
+| Subventions aux salariés en difficultés |  | 4,5 |  |  | 5,0 |  | 11 % |
+| Ingénierie sociale |  | 9,7 |  | 10,0 | 9,8 | 98 % | 1 % |
+|  | Personnes Physiques | 655,3 |  | 727,0 | 560,5 | 77 % | -14 % |
 <!-- /tableau -->
 
 Source Action Logement (bilan 2019) – valeurs en engagements
@@ -582,14 +582,14 @@ Source Action Logement (bilan 2019) – valeurs en engagements
 - En 2019, les financements de politiques nationales s’élèvent à 535 M€ et atteignent 71% de l’objectif. Le faible taux d’engagement des prêts ANRU résulte du retard opérationnel d’un nombre important de projets, malgré l’avancement de la contractualisation.
 
 <!-- tableau id=p014-t440 pages=14 -->
-| Politiques nationales (M€) | Politiques nationales (M€) | 2018 Réalisé | 2018 Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | 2019 › Réalisé | Atteinte de l’objectif | Atteinte de l’objectif | Ecart 2019/2018 (%) | Ecart 2019/2018 (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANRU |  |  | 461 |  | 692 |  | 476 |  | 69 % |  | 3 % |
-| dont subventions PNRU et NPNRU |  |  | 460 |  | 460 |  | 475 |  | 103 % |  | 3 % |
-| dont prêts |  |  | 1 |  | 232 |  | 1 |  | 0 % |  | 0 % |
-| FNAP |  |  | 50 |  | 50 |  | 50 |  | 100 % |  | 0 % |
-| ANIL |  |  | 9 |  | 9 |  | 9 |  | 100 % |  | 0 % |
-|  | Total |  | 520 |  | 751 |  | 535 |  | 71 % |  | 3 % |
+| Politiques nationales (M€) | Politiques nationales (M€) | 2018 Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Ecart 2019/2018 (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| ANRU |  | 461 | 692 | 476 | 69 % | 3 % |
+| dont subventions PNRU et NPNRU |  | 460 | 460 | 475 | 103 % | 3 % |
+| dont prêts |  | 1 | 232 | 1 | 0 % | 0 % |
+| FNAP |  | 50 | 50 | 50 | 100 % | 0 % |
+| ANIL |  | 9 | 9 | 9 | 100 % | 0 % |
+|  | Total | 520 | 751 | 535 | 71 % | 3 % |
 <!-- /tableau -->
 
 Source Action Logement (bilan 2019) et données déclarées à l’ANCOLS
@@ -601,14 +601,14 @@ Dans l’attente de la publication du rapport annuel statistique et financier 20
 Afin de financer le plan d’investissement volontaire, le groupe Action Logement prévoit notamment de recourir à de la dette de marché à hauteur de 6,2 milliards d’euros. Après la conduite des travaux de notation du groupe durant l’année 2019, la première émission obligataire, réalisée le 23 octobre 2019, a permis de lever 1 milliard d’euros d’obligations durables. D’une maturité de 15 ans, ces titres offrent un rendement de 0,589 %, soit 38 points de base au-dessus de l’OAT.
 
 <!-- tableau id=p014-t690 pages=14 -->
-| Plan d’investissement volontaire (PIV) | Plan d’investissement volontaire (PIV) | 2019 (en M€) | 2019 (en M€) |
-| --- | --- | --- | --- |
-|  | EMNT |  | 1000 |
-|  | Frais d’émission EMNT |  | -15 |
-| Total ressources PIV |  |  | 985 |
-| Déblocages aides et subventions PP PIV |  |  | 8 |
-| Total emplois PIV |  |  | 8 |
-|  | Trésorerie PIV (incluant placements) |  | 977 |
+| Plan d’investissement volontaire (PIV) | Plan d’investissement volontaire (PIV) | 2019 (en M€) |
+| --- | --- | --- |
+|  | EMNT | 1000 |
+|  | Frais d’émission EMNT | -15 |
+| Total ressources PIV |  | 985 |
+| Déblocages aides et subventions PP PIV |  | 8 |
+| Total emplois PIV |  | 8 |
+|  | Trésorerie PIV (incluant placements) | 977 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

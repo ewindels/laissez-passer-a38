@@ -5997,9 +5997,9 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p156-t574 pages=156 -->
 DÉPENSES D’INTERVENTION
 
-| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux autres collectivités 113 512 595 SOUS-ACTION n° 10 : Définition du cadre d’emploi |  | 161 234 797 |  | 113 512 595 |  | 161 095 956 |
+| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- |
+| Transferts aux autres collectivités 113 512 595 SOUS-ACTION n° 10 : Définition du cadre d’emploi | 161 234 797 | 113 512 595 | 161 095 956 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT
@@ -6177,12 +6177,12 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 <!-- tableau id=p161-t133 pages=161 -->
 \3. Autres crédits liés à l’activité
 
-| Catégorie de coûts | Sous-catégorie de coûts | PLF | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Déplacements et transports | Dépenses d’investissement | Crédits inscrits en titre 3 |  |  | 47 481 | \+ 47 481 | ND | Nombre de km | ND |
-| Total 4. Crédits spécifiques Catégorie de coûts |  | PLF |  | Prévision LFI | 47 481 Consommation | \+ 47 481 Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
-| Interventions – Contributions OTAN et UE |  | Crédits inscrits en titre 6 |  |  | - 935 348 | - 935 348 | ND | Nombre de bénéficiaires | ND |
-| Total |  |  |  |  | - 935 348 | - 935 348 |  |  |  |
+| Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Déplacements et transports | Dépenses d’investissement | Crédits inscrits en titre 3 |  | 47 481 | \+ 47 481 | ND | Nombre de km | ND |
+| Total 4. Crédits spécifiques Catégorie de coûts |  | PLF | Prévision LFI | 47 481 Consommation | \+ 47 481 Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
+| Interventions – Contributions OTAN et UE |  | Crédits inscrits en titre 6 |  | - 935 348 | - 935 348 | ND | Nombre de bénéficiaires | ND |
+| Total |  |  |  | - 935 348 | - 935 348 |  |  |  |
 <!-- /tableau -->
 
 Il s’agit de remboursements par les armées alliées de dépenses qui étaient inscrites dans le PAP en titre 6.

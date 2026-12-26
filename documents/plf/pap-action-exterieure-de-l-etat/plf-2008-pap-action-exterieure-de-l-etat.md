@@ -88,14 +88,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Action de la France en Europe et dans |  | Ministre des affaires étrangères et | 1 498 351 443 |  | 1 482 128 897 | 8 359 |  |
-| le monde |  | européennes |  |  |  |  |  |
-| Rayonnement culturel et scientifique |  | Ministre des affaires étrangères et européennes | 490 200 889 |  | 490 200 889 | 1 290 |  |
-| Français à l’étranger et étrangers en |  | Ministre des affaires étrangères et | 310 621 150 |  | 310 621 150 | 3 560 |  |
-| France |  | européennes |  |  |  |  |  |
-| Totaux |  |  |  | 2 299 173 482 | 2 282 950 936 |  | 13 209 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action de la France en Europe et dans | Ministre des affaires étrangères et | 1 498 351 443 |  | 1 482 128 897 | 8 359 |  |
+| le monde | européennes |  |  |  |  |  |
+| Rayonnement culturel et scientifique | Ministre des affaires étrangères et européennes | 490 200 889 |  | 490 200 889 | 1 290 |  |
+| Français à l’étranger et étrangers en | Ministre des affaires étrangères et | 310 621 150 |  | 310 621 150 | 3 560 |  |
+| France | européennes |  |  |  |  |  |
+| Totaux |  |  | 2 299 173 482 | 2 282 950 936 |  | 13 209 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
@@ -1580,14 +1580,14 @@ Conseil et la Commission) et rémunérés par le programme, ainsi que les diplom
 <!-- tableau id=p054-t401 pages=54 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total | Effectifs gérés (inclus dans le plafond d'emplois) › total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 15 168 |  | 914 |  | 16 082 |
-| › Effectifs gérants administrant et gérant | 384,4 |  | 2,25% |  | 0,14% |  | 2,39% |
-| › | 217 |  | 1,27% |  | 0,08% |  | 1,35% |
-| › organisant la formation consacrés aux conditions de travail | 65 |  | 0,38% |  | 0,02% |  | 0,40% |
-| › | 46,8 |  | 0,27% |  | 0,02% |  | 0,29% |
-| consacrés au pilotage et à la politique des compétences | 55,6 |  | 0,33% |  | 0,02% |  | 0,35% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total |
+| --- | --- | --- | --- | --- |
+|  |  | 15 168 | 914 | 16 082 |
+| › Effectifs gérants administrant et gérant | 384,4 | 2,25% | 0,14% | 2,39% |
+| › | 217 | 1,27% | 0,08% | 1,35% |
+| › organisant la formation consacrés aux conditions de travail | 65 | 0,38% | 0,02% | 0,40% |
+| › | 46,8 | 0,27% | 0,02% | 0,29% |
+| consacrés au pilotage et à la politique des compétences | 55,6 | 0,33% | 0,02% | 0,35% |
 <!-- /tableau -->
 
 Nota : - toutes les données sont exprimées en ETP emploi, unité de compte budgétaire en matière de ressources humaines - les sous-totaux sont pondérés par la part relative de chacune des deux catégories d’effectifs gérés La gestion administrative des agents du ministère des affaires étrangères et européennes est très centralisée, et s’opère par corps et par catégorie du plafond d’emplois ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emplois ministériel. Le périmètre des effectifs gestionnaires retenu pour renseigner l’indicateur, conformément aux conclusions du groupe de travail interministériel sur un ratio d’efficience de la fonction RH dans les administrations de l’État, est limité aux personnes consacrant la majeure partie de leur temps à la gestion de personnels qu’elles n’encadrent pas, et aux personnes affectées à des fonctions support dans les services de gestion des personnels. Il s’agit donc de la totalité des effectifs de la seule Direction des ressources humaines, en administration centrale ; les effectifs à l’étranger (notamment au sein des services administratifs et financiers uniques) n’effectuent, entre autres tâches, qu’un petit nombre d’actes de gestion courante des agents expatriés ainsi que la gestion des effectifs de recrutement local ; aussi ces effectifs, qui dans la majorité des postes ne se consacrent pas majoritairement à la gestion des agents, n’ont-ils pas été inclus dans le numérateur. Les effectifs « consacrés au pilotage et à la politique des compétences » correspondent à la sous-direction de la politique des ressources humaines. Les effectifs « consacrés aux conditions de travail » sont ceux de la mission pour l’action sociale (MAS). Les ETP « organisant la formation » sont ceux du Département de la formation et de l’Institut de formation aux affaires administratives et consulaires.
@@ -3739,14 +3739,14 @@ Ces 1 290 ETPT rassemblent les personnels relevant :
 <!-- tableau id=p113-t674 pages=113 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total | Effectifs gérés (inclus dans le plafond d'emplois) › total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 15 168 |  | 914 |  | 16 082 |
-| › Effectifs gérants administrant et gérant | 384,4 |  | 2,25% |  | 0,14% |  | 2,39% |
-| › | 217 |  | 1,27% |  | 0,08% |  | 1,35% |
-| › organisant la formation consacrés aux conditions de travail | 65 |  | 0,38% |  | 0,02% |  | 0,40% |
-| › | 46,8 |  | 0,27% |  | 0,02% |  | 0,29% |
-| consacrés au pilotage et à la politique des compétences | 55,6 |  | 0,33% |  | 0,02% |  | 0,35% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total |
+| --- | --- | --- | --- | --- |
+|  |  | 15 168 | 914 | 16 082 |
+| › Effectifs gérants administrant et gérant | 384,4 | 2,25% | 0,14% | 2,39% |
+| › | 217 | 1,27% | 0,08% | 1,35% |
+| › organisant la formation consacrés aux conditions de travail | 65 | 0,38% | 0,02% | 0,40% |
+| › | 46,8 | 0,27% | 0,02% | 0,29% |
+| consacrés au pilotage et à la politique des compétences | 55,6 | 0,33% | 0,02% | 0,35% |
 <!-- /tableau -->
 
 Nota : les sous-totaux sont pondérés par la part relative de chacune des deux catégories d’effectifs gérés.
@@ -5241,14 +5241,14 @@ e) Outre ces activités de services, les consulats ont une importante fonction d
 <!-- tableau id=p161-t386 pages=161 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total | Effectifs gérés (inclus dans le plafond d'emplois) › total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 15 168 |  | 914 |  | 16 082 |
-| › Effectifs gérants administrant et gérant | 384,4 |  | 2,25% |  | 0,14% |  | 2,39% |
-| › | 217 |  | 1,27% |  | 0,08% |  | 1,35% |
-| › organisant la formation consacrés aux conditions de travail | 65 |  | 0,38% |  | 0,02% |  | 0,40% |
-| › | 46,8 |  | 0,27% |  | 0,02% |  | 0,29% |
-| consacrés au pilotage et à la politique des compétences | 55,6 |  | 0,33% |  | 0,02% |  | 0,35% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETPE) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total |
+| --- | --- | --- | --- | --- |
+|  |  | 15 168 | 914 | 16 082 |
+| › Effectifs gérants administrant et gérant | 384,4 | 2,25% | 0,14% | 2,39% |
+| › | 217 | 1,27% | 0,08% | 1,35% |
+| › organisant la formation consacrés aux conditions de travail | 65 | 0,38% | 0,02% | 0,40% |
+| › | 46,8 | 0,27% | 0,02% | 0,29% |
+| consacrés au pilotage et à la politique des compétences | 55,6 | 0,33% | 0,02% | 0,35% |
 <!-- /tableau -->
 
 Nota : les sous-totaux sont pondérés par la part relative de chacune des deux catégories d’effectifs gérés La gestion administrative des agents du ministère des affaires étrangères et européennes est très centralisée, et s’opère par corps et par catégorie du plafond d’emplois ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emplois ministériel. Le périmètre des effectifs gestionnaires retenu pour renseigner l’indicateur, conformément aux conclusions du groupe de travail interministériel sur un ratio d’efficience de la fonction RH dans les administrations de l’État, est limité aux personnes consacrant la majeure partie de leur temps à la gestion de personnels qu’elles n’encadrent pas, et aux personnes affectées à des fonctions support dans les services de gestion des personnels. Il s’agit donc de la totalité des effectifs de la seule Direction des ressources humaines, en administration centrale ; les effectifs à l’étranger (notamment au sein des services administratifs et financiers uniques) n’effectuent, entre autres tâches, qu’un petit nombre d’actes de gestion courante des agents expatriés ainsi que la gestion des effectifs de recrutement local ; aussi ces effectifs, qui dans la majorité des postes ne se consacrent pas majoritairement à la gestion des agents, n’ont-ils pas été inclus dans le numérateur. Les effectifs « consacrés au pilotage et à la politique des compétences » correspondent à la sous-direction de la politique des ressources humaines.

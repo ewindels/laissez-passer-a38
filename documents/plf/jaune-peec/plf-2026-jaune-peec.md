@@ -616,11 +616,11 @@ Ainsi, sur l’ensemble du NPNRU, Action Logement s’engage à apporter 10,1 Md
 La convention quinquennale 2018-2022 et ses avenants prévoyaient le financement de la rénovation urbaine par Action Logement au titre du PNRU et du NPNRU. Les objectifs contractualisés ont été atteints.
 
 <!-- tableau id=p023-t288 pages=23 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018-2022 |  | Avancement vs. objectifs (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
-|  | Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
-|  | Total |  | 488 |  | 520 |  | 629 |  | 648 |  | 742 |  | 3 027 |  | 2 889 |  | 105% |
+| Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | Cumul 2018-2022 | Cumul 2018-2022 |  | Objectif › 2018-2022 |  | Avancement vs. objectifs (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
+| Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
+| Total |  | 488 |  | 520 |  | 629 |  | 648 |  | 742 |  | 3 027 |  | 2 889 |  | 105% |
 <!-- /tableau -->
 
 Source : Rapport AL d’exécution de la convention quinquennale au titre des programmes de rénovation urbaine. Source : Rapport d’activité 2022 d’Action Logement.
@@ -628,11 +628,11 @@ Source : Rapport AL d’exécution de la convention quinquennale au titre des pr
 Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contribution totale d’Action Logement de 3,8 Md€, dont 2,2 Md€ en subventions sur la période, sur sa contribution globale de 10,1 Md€ de concours financiers. Une convention tripartite ente l’État, Action Logement et l’ANRU précise ces engagements, elle a été signée le 28 juin 2024. En contrepartie du financement issu de la PEEC, Action Logement obtient des droits de réservation sur les futurs logements ainsi que des terrains ou des droits à construire dans les quartiers au profit de l’AFL et des filiales ESH du groupe.
 
 <!-- tableau id=p023-t536 pages=23 -->
-| Engagements d'AL (M€) | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 | Objectif › 2023-2027 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions |  | 324 |  | 400 |  | 400 |  | 530 |  | 546 | 2 200 |
-| Prêts |  | 350 |  | 450 |  | 280 |  | 260 |  | 260 | 1 600 |
-| Total |  | 674 |  | 850 |  | 680 |  | 790 |  | 806 | 3 800 |
+| Engagements d'AL (M€) | 2023 | 2024 | 2025 | 2026 | 2027 | Objectif › 2023-2027 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Subventions | 324 | 400 | 400 | 530 | 546 | 2 200 |
+| Prêts | 350 | 450 | 280 | 260 | 260 | 1 600 |
+| Total | 674 | 850 | 680 | 790 | 806 | 3 800 |
 <!-- /tableau -->
 
 La première année d’exécution de la convention quinquennale 2023-2027 a marqué le versement par Action Logement de la totalité des enveloppes de prêts et subventions prévues au titre du NPNRU. L’année 2024 a été marquée par une accélération du programme NPNRU, qui s’est accompagnée d’une accélération des prêts engagés par ALS. Ainsi, 600 M€ de prêts ont été accordés aux bailleurs par Action Logement au titre du NPNRU en 2024, contre 450 M€ initialement prévus. L’enveloppe de 400 M€ de subventions à l’ANRU a également été intégralement versée.
@@ -641,11 +641,11 @@ La première année d’exécution de la convention quinquennale 2023-2027 a mar
 <!-- pied-page: 22 -->
 
 <!-- tableau id=p024-t079 pages=24 -->
-| Montants en M€ | Montants en M€ | 2023 | 2023 | 2024 | 2024 | Objectif indicatif 2024 (CQ) | Objectif indicatif 2024 (CQ) | Atteinte des objectifs › 2024 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Subventions |  | 324 |  | 400 |  | 400 | 100% |
-|  | Prêts |  | 350 |  | 600 |  | 450 | 133% |
-|  | Total |  | 674 |  | 1 000 |  | 850 | 118% |
+| Montants en M€ | 2023 | 2024 | Objectif indicatif 2024 (CQ) | Atteinte des objectifs › 2024 |
+| --- | --- | --- | --- | --- |
+| Subventions | 324 | 400 | 400 | 100% |
+| Prêts | 350 | 600 | 450 | 133% |
+| Total | 674 | 1 000 | 850 | 118% |
 <!-- /tableau -->
 
 ## c. Participation de l’Association Foncière Logement (AFL) à l’objectif de mixité

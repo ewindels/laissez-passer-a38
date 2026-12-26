@@ -710,14 +710,14 @@ Ce montant pourra évoluer en fonction de l’avancement réel des travaux prép
 <!-- tableau id=p025-t200 pages=25 -->
 11 – Etudes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 000 000 | 17 605 854 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 000 000 | 8 831 521 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 000 000 | 8 831 521 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 8 774 333 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 8 774 333 | 0 |  | 0 |
-| Total | 6 000 000 | 17 605 854 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 000 000 | 17 605 854 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 000 000 | 8 831 521 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 000 000 | 8 831 521 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 8 774 333 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 8 774 333 | 0 | 0 |
+| Total | 6 000 000 | 17 605 854 | 0 | 0 |
 <!-- /tableau -->
 
 Les 6 000 000 € de crédits « études » ont vocation à financer des études placées sous le pilotage des pôles régionaux de l’immobilier de l’État. Ces études permettront de préciser les besoins en matière de rénovation énergétique et de densification des bâtiments de l’État ou de ses opérateurs et optimiser la priorisation et la programmation des opérations.
@@ -760,13 +760,13 @@ Il n’est pas prévu de nouvelles opérations sur cette action, la priorité é
 <!-- tableau id=p026-t359 pages=26 -->
 ACTION 14 – Résilience
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 40 359 999 | 0 |  | 0 |
-| › Dépenses d’investissement | 0 | 40 359 999 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 32 307 195 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 0 | 8 052 804 | 0 |  | 0 |
-| Total | 0 | 40 359 999 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 40 359 999 | 0 | 0 |
+| › Dépenses d’investissement | 0 | 40 359 999 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 32 307 195 | 0 | 0 |
+| › Subventions pour charges d'investissement | 0 | 8 052 804 | 0 | 0 |
+| Total | 0 | 40 359 999 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action créée en 2023 pour les plans résiliences porte les plans résiliences 1 et 2 qui arrivent à leur terme ainsi que les appels à projets « nouveaux espaces de travail » 1 et 2 engagés en 2024 et 2025 et quelques opérations de petites envergure sélectionnées en 2024 dans le cadre du nouveau plan de transition écologique. La priorité étant mise depuis sur les opérations structurantes à plus fort impact écologique, il n’est pas prévu de nouveaux engagements et les 40,4 M€ en CP positionnés à ce niveau ont vocation à couvrir les besoins des opérations en cours.
@@ -1275,15 +1275,15 @@ Les restes à payer fin 2025 devraient s’établir autour de 15 M€ dont envir
 <!-- tableau id=p041-t213 pages=41 -->
 01 – Fonds pour la transformation de l'action publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 24 000 000 | 20 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 21 000 000 | 14 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 21 000 000 | 14 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 3 000 000 | 6 000 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 0 | 500 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 3 000 000 | 5 500 000 | 0 |  | 0 |
-| Total | 24 000 000 | 20 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 24 000 000 | 20 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 21 000 000 | 14 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 21 000 000 | 14 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 3 000 000 | 6 000 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 0 | 500 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 3 000 000 | 5 500 000 | 0 | 0 |
+| Total | 24 000 000 | 20 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits alloués au Fonds pour la transformation de l’action publique (FTAP) en 2026 pour 24 M€ en AE et 20 M€ en CP permettent uniquement d’honorer les dépenses des projets déjà retenus jusqu’au dernier comité d’investissement tenu le 10 novembre 2023, sans possibilité de retenir de nouveaux projets en l’état des propositions du Gouvernement au PLF.
@@ -1312,19 +1312,19 @@ L’année 2026 sera donc largement consacrée à la poursuite des travaux porta
 <!-- tableau id=p042-t172 pages=42 -->
 02 – Accompagnement du changement de l'action publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 17 950 000 | 17 950 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 500 000 | 2 500 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 2 500 000 | 2 500 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 450 000 | 450 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 450 000 | 450 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 500 000 | 1 500 000 | 0 |  | 0 |
-| › Dépenses de personnel | 1 500 000 | 1 500 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 500 000 | 1 500 000 | 0 |  | 0 |
-| Total | 19 450 000 | 19 450 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 17 950 000 | 17 950 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Dépenses d’investissement | 2 500 000 | 2 500 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 2 500 000 | 2 500 000 | 0 | 0 |
+| › Dépenses d’intervention | 450 000 | 450 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 450 000 | 450 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 500 000 | 1 500 000 | 0 | 0 |
+| › Dépenses de personnel | 1 500 000 | 1 500 000 | 0 | 0 |
+| › Rémunérations d’activité | 1 500 000 | 1 500 000 | 0 | 0 |
+| Total | 19 450 000 | 19 450 000 | 0 | 0 |
 <!-- /tableau -->
 
 Par définition, les dépenses portées sur le programme 349 « Transformation publique » correspondent à des priorités de l’action gouvernementale et impactent notamment la territorialisation de l’action publique et la refondation.
@@ -1345,14 +1345,14 @@ Ils permettent de financer les dépenses des projets d’appui aux administratio
 <!-- tableau id=p043-t172 pages=43 -->
 04 – Renouveau démocratique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 500 000 | 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 260 000 | 260 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 260 000 | 260 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 240 000 | 240 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 240 000 | 240 000 | 0 |  | 0 |
-| Total | 500 000 | 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 500 000 | 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 260 000 | 260 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 260 000 | 260 000 | 0 | 0 |
+| › Dépenses d’intervention | 240 000 | 240 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 240 000 | 240 000 | 0 | 0 |
+| Total | 500 000 | 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits proposés par le Gouvernement pour le Renouveau démocratique en 2026 s’élèvent à 0,5 M€ en AE et en CP.
@@ -1977,20 +1977,20 @@ Les engagements prévisionnels non couverts par des paiements au 31 décembre 20
 <!-- tableau id=p063-t200 pages=63 -->
 01 – Formation des fonctionnaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 76 784 586 | 76 783 184 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 54 039 211 | 54 037 854 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 723 907 | 3 722 550 | 0 |  | 0 |
-| › Subventions pour charges de service public | 50 315 304 | 50 315 304 | 0 |  | 0 |
-| › Dépenses d’intervention | 22 745 375 | 22 745 330 | 0 |  | 0 |
-| › Transferts aux ménages | 8 304 000 | 8 304 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 14 441 375 | 14 441 330 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 290 000 | 290 000 | 0 |  | 0 |
-| › Dépenses de personnel | 290 000 | 290 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 275 790 | 275 790 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 14 210 | 14 210 | 0 |  | 0 |
-| Total | 77 074 586 | 77 073 184 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 76 784 586 | 76 783 184 | 0 | 0 |
+| › Dépenses de fonctionnement | 54 039 211 | 54 037 854 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 723 907 | 3 722 550 | 0 | 0 |
+| › Subventions pour charges de service public | 50 315 304 | 50 315 304 | 0 | 0 |
+| › Dépenses d’intervention | 22 745 375 | 22 745 330 | 0 | 0 |
+| › Transferts aux ménages | 8 304 000 | 8 304 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 14 441 375 | 14 441 330 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 290 000 | 290 000 | 0 | 0 |
+| › Dépenses de personnel | 290 000 | 290 000 | 0 | 0 |
+| › Rémunérations d’activité | 275 790 | 275 790 | 0 | 0 |
+| › Cotisations et contributions sociales | 14 210 | 14 210 | 0 | 0 |
+| Total | 77 074 586 | 77 073 184 | 0 | 0 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) assure l’animation, la coordination et le pilotage de la politique de formation pour les agents de l’État. Dans ce cadre, elle est chargée de piloter l’élaboration, en lien avec les ministères, d’un schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État, document cadre qui fixe, pour trois ans, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. C’est un outil de structuration de l’offre de formation et de coordination des politiques de formation. Le schéma directeur défini pour la période 2024-2027 reprend les objectifs de coordination portés par le précédent notamment les mutualisations, au niveau national (administrations centrales, services déconcentrés, établissements publics et écoles de service public) afin de structurer l’offre de formation dans les domaines transverses, garantir sa qualité, son accessibilité et sa pertinence. Les actions engagées dans le cadre ce schéma 2024-2027 portent sur quatre principes :
@@ -2160,15 +2160,15 @@ Les crédits relatifs à ce dispositif sont évalués à hauteur de 19 M€ en A
 <!-- tableau id=p068-t594 pages=68 -->
 03 – Appui et innovation des ressources humaines
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 31 140 835 | 31 173 247 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 28 871 545 | 28 894 344 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 28 871 545 | 28 894 344 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 269 290 | 2 278 903 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 182 190 | 2 191 623 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 87 100 | 87 280 | 0 |  | 0 |
-| Total | 31 140 835 | 31 173 247 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 31 140 835 | 31 173 247 | 0 | 0 |
+| › Dépenses de fonctionnement | 28 871 545 | 28 894 344 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 28 871 545 | 28 894 344 | 0 | 0 |
+| › Dépenses d’investissement | 2 269 290 | 2 278 903 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 182 190 | 2 191 623 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 87 100 | 87 280 | 0 | 0 |
+| Total | 31 140 835 | 31 173 247 | 0 | 0 |
 <!-- /tableau -->
 
 Le décret du 22 décembre 2016 a conduit la DGAFP à se réorganiser, modifiant dans plusieurs domaines son positionnement vis-à-vis des ministères en mettant en valeur la dimension stratégique et prospective de son action. Celle-ci a trouvé sa traduction dans les crédits de cette action avec la création de fonds spécifiques décrits ci-après.
@@ -2929,14 +2929,14 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p090-t200 pages=90 -->
 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 35 778 938 | 35 778 938 | 0 |  | 0 |
-| › Dépenses de personnel | 35 778 938 | 35 778 938 | 0 |  | 0 |
-| › Rémunérations d’activité | 23 364 190 | 23 364 190 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 12 011 140 | 12 011 140 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 403 608 | 403 608 | 0 |  | 0 |
-| Total | 35 778 938 | 35 778 938 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 35 778 938 | 35 778 938 | 0 | 0 |
+| › Dépenses de personnel | 35 778 938 | 35 778 938 | 0 | 0 |
+| › Rémunérations d’activité | 23 364 190 | 23 364 190 | 0 | 0 |
+| › Cotisations et contributions sociales | 12 011 140 | 12 011 140 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 403 608 | 403 608 | 0 | 0 |
+| Total | 35 778 938 | 35 778 938 | 0 | 0 |
 <!-- /tableau -->
 
 ##### EFFECTIFS
@@ -2962,14 +2962,14 @@ Cette action regroupe les moyens affectés au CISIRH et à la DGAFP.
 <!-- tableau id=p090-t553 pages=90 -->
 02 – Pilotage des actions de modernisation (DITP)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 17 078 245 | 17 078 245 | 0 |  | 0 |
-| › Dépenses de personnel | 17 078 245 | 17 078 245 | 0 |  | 0 |
-| › Rémunérations d’activité | 11 982 634 | 11 982 634 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 899 042 | 4 899 042 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 196 569 | 196 569 | 0 |  | 0 |
-| Total | 17 078 245 | 17 078 245 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 17 078 245 | 17 078 245 | 0 | 0 |
+| › Dépenses de personnel | 17 078 245 | 17 078 245 | 0 | 0 |
+| › Rémunérations d’activité | 11 982 634 | 11 982 634 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 899 042 | 4 899 042 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 196 569 | 196 569 | 0 | 0 |
+| Total | 17 078 245 | 17 078 245 | 0 | 0 |
 <!-- /tableau -->
 
 ##### EFFECTIFS

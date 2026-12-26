@@ -3309,18 +3309,18 @@ En 2006, le montant de la subvention d'action sociale allouée par l'État à l'
 <!-- tableau id=p098-t403 pages=98 -->
 Récapitulatif (hors pupilles mineurs) avec indication des montants moyens, minimum et maximum des interventions diligentées par les services départementaux en 2006
 
-| Catégories d'interventions de l’ONAC | Anciens combattants | Harkis | Veuves | Pupilles / orphelins majeurs | Total | Montant des dépenses en € | Montant moyen en € | Montant minimum en € | Montant minimum en € | Montant maximum en € |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Secours | 680 | 60 | 347 | 130 | 1 217 | 251 842 | 207 |  | 24 | 305 |
-| Aides : |  |  |  |  |  |  |  |  |  |  |
-| - Difficultés financières | 5 835 | 602 | 4 995 | 1 020 | 12 452 | 6 044 323 | 485 |  | 147 | 1 600 |
-| - Frais médicaux | 1 637 | 96 | 972 | 143 | 2 848 | 1 281 755 | 450 |  | 150 | 816 |
-| - Frais d'obsèques | 438 | 19 | 4 145 | 44 | 4 646 | 2 292 523 | 493 |  | 153 | 756 |
-| Participations : |  |  |  |  |  |  |  |  |  |  |
-| - Aide-ménagère | 972 | 11 | 1 316 | 65 | 2 364 | 685 134 | 290 |  | 103 | 1 500 |
-| - Maintien à domicile | 1 358 | 12 | 1 756 | 74 | 3 200 | 929 931 | 291 |  | 72 | 1 100 |
-| - Colis de douceurs | 3 896 | 28 | 4 308 | 95 | 8 327 | 193 138 | 23 |  | 11 | 39 |
-| Total | 14 816 | 828 | 17 839 | 1 571 | 35 054 | 11 678 645 | 333 |  |  |  |
+| Catégories d'interventions de l’ONAC | Anciens combattants | Harkis | Veuves | Pupilles / orphelins majeurs | Total | Montant des dépenses en € | Montant moyen en € | Montant minimum en € | Montant maximum en € |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Secours | 680 | 60 | 347 | 130 | 1 217 | 251 842 | 207 | 24 | 305 |
+| Aides : |  |  |  |  |  |  |  |  |  |
+| - Difficultés financières | 5 835 | 602 | 4 995 | 1 020 | 12 452 | 6 044 323 | 485 | 147 | 1 600 |
+| - Frais médicaux | 1 637 | 96 | 972 | 143 | 2 848 | 1 281 755 | 450 | 150 | 816 |
+| - Frais d'obsèques | 438 | 19 | 4 145 | 44 | 4 646 | 2 292 523 | 493 | 153 | 756 |
+| Participations : |  |  |  |  |  |  |  |  |  |
+| - Aide-ménagère | 972 | 11 | 1 316 | 65 | 2 364 | 685 134 | 290 | 103 | 1 500 |
+| - Maintien à domicile | 1 358 | 12 | 1 756 | 74 | 3 200 | 929 931 | 291 | 72 | 1 100 |
+| - Colis de douceurs | 3 896 | 28 | 4 308 | 95 | 8 327 | 193 138 | 23 | 11 | 39 |
+| Total | 14 816 | 828 | 17 839 | 1 571 | 35 054 | 11 678 645 | 333 |  |  |
 <!-- /tableau -->
 
 ### COÛTS SYNTHÉTIQUES

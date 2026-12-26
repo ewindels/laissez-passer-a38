@@ -2300,14 +2300,14 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p064-t213 pages=64 -->
 01 – Ordre public et protection de la souveraineté
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 881 605 251 | 1 881 605 251 | 0 |  | 0 |
-| › Dépenses de personnel | 1 881 605 251 | 1 881 605 251 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 086 858 732 | 1 086 858 732 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 784 222 052 | 784 222 052 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 10 524 467 | 10 524 467 | 0 |  | 0 |
-| Total | 1 881 605 251 | 1 881 605 251 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 881 605 251 | 1 881 605 251 | 0 | 0 |
+| › Dépenses de personnel | 1 881 605 251 | 1 881 605 251 | 0 | 0 |
+| › Rémunérations d’activité | 1 086 858 732 | 1 086 858 732 | 0 | 0 |
+| › Cotisations et contributions sociales | 784 222 052 | 784 222 052 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 10 524 467 | 10 524 467 | 0 | 0 |
+| Total | 1 881 605 251 | 1 881 605 251 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 01 « Ordre public et protection de la souveraineté » rassemble les activités qui concourent à la maîtrise des troubles à l’ordre public et à la réduction des menaces. Elle retrace l’engagement des forces de police dans les domaines suivants :
@@ -2330,14 +2330,14 @@ La fonction « maintien de l’ordre et protection spécialisée » intègre une
 <!-- tableau id=p065-t172 pages=65 -->
 02 – Sécurité et paix publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 4 178 853 123 | 4 178 853 123 | 0 |  | 0 |
-| › Dépenses de personnel | 4 178 853 123 | 4 178 853 123 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 413 802 260 | 2 413 802 260 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 741 677 097 | 1 741 677 097 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 23 373 766 | 23 373 766 | 0 |  | 0 |
-| Total | 4 178 853 123 | 4 178 853 123 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 4 178 853 123 | 4 178 853 123 | 0 | 0 |
+| › Dépenses de personnel | 4 178 853 123 | 4 178 853 123 | 0 | 0 |
+| › Rémunérations d’activité | 2 413 802 260 | 2 413 802 260 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 741 677 097 | 1 741 677 097 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 23 373 766 | 23 373 766 | 0 | 0 |
+| Total | 4 178 853 123 | 4 178 853 123 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 02 « Sécurité et paix publiques » regroupe :
@@ -2357,14 +2357,14 @@ L’action 02 « Sécurité et paix publiques » regroupe 52 993 ETPT sur des fo
 <!-- tableau id=p065-t620 pages=65 -->
 03 – Sécurité routière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 449 278 481 | 449 278 481 | 0 |  | 0 |
-| › Dépenses de personnel | 449 278 481 | 449 278 481 | 0 |  | 0 |
-| › Rémunérations d’activité | 259 513 647 | 259 513 647 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 187 251 865 | 187 251 865 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 512 969 | 2 512 969 | 0 |  | 0 |
-| Total | 449 278 481 | 449 278 481 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 449 278 481 | 449 278 481 | 0 | 0 |
+| › Dépenses de personnel | 449 278 481 | 449 278 481 | 0 | 0 |
+| › Rémunérations d’activité | 259 513 647 | 259 513 647 | 0 | 0 |
+| › Cotisations et contributions sociales | 187 251 865 | 187 251 865 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 512 969 | 2 512 969 | 0 | 0 |
+| Total | 449 278 481 | 449 278 481 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 03 « Sécurité routière », dont l’objectif est d’améliorer la sûreté des déplacements routiers par la prévention des conduites à risque et le respect des règles applicables aux déplacements routiers, porte sur :
@@ -2385,14 +2385,14 @@ L’action 03 « Sécurité routière » regroupe 5 697 ETPT. Elle mobilise à t
 <!-- tableau id=p066-t366 pages=66 -->
 04 – Police des étrangers et sûreté des transports internationaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 1 274 326 796 | 1 274 326 796 | 0 |  | 0 |
-| › Dépenses de personnel | 1 274 326 796 | 1 274 326 796 | 0 |  | 0 |
-| › Rémunérations d’activité | 736 080 645 | 736 080 645 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 531 118 402 | 531 118 402 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 7 127 749 | 7 127 749 | 0 |  | 0 |
-| Total | 1 274 326 796 | 1 274 326 796 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 1 274 326 796 | 1 274 326 796 | 0 | 0 |
+| › Dépenses de personnel | 1 274 326 796 | 1 274 326 796 | 0 | 0 |
+| › Rémunérations d’activité | 736 080 645 | 736 080 645 | 0 | 0 |
+| › Cotisations et contributions sociales | 531 118 402 | 531 118 402 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 7 127 749 | 7 127 749 | 0 | 0 |
+| Total | 1 274 326 796 | 1 274 326 796 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 04 « Police des étrangers et sûreté des transports internationaux » rassemble plusieurs aspects de la police des étrangers :
@@ -2413,14 +2413,14 @@ Par convention, la totalité des effectifs en charge de la police aux frontière
 <!-- tableau id=p067-t172 pages=67 -->
 05 – Police judiciaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 3 319 128 562 | 3 319 128 562 | 0 |  | 0 |
-| › Dépenses de personnel | 3 319 128 562 | 3 319 128 562 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 917 205 460 | 1 917 205 460 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 383 358 072 | 1 383 358 072 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 18 565 030 | 18 565 030 | 0 |  | 0 |
-| Total | 3 319 128 562 | 3 319 128 562 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 3 319 128 562 | 3 319 128 562 | 0 | 0 |
+| › Dépenses de personnel | 3 319 128 562 | 3 319 128 562 | 0 | 0 |
+| › Rémunérations d’activité | 1 917 205 460 | 1 917 205 460 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 383 358 072 | 1 383 358 072 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 18 565 030 | 18 565 030 | 0 | 0 |
+| Total | 3 319 128 562 | 3 319 128 562 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 05 « Police judiciaire » rassemble l’ensemble des activités de police judiciaire, c’est-à-dire :
@@ -4738,14 +4738,14 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p124-t213 pages=124 -->
 01 – Ordre et sécurité publics
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 4 249 185 091 | 4 249 185 091 | 0 |  | 0 |
-| › Dépenses de personnel | 4 249 185 091 | 4 249 185 091 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 139 317 688 | 2 139 317 688 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 092 096 791 | 2 092 096 791 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 17 770 612 | 17 770 612 | 0 |  | 0 |
-| Total | 4 249 185 091 | 4 249 185 091 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 4 249 185 091 | 4 249 185 091 | 0 | 0 |
+| › Dépenses de personnel | 4 249 185 091 | 4 249 185 091 | 0 | 0 |
+| › Rémunérations d’activité | 2 139 317 688 | 2 139 317 688 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 092 096 791 | 2 092 096 791 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 17 770 612 | 17 770 612 | 0 | 0 |
+| Total | 4 249 185 091 | 4 249 185 091 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (7,5 %)
@@ -4755,14 +4755,14 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p124-t480 pages=124 -->
 02 – Sécurité routière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 835 906 077 | 835 906 077 | 0 |  | 0 |
-| › Dépenses de personnel | 835 906 077 | 835 906 077 | 0 |  | 0 |
-| › Rémunérations d’activité | 414 261 559 | 414 261 559 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 417 878 523 | 417 878 523 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 765 995 | 3 765 995 | 0 |  | 0 |
-| Total | 835 906 077 | 835 906 077 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 835 906 077 | 835 906 077 | 0 | 0 |
+| › Dépenses de personnel | 835 906 077 | 835 906 077 | 0 | 0 |
+| › Rémunérations d’activité | 414 261 559 | 414 261 559 | 0 | 0 |
+| › Cotisations et contributions sociales | 417 878 523 | 417 878 523 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 765 995 | 3 765 995 | 0 | 0 |
+| Total | 835 906 077 | 835 906 077 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -4775,14 +4775,14 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p125-t172 pages=125 -->
 03 – Missions de police judiciaire et concours à la justice
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 697 532 606 | 2 697 532 606 | 0 |  | 0 |
-| › Dépenses de personnel | 2 697 532 606 | 2 697 532 606 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 335 735 753 | 1 335 735 753 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 350 298 064 | 1 350 298 064 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 11 498 789 | 11 498 789 | 0 |  | 0 |
-| Total | 2 697 532 606 | 2 697 532 606 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 697 532 606 | 2 697 532 606 | 0 | 0 |
+| › Dépenses de personnel | 2 697 532 606 | 2 697 532 606 | 0 | 0 |
+| › Rémunérations d’activité | 1 335 735 753 | 1 335 735 753 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 350 298 064 | 1 350 298 064 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 11 498 789 | 11 498 789 | 0 | 0 |
+| Total | 2 697 532 606 | 2 697 532 606 | 0 | 0 |
 <!-- /tableau -->
 
 #### ACTION (28,7 %)
@@ -5075,14 +5075,14 @@ En hors titre 2, 105,5 M€ en AE et en CP devraient être perçus au cours de l
 <!-- tableau id=p132-t599 pages=132 -->
 05 – Exercice des missions militaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 171 769 109 | 171 769 109 | 0 |  | 0 |
-| › Dépenses de personnel | 171 769 109 | 171 769 109 | 0 |  | 0 |
-| › Rémunérations d’activité | 88 577 036 | 88 577 036 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 82 481 249 | 82 481 249 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 710 824 | 710 824 | 0 |  | 0 |
-| Total | 171 769 109 | 171 769 109 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 171 769 109 | 171 769 109 | 0 | 0 |
+| › Dépenses de personnel | 171 769 109 | 171 769 109 | 0 | 0 |
+| › Rémunérations d’activité | 88 577 036 | 88 577 036 | 0 | 0 |
+| › Cotisations et contributions sociales | 82 481 249 | 82 481 249 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 710 824 | 710 824 | 0 | 0 |
+| Total | 171 769 109 | 171 769 109 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 133 -->
@@ -5482,15 +5482,15 @@ Ces restes à payer devraient être entièrement couverts sur trois exercices.
 <!-- tableau id=p145-t213 pages=145 -->
 01 – Observation, prospective, réglementation et soutien au programme
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 7 893 342 | 7 893 342 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 093 342 | 6 093 342 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 093 342 | 6 093 342 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 800 000 | 1 800 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 200 000 | 1 200 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 600 000 | 600 000 | 0 |  | 0 |
-| Total | 7 893 342 | 7 893 342 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 7 893 342 | 7 893 342 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 093 342 | 6 093 342 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 093 342 | 6 093 342 | 0 | 0 |
+| › Dépenses d’intervention | 1 800 000 | 1 800 000 | 0 | 0 |
+| › Transferts aux entreprises | 1 200 000 | 1 200 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 600 000 | 600 000 | 0 | 0 |
+| Total | 7 893 342 | 7 893 342 | 0 | 0 |
 <!-- /tableau -->
 
 La politique de sécurité routière requiert :
@@ -5788,16 +5788,16 @@ La prévision de dépense s’élève à 6 M€ en AE et 5,4 M€ en CP, elle co
 <!-- tableau id=p154-t172 pages=154 -->
 03 – Éducation routière
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 459 055 | 25 564 055 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 19 467 774 | 18 572 774 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 19 467 774 | 18 572 774 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 991 281 | 2 991 281 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 991 281 | 2 991 281 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| › Transferts aux ménages | 4 000 000 | 4 000 000 | 0 |  | 0 |
-| Total | 26 459 055 | 25 564 055 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 459 055 | 25 564 055 | 0 | 0 |
+| › Dépenses de fonctionnement | 19 467 774 | 18 572 774 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 19 467 774 | 18 572 774 | 0 | 0 |
+| › Dépenses d’investissement | 2 991 281 | 2 991 281 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 991 281 | 2 991 281 | 0 | 0 |
+| › Dépenses d’intervention | 4 000 000 | 4 000 000 | 0 | 0 |
+| › Transferts aux ménages | 4 000 000 | 4 000 000 | 0 | 0 |
+| Total | 26 459 055 | 25 564 055 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour objet la mise en œuvre d’une formation continue à la sécurité routière pour l’ensemble de nos concitoyens et plus particulièrement pour les conducteurs novices, catégorie la plus exposée aux risques routiers.
@@ -6975,22 +6975,22 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p186-t213 pages=186 -->
 11 – Prévention et gestion de crises
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 52 929 732 | 51 549 732 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 30 029 732 | 30 029 732 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 30 029 732 | 30 029 732 | 0 |  | 0 |
-| › Dépenses d’investissement | 8 280 000 | 6 900 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 8 280 000 | 6 900 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 14 620 000 | 14 620 000 | 0 |  | 0 |
-| › Transferts aux ménages | 50 000 | 50 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 14 570 000 | 14 570 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 14 497 990 | 14 497 990 | 0 |  | 0 |
-| › Dépenses de personnel | 14 497 990 | 14 497 990 | 0 |  | 0 |
-| › Rémunérations d’activité | 8 667 856 | 8 667 856 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 5 764 754 | 5 764 754 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 65 380 | 65 380 | 0 |  | 0 |
-| Total | 67 427 722 | 66 047 722 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 52 929 732 | 51 549 732 | 0 | 0 |
+| › Dépenses de fonctionnement | 30 029 732 | 30 029 732 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 30 029 732 | 30 029 732 | 0 | 0 |
+| › Dépenses d’investissement | 8 280 000 | 6 900 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 8 280 000 | 6 900 000 | 0 | 0 |
+| › Dépenses d’intervention | 14 620 000 | 14 620 000 | 0 | 0 |
+| › Transferts aux ménages | 50 000 | 50 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 14 570 000 | 14 570 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 14 497 990 | 14 497 990 | 0 | 0 |
+| › Dépenses de personnel | 14 497 990 | 14 497 990 | 0 | 0 |
+| › Rémunérations d’activité | 8 667 856 | 8 667 856 | 0 | 0 |
+| › Cotisations et contributions sociales | 5 764 754 | 5 764 754 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 65 380 | 65 380 | 0 | 0 |
+| Total | 67 427 722 | 66 047 722 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 11 « Prévention et gestion de crises » comprend :
@@ -7242,24 +7242,24 @@ Le montant prévisionnel des recettes non fiscales bénéficiant à l’action 1
 <!-- tableau id=p196-t172 pages=196 -->
 13 – Soutien aux acteurs de la sécurité civile
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 182 572 117 | 204 938 432 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 25 833 281 | 25 833 281 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 14 760 781 | 14 760 781 | 0 |  | 0 |
-| › Subventions pour charges de service public | 11 072 500 | 11 072 500 | 0 |  | 0 |
-| › Dépenses d’intervention | 154 812 548 | 177 178 863 | 0 |  | 0 |
-| › Transferts aux ménages | 36 600 000 | 36 600 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 114 338 548 | 114 338 548 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 874 000 | 26 240 315 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 1 926 288 | 1 926 288 | 0 |  | 0 |
-| › Dotations en fonds propres | 1 926 288 | 1 926 288 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 3 253 243 | 3 253 243 | 0 |  | 0 |
-| › Dépenses de personnel | 3 253 243 | 3 253 243 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 095 421 | 2 095 421 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 134 144 | 1 134 144 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 23 678 | 23 678 | 0 |  | 0 |
-| Total | 185 825 360 | 208 191 675 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 182 572 117 | 204 938 432 | 0 | 0 |
+| › Dépenses de fonctionnement | 25 833 281 | 25 833 281 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 14 760 781 | 14 760 781 | 0 | 0 |
+| › Subventions pour charges de service public | 11 072 500 | 11 072 500 | 0 | 0 |
+| › Dépenses d’intervention | 154 812 548 | 177 178 863 | 0 | 0 |
+| › Transferts aux ménages | 36 600 000 | 36 600 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 114 338 548 | 114 338 548 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 874 000 | 26 240 315 | 0 | 0 |
+| › Dépenses d’opérations financières | 1 926 288 | 1 926 288 | 0 | 0 |
+| › Dotations en fonds propres | 1 926 288 | 1 926 288 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 3 253 243 | 3 253 243 | 0 | 0 |
+| › Dépenses de personnel | 3 253 243 | 3 253 243 | 0 | 0 |
+| › Rémunérations d’activité | 2 095 421 | 2 095 421 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 134 144 | 1 134 144 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 23 678 | 23 678 | 0 | 0 |
+| Total | 185 825 360 | 208 191 675 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 13 " Soutien aux acteurs de la sécurité civile " correspond aux activités de coordination et de formation des autres acteurs de sécurité civile (services départementaux et territoriaux d’incendie et de secours, associations agréées de sécurité civile).

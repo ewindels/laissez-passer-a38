@@ -657,12 +657,12 @@ La mission a été autorisée à recruter au-delà du schéma d’emplois 2020 e
 <!-- tableau id=p034-t322 pages=34 -->
 Tableau n° 6 : Dépenses de personnels par programme de la mission (2020-2021)
 
-| En M€ | LFI 2020 | LFI 2020 |  | Exéc. › 2020 |  | LFI › 2021 | Exéc. › 2021 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| P216 |  | 758,94 |  | 730,98 | 753 ,13 |  | 757,7 |
-| P354 |  | 1 777,04 |  | 1649,91 |  | 1825,46 | 1791,06 |
-| P232 |  | 20,77 | 10 ,29 |  |  | 41,22 | 12,56 |
-| Mission AGTE |  | 2 556,7 |  | 2 391,18 |  | 2 619,81 | 2 561,32 |
+| En M€ | LFI 2020 |  | Exéc. › 2020 |  | LFI › 2021 | Exéc. › 2021 |
+| --- | --- | --- | --- | --- | --- | --- |
+| P216 | 758,94 |  | 730,98 | 753 ,13 |  | 757,7 |
+| P354 | 1 777,04 |  | 1649,91 |  | 1825,46 | 1791,06 |
+| P232 | 20,77 | 10 ,29 |  |  | 41,22 | 12,56 |
+| Mission AGTE | 2 556,7 |  | 2 391,18 |  | 2 619,81 | 2 561,32 |
 <!-- /tableau -->
 
 Les dépenses de personnels de la mission restent relativement stables en LFI, avec + 64,65 M€ de T2 hors CAS et – 2,86 M€ de CAS. Il n’y a eu aucun mouvement au sein du titre 2 entre crédits du CAS Pensions et crédits hors CAS Pensions.

@@ -1232,17 +1232,17 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p047-t135 pages=47 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 10 000 |  |
-|  | Mesures statutaires |  |  | 3 111 310 | 3 111 310 |
-| › | Mesures pour le personnel militaire |  | 01 | 3 111 310 | 3 111 310 |
-|  | Mesures indemnitaires |  |  | 1 436 172 | 1 436 172 |
-| › | Mesures pour le personnel civil |  | 01 | 1 041 959 | 1 041 959 |
-| › | Mesures pour le personnel militaire |  | 01 | 394 213 | 394 213 |
-|  | Transformations d’emploi (requalification) |  |  | 13 871 | 13 871 |
-| › | Mesures pour le personnel civil |  | 01 | 13 871 | 13 871 |
-|  | Total |  |  | 4 571 353 | 4 561 353 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 10 000 |  |
+|  | Mesures statutaires |  | 3 111 310 | 3 111 310 |
+| › | Mesures pour le personnel militaire | 01 | 3 111 310 | 3 111 310 |
+|  | Mesures indemnitaires |  | 1 436 172 | 1 436 172 |
+| › | Mesures pour le personnel civil | 01 | 1 041 959 | 1 041 959 |
+| › | Mesures pour le personnel militaire | 01 | 394 213 | 394 213 |
+|  | Transformations d’emploi (requalification) |  | 13 871 | 13 871 |
+| › | Mesures pour le personnel civil | 01 | 13 871 | 13 871 |
+|  | Total |  | 4 571 353 | 4 561 353 |
 <!-- /tableau -->
 
 ### Mesures statutaires
@@ -8060,21 +8060,21 @@ SYNTHESE ACTION 5
 <!-- tableau id=p215-t175 pages=215 -->
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
-|  | Reste à payer fin 2008 * | Reste à payer fin 2008 * |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  |  | 135,79 |  |  |  |  |  |
-| * Engagements – paiements effectués au 31/12/2008 |  |  |  |  |  |  |  |  |
-| Paiements associés |  | 2009 | 2010 |  | 2011 | 2012 | Après 2012 | Total |
-| Total |  | 112,34 |  | 17,13 | 3,56 | 0,48 | 2,28 | 135,79 |
-| Engagements |  | 2009 |  |  |  |  |  |  |
-| Total |  | 664,80 |  |  |  |  |  |  |
-| Paiements associés |  | 2009 | 2010 |  | 2011 | 2012 | Après 2012 | Total |
-| Total |  | 528,71 |  | 94,71 | 23,99 | 15,98 | 1,41 | 664,80 |
-|  |  | AU TITRE DE L’EXERCICE |  |  | 2010 |  |  |  |
-| Engagements |  | 2010 |  |  |  |  |  |  |
-| Total |  | 816,42 |  |  |  |  |  |  |
-| Paiements associés |  |  | 2010 |  | 2011 | 2012 | Après 2012 | Total |
-| Total |  |  |  | 474,10 | 94,33 | 28,00 | 219,99 | 816,42 |
+|  | Reste à payer fin 2008 * |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total |  | 135,79 |  |  |  |  |  |
+| * Engagements – paiements effectués au 31/12/2008 |  |  |  |  |  |  |  |
+| Paiements associés | 2009 | 2010 |  | 2011 | 2012 | Après 2012 | Total |
+| Total | 112,34 |  | 17,13 | 3,56 | 0,48 | 2,28 | 135,79 |
+| Engagements | 2009 |  |  |  |  |  |  |
+| Total | 664,80 |  |  |  |  |  |  |
+| Paiements associés | 2009 | 2010 |  | 2011 | 2012 | Après 2012 | Total |
+| Total | 528,71 |  | 94,71 | 23,99 | 15,98 | 1,41 | 664,80 |
+|  | AU TITRE DE L’EXERCICE |  |  | 2010 |  |  |  |
+| Engagements | 2010 |  |  |  |  |  |  |
+| Total | 816,42 |  |  |  |  |  |  |
+| Paiements associés |  | 2010 |  | 2011 | 2012 | Après 2012 | Total |
+| Total |  |  | 474,10 | 94,33 | 28,00 | 219,99 | 816,42 |
 <!-- /tableau -->
 
 ### ACTION n° 06 : Surcoûts liés aux opérations extérieures
@@ -14031,16 +14031,16 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p383-t518 pages=383 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Mesures statutaires |  |  | 5 849 218 | 5 849 218 |
-| › | Mesures pour le personnel militaire |  | 01 | 5 849 218 | 5 849 218 |
-|  | Mesures indemnitaires |  |  | 3 737 698 | 3 737 698 |
-| › | Mesures pour le personnel civil |  | 01 | 3 247 435 | 3 247 435 |
-| › | Mesures pour le personnel militaire |  | 01 | 490 263 | 490 263 |
-|  | Transformations d’emploi (requalification) |  |  | 83 114 | 83 114 |
-| › | Mesures pour le personnel civil |  | 01 | 83 114 | 83 114 |
-|  | Total |  |  | 9 670 030 | 9 670 030 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Mesures statutaires |  | 5 849 218 | 5 849 218 |
+| › | Mesures pour le personnel militaire | 01 | 5 849 218 | 5 849 218 |
+|  | Mesures indemnitaires |  | 3 737 698 | 3 737 698 |
+| › | Mesures pour le personnel civil | 01 | 3 247 435 | 3 247 435 |
+| › | Mesures pour le personnel militaire | 01 | 490 263 | 490 263 |
+|  | Transformations d’emploi (requalification) |  | 83 114 | 83 114 |
+| › | Mesures pour le personnel civil | 01 | 83 114 | 83 114 |
+|  | Total |  | 9 670 030 | 9 670 030 |
 <!-- /tableau -->
 
 ### 1 - Mesures statutaires
@@ -16724,10 +16724,10 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- tableau id=p441-t146 pages=441 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / HELIOS II Total Paiements associés | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / HELIOS II | 5,54 | 1,34 |  |  | 6,88 |
-| Total | 5,54 | 1,34 |  |  | 6,88 |
+| Engagements ACT / HELIOS II Total Paiements associés | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total | 2010 6,88 6,88 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- |
+| ACT / HELIOS II | 5,54 | 1,34 | 6,88 |
+| Total | 5,54 | 1,34 | 6,88 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 39 : Renseigner, surveiller, acquérir et reconnaître - Autres opérations
@@ -17608,16 +17608,16 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p460-t550 pages=460 -->
 5.2.1 – Au titre des exercices antérieurs à 2010  (Les engagements correspondent aux engagements comptables)
 
-| Engagements | Reste à payer fin 2008* | Reste à payer fin 2008* |  |  |  |  |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT / NH 90 1 916,88 |  |  |  |  |  |  |  | 1 916,88 |
-| Total 1 916,88 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  |  | 2010 | 2011 | 2012 | Après 2012 | 1 916,88 Total |
-| ACT / NH 90 |  |  | 109,68 | 219,64 | 289,22 | 414,84 | 883,49 | 1916,88 |
-| Total Engagements |  |  | 109,68 2009 | 219,64 | 289,22 | 414,84 | 883,49 | 1916,88 Total |
-| ACT / NH 90 |  |  | 367,01 |  |  |  |  | 367,01 |
-| Total Paiements associés |  |  | 367,01 2009 | 2010 | 2011 | 2012 | Après 2012 | 367,01 Total |
-| ACT / NH 90 |  |  | 41,15 | 54,80 | 57,64 | 18,35 | 195,07 | 367,01 |
-| Total |  |  | 41,15 | 54,80 | 57,64 | 18,35 | 195,07 | 367,01 |
+| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT / NH 90 1 916,88 |  |  |  |  |  |  | 1 916,88 |
+| Total 1 916,88 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | 2012 | Après 2012 | 1 916,88 Total |
+| ACT / NH 90 |  | 109,68 | 219,64 | 289,22 | 414,84 | 883,49 | 1916,88 |
+| Total Engagements |  | 109,68 2009 | 219,64 | 289,22 | 414,84 | 883,49 | 1916,88 Total |
+| ACT / NH 90 |  | 367,01 |  |  |  |  | 367,01 |
+| Total Paiements associés |  | 367,01 2009 | 2010 | 2011 | 2012 | Après 2012 | 367,01 Total |
+| ACT / NH 90 |  | 41,15 | 54,80 | 57,64 | 18,35 | 195,07 | 367,01 |
+| Total |  | 41,15 | 54,80 | 57,64 | 18,35 | 195,07 | 367,01 |
 <!-- /tableau -->
 
 <!-- p. 461 -->
@@ -17913,9 +17913,9 @@ ACT / PPT
 <!-- tableau id=p466-t372 pages=466 -->
 5.2.2 – Au titre de l’exercice 2010   (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / PPT Paiements associés | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / PPT | 18,33 | 61,58 | 114,09 |  | 194,00 |
+| Engagements ACT / PPT Paiements associés | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total | 2010 194,00 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| ACT / PPT | 18,33 | 61,58 | 114,09 | 194,00 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 53 : Maintenir le potentiel ami et autre - Autres opérations
@@ -18011,11 +18011,11 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p468-t580 pages=468 -->
 5.2.2 – Au titre de l’exercice 2010   (Les engagements correspondent aux engagements juridiques)
 
-| Engagements OS / AOA ACT / Flotte logistique Total Paiements associés | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| OS / AOA | 11,10 | 1,34 | 0,63 |  | 13,07 |
-| ACT / Flotte logistique | 0,53 | 0,55 |  |  | 1,08 |
-| Total | 11,63 | 1,89 | 0,63 |  | 14,15 |
+| Engagements OS / AOA ACT / Flotte logistique Total Paiements associés | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total | 2010 13,07 1,08 14,15 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| OS / AOA | 11,10 | 1,34 | 0,63 | 13,07 |
+| ACT / Flotte logistique | 0,53 | 0,55 |  | 1,08 |
+| Total | 11,63 | 1,89 | 0,63 | 14,15 |
 <!-- /tableau -->
 
 <!-- p. 469 -->
@@ -18288,10 +18288,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p474-t195 pages=474 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / MDCN Total Paiements associés | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / MDCN |  | 8,16 | 10,11 | 9,63 | 27,90 |
-| Total |  | 8,16 | 10,11 | 9,63 | 27,90 |
+| Engagements ACT / MDCN Total Paiements associés | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total | 2010 27,90 27,90 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| ACT / MDCN | 8,16 | 10,11 | 9,63 | 27,90 |
+| Total | 8,16 | 10,11 | 9,63 | 27,90 |
 <!-- /tableau -->
 
 Les engagements 2010 permettent de financer les hausses économiques. SOUS-ACTION n° 58 : Frapper à distance - Armement air-sol modulaire (AASM)
@@ -18650,9 +18650,9 @@ ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement ann�
 <!-- tableau id=p482-t146 pages=482 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / CAESAR | 8,30 | 9,30 | 21,40 |  | 39,00 |
+| Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total | Engagements 2010 ACT / CAESAR 39,00 Paiements associés 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| ACT / CAESAR | 8,30 | 9,30 | 21,40 | 39,00 |
 <!-- /tableau -->
 
 Les autorisations d’engagement 2010 sont destinées à la commande du soutien initial (3 ans) des canons CAESAR et à l’engagement de hausses économiques. SOUS-ACTION n° 61 : Frapper à distance - Autres opérations
@@ -18975,20 +18975,20 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p489-t294 pages=489 -->
 5.2.1 – Au titre des exercices antérieurs à 2010  (Les engagements correspondent aux engagements comptables)
 
-| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT / VBCI | 540,48 |  |  |  |  |  |  | 540,48 |
-| ACT / VBCI - Relance | 115,90 |  |  |  |  |  |  | 115,90 |
-| Total 656,38 Paiements associés |  | * Engagements – paiements effectués au 31/12/2008 2009 2010 2011 2012 |  |  |  | Après 2012 |  | 656,38 Total |
-| ACT / VBCI |  | 286,20 | 197,58 | 45,32 | 11,24 | 0,14 |  | 540,48 |
-| ACT / VBCI - Relance |  | 72,80 | 42,39 | 0,71 |  |  |  | 115,90 |
-| Total Engagements |  | 359,00 2009 | 239,96 | 46,04 | 11,24 | 0,14 |  | 656,38 Total |
-| ACT / VBCI |  | 913,28 |  |  |  |  |  | 913,28 |
-| ACT / VBCI - Relance |  | 44,30 |  |  |  |  |  | 44,30 |
-| Total Paiements associés |  | 957,58 2009 | 957,58 2010 2011 2012 Après 2012 Total |  |  |  |  |  |
-| ACT / VBCI |  | 23,90 | 87,82 | 240,58 | 233,88 | 327,10 |  | 913,28 |
-| ACT / VBCI - Relance |  | 11,50 | 32,26 | 0,54 |  |  |  | 44,30 |
-| Total |  | 35,40 | 120,08 | 241,12 | 233,88 | 327,10 |  | 957,58 |
+| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT / VBCI | 540,48 |  |  |  |  |  | 540,48 |
+| ACT / VBCI - Relance | 115,90 |  |  |  |  |  | 115,90 |
+| Total 656,38 Paiements associés |  | * Engagements – paiements effectués au 31/12/2008 2009 2010 2011 2012 |  |  |  | Après 2012 | 656,38 Total |
+| ACT / VBCI |  | 286,20 | 197,58 | 45,32 | 11,24 | 0,14 | 540,48 |
+| ACT / VBCI - Relance |  | 72,80 | 42,39 | 0,71 |  |  | 115,90 |
+| Total Engagements |  | 359,00 2009 | 239,96 | 46,04 | 11,24 | 0,14 | 656,38 Total |
+| ACT / VBCI |  | 913,28 |  |  |  |  | 913,28 |
+| ACT / VBCI - Relance |  | 44,30 |  |  |  |  | 44,30 |
+| Total Paiements associés |  | 957,58 2009 | 957,58 2010 2011 2012 Après 2012 Total |  |  |  |  |
+| ACT / VBCI |  | 23,90 | 87,82 | 240,58 | 233,88 | 327,10 | 913,28 |
+| ACT / VBCI - Relance |  | 11,50 | 32,26 | 0,54 |  |  | 44,30 |
+| Total |  | 35,40 | 120,08 | 241,12 | 233,88 | 327,10 | 957,58 |
 <!-- /tableau -->
 
 ##### 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
@@ -19163,16 +19163,16 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p493-t370 pages=493 -->
 5.2.1 – Au titre des exercices antérieurs à 2010   (Les engagements correspondent aux engagements comptables)
 
-| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT / ARTEMIS | 132,31 |  |  |  |  |  |  | 132,31 |
-| Total 132,31 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | 2012 | Après 2012 |  | 132,31 Total |
-| ACT / ARTEMIS |  | 47,03 | 36,01 | 23,21 | 14,05 | 12,00 |  | 132,31 |
-| Total Engagements |  | 47,03 2009 | 36,01 | 23,21 | 14,05 | 12,00 |  | 132,31 Total |
-| ACT / ARTEMIS |  | 7,96 |  |  |  |  |  | 7,96 |
-| Total Paiements associés |  | 7,96 2009 | 7,96 2010 2011 2012 Après 2012 Total |  |  |  |  |  |
-| ACT / ARTEMIS |  | 0,20 | 1,12 | 6,14 | 0,10 | 0,40 |  | 7,96 |
-| Total |  | 0,20 | 1,12 | 6,14 | 0,10 | 0,40 |  | 7,96 |
+| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT / ARTEMIS | 132,31 |  |  |  |  |  | 132,31 |
+| Total 132,31 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | 2012 | Après 2012 | 132,31 Total |
+| ACT / ARTEMIS |  | 47,03 | 36,01 | 23,21 | 14,05 | 12,00 | 132,31 |
+| Total Engagements |  | 47,03 2009 | 36,01 | 23,21 | 14,05 | 12,00 | 132,31 Total |
+| ACT / ARTEMIS |  | 7,96 |  |  |  |  | 7,96 |
+| Total Paiements associés |  | 7,96 2009 | 7,96 2010 2011 2012 Après 2012 Total |  |  |  |  |
+| ACT / ARTEMIS |  | 0,20 | 1,12 | 6,14 | 0,10 | 0,40 | 7,96 |
+| Total |  | 0,20 | 1,12 | 6,14 | 0,10 | 0,40 | 7,96 |
 <!-- /tableau -->
 
 ##### 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
@@ -19277,10 +19277,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p495-t607 pages=495 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / MU 90 Total Paiements associés | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / MU 90 | 2,85 | 4,65 |  |  | 7,50 |
-| Total | 2,85 | 4,65 |  |  | 7,50 |
+| Engagements ACT / MU 90 Total Paiements associés | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total | 2010 7,50 7,50 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- |
+| ACT / MU 90 | 2,85 | 4,65 | 7,50 |
+| Total | 2,85 | 4,65 | 7,50 |
 <!-- /tableau -->
 
 <!-- p. 496 -->
@@ -19460,16 +19460,16 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p499-t372 pages=499 -->
 5.2.1 – Au titre des exercices antérieurs à 2010  (Les engagements correspondent aux engagements comptables)
 
-| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT / VHM 0 |  |  |  |  |  |  |  | 0 |
-| Total 0 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | 2012 | Après 2012 |  | 0 Total |
-| ACT / VHM |  | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| Total Engagements |  | 0 2009 | 0 | 0 | 0 | 0 |  | 0 Total |
-| ACT / VHM |  | 110,70 |  |  |  |  |  | 110,70 |
-| total Paiements associés |  | 110,70 2009 | 110,70 2010 2011 2012 Après 2012 Total |  |  |  |  |  |
-| ACT / VHM |  |  | 18,69 | 40,31 | 51,70 |  |  | 110,70 |
-| Total |  |  | 18,69 | 40,31 | 51,70 |  |  | 110,70 |
+| Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT / VHM 0 |  |  |  |  |  |  | 0 |
+| Total 0 * Engagements – paiements effectués au 31/12/2008 Paiements associés 2009 |  |  | 2010 | 2011 | 2012 | Après 2012 | 0 Total |
+| ACT / VHM |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total Engagements |  | 0 2009 | 0 | 0 | 0 | 0 | 0 Total |
+| ACT / VHM |  | 110,70 |  |  |  |  | 110,70 |
+| total Paiements associés |  | 110,70 2009 | 110,70 2010 2011 2012 Après 2012 Total |  |  |  |  |
+| ACT / VHM |  |  | 18,69 | 40,31 | 51,70 |  | 110,70 |
+| Total |  |  | 18,69 | 40,31 | 51,70 |  | 110,70 |
 <!-- /tableau -->
 
 ##### 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
@@ -20240,10 +20240,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p515-t657 pages=515 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / MICA Total Paiements associés | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / MICA |  | 10,63 | 2,00 | 12,17 | 24,80 |
-| Total |  | 10,63 | 2,00 | 12,17 | 24,80 |
+| Engagements ACT / MICA Total Paiements associés | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total | 2010 24,80 24,80 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| ACT / MICA | 10,63 | 2,00 | 12,17 | 24,80 |
+| Total | 10,63 | 2,00 | 12,17 | 24,80 |
 <!-- /tableau -->
 
 Les autorisations d’engagement 2010 couvrent les hausses économiques.
@@ -20625,10 +20625,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p525-t308 pages=525 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / MISTRAL: Rénovation à mi-vie total Paiements associés | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / MISTRAL: Rénovation à mi-vie |  | 44,19 | 20,68 | 20,12 | 84,99 |
-| total |  | 44,19 | 20,68 | 20,12 | 84,99 |
+| Engagements ACT / MISTRAL: Rénovation à mi-vie total Paiements associés | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total | 2010 84,99 84,99 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- | --- | --- |
+| ACT / MISTRAL: Rénovation à mi-vie | 44,19 | 20,68 | 20,12 | 84,99 |
+| total | 44,19 | 20,68 | 20,12 | 84,99 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 84 : Assurer la protection des forces et des sites - Frégate anti-aérienne HORIZON
@@ -20727,10 +20727,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- tableau id=p527-t432 pages=527 -->
 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)
 
-| Engagements ACT / FAA HORIZON Total Paiements associés | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total |
-| --- | --- | --- | --- | --- | --- |
-| ACT / FAA HORIZON | 11,70 |  |  |  | 11,70 |
-| Total | 11,70 |  |  |  | 11,70 |
+| Engagements ACT / FAA HORIZON Total Paiements associés | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total | 2010 11,70 11,70 2010 2011 2012 Après 2012 Total |
+| --- | --- | --- |
+| ACT / FAA HORIZON | 11,70 | 11,70 |
+| Total | 11,70 | 11,70 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 85 : Assurer la protection des forces et des sites - Système principal de missiles anti-aériens (PAAMS)

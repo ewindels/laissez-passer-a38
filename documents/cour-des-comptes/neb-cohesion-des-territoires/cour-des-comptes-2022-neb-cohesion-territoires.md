@@ -2406,16 +2406,16 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 <!-- tableau id=p085-t119 pages=85 -->
 Tableau n° 24 : budget de la CGLLS
 
-| Ressources (En M€) | Ressources (En M€) |  | Compte financier › 2021 | Budget initial 2022 | Budget initial 2022 |  | Budget rectificatif › 1 2022 |  | Budget rectificatif › 2 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Recettes globalisées |  | 437,96 |  | 454,44 |  | 441,04 |  | 436,87 |
-|  | Subvention pour charges de service public |  |  |  |  |  |  |  |  |
-|  | Autres financements de l’État |  |  |  |  |  |  |  |  |
-|  | Cotisation additionnelle versée par les organismes HLM et les SEM | 427,02 |  | 446,50 |  | 432,10 |  | 426,43 |  |
-|  | Cotisation versée par les organismes HLM et les SEM |  |  |  |  |  |  |  |  |
-|  | Autres financements publics |  |  |  |  |  |  |  |  |
-|  | Recettes propres |  | 10,94 |  | 7,94 |  | 8,94 |  | 10,44 |
-|  | Total des recettes |  | 437,96 |  | 454,44 |  | 441,04 |  | 436,87 |
+| Ressources (En M€) |  | Compte financier › 2021 | Budget initial 2022 | Budget initial 2022 |  | Budget rectificatif › 1 2022 |  | Budget rectificatif › 2 2022 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Recettes globalisées |  | 437,96 |  | 454,44 |  | 441,04 |  | 436,87 |
+| Subvention pour charges de service public |  |  |  |  |  |  |  |  |
+| Autres financements de l’État |  |  |  |  |  |  |  |  |
+| Cotisation additionnelle versée par les organismes HLM et les SEM | 427,02 |  | 446,50 |  | 432,10 |  | 426,43 |  |
+| Cotisation versée par les organismes HLM et les SEM |  |  |  |  |  |  |  |  |
+| Autres financements publics |  |  |  |  |  |  |  |  |
+| Recettes propres |  | 10,94 |  | 7,94 |  | 8,94 |  | 10,44 |
+| Total des recettes |  | 437,96 |  | 454,44 |  | 441,04 |  | 436,87 |
 <!-- /tableau -->
 
 <!-- tableau id=p085-t351 pages=85 -->

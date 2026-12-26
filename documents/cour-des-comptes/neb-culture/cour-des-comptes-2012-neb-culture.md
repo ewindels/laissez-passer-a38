@@ -1007,18 +1007,18 @@ dépenses d’investissement exécutées en 2012 se caractérisent par une dimin
 <!-- tableau id=p044-t240 pages=44 -->
 Tableau n° 18 : Evolution des dépenses d’investissement de la mission Culture entre 2009 et 2012 (en M€)
 
-|  |  | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP |  |  | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP |  |  | 2011 AE CP | 2011 AE CP | 2011 AE CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 131 |  | 3,94 |  |  |  | 6,88 |  |  |  | 9,38 |  |  |  | 11,2 |  |  |  |  | 39 | 19,58 |
-| Programme 175 |  | 181,36 |  |  |  | 197,98 |  |  |  | 243,2 |  |  |  | 266,61 |  |  |  |  | 198,03 | 191,34 |
-| Programme 224 |  | -31,91 |  |  |  | 17,56 |  |  |  | 35,25 |  |  |  | 32,33 |  |  |  |  | 44,28 | 10,98 |
-|  | Mission Culture |  | 153,39 |  |  |  | 222,42 |  |  |  | 287,83 |  |  |  | 310,14 |  |  |  | 281,31 | 221,90 |
-|  |  |  |  | LFI 2012 |  |  |  |  |  |  |  | Exécution 2012 |  |  |  |  |  |  |  |  |
-|  |  |  |  | AE |  |  |  | CP |  |  |  | AE |  |  |  | CP |  |  |  |  |
-| Programme 131 |  |  |  | 13,15 |  |  |  | 19,05 |  |  |  | 7,77 |  |  |  | 13,66 |  |  |  |  |
-| Programme 175 |  |  |  | 183,67 |  |  |  | 217,19 |  |  |  | 108,37 |  |  |  | 176,95 |  |  |  |  |
-| Programme 224 |  |  |  | 15,34 |  |  |  | 25,96 |  |  |  | 12,09 |  |  |  | 26,46 |  |  |  |  |
-|  | Mission Culture |  |  |  | 212,16 |  |  |  | 262,20 |  |  |  | 128,24 |  |  |  | 217,07 |  |  |  |
+|  |  | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP |  |  | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP |  |  | 2011 AE CP | 2011 AE CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Programme 131 |  | 3,94 |  |  |  | 6,88 |  |  |  | 9,38 |  |  |  | 11,2 |  |  |  | 39 | 19,58 |
+| Programme 175 |  | 181,36 |  |  |  | 197,98 |  |  |  | 243,2 |  |  |  | 266,61 |  |  |  | 198,03 | 191,34 |
+| Programme 224 |  | -31,91 |  |  |  | 17,56 |  |  |  | 35,25 |  |  |  | 32,33 |  |  |  | 44,28 | 10,98 |
+|  | Mission Culture |  | 153,39 |  |  |  | 222,42 |  |  |  | 287,83 |  |  |  | 310,14 |  |  | 281,31 | 221,90 |
+|  |  |  |  | LFI 2012 |  |  |  |  |  |  |  | Exécution 2012 |  |  |  |  |  |  |  |
+|  |  |  |  | AE |  |  |  | CP |  |  |  | AE |  |  |  | CP |  |  |  |
+| Programme 131 |  |  |  | 13,15 |  |  |  | 19,05 |  |  |  | 7,77 |  |  |  | 13,66 |  |  |  |
+| Programme 175 |  |  |  | 183,67 |  |  |  | 217,19 |  |  |  | 108,37 |  |  |  | 176,95 |  |  |  |
+| Programme 224 |  |  |  | 15,34 |  |  |  | 25,96 |  |  |  | 12,09 |  |  |  | 26,46 |  |  |  |
+|  | Mission Culture |  |  |  | 212,16 |  |  |  | 262,20 |  |  |  | 128,24 |  |  |  | 217,07 |  |  |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données ministère de la culture et de la communication ; les données ne concernent que le titre 5 et sont comptabilisées en intégrant les fonds de concours ; en raison des changements de périmètre intervenus en 2011, les données d’exécution retenues pour les exercices 2009 et 2010 sont pro forma 2011.
@@ -1065,24 +1065,24 @@ Sans être abandonnés, plusieurs autres projets d’investissement majeurs ont 
 <!-- tableau id=p046-t221 pages=46 -->
 Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-2015 en vue du financement des principaux projets d’investissement et des coûts de fonctionnement associés (en M€)
 
-|  | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Opéra-comique |  | 3,4 | 9,2 |  | 0 | 0,8 |
-| Palais de Tokyo |  | 26 | 26 |  | 18 | 18 |
-| Philharmonie de Paris |  | 25,4 | 86,26 |  | 48,4 | 99,73 |
-| TN Chaillot |  | 1,5 | 12 |  | 1,5 | 8,99 |
-| CNAC-GP |  | 29,74 | 34,38 |  | 29,74 | 32,08 |
-| Grand Palais |  | 56,5 | 36,5 |  | 50 | 5 |
-| MuCEM |  | 67,33 | 78,84 |  | 67,05 | 79,48 |
-| Musée Picasso |  | 15 | 22,8 |  | 15,3 | 23,1 |
-| Pierrefitte |  | 35,48 | 39,82 |  | 27,33 | 32,36 |
-| Richelieu |  | 0 | 20,42 |  | 0 | 3 |
-| Rodin |  | 14 | 7 |  | 0 | 0,8 |
-| Versailles |  | 69 | 60 |  | 60 | 42 |
-| Investissements écoles |  | 221,77 | 197,54 |  | 64,16 | 69,32 |
-| Fonctionnement écoles |  | 134,39 | 134,39 |  | 123,63 | 123,63 |
-| Total écoles |  | 356,16 | 331,93 |  | 187,79 | 192,95 |
-| Total |  | 699,51 | 765,15 |  | 505,11 | 538,29 |
+|  | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP |
+| --- | --- | --- | --- | --- |
+| Opéra-comique | 3,4 | 9,2 | 0 | 0,8 |
+| Palais de Tokyo | 26 | 26 | 18 | 18 |
+| Philharmonie de Paris | 25,4 | 86,26 | 48,4 | 99,73 |
+| TN Chaillot | 1,5 | 12 | 1,5 | 8,99 |
+| CNAC-GP | 29,74 | 34,38 | 29,74 | 32,08 |
+| Grand Palais | 56,5 | 36,5 | 50 | 5 |
+| MuCEM | 67,33 | 78,84 | 67,05 | 79,48 |
+| Musée Picasso | 15 | 22,8 | 15,3 | 23,1 |
+| Pierrefitte | 35,48 | 39,82 | 27,33 | 32,36 |
+| Richelieu | 0 | 20,42 | 0 | 3 |
+| Rodin | 14 | 7 | 0 | 0,8 |
+| Versailles | 69 | 60 | 60 | 42 |
+| Investissements écoles | 221,77 | 197,54 | 64,16 | 69,32 |
+| Fonctionnement écoles | 134,39 | 134,39 | 123,63 | 123,63 |
+| Total écoles | 356,16 | 331,93 | 187,79 | 192,95 |
+| Total | 699,51 | 765,15 | 505,11 | 538,29 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après données ministère de la culture et de la communication

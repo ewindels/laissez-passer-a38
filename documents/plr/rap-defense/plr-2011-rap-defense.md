@@ -2397,12 +2397,12 @@ AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 <!-- tableau id=p064-t415 pages=64 -->
 ÉCHÉANCIER DES PAIEMENTS
 
-| OS | PLF/PLR | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › >2013 | Paiements (M€) › Total | Paiements (M€) › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | PLF | 134,68 | 214,33 | 225,93 | 100,67 | 18,95 | 3,46 |  | 349,01 |
-| ADM |  |  |  |  |  |  |  |  |  |
-| › | PLR | 169,83 | 268,92 | 287,13 | 122,31 | 12,47 | 16,84 |  | 438,75 |
-| Total écarts |  | 35,14 | 54,59 | 61,20 | 21,64 | -6,48 | 13,38 |  | 89,73 |
+| OS | PLF/PLR | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › >2013 | Paiements (M€) › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | PLF | 134,68 | 214,33 | 225,93 | 100,67 | 18,95 | 3,46 | 349,01 |
+| ADM |  |  |  |  |  |  |  |  |
+| › | PLR | 169,83 | 268,92 | 287,13 | 122,31 | 12,47 | 16,84 | 438,75 |
+| Total écarts |  | 35,14 | 54,59 | 61,20 | 21,64 | -6,48 | 13,38 | 89,73 |
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 31 : Renseignement extérieur
@@ -10582,38 +10582,38 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p265-t391 pages=265 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) | (en millions d’euros) |  |
-| --- | --- | --- | --- |
-| Socle Exécution 2010 retraitée |  | 730,1 |  |
-| › Exécution 2010 hors CAS Pensions |  | 771,4 |  |
-| › Changements de périmètre du programme 2011/2010 |  | 37,5 |  |
-| › Débasage/rebasage dépenses non reconductibles |  | -78,7 |  |
-| Impact du schéma d'emplois |  | -3,9 |  |
-| › EAP schéma d'emplois de l’année n-1 |  | -2,6 |  |
-| › Schéma d'emplois de l’année n |  | -1,3 |  |
-| Mesures catégorielles |  | 5,4 |  |
-| Mesures générales |  | 1,5 |  |
-| › EAP augmentation du point d'indice de l’année n-1 |  | 1 |  |
-| › Augmentation du point d'indice de l’année n |  | 0 |  |
-| › GIPA |  | 0,4 |  |
-| › Mesures bas salaires |  | 0,1 |  |
-| GVT solde |  | 0,1 |  |
-| › GVT positif |  | 8,1 |  |
-| › GVT négatif |  | -8 |  |
-| Autres |  | 87,5 |  |
-| Total |  | 820,6 |  |
-| Autres |  |  |  |
-| › Revalorisation des OE |  | 507 | 362 |
-| › IDV |  | 43 362 | 778 |
-| › Indemnité aide à la création d'entreprise |  | 373 | 503 |
-| › Prime de restructuration de service |  | 17 116 | 005 |
-| › Indemnité temporaire de mobilité |  | 151 | 629 |
-| › Complément spécial de restructuration |  | 9 690 | 646 |
-| › Indemnité de conversion |  | 6 653 | 882 |
-| › Allocation d'aide à la mobilité du conjoint |  | 811 | 965 |
-| › Complément exceptionnel de restructuration |  | 3 475 | 219 |
-| › Complément indemnitaire |  |  | - |
-| › DAD |  | 4 912 | 853 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |  |
+| --- | --- | --- |
+| Socle Exécution 2010 retraitée | 730,1 |  |
+| › Exécution 2010 hors CAS Pensions | 771,4 |  |
+| › Changements de périmètre du programme 2011/2010 | 37,5 |  |
+| › Débasage/rebasage dépenses non reconductibles | -78,7 |  |
+| Impact du schéma d'emplois | -3,9 |  |
+| › EAP schéma d'emplois de l’année n-1 | -2,6 |  |
+| › Schéma d'emplois de l’année n | -1,3 |  |
+| Mesures catégorielles | 5,4 |  |
+| Mesures générales | 1,5 |  |
+| › EAP augmentation du point d'indice de l’année n-1 | 1 |  |
+| › Augmentation du point d'indice de l’année n | 0 |  |
+| › GIPA | 0,4 |  |
+| › Mesures bas salaires | 0,1 |  |
+| GVT solde | 0,1 |  |
+| › GVT positif | 8,1 |  |
+| › GVT négatif | -8 |  |
+| Autres | 87,5 |  |
+| Total | 820,6 |  |
+| Autres |  |  |
+| › Revalorisation des OE | 507 | 362 |
+| › IDV | 43 362 | 778 |
+| › Indemnité aide à la création d'entreprise | 373 | 503 |
+| › Prime de restructuration de service | 17 116 | 005 |
+| › Indemnité temporaire de mobilité | 151 | 629 |
+| › Complément spécial de restructuration | 9 690 | 646 |
+| › Indemnité de conversion | 6 653 | 882 |
+| › Allocation d'aide à la mobilité du conjoint | 811 | 965 |
+| › Complément exceptionnel de restructuration | 3 475 | 219 |
+| › Complément indemnitaire |  | - |
+| › DAD | 4 912 | 853 |
 <!-- /tableau -->
 
 <!-- p. 266 -->
@@ -11234,22 +11234,22 @@ Le marché de facility management au profit du site d’Arcueil a été notifié
 <!-- tableau id=p279-t224 pages=279 -->
 PÉRIMÈTRE CONSOLIDÉ à fin 2011 : 21 emprises d’administration centrale de la Défense soumises à un loyer bugétaire.
 
-| Nature | Repère | Libellé | Unité |  | Administration centrale | Administration centrale | Services déconcentrés | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Surface | 1 | SHON du parc | m² | 430 861 |  |  |  |  |  |
-| + | 2 | SUB du parc | m² | 357 146 |  |  |  |  |  |
-| + | 3 | SUN du parc | m² | 218 375 |  |  |  |  |  |
-| + | 4 | SUB du parc domanial | m² | 357 146 |  |  |  |  |  |
-|  | 5 | Ratio SUB / SHON | % | 82,89 |  |  |  |  |  |
-| Occupation | 6 | Effectifs occupants | nb | 18 068 |  |  |  |  |  |
-| + | 7 | Ratio SUN/Effectif occupant | m²/Effectif physique | 12,09 |  |  |  |  |  |
-| + | 8 | Coût de l’entretien courant | € | 3 769 998 |  |  |  |  |  |
-| + | 9 | Ratio pondéré entretien courant /SUB | €/m² | 10,56 |  |  |  |  |  |
-| Entretien lourd | 10 | Coût de l’entretien lourd (parc domanial et quasi-propriété) | € | AE |  | 8 580 738 | AE |  | AE |
-| + |  |  |  | CP |  | 7 807 402 | CP |  | CP |
-| + | 11 | Ratio pondéré entretien lourd /SUB (parc domanial et quasi-propriété) | €/m² | AE |  | 24,02 | AE |  | AE |
-| + |  |  |  | CP |  | 21,86 | CP |  | CP |
-|  | 12 | Coût des travaux structurants | € |  |  |  |  |  |  |
+| Nature | Repère | Libellé | Unité |  | Administration centrale | Services déconcentrés | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Surface | 1 | SHON du parc | m² | 430 861 |  |  |  |
+| + | 2 | SUB du parc | m² | 357 146 |  |  |  |
+| + | 3 | SUN du parc | m² | 218 375 |  |  |  |
+| + | 4 | SUB du parc domanial | m² | 357 146 |  |  |  |
+|  | 5 | Ratio SUB / SHON | % | 82,89 |  |  |  |
+| Occupation | 6 | Effectifs occupants | nb | 18 068 |  |  |  |
+| + | 7 | Ratio SUN/Effectif occupant | m²/Effectif physique | 12,09 |  |  |  |
+| + | 8 | Coût de l’entretien courant | € | 3 769 998 |  |  |  |
+| + | 9 | Ratio pondéré entretien courant /SUB | €/m² | 10,56 |  |  |  |
+| Entretien lourd | 10 | Coût de l’entretien lourd (parc domanial et quasi-propriété) | € | AE | 8 580 738 | AE | AE |
+| + |  |  |  | CP | 7 807 402 | CP | CP |
+| + | 11 | Ratio pondéré entretien lourd /SUB (parc domanial et quasi-propriété) | €/m² | AE | 24,02 | AE | AE |
+| + |  |  |  | CP | 21,86 | CP | CP |
+|  | 12 | Coût des travaux structurants | € |  |  |  |  |
 <!-- /tableau -->
 
 Niveaux financiers :   Source SPAC (sur P. 212 Action 4 "Politique immobilière" et P.309 "Entretien des bâtiments de l'État")

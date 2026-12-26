@@ -2984,14 +2984,14 @@ Tableau 17 : Nombre de dépistages pour 1 000 affiliés au régime général, 
 <!-- tableau id=p082-t398 pages=82 -->
 entre septembre 2024 et décembre 2025
 
-|  | Tests chlamydia et/ou gonorrhée | Tests syphilis | Tests syphilis | Tests hépatite B (VHB(a)) | Tests hépatite B (VHB(a)) | Tests VIH(b) | Tests VIH(b) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Guadeloupe | 42 |  | 47 |  | 44 |  | 51 |
-| Guyane | 10 |  | 11 |  | 9 |  | 14 |
-| Martinique | 19 |  | 20 |  | 19 |  | 27 |
-| Mayotte | 6 |  | 7 |  | 5 |  | 9 |
-| Réunion | 60 |  | 82 |  | 71 |  | 83 |
-| France entière | 17 |  | 23 |  | 19 |  | 33 |
+|  | Tests chlamydia et/ou gonorrhée | Tests syphilis | Tests hépatite B (VHB(a)) | Tests VIH(b) |
+| --- | --- | --- | --- | --- |
+| Guadeloupe | 42 | 47 | 44 | 51 |
+| Guyane | 10 | 11 | 9 | 14 |
+| Martinique | 19 | 20 | 19 | 27 |
+| Mayotte | 6 | 7 | 5 | 9 |
+| Réunion | 60 | 82 | 71 | 83 |
+| France entière | 17 | 23 | 19 | 33 |
 <!-- /tableau -->
 
 Densité : Nombre de personnes avec un test / nombre d’affiliés au régime général au sens strict pour 1 000 habitants (a) VHB : virus de l’hépatite B ; (b) VIH : virus de l’immunodéficience humaine
@@ -4014,16 +4014,16 @@ Tableau 22 : Estimation des prises en charge moyennes pour l’Assurance Maladie
 <!-- tableau id=p113-t532 pages=113 -->
 HAD
 
-| Structure |  | Soins médicaux et de | Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) | Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) | Soins de longue durée (SLD) | Soins de longue durée (SLD) | Hospitalisation à domicile (HAD) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | réadaptation (SMR) – polyvalent ou gériatrique |  |  |  |  |  |
-|  |  | (sans acte) |  |  |  |  |  |
-| › Montant | 240 €/jour (Assurance Maladie) 23 €/jour (Forfait hospitalier journalier254) |  |  | 60 €/jour (Assurance Maladie – dotation |  | 80 €/jour (Assurance | 200 €/jour Tarifs médecine, chirurgie, obstétrique (MCO) et HAD |
-| › |  |  |  | soin) |  | Maladie) |  |
-| ›› |  |  |  | 70 €/jour (Hébergement/dépendance) |  | 70 €/jour |  |
-| › |  |  |  | Prix mensuel calculé sur la base du prix |  | (Hébergement/dépendance) |  |
-| › |  |  |  | hébergement par jour x 30 jours + tarif |  | Hébergement à la charge |  |
-| › |  |  |  | dépendance |  | des patients |  |
+| Structure |  | Soins médicaux et de | Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) | Soins de longue durée (SLD) | Hospitalisation à domicile (HAD) |
+| --- | --- | --- | --- | --- | --- |
+|  |  | réadaptation (SMR) – polyvalent ou gériatrique |  |  |  |
+|  |  | (sans acte) |  |  |  |
+| › Montant | 240 €/jour (Assurance Maladie) 23 €/jour (Forfait hospitalier journalier254) |  | 60 €/jour (Assurance Maladie – dotation | 80 €/jour (Assurance | 200 €/jour Tarifs médecine, chirurgie, obstétrique (MCO) et HAD |
+| › |  |  | soin) | Maladie) |  |
+| ›› |  |  | 70 €/jour (Hébergement/dépendance) | 70 €/jour |  |
+| › |  |  | Prix mensuel calculé sur la base du prix | (Hébergement/dépendance) |  |
+| › |  |  | hébergement par jour x 30 jours + tarif | Hébergement à la charge |  |
+| › |  |  | dépendance | des patients |  |
 <!-- /tableau -->
 
 Sources : Données de l’Agence technique de l’information sur l’hospitalisation (Atih) et portail pour-les-personnes-agees.gouv.fr255.
@@ -4344,20 +4344,20 @@ Tableau 27 : Caractéristiques de l’ensemble des établissement d’hébergeme
 <!-- tableau id=p123-t090 pages=123 -->
 et 2024
 
-|  |  | Total | Tous Ehpad › Total | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec un recours médian | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | (entre |  |  |
-|  |  |  |  |  |  | 26,7 % et |  |  |
-|  |  |  |  |  |  | 29,6 %) |  |  |
-| % Ehpad ZIP(a) |  |  | 29,6 % |  | 28,1 % | 28,5 % |  | 33,7 % |
-| % Ehpad ZAC(b) |  |  | 42,1 % |  | 42,9 % | 44,7 % |  | 40,2 % |
-| % Ehpad ZAR(c) |  |  | 6,5 % |  | 6,2 % | 5,0 % |  | 7,9 % |
-|  | % Ehpad hors zonage |  | 21,7 % |  | 22,7 % | 21,8 % |  | 18,1 % |
-| › Nombre médian de résidents |  |  | 92 |  | 92 | 90 |  | 86 |
-| ›› | Âge moyen des résidents |  | 87,6 |  | 87,1 | 87,8 |  | 87,4 |
-| Pourcentage de résidents polypathologiques |  |  | 79,3 % |  | 71,8 % | 79,5 % |  | 83,7 % |
-| › | Nombre moyen de pathologies par résident |  | 2,8 |  | 2,5 | 2,8 |  | 3,0 |
-| ›› Nombre moyen de pathologies par résident avec polypathologies |  |  | 3,3 |  | 3,2 | 3,3 |  | 3,4 |
+|  |  | Total | Tous Ehpad › Total | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec un recours médian | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | (entre |  |
+|  |  |  |  |  | 26,7 % et |  |
+|  |  |  |  |  | 29,6 %) |  |
+| % Ehpad ZIP(a) |  |  | 29,6 % | 28,1 % | 28,5 % | 33,7 % |
+| % Ehpad ZAC(b) |  |  | 42,1 % | 42,9 % | 44,7 % | 40,2 % |
+| % Ehpad ZAR(c) |  |  | 6,5 % | 6,2 % | 5,0 % | 7,9 % |
+|  | % Ehpad hors zonage |  | 21,7 % | 22,7 % | 21,8 % | 18,1 % |
+| › Nombre médian de résidents |  |  | 92 | 92 | 90 | 86 |
+| ›› | Âge moyen des résidents |  | 87,6 | 87,1 | 87,8 | 87,4 |
+| Pourcentage de résidents polypathologiques |  |  | 79,3 % | 71,8 % | 79,5 % | 83,7 % |
+| › | Nombre moyen de pathologies par résident |  | 2,8 | 2,5 | 2,8 | 3,0 |
+| ›› Nombre moyen de pathologies par résident avec polypathologies |  |  | 3,3 | 3,2 | 3,3 | 3,4 |
 <!-- /tableau -->
 
 (a) ZIP : zone d’intervention prioritaire ; (b) ZAC : zone d’action complémentaire ; (c) ZAR : zone d’accompagnement régional
@@ -7607,20 +7607,20 @@ Aux Pays-Bas, il existe une « liste principale » d’indications courantes pou
 <!-- tableau id=p225-t310 pages=225 -->
 Tableau 53 : Pays-Bas – Pathologies prises en charge à partir de la 21e séance
 
-| Troubles du système nerveux | Troubles du système nerveux | Troubles musculosquelettiques | Autres troubles |
-| --- | --- | --- | --- |
-|  | - Malformation congénitale du système nerveux central | - Malformation congénitale - Maladies du collagène - Fractures osseuses (durée maximum : 6 mois) - Fracture osseuse due au morbus de Kahler, aux métastases osseuses ou au morbus Paget - Capsulite rétractile (durée maximum : 12 mois) - Spondylose hyperostotique (morbus Forestier) - Ostéochondrose juvénile - Instabilité pelvienne post-partum (jusqu’à 3 mois) - Scoliose progressive - Dystrophie réflexe - État postamputation - Coup du lapin d’une durée de traitement allant de 3 à 6 mois | - Malformation congénitale des voies respiratoires - Pneumopathie interstitielle diffuse en cas d’insuffisance ventilatoire ou de trouble de la diffusion - Tissu cicatriciel de la peau, après un traumatisme ou non - Lymphœdème - Maladie artérielle périphérique au stade 3 de la classification de Fontaine avec une durée de traitement allant jusqu’à 12 mois - Accompagnement du retour à domicile jusqu’à 12 mois. - Tumeurs des tissus mous avec une durée de traitement allant jusqu’à 2 ans après la radiothérapie |
-|  | - Maladie cérébelleuse |  |  |
-|  | - Accident vasculaire cérébral (AVC) |  |  |
-|  | - Maladie extrapyramidale |  |  |
-|  | - Retard moteur ou trouble du développement du système nerveux, enfant âgé de moins de 17 ans |  |  |
-|  | - Sclérose en plaques (SEP) |  |  |
-|  | - Myasthénie grave (MG) |  |  |
-|  | - Trouble des nerfs périphériques en cas d’insuffisance motrice |  |  |
-|  | - Syndrome radiculaire avec déficit moteur avec une durée de traitement allant jusqu’à 3 mois |  |  |
-|  | - Trouble de la moelle épinière |  |  |
-|  | - Maladie musculaire |  |  |
-|  | - Perte de fonction due à une tumeur au cerveau ou à la moelle épinière ou à une lésion cérébrale |  |  |
+| Troubles du système nerveux | Troubles musculosquelettiques | Autres troubles |
+| --- | --- | --- |
+| - Malformation congénitale du système nerveux central | - Malformation congénitale - Maladies du collagène - Fractures osseuses (durée maximum : 6 mois) - Fracture osseuse due au morbus de Kahler, aux métastases osseuses ou au morbus Paget - Capsulite rétractile (durée maximum : 12 mois) - Spondylose hyperostotique (morbus Forestier) - Ostéochondrose juvénile - Instabilité pelvienne post-partum (jusqu’à 3 mois) - Scoliose progressive - Dystrophie réflexe - État postamputation - Coup du lapin d’une durée de traitement allant de 3 à 6 mois | - Malformation congénitale des voies respiratoires - Pneumopathie interstitielle diffuse en cas d’insuffisance ventilatoire ou de trouble de la diffusion - Tissu cicatriciel de la peau, après un traumatisme ou non - Lymphœdème - Maladie artérielle périphérique au stade 3 de la classification de Fontaine avec une durée de traitement allant jusqu’à 12 mois - Accompagnement du retour à domicile jusqu’à 12 mois. - Tumeurs des tissus mous avec une durée de traitement allant jusqu’à 2 ans après la radiothérapie |
+| - Maladie cérébelleuse |  |  |
+| - Accident vasculaire cérébral (AVC) |  |  |
+| - Maladie extrapyramidale |  |  |
+| - Retard moteur ou trouble du développement du système nerveux, enfant âgé de moins de 17 ans |  |  |
+| - Sclérose en plaques (SEP) |  |  |
+| - Myasthénie grave (MG) |  |  |
+| - Trouble des nerfs périphériques en cas d’insuffisance motrice |  |  |
+| - Syndrome radiculaire avec déficit moteur avec une durée de traitement allant jusqu’à 3 mois |  |  |
+| - Trouble de la moelle épinière |  |  |
+| - Maladie musculaire |  |  |
+| - Perte de fonction due à une tumeur au cerveau ou à la moelle épinière ou à une lésion cérébrale |  |  |
 <!-- /tableau -->
 
 Source : Nederlandse Zorgautoriteit (NZa), autorité néerlandaise de soins de santé, 2026.

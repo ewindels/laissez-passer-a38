@@ -601,14 +601,14 @@ transferts de crédits de la mission Outre-mer (en M€)
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 <!-- tableau id=p025-t114 pages=25 -->
-| Référence | Mouvements | Mouvements | Mouvements | Mouvements | Objet du transfert |
-| --- | --- | --- | --- | --- | --- |
-|  | 50,00 | 50,00 |  | P123 | Dotation budgétaire au conseil départemental de Mayotte |
-| Loi n°2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 | 2,00 | 0,00 |  | P123 | Extension de l'expérimentation prise en charge par l'État de la collecte des sargasses |
-|  | 0,00 | -11,30 |  | P123 | Dégel de la réserve de précaution |
-|  | 409,20 | 433,40 |  | P138 | Hausse du cout des exonérations de cotisations sociales patronales |
-|  | 524,50 | 535,40 |  |  |  |
-| TOTAL | 521,02 | 532,19 |  |  |  |
+| Référence | Mouvements | Mouvements | Mouvements | Objet du transfert |
+| --- | --- | --- | --- | --- |
+|  | 50,00 | 50,00 | P123 | Dotation budgétaire au conseil départemental de Mayotte |
+| Loi n°2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 | 2,00 | 0,00 | P123 | Extension de l'expérimentation prise en charge par l'État de la collecte des sargasses |
+|  | 0,00 | -11,30 | P123 | Dégel de la réserve de précaution |
+|  | 409,20 | 433,40 | P138 | Hausse du cout des exonérations de cotisations sociales patronales |
+|  | 524,50 | 535,40 |  |  |
+| TOTAL | 521,02 | 532,19 |  |  |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données DGOM

@@ -1091,19 +1091,19 @@ Par ailleurs, Eramet a obtenu un cran de soutien auprès de Moody’s en mars 
 <!-- tableau id=p044-t528 pages=44 -->
 Figure  10. Crans de soutien accordés par les agences de notation du fait de la présence de l’État, au 30 juin 2026
 
-| EDF | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | Notation de crédit finale BBB+ | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Notation de crédit sans soutien BBB- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale BBB+ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Groupe La Poste | BBB | 3 |  | A | - | - | BBB+ | 3 | A+ |
-| Orano | BB | 3 |  | BBB | - | - | - | - | - |
-| SNCF | BBB+ | 2 |  | A | A3 | A1 | A | 1 | A+ |
-| RTE | BBB | 2 |  | A- | - | - | - | - | - |
-| RATP | - | Même notation que l’État français |  | A+ | A2 | Aa3 | - | - | - |
-| Thales | A- | - |  | A- | Baa1 | A2 | - | - | - |
-| Eramet | - | - |  | - | B3 | B2 | B | - | B |
-| Eutelsat | - | - |  | - | B1 | Ba3 | BB- | 1 | BB |
-| Airbus | A+ | - |  | A+ | A2 | A1 | A | - | A |
-| Orange | BBB+ | - |  | BBB+ | Baa2 | Baa1 | BBB+ | - | BBB+ |
-| Bpifrance | - | - |  | - | - | Aa3 | - | Même notation que l’État français | A+ |
+| EDF | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | Notation de crédit finale BBB+ | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Notation de crédit sans soutien BBB- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale BBB+ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Groupe La Poste | BBB | 3 | A | - | - | BBB+ | 3 | A+ |
+| Orano | BB | 3 | BBB | - | - | - | - | - |
+| SNCF | BBB+ | 2 | A | A3 | A1 | A | 1 | A+ |
+| RTE | BBB | 2 | A- | - | - | - | - | - |
+| RATP | - | Même notation que l’État français | A+ | A2 | Aa3 | - | - | - |
+| Thales | A- | - | A- | Baa1 | A2 | - | - | - |
+| Eramet | - | - | - | B3 | B2 | B | - | B |
+| Eutelsat | - | - | - | B1 | Ba3 | BB- | 1 | BB |
+| Airbus | A+ | - | A+ | A2 | A1 | A | - | A |
+| Orange | BBB+ | - | BBB+ | Baa2 | Baa1 | BBB+ | - | BBB+ |
+| Bpifrance | - | - | - | - | Aa3 | - | Même notation que l’État français | A+ |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -5021,19 +5021,19 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- tableau id=p157-t496 pages=157 -->
-|  | Entreprises | Taux de féminisation des administrateurs | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
-| --- | --- | --- | --- | --- | --- |
-| AIRBUS |  |  | 42% | Non applicable | Droit NL |
-| › ADP |  |  | 42% | AG 2017 | code de commerce 40% |
-| › Air France KLM |  |  | 40% | AG 2017 | code de commerce 40% |
-| › ERAMET |  |  | 53% | AG 2017 | code de commerce 40% |
-| › ENGIE |  |  | 45% | AG 2017 | code de commerce 40% |
-| › EUTELSAT |  |  | 42% | AG 2017 | code de commerce 40% |
-| › FDJ |  |  | 50% | AG 2017 | code de commerce 40% |
-| › ORANGE |  |  | 45% | AG 2017 | code de commerce 40% |
-| › RENAULT |  |  | 50% | AG 2017 | code de commerce 40% |
-| › SAFRAN |  |  | 42% | AG 2017 | code de commerce 40% |
-| › THALES |  |  | 50% | AG 2017 | code de commerce 40% |
+|  | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
+| --- | --- | --- | --- | --- |
+| AIRBUS |  | 42% | Non applicable | Droit NL |
+| › ADP |  | 42% | AG 2017 | code de commerce 40% |
+| › Air France KLM |  | 40% | AG 2017 | code de commerce 40% |
+| › ERAMET |  | 53% | AG 2017 | code de commerce 40% |
+| › ENGIE |  | 45% | AG 2017 | code de commerce 40% |
+| › EUTELSAT |  | 42% | AG 2017 | code de commerce 40% |
+| › FDJ |  | 50% | AG 2017 | code de commerce 40% |
+| › ORANGE |  | 45% | AG 2017 | code de commerce 40% |
+| › RENAULT |  | 50% | AG 2017 | code de commerce 40% |
+| › SAFRAN |  | 42% | AG 2017 | code de commerce 40% |
+| › THALES |  | 50% | AG 2017 | code de commerce 40% |
 <!-- /tableau -->
 
 <!-- p. 158 -->

@@ -9752,35 +9752,35 @@ La progression de la CSG assise sur les revenus du patrimoine est attendue à +8
 <!-- tableau id=p221-t087 pages=221 -->
 Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
-| en points |  |  |  |  |  |  | 2021 | 2021 | 2021 | 2021 | 2022 | 2022 |  |  | 2023 | 2023 | 2023 | (p) | (p) | (p) |  | en points | en points › 2024 | en points › (p) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Charges nettes |  |  |  |  |  |  |  |  |  | 0,7 |  |  | -6,4 |  |  |  |  |  | 8,0 |  |  |  |  | 6,0 |
-| › Prises en charge de cotisations chômage |  |  |  |  |  |  |  |  |  | 1,3 |  |  | -7,4 |  |  |  |  |  |  | 5,7 |  |  |  | 3,1 |
-| › Prises en charge de cotisations maladie |  |  |  |  |  |  |  |  |  | -0,7 |  |  |  | 1,2 |  |  |  |  |  | 0,7 |  |  |  | 0,9 |
-| › Prises en charge de cotisations au titre des stagiaires |  |  |  |  |  |  |  |  |  | 0,2 |  |  |  | 0,1 |  |  |  |  |  | 0,1 |  |  |  | 0,0 |
-| › Prises en charge de cotisations au titre des apprentis |  |  |  |  |  |  |  |  |  | 1,0 |  |  | -0,8 |  |  |  |  |  |  | 0,0 |  |  |  | 0,0 |
-| › Prises en charge de cotisations au titre de l'activité partielle |  |  |  |  |  |  |  |  |  | -0,8 |  |  | -0,5 |  |  |  |  |  |  | 0,0 |  |  |  | 0,0 |
-| › Transferts régimes complémentaires |  |  |  |  |  |  |  |  |  | -0,2 |  |  |  | 0,0 |  |  |  |  |  | 0,1 |  |  |  | 0,1 |
-| › Prises en charge de prestations au titre du minimum contributif |  |  |  |  |  |  |  |  |  | 0,0 |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |  |  | 0,0 |
-| › Prises en charge de prestation au titre du minimum vieillesse |  |  |  |  |  |  |  |  |  | 0,1 |  |  |  | 0,9 |  |  |  |  |  | 1,4 |  |  |  | 1,9 |
-| › Autres charges nettes (dont cotisations pour | stagiaires et apprentis) |  |  |  |  |  |  |  |  | -0,2 |  |  | -0,1 |  |  |  |  |  |  | 0,1 |  |  |  | 0,0 |
-| Produits nets |  |  |  |  |  |  |  |  |  | 6,3 |  |  | 9,2 |  |  |  |  |  | 4,9 |  |  |  |  | 5,3 |
-| Capital |  |  |  |  |  |  |  | -8,8 |  |  | 7,0 |  |  |  |  |  | 3,1 |  |  |  |  |  | 3,5 |  |
-| dont CSG sur les revenus du capital |  |  |  |  |  |  |  | -8,8 |  |  |  | 6,9 |  |  |  |  |  | 3,1 |  |  |  |  | 3,5 |  |
-| dont prélèvement social et de solidarité sur | les revenus du capital |  |  |  |  |  |  |  | 0,1 |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
-| › CSG sur revenus d'activité, de remplacement et autres |  |  |  |  |  |  |  | 15,1 |  |  | 2,4 |  |  |  |  |  | 1,8 |  |  |  |  |  | 1,9 |  |
-| › Autres ITACS |  |  |  |  |  |  |  | 0,0 |  |  | 0,0 |  |  |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
-| › Charges liées au recouvrement |  |  |  |  |  |  |  | 0,1 |  |  | -0,2 |  |  |  |  |  | -0,1 |  |  |  |  |  | -0,1 |  |
-| › Autres produits nets dont avantages de retraite et de préretraite |  |  |  |  |  |  |  | -0,1 |  |  | 0,1 |  |  |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
-| Source : DSS/SDEPF/6A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Graphique 1 ● Prises en charge de cotisations et |  |  |  |  | de prestations (dont |  |  |  |  |  |  | le |  | minimum |  |  |  |  |  | contributif |  |  |  |  |
-| jusqu’en 2019) par le FSV (2011-2024) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | en milliards |  | d’euros |
-| En millards d'euros 20,0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 15,0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 12,9 11,4 12,2 10,5 10,0 |  | 13,0 | 13,2 | 13,5 |  | 13,5 | 13,7 |  |  | 14,8 | 14,9 |  |  | 13,5 |  |  | 14,7 |  |  |  | 15,5 |  |  |  |
-| 5,0 6,6 7,1 7,1 7,3 0,0 2011 2012 2013 2014 |  | 7,1 2015 | 6,7 2016 | 5,6 2017 |  | 4,9 2018 | 4,4 2019 |  |  | 3,9 2020 | 4,0 2021 |  |  | 4,1 2022 |  | 4,4 2023 (p) |  |  |  | 4,7 2024 (p) |  |  |  |  |
-| dont prises en charge de prestations au titre du MICO |  |  |  |  | Total des |  | prises en charges |  |  |  | de prestations nettes |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des prises en charge de cotisations |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| en points |  |  |  |  |  |  | 2021 | 2021 | 2021 | 2021 | 2022 | 2022 |  |  | 2023 | 2023 | (p) | (p) | (p) |  | en points | en points › 2024 | en points › (p) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Charges nettes |  |  |  |  |  |  |  |  |  | 0,7 |  |  | -6,4 |  |  |  |  | 8,0 |  |  |  |  | 6,0 |
+| › Prises en charge de cotisations chômage |  |  |  |  |  |  |  |  |  | 1,3 |  |  | -7,4 |  |  |  |  |  | 5,7 |  |  |  | 3,1 |
+| › Prises en charge de cotisations maladie |  |  |  |  |  |  |  |  |  | -0,7 |  |  |  | 1,2 |  |  |  |  | 0,7 |  |  |  | 0,9 |
+| › Prises en charge de cotisations au titre des stagiaires |  |  |  |  |  |  |  |  |  | 0,2 |  |  |  | 0,1 |  |  |  |  | 0,1 |  |  |  | 0,0 |
+| › Prises en charge de cotisations au titre des apprentis |  |  |  |  |  |  |  |  |  | 1,0 |  |  | -0,8 |  |  |  |  |  | 0,0 |  |  |  | 0,0 |
+| › Prises en charge de cotisations au titre de l'activité partielle |  |  |  |  |  |  |  |  |  | -0,8 |  |  | -0,5 |  |  |  |  |  | 0,0 |  |  |  | 0,0 |
+| › Transferts régimes complémentaires |  |  |  |  |  |  |  |  |  | -0,2 |  |  |  | 0,0 |  |  |  |  | 0,1 |  |  |  | 0,1 |
+| › Prises en charge de prestations au titre du minimum contributif |  |  |  |  |  |  |  |  |  | 0,0 |  |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  | 0,0 |
+| › Prises en charge de prestation au titre du minimum vieillesse |  |  |  |  |  |  |  |  |  | 0,1 |  |  |  | 0,9 |  |  |  |  | 1,4 |  |  |  | 1,9 |
+| › Autres charges nettes (dont cotisations pour | stagiaires et apprentis) |  |  |  |  |  |  |  |  | -0,2 |  |  | -0,1 |  |  |  |  |  | 0,1 |  |  |  | 0,0 |
+| Produits nets |  |  |  |  |  |  |  |  |  | 6,3 |  |  | 9,2 |  |  |  |  | 4,9 |  |  |  |  | 5,3 |
+| Capital |  |  |  |  |  |  |  | -8,8 |  |  | 7,0 |  |  |  |  | 3,1 |  |  |  |  |  | 3,5 |  |
+| dont CSG sur les revenus du capital |  |  |  |  |  |  |  | -8,8 |  |  |  | 6,9 |  |  |  |  | 3,1 |  |  |  |  | 3,5 |  |
+| dont prélèvement social et de solidarité sur | les revenus du capital |  |  |  |  |  |  |  | 0,1 |  |  | 0,0 |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
+| › CSG sur revenus d'activité, de remplacement et autres |  |  |  |  |  |  |  | 15,1 |  |  | 2,4 |  |  |  |  | 1,8 |  |  |  |  |  | 1,9 |  |
+| › Autres ITACS |  |  |  |  |  |  |  | 0,0 |  |  | 0,0 |  |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
+| › Charges liées au recouvrement |  |  |  |  |  |  |  | 0,1 |  |  | -0,2 |  |  |  |  | -0,1 |  |  |  |  |  | -0,1 |  |
+| › Autres produits nets dont avantages de retraite et de préretraite |  |  |  |  |  |  |  | -0,1 |  |  | 0,1 |  |  |  |  | 0,0 |  |  |  |  |  | 0,0 |  |
+| Source : DSS/SDEPF/6A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Graphique 1 ● Prises en charge de cotisations et |  |  |  |  | de prestations (dont |  |  |  |  |  |  | le |  | minimum |  |  |  |  | contributif |  |  |  |  |
+| jusqu’en 2019) par le FSV (2011-2024) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | en milliards |  | d’euros |
+| En millards d'euros 20,0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15,0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 12,9 11,4 12,2 10,5 10,0 |  | 13,0 | 13,2 | 13,5 |  | 13,5 | 13,7 |  |  | 14,8 | 14,9 |  |  | 13,5 |  | 14,7 |  |  |  | 15,5 |  |  |  |
+| 5,0 6,6 7,1 7,1 7,3 0,0 2011 2012 2013 2014 |  | 7,1 2015 | 6,7 2016 | 5,6 2017 |  | 4,9 2018 | 4,4 2019 |  |  | 3,9 2020 | 4,0 2021 |  |  | 4,1 2022 | 4,4 2023 (p) |  |  |  | 4,7 2024 (p) |  |  |  |  |
+| dont prises en charge de prestations au titre du MICO |  |  |  |  | Total des |  | prises en charges |  |  |  | de prestations nettes |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total des prises en charge de cotisations |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

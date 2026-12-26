@@ -1940,14 +1940,14 @@ ACTION 02 – Promotion et distribution des publications
 <!-- tableau id=p067-t414 pages=67 -->
 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 42 199 000 | 42 199 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 17 683 000 | 17 683 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 17 683 000 | 17 683 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 24 516 000 | 24 516 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 24 516 000 | 24 516 000 | 0 |  | 0 |
-| Total | 42 199 000 | 42 199 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 42 199 000 | 42 199 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 17 683 000 | 17 683 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 17 683 000 | 17 683 000 | 0 | 0 |
+| › Dépenses d’intervention | 24 516 000 | 24 516 000 | 0 | 0 |
+| › Transferts aux entreprises | 24 516 000 | 24 516 000 | 0 | 0 |
+| Total | 42 199 000 | 42 199 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 4 « Convention État – Société anonyme de composition et d’impression des journaux officiels » du programme 624 retrace l’ensemble des crédits budgétaires relatifs au paiement des dépenses de sous-traitance de la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), partenaire contractuel historique de la DILA en ce qui concerne le secteur de l’imprimerie. Ces dépenses constituent une spécificité puisqu’il s’agit d’une rémunération de main-d’œuvre.

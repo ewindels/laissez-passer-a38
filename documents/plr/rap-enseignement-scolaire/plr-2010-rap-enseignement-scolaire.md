@@ -4283,10 +4283,10 @@ Les subventions aux centres de formation d’apprentis (CFA) à recrutement nati
 - entreprises : 0,1 M€, - associations (transferts aux autres collectivités) : 0,6 M€. Pour satisfaire les besoins particuliers en structures d’apprentissage, l’Etat finance les CFA à recrutement national créés dans les cas suivants : formations à faibles effectifs, dispersion des apprentis sur tout le territoire, nécessité d’une infrastructure lourde particulière, formations spécifiques. Ils sont actuellement au nombre de 7. Au 1er janvier 2010, 2 719 apprentis étaient scolarisés dans ces structures. Le solde des transferts aux autres collectivités, soit 0,3 M€, correspond à des subventions versées à des GIP, des établissements publics administratifs et des établissements publics à caractère scientifique, culturel et professionnel. Les transferts aux collectivités territoriales correspondent à des subventions versées aux EPLE, supports des CFA publics (0,4 M€). Au 1er janvier 2010, 37 772 apprentis étaient scolarisés dans ces structures. Outre les efforts de rationalisation appliqués à ce poste de dépense, l’écart entre la prévision et l’exécution s’explique par la régionalisation de CFA à recrutement national en 2010 et la diminution consécutive des effectifs d’apprentis scolarisés dans ces structures (38 071 au 1er janvier 2009). ACTION n° 05 : Enseignement post-baccalauréat en lycée
 
 <!-- tableau id=p127-t550 pages=127 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 1 908 092 771 | 3 703 125 |  | 1 911 795 896 |  | 1 035 359 336 |  | 1 338 627 |  | 1 036 697 963 |
-| Crédits de paiement 1 908 092 771 3 703 125 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 1 911 795 896 |  | 1 035 359 336 |  | 1 338 627 |  | 1 036 697 963 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 1 908 092 771 | 3 703 125 | 1 911 795 896 | 1 035 359 336 | 1 338 627 | 1 036 697 963 |
+| Crédits de paiement 1 908 092 771 3 703 125 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 1 911 795 896 | 1 035 359 336 | 1 338 627 | 1 036 697 963 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -4556,10 +4556,10 @@ DÉPENSES DE FONCTIONNEMENT
 Frais de déplacement : 0,2 M€ (cf. coûts synthétiques transversaux). Il s’agit d’une imputation erronée pour une dépense qui concerne les frais de déplacement des personnels. ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 
 <!-- tableau id=p133-t510 pages=133 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 2 987 018 001 | 6 455 523 |  | 2 993 473 524 |  | 3 142 417 021 |  | 10 454 490 |  | 3 152 871 511 |
-| Crédits de paiement 2 987 018 001 6 537 578 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 2 993 555 579 |  | 3 142 417 021 |  | 10 467 744 |  | 3 152 884 765 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 2 987 018 001 | 6 455 523 | 2 993 473 524 | 3 142 417 021 | 10 454 490 | 3 152 871 511 |
+| Crédits de paiement 2 987 018 001 6 537 578 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 2 993 555 579 | 3 142 417 021 | 10 467 744 | 3 152 884 765 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -7954,10 +7954,10 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p229-t488 pages=229 -->
 (cf. analyse générale d’exécution) ACTION n° 02 : Enseignement élémentaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 1 153 415 072 | 19 000 |  |  | 1 153 434 072 |  | 1 140 850 607 |  | 9 959 |  | 1 140 860 566 |
-| Crédits de paiement 1 153 415 072 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 19 000 |  | 1 153 434 072 |  | 1 140 850 607 |  | 1 852 |  | 1 140 852 459 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 1 153 415 072 | 19 000 |  | 1 153 434 072 | 1 140 850 607 | 9 959 | 1 140 860 566 |
+| Crédits de paiement 1 153 415 072 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 19 000 | 1 153 434 072 | 1 140 850 607 | 1 852 | 1 140 852 459 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -11498,19 +11498,19 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p322-t336 pages=322 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 97 548 | 37 | 886 |  |  |  | 4 816 | 140 250 |
-|  | CONSOLIDATION DES EMPLOIS | 93 526 39 DE L’OPÉRATEUR |  |  | 458 |  |  |  | 5 608 | 138 592 |
-|  |  |  |  | Réalisation 2009 (1) |  | Prévision (2) | 2010 |  | Réalisation 2010 |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 1 | 950 | 2 148 |  |  |  | 1 887 |
-| › - sous plafond |  |  |  | 1 | 823 | 1 886 |  |  |  | 1 701 |
-| › - hors plafond |  |  |  |  | 127 | 262 |  |  |  | 186 |
-|  | dont contrats aidés |  |  |  | 49 | 100 |  |  |  | 81 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 230 | 280 |  |  |  | 224 |
-| › - rémunérés par l'État par ce programme |  |  |  |  | 230 | 280 |  |  |  | 4 |
-| › - rémunérés par l'État par les autres programmes |  | de rattachement |  |  |  |  |  |  |  | 214 |
-| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  |  |  |  |  | 6 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention |  | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 97 548 | 37 | 886 |  |  | 4 816 | 140 250 |
+|  | CONSOLIDATION DES EMPLOIS | 93 526 39 DE L’OPÉRATEUR |  |  | 458 |  |  | 5 608 | 138 592 |
+|  |  |  |  | Réalisation 2009 (1) |  | Prévision (2) | 2010 | Réalisation 2010 |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 1 | 950 | 2 148 |  |  | 1 887 |
+| › - sous plafond |  |  |  | 1 | 823 | 1 886 |  |  | 1 701 |
+| › - hors plafond |  |  |  |  | 127 | 262 |  |  | 186 |
+|  | dont contrats aidés |  |  |  | 49 | 100 |  |  | 81 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 230 | 280 |  |  | 224 |
+| › - rémunérés par l'État par ce programme |  |  |  |  | 230 | 280 |  |  | 4 |
+| › - rémunérés par l'État par les autres programmes |  | de rattachement |  |  |  |  |  |  | 214 |
+| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  |  |  |  |  | 6 |
 <!-- /tableau -->
 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010. ANALYSE DES RÉSULTATS
@@ -12542,23 +12542,23 @@ Le montant des dépenses de personnel hors cotisations au CAS pensions s'établi
 <!-- tableau id=p352-t135 pages=352 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  | 323 |  |  |  | 290 573 |  |  |
-|  | Mesures statutaires |  |  |  |  |  | 531 742 |  | 1 454 140 |
-|  | Ingénieurs des ponts, des eaux et des forêts : | 5 |  | 01 |  | 4 655 |  | 4 655 |  |
-|  | amélioration du ratio promus/promouvables |  |  |  |  |  |  |  |  |
-|  | Reclassement des agents contractuels de l’enseignement privé | 300 |  | 09 |  | 133 199 |  | 399 597 |  |
-|  | Masterisation des enseignants |  | 1 025 |  | 09 |  | 328 000 |  | 984 000 |
-|  | Modification du décret 91-921 concernant le statut d’emploi des proviseurs | 412 |  |  |  | 65 888 |  | 65 888 |  |
-|  | Mesures indemnitaires |  |  |  |  |  | 1 368 411 |  | 1 333 033 |
-|  | Mise en place de la PFR pour les secrétaires administratifs | 314 |  | 01 |  | 742 842 |  | 742 842 |  |
-|  | Revalorisation de l’indemnité de suivi et d’orientation | 1 342 |  | 01 |  | 448 681 |  | 448 681 |  |
-|  | (ISOE) des élèves dans le cadre de la réforme du Bac professionnel |  |  |  |  |  |  |  |  |
-|  | Décret N° 2009-1403 : indemnité de responsabilité en faveur des personnels exerçant les fonctions de responsable d’exploitation agricole ou d’atelier technologique des établissements publics locaux d’enseignement agricole | 221 |  | 01 |  | 176 888 |  | 141 510 |  |
-|  | Transformations d’emploi (plans de requalification) |  |  |  |  |  | 313 968 |  | 313 968 |
-|  | Plans de requalification pluriannuels en faveur des B administratifs, des C techniques et de la filière administratives en catégorie C | 53 |  | 01 |  | 313 968 |  | 313 968 |  |
-|  | Total |  | 3 995 |  |  |  | 2 504 694 |  | 3 101 141 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Effets extension année pleine mesures 2009 |  | 323 |  |  |  | 290 573 |  |  |
+| Mesures statutaires |  |  |  |  |  | 531 742 |  | 1 454 140 |
+| Ingénieurs des ponts, des eaux et des forêts : | 5 |  | 01 |  | 4 655 |  | 4 655 |  |
+| amélioration du ratio promus/promouvables |  |  |  |  |  |  |  |  |
+| Reclassement des agents contractuels de l’enseignement privé | 300 |  | 09 |  | 133 199 |  | 399 597 |  |
+| Masterisation des enseignants |  | 1 025 |  | 09 |  | 328 000 |  | 984 000 |
+| Modification du décret 91-921 concernant le statut d’emploi des proviseurs | 412 |  |  |  | 65 888 |  | 65 888 |  |
+| Mesures indemnitaires |  |  |  |  |  | 1 368 411 |  | 1 333 033 |
+| Mise en place de la PFR pour les secrétaires administratifs | 314 |  | 01 |  | 742 842 |  | 742 842 |  |
+| Revalorisation de l’indemnité de suivi et d’orientation | 1 342 |  | 01 |  | 448 681 |  | 448 681 |  |
+| (ISOE) des élèves dans le cadre de la réforme du Bac professionnel |  |  |  |  |  |  |  |  |
+| Décret N° 2009-1403 : indemnité de responsabilité en faveur des personnels exerçant les fonctions de responsable d’exploitation agricole ou d’atelier technologique des établissements publics locaux d’enseignement agricole | 221 |  | 01 |  | 176 888 |  | 141 510 |  |
+| Transformations d’emploi (plans de requalification) |  |  |  |  |  | 313 968 |  | 313 968 |
+| Plans de requalification pluriannuels en faveur des B administratifs, des C techniques et de la filière administratives en catégorie C | 53 |  | 01 |  | 313 968 |  | 313 968 |  |
+| Total |  | 3 995 |  |  |  | 2 504 694 |  | 3 101 141 |
 <!-- /tableau -->
 
 Le retour aux agents est géré globalement au niveau du ministère pour l’ensemble des programmes incluant les crédits de personnel (programmes 142 « Enseignement supérieur et recherche agricole », 143 « Enseignement technique agricole », 206 « Sécurité et qualité sanitaires de l’alimentation » et 215 « Conduite et pilotage des politiques de l’agriculture ». La prévision de retour catégoriel mentionnée par le PAP 2010 de ces quatre programmes a été élaborée bien en amont du début de l’année concernée. Cette prévision était fondée sur l’application de textes juridiques qui devaient apparaître au cours de l’année 2010 (exemple : réforme de la catégorie B) et les principes d’harmonisation  des régimes indemnitaires entre les différents secteurs d’activité du ministère (essentielle pour faciliter les modalités et pour offrir des parcours professionnels aux agents). Chaque année, à la fin du premier semestre, une réunion avec les organisations syndicales oriente la répartition des mesures catégorielles en fonction des textes juridiques réellement disponibles et des priorités fixées par les services des ressources humaines. Aussi l’écart global entre le montant prévu des mesures catégorielles du programme 143 (4,5 M€) et le niveau de leur mise en œuvre effectif en 2010 (2,5 M€) résulte principalement du retard pris dans la publication de la nouvelle carrière des secrétaires administratifs et de la priorité retenue à l’échelle du ministère pour les agents du programme 142 « Enseignement supérieur et recherche agricole » qui attendaient depuis près de 4 ans la mise en place de primes de type « Indemnités forfaitaires pour travaux supplémentaires (IFTS) » à la place de primes du type « primes de participation à la recherche (PPR) ».

@@ -476,26 +476,26 @@ Les dépenses d’intervention de la mission concernent essentiellement :
 <!-- tableau id=p019-t333 pages=19 -->
 -l’intégration des primo-arrivants et des réfugiés sur le programme 104.
 
-| Dépenses (CP) | Liste | Liste | RAP 2013 | RAP 2013 | LFI 2014 | LFI 2014 | Exé2014 | Exé2014 | Exé2014 | Exé2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DEPENSES DE GUICHET dépense 1 Total |  |  |  |  |  |  |  |  |  |  |
-| › |  | Allocation temporaire d'attente |  | 149 240 440 |  | 129 800 000 |  | 169 513 309 |  |  |
-| + |  |  | 149 240 440 |  | 129 800 000 |  | 169 513 309 |  |  |  |
-| DEPENSES DISCRETIONNAIRES dépense 1 dépense 2 dépense 3 dépense 4 dépense 5 dépense 6 dépense 7 Total |  |  |  |  |  |  |  |  |  |  |
-| › |  | Hébergement d'urgence déconcentré |  | 138 848 423 |  | 104 000 000 |  | 130 123 057 |  |  |
-| › |  | Accompagnement social des demandeurs d'asile |  | 502 637 |  | 230 000 |  | 948 004 |  |  |
-| › |  | Accompagnement social des retenus |  | 6 232 090 |  | 6 000 000 |  | 5 868 283 |  |  |
-| › |  | Accompagnement sanitaire des retenus |  | 7 185 798 |  | 7 800 000 |  | 7 483 439 |  |  |
-| › |  | Actions d'intégration des étrangers en situation régulière | 21 826 690 |  | 21 439 750 |  | 19 713 514 |  |  |  |
-| › |  | Foyers de travailleurs migrants |  | 10 677 600 |  | 10 523 084 |  |  |  | 9 786 500 |
-| › |  | Aides et secours aux réfugiés |  | 4 035 931 |  | 2 124 286 |  |  |  | 4 137 683 |
-| + |  |  | 189 309 170 |  | 152 117 120 |  |  |  | 178 060 480 |  |
-| DOTATIONS REGLEMENTEES dépense 1 dépense 2 dépense 3 Total |  |  |  |  |  |  |  |  |  |  |
-| › |  | CADA |  | 197 511 490 |  | 213 800 000 |  | 213 606 454 |  |  |
-| › |  | Hébergement d'urgence national |  | 11 146 203 |  | 11 400 000 |  | 11 759 347 |  |  |
-| › |  | Centres provisoires d'hébergement |  | 11 699 431 |  | 11 998 280 |  |  | 11 279 738 |  |
-| + |  |  |  | 220 357 123 |  | 237 198 280 |  |  | 236 645 539 |  |
-| Total dépenses d’intervention |  |  |  | 558 906 733 |  | 519 115 400 | 584 219 328 |  |  |  |
+| Dépenses (CP) | Liste | RAP 2013 | RAP 2013 | LFI 2014 | LFI 2014 | Exé2014 | Exé2014 | Exé2014 | Exé2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DEPENSES DE GUICHET dépense 1 Total |  |  |  |  |  |  |  |  |  |
+| › | Allocation temporaire d'attente |  | 149 240 440 |  | 129 800 000 |  | 169 513 309 |  |  |
+| + |  | 149 240 440 |  | 129 800 000 |  | 169 513 309 |  |  |  |
+| DEPENSES DISCRETIONNAIRES dépense 1 dépense 2 dépense 3 dépense 4 dépense 5 dépense 6 dépense 7 Total |  |  |  |  |  |  |  |  |  |
+| › | Hébergement d'urgence déconcentré |  | 138 848 423 |  | 104 000 000 |  | 130 123 057 |  |  |
+| › | Accompagnement social des demandeurs d'asile |  | 502 637 |  | 230 000 |  | 948 004 |  |  |
+| › | Accompagnement social des retenus |  | 6 232 090 |  | 6 000 000 |  | 5 868 283 |  |  |
+| › | Accompagnement sanitaire des retenus |  | 7 185 798 |  | 7 800 000 |  | 7 483 439 |  |  |
+| › | Actions d'intégration des étrangers en situation régulière | 21 826 690 |  | 21 439 750 |  | 19 713 514 |  |  |  |
+| › | Foyers de travailleurs migrants |  | 10 677 600 |  | 10 523 084 |  |  |  | 9 786 500 |
+| › | Aides et secours aux réfugiés |  | 4 035 931 |  | 2 124 286 |  |  |  | 4 137 683 |
+| + |  | 189 309 170 |  | 152 117 120 |  |  |  | 178 060 480 |  |
+| DOTATIONS REGLEMENTEES dépense 1 dépense 2 dépense 3 Total |  |  |  |  |  |  |  |  |  |
+| › | CADA |  | 197 511 490 |  | 213 800 000 |  | 213 606 454 |  |  |
+| › | Hébergement d'urgence national |  | 11 146 203 |  | 11 400 000 |  | 11 759 347 |  |  |
+| › | Centres provisoires d'hébergement |  | 11 699 431 |  | 11 998 280 |  |  | 11 279 738 |  |
+| + |  |  | 220 357 123 |  | 237 198 280 |  |  | 236 645 539 |  |
+| Total dépenses d’intervention |  |  | 558 906 733 |  | 519 115 400 | 584 219 328 |  |  |  |
 <!-- /tableau -->
 
 Source : Dépafi et DGEF, février 2015

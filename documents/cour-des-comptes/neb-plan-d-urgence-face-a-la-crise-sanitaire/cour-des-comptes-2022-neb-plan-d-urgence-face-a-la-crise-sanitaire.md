@@ -676,10 +676,10 @@ Le programme 356 a pour objet exclusif de porter les crédits budgétaires corre
 <!-- tableau id=p028-t152 pages=28 -->
 Tableau n° 1 :  supports budgétaires des dispositifs de financement de l’activité partielle en 2022
 
-| Activité partiel Activité partielle de crise duré | Activité partiel Activité partielle de crise duré | le de longue Activité partielle de droit e commun |
-| --- | --- | --- |
-|  | Programme 356 | Programme 364 |
-|  | Mission Plan d’urgence | Mission Plan de relance |
+| Activité partiel Activité partielle de crise duré | le de longue Activité partielle de droit e commun |
+| --- | --- |
+| Programme 356 | Programme 364 |
+| Mission Plan d’urgence | Mission Plan de relance |
 <!-- /tableau -->
 
 Source : Cour des comptes
@@ -1628,12 +1628,12 @@ Elle concerne les commerces multi-activités en zone rurale et est gérée par l
 <!-- tableau id=p068-t156 pages=68 -->
 Annexe n° 3. reports de crédits de la mission Plan d’urgence face à la crise sanitaire
 
-| Mission | Mission | Prog. | Prog. | Prog. | Annulations › AE | Annulations › AE | Annulations › AE | Annulations › CP | Annulations › CP | Annulations › CP | Ouvertures › AE | Ouvertures › AE | Ouvertures › AE | Ouvertures › CP | Ouvertures › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Plan d'urgence face à la crise sanitaire |  |  | 356 |  |  | 1 202 |  |  | 1 207 |  |  | 1 202 |  |  | 1 207 |
-| Plan d'urgence face à la crise sanitaire Action extérieure de l'État Cohésion des territoires Cohésion des territoires Culture Culture Économie Écologie Écologie Écologie Écologie MIRES MIRES |  |  | 357 185 112 135 175 361 134 205 203 113 174 150 218 |  |  | 2 479 |  |  | 2 493 |  |  | 2 279 15 10 6 0,4 0,2 113 23 7 14 4 4 5 |  |  | 2 318 15 10 4 0,4 0,2 111 12 3 10 2 4 5 |
-| Plan d'urgence face à la crise sanitaire Économie |  |  | 358 367 |  |  | 3 395 |  |  | 3 395 |  |  | 2 349 1 046 |  |  | 2 349 1 046 |
-| Plan d'urgence face à la crise sanitaire |  |  | 360 |  |  | 500 |  |  | 500 |  |  | 500 |  |  | 500 |
-| Plan d'urgence face à la crise sanitaire |  |  | 366 |  |  | 182 |  |  | 204 |  |  | 182 |  |  | 204 |
-| Total |  |  |  |  |  | 7 759 |  |  | 7 800 |  |  | 7 759 |  |  | 7 800 |
+| Mission | Prog. | Annulations › AE | Annulations › CP | Ouvertures › AE | Ouvertures › CP |
+| --- | --- | --- | --- | --- | --- |
+| Plan d'urgence face à la crise sanitaire | 356 | 1 202 | 1 207 | 1 202 | 1 207 |
+| Plan d'urgence face à la crise sanitaire Action extérieure de l'État Cohésion des territoires Cohésion des territoires Culture Culture Économie Écologie Écologie Écologie Écologie MIRES MIRES | 357 185 112 135 175 361 134 205 203 113 174 150 218 | 2 479 | 2 493 | 2 279 15 10 6 0,4 0,2 113 23 7 14 4 4 5 | 2 318 15 10 4 0,4 0,2 111 12 3 10 2 4 5 |
+| Plan d'urgence face à la crise sanitaire Économie | 358 367 | 3 395 | 3 395 | 2 349 1 046 | 2 349 1 046 |
+| Plan d'urgence face à la crise sanitaire | 360 | 500 | 500 | 500 | 500 |
+| Plan d'urgence face à la crise sanitaire | 366 | 182 | 204 | 182 | 204 |
+| Total |  | 7 759 | 7 800 | 7 759 | 7 800 |
 <!-- /tableau -->

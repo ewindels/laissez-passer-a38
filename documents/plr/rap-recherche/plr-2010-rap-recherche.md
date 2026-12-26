@@ -357,58 +357,58 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- entete-page: 16 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 <!-- tableau id=p016-t113 pages=16 -->
-|  | Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (libellé modifié) |  |  |  |  |  |  |  |  |  |
-| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |  |  |  |
-| › | Exécution | 1 360 764 749 | 0 |  | 1 360 764 749 |  | 1 264 246 757 |  |  |
-| › | Prévision |  |  |  | 1 374 198 105 |  | 1 264 891 819 |  |  |
-| ›› | Crédits de LFI (hors FDC et ADP) |  |  |  | 1 409 677 471 |  | 1 296 319 227 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -35 479 366 |  | -31 427 408 |  |  |
-| Recherche et enseignement supérieur en matière économique et industrielle |  |  |  |  |  |  |  |  |  |
-| Ministre de l’économie, de l’industrie et de l’emploi |  |  |  |  |  |  |  |  |  |
-| › | Exécution | 982 037 829 | 0 |  | 982 037 829 |  | 986 342 464 |  | 1 294 |
-| › | Prévision |  |  |  | 1 032 108 413 |  | 987 542 810 |  | 1 310 |
-| ›› | Crédits de LFI (hors FDC et ADP) |  |  |  | 1 034 042 462 |  | 937 483 115 |  | 1 310 |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -1 934 049 |  | 50 059 695 |  |  |
-| Recherche duale (civile et militaire) |  |  |  |  |  |  |  |  |  |
-| Ministre de la défense |  |  |  |  |  |  |  |  |  |
-| › | Exécution | 193 644 710 | 0 |  | 193 644 710 |  | 193 644 710 |  |  |
-| › | Prévision |  |  |  | 193 644 710 |  | 193 979 800 |  |  |
-| ›› | Crédits de LFI (hors FDC et ADP) |  |  |  | 196 554 054 |  | 196 868 745 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -2 909 344 |  | -2 888 945 |  |  |
-| Recherche culturelle et culture scientifique |  |  |  |  |  |  |  |  |  |
-| Ministre de la culture et de la communication |  |  |  |  |  |  |  |  |  |
-| › | Exécution | 155 100 964 | -55 151 |  | 155 156 115 |  | 152 414 186 |  | 477 |
-| › | Prévision |  |  |  | 156 106 214 |  | 153 248 640 |  | 489 |
-| ›› | Crédits de LFI (hors FDC et ADP) |  |  |  | 162 725 204 |  | 160 175 113 |  | 489 |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -6 618 990 |  | -6 926 473 |  |  |
-| Enseignement supérieur et recherche agricoles |  |  |  |  |  |  |  |  |  |
-| Ministre de l’alimentation, de l’agriculture et de la pêche |  |  |  |  |  |  |  |  |  |
-| › | Exécution | 298 340 832 | \+2 |  | 298 340 830 |  | 302 413 517 |  | 2 668 |
-| › | Prévision |  |  |  | 299 316 793 |  | 302 517 721 |  | 2 676 |
-| ›› | Crédits de LFI (hors FDC et ADP) |  |  |  | 299 404 502 |  | 303 028 659 |  | 2 676 |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -87 709 |  | -510 938 |  |  |
-| Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) |  |  |  |  |  |  |  |  |  |
-| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |  |  |  |
-| › | Exécution | 1 000 000 000 | 0 |  | 1 000 000 000 |  | 1 000 000 000 |  |  |
-| › | Prévision |  |  |  | 1 000 000 000 |  | 1 000 000 000 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 1 000 000 000 |  | 1 000 000 000 |  |  |
-| Projets thématiques d’excellence (nouveau) |  |  |  |  |  |  |  |  |  |
-| › | Ministre de l’enseignement supérieur et de la recherche |  |  |  |  |  |  |  |  |
-| › | Exécution | 3 050 000 000 | 0 |  | 3 050 000 000 |  | 3 050 000 000 |  |  |
-| › | Prévision |  |  |  | 3 050 000 000 |  | 3 050 000 000 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 3 050 000 000 |  | 3 050 000 000 |  |  |
-| Pôles d’excellence (nouveau) |  |  |  |  |  |  |  |  |  |
-| › | Ministre de l’enseignement supérieur et de la recherche |  |  |  |  |  |  |  |  |
-| › | Exécution | 15 350 000 000 | 0 |  | 15 350 000 000 |  | 15 350 000 000 |  |  |
-| › | Prévision |  |  |  | 15 350 000 000 |  | 15 350 000 000 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 15 350 000 000 |  | 15 350 000 000 |  |  |
-| Recherche dans le domaine de l’aéronautique (nouveau) |  |  |  |  |  |  |  |  |  |
-| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |  |  |  |
-| › | Exécution | 1 500 000 000 | 0 |  | 1 500 000 000 |  | 1 500 000 000 |  |  |
-| › | Prévision |  |  |  | 1 500 000 000 |  | 1 500 000 000 |  |  |
-| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 1 500 000 000 |  | 1 500 000 000 |  |  |
+|  | Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (libellé modifié) |  |  |  |  |  |  |
+| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |
+| › | Exécution | 1 360 764 749 | 0 | 1 360 764 749 | 1 264 246 757 |  |
+| › | Prévision |  |  | 1 374 198 105 | 1 264 891 819 |  |
+| ›› | Crédits de LFI (hors FDC et ADP) |  |  | 1 409 677 471 | 1 296 319 227 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -35 479 366 | -31 427 408 |  |
+| Recherche et enseignement supérieur en matière économique et industrielle |  |  |  |  |  |  |
+| Ministre de l’économie, de l’industrie et de l’emploi |  |  |  |  |  |  |
+| › | Exécution | 982 037 829 | 0 | 982 037 829 | 986 342 464 | 1 294 |
+| › | Prévision |  |  | 1 032 108 413 | 987 542 810 | 1 310 |
+| ›› | Crédits de LFI (hors FDC et ADP) |  |  | 1 034 042 462 | 937 483 115 | 1 310 |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -1 934 049 | 50 059 695 |  |
+| Recherche duale (civile et militaire) |  |  |  |  |  |  |
+| Ministre de la défense |  |  |  |  |  |  |
+| › | Exécution | 193 644 710 | 0 | 193 644 710 | 193 644 710 |  |
+| › | Prévision |  |  | 193 644 710 | 193 979 800 |  |
+| ›› | Crédits de LFI (hors FDC et ADP) |  |  | 196 554 054 | 196 868 745 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -2 909 344 | -2 888 945 |  |
+| Recherche culturelle et culture scientifique |  |  |  |  |  |  |
+| Ministre de la culture et de la communication |  |  |  |  |  |  |
+| › | Exécution | 155 100 964 | -55 151 | 155 156 115 | 152 414 186 | 477 |
+| › | Prévision |  |  | 156 106 214 | 153 248 640 | 489 |
+| ›› | Crédits de LFI (hors FDC et ADP) |  |  | 162 725 204 | 160 175 113 | 489 |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -6 618 990 | -6 926 473 |  |
+| Enseignement supérieur et recherche agricoles |  |  |  |  |  |  |
+| Ministre de l’alimentation, de l’agriculture et de la pêche |  |  |  |  |  |  |
+| › | Exécution | 298 340 832 | \+2 | 298 340 830 | 302 413 517 | 2 668 |
+| › | Prévision |  |  | 299 316 793 | 302 517 721 | 2 676 |
+| ›› | Crédits de LFI (hors FDC et ADP) |  |  | 299 404 502 | 303 028 659 | 2 676 |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -87 709 | -510 938 |  |
+| Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) |  |  |  |  |  |  |
+| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |
+| › | Exécution | 1 000 000 000 | 0 | 1 000 000 000 | 1 000 000 000 |  |
+| › | Prévision |  |  | 1 000 000 000 | 1 000 000 000 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 1 000 000 000 | 1 000 000 000 |  |
+| Projets thématiques d’excellence (nouveau) |  |  |  |  |  |  |
+| › | Ministre de l’enseignement supérieur et de la recherche |  |  |  |  |  |
+| › | Exécution | 3 050 000 000 | 0 | 3 050 000 000 | 3 050 000 000 |  |
+| › | Prévision |  |  | 3 050 000 000 | 3 050 000 000 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 3 050 000 000 | 3 050 000 000 |  |
+| Pôles d’excellence (nouveau) |  |  |  |  |  |  |
+| › | Ministre de l’enseignement supérieur et de la recherche |  |  |  |  |  |
+| › | Exécution | 15 350 000 000 | 0 | 15 350 000 000 | 15 350 000 000 |  |
+| › | Prévision |  |  | 15 350 000 000 | 15 350 000 000 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 15 350 000 000 | 15 350 000 000 |  |
+| Recherche dans le domaine de l’aéronautique (nouveau) |  |  |  |  |  |  |
+| › | Ministre de l’écologie, de l’énergie, du développement durable et de la mer |  |  |  |  |  |
+| › | Exécution | 1 500 000 000 | 0 | 1 500 000 000 | 1 500 000 000 |  |
+| › | Prévision |  |  | 1 500 000 000 | 1 500 000 000 |  |
+| ›› | Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 1 500 000 000 | 1 500 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->

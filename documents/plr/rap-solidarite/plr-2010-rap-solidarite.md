@@ -218,32 +218,32 @@ Avertissement Le présent document contient des données relatives aux autorisat
 - l’exécution en emplois du programme correspond à la consommation des ETPT du programme pour l’année 2010 sur le périmètre de gestion du ministère (c'est-à-dire après transferts de gestion éventuels).
 
 <!-- tableau id=p014-t407 pages=14 -->
-| Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales |  |  |  |  |  |  |  |  |
-| › Services du Premier ministre |  |  |  |  |  |  |  |  |
-| › Exécution | 1 478 230 202 | 0 |  | 1 478 230 202 |  | 1 481 048 668 |  |  |
-| › Prévision |  |  |  | 1 481 286 094 |  | 1 485 307 026 |  |  |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 1 601 952 393 |  | 1 607 602 874 |  |  |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -120 666 299 |  | -122 295 848 |  |  |
-| Actions en faveur des familles vulnérables |  |  |  |  |  |  |  |  |
-| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |  |  |  |
-| › Exécution | 406 250 973 | -48 390 |  | 406 299 363 |  | 406 185 744 |  |  |
-| › Prévision |  |  |  | 410 192 540 |  | 410 192 539 |  |  |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 408 535 177 |  | 408 535 177 |  |  |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 1 657 363 |  | 1 657 362 |  |  |
-| Handicap et dépendance |  |  |  |  |  |  |  |  |
-| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |  |  |  |
-| › Exécution | 9 480 449 475 | -212 372 |  | 9 480 661 847 |  | 9 487 866 273 |  |  |
-| › Prévision |  |  |  | 9 499 870 429 |  | 9 506 767 286 |  |  |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 9 104 920 625 |  | 9 104 920 625 |  |  |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 394 949 804 |  | 401 846 661 |  |  |
-| Égalité entre les hommes et les femmes |  |  |  |  |  |  |  |  |
-| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |  |  |  |
-| › Exécution | 28 023 466 | 0 |  | 28 023 466 |  | 27 793 750 |  | 178 |
-| › Prévision |  |  |  | 28 529 286 |  | 28 541 777 |  | 191 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 29 432 183 |  | 29 460 187 |  | 191 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -902 897 |  | -918 410 |  |  |
+| Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
+| --- | --- | --- | --- | --- | --- |
+| Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales |  |  |  |  |  |
+| › Services du Premier ministre |  |  |  |  |  |
+| › Exécution | 1 478 230 202 | 0 | 1 478 230 202 | 1 481 048 668 |  |
+| › Prévision |  |  | 1 481 286 094 | 1 485 307 026 |  |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 1 601 952 393 | 1 607 602 874 |  |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -120 666 299 | -122 295 848 |  |
+| Actions en faveur des familles vulnérables |  |  |  |  |  |
+| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |
+| › Exécution | 406 250 973 | -48 390 | 406 299 363 | 406 185 744 |  |
+| › Prévision |  |  | 410 192 540 | 410 192 539 |  |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 408 535 177 | 408 535 177 |  |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 1 657 363 | 1 657 362 |  |
+| Handicap et dépendance |  |  |  |  |  |
+| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |
+| › Exécution | 9 480 449 475 | -212 372 | 9 480 661 847 | 9 487 866 273 |  |
+| › Prévision |  |  | 9 499 870 429 | 9 506 767 286 |  |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 9 104 920 625 | 9 104 920 625 |  |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 394 949 804 | 401 846 661 |  |
+| Égalité entre les hommes et les femmes |  |  |  |  |  |
+| › Ministre du travail, de la solidarité et de la fonction publique |  |  |  |  |  |
+| › Exécution | 28 023 466 | 0 | 28 023 466 | 27 793 750 | 178 |
+| › Prévision |  |  | 28 529 286 | 28 541 777 | 191 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 29 432 183 | 29 460 187 | 191 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -902 897 | -918 410 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -4589,10 +4589,10 @@ DÉPENSES D’INTERVENTION
 Au niveau local, 165 295 € en AE et 252 515 € en CP ont permis de soutenir l’activité de 70 associations pour un coût moyen de 3 607 € par association en CP. Elles promeuvent des projets innovants de garde des jeunes enfants ainsi que d’actions visant à renforcer la pratique sportive des femmes à travers des actions de communication valorisant les performances des femmes dans le sport et le soutien à des initiatives locales d’adaptation de l’offre sportive aux femmes. ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 <!-- tableau id=p147-t402 pages=147 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 11 699 304 | 982 946 |  |  | 12 682 250 |  | 9 909 088 |  | 1 228 817 |  | 11 137 905 |
-| Crédits de paiement 11 699 304 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 992 281 |  | 12 691 585 |  | 9 909 088 |  | 1 043 711 |  | 10 952 799 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 11 699 304 | 982 946 |  | 12 682 250 | 9 909 088 | 1 228 817 | 11 137 905 |
+| Crédits de paiement 11 699 304 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 992 281 | 12 691 585 | 9 909 088 | 1 043 711 | 10 952 799 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT

@@ -5949,36 +5949,36 @@ Source : rapport financier 2025.
 <!-- tableau id=p201-t127 pages=201 -->
 Définition comptable
 
-| en M€ | Solde net | 2014 en % du RNB | Rang | Solde net | 2015 en % du RNB | Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | 2018 en % du RNB | Rang | Solde net | 2019 en % du RNB | Rang | Solde net | 2020 en % du RNB | Rang | Rang |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Allemagne | - 17 659 | -0,59% | 28 | - 17 112 | -0,55% | 28 | - 15 344 | -0,48% | 28 | - 12 756 | -0,38% | 28 | - 17 249 | -0,50% | 28 | - 17 698 | -0,50% | 28 | - 19 369 | -0,57% | 28 |  |
-| Autriche | - 1 297 | -0,39% | 22 | - 939 | -0,28% | 21 | - 1 217 | -0,35% | 22 | - 907 | -0,25% | 22 | - 1 536 | -0,40% | 22 | - 1 346 | -0,34% | 22 | - 1 644 | -0,44% | 22 |  |
-| Belgique | 1 812 | 0,45% | 7 | 1 481 | 0,36% | 9 | 1 271 | 0,30% | 10 | 2 265 | 0,51% | 7 | 2 572 | 0,56% | 6 | 2 680 | 0,56% | 6 | 2 456 | 0,54% | 7 |  |
-| Bulgarie | 1 795 | 4,38% | 8 | 2 246 | 5,25% | 8 | 1 879 | 4,00% | 7 | 1 441 | 2,86% | 9 | 1 585 | 2,86% | 11 | 1 625 | 2,66% | 9 | 1 556 | 2,53% | 12 |  |
-| Chypre | 112 | 0,68% | 18 | - 27 | -0,15% | 19 | 2 | 0,01% | 18 | 48 | 0,25% | 18 | 61 | 0,30% | 17 | 57 | 0,27% | 17 | - 12 | -0,06% | 18 |  |
-| Danemark | - 996 | -0,38% | 21 | - 993 | -0,36% | 22 | - 960 | -0,34% | 21 | - 810 | -0,28% | 21 | - 1 464 | -0,48% | 21 | - 1 244 | -0,39% | 21 | - 1 627 | -0,51% | 21 |  |
-| Espagne | 428 | 0,04% | 15 | 3 606 | 0,33% | 6 | 73 | 0,01% | 17 | 48 | 0,00% | 17 | 431 | 0,04% | 16 | - 543 | -0,04% | 19 | 432 | 0,04% | 16 |  |
-| Estonie | 467 | 2,45% | 14 | 233 | 1,16% | 15 | 456 | 2,22% | 14 | 463 | 2,06% | 13 | 516 | 2,06% | 14 | 897 | 3,27% | 14 | 773 | 2,88% | 14 |  |
-| Finlande | - 842 | -0,41% | 20 | - 524 | -0,25% | 20 | - 564 | -0,26% | 20 | - 234 | -0,10% | 19 | - 674 | -0,29% | 20 | - 625 | -0,26% | 20 | - 900 | -0,37% | 20 |  |
-| France | - 7 489 | -0,34% | 27 | - 6 138 | -0,28% | 26 | - 10 902 | -0,48% | 27 | - 4 398 | -0,19% | 26 | - 7 184 | -0,30% | 26 | - 7 698 | -0,31% | 26 | - 9 493 | -0,41% | 26 |  |
-| Grèce | 5 145 | 2,88% | 3 | 4 867 | 2,76% | 4 | 4 121 | 2,34% | 3 | 3 722 | 2,09% | 2 | 3 202 | 1,75% | 3 | 3 502 | 1,88% | 3 | 5 557 | 3,37% | 2 |  |
-| Hongrie | 5 624 | 5,59% | 2 | 4 556 | 4,31% | 5 | 3 434 | 3,16% | 4 | 3 079 | 2,61% | 4 | 5 029 | 3,97% | 2 | 4 913 | 3,55% | 2 | 4 668 | 3,49% | 4 |  |
-| Irlande | - 87 | -0,05% | 19 | 169 | 0,09% | 17 | - 93 | -0,04% | 19 | - 244 | -0,10% | 20 | - 543 | -0,21% | 19 | - 229 | -0,09% | 18 | - 360 | -0,13% | 19 |  |
-| Italie | - 5 193 | -0,32% | 24 | - 3 582 | -0,22% | 24 | - 5 024 | -0,30% | 25 | - 4 045 | -0,23% | 25 | - 6 681 | -0,38% | 25 | - 5 413 | -0,30% | 24 | - 6 318 | -0,38% | 25 |  |
-| Lettonie | 792 | 3,32% | 12 | 746 | 3,07% | 12 | 475 | 1,89% | 12 | 518 | 1,94% | 12 | 935 | 3,19% | 12 | 1 087 | 3,59% | 12 | 1 000 | 3,40% | 13 |  |
-| Lituanie | 1 501 | 4,26% | 9 | 488 | 1,36% | 14 | 1 069 | 2,89% | 11 | 1 221 | 3,03% | 10 | 1 624 | 3,77% | 9 | 1 081 | 2,31% | 13 | 2 046 | 4,34% | 9 |  |
-| Luxembourg | 1 468 | 4,98% | 10 | 1 283 | 3,74% | 10 | 1 452 | 4,13% | 9 | 1 498 | 4,07% | 8 | 1 631 | 3,95% | 8 | 1 676 | 3,85% | 8 | 2 037 | 4,72% | 10 |  |
-| Malte | 179 | 2,34% | 16 | 30 | 0,35% | 18 | 112 | 1,20% | 16 | 107 | 1,03% | 16 | 41 | 0,36% | 18 | 137 | 1,13% | 16 | 75 | 0,65% | 17 |  |
-| Pays-Bas | - 6 358 | -0,96% | 25 | - 5 588 | -0,82% | 25 | - 2 629 | -0,38% | 24 | - 3 431 | -0,47% | 24 | - 4 883 | -0,62% | 24 | - 5 498 | -0,67% | 25 | - 6 286 | -0,80% | 24 |  |
-| Pologne | 13 481 | 3,40% | 1 | 9 121 | 2,22% | 1 | 6 337 | 1,55% | 1 | 8 205 | 1,84% | 1 | 11 631 | 2,44% | 1 | 11 325 | 2,25% | 1 | 12 418 | 2,47% | 1 |  |
-| Portugal | 3 195 | 1,87% | 5 | 949 | 0,54% | 11 | 1 581 | 0,87% | 8 | 2 444 | 1,29% | 5 | 3 137 | 1,60% | 4 | 2 462 | 1,19% | 7 | 3 137 | 1,57% | 6 |  |
-| Tchéquie | 2 871 | 1,99% | 6 | 5 532 | 3,66% | 2 | 2 957 | 1,80% | 5 | 2 346 | 1,29% | 6 | 2 135 | 1,09% | 7 | 3 277 | 1,56% | 4 | 3 263 | 1,62% | 5 |  |
-| Roumanie | 4 485 | 3,06% | 4 | 5 092 | 3,23% | 3 | 5 790 | 3,51% | 2 | 3 351 | 1,83% | 3 | 3 034 | 1,53% | 5 | 3 233 | 1,47% | 5 | 4 742 | 2,20% | 3 |  |
-| Royaume-Uni | - 7 088 | -0,33% | 26 | - 13 952 | -0,55% | 27 | - 9 570 | -0,41% | 26 | - 7 431 | -0,33% | 27 | - 9 773 | -0,41% | 27 | - 9 511 | -0,38% | 27 | - 12 883 | -0,55% | 27 |  |
-| Slovénie | 758 | 2,07% | 13 | 537 | 1,40% | 13 | 117 | 0,30% | 15 | 116 | 0,27% | 15 | 471 | 1,04% | 15 | 452 | 0,96% | 15 | 516 | 1,15% | 15 |  |
-| Slovaquie | 949 | 1,28% | 11 | 3 038 | 3,99% | 7 | 1 884 | 2,36% | 6 | 952 | 1,14% | 11 | 1 600 | 1,81% | 10 | 1 470 | 1,59% | 11 | 1 637 | 1,82% | 11 |  |
-| Suède | - 2 603 | -0,58% | 23 | - 2 552 | -0,56% | 23 | - 1 478 | -0,31% | 23 | - 1 651 | -0,34% | 23 | - 1 986 | -0,42% | 23 | - 1 856 | -0,38% | 23 | - 2 389 | -0,49% | 23 |  |
-| Croatie | 155 | 0,37% | 17 | 207 | 0,48% | 16 | 471 | 1,07% | 13 | 258 | 0,55% | 14 | 633 | 1,25% | 13 | 1 586 | 2,99% | 10 | 2 148 | 4,34% | 8 |  |
+| en M€ | Solde net | 2014 en % du RNB | Rang | Solde net | 2015 en % du RNB | Rang | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | Solde net par État membre 2014-2020 (définition comptable) 2016 2017 Solde en % du Solde en % du Solde Rang Rang net RNB net RNB net | 2018 en % du RNB | Rang | Solde net | 2019 en % du RNB | Rang | Solde net | 2020 en % du RNB | Rang |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Allemagne | - 17 659 | -0,59% | 28 | - 17 112 | -0,55% | 28 | - 15 344 | -0,48% | 28 | - 12 756 | -0,38% | 28 | - 17 249 | -0,50% | 28 | - 17 698 | -0,50% | 28 | - 19 369 | -0,57% | 28 |
+| Autriche | - 1 297 | -0,39% | 22 | - 939 | -0,28% | 21 | - 1 217 | -0,35% | 22 | - 907 | -0,25% | 22 | - 1 536 | -0,40% | 22 | - 1 346 | -0,34% | 22 | - 1 644 | -0,44% | 22 |
+| Belgique | 1 812 | 0,45% | 7 | 1 481 | 0,36% | 9 | 1 271 | 0,30% | 10 | 2 265 | 0,51% | 7 | 2 572 | 0,56% | 6 | 2 680 | 0,56% | 6 | 2 456 | 0,54% | 7 |
+| Bulgarie | 1 795 | 4,38% | 8 | 2 246 | 5,25% | 8 | 1 879 | 4,00% | 7 | 1 441 | 2,86% | 9 | 1 585 | 2,86% | 11 | 1 625 | 2,66% | 9 | 1 556 | 2,53% | 12 |
+| Chypre | 112 | 0,68% | 18 | - 27 | -0,15% | 19 | 2 | 0,01% | 18 | 48 | 0,25% | 18 | 61 | 0,30% | 17 | 57 | 0,27% | 17 | - 12 | -0,06% | 18 |
+| Danemark | - 996 | -0,38% | 21 | - 993 | -0,36% | 22 | - 960 | -0,34% | 21 | - 810 | -0,28% | 21 | - 1 464 | -0,48% | 21 | - 1 244 | -0,39% | 21 | - 1 627 | -0,51% | 21 |
+| Espagne | 428 | 0,04% | 15 | 3 606 | 0,33% | 6 | 73 | 0,01% | 17 | 48 | 0,00% | 17 | 431 | 0,04% | 16 | - 543 | -0,04% | 19 | 432 | 0,04% | 16 |
+| Estonie | 467 | 2,45% | 14 | 233 | 1,16% | 15 | 456 | 2,22% | 14 | 463 | 2,06% | 13 | 516 | 2,06% | 14 | 897 | 3,27% | 14 | 773 | 2,88% | 14 |
+| Finlande | - 842 | -0,41% | 20 | - 524 | -0,25% | 20 | - 564 | -0,26% | 20 | - 234 | -0,10% | 19 | - 674 | -0,29% | 20 | - 625 | -0,26% | 20 | - 900 | -0,37% | 20 |
+| France | - 7 489 | -0,34% | 27 | - 6 138 | -0,28% | 26 | - 10 902 | -0,48% | 27 | - 4 398 | -0,19% | 26 | - 7 184 | -0,30% | 26 | - 7 698 | -0,31% | 26 | - 9 493 | -0,41% | 26 |
+| Grèce | 5 145 | 2,88% | 3 | 4 867 | 2,76% | 4 | 4 121 | 2,34% | 3 | 3 722 | 2,09% | 2 | 3 202 | 1,75% | 3 | 3 502 | 1,88% | 3 | 5 557 | 3,37% | 2 |
+| Hongrie | 5 624 | 5,59% | 2 | 4 556 | 4,31% | 5 | 3 434 | 3,16% | 4 | 3 079 | 2,61% | 4 | 5 029 | 3,97% | 2 | 4 913 | 3,55% | 2 | 4 668 | 3,49% | 4 |
+| Irlande | - 87 | -0,05% | 19 | 169 | 0,09% | 17 | - 93 | -0,04% | 19 | - 244 | -0,10% | 20 | - 543 | -0,21% | 19 | - 229 | -0,09% | 18 | - 360 | -0,13% | 19 |
+| Italie | - 5 193 | -0,32% | 24 | - 3 582 | -0,22% | 24 | - 5 024 | -0,30% | 25 | - 4 045 | -0,23% | 25 | - 6 681 | -0,38% | 25 | - 5 413 | -0,30% | 24 | - 6 318 | -0,38% | 25 |
+| Lettonie | 792 | 3,32% | 12 | 746 | 3,07% | 12 | 475 | 1,89% | 12 | 518 | 1,94% | 12 | 935 | 3,19% | 12 | 1 087 | 3,59% | 12 | 1 000 | 3,40% | 13 |
+| Lituanie | 1 501 | 4,26% | 9 | 488 | 1,36% | 14 | 1 069 | 2,89% | 11 | 1 221 | 3,03% | 10 | 1 624 | 3,77% | 9 | 1 081 | 2,31% | 13 | 2 046 | 4,34% | 9 |
+| Luxembourg | 1 468 | 4,98% | 10 | 1 283 | 3,74% | 10 | 1 452 | 4,13% | 9 | 1 498 | 4,07% | 8 | 1 631 | 3,95% | 8 | 1 676 | 3,85% | 8 | 2 037 | 4,72% | 10 |
+| Malte | 179 | 2,34% | 16 | 30 | 0,35% | 18 | 112 | 1,20% | 16 | 107 | 1,03% | 16 | 41 | 0,36% | 18 | 137 | 1,13% | 16 | 75 | 0,65% | 17 |
+| Pays-Bas | - 6 358 | -0,96% | 25 | - 5 588 | -0,82% | 25 | - 2 629 | -0,38% | 24 | - 3 431 | -0,47% | 24 | - 4 883 | -0,62% | 24 | - 5 498 | -0,67% | 25 | - 6 286 | -0,80% | 24 |
+| Pologne | 13 481 | 3,40% | 1 | 9 121 | 2,22% | 1 | 6 337 | 1,55% | 1 | 8 205 | 1,84% | 1 | 11 631 | 2,44% | 1 | 11 325 | 2,25% | 1 | 12 418 | 2,47% | 1 |
+| Portugal | 3 195 | 1,87% | 5 | 949 | 0,54% | 11 | 1 581 | 0,87% | 8 | 2 444 | 1,29% | 5 | 3 137 | 1,60% | 4 | 2 462 | 1,19% | 7 | 3 137 | 1,57% | 6 |
+| Tchéquie | 2 871 | 1,99% | 6 | 5 532 | 3,66% | 2 | 2 957 | 1,80% | 5 | 2 346 | 1,29% | 6 | 2 135 | 1,09% | 7 | 3 277 | 1,56% | 4 | 3 263 | 1,62% | 5 |
+| Roumanie | 4 485 | 3,06% | 4 | 5 092 | 3,23% | 3 | 5 790 | 3,51% | 2 | 3 351 | 1,83% | 3 | 3 034 | 1,53% | 5 | 3 233 | 1,47% | 5 | 4 742 | 2,20% | 3 |
+| Royaume-Uni | - 7 088 | -0,33% | 26 | - 13 952 | -0,55% | 27 | - 9 570 | -0,41% | 26 | - 7 431 | -0,33% | 27 | - 9 773 | -0,41% | 27 | - 9 511 | -0,38% | 27 | - 12 883 | -0,55% | 27 |
+| Slovénie | 758 | 2,07% | 13 | 537 | 1,40% | 13 | 117 | 0,30% | 15 | 116 | 0,27% | 15 | 471 | 1,04% | 15 | 452 | 0,96% | 15 | 516 | 1,15% | 15 |
+| Slovaquie | 949 | 1,28% | 11 | 3 038 | 3,99% | 7 | 1 884 | 2,36% | 6 | 952 | 1,14% | 11 | 1 600 | 1,81% | 10 | 1 470 | 1,59% | 11 | 1 637 | 1,82% | 11 |
+| Suède | - 2 603 | -0,58% | 23 | - 2 552 | -0,56% | 23 | - 1 478 | -0,31% | 23 | - 1 651 | -0,34% | 23 | - 1 986 | -0,42% | 23 | - 1 856 | -0,38% | 23 | - 2 389 | -0,49% | 23 |
+| Croatie | 155 | 0,37% | 17 | 207 | 0,48% | 16 | 471 | 1,07% | 13 | 258 | 0,55% | 14 | 633 | 1,25% | 13 | 1 586 | 2,99% | 10 | 2 148 | 4,34% | 8 |
 
 Source : Commission européenne, rapports financiers 2014 à 2020.
 <!-- /tableau -->
@@ -6027,35 +6027,35 @@ Définition opérationnelle, dite de la Commission
 <!-- tableau id=p202-t125 pages=202 -->
 Définition comptable
 
-| en M€ | Solde net par État membre 2021-2025 (définition comptable) › 2021 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2021 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › Rang | Solde net par État membre 2021-2025 (définition comptable) › 2023 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2023 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › Rang | Solde net par État membre 2021-2025 (définition comptable) › Rang |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Allemagne | - 25 572 | -0,70% | 27 | - 21 545 | -0,54% | 27 | - 19 753 | -0,46% | 27 | - 18 761 | -0,42% | 27 | - 21 838 | -0,47% | 27 |  |
-| Autriche | - 1 540 | -0,38% | 21 | - 1 314 | -0,30% | 22 | - 1 321 | -0,28% | 21 | - 1 195 | -0,25% | 22 | - 1 291 | -0,25% | 21 |  |
-| Belgique | 2 950 | 0,58% | 6 | 3 445 | 0,62% | 4 | 4 764 | 0,80% | 3 | 4 622 | 0,74% | 1 | 4 553 | 0,70% | 3 |  |
-| Bulgarie | 1 727 | 2,63% | 11 | 1 489 | 1,81% | 11 | 1 928 | 2,16% | 11 | 1 207 | 1,22% | 8 | 1 251 | 1,13% | 9 |  |
-| Chypre | 172 | 0,79% | 17 | 239 | 0,96% | 16 | 134 | 0,50% | 17 | 66 | 0,22% | 17 | 248 | 0,76% | 15 |  |
-| Croatie | 1 746 | 3,04% | 10 | 1 450 | 2,16% | 12 | 2 388 | 3,12% | 8 | 1 049 | 1,22% | 10 | 1 047 | 1,13% | 13 |  |
-| Danemark | - 1 766 | -0,51% | 22 | - 1 048 | -0,27% | 20 | - 1 248 | -0,33% | 19 | - 915 | -0,22% | 20 | - 963 | -0,23% | 19 |  |
-| Espagne | 1 945 | 0,16% | 9 | 454 | 0,03% | 15 | - 1 463 | -0,10% | 22 | - 645 | -0,04% | 19 | - 3 670 | -0,22% | 23 |  |
-| Estonie | 729 | 2,40% | 15 | 879 | 2,45% | 14 | 839 | 2,28% | 14 | 587 | 1,53% | 14 | 529 | 1,30% | 14 |  |
-| Finlande | - 1 109 | -0,43% | 20 | - 756 | -0,28% | 19 | - 807 | -0,29% | 18 | - 545 | -0,20% | 18 | - 628 | -0,22% | 18 |  |
-| France | - 12 380 | -0,49% | 26 | - 9 584 | -0,35% | 26 | - 9 333 | -0,33% | 26 | - 7 874 | -0,27% | 26 | - 9 474 | -0,31% | 26 |  |
-| Grèce | 4 278 | 2,35% | 2 | 3 435 | 1,69% | 5 | 3 880 | 1,79% | 5 | 3 064 | 1,33% | 2 | 3 524 | 1,45% | 4 |  |
-| Hongrie | 4 206 | 2,82% | 3 | 4 220 | 2,56% | 3 | 4 406 | 2,32% | 4 | 1 685 | 0,84% | 6 | 1 770 | 0,83% | 7 |  |
-| Irlande | - 703 | -0,22% | 19 | - 1 156 | -0,32% | 21 | - 1 272 | -0,33% | 20 | - 1 137 | -0,28% | 21 | - 1 166 | -0,27% | 20 |  |
-| Italie | - 3 337 | -0,19% | 24 | - 4 918 | -0,25% | 24 | - 5 952 | -0,29% | 24 | - 4 730 | -0,22% | 24 | - 6 198 | -0,27% | 24 |  |
-| Lettonie | 1 544 | 2,88% | 12 | 1 629 | 2,53% | 10 | 1 610 | 2,31% | 12 | 1 197 | 1,57% | 9 | 1 366 | 1,66% | 8 |  |
-| Lituanie | 860 | 2,62% | 14 | 993 | 2,58% | 13 | 1 112 | 2,79% | 13 | 974 | 2,48% | 11 | 1 086 | 2,58% | 12 |  |
-| Luxembourg | 2 020 | 3,84% | 8 | 1 943 | 3,53% | 9 | 2 053 | 3,86% | 10 | 2 402 | 3,95% | 4 | 2 394 | 4,00% | 5 |  |
-| Malte | 14 | 0,10% | 18 | 109 | 0,71% | 18 | 165 | 0,98% | 16 | 100 | 0,52% | 16 | 194 | 0,88% | 16 |  |
-| Pays-Bas | - 6 929 | -0,81% | 25 | - 6 291 | -0,70% | 25 | - 6 253 | -0,61% | 25 | - 4 944 | -0,44% | 25 | - 6 762 | -0,59% | 25 |  |
-| Pologne | 11 910 | 2,14% | 1 | 11 140 | 1,78% | 1 | 7 002 | 0,97% | 1 | 1 727 | 0,21% | 5 | 4 868 | 0,55% | 2 |  |
-| Portugal | 3 132 | 1,50% | 5 | 2 811 | 1,19% | 6 | 2 115 | 0,81% | 9 | 807 | 0,29% | 12 | 1 135 | 0,38% | 11 |  |
-| Tchéquie | 2 853 | 1,25% | 7 | 2 648 | 1,00% | 7 | 2 785 | 0,94% | 6 | 632 | 0,21% | 13 | 1 834 | 0,55% | 6 |  |
-| Roumanie | 4 069 | 1,72% | 4 | 5 516 | 1,98% | 2 | 5 850 | 1,85% | 2 | 2 421 | 0,70% | 3 | 5 496 | 1,49% | 1 |  |
-| Slovénie | 385 | 0,74% | 16 | 229 | 0,39% | 17 | 274 | 0,44% | 15 | 324 | 0,49% | 15 | 111 | 0,16% | 17 |  |
-| Slovaquie | 1 398 | 1,46% | 13 | 2 146 | 1,99% | 8 | 2 495 | 2,09% | 7 | 1 363 | 1,06% | 7 | 1 144 | 0,86% | 10 |  |
-| Suède | - 2 826 | -0,52% | 23 | - 2 306 | -0,40% | 23 | - 1 643 | -0,29% | 23 | - 1 567 | -0,27% | 23 | - 2 011 | -0,32% | 22 |  |
+| en M€ | Solde net par État membre 2021-2025 (définition comptable) › 2021 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2021 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2022 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › Rang | Solde net par État membre 2021-2025 (définition comptable) › 2023 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2023 Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2024 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › 2025 Rang Solde net en % du RNB | Solde net par État membre 2021-2025 (définition comptable) › Rang |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Allemagne | - 25 572 | -0,70% | 27 | - 21 545 | -0,54% | 27 | - 19 753 | -0,46% | 27 | - 18 761 | -0,42% | 27 | - 21 838 | -0,47% | 27 |
+| Autriche | - 1 540 | -0,38% | 21 | - 1 314 | -0,30% | 22 | - 1 321 | -0,28% | 21 | - 1 195 | -0,25% | 22 | - 1 291 | -0,25% | 21 |
+| Belgique | 2 950 | 0,58% | 6 | 3 445 | 0,62% | 4 | 4 764 | 0,80% | 3 | 4 622 | 0,74% | 1 | 4 553 | 0,70% | 3 |
+| Bulgarie | 1 727 | 2,63% | 11 | 1 489 | 1,81% | 11 | 1 928 | 2,16% | 11 | 1 207 | 1,22% | 8 | 1 251 | 1,13% | 9 |
+| Chypre | 172 | 0,79% | 17 | 239 | 0,96% | 16 | 134 | 0,50% | 17 | 66 | 0,22% | 17 | 248 | 0,76% | 15 |
+| Croatie | 1 746 | 3,04% | 10 | 1 450 | 2,16% | 12 | 2 388 | 3,12% | 8 | 1 049 | 1,22% | 10 | 1 047 | 1,13% | 13 |
+| Danemark | - 1 766 | -0,51% | 22 | - 1 048 | -0,27% | 20 | - 1 248 | -0,33% | 19 | - 915 | -0,22% | 20 | - 963 | -0,23% | 19 |
+| Espagne | 1 945 | 0,16% | 9 | 454 | 0,03% | 15 | - 1 463 | -0,10% | 22 | - 645 | -0,04% | 19 | - 3 670 | -0,22% | 23 |
+| Estonie | 729 | 2,40% | 15 | 879 | 2,45% | 14 | 839 | 2,28% | 14 | 587 | 1,53% | 14 | 529 | 1,30% | 14 |
+| Finlande | - 1 109 | -0,43% | 20 | - 756 | -0,28% | 19 | - 807 | -0,29% | 18 | - 545 | -0,20% | 18 | - 628 | -0,22% | 18 |
+| France | - 12 380 | -0,49% | 26 | - 9 584 | -0,35% | 26 | - 9 333 | -0,33% | 26 | - 7 874 | -0,27% | 26 | - 9 474 | -0,31% | 26 |
+| Grèce | 4 278 | 2,35% | 2 | 3 435 | 1,69% | 5 | 3 880 | 1,79% | 5 | 3 064 | 1,33% | 2 | 3 524 | 1,45% | 4 |
+| Hongrie | 4 206 | 2,82% | 3 | 4 220 | 2,56% | 3 | 4 406 | 2,32% | 4 | 1 685 | 0,84% | 6 | 1 770 | 0,83% | 7 |
+| Irlande | - 703 | -0,22% | 19 | - 1 156 | -0,32% | 21 | - 1 272 | -0,33% | 20 | - 1 137 | -0,28% | 21 | - 1 166 | -0,27% | 20 |
+| Italie | - 3 337 | -0,19% | 24 | - 4 918 | -0,25% | 24 | - 5 952 | -0,29% | 24 | - 4 730 | -0,22% | 24 | - 6 198 | -0,27% | 24 |
+| Lettonie | 1 544 | 2,88% | 12 | 1 629 | 2,53% | 10 | 1 610 | 2,31% | 12 | 1 197 | 1,57% | 9 | 1 366 | 1,66% | 8 |
+| Lituanie | 860 | 2,62% | 14 | 993 | 2,58% | 13 | 1 112 | 2,79% | 13 | 974 | 2,48% | 11 | 1 086 | 2,58% | 12 |
+| Luxembourg | 2 020 | 3,84% | 8 | 1 943 | 3,53% | 9 | 2 053 | 3,86% | 10 | 2 402 | 3,95% | 4 | 2 394 | 4,00% | 5 |
+| Malte | 14 | 0,10% | 18 | 109 | 0,71% | 18 | 165 | 0,98% | 16 | 100 | 0,52% | 16 | 194 | 0,88% | 16 |
+| Pays-Bas | - 6 929 | -0,81% | 25 | - 6 291 | -0,70% | 25 | - 6 253 | -0,61% | 25 | - 4 944 | -0,44% | 25 | - 6 762 | -0,59% | 25 |
+| Pologne | 11 910 | 2,14% | 1 | 11 140 | 1,78% | 1 | 7 002 | 0,97% | 1 | 1 727 | 0,21% | 5 | 4 868 | 0,55% | 2 |
+| Portugal | 3 132 | 1,50% | 5 | 2 811 | 1,19% | 6 | 2 115 | 0,81% | 9 | 807 | 0,29% | 12 | 1 135 | 0,38% | 11 |
+| Tchéquie | 2 853 | 1,25% | 7 | 2 648 | 1,00% | 7 | 2 785 | 0,94% | 6 | 632 | 0,21% | 13 | 1 834 | 0,55% | 6 |
+| Roumanie | 4 069 | 1,72% | 4 | 5 516 | 1,98% | 2 | 5 850 | 1,85% | 2 | 2 421 | 0,70% | 3 | 5 496 | 1,49% | 1 |
+| Slovénie | 385 | 0,74% | 16 | 229 | 0,39% | 17 | 274 | 0,44% | 15 | 324 | 0,49% | 15 | 111 | 0,16% | 17 |
+| Slovaquie | 1 398 | 1,46% | 13 | 2 146 | 1,99% | 8 | 2 495 | 2,09% | 7 | 1 363 | 1,06% | 7 | 1 144 | 0,86% | 10 |
+| Suède | - 2 826 | -0,52% | 23 | - 2 306 | -0,40% | 23 | - 1 643 | -0,29% | 23 | - 1 567 | -0,27% | 23 | - 2 011 | -0,32% | 22 |
 
 Source : rapport financier 2021 à 2025.
 <!-- /tableau -->
@@ -6063,35 +6063,35 @@ Source : rapport financier 2021 à 2025.
 <!-- tableau id=p202-t474 pages=202 -->
 Définition opérationnelle, dite de la Commission
 
-| en M€ | Solde net | 2021 en % du RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | 2025 en % du RNB | Rang | Rang |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Allemagne | - 23 778 | -0,65% | 27 | - 18 734 | -0,47% | 27 | - 17 494 | -0,41% | 27 | - 17 136 | -0,38% | 27 | - 19 960 | -0,43% | 27 |  |
-| Autriche | - 1 719 | -0,43% | 23 | - 1 429 | -0,32% | 23 | - 1 499 | -0,32% | 22 | - 1 452 | -0,30% | 22 | - 1 540 | -0,30% | 22 |  |
-| Belgique | - 701 | -0,14% | 19 | 741 | 0,13% | 14 | 1 045 | 0,18% | 12 | 988 | 0,16% | 13 | 512 | 0,08% | 13 |  |
-| Bulgarie | 1 913 | 2,91% | 8 | 1 684 | 2,05% | 10 | 2 091 | 2,34% | 9 | 1 370 | 1,39% | 6 | 1 400 | 1,26% | 8 |  |
-| Chypre | 210 | 0,96% | 16 | 285 | 1,14% | 16 | 186 | 0,70% | 17 | 118 | 0,39% | 18 | 288 | 0,89% | 16 |  |
-| Croatie | 1 807 | 3,15% | 10 | 1 531 | 2,28% | 11 | 2 469 | 3,23% | 7 | 1 138 | 1,32% | 9 | 1 114 | 1,20% | 11 |  |
-| Danemark | - 1 679 | -0,48% | 22 | - 865 | -0,22% | 21 | - 1 178 | -0,31% | 21 | - 884 | -0,22% | 21 | - 864 | -0,20% | 20 |  |
-| Espagne | 3 998 | 0,33% | 5 | 3 002 | 0,23% | 7 | 1 030 | 0,07% | 13 | 1 860 | 0,12% | 5 | - 921 | -0,05% | 21 |  |
-| Estonie | 775 | 2,56% | 13 | 947 | 2,64% | 13 | 877 | 2,38% | 14 | 621 | 1,62% | 14 | 563 | 1,38% | 12 |  |
-| Finlande | - 864 | -0,34% | 21 | - 453 | -0,17% | 19 | - 571 | -0,21% | 19 | - 336 | -0,12% | 19 | - 396 | -0,14% | 18 |  |
-| France | - 9 718 | -0,39% | 26 | - 6 484 | -0,24% | 26 | - 6 410 | -0,22% | 26 | - 4 999 | -0,17% | 26 | - 6 446 | -0,21% | 26 |  |
-| Grèce | 4 547 | 2,50% | 2 | 4 186 | 2,06% | 4 | 4 179 | 1,93% | 4 | 3 402 | 1,48% | 1 | 3 825 | 1,58% | 3 |  |
-| Hongrie | 4 474 | 3,00% | 3 | 4 653 | 2,82% | 3 | 4 771 | 2,52% | 3 | 2 002 | 1,00% | 4 | 2 104 | 0,98% | 5 |  |
-| Irlande | - 228 | -0,07% | 18 | - 577 | -0,16% | 20 | - 751 | -0,19% | 20 | - 600 | -0,15% | 20 | - 579 | -0,13% | 19 |  |
-| Italie | - 728 | -0,04% | 20 | - 1 409 | -0,07% | 22 | - 2 912 | -0,14% | 24 | - 1 678 | -0,08% | 23 | - 3 144 | -0,14% | 24 |  |
-| Lettonie | 1 683 | 3,13% | 11 | 1 794 | 2,79% | 9 | 1 723 | 2,48% | 10 | 1 301 | 1,71% | 8 | 1 477 | 1,80% | 7 |  |
-| Lituanie | 929 | 2,83% | 12 | 1 069 | 2,78% | 12 | 1 166 | 2,93% | 11 | 1 030 | 2,63% | 12 | 1 137 | 2,70% | 10 |  |
-| Luxembourg | 249 | 0,47% | 15 | 147 | 0,27% | 17 | 198 | 0,37% | 16 | 421 | 0,69% | 16 | 479 | 0,80% | 14 |  |
-| Malte | 87 | 0,65% | 17 | 129 | 0,84% | 18 | 135 | 0,80% | 18 | 118 | 0,61% | 17 | 210 | 0,95% | 17 |  |
-| Pays-Bas | - 5 557 | -0,65% | 25 | - 4 194 | -0,46% | 25 | - 4 645 | -0,45% | 25 | - 4 148 | -0,37% | 25 | - 5 217 | -0,45% | 25 |  |
-| Pologne | 13 284 | 2,39% | 1 | 12 763 | 2,04% | 1 | 8 304 | 1,15% | 1 | 3 254 | 0,40% | 2 | 6 579 | 0,74% | 1 |  |
-| Portugal | 3 364 | 1,61% | 6 | 3 197 | 1,36% | 5 | 2 412 | 0,93% | 8 | 1 113 | 0,40% | 10 | 1 486 | 0,49% | 6 |  |
-| Tchéquie | 3 259 | 1,42% | 7 | 3 156 | 1,19% | 6 | 3 303 | 1,11% | 5 | 1 091 | 0,36% | 11 | 2 323 | 0,69% | 4 |  |
-| Roumanie | 4 397 | 1,86% | 4 | 5 926 | 2,13% | 2 | 6 246 | 1,97% | 2 | 2 853 | 0,83% | 3 | 5 955 | 1,61% | 2 |  |
-| Slovénie | 528 | 1,02% | 14 | 466 | 0,80% | 15 | 458 | 0,74% | 15 | 512 | 0,77% | 15 | 324 | 0,46% | 15 |  |
-| Slovaquie | 1 809 | 1,88% | 9 | 2 298 | 2,13% | 8 | 2 650 | 2,21% | 6 | 1 359 | 1,06% | 7 | 1 309 | 0,98% | 9 |  |
-| Suède | - 3 116 | -0,57% | 24 | - 2 493 | -0,43% | 24 | - 2 019 | -0,35% | 23 | - 2 018 | -0,34% | 24 | - 2 448 | -0,39% | 23 |  |
+| en M€ | Solde net | 2021 en % du RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | Solde net par État membre 2021-2025 (définition opérationnelle, dite de la Commission) 2022 2023 2024 en % du en % du en % du Rang Solde net Rang Solde net Rang Solde net Rang Solde net RNB RNB RNB | 2025 en % du RNB | Rang |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Allemagne | - 23 778 | -0,65% | 27 | - 18 734 | -0,47% | 27 | - 17 494 | -0,41% | 27 | - 17 136 | -0,38% | 27 | - 19 960 | -0,43% | 27 |
+| Autriche | - 1 719 | -0,43% | 23 | - 1 429 | -0,32% | 23 | - 1 499 | -0,32% | 22 | - 1 452 | -0,30% | 22 | - 1 540 | -0,30% | 22 |
+| Belgique | - 701 | -0,14% | 19 | 741 | 0,13% | 14 | 1 045 | 0,18% | 12 | 988 | 0,16% | 13 | 512 | 0,08% | 13 |
+| Bulgarie | 1 913 | 2,91% | 8 | 1 684 | 2,05% | 10 | 2 091 | 2,34% | 9 | 1 370 | 1,39% | 6 | 1 400 | 1,26% | 8 |
+| Chypre | 210 | 0,96% | 16 | 285 | 1,14% | 16 | 186 | 0,70% | 17 | 118 | 0,39% | 18 | 288 | 0,89% | 16 |
+| Croatie | 1 807 | 3,15% | 10 | 1 531 | 2,28% | 11 | 2 469 | 3,23% | 7 | 1 138 | 1,32% | 9 | 1 114 | 1,20% | 11 |
+| Danemark | - 1 679 | -0,48% | 22 | - 865 | -0,22% | 21 | - 1 178 | -0,31% | 21 | - 884 | -0,22% | 21 | - 864 | -0,20% | 20 |
+| Espagne | 3 998 | 0,33% | 5 | 3 002 | 0,23% | 7 | 1 030 | 0,07% | 13 | 1 860 | 0,12% | 5 | - 921 | -0,05% | 21 |
+| Estonie | 775 | 2,56% | 13 | 947 | 2,64% | 13 | 877 | 2,38% | 14 | 621 | 1,62% | 14 | 563 | 1,38% | 12 |
+| Finlande | - 864 | -0,34% | 21 | - 453 | -0,17% | 19 | - 571 | -0,21% | 19 | - 336 | -0,12% | 19 | - 396 | -0,14% | 18 |
+| France | - 9 718 | -0,39% | 26 | - 6 484 | -0,24% | 26 | - 6 410 | -0,22% | 26 | - 4 999 | -0,17% | 26 | - 6 446 | -0,21% | 26 |
+| Grèce | 4 547 | 2,50% | 2 | 4 186 | 2,06% | 4 | 4 179 | 1,93% | 4 | 3 402 | 1,48% | 1 | 3 825 | 1,58% | 3 |
+| Hongrie | 4 474 | 3,00% | 3 | 4 653 | 2,82% | 3 | 4 771 | 2,52% | 3 | 2 002 | 1,00% | 4 | 2 104 | 0,98% | 5 |
+| Irlande | - 228 | -0,07% | 18 | - 577 | -0,16% | 20 | - 751 | -0,19% | 20 | - 600 | -0,15% | 20 | - 579 | -0,13% | 19 |
+| Italie | - 728 | -0,04% | 20 | - 1 409 | -0,07% | 22 | - 2 912 | -0,14% | 24 | - 1 678 | -0,08% | 23 | - 3 144 | -0,14% | 24 |
+| Lettonie | 1 683 | 3,13% | 11 | 1 794 | 2,79% | 9 | 1 723 | 2,48% | 10 | 1 301 | 1,71% | 8 | 1 477 | 1,80% | 7 |
+| Lituanie | 929 | 2,83% | 12 | 1 069 | 2,78% | 12 | 1 166 | 2,93% | 11 | 1 030 | 2,63% | 12 | 1 137 | 2,70% | 10 |
+| Luxembourg | 249 | 0,47% | 15 | 147 | 0,27% | 17 | 198 | 0,37% | 16 | 421 | 0,69% | 16 | 479 | 0,80% | 14 |
+| Malte | 87 | 0,65% | 17 | 129 | 0,84% | 18 | 135 | 0,80% | 18 | 118 | 0,61% | 17 | 210 | 0,95% | 17 |
+| Pays-Bas | - 5 557 | -0,65% | 25 | - 4 194 | -0,46% | 25 | - 4 645 | -0,45% | 25 | - 4 148 | -0,37% | 25 | - 5 217 | -0,45% | 25 |
+| Pologne | 13 284 | 2,39% | 1 | 12 763 | 2,04% | 1 | 8 304 | 1,15% | 1 | 3 254 | 0,40% | 2 | 6 579 | 0,74% | 1 |
+| Portugal | 3 364 | 1,61% | 6 | 3 197 | 1,36% | 5 | 2 412 | 0,93% | 8 | 1 113 | 0,40% | 10 | 1 486 | 0,49% | 6 |
+| Tchéquie | 3 259 | 1,42% | 7 | 3 156 | 1,19% | 6 | 3 303 | 1,11% | 5 | 1 091 | 0,36% | 11 | 2 323 | 0,69% | 4 |
+| Roumanie | 4 397 | 1,86% | 4 | 5 926 | 2,13% | 2 | 6 246 | 1,97% | 2 | 2 853 | 0,83% | 3 | 5 955 | 1,61% | 2 |
+| Slovénie | 528 | 1,02% | 14 | 466 | 0,80% | 15 | 458 | 0,74% | 15 | 512 | 0,77% | 15 | 324 | 0,46% | 15 |
+| Slovaquie | 1 809 | 1,88% | 9 | 2 298 | 2,13% | 8 | 2 650 | 2,21% | 6 | 1 359 | 1,06% | 7 | 1 309 | 0,98% | 9 |
+| Suède | - 3 116 | -0,57% | 24 | - 2 493 | -0,43% | 24 | - 2 019 | -0,35% | 23 | - 2 018 | -0,34% | 24 | - 2 448 | -0,39% | 23 |
 
 Source : rapport financier 2021 à 2025. Note : Calculs de la Direction du budget à partir des données communiquées par la
 <!-- /tableau -->

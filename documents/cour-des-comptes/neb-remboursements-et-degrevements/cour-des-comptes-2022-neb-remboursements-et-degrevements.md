@@ -379,11 +379,11 @@ Les remboursements et dégrèvements ont augmenté, mais modérément en 2022 pa
 <!-- tableau id=p019-t467 pages=19 -->
 Tableau n° 6 : crédits exécutés de la mission Remboursements et dégrèvements (Md€)
 
-|  | Exécution 2021 | Exécution 2021 | Exécution 2022 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- |
-| P. 200 |  | 122,3 |  | 125,8 | 3,5 | 2,9% |
-| P. 201 |  | 8,1 |  | 7,0 | -1,1 | -13,8% |
-| Mission |  | 130,4 |  | 132,8 | 2,4 | 1,8% |
+|  | Exécution 2021 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
+| --- | --- | --- | --- | --- |
+| P. 200 | 122,3 | 125,8 | 3,5 | 2,9% |
+| P. 201 | 8,1 | 7,0 | -1,1 | -13,8% |
+| Mission | 130,4 | 132,8 | 2,4 | 1,8% |
 <!-- /tableau -->
 
 Source : DGFiP
@@ -400,12 +400,12 @@ La hausse des dépenses de remboursements et dégrèvements d’impôts d’Éta
 <!-- tableau id=p020-t148 pages=20 -->
 Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégrèvements d’impôts d’État (Md€)
 
-| Action › Sous-action | Intitulé | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- |
-| 200-11 |  | Mécanique de l'impôt | 86,4 | 89,6 | 3,3 | 3,8% |
-| 200-12 |  | Politiques publiques | 21,9 | 21,1 | -0,8 | -3,6% |
-| 200-13 |  | Gestion des produits de l'État | 14,0 | 15,0 | 1,0 | 7,3% |
-| Total P. 200 |  | R&D impôts d'État | 122,3 | 125,8 | 3,5 | 2,9% |
+| Action › Sous-action | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
+| --- | --- | --- | --- | --- | --- |
+| 200-11 | Mécanique de l'impôt | 86,4 | 89,6 | 3,3 | 3,8% |
+| 200-12 | Politiques publiques | 21,9 | 21,1 | -0,8 | -3,6% |
+| 200-13 | Gestion des produits de l'État | 14,0 | 15,0 | 1,0 | 7,3% |
+| Total P. 200 | R&D impôts d'État | 122,3 | 125,8 | 3,5 | 2,9% |
 <!-- /tableau -->
 
 Source : DGFiP
@@ -419,13 +419,13 @@ Les dépenses de l’action 200-11-01 - mécanique de l’impôt sur les sociét
 <!-- tableau id=p020-t428 pages=20 -->
 Tableau n° 8 : crédits exécutés de l’action mécanique de l’impôt du programme 200 (Md€)
 
-| Intitulé | Intitulé | Exécution 2021 | Exécution 2021 | Exécution 2022 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | IS |  | 14,7 |  | 11,8 | -2,9 | -19,5% |
-|  | TVA |  | 60,7 |  | 66,9 | 6,3 | 10,3% |
-|  | IR |  | 10,8 |  | 10,7 | -0,1 | -0,6% |
-|  | Autres |  | 0,2 |  | 0,2 | 0,0 | -17,7% |
-|  | Total |  | 86,4 |  | 89,6 | 3,3 | 3,8% |
+| Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
+| --- | --- | --- | --- | --- |
+| IS | 14,7 | 11,8 | -2,9 | -19,5% |
+| TVA | 60,7 | 66,9 | 6,3 | 10,3% |
+| IR | 10,8 | 10,7 | -0,1 | -0,6% |
+| Autres | 0,2 | 0,2 | 0,0 | -17,7% |
+| Total | 86,4 | 89,6 | 3,3 | 3,8% |
 <!-- /tableau -->
 
 Source : DGFiP
@@ -457,15 +457,15 @@ Les remboursements de l’action politiques publiques ont diminué (- 0,8 Md€)
 <!-- tableau id=p021-t572 pages=21 -->
 Tableau n° 9 : crédits exécutés de l’action politiques publiques du programme 200 (Md€)
 
-| Intitulé | Intitulé | Exécution 2021 | Exécution 2021 | Exécution 2022 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | IR |  | 1,7 |  | 2,0 | 0,3 | 16,4% |
-|  | IS |  | 12,1 |  | 11,2 | -0,9 | -7,7% |
-|  | TICPE |  | 1,9 |  | 2,2 | 0,3 | 13,4% |
-|  | Acompte de CI à l'IR |  | 5,5 |  | 5,3 | -0,2 | -3,1% |
-|  | TICFE |  | 0,2 |  | 0,3 | 0,0 | - |
-|  | Autres |  | 0,5 |  | 0,3 | -0,3 | -50,4% |
-|  | Total |  | 21,9 |  | 21,1 | -0,8 | -3,6% |
+| Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
+| --- | --- | --- | --- | --- |
+| IR | 1,7 | 2,0 | 0,3 | 16,4% |
+| IS | 12,1 | 11,2 | -0,9 | -7,7% |
+| TICPE | 1,9 | 2,2 | 0,3 | 13,4% |
+| Acompte de CI à l'IR | 5,5 | 5,3 | -0,2 | -3,1% |
+| TICFE | 0,2 | 0,3 | 0,0 | - |
+| Autres | 0,5 | 0,3 | -0,3 | -50,4% |
+| Total | 21,9 | 21,1 | -0,8 | -3,6% |
 <!-- /tableau -->
 
 Source : DGFiP Lecture : la ligne « Acompte crédit et réduction d’IR » comptabilise l’acompte de 60 % versé en janvier au titre de certains crédits et réductions d’impôt.
@@ -524,16 +524,16 @@ Après des dépenses en forte baisse (-28,3 %) en 2021, les remboursements et d�
 <!-- tableau id=p023-t348 pages=23 -->
 Tableau n° 11 : crédits exécutés de l’action gestion des produits de l’État du programme 200 (Md€)
 
-| Intitulé | Intitulé | Exécution 2021 | Exécution 2021 | Exécution 2022 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | IR |  | 3,1 |  | 2,4 | -0,7 | -21,5% |
-|  | IS |  | 1,4 |  | 1,7 | 0,3 | 20,4% |
-|  | AID |  | 2,6 |  | 2,1 | -0,5 | -20,1% |
-|  | TVA |  | 2,4 |  | 3,8 | 1,4 | 59,7% |
-|  | ENR |  | 0,6 |  | 0,6 | 0,0 | 0,4% |
-|  | IM |  | 0,6 |  | 0,4 | -0,2 | -33,33% |
-|  | Autres |  | 3,4 |  | 4,4 | 1,1 | 31,4% |
-|  | Total |  | 14,0 |  | 15,0 | 1,0 | 7,3% |
+| Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
+| --- | --- | --- | --- | --- |
+| IR | 3,1 | 2,4 | -0,7 | -21,5% |
+| IS | 1,4 | 1,7 | 0,3 | 20,4% |
+| AID | 2,6 | 2,1 | -0,5 | -20,1% |
+| TVA | 2,4 | 3,8 | 1,4 | 59,7% |
+| ENR | 0,6 | 0,6 | 0,0 | 0,4% |
+| IM | 0,6 | 0,4 | -0,2 | -33,33% |
+| Autres | 3,4 | 4,4 | 1,1 | 31,4% |
+| Total | 14,0 | 15,0 | 1,0 | 7,3% |
 <!-- /tableau -->
 
 Source : DGFiP Lecture : AID : autres impôts directs et taxes assimilées – ENR : enregistrement, timbre, autres contributions et taxes indirectes – IM : intérêts moratoires.
@@ -594,13 +594,13 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 7,0 Md€ en
 <!-- tableau id=p025-t503 pages=25 -->
 Tableau n° 12 : crédits exécutés du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
 
-| Intitulé | Intitulé | Exécution › 2021 | Exécution › 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
-| --- | --- | --- | --- | --- | --- |
-|  | CET | 4,9 | 3,9 | -1,0 | -20,0% |
-|  | TF | 1,9 | 1,9 | 0,1 | 3,0% |
-|  | TH | 0,8 | 0,7 | -0,1 | -17,3% |
-|  | ANV | 0,5 | 0,4 | 0,0 | -9,9% |
-|  | Total | 8,1 | 7,0 | -1,1 | -13,8% |
+| Intitulé | Exécution › 2021 | Exécution › 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
+| --- | --- | --- | --- | --- |
+| CET | 4,9 | 3,9 | -1,0 | -20,0% |
+| TF | 1,9 | 1,9 | 0,1 | 3,0% |
+| TH | 0,8 | 0,7 | -0,1 | -17,3% |
+| ANV | 0,5 | 0,4 | 0,0 | -9,9% |
+| Total | 8,1 | 7,0 | -1,1 | -13,8% |
 <!-- /tableau -->
 
 Source : DGFiP
@@ -720,11 +720,11 @@ Après une chute en 2021 puis une remontée modérée en 2022, la dépense devra
 <!-- tableau id=p031-t493 pages=31 -->
 Tableau n° 14 : crédits exécutés et votés de la mission remboursements et dégrèvements (Md€)
 
-|  | Exéc. 2022 | Exéc. 2022 | LFI 2023 | LFI 2023 | Évolution 2022 - 2023 › (en Md€) | Évolution 2022 - 2023 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Programme 200 |  | 125,8 |  | 123,8 | -2,0 | -1,6 % |
-| Programme 201 |  | 7,0 |  | 4,6 | -2,4 | -34,4 % |
-| Total |  | 132,8 |  | 128,3 | -4,4 | -3,3 % |
+|  | Exéc. 2022 | LFI 2023 | Évolution 2022 - 2023 › (en Md€) | Évolution 2022 - 2023 › (en %) |
+| --- | --- | --- | --- | --- |
+| Programme 200 | 125,8 | 123,8 | -2,0 | -1,6 % |
+| Programme 201 | 7,0 | 4,6 | -2,4 | -34,4 % |
+| Total | 132,8 | 128,3 | -4,4 | -3,3 % |
 <!-- /tableau -->
 
 Source : Direction du budget

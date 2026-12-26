@@ -2429,18 +2429,18 @@ Les crédits de fonctionnement de l’action 6 financent le fonctionnement coura
 <!-- tableau id=p074-t185 pages=74 -->
 Les dépenses de fonctionnement courant de l’action 6 (hors valise diplomatique) s’élèvent à 11 175 700 € en autorisations d’engagement et crédits de paiement.
 
-| Fonctionnement courant des services d'administration centrale | Fonctionnement courant des services d'administration centrale | AE=CP |
-| --- | --- | --- |
-|  | frais de mission des services | 4 590 000 |
-|  | fonctionnement de l'agence de voyage | 611 712 |
-|  | frais de représentation des services | 432 237 |
-|  | fonctionnement CNEMA et CAP | 90 000 |
-|  | frais de justice | 771 064 |
-|  | fonctionnement des services nantais | 720 000 |
-|  | fonctionnement centre de conférences ministériel | 720 000 |
-|  | fonctionnement des services Paris | 2 760 000 |
-|  | archives diplomatiques | 480 687 |
-|  | TOTAL | 11 175 700 |
+| Fonctionnement courant des services d'administration centrale | AE=CP |
+| --- | --- |
+| frais de mission des services | 4 590 000 |
+| fonctionnement de l'agence de voyage | 611 712 |
+| frais de représentation des services | 432 237 |
+| fonctionnement CNEMA et CAP | 90 000 |
+| frais de justice | 771 064 |
+| fonctionnement des services nantais | 720 000 |
+| fonctionnement centre de conférences ministériel | 720 000 |
+| fonctionnement des services Paris | 2 760 000 |
+| archives diplomatiques | 480 687 |
+| TOTAL | 11 175 700 |
 <!-- /tableau -->
 
 Les frais de mission des services pour 2012 sont évalués à 4 590 000 €. Cette prévision correspond à la consommation constatée en 2010. Néanmoins, le taux d’achat des billets flexibles par les services reste encore élevé (62 % fin juin 2011). Pour parvenir à diffuser davantage le recours aux billets à contraintes, moins onéreux, une nouvelle interface informatique de demande de réservations des billets auprès de l’agence de voyages est à l’étude. Elle devrait être opérationnelle en 2012 et permettra au bureau des voyages et missions de vérifier, en amont, la conformité des réservations demandées par les agents et proposées par l’agence, à la politique voyage du ministère, afin d’intervenir, avant l’émission des billets, sur l’appréciation de la réservation. Le nombre de billets flexibles devrait, de la sorte, diminuer de manière significative. Le fonctionnement de l’agence de voyage est évalué à 611 712 €. Le nouveau marché public voyagiste organise une rémunération intéressée à la réalisation d’économies sur l’achat de billetterie. L’achat des billets d’avion représente 95 % du coût du voyage alors que les frais d’agence sont proches des 5 %. Une augmentation de la ligne des frais d’agence de voyages n’est donc pas incompatible avec la réalisation d’économies plus globales. Une rémunération à l’acte ne permettrait pas au ministère d’orienter les achats vers des billets moins onéreux. La mise en œuvre de la prochaine dématérialisation des échanges avec l’agence de voyages devrait accentuer cet effet à la baisse globale du coût de la billetterie. Les 480 687 € consacrés aux archives diplomatiques financeront des abonnements à hauteur de 22 687 €, des dépenses liées à l’organisation de colloques, d’exposition (38 000 €), des achats de fournitures, de matériel (95 000 €), les différents marchés passés par la direction des archives (325 000 €) :
@@ -2597,20 +2597,20 @@ Les dépenses d’informatique et de télécommunication relevant du titre 3 de 
 <!-- tableau id=p077-t601 pages=77 -->
 Elles se répartissent selon les lignes de détail suivantes :
 
-|  | Exploitation et Soutien | AE=CP | AE=CP |
-| --- | --- | --- | --- |
-|  | Domaine Ressources SI – Exploitation |  | 571 588 |
-| Sous-Total Exploitation et Soutien |  |  | 571 588 |
-|  | Infrastructures et Sécurité |  |  |
-| › | Communications téléphoniques |  | 1 425 000 |
-| › | Audiovisuel |  | 350 000 |
-| › | Consommables |  | 416 000 |
-| › | Liaisons |  | 11 570 000 |
-| › | Infogérance et prestations. Sécurité |  | 6 169 000 |
-| › | Reprographie |  | 1 060 000 |
-| › | Equipements |  | 350 000 |
-| › | Crédits déconcentrés |  | 60 000 |
-| Sous-Total Infrastructures et Sécurité |  |  | 21 400 000 |
+|  | Exploitation et Soutien | AE=CP |
+| --- | --- | --- |
+|  | Domaine Ressources SI – Exploitation | 571 588 |
+| Sous-Total Exploitation et Soutien |  | 571 588 |
+|  | Infrastructures et Sécurité |  |
+| › | Communications téléphoniques | 1 425 000 |
+| › | Audiovisuel | 350 000 |
+| › | Consommables | 416 000 |
+| › | Liaisons | 11 570 000 |
+| › | Infogérance et prestations. Sécurité | 6 169 000 |
+| › | Reprographie | 1 060 000 |
+| › | Equipements | 350 000 |
+| › | Crédits déconcentrés | 60 000 |
+| Sous-Total Infrastructures et Sécurité |  | 21 400 000 |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2689,22 +2689,22 @@ Les dépenses d’investissement immobilier sont désormais financées par les p
 <!-- tableau id=p080-t394 pages=80 -->
 Les dépenses d’informatique et de télécommunication relevant du titre 5 représentent 6 600 000 € en autorisations d’engagement et en crédits de paiement.
 
-| Infrastructures et Sécurité | AE=CP | AE=CP |
-| --- | --- | --- |
-| Audiovisuel |  | 50 000 |
-| Matériels informatiques et de bureau |  | 2 044 000 |
-| Infrastructures et matériels de communication |  | 980 000 |
-| Licences |  | 554 000 |
-| Équipements |  | 372 000 |
-| Sous-Total Infrastructures et Sécurité |  | 4 000 000 |
-| Direction |  |  |
-| › Pilotage |  | 600 000 |
-| Sous-Total Direction |  | 600 000 |
-| Projets applicatifs |  |  |
-| › Domaine Ressources SI – Schuman |  | 500 000 |
-| › Domaine Ressources humaines - Gestion (Marhs, Orchestra, Sirhius ...) et paie |  | 807 000 |
-| › Domaine Sécurité des sites et des communautés françaises à l'étranger |  | 693 000 |
-| Sous-Total Projets applicatifs |  | 2 000 000 |
+| Infrastructures et Sécurité | AE=CP |
+| --- | --- |
+| Audiovisuel | 50 000 |
+| Matériels informatiques et de bureau | 2 044 000 |
+| Infrastructures et matériels de communication | 980 000 |
+| Licences | 554 000 |
+| Équipements | 372 000 |
+| Sous-Total Infrastructures et Sécurité | 4 000 000 |
+| Direction |  |
+| › Pilotage | 600 000 |
+| Sous-Total Direction | 600 000 |
+| Projets applicatifs |  |
+| › Domaine Ressources SI – Schuman | 500 000 |
+| › Domaine Ressources humaines - Gestion (Marhs, Orchestra, Sirhius ...) et paie | 807 000 |
+| › Domaine Sécurité des sites et des communautés françaises à l'étranger | 693 000 |
+| Sous-Total Projets applicatifs | 2 000 000 |
 <!-- /tableau -->
 
 ### Infrastructure et Sécurité
@@ -5957,9 +5957,9 @@ Les volumes en jeu ont justifié la création d’un outil de suivi des coûts. 
 <!-- tableau id=p174-t367 pages=174 -->
 INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
-| (du point de vue de l’usager) | (du point de vue de l’usager) |
-| --- | --- |
-|  | indicateur de la mission |
+| (du point de vue de l’usager) |
+| --- |
+| indicateur de la mission |
 <!-- /tableau -->
 
 <!-- tableau id=p174-t385 pages=174 -->

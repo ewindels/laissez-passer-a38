@@ -3721,21 +3721,21 @@ Il ressort, de la comparaison des dépenses de 2008 et 2009, un GVT solde estim�
 <!-- tableau id=p109-t162 pages=109 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût 2009 | Coût en année pleine | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2008 |  |  |  | 18 500 000 |  |  |
-|  | Mesures statutaires |  |  |  | 4 100 000 |  | 9 220 000 |
-|  | Grilles / réformes statutaires : revalorisation de la filière laboratoire |  | 01 | 1 040 000 |  | 1 040 000 |  |
-|  | Grilles / réformes statutaires : amélioration de la carrière des conseillers d’administration scolaire et universitaire |  | 09 | 120 000 |  | 360 000 |  |
-|  | Avancement de grade : relèvement des ratios promus-promouvables des personnels non enseigants |  | 01 | 390 000 |  | 390 000 |  |
-|  | Avancement de grade : relèvement des ratios promus-promouvables des inspecteurs d’académie-inspecteurs pédagogiques régionaux |  | 01 | 110 000 |  | 110 000 |  |
-|  | Avancement de grade : relèvement des ratios promus-promouvables des personnels enseignants |  | 09 | 2 440 000 |  | 7 320 000 |  |
-|  | Mesures indemnitaires |  |  |  | 19 560 000 |  | 20 180 000 |
-|  | Amélioration du régime indemnitaire des inspecteurs d’académie-inspecteurs pédagogiques régionaux |  | 01 | 2 950 000 |  | 2 950 000 |  |
-|  | Extension aux inspecteurs d’académie-inspecteurs pédagogiques régionaux stagiaires du régime indemnitaire des titulaires |  | 09 | 140 000 |  | 420 000 |  |
-|  | Amélioration du régime indemnitaire des personnels non enseignants |  | 01 | 16 300 000 |  | 16 300 000 |  |
-|  | Revalorisation de l’indemnité de suivi et d’orientation des élèves des professeurs de lycée professionnel |  | 09 | 170 000 |  | 510 000 |  |
-|  | Total |  |  |  | 42 160 000 |  | 29 400 000 |
+| Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût 2009 | Coût en année pleine | Coût en année pleine |
+| --- | --- | --- | --- | --- | --- | --- |
+| Effets extension année pleine mesures 2008 |  |  |  | 18 500 000 |  |  |
+| Mesures statutaires |  |  |  | 4 100 000 |  | 9 220 000 |
+| Grilles / réformes statutaires : revalorisation de la filière laboratoire |  | 01 | 1 040 000 |  | 1 040 000 |  |
+| Grilles / réformes statutaires : amélioration de la carrière des conseillers d’administration scolaire et universitaire |  | 09 | 120 000 |  | 360 000 |  |
+| Avancement de grade : relèvement des ratios promus-promouvables des personnels non enseigants |  | 01 | 390 000 |  | 390 000 |  |
+| Avancement de grade : relèvement des ratios promus-promouvables des inspecteurs d’académie-inspecteurs pédagogiques régionaux |  | 01 | 110 000 |  | 110 000 |  |
+| Avancement de grade : relèvement des ratios promus-promouvables des personnels enseignants |  | 09 | 2 440 000 |  | 7 320 000 |  |
+| Mesures indemnitaires |  |  |  | 19 560 000 |  | 20 180 000 |
+| Amélioration du régime indemnitaire des inspecteurs d’académie-inspecteurs pédagogiques régionaux |  | 01 | 2 950 000 |  | 2 950 000 |  |
+| Extension aux inspecteurs d’académie-inspecteurs pédagogiques régionaux stagiaires du régime indemnitaire des titulaires |  | 09 | 140 000 |  | 420 000 |  |
+| Amélioration du régime indemnitaire des personnels non enseignants |  | 01 | 16 300 000 |  | 16 300 000 |  |
+| Revalorisation de l’indemnité de suivi et d’orientation des élèves des professeurs de lycée professionnel |  | 09 | 170 000 |  | 510 000 |  |
+| Total |  |  |  | 42 160 000 |  | 29 400 000 |
 <!-- /tableau -->
 
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions.
@@ -7708,10 +7708,10 @@ ACTION n° 01 : Enseignement pré-élémentaire
 <!-- tableau id=p215-t323 pages=215 -->
 ACTION n° 02 : Enseignement élémentaire
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 1 124 854 224 | 3 000 |  |  |  | 1 124 857 224 |  | 1 135 591 927 | 0 |  |  |  | 1 135 591 927 |
-| Crédits de paiement 1 124 854 224 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 3 000 |  | 1 124 857 224 |  | 1 135 591 927 |  |  | 0 |  | 1 135 591 927 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 1 124 854 224 | 3 000 |  | 1 124 857 224 | 1 135 591 927 | 0 |  | 1 135 591 927 |
+| Crédits de paiement 1 124 854 224 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 3 000 | 1 124 857 224 | 1 135 591 927 |  | 0 | 1 135 591 927 |
 <!-- /tableau -->
 
 #### DÉPENSES D’INTERVENTION
@@ -7949,10 +7949,10 @@ Le dispositif des emplois de vie scolaire  est cofinancé par le ministère char
 Conformément à la convention du 4 avril 2007, la Polynésie française reçoit une subvention pour le fonctionnement des établissements d’enseignement privés implantés dans la collectivité. 0,5 M€ ont été versés au titre de la part « matériel » du forfait d’externat et 0,3 M€ au titre des dépenses pédagogiques, soit une subvention de 0,8M€ conforme à la LFI. Cependant, compte tenu du dégel tardif des crédits en fin de gestion, les dépenses n’ont pu être exécutées qu’à hauteur de 0,7 M€. ACTION n° 10 : Formation initiale et continue des enseignants
 
 <!-- tableau id=p222-t415 pages=222 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 111 099 498 | 51 945 000 |  | 163 044 498 |  | 61 452 045 |  | 50 146 103 |  | 111 598 148 |
-| Crédits de paiement 111 099 498 51 945 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 163 044 498 |  | 61 452 045 |  | 50 146 103 |  | 111 598 148 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 111 099 498 | 51 945 000 | 163 044 498 | 61 452 045 | 50 146 103 | 111 598 148 |
+| Crédits de paiement 111 099 498 51 945 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 163 044 498 | 61 452 045 | 50 146 103 | 111 598 148 |
 <!-- /tableau -->
 
 #### DÉPENSES D’INTERVENTION

@@ -645,9 +645,9 @@ Mesures de la loi de finances pour 2005
 <!-- tableau id=p026-t122 pages=26 unite="(en milliers d'euros)" -->
 \2. Autres impôts directs perçus par voie d’émission de rôles
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 8.216.000 8.216.000 |  | 7.600.000 7.600.000 |  | -360.000 -360.000 | 0 0 0 0 | 7.240.000 7.240.000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1201 | Autres impôts directs perçus par voie d’émission de rôles Autres impôts directs perçus par voie d’émission de rôles | 8.216.000 8.216.000 | 7.600.000 7.600.000 | -360.000 -360.000 | 0 0 0 0 | 7.240.000 7.240.000 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -1067,9 +1067,9 @@ En milliers d'euros
 <!-- tableau id=p040-t122 pages=40 unite="(en milliers d'euros)" -->
 \5. Taxe intérieure sur les produits pétroliers
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1501 | Taxe intérieure sur les produits pétroliers Taxe intérieure sur les produits pétroliers | 20.189.040 20.189.040 |  | 19.600.000 19.600.000 |  | 94.500 94.500 | 5.500 -325.966 5.500 -325.966 | 19.374.034 19.374.034 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1501 | Taxe intérieure sur les produits pétroliers Taxe intérieure sur les produits pétroliers | 20.189.040 20.189.040 | 19.600.000 19.600.000 | 94.500 94.500 | 5.500 -325.966 5.500 -325.966 | 19.374.034 19.374.034 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1137,9 +1137,9 @@ En milliers d'euros
 <!-- tableau id=p044-t122 pages=44 unite="(en milliers d'euros)" -->
 \6. Taxe sur la valeur ajoutée
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1601 | Taxe sur la valeur ajoutée Taxe sur la valeur ajoutée | 163.927.000 163.927.000 | 161.800.000 161.800.000 |  | 6.788.000 6.788.000 | -88.000 -5.779.695 -88.000 -5.779.695 | 162.720.305 162.720.305 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1601 | Taxe sur la valeur ajoutée Taxe sur la valeur ajoutée | 163.927.000 163.927.000 | 161.800.000 161.800.000 | 6.788.000 6.788.000 | -88.000 -5.779.695 -88.000 -5.779.695 | 162.720.305 162.720.305 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -3240,9 +3240,9 @@ Le montant de 115,824 M€ de cette dotation indexée comme la DGF correspond à
 <!-- tableau id=p104-t115 pages=104 unite="(en milliers d'euros)" -->
 \2. Prélèvements sur les recettes de l’Etat au profit des Communautés européennes
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3201 | Prélèvements sur les recettes de l’Etat au profit des Communautés européennes Prélèvement sur les recettes de l’Etat au profit du budget des Communautés européennes | 16.570.000 16.570.000 |  | 17.340.000 17.340.000 |  | 655.000 655.000 | 0 0 0 0 | 17.995.000 17.995.000 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3201 | Prélèvements sur les recettes de l’Etat au profit des Communautés européennes Prélèvement sur les recettes de l’Etat au profit du budget des Communautés européennes | 16.570.000 16.570.000 | 17.340.000 17.340.000 | 655.000 655.000 | 0 0 0 0 | 17.995.000 17.995.000 |
 <!-- /tableau -->
 
 <!-- p. 105 -->

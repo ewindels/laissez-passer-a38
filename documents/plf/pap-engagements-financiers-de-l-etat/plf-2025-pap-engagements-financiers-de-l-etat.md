@@ -909,12 +909,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p032-t213 pages=32 -->
 01 – Dette
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 53 536 000 000 | 53 536 000 000 | 0 |  | 0 |
-| › Charges de la dette de l’État | 53 536 000 000 | 53 536 000 000 | 0 |  | 0 |
-| › Intérêt de la dette financière négociable | 53 536 000 000 | 53 536 000 000 | 0 |  | 0 |
-| Total | 53 536 000 000 | 53 536 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 53 536 000 000 | 53 536 000 000 | 0 | 0 |
+| › Charges de la dette de l’État | 53 536 000 000 | 53 536 000 000 | 0 | 0 |
+| › Intérêt de la dette financière négociable | 53 536 000 000 | 53 536 000 000 | 0 | 0 |
+| Total | 53 536 000 000 | 53 536 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La gestion de la dette répond à l’impératif de couvrir le besoin de financement de l’État tout en minimisant sur la durée la charge de la dette pour le contribuable. Cette gestion concerne à titre principal la dette négociable de l’État. À ce titre, elle consiste à assurer la conduite des émissions de dette sur le marché primaire. Cette gestion incluait également le suivi d’un portefeuille de swaps de taux, dont les résultats sont retracés dans la deuxième section du compte de commerce « Gestion de la dette et de la trésorerie de l’État ». Ce portefeuille de swaps est arrivé à échéance en octobre 2021 et les conditions de reprise de ce programme ne sont pas réunies. La politique d’émission primaire de titres de dette par l’AFT vise à assurer à l’État l’accès au marché obligataire en toutes circonstances. La stratégie consiste à faire en sorte que le marché des valeurs du Trésor soit le plus large possible afin de permettre à la France d’émettre au coût le plus faible pour le contribuable. Cette politique repose sur une offre diversifiée ainsi que sur la régularité et la stabilité dans le temps des émissions. Tous les titres de dette de l’État sont libellés en euros. Afin de réduire ses coûts de financement, l’État a diversifié son offre de titres, en proposant des instruments répondant à la demande de différentes catégories d’investisseurs, tout en veillant à préserver la liquidité du marché de la dette et la sécurité de son système d’adjudication. L’objectif recherché est d’élargir au maximum la base d’investisseurs, tant au niveau géographique qu’au niveau institutionnel, afin de garantir l’existence d’une demande soutenue et pérenne de titres d’État. Les obligations indexées sur l’inflation sont un vecteur de cette diversification : elles répondent aux enjeux de gestion actif-passif des institutions financières, des fonds de pension, des compagnies d’assurance et des banques (par exemple dans le cadre de la couverture du livret A). L’État émet à la fois des titres indexés sur l’inflation française et des titres indexés sur l’inflation en zone euro. Les trois OAT vertes à taux fixes, créées en 2017, 2021 et 2024, et l’OAT€i verte, créée en 2022, s’inscrivent dans cette démarche de diversification de la base d’investisseurs.
@@ -2327,14 +2327,14 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 <!-- tableau id=p081-t213 pages=81 -->
 01 – Épargne logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 119 075 049 | 119 075 049 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 020 000 | 1 020 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 020 000 | 1 020 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 118 055 049 | 118 055 049 | 0 |  | 0 |
-| › Transferts aux ménages | 118 055 049 | 118 055 049 | 0 |  | 0 |
-| Total | 119 075 049 | 119 075 049 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 119 075 049 | 119 075 049 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 020 000 | 1 020 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 020 000 | 1 020 000 | 0 | 0 |
+| › Dépenses d’intervention | 118 055 049 | 118 055 049 | 0 | 0 |
+| › Transferts aux ménages | 118 055 049 | 118 055 049 | 0 | 0 |
+| Total | 119 075 049 | 119 075 049 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 porte sur le dispositif d’épargne-logement. Les produits d’épargne logement (CEL et PEL) donnent à leur détenteur le droit à l’octroi d’un prêt d’épargne-logement dont les caractéristiques sont déterminées dès l’ouverture du CEL ou du PEL, notamment le taux d’intérêt du prêt accordé au titre d’un PEL et le montant du prêt qui varie en fonction des intérêts acquis. Ces deux produits permettent également d’obtenir, sous certaines conditions (ouverture avant le 1er janvier 2018 et souscription d’un prêt épargne-logement, à l’exception des plans ouverts avant le 12 décembre 2002 [1]), une prime versée par l’État dont le montant est plafonné et calculé en fonction des intérêts acquis pendant la phase d’épargne. La principale différence entre un CEL et un PEL réside dans le degré de liquidité du produit : les dépôts d’un PEL sont bloqués pendant quatre ans minimum et le seul retrait possible est celui de l’intégralité des fonds déposés ; s’agissant d’un CEL, qui est sans limitation de durée, les retraits peuvent être partiels.
@@ -2417,12 +2417,12 @@ En conclusion, s’agissant des dépenses d’intervention, le montant prévisio
 <!-- tableau id=p084-t166 pages=84 -->
 02 – Instruments de financement du logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 300 000 | 300 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 300 000 | 300 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 300 000 | 300 000 | 0 |  | 0 |
-| Total | 300 000 | 300 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 300 000 | 300 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 300 000 | 300 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 300 000 | 300 000 | 0 | 0 |
+| Total | 300 000 | 300 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 retrace l’intervention de l’État au niveau des prêts conventionnés contrôlés par la SGFGAS, l’ensemble de ces prêts concourant à l’amélioration de l’accession à la propriété.

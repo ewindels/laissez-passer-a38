@@ -702,14 +702,14 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2026 pre
 <!-- tableau id=p027-t213 pages=27 -->
 01 – Dispositifs de contrôle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 203 158 214 | 203 158 214 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 154 358 214 | 154 358 214 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 154 358 214 | 154 358 214 | 0 |  | 0 |
-| › Dépenses d’investissement | 48 800 000 | 48 800 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 48 800 000 | 48 800 000 | 0 |  | 0 |
-| Total | 203 158 214 | 203 158 214 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 203 158 214 | 203 158 214 | 0 | 0 |
+| › Dépenses de fonctionnement | 154 358 214 | 154 358 214 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 154 358 214 | 154 358 214 | 0 | 0 |
+| › Dépenses d’investissement | 48 800 000 | 48 800 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 48 800 000 | 48 800 000 | 0 | 0 |
+| Total | 203 158 214 | 203 158 214 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte les crédits demandés en vue de maintenir et de moderniser le parc d’équipements de contrôle automatisé. Conformément aux orientations du Ministre de l’Intérieur, le parc de radars reste stabilisé.
@@ -849,14 +849,14 @@ Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et s
 <!-- tableau id=p030-t224 pages=30 -->
 02 – Centre national de traitement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 57 501 893 | 57 501 893 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 42 501 893 | 42 501 893 | 0 |  | 0 |
-| › Subventions pour charges de service public | 42 501 893 | 42 501 893 | 0 |  | 0 |
-| › Dépenses d’investissement | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 15 000 000 | 15 000 000 | 0 |  | 0 |
-| Total | 57 501 893 | 57 501 893 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 57 501 893 | 57 501 893 | 0 | 0 |
+| › Dépenses de fonctionnement | 42 501 893 | 42 501 893 | 0 | 0 |
+| › Subventions pour charges de service public | 42 501 893 | 42 501 893 | 0 | 0 |
+| › Dépenses d’investissement | 15 000 000 | 15 000 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 15 000 000 | 15 000 000 | 0 | 0 |
+| Total | 57 501 893 | 57 501 893 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte l’ensemble des crédits consacrés au traitement des messages d’infractions constatées par un dispositif de contrôle automatisé et à leur transformation en avis de contravention. Ces crédits sont versés à l’Agence nationale de traitement automatisé des infractions (ANTAI) au moyen d’une subvention pour charges de service public, au titre de ses dépenses de personnel et de fonctionnement, et d’une subvention pour charges d’investissement pour financer ses dépenses d’investissement.
@@ -887,12 +887,12 @@ La subvention pour charges de service public s’élève à 42,5 M€, elle perm
 <!-- tableau id=p031-t172 pages=31 -->
 03 – Soutien au programme
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 800 000 | 3 800 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 800 000 | 3 800 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 800 000 | 3 800 000 | 0 |  | 0 |
-| Total | 3 800 000 | 3 800 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 800 000 | 3 800 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 800 000 | 3 800 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 800 000 | 3 800 000 | 0 | 0 |
+| Total | 3 800 000 | 3 800 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte les crédits de fonctionnement des structures dédiées au pilotage du projet de contrôle automatisé, de communication ainsi que les frais de fonctionnement de la Trésorerie du contrôle automatisé.
@@ -924,14 +924,14 @@ Ces dépenses concernent :
 <!-- tableau id=p031-t679 pages=31 -->
 04 – Système d'information Education routière et permis de conduire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 39 080 000 | 39 080 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 25 630 000 | 25 630 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 25 630 000 | 25 630 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 13 450 000 | 13 450 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 13 450 000 | 13 450 000 | 0 |  | 0 |
-| Total | 39 080 000 | 39 080 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 39 080 000 | 39 080 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 25 630 000 | 25 630 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 25 630 000 | 25 630 000 | 0 | 0 |
+| › Dépenses d’investissement | 13 450 000 | 13 450 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 13 450 000 | 13 450 000 | 0 | 0 |
+| Total | 39 080 000 | 39 080 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1247,14 +1247,14 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p044-t213 pages=44 -->
 01 – Déploiement du procès-verbal électronique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 26 180 665 | 26 180 665 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 25 180 665 | 25 180 665 | 0 |  | 0 |
-| › Subventions pour charges de service public | 25 180 665 | 25 180 665 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| Total | 26 180 665 | 26 180 665 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 26 180 665 | 26 180 665 | 0 | 0 |
+| › Dépenses de fonctionnement | 25 180 665 | 25 180 665 | 0 | 0 |
+| › Subventions pour charges de service public | 25 180 665 | 25 180 665 | 0 | 0 |
+| › Dépenses d’investissement | 1 000 000 | 1 000 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 1 000 000 | 1 000 000 | 0 | 0 |
+| Total | 26 180 665 | 26 180 665 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits du programme 753 sont versés dans leur intégralité à l’Agence nationale de traitement automatisé des infractions (ANTAI), créée par le décret n° 2011-348 du 29 mars 2011 modifié, sous la forme d’une dotation dont le montant prévu pour 2027 est de 26,2 M€. Ces crédits sont destinés au financement des dépenses de l’Agence générées par le traitement des messages d’infraction et des avis de contravention dressés par voie électronique. En 2027, le programme 753 prévoit d’allouer à l’ANTAI une dotation globale de 26,2 M€, pour partie sous la forme d’une subvention pour charges de service public et pour l’autre sous la forme d’une subvention pour charges d’investissement. La subvention pour charges de service public permettra de couvrir les charges liées :
@@ -1618,12 +1618,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p057-t227 pages=57 -->
 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 836 914 974 | 836 914 974 | 0 |  | 0 |
-| › Dépenses d’intervention | 836 914 974 | 836 914 974 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 836 914 974 | 836 914 974 | 0 |  | 0 |
-| Total | 836 914 974 | 836 914 974 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 836 914 974 | 836 914 974 | 0 | 0 |
+| › Dépenses d’intervention | 836 914 974 | 836 914 974 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 836 914 974 | 836 914 974 | 0 | 0 |
+| Total | 836 914 974 | 836 914 974 | 0 | 0 |
 <!-- /tableau -->
 
 En 2027, les dépenses du programme 754, d’un montant de 836 M€, se décomposent comme suit :
@@ -1797,12 +1797,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p065-t213 pages=65 -->
 01 – Désendettement de l'État
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 778 207 619 | 778 207 619 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 778 207 619 | 778 207 619 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 778 207 619 | 778 207 619 | 0 |  | 0 |
-| Total | 778 207 619 | 778 207 619 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 778 207 619 | 778 207 619 | 0 | 0 |
+| › Dépenses de fonctionnement | 778 207 619 | 778 207 619 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 778 207 619 | 778 207 619 | 0 | 0 |
+| Total | 778 207 619 | 778 207 619 | 0 | 0 |
 <!-- /tableau -->
 
 Le montant inscrit sur le P755 pour 2027 correspond à la fraction de 47 % du produit des amendes forfaitaires (hors contrôle automatisé) et des amendes forfaitaires majorées de police de la circulation et du stationnement, après prélèvement au profit du budget général (45 M€) et du programme 753 (26 M€) qui porte une dotation à destination de l’Agence nationale de traitement automatisé des infractions (ANTAI). La prévision de recettes pour 2027 a été effectuée sur la base des données connues à mi-année 2026.

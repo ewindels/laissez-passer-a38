@@ -3762,19 +3762,19 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- tableau id=p126-t600 pages=126 -->
-|  | Entreprises | Taux de féminisation des administrateurs | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
-| --- | --- | --- | --- | --- | --- |
-| AIRBUS |  |  | 31 % | Non applicable | Droit NL |
-| › ADP |  |  | 42 % | AG 2017 | code de commerce 40 % |
-| › AIR FRANCE |  |  | 50 % | AG 2017 | code de commerce 40 % |
-| › ERAMET |  |  | 41 % | AG 2017 | code de commerce 40 % |
-| › EDF |  |  | 58 % | AG 2017 | code de commerce 40 % |
-| › ENGIE |  |  | 58 % | AG 2017 | code de commerce 40 % |
-| › FDJ |  |  | 46 % | AG 2017 | code de commerce 40 % |
-| › ORANGE |  |  | 50 % | AG 2017 | code de commerce 40 % |
-| › RENAULT |  |  | 38 % | AG 2017 | code de commerce 40 % |
-| › SAFRAN |  |  | 46 % | AG 2017 | code de commerce 40 % |
-| › THALES |  |  | 43 % | AG 2017 | code de commerce 40 % |
+|  | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
+| --- | --- | --- | --- | --- |
+| AIRBUS |  | 31 % | Non applicable | Droit NL |
+| › ADP |  | 42 % | AG 2017 | code de commerce 40 % |
+| › AIR FRANCE |  | 50 % | AG 2017 | code de commerce 40 % |
+| › ERAMET |  | 41 % | AG 2017 | code de commerce 40 % |
+| › EDF |  | 58 % | AG 2017 | code de commerce 40 % |
+| › ENGIE |  | 58 % | AG 2017 | code de commerce 40 % |
+| › FDJ |  | 46 % | AG 2017 | code de commerce 40 % |
+| › ORANGE |  | 50 % | AG 2017 | code de commerce 40 % |
+| › RENAULT |  | 38 % | AG 2017 | code de commerce 40 % |
+| › SAFRAN |  | 46 % | AG 2017 | code de commerce 40 % |
+| › THALES |  | 43 % | AG 2017 | code de commerce 40 % |
 <!-- /tableau -->
 
 <!-- p. 127 -->

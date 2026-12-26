@@ -26182,16 +26182,16 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 593 -->
 
 <!-- tableau id=p593-t114 pages=593 -->
-|  | Livraisons | PLR › PLF › PLR | 1 lot | 1 lot | 1 lot |
-| --- | --- | --- | --- | --- | --- |
-| Lanceurs SAMP-T rénovés | Commandes | PLF |  | 8 | 8 |
-| › |  | PLR |  | 8 | 8 |
-| ›› | Livraisons | PLF |  | 8 | 8 |
-| ›› |  | PLR |  | 8 | 8 |
-| ›› Sections rénovées au standard SAMP-T NG | Commandes | PLF |  | 8 | 8 |
-| ›› |  | PLR |  | 8 | 8 |
-| ›› | Livraisons | PLF |  | 8 | 8 |
-|  |  | PLR |  | 8 | 8 |
+|  | Livraisons | PLR › PLF › PLR | 1 lot | 1 lot |
+| --- | --- | --- | --- | --- |
+| Lanceurs SAMP-T rénovés | Commandes | PLF | 8 | 8 |
+| › |  | PLR | 8 | 8 |
+| ›› | Livraisons | PLF | 8 | 8 |
+| ›› |  | PLR | 8 | 8 |
+| ›› Sections rénovées au standard SAMP-T NG | Commandes | PLF | 8 | 8 |
+| ›› |  | PLR | 8 | 8 |
+| ›› | Livraisons | PLF | 8 | 8 |
+|  |  | PLR | 8 | 8 |
 <!-- /tableau -->
 
 La commande de missiles Aster (Aster 15 et 30 pour FDI et Aster 30 B1NT), initialement prévue en 2023, a été avancée à fin 2022 en anticipation des efforts confirmés par la LPM 2024-2030 pour la défense sol-air.

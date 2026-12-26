@@ -115,12 +115,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Aide économique et financière au |  | Ministre de l’économie, des finances | 3.134.676.913 |  | 966.410.877 |  |  |  |
-|  | développement |  | et de l’industrie |  |  |  |  |  |  |
-|  | Solidarité à l’égard des pays en développement | Ministre des affaires étrangères |  | 2.175.936.278 |  | 2.047.586.278 |  | 3.131 |  |
-|  | Totaux |  |  |  | 5.310.613.191 |  | 3.013.997.155 |  | 3.131 |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aide économique et financière au |  | Ministre de l’économie, des finances | 3.134.676.913 |  | 966.410.877 |  |  |  |
+| développement |  | et de l’industrie |  |  |  |  |  |  |
+| Solidarité à l’égard des pays en développement | Ministre des affaires étrangères |  | 2.175.936.278 |  | 2.047.586.278 |  | 3.131 |  |
+| Totaux |  |  |  | 5.310.613.191 |  | 3.013.997.155 |  | 3.131 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1103,11 +1103,11 @@ Les négociations sur la reconstitution du fonds multilatéral pour les créance
 <!-- tableau id=p032-t218 pages=32 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 3.134.676.913 |  | 663.847.463 |  | 2.470.829.450 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 531.282.993 |  | 302.563.414 |  | 228.719.579 |
-|  | Total pour le programme | 3.665.959.906 |  | 966.410.877 |  | 2.699.549.029 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 3.134.676.913 |  | 663.847.463 | 2.470.829.450 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 531.282.993 |  | 302.563.414 | 228.719.579 |
+|  | Total pour le programme | 3.665.959.906 |  | 966.410.877 | 2.699.549.029 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -1329,12 +1329,12 @@ REFORME DE L’ETAT
 <!-- tableau id=p037-t524 pages=37 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aide économique et financière multilatérale |  |  | 612.360.877 |  | \+1.340.863 |  | 613.701.740 |
-| Aide économique et financière bilatérale |  |  | 182.850.000 |  | \+1.242.083 |  | 184.092.083 |
-| Traitement de la dette des pays pauvres |  |  | 171.200.000 |  | \+1.551.870 |  | 172.751.870 |
-|  | Total |  | 966.410.877 |  | \+4.134.816 |  | 970.545.693 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Aide économique et financière multilatérale |  | 612.360.877 |  | \+1.340.863 | 613.701.740 |
+| Aide économique et financière bilatérale |  | 182.850.000 |  | \+1.242.083 | 184.092.083 |
+| Traitement de la dette des pays pauvres |  | 171.200.000 |  | \+1.551.870 | 172.751.870 |
+|  | Total | 966.410.877 |  | \+4.134.816 | 970.545.693 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -2988,11 +2988,11 @@ Les contributions volontaires aux organismes des Nations Unies s’élèvent à 
 <!-- tableau id=p078-t564 pages=78 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.175.936.278 |  | 1.762.884.278 |  | 413.052.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 995.515.000 |  | 284.702.000 |  | 710.813.000 |
-|  | Total pour le programme | 3.171.451.278 |  | 2.047.586.278 |  | 1.123.865.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.175.936.278 |  | 1.762.884.278 | 413.052.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 995.515.000 |  | 284.702.000 | 710.813.000 |
+|  | Total pour le programme | 3.171.451.278 |  | 2.047.586.278 | 1.123.865.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Le montant des AE (pluriannuelles) de l’aide projet bilatérale s’élève à 450 M€, soit 150 M€ pour le FSP et 300 M€ pour les dons projets de l’AFD.
 <!-- /tableau -->
@@ -3269,15 +3269,15 @@ Aide aux populations touchées par les crises
 <!-- tableau id=p086-t106 pages=86 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Animation et coordination de l’aide au développement |  |  | 35.717.632 | -34.863.721 |  |  | 853.911 |
-| Affirmation de la dimension culturelle du développement |  |  | 198.748.030 | \+3.531.032 | \+54.580.919 |  | 256.859.981 |
-| Promotion de l’enseignement supérieur et recherche au service du développement |  |  | 146.293.791 | \+2.618.846 | \+28.013.244 |  | 176.925.881 |
-| Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités |  |  | 529.938.680 | \+10.062.505 | \+90.281.741 |  | 630.282.926 |
-| Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement |  |  | 1.077.043.474 | \+17.602.964 | \+76.643.216 |  | 1.171.289.654 |
-| Aide aux populations touchées par les crises |  |  | 59.844.671 | \+1.048.374 | \+6.914.927 |  | 67.807.972 |
-|  | Total |  | 2.047.586.278 | 0 | \+256.434.047 |  | 2.304.020.325 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Animation et coordination de l’aide au développement |  | 35.717.632 | -34.863.721 |  | 853.911 |
+| Affirmation de la dimension culturelle du développement |  | 198.748.030 | \+3.531.032 | \+54.580.919 | 256.859.981 |
+| Promotion de l’enseignement supérieur et recherche au service du développement |  | 146.293.791 | \+2.618.846 | \+28.013.244 | 176.925.881 |
+| Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités |  | 529.938.680 | \+10.062.505 | \+90.281.741 | 630.282.926 |
+| Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement |  | 1.077.043.474 | \+17.602.964 | \+76.643.216 | 1.171.289.654 |
+| Aide aux populations touchées par les crises |  | 59.844.671 | \+1.048.374 | \+6.914.927 | 67.807.972 |
+|  | Total | 2.047.586.278 | 0 | \+256.434.047 | 2.304.020.325 |
 <!-- /tableau -->
 
 <!-- tableau id=p086-t368 pages=86 -->

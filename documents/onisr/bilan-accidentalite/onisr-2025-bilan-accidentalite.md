@@ -13831,10 +13831,10 @@ Contrôle automatisé : nombre de radars fixes
 <!-- tableau id=p145-t202 pages=145 -->
 Répartition des contraventions, du trafic et des PR d'accidents mortels par type de véhicule en 2025
 
-| Infractions vitesse Trafic des véhicules motorisés PR d'accidents mortels vivants | Infractions vitesse Trafic des véhicules motorisés PR d'accidents mortels vivants |  | 1% 2% 3% |  | 80% 78% 71% |  | 12% 4% 13%6% 13% 9% |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0% |  | 20% |  | 40% | 60% | 80% 100% |
-|  | 2RM | VT |  | VU | PL | Autres |  |
+| Infractions vitesse Trafic des véhicules motorisés PR d'accidents mortels vivants |  | 1% 2% 3% |  | 80% 78% 71% |  | 12% 4% 13%6% 13% 9% |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0% |  | 20% |  | 40% | 60% | 80% 100% |
+| 2RM | VT |  | VU | PL | Autres |  |
 <!-- /tableau -->
 
 Source : Les infractions au code de la route et l’impact sur le permis à points, Bilan statistique de l’année 2025, ONISR, 2026 Trafic des véhicules, MTE-SDES – données 2025 provisoires
@@ -19242,31 +19242,31 @@ Blessés Tués Blessés Tués
 <!-- tableau id=p204-t428 pages=204 -->
 Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
-|  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0-4 ans | 25 |  | 908 | 2 | 75 | 6 |  | 281 | 0 | 13 | 0 |  | 5 | 0 | 0 |
-| 5-9 ans | 19 | 1 | 278 | 2 | 101 | 2 |  | 372 | 2 | 35 | 1 |  | 18 | 0 | 1 |
-| 10-14 ans | 28 | 2 | 346 | 2 | 144 | 5 |  | 600 | 1 | 40 | 0 |  | 26 | 0 | 1 |
-| 15-17 ans | 119 | 4 | 213 | 5 | 207 | 8 |  | 421 | 0 | 27 | 0 |  | 1 | 0 | 0 |
-| 18-19 ans | 154 | 3 | 981 | 6 | 205 | 8 |  | 257 | 0 | 9 | 0 |  | 0 | 0 | 0 |
-| 20-24 ans | 374 | 9 | 143 | 26 | 502 | 26 |  | 520 | 3 | 28 | 0 |  | 1 | 0 | 0 |
-| 25-29 ans | 255 | 6 | 812 | 20 | 400 | 22 |  | 449 | 3 | 12 | 1 |  | 4 | 0 | 0 |
-| 30-34 ans | 216 | 5 | 560 | 20 | 351 | 24 |  | 384 | 0 | 20 | 0 |  | 1 | 0 | 0 |
-| 35-39 ans | 176 | 4 | 866 | 14 | 297 | 23 |  | 368 | 2 | 22 | 0 |  | 2 | 0 | 0 |
-| 40-44 ans | 178 | 4 | 376 | 15 | 248 | 25 |  | 392 | 1 | 24 | 0 |  | 0 | 0 | 0 |
-| 45-49 ans | 188 | 3 | 936 | 15 | 228 | 31 |  | 390 | 4 | 28 | 0 |  | 1 | 0 | 0 |
-| 50-54 ans | 210 | 4 | 118 | 8 | 215 | 15 |  | 439 | 2 | 30 | 0 |  | 2 | 0 | 0 |
-| 55-59 ans | 186 | 3 | 514 | 11 | 160 | 18 |  | 438 | 6 | 35 | 0 |  | 1 | 0 | 0 |
-| 60-64 ans | 215 | 2 | 947 | 13 | 149 | 30 |  | 451 | 2 | 30 | 0 |  | 1 | 0 | 0 |
-| 65-69 ans | 201 | 2 | 071 | 8 | 93 | 28 |  | 412 | 6 | 19 | 0 |  | 1 | 0 | 0 |
-| 70-74 ans | 181 | 1 | 762 | 2 | 73 | 40 |  | 461 | 1 | 22 | 0 |  | 0 | 0 | 0 |
-| 75-79 ans | 194 | 1 | 620 | 3 | 59 | 52 |  | 535 | 2 | 17 | 0 |  | 1 | 0 | 0 |
-| 80-84 ans | 150 | 1 | 036 | 2 | 36 | 45 |  | 407 | 0 | 18 | 0 |  | 0 | 0 | 0 |
-| 85-89 ans | 131 |  | 609 | 3 | 9 | 61 |  | 237 | 1 | 2 | 0 |  | 0 | 0 | 0 |
-| 90-94 ans | 55 |  | 229 | 1 | 3 | 27 |  | 122 | 1 | 0 | 0 |  | 0 | 0 | 0 |
-| 95 ans et + | 8 |  | 41 | 1 | 0 | 5 |  | 22 | 0 | 0 | 0 |  | 0 | 0 | 0 |
-| › Âge indét. | 0 |  | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 |
-| Total | 3 263 | 65 | 366 | 179 | 3 555 | 501 | 7 | 958 | 37 | 431 | 2 |  | 65 | 0 | 2 |
+|  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0-4 ans | 25 |  | 908 | 2 | 75 | 6 |  | 281 | 0 | 13 | 0 | 5 | 0 | 0 |
+| 5-9 ans | 19 | 1 | 278 | 2 | 101 | 2 |  | 372 | 2 | 35 | 1 | 18 | 0 | 1 |
+| 10-14 ans | 28 | 2 | 346 | 2 | 144 | 5 |  | 600 | 1 | 40 | 0 | 26 | 0 | 1 |
+| 15-17 ans | 119 | 4 | 213 | 5 | 207 | 8 |  | 421 | 0 | 27 | 0 | 1 | 0 | 0 |
+| 18-19 ans | 154 | 3 | 981 | 6 | 205 | 8 |  | 257 | 0 | 9 | 0 | 0 | 0 | 0 |
+| 20-24 ans | 374 | 9 | 143 | 26 | 502 | 26 |  | 520 | 3 | 28 | 0 | 1 | 0 | 0 |
+| 25-29 ans | 255 | 6 | 812 | 20 | 400 | 22 |  | 449 | 3 | 12 | 1 | 4 | 0 | 0 |
+| 30-34 ans | 216 | 5 | 560 | 20 | 351 | 24 |  | 384 | 0 | 20 | 0 | 1 | 0 | 0 |
+| 35-39 ans | 176 | 4 | 866 | 14 | 297 | 23 |  | 368 | 2 | 22 | 0 | 2 | 0 | 0 |
+| 40-44 ans | 178 | 4 | 376 | 15 | 248 | 25 |  | 392 | 1 | 24 | 0 | 0 | 0 | 0 |
+| 45-49 ans | 188 | 3 | 936 | 15 | 228 | 31 |  | 390 | 4 | 28 | 0 | 1 | 0 | 0 |
+| 50-54 ans | 210 | 4 | 118 | 8 | 215 | 15 |  | 439 | 2 | 30 | 0 | 2 | 0 | 0 |
+| 55-59 ans | 186 | 3 | 514 | 11 | 160 | 18 |  | 438 | 6 | 35 | 0 | 1 | 0 | 0 |
+| 60-64 ans | 215 | 2 | 947 | 13 | 149 | 30 |  | 451 | 2 | 30 | 0 | 1 | 0 | 0 |
+| 65-69 ans | 201 | 2 | 071 | 8 | 93 | 28 |  | 412 | 6 | 19 | 0 | 1 | 0 | 0 |
+| 70-74 ans | 181 | 1 | 762 | 2 | 73 | 40 |  | 461 | 1 | 22 | 0 | 0 | 0 | 0 |
+| 75-79 ans | 194 | 1 | 620 | 3 | 59 | 52 |  | 535 | 2 | 17 | 0 | 1 | 0 | 0 |
+| 80-84 ans | 150 | 1 | 036 | 2 | 36 | 45 |  | 407 | 0 | 18 | 0 | 0 | 0 | 0 |
+| 85-89 ans | 131 |  | 609 | 3 | 9 | 61 |  | 237 | 1 | 2 | 0 | 0 | 0 | 0 |
+| 90-94 ans | 55 |  | 229 | 1 | 3 | 27 |  | 122 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 95 ans et + | 8 |  | 41 | 1 | 0 | 5 |  | 22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › Âge indét. | 0 |  | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 3 263 | 65 | 366 | 179 | 3 555 | 501 | 7 | 958 | 37 | 431 | 2 | 65 | 0 | 2 |
 <!-- /tableau -->
 
 * Données non labellisées. Source : ONISR, fichier national des accidents corporels de la circulation enregistrés par les Forces de l’Ordre, BAAC 2025.
@@ -19280,31 +19280,31 @@ Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 <!-- tableau id=p205-t070 pages=205 -->
 Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
 
-|  | France métropolitaine › Tués | Bicyclette › France métropolitaine › Blessés | Bicyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | VAE › France métropolitaine › Blessés | VAE › DROM › Tués | Blessés | Blessés | France métropolitaine › Tués | EDP motorisé › France métropolitaine › Blessés | EDP motorisé › DROM › Tués | DROM › Blessés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0-4 ans | 0 | 20 | 0 | 0 | 0 | 9 | 0 |  | 0 | 0 | 1 | 0 | 2 |
-| 5-9 ans | 1 | 75 | 0 | 1 | 0 | 7 | 0 |  | 1 | 0 | 39 | 0 | 0 |
-| 10-14 ans | 4 | 219 | 0 | 13 | 0 | 19 | 0 |  | 2 | 1 | 342 | 0 | 22 |
-| 15-17 ans | 3 | 196 | 1 | 12 | 0 | 27 | 0 |  | 3 | 5 | 460 | 0 | 37 |
-| 18-19 ans | 4 | 126 | 0 | 6 | 1 | 18 | 0 |  | 0 | 5 | 315 | 0 | 22 |
-| 20-24 ans | 4 | 380 | 0 | 11 | 0 | 86 | 0 |  | 2 | 11 | 523 | 0 | 24 |
-| 25-29 ans | 6 | 459 | 0 | 13 | 2 | 91 | 0 |  | 0 | 9 | 378 | 0 | 8 |
-| 30-34 ans | 5 | 381 | 1 | 10 | 1 | 79 | 0 |  | 2 | 8 | 301 | 0 | 13 |
-| 35-39 ans | 4 | 324 | 1 | 6 | 0 | 70 | 0 |  | 1 | 6 | 247 | 0 | 4 |
-| 40-44 ans | 5 | 273 | 1 | 9 | 0 | 58 | 0 |  | 1 | 6 | 224 | 0 | 5 |
-| 45-49 ans | 4 | 284 | 1 | 10 | 1 | 57 | 0 |  | 3 | 8 | 151 | 0 | 1 |
-| 50-54 ans | 19 | 350 | 1 | 10 | 3 | 64 | 0 |  | 3 | 6 | 126 | 0 | 6 |
-| 55-59 ans | 14 | 314 | 1 | 6 | 3 | 76 | 0 |  | 6 | 7 | 79 | 0 | 2 |
-| 60-64 ans | 29 | 299 | 1 | 8 | 4 | 53 | 1 |  | 0 | 3 | 35 | 0 | 3 |
-| 65-69 ans | 35 | 220 | 1 | 5 | 4 | 38 | 1 |  | 1 | 2 | 22 | 0 | 2 |
-| 70-74 ans | 26 | 207 | 0 | 1 | 3 | 24 | 0 |  | 0 | 0 | 11 | 0 | 0 |
-| 75-79 ans | 21 | 135 | 0 | 1 | 6 | 31 | 0 |  | 0 | 2 | 7 | 0 | 0 |
-| 80-84 ans | 13 | 75 | 0 | 0 | 3 | 11 | 0 |  | 0 | 0 | 0 | 0 | 1 |
-| 85-89 ans | 6 | 36 | 0 | 0 | 0 | 5 | 0 |  | 0 | 0 | 2 | 0 | 0 |
-| 90-94 ans | 1 | 6 | 0 | 0 | 0 | 2 | 0 |  | 0 | 0 | 0 | 0 | 0 |
-| 95 ans et + | 0 | 1 | 0 | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 | 0 |
-| › Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 | 0 |
-| Total | 204 | 4 380 | 9 | 122 | 31 | 825 | 2 |  | 25 | 79 | 3 263 | 0 | 152 |
+|  | France métropolitaine › Tués | Bicyclette › France métropolitaine › Blessés | Bicyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | VAE › France métropolitaine › Blessés | VAE › DROM › Tués | Blessés | France métropolitaine › Tués | EDP motorisé › France métropolitaine › Blessés | EDP motorisé › DROM › Tués | DROM › Blessés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0-4 ans | 0 | 20 | 0 | 0 | 0 | 9 | 0 | 0 | 0 | 1 | 0 | 2 |
+| 5-9 ans | 1 | 75 | 0 | 1 | 0 | 7 | 0 | 1 | 0 | 39 | 0 | 0 |
+| 10-14 ans | 4 | 219 | 0 | 13 | 0 | 19 | 0 | 2 | 1 | 342 | 0 | 22 |
+| 15-17 ans | 3 | 196 | 1 | 12 | 0 | 27 | 0 | 3 | 5 | 460 | 0 | 37 |
+| 18-19 ans | 4 | 126 | 0 | 6 | 1 | 18 | 0 | 0 | 5 | 315 | 0 | 22 |
+| 20-24 ans | 4 | 380 | 0 | 11 | 0 | 86 | 0 | 2 | 11 | 523 | 0 | 24 |
+| 25-29 ans | 6 | 459 | 0 | 13 | 2 | 91 | 0 | 0 | 9 | 378 | 0 | 8 |
+| 30-34 ans | 5 | 381 | 1 | 10 | 1 | 79 | 0 | 2 | 8 | 301 | 0 | 13 |
+| 35-39 ans | 4 | 324 | 1 | 6 | 0 | 70 | 0 | 1 | 6 | 247 | 0 | 4 |
+| 40-44 ans | 5 | 273 | 1 | 9 | 0 | 58 | 0 | 1 | 6 | 224 | 0 | 5 |
+| 45-49 ans | 4 | 284 | 1 | 10 | 1 | 57 | 0 | 3 | 8 | 151 | 0 | 1 |
+| 50-54 ans | 19 | 350 | 1 | 10 | 3 | 64 | 0 | 3 | 6 | 126 | 0 | 6 |
+| 55-59 ans | 14 | 314 | 1 | 6 | 3 | 76 | 0 | 6 | 7 | 79 | 0 | 2 |
+| 60-64 ans | 29 | 299 | 1 | 8 | 4 | 53 | 1 | 0 | 3 | 35 | 0 | 3 |
+| 65-69 ans | 35 | 220 | 1 | 5 | 4 | 38 | 1 | 1 | 2 | 22 | 0 | 2 |
+| 70-74 ans | 26 | 207 | 0 | 1 | 3 | 24 | 0 | 0 | 0 | 11 | 0 | 0 |
+| 75-79 ans | 21 | 135 | 0 | 1 | 6 | 31 | 0 | 0 | 2 | 7 | 0 | 0 |
+| 80-84 ans | 13 | 75 | 0 | 0 | 3 | 11 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 85-89 ans | 6 | 36 | 0 | 0 | 0 | 5 | 0 | 0 | 0 | 2 | 0 | 0 |
+| 90-94 ans | 1 | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 95 ans et + | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 204 | 4 380 | 9 | 122 | 31 | 825 | 2 | 25 | 79 | 3 263 | 0 | 152 |
 <!-- /tableau -->
 
 ##### Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)

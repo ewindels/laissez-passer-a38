@@ -1994,14 +1994,14 @@ S’agissant d’un sujet systémique qui va au-delà du périmètre de la missi
 <!-- tableau id=p082-t318 pages=82 -->
 Tableau n° 16 :  écarts de chiffrage des dépenses fiscales entre PLF
 
-| Document source | Document source |  | Dépenses fiscales année › N | Prévision | PLF N › Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation | PLF N+2 › Réalisation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 2020 |  |  |  |  |  |  | 14 282 |  |  | 14 247 |
-|  | PLF 2021 | 2021 |  |  |  | 14 641 |  |  | 14 156 |  |  | 15 553 |
-|  | PLF 2022 | 2022 |  |  |  | 14 278 |  |  | 15 787 |  |  | 11 801 |
-|  | PLF 2023 | 2023 |  |  |  | 15 919 |  |  | 11 292 |  |  | 15 857 |
-|  | PLF 2024 | 2024 |  |  |  | 11 607 |  |  | 15 489 |  |  |  |
-|  | PLF 2025 | 2025 |  |  |  | 15 792 |  |  |  |  |  |  |
+| Document source |  | Dépenses fiscales année › N | Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2020 |  |  |  |  | 14 282 |  | 14 247 |
+| PLF 2021 | 2021 |  |  | 14 641 |  | 14 156 |  | 15 553 |
+| PLF 2022 | 2022 |  |  | 14 278 |  | 15 787 |  | 11 801 |
+| PLF 2023 | 2023 |  |  | 15 919 |  | 11 292 |  | 15 857 |
+| PLF 2024 | 2024 |  |  | 11 607 |  | 15 489 |  |  |
+| PLF 2025 | 2025 |  |  | 15 792 |  |  |  |  |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après Tome II Voies et Moyens (montants « toutes administrations publiques » sauf pour le PLF 2024). Note de lecture : le PLF 2025 présente le chiffrage des dépenses fiscales pour trois années (prévision pour 2025, prévision de réalisation pour 2024 et réalisation 2023) correspondant à la même couleur. Cela permet de comparer les exercices de chiffrages de chaque PLF sur une même année entre la prévision et la réalisation.

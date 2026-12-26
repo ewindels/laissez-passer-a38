@@ -8445,16 +8445,16 @@ Le transfert de 30 000 € correspond au versement d’une subvention au centre 
 <!-- tableau id=p247-t602 pages=247 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation | Crédits de paiement › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement autres que celles de personnel 8 125 327 Opérations réalisées en 2007 |  | 11 121 622 |  | 8 125 327 |  | 11 116 375 Montant en CP |
-| Condamnations à la charge de l’Etat au titre de jugements rendus par les tribunaux administratifs, judiciaires, pénaux et par les tribunaux des affaires de sécurité sociale |  |  |  |  |  | 4,70 M€ |
-| Condamnations suite à la mise en cause de l’Etat au titre de l’article L. 911-4 du code de l’éducation |  |  |  |  |  | 1,45 M€ |
-| Indemnisation des dommages causés aux tiers par des véhicules administratifs |  |  |  |  |  | 0,26 M€ |
-| Règlements d’indemnités accordées à la suite d’accords amiables |  |  |  |  |  | 0,57 M€ |
-| Paiement des consultations juridiques |  |  |  |  |  | 0,64 M€ |
-| Règlement d’un contentieux exceptionnel (relatif à la construction d’un établissement scolaire avant la décentralisation) |  |  |  |  |  | 3,50 M€ |
-| TOTAL |  |  |  |  |  | 11,12 M€ |
+| Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel 8 125 327 Opérations réalisées en 2007 | 11 121 622 | 8 125 327 | 11 116 375 Montant en CP |
+| Condamnations à la charge de l’Etat au titre de jugements rendus par les tribunaux administratifs, judiciaires, pénaux et par les tribunaux des affaires de sécurité sociale |  |  | 4,70 M€ |
+| Condamnations suite à la mise en cause de l’Etat au titre de l’article L. 911-4 du code de l’éducation |  |  | 1,45 M€ |
+| Indemnisation des dommages causés aux tiers par des véhicules administratifs |  |  | 0,26 M€ |
+| Règlements d’indemnités accordées à la suite d’accords amiables |  |  | 0,57 M€ |
+| Paiement des consultations juridiques |  |  | 0,64 M€ |
+| Règlement d’un contentieux exceptionnel (relatif à la construction d’un établissement scolaire avant la décentralisation) |  |  | 3,50 M€ |
+| TOTAL |  |  | 11,12 M€ |
 <!-- /tableau -->
 
 <!-- p. 248 -->

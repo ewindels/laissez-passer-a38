@@ -3443,17 +3443,17 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p092-t578 pages=92 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel |  | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 769 |  |  | 432 |  |  | 6 600 |  | 7 801 |
-| Total | 769 |  |  | 432 |  |  | 6 600 |  | 7 801 |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
-|  | Réalisation | 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  | ETP |  |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : |  | 10 |  | 10 |  | 14 |  | 14 |  |
-| ›› - sous plafond |  | 10 |  | 10 |  | 14 |  | 14 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  | 3 |  | 2 |  |  |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  | 3 |  | 2 |  |  |  |
+| Destination | Personnel |  | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 769 |  | 432 |  |  | 6 600 |  | 7 801 |
+| Total | 769 |  | 432 |  |  | 6 600 |  | 7 801 |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |
+|  | Réalisation | 2014 (1) |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  | ETP |  | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : |  | 10 | 10 |  | 14 |  | 14 |  |
+| ›› - sous plafond |  | 10 | 10 |  | 14 |  | 14 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  | 3 |  | 2 |  |  |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  | 3 |  | 2 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.

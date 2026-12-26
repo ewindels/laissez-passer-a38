@@ -597,25 +597,25 @@ Dans ce cadre, le DPMar dispose de crédits pour le soutien de diverses actions 
 <!-- tableau id=p021-t103 pages=21 -->
 2.2. Le programme 212 - Soutien de la politique de la défense
 
-| (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 212 - Soutien de la politique de défense | 100,82 |  | 100,58 | 108,37 | 104,16 | 109,44 |  | 120,08 |
-| Patrimoines | 97,82 |  | 97,56 | 104,73 | 100,66 | 106,05 |  | 116,70 |
-| Création | 0,004 |  | 0,004 | 0,01 | 0,01 | 0,01 |  | 0,01 |
-| Transmission des savoirs | 0,35 |  | 0,38 | 0,63 | 0,62 | 0,37 |  | 0,37 |
-| culture scientifique / recherche culturelle | 1,74 |  | 1,76 | 1,82 | 1,81 | 0,49 |  | 0,49 |
-| Presse | 0,00 |  | 0,00 | 0,00 | 0,00 | 0,00 |  | 0,00 |
-| Livre et industries culturelles | 0,61 |  | 0,60 | 0,92 | 0,89 | 0,46 |  | 0,46 |
-| Audiovisuel | 0,29 |  | 0,27 | 0,26 | 0,17 | 0,25 |  | 0,25 |
-| dont titre 2 | 43,14 |  | 43,14 | 44,15 | 44,15 | 46,37 |  | 46,37 |
-| Patrimoines | 41,47 |  | 41,47 | 42,37 | 42,37 | 44,56 |  | 44,56 |
-| Création | - |  | - | - | - | - |  | - |
-| Transmission des savoirs et démocratisation de la culture | - |  | - | - | - | - |  | - |
-| culture scientifique / recherche culturelle | 1,33 |  | 1,33 | 1,44 | 1,44 | 1,46 |  | 1,46 |
-| Presse | - |  | - | - | - | - |  | - |
-| Livre et industries culturelles | 0,33 |  | 0,33 | 0,34 | 0,34 | 0,35 |  | 0,35 |
-| Contribution à l’audiovisuel et à la diversité radiophonique | - |  | - | - | - | - |  | - |
-| L’effort financier en faveur de la politique culturelle |  |  |  |  |  |  |  |  |
+| (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 212 - Soutien de la politique de défense | 100,82 | 100,58 | 108,37 | 104,16 | 109,44 |  | 120,08 |
+| Patrimoines | 97,82 | 97,56 | 104,73 | 100,66 | 106,05 |  | 116,70 |
+| Création | 0,004 | 0,004 | 0,01 | 0,01 | 0,01 |  | 0,01 |
+| Transmission des savoirs | 0,35 | 0,38 | 0,63 | 0,62 | 0,37 |  | 0,37 |
+| culture scientifique / recherche culturelle | 1,74 | 1,76 | 1,82 | 1,81 | 0,49 |  | 0,49 |
+| Presse | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  | 0,00 |
+| Livre et industries culturelles | 0,61 | 0,60 | 0,92 | 0,89 | 0,46 |  | 0,46 |
+| Audiovisuel | 0,29 | 0,27 | 0,26 | 0,17 | 0,25 |  | 0,25 |
+| dont titre 2 | 43,14 | 43,14 | 44,15 | 44,15 | 46,37 |  | 46,37 |
+| Patrimoines | 41,47 | 41,47 | 42,37 | 42,37 | 44,56 |  | 44,56 |
+| Création | - | - | - | - | - |  | - |
+| Transmission des savoirs et démocratisation de la culture | - | - | - | - | - |  | - |
+| culture scientifique / recherche culturelle | 1,33 | 1,33 | 1,44 | 1,44 | 1,46 |  | 1,46 |
+| Presse | - | - | - | - | - |  | - |
+| Livre et industries culturelles | 0,33 | 0,33 | 0,34 | 0,34 | 0,35 |  | 0,35 |
+| Contribution à l’audiovisuel et à la diversité radiophonique | - | - | - | - | - |  | - |
+| L’effort financier en faveur de la politique culturelle |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 L’effort financier du programme 212 « Soutien de la politique de la défense » dans le domaine culturel se traduit principalement par un soutien à trois musées, une contribution à l’entretien et à la rénovation du patrimoine immobilier ainsi que par une prise en charge des dépenses du service historique de la défense (SHD) :
@@ -1789,17 +1789,17 @@ En PLF 2023, les crédits prévus au titre du programme 134 s’élèvent à 40 
 <!-- tableau id=p072-t138 pages=72 -->
 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
-| (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP | 2023 (prévision PLF) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle |  | 1,70 |  | 1,70 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |
-| Patrimoines |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Création |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Transmission des savoirs et démocratisation de la |  | 1,70 |  | 1,70 |  | 1,75 |  | 1,75 |  | 1,75 |  | 1,75 |
-| Recherche culturelle et culture scientifique |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Presse et Médias |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Livre et industries culturelles |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Contribution à l'audiovisuel public |  |  |  |  |  |  |  |  |  |  |  |  |
-| › dont titre 2 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
+| (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 1,70 | 1,70 | 1,75 | 1,75 | 1,75 | 1,75 |
+| Patrimoines |  |  |  |  |  |  |
+| › Création |  |  |  |  |  |  |
+| › Transmission des savoirs et démocratisation de la | 1,70 | 1,70 | 1,75 | 1,75 | 1,75 | 1,75 |
+| Recherche culturelle et culture scientifique |  |  |  |  |  |  |
+| › Presse et Médias |  |  |  |  |  |  |
+| › Livre et industries culturelles |  |  |  |  |  |  |
+| › Contribution à l'audiovisuel public |  |  |  |  |  |  |
+| › dont titre 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 #### L’école nationale supérieure de création industrielle (L’ENSCI - Les Ateliers)

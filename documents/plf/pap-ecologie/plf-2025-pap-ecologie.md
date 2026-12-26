@@ -2673,14 +2673,14 @@ Dans le cadre de la politique d’innovation, la DGITM met en place des infrastr
 <!-- tableau id=p076-t274 pages=76 -->
 50 – Transport routier
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 167 494 137 | 167 494 137 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 699 414 | 3 699 414 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 699 414 | 3 699 414 | 0 |  | 0 |
-| › Dépenses d’intervention | 163 794 723 | 163 794 723 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 163 794 723 | 163 794 723 | 0 |  | 0 |
-| Total | 167 494 137 | 167 494 137 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 167 494 137 | 167 494 137 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 699 414 | 3 699 414 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 699 414 | 3 699 414 | 0 | 0 |
+| › Dépenses d’intervention | 163 794 723 | 163 794 723 | 0 | 0 |
+| › Transferts aux autres collectivités | 163 794 723 | 163 794 723 | 0 | 0 |
+| Total | 167 494 137 | 167 494 137 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses de l’action 50 « Transport routier » comprend les sous-actions suivantes :
@@ -2760,16 +2760,16 @@ Pour ce qui concerne les passages à niveau, l’arrêté du 18 mars 1991 relati
 <!-- tableau id=p078-t354 pages=78 -->
 52 – Transport aérien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 52 203 543 | 36 539 634 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 250 286 | 6 518 304 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 250 286 | 6 518 304 | 0 |  | 0 |
-| › Dépenses d’investissement | 19 286 000 | 5 360 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 19 286 000 | 5 360 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 26 667 257 | 24 661 330 | 0 |  | 0 |
-| › Transferts aux entreprises | 26 667 257 | 24 661 330 | 0 |  | 0 |
-| Total | 52 203 543 | 36 539 634 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 52 203 543 | 36 539 634 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 250 286 | 6 518 304 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 250 286 | 6 518 304 | 0 | 0 |
+| › Dépenses d’investissement | 19 286 000 | 5 360 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 19 286 000 | 5 360 000 | 0 | 0 |
+| › Dépenses d’intervention | 26 667 257 | 24 661 330 | 0 | 0 |
+| › Transferts aux entreprises | 26 667 257 | 24 661 330 | 0 | 0 |
+| Total | 52 203 543 | 36 539 634 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 52 permet de financer, sur des crédits votés en loi de finances, l’entretien et le développement des infrastructures aéroportuaires (sous-action 52-01), le soutien aux lignes d’aménagement du territoire (LAT) (sous-action 52-02) et la compensation des nuisances sonores de l’aéroport Nantes –Atlantique (sous-action 52-03).
@@ -4075,20 +4075,20 @@ La société nationale de sauvetage en mer (SNSM), association reconnue d’util
 <!-- tableau id=p118-t460 pages=118 -->
 02 – Emplois et formations maritimes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 35 604 479 | 37 102 697 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 26 044 438 | 26 044 438 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 800 000 | 800 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 25 244 438 | 25 244 438 | 0 |  | 0 |
-| › Dépenses d’investissement | 1 190 041 | 2 688 259 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 690 041 | 688 259 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 500 000 | 2 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 370 000 | 8 370 000 | 0 |  | 0 |
-| › Transferts aux ménages | 2 090 000 | 2 090 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 6 070 000 | 6 070 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 210 000 | 210 000 | 0 |  | 0 |
-| Total | 35 604 479 | 37 102 697 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 35 604 479 | 37 102 697 | 0 | 0 |
+| › Dépenses de fonctionnement | 26 044 438 | 26 044 438 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 800 000 | 800 000 | 0 | 0 |
+| › Subventions pour charges de service public | 25 244 438 | 25 244 438 | 0 | 0 |
+| › Dépenses d’investissement | 1 190 041 | 2 688 259 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 690 041 | 688 259 | 0 | 0 |
+| › Subventions pour charges d'investissement | 500 000 | 2 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 8 370 000 | 8 370 000 | 0 | 0 |
+| › Transferts aux ménages | 2 090 000 | 2 090 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 6 070 000 | 6 070 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 210 000 | 210 000 | 0 | 0 |
+| Total | 35 604 479 | 37 102 697 | 0 | 0 |
 <!-- /tableau -->
 
 Le programme apporte un soutien financier aux structures de formation secondaire maritime (CAP-BAC professionnel BTS) dispensée dans les 12 lycées professionnels maritimes (LPM) ainsi que dans les centres agréés en outre-mer. Ces structures préparent essentiellement aux métiers de la pêche et à quelques métiers du transport maritime. Chaque LPM dispose d’une offre de baccalauréat professionnel en 3 ans. Les lycées disposent également de classes de BTS.
@@ -4159,14 +4159,14 @@ Des subventions sont destinées aux associations d’accueil des marins dans les
 <!-- tableau id=p121-t481 pages=121 -->
 03 – Innovation et flotte de commerce
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 80 727 496 | 80 727 496 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 140 000 | 1 140 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 140 000 | 1 140 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 79 587 496 | 79 587 496 | 0 |  | 0 |
-| › Transferts aux entreprises | 79 587 496 | 79 587 496 | 0 |  | 0 |
-| Total | 80 727 496 | 80 727 496 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 80 727 496 | 80 727 496 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 140 000 | 1 140 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 140 000 | 1 140 000 | 0 | 0 |
+| › Dépenses d’intervention | 79 587 496 | 79 587 496 | 0 | 0 |
+| › Transferts aux entreprises | 79 587 496 | 79 587 496 | 0 | 0 |
+| Total | 80 727 496 | 80 727 496 | 0 | 0 |
 <!-- /tableau -->
 
 Le transport maritime est une activité confrontée à une concurrence internationale particulièrement vive. Dans sa volonté de soutenir cette activité, l’État s’est assigné un triple objectif à travers les aides budgétaires à la flotte de commerce :
@@ -4243,16 +4243,16 @@ Le dispositif de soutien aux entreprises d’armement maritime (SEAM) est budgé
 <!-- tableau id=p124-t172 pages=124 -->
 04 – Action interministérielle de la mer
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 13 936 933 | 23 268 409 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 186 695 | 8 186 696 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 186 695 | 8 186 696 | 0 |  | 0 |
-| › Dépenses d’investissement | 5 574 056 | 14 905 531 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 5 574 056 | 14 905 531 | 0 |  | 0 |
-| › Dépenses d’intervention | 176 182 | 176 182 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 176 182 | 176 182 | 0 |  | 0 |
-| Total | 13 936 933 | 23 268 409 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 13 936 933 | 23 268 409 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 186 695 | 8 186 696 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 186 695 | 8 186 696 | 0 | 0 |
+| › Dépenses d’investissement | 5 574 056 | 14 905 531 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 5 574 056 | 14 905 531 | 0 | 0 |
+| › Dépenses d’intervention | 176 182 | 176 182 | 0 | 0 |
+| › Transferts aux autres collectivités | 176 182 | 176 182 | 0 | 0 |
+| Total | 13 936 933 | 23 268 409 | 0 | 0 |
 <!-- /tableau -->
 
 L’action civile de l’État en mer (AEM) revêt des formes diverses : police, réglementation des pêches, sécurité maritime, sauvegarde des personnes et des biens, missions techniques. Les 45 missions assignées à l’AEM sont prises en charge, à des degrés divers, par une dizaine de ministères. Le ministère chargé de la mer participe à plus de 40 missions, et en coordonne une quinzaine. Dans ce cadre, les services relevant de la direction des affaires maritimes mettent en œuvre les politiques relatives :
@@ -4473,17 +4473,17 @@ Leur versement est délégué à FAM et à l’ASP, à l’exception des dépens
 <!-- tableau id=p132-t261 pages=132 -->
 08 – Planification et économie bleue
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 861 509 | 13 506 146 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 100 232 | 2 100 232 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 100 232 | 2 100 232 | 0 |  | 0 |
-| › Dépenses d’investissement | 740 000 | 740 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 740 000 | 740 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 21 277 | 10 665 914 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 4 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 21 277 | 6 665 914 | 0 |  | 0 |
-| Total | 2 861 509 | 13 506 146 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 861 509 | 13 506 146 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 100 232 | 2 100 232 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 100 232 | 2 100 232 | 0 | 0 |
+| › Dépenses d’investissement | 740 000 | 740 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 740 000 | 740 000 | 0 | 0 |
+| › Dépenses d’intervention | 21 277 | 10 665 914 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 4 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 21 277 | 6 665 914 | 0 | 0 |
+| Total | 2 861 509 | 13 506 146 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministère chargé de la Mer et de la Pêche met en œuvre la planification maritime spatiale dans une approche de gestion intégrée en application des directives européennes relatives au milieu marin (DCSMM) et à la planification maritime. Cette planification se met en œuvre à deux niveaux. Au niveau national, la Stratégie nationale pour la mer et le littoral (SNML) représente un plan d’action stratégique et définit les grandes orientations. Au niveau des façades maritimes ou des bassins maritimes (outre-mer), les documents stratégiques de façades (DSF) ou les documents stratégiques de bassin représentent le vecteur opérationnel de la SNML avec des objectifs revus tous les six ans. Ils sont également des instruments de la mise en œuvre de la directive planification de l’espace marin transposée en droit français. Ces documents, au nombre de huit, ont donné lieu jusqu’à présent à une phase de concertation importante avec les différents usagers de la mer, et sont soumis à une évaluation environnementale préalable (confiées à des bureaux d’études spécialisées). La planification maritime revêt aujourd’hui une importance stratégique pour respecter les objectifs de transition énergétique en France qui passent en partie par le développement de l’éolien en mer.
@@ -5494,16 +5494,16 @@ En effet, les CP concernant les mesures de restauration, de mise en œuvre de la
 <!-- tableau id=p163-t213 pages=163 -->
 01 – Sites, paysages, publicité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 11 013 098 | 12 247 819 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 876 613 | 3 747 207 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 876 613 | 3 747 207 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 136 485 | 8 500 612 | 0 |  | 0 |
-| › Transferts aux ménages | 0 | 19 431 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 4 500 113 | 4 730 433 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 636 372 | 3 750 748 | 0 |  | 0 |
-| Total | 11 013 098 | 12 247 819 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 11 013 098 | 12 247 819 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 876 613 | 3 747 207 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 876 613 | 3 747 207 | 0 | 0 |
+| › Dépenses d’intervention | 8 136 485 | 8 500 612 | 0 | 0 |
+| › Transferts aux ménages | 0 | 19 431 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 4 500 113 | 4 730 433 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 636 372 | 3 750 748 | 0 | 0 |
+| Total | 11 013 098 | 12 247 819 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 « Sites, paysages et publicité » recouvre les activités de protection, gestion, et de valorisation des paysages et patrimoine mondial, sites classés, inscrits, et Grands Sites de France. Elle porte également sur la réglementation de la publicité extérieure dans un objectif de protection de la qualité du cadre de vie, de réponse aux enjeux de sobriété énergétique et d’accompagnement des collectivités dans le cadre de la décentralisation de la police de la publicité depuis le 1er janvier 2024. L’objectif est d’inciter les acteurs concernés par la conservation et la préservation des sites et paysages à adopter des mesures de protection ou de gestion. Il s’agit, en complément des instruments réglementaires (classement de site), de mettre en œuvre des outils partagés qui contribuent à la valorisation des paysages exceptionnels (Démarches Grand Site de France, Patrimoine Mondial), mais aussi de prendre en compte le paysage quotidien en s’appuyant sur des outils de connaissance des paysages et sur la démarche de projet de paysage. En matière de publicité extérieure, la politique publique porte sur l’élaboration et la mise en œuvre de la réglementation nationale, elle promeut et encourage les collectivités à élaborer des règlements locaux de publicité afin d’adapter la réglementation aux spécificités et enjeux de leur territoire.
@@ -5551,15 +5551,15 @@ Cette action est mise en place avec l’aide de partenaires comme l’Associatio
 <!-- tableau id=p165-t172 pages=165 -->
 02 – Innovation, territorialisation et contentieux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 11 869 263 | 12 772 851 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 9 294 648 | 9 540 188 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 9 294 648 | 9 540 188 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 574 615 | 3 232 663 | 0 |  | 0 |
-| › Transferts aux entreprises | 313 563 | 416 656 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 261 052 | 2 816 007 | 0 |  | 0 |
-| Total | 11 869 263 | 12 772 851 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 11 869 263 | 12 772 851 | 0 | 0 |
+| › Dépenses de fonctionnement | 9 294 648 | 9 540 188 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 9 294 648 | 9 540 188 | 0 | 0 |
+| › Dépenses d’intervention | 2 574 615 | 3 232 663 | 0 | 0 |
+| › Transferts aux entreprises | 313 563 | 416 656 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 261 052 | 2 816 007 | 0 | 0 |
+| Total | 11 869 263 | 12 772 851 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 concerne des dépenses d’innovation, d’appui territorial, de communication et de fonctionnement pilotées par les services centraux. Elle comprend en outre des dépenses couvrant des contentieux administratifs à la charge de l’État.
@@ -7136,15 +7136,15 @@ Le programme 159 se compose principalement de SCSP versées aux opérateurs en A
 <!-- tableau id=p211-t213 pages=211 -->
 10 – Gouvernance, évaluation, études et prospective en matière de développement durable
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 18 844 021 | 18 844 021 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 12 524 599 | 12 524 599 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 12 447 009 | 12 447 009 | 0 |  | 0 |
-| › Subventions pour charges de service public | 77 590 | 77 590 | 0 |  | 0 |
-| › Dépenses d’intervention | 6 319 422 | 6 319 422 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 6 319 422 | 6 319 422 | 0 |  | 0 |
-| Total | 18 844 021 | 18 844 021 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 18 844 021 | 18 844 021 | 0 | 0 |
+| › Dépenses de fonctionnement | 12 524 599 | 12 524 599 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 12 447 009 | 12 447 009 | 0 | 0 |
+| › Subventions pour charges de service public | 77 590 | 77 590 | 0 | 0 |
+| › Dépenses d’intervention | 6 319 422 | 6 319 422 | 0 | 0 |
+| › Transferts aux autres collectivités | 6 319 422 | 6 319 422 | 0 | 0 |
+| Total | 18 844 021 | 18 844 021 | 0 | 0 |
 <!-- /tableau -->
 
 Le CGDD est la direction générale de l’économie et de la consommation durable, des données et de l’innovation du ministère en charge de l’écologie. Délégué interministériel au développement durable le CGDD assure par ailleurs un rôle d’intégration de la transition écologique au sein des politiques publiques et auprès des acteurs socio-économiques (collectivités locales, acteurs publics, entreprises et citoyens). Le CGDD joue un rôle d’influence visant à sensibiliser et mobiliser les acteurs pour qu’ils agissent en faveur de la transition écologique en changeant leur comportement. Cette action rassemble les moyens nécessaires au CGDD pour mettre en œuvre les actions qui répondent à ces objectifs.
@@ -7222,12 +7222,12 @@ Le CGDD s’est doté d’une stratégie éditoriale globale, qui contribue à l
 <!-- tableau id=p215-t166 pages=215 -->
 11 – Etudes et expertise en matière de développement durable
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 193 626 547 | 193 626 547 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 193 626 547 | 193 626 547 | 0 |  | 0 |
-| › Subventions pour charges de service public | 193 626 547 | 193 626 547 | 0 |  | 0 |
-| Total | 193 626 547 | 193 626 547 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 193 626 547 | 193 626 547 | 0 | 0 |
+| › Dépenses de fonctionnement | 193 626 547 | 193 626 547 | 0 | 0 |
+| › Subventions pour charges de service public | 193 626 547 | 193 626 547 | 0 | 0 |
+| Total | 193 626 547 | 193 626 547 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 du programme 159 « Expertise, information géographique et météorologie » est intégralement constituée de la subvention pour charges de service public (SCSP) du Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA).
@@ -7264,12 +7264,12 @@ Dans le cadre de sa transformation, le CEREMA confirme sa vocation d’expert pu
 <!-- tableau id=p216-t172 pages=216 -->
 12 – Information géographique et cartographique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 96 808 282 | 96 808 282 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 96 808 282 | 96 808 282 | 0 |  | 0 |
-| › Subventions pour charges de service public | 96 808 282 | 96 808 282 | 0 |  | 0 |
-| Total | 96 808 282 | 96 808 282 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 96 808 282 | 96 808 282 | 0 | 0 |
+| › Dépenses de fonctionnement | 96 808 282 | 96 808 282 | 0 | 0 |
+| › Subventions pour charges de service public | 96 808 282 | 96 808 282 | 0 | 0 |
+| Total | 96 808 282 | 96 808 282 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 12 « Information géographique et cartographique » du programme 159 « Expertise, information géographique et météorologie » est constituée de la subvention pour charges de service public (SCSP) de l’Institut national de l’information géographique et forestière (IGN).
@@ -7315,12 +7315,12 @@ Pour atteindre l’objectif d’accroître l’efficience en matière d’entret
 <!-- tableau id=p218-t250 pages=218 -->
 13 – Météorologie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 210 065 623 | 210 065 623 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 210 065 623 | 210 065 623 | 0 |  | 0 |
-| › Subventions pour charges de service public | 210 065 623 | 210 065 623 | 0 |  | 0 |
-| Total | 210 065 623 | 210 065 623 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 210 065 623 | 210 065 623 | 0 | 0 |
+| › Dépenses de fonctionnement | 210 065 623 | 210 065 623 | 0 | 0 |
+| › Subventions pour charges de service public | 210 065 623 | 210 065 623 | 0 | 0 |
+| Total | 210 065 623 | 210 065 623 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 13 représente le financement des attributions de l’État en matière de prévision et de recherche météorologiques et climatiques, confiées à l’établissement public administratif Météo-France. Les missions principales de Météo-France concernent la prévision des phénomènes météorologiques dangereux, la diffusion des alertes correspondantes à destination des services en charge de la sécurité civile et du grand public ainsi que la connaissance des climats passés et futurs dans une logique de développement durable et d’adaptation au changement climatique. L’action « Météorologie » est scindée en deux sous-actions :
@@ -9066,17 +9066,17 @@ Les crédits prévus financent notamment plusieurs conventions en cours avec le 
 <!-- tableau id=p272-t577 pages=272 -->
 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 42 889 976 | 42 889 976 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 40 523 942 | 40 523 942 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 180 000 | 8 180 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 32 343 942 | 32 343 942 | 0 |  | 0 |
-| › Dépenses d’investissement | 866 034 | 866 034 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 866 034 | 866 034 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 500 000 | 1 500 000 | 0 |  | 0 |
-| › Transferts aux ménages | 1 500 000 | 1 500 000 | 0 |  | 0 |
-| Total | 42 889 976 | 42 889 976 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 42 889 976 | 42 889 976 | 0 | 0 |
+| › Dépenses de fonctionnement | 40 523 942 | 40 523 942 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 180 000 | 8 180 000 | 0 | 0 |
+| › Subventions pour charges de service public | 32 343 942 | 32 343 942 | 0 | 0 |
+| › Dépenses d’investissement | 866 034 | 866 034 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 866 034 | 866 034 | 0 | 0 |
+| › Dépenses d’intervention | 1 500 000 | 1 500 000 | 0 | 0 |
+| › Transferts aux ménages | 1 500 000 | 1 500 000 | 0 | 0 |
+| Total | 42 889 976 | 42 889 976 | 0 | 0 |
 <!-- /tableau -->
 
 L’État prend les mesures nécessaires pour que la sécurité des personnes et des biens et la protection de l’environnement soient assurées après l’exploitation minière, en particulier en cas de disparition de l’ancien exploitant. Basée sur le triptyque « anticipation, prévention et traitement », l’action de l’État s’appuie sur :
@@ -9237,12 +9237,12 @@ L’introduction de la définition du dommage minier ainsi que l’élargissemen
 <!-- tableau id=p278-t166 pages=278 -->
 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 908 150 000 | 908 150 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 908 150 000 | 908 150 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 908 150 000 | 908 150 000 | 0 |  | 0 |
-| Total | 908 150 000 | 908 150 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 908 150 000 | 908 150 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 908 150 000 | 908 150 000 | 0 | 0 |
+| › Subventions pour charges de service public | 908 150 000 | 908 150 000 | 0 | 0 |
+| Total | 908 150 000 | 908 150 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’ADEME est un acteur essentiel de la transition écologique et énergétique. Dans le cadre de la programmation pluriannuelle de l’énergie, de la loi relative à l’énergie et au climat ainsi que de la loi relative à la lutte contre le gaspillage et à l’économie circulaire, l’ADEME contribue à la réalisation des objectifs du plan climat et de la feuille de route économie circulaire auxquels ses actions participent notamment au travers du fonds chaleur et du fonds économie circulaire. Les crédits inscrits sur le programme 181 pour le financement de l’agence en 2025 permettront également de garantir les interventions de l’opérateur sur les sites et sols pollués et de développer les différents fonds d’intervention (air, mobilité, friches, décharges littorales menacées par le recul du trait de côte, impact environnemental des entreprises…).
@@ -9263,12 +9263,12 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p279-t172 pages=279 -->
 13 – Institut national de l'environnement industriel et des risques (INERIS)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 32 566 117 | 32 566 117 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 32 566 117 | 32 566 117 | 0 |  | 0 |
-| › Subventions pour charges de service public | 32 566 117 | 32 566 117 | 0 |  | 0 |
-| Total | 32 566 117 | 32 566 117 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 32 566 117 | 32 566 117 | 0 | 0 |
+| › Dépenses de fonctionnement | 32 566 117 | 32 566 117 | 0 | 0 |
+| › Subventions pour charges de service public | 32 566 117 | 32 566 117 | 0 | 0 |
+| Total | 32 566 117 | 32 566 117 | 0 | 0 |
 <!-- /tableau -->
 
 Créé par le décret n° 90-1089 du 7 décembre 1990, l’Institut national de l’environnement industriel et des risques (INERIS) est un établissement public à caractère industriel et commercial placé sous la tutelle du ministre chargé de l’environnement. L’INERIS est l’expert public national de référence reconnu au niveau européen, opérateur de l’État qui a pour mission la maîtrise des risques industriels et environnementaux, hors nucléaire et radioprotection. Son modèle, fondé sur une forte synergie entre recherche (20 % du budget), appui aux politiques publiques (50 % du budget), services aux entreprises et certification (30 % du budget), lui permet de faire progresser la réglementation mais aussi les pratiques, en forte interaction avec la réalité du terrain. Il bénéficie d’installations expérimentales à grande échelle, souvent uniques en France, couplées à une forte expertise en modélisation numérique. Ce modèle est conforté par des règles déontologiques strictes et une démarche d’ouverture à la société.
@@ -10747,16 +10747,16 @@ Le paiement de ces 698 M€ de restes à payer est prévu pour 676,8 M€ en 202
 <!-- tableau id=p325-t213 pages=325 -->
 01 – Politique de l'énergie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 178 475 248 | 181 122 012 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 143 233 019 | 136 579 783 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 140 033 019 | 133 379 783 | 0 |  | 0 |
-| › Subventions pour charges de service public | 3 200 000 | 3 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 35 242 229 | 44 542 229 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 10 800 000 | 20 100 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 24 442 229 | 24 442 229 | 0 |  | 0 |
-| Total | 178 475 248 | 181 122 012 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 178 475 248 | 181 122 012 | 0 | 0 |
+| › Dépenses de fonctionnement | 143 233 019 | 136 579 783 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 140 033 019 | 133 379 783 | 0 | 0 |
+| › Subventions pour charges de service public | 3 200 000 | 3 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 35 242 229 | 44 542 229 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 10 800 000 | 20 100 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 24 442 229 | 24 442 229 | 0 | 0 |
+| Total | 178 475 248 | 181 122 012 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe principalement :
@@ -10877,14 +10877,14 @@ Les crédits prévus en 2025 comprennent 852 M€ en AE et 567 M€ en CP pour l
 <!-- tableau id=p329-t428 pages=329 -->
 03 – Aides à l'acquisition de véhicules propres
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 970 489 992 | 970 489 992 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 000 000 | 10 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 960 489 992 | 960 489 992 | 0 |  | 0 |
-| › Transferts aux ménages | 960 489 992 | 960 489 992 | 0 |  | 0 |
-| Total | 970 489 992 | 970 489 992 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 970 489 992 | 970 489 992 | 0 | 0 |
+| › Dépenses de fonctionnement | 10 000 000 | 10 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 000 000 | 10 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 960 489 992 | 960 489 992 | 0 | 0 |
+| › Transferts aux ménages | 960 489 992 | 960 489 992 | 0 | 0 |
+| Total | 970 489 992 | 970 489 992 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte les crédits dédiés à l’objectif de verdissement du parc automobile poursuivi par les dispositifs d’aides à l’acquisition de véhicules peu polluants à destination des ménages et des personnes morales, parmi lesquelles notamment, en 2024 :
@@ -10922,15 +10922,15 @@ Depuis 2017, le bonus vélo réservé à l’origine aux cycles à pédalage ass
 <!-- tableau id=p331-t172 pages=331 -->
 04 – Gestion économique et sociale de l'après-mines
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 256 698 000 | 256 698 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 12 440 000 | 12 440 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 12 440 000 | 12 440 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 244 258 000 | 244 258 000 | 0 |  | 0 |
-| › Transferts aux ménages | 213 258 000 | 213 258 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 31 000 000 | 31 000 000 | 0 |  | 0 |
-| Total | 256 698 000 | 256 698 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 256 698 000 | 256 698 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 12 440 000 | 12 440 000 | 0 | 0 |
+| › Subventions pour charges de service public | 12 440 000 | 12 440 000 | 0 | 0 |
+| › Dépenses d’intervention | 244 258 000 | 244 258 000 | 0 | 0 |
+| › Transferts aux ménages | 213 258 000 | 213 258 000 | 0 | 0 |
+| › Transferts aux entreprises | 31 000 000 | 31 000 000 | 0 | 0 |
+| Total | 256 698 000 | 256 698 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action « gestion économique et sociale de l’après-mines » assure principalement le financement et le versement de prestations diverses aux retraités ou retraités anticipés des mines fermées et de certaines mines et ardoisières en activité. Sont notamment prises en charge les prestations de chauffage et de logement, les pensions de retraites anticipées, les allocations de raccordement et de pré-raccordement, ainsi que les indemnités conventionnelles de cessation anticipée d’activité. La DGEC exerce, dans ce cadre, la tutelle de l’Agence nationale pour la garantie des droits des mineurs (ANGDM) dont la mission est de garantir les droits sociaux des mineurs en cas de fermeture d’entreprises minières et ardoisières. Cette action finance également les retraites de certains anciens agents des industries électriques et gazières (anciens agents français des établissements publics, offices et sociétés concessionnaires de services publics d’Algérie, du Maroc, de Tunisie et d’Outre-mer). En outre, elle subventionne les coûts de structure de la liquidation des Mines de Potasse d’Alsace (MDPA) ainsi que les dépenses liées à la réalisation des travaux de fermeture du site.
@@ -10997,15 +10997,15 @@ La cokerie de Carling, exploitée par les Houillères des bassins de Lorraine (c
 <!-- tableau id=p334-t172 pages=334 -->
 05 – Lutte contre le changement climatique et pour la qualité de l'air
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 81 560 056 | 78 504 485 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 38 580 056 | 35 524 485 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 38 580 056 | 35 524 485 | 0 |  | 0 |
-| › Dépenses d’intervention | 42 980 000 | 42 980 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 280 000 | 280 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 42 700 000 | 42 700 000 | 0 |  | 0 |
-| Total | 81 560 056 | 78 504 485 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 81 560 056 | 78 504 485 | 0 | 0 |
+| › Dépenses de fonctionnement | 38 580 056 | 35 524 485 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 38 580 056 | 35 524 485 | 0 | 0 |
+| › Dépenses d’intervention | 42 980 000 | 42 980 000 | 0 | 0 |
+| › Transferts aux entreprises | 280 000 | 280 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 42 700 000 | 42 700 000 | 0 | 0 |
+| Total | 81 560 056 | 78 504 485 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte un ensemble de mesure d’études, de recueil de données et de surveillance, de diffusion de connaissance, de subvention à des associations, de contrôles et de participation à des instances internationales. Elle est organisée autour de cinq axes stratégiques afin d’appréhender le défi du changement climatique et la lutte contre la pollution atmosphérique dans sa globalité :
@@ -11156,12 +11156,12 @@ Le Citepa est une charnière entre l’État, ses administrations et le secteur 
 <!-- tableau id=p339-t532 pages=339 -->
 06 – Soutien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 200 001 | 6 200 002 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 200 001 | 6 200 002 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 200 001 | 6 200 002 | 0 |  | 0 |
-| Total | 6 200 001 | 6 200 002 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 200 001 | 6 200 002 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 200 001 | 6 200 002 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 200 001 | 6 200 002 | 0 | 0 |
+| Total | 6 200 001 | 6 200 002 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action permet d’assurer le financement des dépenses de fonctionnement de la Direction générale de l’énergie et du climat.
@@ -13787,14 +13787,14 @@ Le montant attendu en 2025 de fonds de concours et d’attributions de produits 
 <!-- tableau id=p417-t285 pages=417 -->
 08 – Personnels œuvrant pour les politiques de transport
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 600 836 000 | 600 836 000 | 0 |  | 0 |
-| › Dépenses de personnel | 600 836 000 | 600 836 000 | 0 |  | 0 |
-| › Rémunérations d’activité | 371 541 863 | 371 541 863 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 222 726 201 | 222 726 201 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 567 936 | 6 567 936 | 0 |  | 0 |
-| Total | 600 836 000 | 600 836 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 600 836 000 | 600 836 000 | 0 | 0 |
+| › Dépenses de personnel | 600 836 000 | 600 836 000 | 0 | 0 |
+| › Rémunérations d’activité | 371 541 863 | 371 541 863 | 0 | 0 |
+| › Cotisations et contributions sociales | 222 726 201 | 222 726 201 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 567 936 | 6 567 936 | 0 | 0 |
+| Total | 600 836 000 | 600 836 000 | 0 | 0 |
 <!-- /tableau -->
 
 Pour 2025, les personnels œuvrant pour les actions du programme « politiques de transport » représentent un total de 8 747 ETPT.
@@ -13833,14 +13833,14 @@ ACTION 09 – Personnels oeuvrant pour les politiques du programme "Sécurité e
 <!-- tableau id=p418-t172 pages=418 -->
 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 232 634 440 | 232 634 440 | 0 |  | 0 |
-| › Dépenses de personnel | 232 634 440 | 232 634 440 | 0 |  | 0 |
-| › Rémunérations d’activité | 143 668 145 | 143 668 145 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 86 116 134 | 86 116 134 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 850 161 | 2 850 161 | 0 |  | 0 |
-| Total | 232 634 440 | 232 634 440 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 232 634 440 | 232 634 440 | 0 | 0 |
+| › Dépenses de personnel | 232 634 440 | 232 634 440 | 0 | 0 |
+| › Rémunérations d’activité | 143 668 145 | 143 668 145 | 0 | 0 |
+| › Cotisations et contributions sociales | 86 116 134 | 86 116 134 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 850 161 | 2 850 161 | 0 | 0 |
+| Total | 232 634 440 | 232 634 440 | 0 | 0 |
 <!-- /tableau -->
 
 Les personnels œuvrant pour les politiques du programme « Affaires maritimes » sont affectés en métropole et en outre-mer, en direction interrégionale de la mer (DIRM), en direction départementale des territoires et de la mer (DDTM), en direction de la mer (DM) ou service des affaires maritimes (SAM) outre-mer, ainsi qu’en administration centrale, et dans deux services à compétence nationale, armement des phares et balises (APB) et école du service public de la mer (ESPMER).
@@ -13864,14 +13864,14 @@ Ces personnels sont répartis entre les budgets opérationnels de programme (BOP
 <!-- tableau id=p418-t636 pages=418 -->
 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 273 903 201 | 273 903 201 | 0 |  | 0 |
-| › Dépenses de personnel | 273 903 201 | 273 903 201 | 0 |  | 0 |
-| › Rémunérations d’activité | 169 484 404 | 169 484 404 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 100 938 630 | 100 938 630 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 480 167 | 3 480 167 | 0 |  | 0 |
-| Total | 273 903 201 | 273 903 201 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 273 903 201 | 273 903 201 | 0 | 0 |
+| › Dépenses de personnel | 273 903 201 | 273 903 201 | 0 | 0 |
+| › Rémunérations d’activité | 169 484 404 | 169 484 404 | 0 | 0 |
+| › Cotisations et contributions sociales | 100 938 630 | 100 938 630 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 480 167 | 3 480 167 | 0 | 0 |
+| Total | 273 903 201 | 273 903 201 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, intitulée « Personnels œuvrant pour les politiques du programme paysages, eau et biodiversité », regroupe les effectifs de la direction de l’eau et de la biodiversité, d’une partie de la sous-direction de la qualité du cadre de vie de la direction de l’habitat, dans les domaines des sites, des paysages, de la publicité, de l’évaluation environnementale et des ressources naturelles.
@@ -13896,14 +13896,14 @@ Le programme comprend les actions 01, 02 et 07 qui portent des ETPT :
 <!-- tableau id=p419-t358 pages=419 -->
 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 695 170 813 | 695 170 813 | 0 |  | 0 |
-| › Dépenses de personnel | 695 170 813 | 695 170 813 | 0 |  | 0 |
-| › Rémunérations d’activité | 427 568 831 | 427 568 831 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 259 040 661 | 259 040 661 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 8 561 321 | 8 561 321 | 0 |  | 0 |
-| Total | 695 170 813 | 695 170 813 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 695 170 813 | 695 170 813 | 0 | 0 |
+| › Dépenses de personnel | 695 170 813 | 695 170 813 | 0 | 0 |
+| › Rémunérations d’activité | 427 568 831 | 427 568 831 | 0 | 0 |
+| › Cotisations et contributions sociales | 259 040 661 | 259 040 661 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 8 561 321 | 8 561 321 | 0 | 0 |
+| Total | 695 170 813 | 695 170 813 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 15 « Urbanisme, Territoires et Amélioration de l’Habitat » regroupe les effectifs qui mettent en œuvre les politiques des programmes 109 « Aide à l’accès au logement » et 135 « Urbanisme, territoires, et amélioration de l’habitat ». Ils sont, pour la grande majorité d’entre eux, affectés au sein des services déconcentrés : directions régionales de l’environnement, de l’aménagement et du logement (DREAL et DEAL), directions départementales des territoires (DDT et DDTM) et directions départementales de la cohésion sociale (DDCS et DDCSPP). L’action comprend également les personnels qui, en administration centrale contribuent à l’élaboration et à la mise en œuvre de ces politiques.
@@ -13920,14 +13920,14 @@ Pour 2025, les personnels œuvrant pour les politiques du programme représenten
 <!-- tableau id=p420-t172 pages=420 -->
 16 – Personnels œuvrant pour la politique de la prévention des risques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 289 078 462 | 289 078 462 | 0 |  | 0 |
-| › Dépenses de personnel | 289 078 462 | 289 078 462 | 0 |  | 0 |
-| › Rémunérations d’activité | 179 165 756 | 179 165 756 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 106 222 296 | 106 222 296 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 690 410 | 3 690 410 | 0 |  | 0 |
-| Total | 289 078 462 | 289 078 462 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 289 078 462 | 289 078 462 | 0 | 0 |
+| › Dépenses de personnel | 289 078 462 | 289 078 462 | 0 | 0 |
+| › Rémunérations d’activité | 179 165 756 | 179 165 756 | 0 | 0 |
+| › Cotisations et contributions sociales | 106 222 296 | 106 222 296 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 690 410 | 3 690 410 | 0 | 0 |
+| Total | 289 078 462 | 289 078 462 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les personnels affectés tant en administration centrale qu’en services déconcentrés (DREAL, DEAL, DR IDF et DDT(M)) et œuvrant pour le programme 181 « Prévention des risques », dont les principales politiques menées sont les suivantes :
@@ -14060,17 +14060,17 @@ Dans la tendance en cours sur 2024, la CNDP observe une activité stable en term
 <!-- tableau id=p423-t522 pages=423 -->
 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 509 158 | 509 158 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 509 158 | 509 158 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 509 158 | 509 158 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 530 410 | 1 530 410 | 0 |  | 0 |
-| › Dépenses de personnel | 1 530 410 | 1 530 410 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 080 708 | 1 080 708 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 442 705 | 442 705 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 6 997 | 6 997 | 0 |  | 0 |
-| Total | 2 039 568 | 2 039 568 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 509 158 | 509 158 | 0 | 0 |
+| › Dépenses de fonctionnement | 509 158 | 509 158 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 509 158 | 509 158 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 530 410 | 1 530 410 | 0 | 0 |
+| › Dépenses de personnel | 1 530 410 | 1 530 410 | 0 | 0 |
+| › Rémunérations d’activité | 1 080 708 | 1 080 708 | 0 | 0 |
+| › Cotisations et contributions sociales | 442 705 | 442 705 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 6 997 | 6 997 | 0 | 0 |
+| Total | 2 039 568 | 2 039 568 | 0 | 0 |
 <!-- /tableau -->
 
 L’Autorité de contrôle des nuisances aéroportuaires (ACNUSA) a été créée par la loi n° 99-588 du 12 juillet 1999 modifiée par la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement. Elle a des missions normatives et consultatives. Elle est aussi dotée d’un pouvoir de sanction à l’encontre des personnes morales et/ou physiques ne respectant pas les règles de protection environnementale sur et autour des aéroports. Les poursuites sont engagées par les agents de l’État assermentés à cet effet (police de l’environnement).
@@ -14104,17 +14104,17 @@ Expertises et études (60 000 € en AE et en CP) : Les notes, études et analys
 <!-- tableau id=p425-t172 pages=425 -->
 27 – Commission de régulation de l'énergie (CRE)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 968 545 | 7 529 215 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 968 545 | 7 529 215 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 968 545 | 7 529 215 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 16 977 551 | 16 977 551 | 0 |  | 0 |
-| › Dépenses de personnel | 16 977 551 | 16 977 551 | 0 |  | 0 |
-| › Rémunérations d’activité | 12 320 384 | 12 320 384 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 561 825 | 4 561 825 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 95 342 | 95 342 | 0 |  | 0 |
-| Total | 21 946 096 | 24 506 766 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 968 545 | 7 529 215 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 968 545 | 7 529 215 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 968 545 | 7 529 215 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 16 977 551 | 16 977 551 | 0 | 0 |
+| › Dépenses de personnel | 16 977 551 | 16 977 551 | 0 | 0 |
+| › Rémunérations d’activité | 12 320 384 | 12 320 384 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 561 825 | 4 561 825 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 95 342 | 95 342 | 0 | 0 |
+| Total | 21 946 096 | 24 506 766 | 0 | 0 |
 <!-- /tableau -->
 
 Née de l’ouverture à la concurrence des marchés de l’électricité et du gaz (loi du 10 février 2000 de modernisation et le développement du service public de l’électricité), la Commission de régulation de l’énergie (CRE) est une autorité administrative indépendante chargée de leur bon fonctionnement. La CRE s’appuie sur deux organes indépendants, le collège de la Commission, dont les missions ne cessent de se renforcer, et le Comité de règlement des différends et des sanctions (CoRDiS) dont l’activité croît depuis sa création, en 2006.
@@ -14172,14 +14172,14 @@ Outre les crédits inscrits au budget général de l’État, la CRE perçoit de
 <!-- tableau id=p427-t186 pages=427 -->
 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 54 889 264 | 54 889 264 | 0 |  | 0 |
-| › Dépenses de personnel | 54 889 264 | 54 889 264 | 0 |  | 0 |
-| › Rémunérations d’activité | 34 188 525 | 34 188 525 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 19 988 714 | 19 988 714 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 712 025 | 712 025 | 0 |  | 0 |
-| Total | 54 889 264 | 54 889 264 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 54 889 264 | 54 889 264 | 0 | 0 |
+| › Dépenses de personnel | 54 889 264 | 54 889 264 | 0 | 0 |
+| › Rémunérations d’activité | 34 188 525 | 34 188 525 | 0 | 0 |
+| › Cotisations et contributions sociales | 19 988 714 | 19 988 714 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 712 025 | 712 025 | 0 | 0 |
+| Total | 54 889 264 | 54 889 264 | 0 | 0 |
 <!-- /tableau -->
 
 Les effectifs du Commissariat général au développement durable correspondent à ceux exerçant des missions transverses de développement durable. Pour 2025, le plafond autorisé d’emplois de l’action 28 s’élève à 603 ETPT.
@@ -14786,12 +14786,12 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p448-t213 pages=448 -->
 01 – Performance environnementale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 500 000 000 | 569 338 855 | 0 |  | 0 |
-| › Dépenses d’intervention | 500 000 000 | 569 338 855 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 500 000 000 | 569 338 855 | 0 |  | 0 |
-| Total | 500 000 000 | 569 338 855 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 500 000 000 | 569 338 855 | 0 | 0 |
+| › Dépenses d’intervention | 500 000 000 | 569 338 855 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 500 000 000 | 569 338 855 | 0 | 0 |
+| Total | 500 000 000 | 569 338 855 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action vise à encourager la performance environnementale, notamment énergétique. Rénovation des bâtiments publics des collectivités
@@ -14845,14 +14845,14 @@ Compte tenu du nombre de projets déjà financés, des moyens de financement exi
 <!-- tableau id=p450-t172 pages=450 -->
 02 – Adaptation des territoires au changement climatique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 200 000 000 | 230 511 844 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 5 000 000 | 5 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 5 000 000 | 5 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 195 000 000 | 225 511 844 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 195 000 000 | 225 511 844 | 0 |  | 0 |
-| Total | 200 000 000 | 230 511 844 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 200 000 000 | 230 511 844 | 0 | 0 |
+| › Dépenses de fonctionnement | 5 000 000 | 5 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 5 000 000 | 5 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 195 000 000 | 225 511 844 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 195 000 000 | 225 511 844 | 0 | 0 |
+| Total | 200 000 000 | 230 511 844 | 0 | 0 |
 <!-- /tableau -->
 
 En réponse à la fréquence plus soutenue et à l’augmentation de l’intensité de certaines catastrophes naturelles, l’action « adaptation des territoires au changement climatique » accompagne les collectivités dans leurs projets de prévention des risques ou de gestion des situations résultant du changement climatique. Une partie des crédits de l’action est consacrée à des aides aux diagnostic et à l’ingénierie.
@@ -14951,12 +14951,12 @@ Des actions de communications sont par ailleurs poursuivies en 2025 pour promouv
 <!-- tableau id=p453-t525 pages=453 -->
 03 – Amélioration du cadre de vie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 300 000 000 | 343 066 133 | 0 |  | 0 |
-| › Dépenses d’intervention | 300 000 000 | 343 066 133 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 300 000 000 | 343 066 133 | 0 |  | 0 |
-| Total | 300 000 000 | 343 066 133 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 300 000 000 | 343 066 133 | 0 | 0 |
+| › Dépenses d’intervention | 300 000 000 | 343 066 133 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 300 000 000 | 343 066 133 | 0 | 0 |
+| Total | 300 000 000 | 343 066 133 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action permet le soutien à des projets de sobriété en matière de mobilité (mobilités durables en zone rurale, parking-relais, covoiturage, etc.), de sobriété en matière foncière (recyclage des friches) ou encore l’accompagnement des collectivités territoriales dans le déploiement des zones à faibles émissions (ZFE) dans l’objectif d’améliorer la qualité de l’air. Visant le même objectif d’amélioration du cadre de vie, cette action portera par ailleurs la poursuite de la restructuration des locaux d’activité engagée dans le cadre du plan de relance, et le financement du programme « Territoires d’industries ».
@@ -15714,14 +15714,14 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p478-t213 pages=478 -->
 01 – Personnels œuvrant pour la politique en matière de sûreté nucléaire et radio-protection
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 226 472 116 | 226 472 116 | 0 |  | 0 |
-| › Dépenses de personnel | 226 472 116 | 226 472 116 | 0 |  | 0 |
-| › Rémunérations d’activité | 152 006 389 | 152 006 389 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 69 955 630 | 69 955 630 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 510 097 | 4 510 097 | 0 |  | 0 |
-| Total | 226 472 116 | 226 472 116 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 226 472 116 | 226 472 116 | 0 | 0 |
+| › Dépenses de personnel | 226 472 116 | 226 472 116 | 0 | 0 |
+| › Rémunérations d’activité | 152 006 389 | 152 006 389 | 0 | 0 |
+| › Cotisations et contributions sociales | 69 955 630 | 69 955 630 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 510 097 | 4 510 097 | 0 | 0 |
+| Total | 226 472 116 | 226 472 116 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte l’intégralité de la masse salariale de l’ASNR incluant notamment les divisions territoriales. Le tableau ci-dessus, en emplois et en crédits, s’entend pour l’intégralité des missions du programme :

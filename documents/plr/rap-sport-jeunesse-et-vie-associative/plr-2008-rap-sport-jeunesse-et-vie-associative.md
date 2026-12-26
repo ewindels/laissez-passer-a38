@@ -5302,16 +5302,16 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p160-t322 pages=160 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | CONSOLIDATION DES EMPLOIS | 19 173 41 851 DE L’OPÉRATEUR |  |  |  |  |  |  | 6 183 | 67 207 |
-|  |  |  |  | Réalisation 2007 |  |  | Prévision 2008 * |  | Réalisation 2008 |  |
-|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  | (Compte | financier) |
-| Emplois rémunérés par l’opérateur |  |  |  | 520 |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 520 |  |  | 517 |
-| › - sous plafond opérateurs |  |  |  |  |  |  | 520 |  |  | 517 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 915 |  |  | 930 |  |  | 900 |
-| › - rémunérés par l'État par les autres programmes |  | de rattachement |  | 915 |  |  | 930 |  |  | 900 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | CONSOLIDATION DES EMPLOIS | 19 173 41 851 DE L’OPÉRATEUR |  |  |  |  | 6 183 | 67 207 |
+|  |  |  |  | Réalisation 2007 |  | Prévision 2008 * | Réalisation 2008 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
+| Emplois rémunérés par l’opérateur |  |  |  | 520 |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 520 |  | 517 |
+| › - sous plafond opérateurs |  |  |  |  |  | 520 |  | 517 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 915 |  | 930 |  | 900 |
+| › - rémunérés par l'État par les autres programmes |  | de rattachement |  | 915 |  | 930 |  | 900 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->

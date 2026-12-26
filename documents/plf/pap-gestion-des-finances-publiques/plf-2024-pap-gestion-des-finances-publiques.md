@@ -6495,16 +6495,16 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 <!-- tableau id=p163-t441 pages=163 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
-| --- | --- | --- | --- | --- |
-| Effectifs gérés |  |  |  | 16 663 |
-| Effectifs gérants (en ETP) |  | 401,2 |  | 2,41 % |
-| administrant et gérant |  | 308 |  | 1,85 % |
-| organisant la formation |  | 50,1 |  | 0,30 % |
-| consacrés aux conditions de travail |  | 12 |  | 0,07 % |
-| consacrés au pilotage et à la politique des compétences Effectifs inclus dans le plafond d’emploi |  | 31,1 0,19 % Effectifs hors plafond d’emplois |  |  |
-| Partiellement gérés Effectifs intégralement (agents en détachement entrant, en MAD gérés sortante et PNA) | Intégralement gérés (CLD, disponibilité, etc.) |  |  | Partiellement gérés (agents en détachement sortant et en MAD entrante) |
-| 93,03 % 1,69 % |  | 2,45 % |  | 2,83 % |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
+| --- | --- | --- | --- |
+| Effectifs gérés |  |  | 16 663 |
+| Effectifs gérants (en ETP) |  | 401,2 | 2,41 % |
+| administrant et gérant |  | 308 | 1,85 % |
+| organisant la formation |  | 50,1 | 0,30 % |
+| consacrés aux conditions de travail |  | 12 | 0,07 % |
+| consacrés au pilotage et à la politique des compétences Effectifs inclus dans le plafond d’emploi |  | 31,1 0,19 % Effectifs hors plafond d’emplois |  |
+| Partiellement gérés Effectifs intégralement (agents en détachement entrant, en MAD gérés sortante et PNA) | Intégralement gérés (CLD, disponibilité, etc.) |  | Partiellement gérés (agents en détachement sortant et en MAD entrante) |
+| 93,03 % 1,69 % |  | 2,45 % | 2,83 % |
 <!-- /tableau -->
 
 La DGDDI poursuit l’adaptation de sa fonction « ressources humaines », avec pour objectifs de :

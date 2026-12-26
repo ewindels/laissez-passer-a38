@@ -3830,19 +3830,19 @@ Pour rappel, les effets du dispositif PPCR sur 2019 font suite à l’annonce fi
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 207 -->
 
 <!-- tableau id=p207-t193 pages=207 -->
-| − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |
-| --- | --- | --- | --- | --- | --- |
-| CNRS | 37 292 966 € | 16 548 906 € |  | 53 841 873 € |  |
-| › INED | 211 011 € | 134 438 € |  | 345 449 € |  |
-| › INRA | 10 157 992 € | 6 205 055 € |  | 16 363 047 € |  |
-| › INRIA | 1 760 310 € | 782 068 € |  | 2 542 378 € |  |
-| › INSERM | 8 602 537 € | 2 759 286 € |  | 11 361 823 € |  |
-| › IRD | 2 781 435 € | 1 015 021 € |  | 3 796 456 € |  |
-| › ANR | 31 983 € | 7 098 € |  | 39 081 € |  |
-| › IFREMER | 40 523 € | 21 778 € |  | 62 300 € |  |
-| ›› PPCR 2016 à 2018 + ICCSG 2018 notifié |  | Montants notifiés en 2019 (nets de mise en réserve) |  | Total PPCR + ICCSG 2016 à 2019 |  |
-| › IRSTEA | 953 597 € | 360 515 € |  | 1 314 112 € |  |
-| TOTAL | 61 832 353 € | 27 834 166 € |  | 89 666 520 € |  |
+| − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |
+| --- | --- | --- | --- |
+| CNRS | 37 292 966 € | 16 548 906 € | 53 841 873 € |
+| › INED | 211 011 € | 134 438 € | 345 449 € |
+| › INRA | 10 157 992 € | 6 205 055 € | 16 363 047 € |
+| › INRIA | 1 760 310 € | 782 068 € | 2 542 378 € |
+| › INSERM | 8 602 537 € | 2 759 286 € | 11 361 823 € |
+| › IRD | 2 781 435 € | 1 015 021 € | 3 796 456 € |
+| › ANR | 31 983 € | 7 098 € | 39 081 € |
+| › IFREMER | 40 523 € | 21 778 € | 62 300 € |
+| ›› PPCR 2016 à 2018 + ICCSG 2018 notifié |  | Montants notifiés en 2019 (nets de mise en réserve) | Total PPCR + ICCSG 2016 à 2019 |
+| › IRSTEA | 953 597 € | 360 515 € | 1 314 112 € |
+| TOTAL | 61 832 353 € | 27 834 166 € | 89 666 520 € |
 <!-- /tableau -->
 
 − Le régime indemnitaire fondé sur les fonctions, les sujétions, l’expertise et l’engagement professionnel (RIFSEEP)

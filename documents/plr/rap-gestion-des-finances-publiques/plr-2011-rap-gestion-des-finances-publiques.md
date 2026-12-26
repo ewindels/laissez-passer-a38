@@ -9209,22 +9209,22 @@ Afin d’inscrire la stratégie de la douane dans la durée et préciser les moy
 <!-- tableau id=p255-t218 pages=255 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité |  | Administration centrale (*) | Administration centrale (*) |  | Services déconcentrés | Services déconcentrés | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. |  |  | 525 036 |  |  | 525 036 |  |
-| + | 2 | SHON du parc domanial | m2 | s.o. |  |  | 330 641 |  |  | 330 641 |  |
-| + | 3 | SUB du parc (2) | m² | s.o. |  |  | 425 597 |  |  | 425 597 |  |
-| + | 4 | SUN du parc (3) | m² | s.o. |  |  | 201 238 |  |  | 201 238 |  |
-|  | 5 | SUN du parc domanial | m2 | s.o. |  |  | 113 511 |  |  | 113 511 |  |
-|  | 6 | Ratio SUN / SHON | % | s.o. |  |  | 38,32% |  |  | 38,32% |  |
-| Indicateurs et ratios d’occupation | 7 | Effectif ETP (4) | nb | s.o. |  |  | 15 796 |  |  | 15 796 |  |
-| + | 8 | Ratio SUN / Effectifs (5) | m2/ effectif | s.o. |  |  | 12,74 |  |  | 12,74 |  |
-| + | 9 | Coût de l’entretien courant | € | s.o. |  |  | 4 552 718 |  |  | 4 552 718 |  |
-| + | 10 | Ratio entretien courant / SUB | € / m2 | s.o. |  |  | 10,70 |  |  | 10,70 |  |
-|  | 11 | Coût de l’entretien lourd (6) (parc domanial et quasi-propriété) | € | AE |  | s.o. | AE |  | 3 743 862 | AE | 3 743 862 |
-|  |  |  |  | CP |  | s.o. | CP |  | 2 462 004 | CP | 2 462 004 |
-| Indicateurs et ratios d’entretien lourd | 12 | Ratio entretien lourd / SHON (parc domanial et quasi-propriété) (6) | € / m2 | AE |  | s.o. | AE |  | 11,32 | AE | 11,32 |
-| + |  |  |  | CP |  | s.o. | CP |  | 7,44 | CP | 7,44 |
+| Nature | Repère | Libellé | Unité |  | Administration centrale (*) |  | Services déconcentrés | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. |  | 525 036 |  | 525 036 |  |
+| + | 2 | SHON du parc domanial | m2 | s.o. |  | 330 641 |  | 330 641 |  |
+| + | 3 | SUB du parc (2) | m² | s.o. |  | 425 597 |  | 425 597 |  |
+| + | 4 | SUN du parc (3) | m² | s.o. |  | 201 238 |  | 201 238 |  |
+|  | 5 | SUN du parc domanial | m2 | s.o. |  | 113 511 |  | 113 511 |  |
+|  | 6 | Ratio SUN / SHON | % | s.o. |  | 38,32% |  | 38,32% |  |
+| Indicateurs et ratios d’occupation | 7 | Effectif ETP (4) | nb | s.o. |  | 15 796 |  | 15 796 |  |
+| + | 8 | Ratio SUN / Effectifs (5) | m2/ effectif | s.o. |  | 12,74 |  | 12,74 |  |
+| + | 9 | Coût de l’entretien courant | € | s.o. |  | 4 552 718 |  | 4 552 718 |  |
+| + | 10 | Ratio entretien courant / SUB | € / m2 | s.o. |  | 10,70 |  | 10,70 |  |
+|  | 11 | Coût de l’entretien lourd (6) (parc domanial et quasi-propriété) | € | AE | s.o. | AE | 3 743 862 | AE | 3 743 862 |
+|  |  |  |  | CP | s.o. | CP | 2 462 004 | CP | 2 462 004 |
+| Indicateurs et ratios d’entretien lourd | 12 | Ratio entretien lourd / SHON (parc domanial et quasi-propriété) (6) | € / m2 | AE | s.o. | AE | 11,32 | AE | 11,32 |
+| + |  |  |  | CP | s.o. | CP | 7,44 | CP | 7,44 |
 
 * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État". (1) La SHON (Surface Hors Œuvres Nette) intègre l'ensemble des surfaces de plateaux des immeubles de bureaux, conformément aux préconisations de France Domaine. (2) La SUB (Surface Utile Brute) est calculée à partir de la SHON dont sont exclus les éléments structurels, les locaux techniques, les caves et sous-sols. (3) La SUN (Surface Utile Nette) intègre les surfaces aménagées ou aménageables en bureau (ou SUB dont sont exclus les hall, circulations horizontales, les sanitaires et vestiaires). (4) Cette case comporte le montant des effectifs physiques réellement abrités par l’ensemble du parc concerné et non les seuls ETPT. (5) Ce ratio concerne le rapport SUN (cf. repère 2) / effectifs physiques (cf. repère 5) (6) Les crédits affectés pour l’entretien lourd du parc domanial sont inscrits en PLF 2011 sur le programme 309.
 <!-- /tableau -->

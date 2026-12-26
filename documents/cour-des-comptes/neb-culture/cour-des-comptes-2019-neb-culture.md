@@ -490,14 +490,14 @@ Pour les organismes et opérateurs de l’État, la circulaire du ministre charg
 <!-- tableau id=p030-t339 pages=30 -->
 Tableau n° 1 : Evolution de la réserve de précaution (en M€)
 
-| Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › AE | P 224 HT2 › CP | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › AE | P 224 T2 › CP | P 224 T2 › CP | P 131 › AE | P 131 › AE | P 131 › CP | P 131 › CP | P175 › AE | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission Culture › AE | Total › Mission Culture › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mise en réserve initiale |  | 14,54 |  | 13,69 |  | 3,52 |  | 3,52 |  | 19,25 |  | 19,21 |  | 25,41 |  | 21,30 |  | 62,72 | 57,71 |
-| Dégel anticipé (tamponné du 03/07/2019) |  |  |  |  |  |  |  |  |  | -13,4 |  | -13,4 |  |  |  |  |  | -13,40 | -13,4 |
-| Dégel GPI (août 2019) |  | -0,016 |  | -0,016 |  |  |  |  |  |  |  |  |  |  |  |  |  | -0,016 | -0,016 |
-| Dégel / Surgel de fin de gestion |  | 10,00 |  | 10,00 |  | - 3,52 |  | - 3,52 |  | -5,86 |  | -5,81 |  | -25,41 |  | -21,30 |  | -24,79 | -20,62 |
-| Annulation LFR |  | -14,52 |  | -13,67 |  |  |  |  |  |  |  |  |  |  |  |  |  | -14,52 | -13,66 |
-| Total |  | 10,00 |  | 10,00 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 10,00 | 10,00 |
+| Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › CP | P 131 › AE | P 131 › CP | P175 › AE | P175 › CP | AE | Total › Mission Culture › AE | Total › Mission Culture › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mise en réserve initiale | 14,54 | 13,69 | 3,52 | 3,52 | 19,25 | 19,21 | 25,41 | 21,30 |  | 62,72 | 57,71 |
+| Dégel anticipé (tamponné du 03/07/2019) |  |  |  |  | -13,4 | -13,4 |  |  |  | -13,40 | -13,4 |
+| Dégel GPI (août 2019) | -0,016 | -0,016 |  |  |  |  |  |  |  | -0,016 | -0,016 |
+| Dégel / Surgel de fin de gestion | 10,00 | 10,00 | - 3,52 | - 3,52 | -5,86 | -5,81 | -25,41 | -21,30 |  | -24,79 | -20,62 |
+| Annulation LFR | -14,52 | -13,67 |  |  |  |  |  |  |  | -14,52 | -13,66 |
+| Total | 10,00 | 10,00 | 0 | 0 | 0 | 0 | 0 | 0 |  | 10,00 | 10,00 |
 <!-- /tableau -->
 
 Source : Ministère de la Culture – retraitement Cour des comptes

@@ -1390,14 +1390,14 @@ La dernière tranche de 100 M€ de CP a été versée à l’opérateur en 2025
 <!-- tableau id=p052-t172 pages=52 -->
 ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 15 017 712 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 7 500 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 7 500 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 0 | 7 517 712 | 0 |  | 0 |
-| › Prêts et avances | 0 | 7 517 712 | 0 |  | 0 |
-| Total | 0 | 15 017 712 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 15 017 712 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 7 500 000 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 7 500 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 0 | 7 517 712 | 0 | 0 |
+| › Prêts et avances | 0 | 7 517 712 | 0 | 0 |
+| Total | 0 | 15 017 712 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, initialement dotée de 1 500 M€ – soit 1 788,9 M€ après redéploiements (cf. infra) –, comporte trois volets : territoires d’innovation, démonstrateurs et nucléaire de demain. Elle est encadrée respectivement par la convention du 10 mai 2017 modifiée entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d’innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l’Agence de l’environnement et de la maîtrise de l’énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l’Agence nationale de la recherche relative au volet « Nucléaire de demain ».
@@ -1500,13 +1500,13 @@ Il n’est pas prévu de verser de CP en 2027 au titre de cette action.
 <!-- tableau id=p055-t535 pages=55 -->
 ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 10 182 288 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 10 182 288 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 3 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 7 182 288 | 0 |  | 0 |
-| Total | 0 | 10 182 288 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 10 182 288 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 10 182 288 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 3 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 7 182 288 | 0 | 0 |
+| Total | 0 | 10 182 288 | 0 | 0 |
 <!-- /tableau -->
 
 Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage du laboratoire de recherche à la commercialisation en continuant à alimenter les écosystèmes performants par des financements réguliers compétitifs alloués à des projets ambitieux. Cette action dotée de 960 M€ après redéploiements, est constituée de 4 volets, pilotés par 3 opérateurs du PIA 3.
@@ -2583,13 +2583,13 @@ Au 30 juin 2026, plus de 2,64 Md€ ont donc été engagés sur l’action Progr
 <!-- tableau id=p090-t172 pages=90 -->
 ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 250 500 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 250 500 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 125 500 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 125 000 000 | 0 |  | 0 |
-| Total | 0 | 250 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 250 500 000 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 250 500 000 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 125 500 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 125 000 000 | 0 | 0 |
+| Total | 0 | 250 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 2,87 Md€ dans le cadre de France 2030. Elle est encadrée par la convention du 2 juin 2021 entre l’État, l’Agence nationale de la recherche, l’ADEME, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Maturation de technologies, R&D partenariale, valorisation de la recherche et transfert de technologies »). Elle a pour objet de soutenir :
@@ -2662,13 +2662,13 @@ En CP pour 2027, 250,5 M€ sont proposés pour couvrir les besoins de décaisse
 <!-- tableau id=p092-t172 pages=92 -->
 ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 514 205 962 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 514 205 962 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 470 205 962 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 44 000 000 | 0 |  | 0 |
-| Total | 0 | 514 205 962 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 514 205 962 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 514 205 962 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 470 205 962 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 44 000 000 | 0 | 0 |
+| Total | 0 | 514 205 962 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action, initialement dotée de 2,5 Md€ sur 5 ans, a été portée à 7 Md€ avec le lancement de France 2030. Elle est encadrée par la convention du 8 avril 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Démonstration en conditions réelles, amorçage et premières commerciales »).
@@ -2743,13 +2743,13 @@ Pour 2027, les CP proposés à hauteur de 514 M€ seront répartis par opérate
 <!-- tableau id=p094-t172 pages=94 -->
 ACTION 04 – Soutien au déploiement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 1 143 888 633 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 1 143 888 633 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 821 534 038 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 0 | 322 354 595 | 0 |  | 0 |
-| Total | 0 | 1 143 888 633 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 1 143 888 633 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 1 143 888 633 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 821 534 038 | 0 | 0 |
+| › Transferts aux autres collectivités | 0 | 322 354 595 | 0 | 0 |
+| Total | 0 | 1 143 888 633 | 0 | 0 |
 <!-- /tableau -->
 
 La dotation de l’action « Soutien au déploiement », initialement fixée à 3 Md€ sur 5 ans, a été portée à 10,5 Md€ lors du lancement de la mission « Investir pour la France de 2030 ». Elle est encadrée par la convention du 4 juin 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Soutien au déploiement »). Elle s’élève aujourd’hui à 9,7 Md€ après redéploiements.
@@ -2805,12 +2805,12 @@ Pour 2027, les CP proposés à hauteur de 1 143,9 M€ seront répartis par opé
 <!-- tableau id=p096-t172 pages=96 -->
 ACTION 05 – Accélération de la croissance (fonds propres)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 155 075 405 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 0 | 155 075 405 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 0 | 155 075 405 | 0 |  | 0 |
-| Total | 0 | 155 075 405 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 155 075 405 | 0 | 0 |
+| › Dépenses de fonctionnement | 0 | 155 075 405 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 0 | 155 075 405 | 0 | 0 |
+| Total | 0 | 155 075 405 | 0 | 0 |
 <!-- /tableau -->
 
 Des investissements en fonds propres à hauteur de 3,5 Md€ viennent compléter les instruments, en tirant les « dividendes » des risques pris et en valorisant, à terme, l’apport de l’État à un moment critique de la vie d’une entreprise. Cet instrument permet de compléter le continuum de financement de la chaîne de valorisation de la recherche sans impact sur le déficit public au sens du traité de Maastricht (les prises de participations de l’État n’ont généralement pas d’impact en comptabilité nationale). Les fonds propres du PIA sont souscrits par tranche et transitent par le compte d’affectation spéciale « participations financières de l’État ».

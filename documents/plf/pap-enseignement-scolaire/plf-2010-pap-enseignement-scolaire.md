@@ -4084,13 +4084,13 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p131-t635 pages=131 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 5 760 000 |  |
-|  | Mesures nouvelles |  |  | 73 780 000 | 134 940 000 |
-| › | Mesures nouvelles en année pleine |  | 01 | 43 200 000 | 43 200 000 |
-| › | Mesures nouvelles en tiers d’année |  | 09 | 30 580 000 | 91 740 000 |
-|  | Total |  |  | 79 540 000 | 134 940 000 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 5 760 000 |  |
+|  | Mesures nouvelles |  | 73 780 000 | 134 940 000 |
+| › | Mesures nouvelles en année pleine | 01 | 43 200 000 | 43 200 000 |
+| › | Mesures nouvelles en tiers d’année | 09 | 30 580 000 | 91 740 000 |
+|  | Total |  | 79 540 000 | 134 940 000 |
 <!-- /tableau -->
 
 Une enveloppe de 79,54 M€ hors CAS (CAS pensions : 44,58 M€) est prévue pour les mesures catégorielles. D’une part, elle permettra de financer à hauteur de 5,76 M€ hors CAS (CAS pensions : 2,77 M€) l’extension en année pleine des mesures décidées à compter de la rentrée 2009 (principalement le relèvement des taux de promotion des corps enseignants).
@@ -5694,13 +5694,13 @@ Le montant des dépenses de personnel de ce programme s’élève à 1 709,7 M�
 <!-- tableau id=p181-t458 pages=181 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 240 000 |  |
-|  | Mesures nouvelles |  |  | 8 390 000 | 11 770 000 |
-| › | Mesures nouvelles en année pleine |  | 01 | 6 700 000 | 6 700 000 |
-| › | Mesures nouvelles en tiers d’année |  | 09 | 1 690 000 | 5 070 000 |
-|  | Total |  |  | 8 630 000 | 11 770 000 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 240 000 |  |
+|  | Mesures nouvelles |  | 8 390 000 | 11 770 000 |
+| › | Mesures nouvelles en année pleine | 01 | 6 700 000 | 6 700 000 |
+| › | Mesures nouvelles en tiers d’année | 09 | 1 690 000 | 5 070 000 |
+|  | Total |  | 8 630 000 | 11 770 000 |
 <!-- /tableau -->
 
 Une enveloppe de 8,63 M€ hors CAS (CAS pensions : 0,91 M€) est prévue pour les mesures catégorielles. D’une part, elle permettra de financer à hauteur de 0,24 M€ hors CAS (CAS pensions : 0,13 M€) l’extension en année pleine des mesures décidées à compter de la rentrée 2009, principalement le relèvement des taux de promus-promouvables des corps enseignants. D’autre part, elle permettra de financer à hauteur de 8,39 M€ hors CAS (CAS pensions : 0,78 M€), dont 1,69 M€ en tiers d’année, les mesures nouvelles au titre de 2010. Cette enveloppe permettra prioritairement de poursuivre l’effort d’amélioration des régimes indemnitaires des personnels non enseignants des établissements scolaires et de financer des mesures de revalorisation de la situation des personnels d’éducation.
@@ -7899,13 +7899,13 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p251-t481 pages=251 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 5 000 000 |  |
-|  | Mesures nouvelles |  |  | 24 960 000 | 45 380 000 |
-| › | Mesures nouvelles en année pleine |  | 01 | 14 750 000 | 14 750 000 |
-| › | Mesures nouvelles en tiers d’année |  | 09 | 10 210 000 | 30 630 000 |
-|  | Total |  |  | 29 960 000 | 45 380 000 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 5 000 000 |  |
+|  | Mesures nouvelles |  | 24 960 000 | 45 380 000 |
+| › | Mesures nouvelles en année pleine | 01 | 14 750 000 | 14 750 000 |
+| › | Mesures nouvelles en tiers d’année | 09 | 10 210 000 | 30 630 000 |
+|  | Total |  | 29 960 000 | 45 380 000 |
 <!-- /tableau -->
 
 Une enveloppe de 29,96 M€ est prévue pour les mesures catégorielles. D’une part, elle permettra de financer à hauteur de 5 M€ l’extension en année pleine des mesures décidées à compter de la rentrée 2009, notamment l’accès des instituteurs à la grille de rémunération des professeurs des écoles et le relèvement des taux de promus-promouvables des corps enseignants. D’autre part, elle permettra de financer à hauteur de 24,96 M€, dont 10,21 M€ en tiers d’année, les mesures nouvelles au titre de 2010, principalement celles du chantier de revalorisation de la fonction enseignante.
@@ -9605,13 +9605,13 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p295-t533 pages=295 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
-| --- | --- | --- | --- | --- | --- |
-|  | Effets extension année pleine mesures 2009 |  |  | 460 000 |  |
-|  | Mesures nouvelles |  |  | 7 960 000 | 11 680 000 |
-| › | Mesures nouvelles en année pleine |  | 12 | 6 100 000 | 6 100 000 |
-| › | Mesures nouvelles en tiers d’année |  | 04 | 1 860 000 | 5 580 000 |
-|  | Total |  |  | 8 420 000 | 11 680 000 |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| --- | --- | --- | --- | --- |
+|  | Effets extension année pleine mesures 2009 |  | 460 000 |  |
+|  | Mesures nouvelles |  | 7 960 000 | 11 680 000 |
+| › | Mesures nouvelles en année pleine | 12 | 6 100 000 | 6 100 000 |
+| › | Mesures nouvelles en tiers d’année | 04 | 1 860 000 | 5 580 000 |
+|  | Total |  | 8 420 000 | 11 680 000 |
 <!-- /tableau -->
 
 Une enveloppe de 8,42 M€ hors CAS (CAS pensions : 3,88 M€) est prévue pour les mesures catégorielles. D’une part, elle permettra de financer à hauteur de 0,46 M€ hors CAS (CAS pensions : 0,14 M€) l’extension en année pleine des mesures décidées à compter de la rentrée 2009 en faveur des personnels d’encadrement. D’autre part, elle permettra de financer à hauteur de 7,96 M€ hors CAS (CAS pensions : 3,74 M€), dont 1,86 M€ en tiers d’année, les mesures nouvelles au titre de 2010. Cette enveloppe permettra prioritairement de poursuivre l’effort d’amélioration des régimes indemnitaires des personnels non enseignants des services déconcentrés de l’éducation nationale et de revaloriser la carrière de leur encadrement.

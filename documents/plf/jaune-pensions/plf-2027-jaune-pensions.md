@@ -999,22 +999,22 @@ les régimes particuliers relatifs aux pensions d’invalidité et aux rentes d�
 <!-- tableau id=p028-t494 pages=28 -->
 Tableau 5 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes (montant en M€ en 2025)
 
-| Régime | Caisse gestionnaire | Nombre de cotisants | Droits directs | Bénéficiaires › Droits directs | Bénéficiaires › Droits dérivés | Bénéficiaires › Droits dérivés | Dépenses du régime (brut) | Subvention de l'État | Financement État › Subvention de l'État | Financement État › Taxes affectées | Financement État › Taxes affectées |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| régime des agents de la SNCF | CPRP-SNCF | 105 610 |  | 158 618 |  | 63 096 | 5 616 |  | 3 281 |  | - |
-| régime des agents de la RATP | CRP-RATP | 34 840 |  | 39 850 |  | 11 836 | 1 424 |  | 886 |  | - |
-| salariés de la branche des Industries électriques et gazières (IEG) | CNIEG | 128 863 |  | 142 599 |  | 39 278 | 8 678 |  | - |  | 2 164 |
-| régime des marins * | ENIM | 30 402 |  | 62 287 |  | 38 465 | 1 067 |  | 799 |  | - |
-| régime des employés des mines | CANSSM | 586 |  | 83 959 |  | 84 403 | 1 094 |  | 882 |  | 3 |
-| régime des employés de la SEITA | APC-Humanis | 0 |  | 4 747 |  | 1 384 | 132 |  | 133 |  | - |
-| régime des agents de l'Opéra national de Paris | CROPERA | 1 787 |  | 1 599 |  | 360 | 40 |  | 23 |  | - |
-| régime des agents de la Comédie-Française | CR-CF | 352 |  | 342 |  | 106 | 8 |  | 5 |  | - |
-| régime des clercs et employés de notaires ** | CRPCEN | 50 000 |  | 74 163 |  | 7 967 | 1 034 |  | - |  | 380 |
-| régime des avocats *** | CNBF | 79 787 |  | 17 489 |  | 4 069 | 446 |  | - |  | 4 |
-| Total |  | 432 227 |  |  |  |  | 19 538 |  | 6 009 |  | 2 551 |
-| régime de base des non-salariés agricoles | CCMSA | 412 451 |  | 1 017 925 |  | 88 178 | 7 183 |  | - |  | 2 593 |
-| régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 412 105 |  | 615 637 |  | 27 301 | 1 353 |  | - |  | 631 |
-| Total régime des non-salariés agricoles (base et complémentaire) | CCMSA |  |  |  |  |  | 8 536 |  | 0 |  | 3 223 |
+| Régime | Caisse gestionnaire | Nombre de cotisants | Droits directs | Bénéficiaires › Droits directs | Bénéficiaires › Droits dérivés | Dépenses du régime (brut) | Subvention de l'État | Financement État › Subvention de l'État | Financement État › Taxes affectées |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| régime des agents de la SNCF | CPRP-SNCF | 105 610 |  | 158 618 | 63 096 | 5 616 |  | 3 281 | - |
+| régime des agents de la RATP | CRP-RATP | 34 840 |  | 39 850 | 11 836 | 1 424 |  | 886 | - |
+| salariés de la branche des Industries électriques et gazières (IEG) | CNIEG | 128 863 |  | 142 599 | 39 278 | 8 678 |  | - | 2 164 |
+| régime des marins * | ENIM | 30 402 |  | 62 287 | 38 465 | 1 067 |  | 799 | - |
+| régime des employés des mines | CANSSM | 586 |  | 83 959 | 84 403 | 1 094 |  | 882 | 3 |
+| régime des employés de la SEITA | APC-Humanis | 0 |  | 4 747 | 1 384 | 132 |  | 133 | - |
+| régime des agents de l'Opéra national de Paris | CROPERA | 1 787 |  | 1 599 | 360 | 40 |  | 23 | - |
+| régime des agents de la Comédie-Française | CR-CF | 352 |  | 342 | 106 | 8 |  | 5 | - |
+| régime des clercs et employés de notaires ** | CRPCEN | 50 000 |  | 74 163 | 7 967 | 1 034 |  | - | 380 |
+| régime des avocats *** | CNBF | 79 787 |  | 17 489 | 4 069 | 446 |  | - | 4 |
+| Total |  | 432 227 |  |  |  | 19 538 |  | 6 009 | 2 551 |
+| régime de base des non-salariés agricoles | CCMSA | 412 451 |  | 1 017 925 | 88 178 | 7 183 |  | - | 2 593 |
+| régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 412 105 |  | 615 637 | 27 301 | 1 353 |  | - | 631 |
+| Total régime des non-salariés agricoles (base et complémentaire) | CCMSA |  |  |  |  | 8 536 |  | 0 | 3 223 |
 <!-- /tableau -->
 
 Nota : (1) Concernant les bénéficiaires de pensions, certains pensionnés peuvent percevoir plusieurs pensions d’un même régime (droits directs et dérivés) ou de régimes différents. Pour le régime des agents de la RATP, sont inclus les bénéficiaires de pensions de coordination (assurés n’ayant pas atteint la durée de stage leur permettant d’avoir droit à une pension du régime spécial – leur pension reste servie par le régime spécial selon les règles des régimes de droit commun cependant). (2) Ce tableau n'intègre pas les micro-régimes fermés financées par subvention de l’Etat CRRFOM, etc.) et les régimes des assemblées. Les régimes de la FP ne sont pas rappelés dans ce tableau.
@@ -2730,22 +2730,22 @@ Tableau 30 : Effectifs de pensionnés du régime à fin 2025 et montant moyen an
 <!-- tableau id=p085-t096 pages=85 -->
 I. Données juridiques
 
-| Textes de référence › Type de régime › Gestion administrative › Gouvernance › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants |  | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre de pensionnés | - 2,41 millions d’allocataires au 31/12/2025 dont 89,7 % de droits propres - 284 800 nouveaux retraités en 2025, dont 163 100 en capital unique. |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Ratio démo-graphique brut | - 1,37 cotisant pour un pensionné en 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| III. Paramètres du régime et données financières |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Âge d’ouverture des droits et conditions | L'âge d'ouverture des droits est aligné sur celui du régime général. Toutefois, la pension peut être liquidée jusqu’à dix ans avant l’âge annulation de la décote, avec application d’un coefficient de minoration sauf exceptions. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Dépenses (2025) | 4 795 M€ de dépenses totales dont 4 697 M€ de charges techniques, 1 M€ de charges financières et 97 M€ de charges de gestion administrative. | Évolution du rendement technique du régime * le rendement technique théorique est égal au quotient de la valeur de service du point par le salaire de référence. ** le rendement technique réel est égal au quotient du rendement théorique susmentionné par le taux d'appel des cotisations (127 % au 01/01/2026, 125 % avant). Évolution des taux de cotisation réels Tranche A Tranche B Agent Employeur Agent Employeur De 1992 à 2010 2,25% 3,38% 5,95% 11,55% 2011 2,28% 3,41% 6,00% 11,60% 2012 2,35% 3,53% 6,10% 11,70% 2013 2,45% 3,68% 6,23% 11,83% 2014 2,54% 3,80% 6,38% 11,98% 2015 2,64% 3,96% 6,58% 12,18% 2016 2,72% 4,08% 6,75% 12,35% De 2017 à 2025 2,80% 4,20% 6,95% 12,55% 2026 2,84% 4,27% 7,06% 12,75% |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  | Au 1er janvier |  |  | 2022 |  | 2023 |  | 2024 |  | 2025 |  | 2026 |
-| ›› Recettes (2025) | 5 876 M€ de recettes, dont 5 378 M€ de produits techniques, 483 M€ de produits financiers et 15 M€ de produits de gestion courante. |  | Valeur d’acquisition |  |  | 5,083 € |  | 5,329 € |  | 5,611 € |  | 5,735 € |  | 5,787€ |
-| ›› |  |  | Valeur de service |  |  | 0,49241 € |  | 0,51621 € |  | 0,54357 € |  | 0,55553 € |  | 0,56053 € |
-| ›› |  |  | Rendement technique |  | 9,69% |  | 9,69% |  | 9,69% |  | 9,69% |  | 9,69% |  |
-| ›› Règles d’acquisition annuelle des points | Rémunération brute annuelle * taux de cotisation (salarial + patronal) / taux d’appel / salaire de référence de l’année Nota : la rémunération exclut les éléments de rémunérations à caractère familial, les indemnités représentatives de frais et les prestations familiales, tandis qu’elle est augmentée le cas échéant de la valeur représentative des avantages en nature |  | théorique* |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  | Rendement technique réel** |  | 7,75% |  | 7,75% |  | 7,75% |  | 7,75% |  | 7,63% |  |
-| ›› Revalorisation des pensions | Le taux de revalorisation des pensions est fixé chaque année au 1er janvier, dans le respect du plan quadriennal. |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Pension moyenne annuelle | - pension du stock à fin 2025 : 1 859 € - pension du flux 2025 : 1 896 € (hors capitaux uniques) (Champ : ayants droit, pension principale + accessoires). |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Règles prudentielles de constitution de réserves | - disposer d’une réserve de précaution d’au moins une année et demie de prestations à l’horizon de 20 ans. - garantir le paiement des pensions à l’horizon de 30 ans par les cotisations futures et les réserves du régime. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Textes de référence › Type de régime › Gestion administrative › Gouvernance › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants |  | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › II. Données démographiques Nombre de - 3,25 millions d’actifs cotisants en 2024 et 13,8 millions d’anciens cotisants cotisants | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. › - Régime de retraite complémentaire à points, obligatoire, fonctionnant par répartition. - Affiliés : agents non titulaires de l’État et des collectivités publiques et des organismes publics ou d’intérêt public, élus locaux, agents titulaires des collectivités territoriales et hospitalières travaillant moins de 28 heures par semaine, praticiens hospitaliers. › Gestion confiée à la Caisse des dépôts (CDC). › - Conseil d’administration : composé paritairement de représentants des employeurs publics (16) et des fédérations syndicales de la fonction publique (16), auxquels sont adjointes deux personnalités qualifiées, soit 34 administrateurs titulaires. Compétences : - délibère sur toutes les questions d’ordre général relatives à la gestion (prévisions techniques, budget annuel alloué au gestionnaire, comptes financiers annuels, orientations générales de la politique de placement du régime, choix des commissaires aux comptes). - assure le pilotage du régime à long terme : à partir de 2018, le CA élabore un plan quadriennal permettant d’assurer l’équilibre de long terme du régime et fixe dans ce cadre les valeurs d’achat et de service des points. Au CA sont associées quatre commissions : commission du fonds social, commission des comptes et de l’audit (CCA), commission de pilotage technique et financier (CPTF) et commission de recours amiable (CRA). - la tutelle de l’État est exercée un conseil de tutelle, représenté au CA par deux commissaires du Gouvernement (DB et DSS) › Répartition des cotisants 2024 par famille d'employeurs |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de pensionnés | - 2,41 millions d’allocataires au 31/12/2025 dont 89,7 % de droits propres - 284 800 nouveaux retraités en 2025, dont 163 100 en capital unique. |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Ratio démo-graphique brut | - 1,37 cotisant pour un pensionné en 2024 |  |  |  |  |  |  |  |  |  |  |  |  |
+| III. Paramètres du régime et données financières |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Âge d’ouverture des droits et conditions | L'âge d'ouverture des droits est aligné sur celui du régime général. Toutefois, la pension peut être liquidée jusqu’à dix ans avant l’âge annulation de la décote, avec application d’un coefficient de minoration sauf exceptions. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› Dépenses (2025) | 4 795 M€ de dépenses totales dont 4 697 M€ de charges techniques, 1 M€ de charges financières et 97 M€ de charges de gestion administrative. | Évolution du rendement technique du régime * le rendement technique théorique est égal au quotient de la valeur de service du point par le salaire de référence. ** le rendement technique réel est égal au quotient du rendement théorique susmentionné par le taux d'appel des cotisations (127 % au 01/01/2026, 125 % avant). Évolution des taux de cotisation réels Tranche A Tranche B Agent Employeur Agent Employeur De 1992 à 2010 2,25% 3,38% 5,95% 11,55% 2011 2,28% 3,41% 6,00% 11,60% 2012 2,35% 3,53% 6,10% 11,70% 2013 2,45% 3,68% 6,23% 11,83% 2014 2,54% 3,80% 6,38% 11,98% 2015 2,64% 3,96% 6,58% 12,18% 2016 2,72% 4,08% 6,75% 12,35% De 2017 à 2025 2,80% 4,20% 6,95% 12,55% 2026 2,84% 4,27% 7,06% 12,75% |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  |  | Au 1er janvier |  | 2022 |  | 2023 |  | 2024 |  | 2025 |  | 2026 |
+| ›› Recettes (2025) | 5 876 M€ de recettes, dont 5 378 M€ de produits techniques, 483 M€ de produits financiers et 15 M€ de produits de gestion courante. |  | Valeur d’acquisition |  | 5,083 € |  | 5,329 € |  | 5,611 € |  | 5,735 € |  | 5,787€ |
+| ›› |  |  | Valeur de service |  | 0,49241 € |  | 0,51621 € |  | 0,54357 € |  | 0,55553 € |  | 0,56053 € |
+| ›› |  |  | Rendement technique | 9,69% |  | 9,69% |  | 9,69% |  | 9,69% |  | 9,69% |  |
+| ›› Règles d’acquisition annuelle des points | Rémunération brute annuelle * taux de cotisation (salarial + patronal) / taux d’appel / salaire de référence de l’année Nota : la rémunération exclut les éléments de rémunérations à caractère familial, les indemnités représentatives de frais et les prestations familiales, tandis qu’elle est augmentée le cas échéant de la valeur représentative des avantages en nature |  | théorique* |  |  |  |  |  |  |  |  |  |  |
+| ›› |  |  | Rendement technique réel** | 7,75% |  | 7,75% |  | 7,75% |  | 7,75% |  | 7,63% |  |
+| ›› Revalorisation des pensions | Le taux de revalorisation des pensions est fixé chaque année au 1er janvier, dans le respect du plan quadriennal. |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› Pension moyenne annuelle | - pension du stock à fin 2025 : 1 859 € - pension du flux 2025 : 1 896 € (hors capitaux uniques) (Champ : ayants droit, pension principale + accessoires). |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› Règles prudentielles de constitution de réserves | - disposer d’une réserve de précaution d’au moins une année et demie de prestations à l’horizon de 20 ans. - garantir le paiement des pensions à l’horizon de 30 ans par les cotisations futures et les réserves du régime. |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 86 -->
@@ -3945,30 +3945,30 @@ Arrco), qui ne doit pas être omis dans les comparaisons entre fonctionnaires et
 <!-- tableau id=p116-t295 pages=116 -->
 Tableau 43 : La condition d’âge pour bénéficier du minimum garanti, comparée avec l’âge d’ouverture des droits et l’âge d’annulation de la décote
 
-| Agents sédentaires nés | Agents sédentaires nés | Âge d’ouverture | Âge de bénéfice du MIGA | Âge de bénéfice du MIGA | Âge d’annulation de la décote | Âge d’annulation de la décote |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | des droits |  |  |  |  |
-|  | entre le 01/01/1951 et le 30/06/1951 | 60 ans |  | 60 ans 6 mois |  | 62 ans 9 mois |
-|  | entre le 01/07/1951 et le 31/08/1951 | 60 ans 4 mois |  | 60 ans 10 mois |  | 63 ans 1 mois |
-|  | entre le 01/09/1951 et le 31/12/1951 | 60 ans 4 mois |  | 61 ans 7 mois |  | 63 ans 4 mois |
-|  | entre le 01/01/1952 et le 31/03/1952 | 60 ans 9 mois |  | 62 ans |  | 63 ans 9 mois |
-|  | entre le 01/04/1952et le 31/12/1952 | 60 ans 9 mois |  | 62 ans 9 mois |  | 64 ans |
-|  | entre le 01/01/1953 et le 31/10/1953 | 61 ans 2 mois |  | 63 ans 11 mois |  | 64 ans et 8 mois |
-|  | entre le 01/11/1953 et le 31/12/1953 | 61 ans 2 mois |  | 64 ans et 8 mois |  | 64 ans 11 mois |
-|  | entre le 01/01/1954 et le 31/05/1954 | 61 ans 7 mois |  | 65 ans 1 mois |  | 65 ans 4 mois |
-|  | entre le 01/06/1954 et le 31/12/1954 | 61 ans 7 mois |  | 65 ans 7 mois |  | 65 ans 7 mois |
-|  | en 1955 | 62 ans |  | 66 ans 3 mois |  | 66 ans 3 mois |
-|  | en 1956 | 62 ans |  | 66 ans 6 mois |  | 66 ans 6 mois |
-|  | en 1957 | 62 ans |  | 66 ans 9 mois |  | 66 ans 9 mois |
-|  | de 1958 au 31 août 1961 | 62 ans |  | 67 ans |  | 67 ans |
-|  | Du 1er septembre 1961 au 31 décembre 1961 | 62 ans et trois mois |  | 67 ans |  | 67 ans |
-| › | En 1962 | 62 ans et six mois |  | 67 ans |  | 67 ans |
-| › | En 1963 | 62 ans et neuf mois |  | 67 ans |  | 67 ans |
-| › | En 1964 | 63 ans |  | 67 ans |  | 67 ans |
-| › | En 1965 | 63 ans et trois mois |  | 67 ans |  | 67 ans |
-| › | En 1966 | 63 ans et six mois |  | 67 ans |  | 67 ans |
-| › | En 1967 | 63 ans et neuf mois |  | 67 ans |  | 67 ans |
-|  | En 1968 et après | 64 ans |  | 67 ans |  | 67 ans |
+| Agents sédentaires nés | Agents sédentaires nés | Âge d’ouverture | Âge de bénéfice du MIGA | Âge d’annulation de la décote |
+| --- | --- | --- | --- | --- |
+|  |  | des droits |  |  |
+|  | entre le 01/01/1951 et le 30/06/1951 | 60 ans | 60 ans 6 mois | 62 ans 9 mois |
+|  | entre le 01/07/1951 et le 31/08/1951 | 60 ans 4 mois | 60 ans 10 mois | 63 ans 1 mois |
+|  | entre le 01/09/1951 et le 31/12/1951 | 60 ans 4 mois | 61 ans 7 mois | 63 ans 4 mois |
+|  | entre le 01/01/1952 et le 31/03/1952 | 60 ans 9 mois | 62 ans | 63 ans 9 mois |
+|  | entre le 01/04/1952et le 31/12/1952 | 60 ans 9 mois | 62 ans 9 mois | 64 ans |
+|  | entre le 01/01/1953 et le 31/10/1953 | 61 ans 2 mois | 63 ans 11 mois | 64 ans et 8 mois |
+|  | entre le 01/11/1953 et le 31/12/1953 | 61 ans 2 mois | 64 ans et 8 mois | 64 ans 11 mois |
+|  | entre le 01/01/1954 et le 31/05/1954 | 61 ans 7 mois | 65 ans 1 mois | 65 ans 4 mois |
+|  | entre le 01/06/1954 et le 31/12/1954 | 61 ans 7 mois | 65 ans 7 mois | 65 ans 7 mois |
+|  | en 1955 | 62 ans | 66 ans 3 mois | 66 ans 3 mois |
+|  | en 1956 | 62 ans | 66 ans 6 mois | 66 ans 6 mois |
+|  | en 1957 | 62 ans | 66 ans 9 mois | 66 ans 9 mois |
+|  | de 1958 au 31 août 1961 | 62 ans | 67 ans | 67 ans |
+|  | Du 1er septembre 1961 au 31 décembre 1961 | 62 ans et trois mois | 67 ans | 67 ans |
+| › | En 1962 | 62 ans et six mois | 67 ans | 67 ans |
+| › | En 1963 | 62 ans et neuf mois | 67 ans | 67 ans |
+| › | En 1964 | 63 ans | 67 ans | 67 ans |
+| › | En 1965 | 63 ans et trois mois | 67 ans | 67 ans |
+| › | En 1966 | 63 ans et six mois | 67 ans | 67 ans |
+| › | En 1967 | 63 ans et neuf mois | 67 ans | 67 ans |
+|  | En 1968 et après | 64 ans | 67 ans | 67 ans |
 <!-- /tableau -->
 
 N.B. : ces âges diffèrent pour les agents relevant de la catégorie active.
@@ -5350,12 +5350,12 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 <!-- tableau id=p155-t402 pages=155 -->
 Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2025 (montant mensuel brut en € courants)
 
-| Année | Année | Fonctionnaires civils de l'État | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2000 | 1 765 |  | 1 464 | 1 049 | 1 105 |  | 1 076 |  | 1 425 |
-|  | 2000 (en € 2025) | 2 617 |  | 2 171 | 1 556 | 1 638 |  | 1 596 |  | 2 113 |
-|  | 2010 | 2 034 |  | 1 515 | 1 250 | 1 404 |  | 1 322 |  | 1 715 |
-|  | 2025 | 2 453 |  | 1 754 | 1 376 | 1 660 |  | 1 468 |  | 2 273 |
+| Année | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2000 | 1 765 | 1 464 | 1 049 | 1 105 | 1 076 | 1 425 |
+| 2000 (en € 2025) | 2 617 | 2 171 | 1 556 | 1 638 | 1 596 | 2 113 |
+| 2010 | 2 034 | 1 515 | 1 250 | 1 404 | 1 322 | 1 715 |
+| 2025 | 2 453 | 1 754 | 1 376 | 1 660 | 1 468 | 2 273 |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
@@ -5387,9 +5387,9 @@ Lecture : La légende est commune aux deux graphes.
 <!-- tableau id=p156-t420 pages=156 -->
 Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
-| Année | Année | Fonctionnaires civils | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2024 | 2 485 |  | 2 009 |  | 1 384 |  | 1 653 |  | 1 472 |  | n.d. |
+| Année | Fonctionnaires civils | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024 | 2 485 | 2 009 | 1 384 | 1 653 | 1 472 | n.d. |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
@@ -5602,12 +5602,12 @@ Pensions portées au minimum garanti
 
 Tableau 85 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2025
 
-|  | Indice majoré moyen | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du MIGA) | Taux de liquidation normal moyen (avant calcul du MIGA) | Montant mensuel moyen normal de pension avant application du MIGA | Montant mensuel moyen normal de pension avant application du MIGA | Montant mensuel moyen de pension après application du MIGA | Montant mensuel moyen de pension après application du MIGA | Gain | Gain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FPE Civils |  | 422 |  | 42,7% |  | 901 € |  | 1 042 € |  | 141 € |
-| FPE Militaires |  | 391 |  | 28,4% |  | 567 € |  | 629 € |  | 62 € |
-| FPT |  | 415 |  | 38,9% |  | 816 € |  | 975 € |  | 159 € |
-| FPH |  | 407 |  | 39,0% |  | 838 € |  | 1 000 € |  | 162 € |
+|  | Indice majoré moyen | Taux de liquidation normal moyen (avant calcul du MIGA) | Montant mensuel moyen normal de pension avant application du MIGA | Montant mensuel moyen de pension après application du MIGA | Gain |
+| --- | --- | --- | --- | --- | --- |
+| FPE Civils | 422 | 42,7% | 901 € | 1 042 € | 141 € |
+| FPE Militaires | 391 | 28,4% | 567 € | 629 € | 62 € |
+| FPT | 415 | 38,9% | 816 € | 975 € | 159 € |
+| FPH | 407 | 39,0% | 838 € | 1 000 € | 162 € |
 <!-- /tableau -->
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – Caisse des dépôt et consignations.
@@ -5668,16 +5668,16 @@ Champ : Pensions d’ayants droit entrées en paiement en 2025. Montant de pensi
 <!-- pied-page: 165 -->
 
 <!-- tableau id=p165-t066 pages=165 -->
-|  | Pensions civiles › Effectifs › Droit direct | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit dérivé | Pensions civiles › Montants * › Droit dérivé | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit dérivé | Pensions militaires › Montants * › Droit dérivé | Effectifs › Ensemble | Pensions civiles et militaires de retraite › Effectifs › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pensions décristallisées du point |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Surcoût sur l'année 2016 | 8 |  | 182 |  | 18 599 |  | 399 425 |  | 2 208 |  | 10 151 |  | 6 857 334 |  | 17 301 936 |  | 12 549 |  | 24 577 294 |
-| Pensions cristallisées en 2010, décristallisées du point et de l'indice |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Surcoût sur l'année 2016 | 2 |  | 10 |  | 24 630 |  | 41 225 |  | 1 611 |  | 2 935 |  | 10 564 460 |  | 10 854 216 |  | 4 558 |  | 21 484 530 |
-| › lié à revalorisation du point |  |  |  |  | ns |  | 13 469 |  |  |  |  |  | 5 383 664 |  | 5 922 781 |  | 0 |  | 11 340 958 |
-| › lié à revalorisation de l'indice |  |  |  | ns |  |  | 27 756 |  |  |  |  |  | 5 180 795 |  | 4 931 435 |  | 0 |  | 10 143 572 |
-| Pensions concédées en premier droit à partir du 1er janvier 2011 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Surcoût sur l'année 2016 |  |  | 15 |  |  |  | 111 283 |  | 83 |  | 4 162 |  | 773 733 |  | 14 875 915 |  | 4 260 |  | 15 760 932 |
+|  | Pensions civiles › Effectifs › Droit direct | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit dérivé | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit dérivé | Effectifs › Ensemble | Pensions civiles et militaires de retraite › Effectifs › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pensions décristallisées du point |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Surcoût sur l'année 2016 | 8 | 182 |  | 18 599 | 399 425 | 2 208 | 10 151 | 6 857 334 | 17 301 936 |  | 12 549 | 24 577 294 |
+| Pensions cristallisées en 2010, décristallisées du point et de l'indice |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Surcoût sur l'année 2016 | 2 | 10 |  | 24 630 | 41 225 | 1 611 | 2 935 | 10 564 460 | 10 854 216 |  | 4 558 | 21 484 530 |
+| › lié à revalorisation du point |  |  |  | ns | 13 469 |  |  | 5 383 664 | 5 922 781 |  | 0 | 11 340 958 |
+| › lié à revalorisation de l'indice |  |  | ns |  | 27 756 |  |  | 5 180 795 | 4 931 435 |  | 0 | 10 143 572 |
+| Pensions concédées en premier droit à partir du 1er janvier 2011 |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Surcoût sur l'année 2016 |  | 15 |  |  | 111 283 | 83 | 4 162 | 773 733 | 14 875 915 |  | 4 260 | 15 760 932 |
 
 * Montants en année pleine. n.s. : non significatif du fait du faible effectif concerné.
 <!-- /tableau -->
@@ -6016,29 +6016,29 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 <!-- pied-page: 174 -->
 
 <!-- tableau id=p174-t072 pages=174 -->
-|  | Durée de | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 150 |  | 100% |  | 65% |  | … |  | 4% |  | 3% |  | 3% |  | 3% |  | 1% |  | 6% |  | 5% |  | 4% |  | 3% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 1% |  | 0% |
-|  | 152 |  | - |  | 35% |  | … |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 154 |  | - |  | - |  | … |  | 13% |  | 4% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 156 |  | - |  | - |  | … |  | 5% |  | 18% |  | 5% |  | 2% |  | 2% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 158 |  | - |  | - |  | … |  | 7% |  | 6% |  | 13% |  | 4% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 160 |  | - |  | - |  | … |  | 11% |  | 9% |  | 7% |  | 12% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 161 |  | - |  | - |  | … |  | 21% |  | 13% |  | 11% |  | 7% |  | 14% |  | 4% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 162 |  | - |  | - |  | … |  | 36% |  | 21% |  | 14% |  | 10% |  | 8% |  | 14% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 163 |  | - |  | - |  | … |  | - |  | 24% |  | 30% |  | 11% |  | 11% |  | 8% |  | 11% |  | 5% |  | 3% |  | 2% |  | 1% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 164 |  | - |  | - |  | … |  | - |  | - |  | 15% |  | 35% |  | 14% |  | 11% |  | 8% |  | 9% |  | 7% |  | 3% |  | 2% |  | 1% |  | 0% |  | 0% |  | 0% |  | 0% |
-|  | 165 |  | - |  | - |  | … |  | - |  | - |  | - |  | 13% |  | 41% |  | 36% |  | 38% |  | 23% |  | 18% |  | 17% |  | 11% |  | 7% |  | 3% |  | 2% |  | 1% |  | 1% |
-|  | 166 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 14% |  | 25% |  | 49% |  | 50% |  | 50% |  | 36% |  | 27% |  | 23% |  | 16% |  | 13% |  | 5% |
-|  | 167 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 1% |  | 12% |  | 22% |  | 44% |  | 53% |  | 55% |  | 42% |  | 33% |  | 29% |
-|  | 168 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 1% |  | 8% |  | 15% |  | 35% |  | 21% |  | 17% |
-|  | 169 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 1% |  | 2% |  | 25% |  | 32% |
-|  | 170 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 4% |  | 9% |
-|  | 171 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 1% |  | 4% |
-|  | 172 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 1% |
-|  | plus de 172 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |  | 0% |
+|  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 150 | 100% | 65% | … | 4% | 3% | 3% | 3% | 1% | 6% | 5% | 4% | 3% | 3% | 2% | 1% | 1% | 1% | 1% | 0% |
+|  | 152 | - | 35% | … | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 154 | - | - | … | 13% | 4% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 156 | - | - | … | 5% | 18% | 5% | 2% | 2% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 158 | - | - | … | 7% | 6% | 13% | 4% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 160 | - | - | … | 11% | 9% | 7% | 12% | 5% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% |
+|  | 161 | - | - | … | 21% | 13% | 11% | 7% | 14% | 4% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% |
+|  | 162 | - | - | … | 36% | 21% | 14% | 10% | 8% | 14% | 5% | 3% | 2% | 1% | 1% | 1% | 0% | 0% | 0% | 0% |
+|  | 163 | - | - | … | - | 24% | 30% | 11% | 11% | 8% | 11% | 5% | 3% | 2% | 1% | 1% | 0% | 0% | 0% | 0% |
+|  | 164 | - | - | … | - | - | 15% | 35% | 14% | 11% | 8% | 9% | 7% | 3% | 2% | 1% | 0% | 0% | 0% | 0% |
+|  | 165 | - | - | … | - | - | - | 13% | 41% | 36% | 38% | 23% | 18% | 17% | 11% | 7% | 3% | 2% | 1% | 1% |
+|  | 166 | - | - | … | - | - | - | - | 0% | 14% | 25% | 49% | 50% | 50% | 36% | 27% | 23% | 16% | 13% | 5% |
+|  | 167 | - | - | … | - | - | - | - | - | 0% | 0% | 1% | 12% | 22% | 44% | 53% | 55% | 42% | 33% | 29% |
+|  | 168 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 1% | 8% | 15% | 35% | 21% | 17% |
+|  | 169 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% | 25% | 32% |
+|  | 170 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 4% | 9% |
+|  | 171 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 4% |
+|  | 172 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% |
+|  | plus de 172 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 <!-- /tableau -->
 
 Source : DGFiP (Service des retraites de l’État).
@@ -6086,29 +6086,29 @@ Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
 <!-- pied-page: 176 -->
 
 <!-- tableau id=p176-t065 pages=176 -->
-|  | Durée de | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 150 |  | 100% |  | 89% |  | … |  | 62% |  | 59% |  | 53% |  | 50% |  | 46% |  | 45% |  | 43% |  | 41% |  | 36% |  | 31% |  | 30% |  | 28% |  | 24% |  | 19% |  | 19% |  | 11% |
-|  | 152 |  | - |  | 11% |  | … |  | 3% |  | 4% |  | 4% |  | 4% |  | 5% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 4% |
-|  | 154 |  | - |  | - |  | … |  | 4% |  | 3% |  | 5% |  | 5% |  | 5% |  | 5% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 3% |  | 4% |
-|  | 156 |  | - |  | - |  | … |  | 3% |  | 4% |  | 5% |  | 5% |  | 5% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |  | 3% |
-|  | 158 |  | - |  | - |  | … |  | 5% |  | 4% |  | 4% |  | 4% |  | 5% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |  | 2% |
-|  | 160 |  | - |  | - |  | … |  | 5% |  | 6% |  | 4% |  | 3% |  | 4% |  | 4% |  | 3% |  | 3% |  | 4% |  | 2% |  | 2% |  | 2% |  | 3% |  | 3% |  | 3% |  | 2% |
-|  | 161 |  | - |  | - |  | … |  | 7% |  | 5% |  | 8% |  | 4% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 3% |  | 2% |
-|  | 162 |  | - |  | - |  | … |  | 11% |  | 8% |  | 7% |  | 8% |  | 5% |  | 5% |  | 4% |  | 4% |  | 4% |  | 4% |  | 4% |  | 3% |  | 4% |  | 3% |  | 3% |  | 3% |
-|  | 163 |  | - |  | - |  | .. |  | - |  | 7% |  | 6% |  | 6% |  | 6% |  | 4% |  | 4% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |  | 2% |  | 2% |  | 2% |  | 2% |
-|  | 164 |  | - |  | - |  | … |  | - |  | - |  | 5% |  | 5% |  | 6% |  | 5% |  | 6% |  | 4% |  | 3% |  | 3% |  | 3% |  | 3% |  | 2% |  | 2% |  | 2% |  | 2% |
-|  | 165 |  | - |  | - |  | … |  | - |  | - |  | - |  | 6% |  | 10% |  | 12% |  | 13% |  | 15% |  | 13% |  | 10% |  | 8% |  | 7% |  | 7% |  | 6% |  | 6% |  | 6% |
-|  | 166 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 3% |  | 8% |  | 12% |  | 16% |  | 19% |  | 19% |  | 13% |  | 12% |  | 12% |  | 12% |  | 10% |
-|  | 167 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | 0% |  | 0% |  | 0% |  | 0% |  | 4% |  | 10% |  | 15% |  | 22% |  | 25% |  | 25% |  | 25% |  | 19% |
-|  | 168 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | 0% |  | - |  | 0% |  | - |  | 0% |  | 4% |  | 7% |  | 12% |  | 12% |  | 21% |
-|  | 169 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 0% |  | - |  | - |  | - |  | 0% |  | 1% |  | 1% |  | 5% |
-|  | 170 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 4% |
-|  | 171 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |
-|  | 172 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 0% |
-|  | plus de 172 |  | - |  | - |  | … |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |
+|  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 150 | 100% | 89% | … | 62% | 59% | 53% | 50% | 46% | 45% | 43% | 41% | 36% | 31% | 30% | 28% | 24% | 19% | 19% | 11% |
+|  | 152 | - | 11% | … | 3% | 4% | 4% | 4% | 5% | 4% | 3% | 3% | 3% | 3% | 4% | 3% | 3% | 3% | 3% | 4% |
+|  | 154 | - | - | … | 4% | 3% | 5% | 5% | 5% | 5% | 4% | 4% | 4% | 4% | 3% | 3% | 3% | 3% | 3% | 4% |
+|  | 156 | - | - | … | 3% | 4% | 5% | 5% | 5% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 3% | 2% | 2% | 3% |
+|  | 158 | - | - | … | 5% | 4% | 4% | 4% | 5% | 4% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 2% | 2% | 2% |
+|  | 160 | - | - | … | 5% | 6% | 4% | 3% | 4% | 4% | 3% | 3% | 4% | 2% | 2% | 2% | 3% | 3% | 3% | 2% |
+|  | 161 | - | - | … | 7% | 5% | 8% | 4% | 4% | 4% | 4% | 4% | 3% | 4% | 3% | 3% | 3% | 3% | 3% | 2% |
+|  | 162 | - | - | … | 11% | 8% | 7% | 8% | 5% | 5% | 4% | 4% | 4% | 4% | 4% | 3% | 4% | 3% | 3% | 3% |
+|  | 163 | - | - | .. | - | 7% | 6% | 6% | 6% | 4% | 4% | 3% | 3% | 3% | 2% | 2% | 2% | 2% | 2% | 2% |
+|  | 164 | - | - | … | - | - | 5% | 5% | 6% | 5% | 6% | 4% | 3% | 3% | 3% | 3% | 2% | 2% | 2% | 2% |
+|  | 165 | - | - | … | - | - | - | 6% | 10% | 12% | 13% | 15% | 13% | 10% | 8% | 7% | 7% | 6% | 6% | 6% |
+|  | 166 | - | - | … | - | - | - | - | 0% | 3% | 8% | 12% | 16% | 19% | 19% | 13% | 12% | 12% | 12% | 10% |
+|  | 167 | - | - | … | - | - | - | - | 0% | 0% | 0% | 0% | 4% | 10% | 15% | 22% | 25% | 25% | 25% | 19% |
+|  | 168 | - | - | … | - | - | - | - | - | - | 0% | - | 0% | - | 0% | 4% | 7% | 12% | 12% | 21% |
+|  | 169 | - | - | … | - | - | - | - | - | - | - | - | 0% | - | - | - | 0% | 1% | 1% | 5% |
+|  | 170 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 4% |
+|  | 171 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+|  | 172 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 0% |
+|  | plus de 172 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 <!-- /tableau -->
 
 Source : DGFiP (Service des retraites de l’État).
@@ -6455,28 +6455,28 @@ Source : DGFiP (Service des retraites de l'État). Champ : Flux de nouveaux retr
 <!-- tableau id=p183-t354 pages=183 -->
 Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidation des nouvelles pensions de droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Fonction publique de l'État - civils | 47 104 | 2 453 |  | 67,1% | 65,5% |
-| › | Catégorie A | 26 714 | 2 948 |  | 66,4% | 65,2% |
-| › | Catégorie B | 10 656 | 2 027 |  | 70,0% | 67,5% |
-| › | Catégorie C | 9 734 | 1 559 |  | 65,6% | 63,7% |
-|  | Fonction publique de l'État - militaires | 10 691 | 1 754 |  | 65,3% | 65,7% |
-|  | Officiers généraux et supérieurs | 1 031 | 3 572 |  | 73,4% | 74,2% |
-|  | Officiers subalternes | 480 | 2 331 |  | 65,9% | 66,7% |
-|  | Sous-officiers | 6 887 | 1 767 |  | 65,2% | 65,5% |
-|  | Caporaux et soldats | 2 293 | 775 |  | 54,2% | 54,6% |
-|  | Fonction publique territoriale | 46 897 | 1 376 |  | 50,7% | 49,4% |
-|  | Catégorie A | 5 458 | 2 418 |  | 61,1% | 61,2% |
-|  | Catégorie B | 6 937 | 1 678 |  | 55,1% | 59,0% |
-|  | Catégorie C | 34 394 | 1 149 |  | 46,5% | 45,6% |
-|  | non renseigné | 108 | 1 204 |  | 47,6% | 34,3% |
-|  | Fonction publique hospitalière | 22 753 | 1 660 |  | 53,5% | 52,8% |
-|  | Catégorie A | 5 103 | 2 293 |  | 61,1% | 59,9% |
-|  | Catégorie B | 9 945 | 1 669 |  | 55,1% | 54,5% |
-|  | Catégorie C | 7 527 | 1 214 |  | 46,5% | 46,0% |
-|  | non renseigné | 178 | 1 758 |  | 47,6% | 46,7% |
-|  | Ensemble CNRACL (FPT/FPH) | 69 650 | 1 468 |  | 51,6% | 50,5% |
+| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
+| --- | --- | --- | --- | --- | --- |
+|  | Fonction publique de l'État - civils | 47 104 | 2 453 | 67,1% | 65,5% |
+| › | Catégorie A | 26 714 | 2 948 | 66,4% | 65,2% |
+| › | Catégorie B | 10 656 | 2 027 | 70,0% | 67,5% |
+| › | Catégorie C | 9 734 | 1 559 | 65,6% | 63,7% |
+|  | Fonction publique de l'État - militaires | 10 691 | 1 754 | 65,3% | 65,7% |
+|  | Officiers généraux et supérieurs | 1 031 | 3 572 | 73,4% | 74,2% |
+|  | Officiers subalternes | 480 | 2 331 | 65,9% | 66,7% |
+|  | Sous-officiers | 6 887 | 1 767 | 65,2% | 65,5% |
+|  | Caporaux et soldats | 2 293 | 775 | 54,2% | 54,6% |
+|  | Fonction publique territoriale | 46 897 | 1 376 | 50,7% | 49,4% |
+|  | Catégorie A | 5 458 | 2 418 | 61,1% | 61,2% |
+|  | Catégorie B | 6 937 | 1 678 | 55,1% | 59,0% |
+|  | Catégorie C | 34 394 | 1 149 | 46,5% | 45,6% |
+|  | non renseigné | 108 | 1 204 | 47,6% | 34,3% |
+|  | Fonction publique hospitalière | 22 753 | 1 660 | 53,5% | 52,8% |
+|  | Catégorie A | 5 103 | 2 293 | 61,1% | 59,9% |
+|  | Catégorie B | 9 945 | 1 669 | 55,1% | 54,5% |
+|  | Catégorie C | 7 527 | 1 214 | 46,5% | 46,0% |
+|  | non renseigné | 178 | 1 758 | 47,6% | 46,7% |
+|  | Ensemble CNRACL (FPT/FPH) | 69 650 | 1 468 | 51,6% | 50,5% |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l'État, CNRACL. Champ : Nouveaux retraités ayant droit dont la pension est entrée en paiement en 2025. (1) Montant moyen de pension y compris accessoires. Pour la CNRACL, les montants moyens sont ceux des pensions mises en paiement. (2) Hors pensions portées au minimum garanti pour la fonction publique d'État.
@@ -7653,50 +7653,50 @@ Source : DGFiP (Service des retraites de l'État) ; n.s. = non significatif
 <!-- tableau id=p210-t553 pages=210 -->
 Pensions de droit direct entrées en paiement en 2025 dans le régime de la CNRACL : détail par motif de départ
 
-| régime de la CNRACL | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour motifs familiaux (3) | régime de la CNRACL › Total › pour invalidité |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | (3) |  |  |  |  | (3) |  |  |  |  |  |  |
-| Ensemble des départs |  | 35 952 | 2 401 |  | 8 544 |  | 17 657 | 1 746 |  | 3 350 |  | 53 609 | 4 147 | 11 894 |
-| Hommes (en %) |  | 44,1% | 2,1% |  | 37,5% |  | 21,4% | 0,7% |  | 18,2% |  | 36,6% | 1,5% | 32,0% |
-| Femmes (en %) |  | 55,9% | 97,9% |  | 62,5% |  | 78,6% | 99,3% |  | 81,8% |  | 63,4% | 98,5% | 68,0% |
-| Départ avec bénéfice d'une catégorie active (4) |  | 2 220 |  |  |  |  | 8 377 |  |  |  |  | 10 597 |  |  |
-| Hommes (en %) |  | 85,2% |  |  |  |  | 14,7% |  |  |  |  | 29,5% |  |  |
-| Femmes (en %) |  | 14,8% |  |  |  |  | 85,3% |  |  |  |  | 70,5% |  |  |
-| Âge moyen et durées moyennes acquises |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Âge moyen à la radiation des cadres |  | 63,0 | 62,4 |  | 58,3 |  | 61,4 | 60,8 |  | 56,0 |  | 62,5 | 61,7 | 57,6 |
-| › Âge moyen de première mise en paiement |  | 63,3 | 62,6 |  | 58,3 |  | 62,1 | 60,9 |  | 56,0 |  | 62,9 | 61,9 | 57,6 |
+| régime de la CNRACL | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour motifs familiaux (3) | régime de la CNRACL › Total › pour invalidité |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | (3) |  |  | (3) |  |  |  |  |
+| Ensemble des départs | 35 952 | 2 401 | 8 544 | 17 657 | 1 746 | 3 350 | 53 609 | 4 147 | 11 894 |
+| Hommes (en %) | 44,1% | 2,1% | 37,5% | 21,4% | 0,7% | 18,2% | 36,6% | 1,5% | 32,0% |
+| Femmes (en %) | 55,9% | 97,9% | 62,5% | 78,6% | 99,3% | 81,8% | 63,4% | 98,5% | 68,0% |
+| Départ avec bénéfice d'une catégorie active (4) | 2 220 |  |  | 8 377 |  |  | 10 597 |  |  |
+| Hommes (en %) | 85,2% |  |  | 14,7% |  |  | 29,5% |  |  |
+| Femmes (en %) | 14,8% |  |  | 85,3% |  |  | 70,5% |  |  |
+| Âge moyen et durées moyennes acquises |  |  |  |  |  |  |  |  |  |
+| › Âge moyen à la radiation des cadres | 63,0 | 62,4 | 58,3 | 61,4 | 60,8 | 56,0 | 62,5 | 61,7 | 57,6 |
+| › Âge moyen de première mise en paiement | 63,3 | 62,6 | 58,3 | 62,1 | 60,9 | 56,0 | 62,9 | 61,9 | 57,6 |
 <!-- /tableau -->
 
 <!-- p. 211 -->
 <!-- pied-page: 211 -->
 
 <!-- tableau id=p211-t040 pages=211 -->
-| an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Durée de services acquis (en trimestres) |  | 101,7 |  | 114,4 |  | 71,1 |  | 102,0 |  | 131,3 |  | 73,2 |  | 101,9 |  | 120,2 |  | 71,9 |
-| Durée de bonifications acquises (en trimestres) |  | 3,2 |  | 10,5 |  | 2,9 |  | 4,5 |  | 11,1 |  | 3,7 |  | 3,6 |  | 10,7 |  | 3,1 |
-| Durée d'assurance tous régimes (en trimestres) |  | 176,1 |  | 184,3 |  | 148,2 |  | 177,3 |  | 178,2 |  | 143,0 |  | 176,5 |  | 181,8 |  | 146,7 |
-| Décote et surcote |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Part des pensions avec décote (5) |  | 11,0% |  | 7,9% |  | - |  | 9,6% |  | 14,0% |  | - |  | 10,6% |  | 10,5% |  | - |
-| › Perte mensuelle moyenne liée à la décote (en euros) (5) |  | -105,6 |  | -197,5 |  | - |  | -127,4 |  | -189,8 |  | - |  | -112,1 |  | -193,2 |  | - |
-| › Taux moyen de décote (5) |  | 11,2% |  | 11,2% |  | - |  | 9,2% |  | 10,3% |  | - |  | 10,6% |  | 10,7% |  | - |
-| › Coût induit par la décote (en millions d'euros) (6) |  | -5,0 |  | -0,4 |  | - |  | -2,6 |  | -0,6 |  | - |  | -7,6 |  | -1,0 |  | - |
-| › Part des pensions avec surcote (5) |  | 26,6% |  | 46,2% |  | 3,8% |  | 19,8% |  | 25,1% |  | 1,9% |  | 24,3% |  | 37,3% |  | 3,2% |
-| › Bénéfice mensuel moyen lié à la surcote (en euros) (5) |  | 170,4 |  | 202,3 |  | 178,0 |  | 168,2 |  | 225,4 |  | 177,5 |  | 169,8 |  | 208,8 |  | 177,9 |
-| › Taux moyen de surcote (5) |  | 11,1% |  | 10,2% |  | 10,4% |  | 8,7% |  | 8,9% |  | 8,5% |  | 10,4% |  | 9,8% |  | 10,1% |
-| › Coût induit par la surcote (en millions d'euros) (6) |  | 19,5 |  | 2,7 |  | 0,7 |  | 7,1 |  | 1,2 |  | 0,1 |  | 26,6 |  | 3,9 |  | 0,8 |
-| Taux de liquidation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Taux moyen de liquidation (en %) |  | 51,6% |  | 67,1% |  | 42,3% |  | 54,3% |  | 64,9% |  | 43,7% |  | 52,5% |  | 66,2% |  | 42,7% |
-| › Taux moyen de liquidation hors décote et surcote (en %) |  | 50,2% |  | 64,4% |  | 42,0% |  | 53,5% |  | 64,2% |  | 43,6% |  | 51,3% |  | 64,3% |  | 42,4% |
-| › Part des pensions au taux plein (en %) (7) |  | 12,9% |  | 18,4% |  | 1,9% |  | 11,6% |  | 17,9% |  | 1,7% |  | 12,5% |  | 18,2% |  | 1,8% |
-| › Pensions au taux de 80% (hors surcote, décote et 1,3% minimum garanti) (en %) |  |  |  | 7,2% |  | 0,1% |  | 1,1% |  | 7,1% |  | 0,3% |  | 1,2% |  | 7,1% |  | 0,2% |
-| › Indice moyen à la liquidation |  | 484,7 |  | 523,2 |  | 424,1 |  | 505,8 |  | 549,6 |  | 442,2 |  | 491,6 |  | 534,3 |  | 429,2 |
-| › Part des pensions au minimum garanti (en %) |  | 28,4% |  | 14,6% |  | 69,5% |  | 25,7% |  | 13,5% |  | 65,0% |  | 27,5% |  | 14,1% |  | 68,2% |
-| › Majoration de pension pour enfants (en euros) (8) |  | 136,2 |  | 200,9 |  | 118,8 |  | 132,6 |  | 200,6 |  | 125,0 |  | 135,1 |  | 200,8 |  | 120,5 |
-| › Part des pensions bénéficiant de cette majoration (en %) |  | 22,6% |  | 93,7% |  | 24,2% |  | 18,8% |  | 93,6% |  | 22,1% |  | 21,4% |  | 93,7% |  | 23,6% |
-| Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Avantage principal (en euros) |  | 1 337 |  | 1 758 |  | 1 034 |  | 1 449 |  | 1 790 |  | 1 098 |  | 1 374 |  | 1 772 |  | 1 052 |
-| › Avantage principal et accessoires (en euros) (9) |  | 1 384 |  | 1 976 |  | 1 170 |  | 1 653 |  | 2 196 |  | 1 410 |  | 1 472 |  | 2 069 |  | 1 238 |
+| an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation | an avant la liquidation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée de services acquis (en trimestres) | 101,7 | 114,4 | 71,1 | 102,0 | 131,3 | 73,2 | 101,9 | 120,2 | 71,9 |
+| Durée de bonifications acquises (en trimestres) | 3,2 | 10,5 | 2,9 | 4,5 | 11,1 | 3,7 | 3,6 | 10,7 | 3,1 |
+| Durée d'assurance tous régimes (en trimestres) | 176,1 | 184,3 | 148,2 | 177,3 | 178,2 | 143,0 | 176,5 | 181,8 | 146,7 |
+| Décote et surcote |  |  |  |  |  |  |  |  |  |
+| › Part des pensions avec décote (5) | 11,0% | 7,9% | - | 9,6% | 14,0% | - | 10,6% | 10,5% | - |
+| › Perte mensuelle moyenne liée à la décote (en euros) (5) | -105,6 | -197,5 | - | -127,4 | -189,8 | - | -112,1 | -193,2 | - |
+| › Taux moyen de décote (5) | 11,2% | 11,2% | - | 9,2% | 10,3% | - | 10,6% | 10,7% | - |
+| › Coût induit par la décote (en millions d'euros) (6) | -5,0 | -0,4 | - | -2,6 | -0,6 | - | -7,6 | -1,0 | - |
+| › Part des pensions avec surcote (5) | 26,6% | 46,2% | 3,8% | 19,8% | 25,1% | 1,9% | 24,3% | 37,3% | 3,2% |
+| › Bénéfice mensuel moyen lié à la surcote (en euros) (5) | 170,4 | 202,3 | 178,0 | 168,2 | 225,4 | 177,5 | 169,8 | 208,8 | 177,9 |
+| › Taux moyen de surcote (5) | 11,1% | 10,2% | 10,4% | 8,7% | 8,9% | 8,5% | 10,4% | 9,8% | 10,1% |
+| › Coût induit par la surcote (en millions d'euros) (6) | 19,5 | 2,7 | 0,7 | 7,1 | 1,2 | 0,1 | 26,6 | 3,9 | 0,8 |
+| Taux de liquidation |  |  |  |  |  |  |  |  |  |
+| › Taux moyen de liquidation (en %) | 51,6% | 67,1% | 42,3% | 54,3% | 64,9% | 43,7% | 52,5% | 66,2% | 42,7% |
+| › Taux moyen de liquidation hors décote et surcote (en %) | 50,2% | 64,4% | 42,0% | 53,5% | 64,2% | 43,6% | 51,3% | 64,3% | 42,4% |
+| › Part des pensions au taux plein (en %) (7) | 12,9% | 18,4% | 1,9% | 11,6% | 17,9% | 1,7% | 12,5% | 18,2% | 1,8% |
+| › Pensions au taux de 80% (hors surcote, décote et 1,3% minimum garanti) (en %) |  | 7,2% | 0,1% | 1,1% | 7,1% | 0,3% | 1,2% | 7,1% | 0,2% |
+| › Indice moyen à la liquidation | 484,7 | 523,2 | 424,1 | 505,8 | 549,6 | 442,2 | 491,6 | 534,3 | 429,2 |
+| › Part des pensions au minimum garanti (en %) | 28,4% | 14,6% | 69,5% | 25,7% | 13,5% | 65,0% | 27,5% | 14,1% | 68,2% |
+| › Majoration de pension pour enfants (en euros) (8) | 136,2 | 200,9 | 118,8 | 132,6 | 200,6 | 125,0 | 135,1 | 200,8 | 120,5 |
+| › Part des pensions bénéficiant de cette majoration (en %) | 22,6% | 93,7% | 24,2% | 18,8% | 93,6% | 22,1% | 21,4% | 93,7% | 23,6% |
+| Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |
+| › Avantage principal (en euros) | 1 337 | 1 758 | 1 034 | 1 449 | 1 790 | 1 098 | 1 374 | 1 772 | 1 052 |
+| › Avantage principal et accessoires (en euros) (9) | 1 384 | 1 976 | 1 170 | 1 653 | 2 196 | 1 410 | 1 472 | 2 069 | 1 238 |
 <!-- /tableau -->
 
 Source: Caisse des dépôts et consignations (CNRACL). n.s. = non significatif
@@ -7920,41 +7920,41 @@ Les départs anticipés pour handicap sont ouverts aux fonctionnaires handicapé
 <!-- tableau id=p214-t630 pages=214-215 -->
 Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2025
 
-|  | Total des pensions | Total des pensions | Caporaux et soldats | Caporaux et soldats | Sous-officiers | Sous-officiers | Officiers | Officiers | dont départs pour invalidité | dont départs pour invalidité |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Âge à la date d'effet de la pension |  |  |  |  |  |  |  |  |  |  |
-| Total |  | 10 691 |  | 2 293 |  | 6 887 |  | 1 511 |  | 2 018 |
-| < 30 ans |  | 1 106 |  | 830 |  | 256 |  | 20 |  | 1 106 |
-| 30 ans |  | 63 |  | 29 |  | 32 |  | 2 |  | 63 |
-| 31 ans |  | 62 |  | 35 |  | 25 |  | 2 |  | 62 |
-| 32 ans |  | 59 |  | 30 |  | 24 |  | 5 |  | 59 |
-| 34 ans |  | 68 |  | 29 |  | 34 |  | 5 |  | 61 |
-| 35 ans |  | 58 |  | 15 |  | 39 |  | 4 |  | 44 |
-| 36 ans |  | 91 |  | 29 |  | 59 |  | 3 |  | 37 |
-| 37 ans |  | 174 |  | 43 |  | 128 |  | 3 |  | 33 |
-| 38 ans |  | 264 |  | 77 |  | 183 |  | 4 |  | 31 |
-| 39 ans |  | 446 |  | 143 |  | 300 |  | 3 |  | 50 |
-| 40 ans |  | 483 |  | 148 |  | 328 |  | 7 |  | 35 |
-| 41 ans |  | 534 |  | 144 |  | 382 |  | 8 |  | 39 |
-| 42 ans |  | 496 |  | 122 |  | 358 |  | 16 |  | 36 |
-| 43 ans |  | 489 |  | 105 |  | 369 |  | 15 |  | 38 |
-| 44 ans |  | 475 |  | 94 |  | 362 |  | 19 |  | 38 |
-| 45 ans |  | 432 |  | 87 |  | 303 |  | 42 |  | 33 |
-| 46 ans |  | 376 |  | 85 |  | 245 |  | 46 |  | 35 |
-| 47 ans |  | 370 |  | 76 |  | 239 |  | 55 |  | 24 |
-| 48 ans |  | 287 |  | 42 |  | 177 |  | 68 |  | 18 |
-| 49 ans |  | 240 |  | 43 |  | 137 |  | 60 |  | 23 |
-| 50 ans |  | 294 |  | 21 |  | 209 |  | 64 |  | 14 |
-| 51 ans |  | 398 |  | 12 |  | 290 |  | 96 |  | 22 |
-| 52 ans |  | 318 |  | 12 |  | 173 |  | 133 |  | 10 |
-| 53 ans |  | 238 |  | 4 |  | 186 |  | 48 |  | 12 |
-| 54 ans |  | 273 |  | 2 |  | 230 |  | 41 |  | 9 |
-| 55 ans |  | 337 |  | 2 |  | 280 |  | 55 |  | 8 |
-| 56 ans |  | 358 |  | 2 |  | 308 |  | 48 |  | 10 |
-| 57 ans |  | 363 |  | 1 |  | 306 |  | 56 |  | 15 |
-| 58 ans |  | 613 |  | 0 |  | 544 |  | 69 |  | 5 |
-| > 58 ans |  | 882 |  | 4 |  | 367 |  | 511 |  | 4 |
-| Âge moyen |  | 46,0 |  | 35,7 |  | 47,6 |  | 54,3 |  | 32,0 |
+|  | Total des pensions | Caporaux et soldats | Sous-officiers | Officiers | dont départs pour invalidité |
+| --- | --- | --- | --- | --- | --- |
+| Âge à la date d'effet de la pension |  |  |  |  |  |
+| Total | 10 691 | 2 293 | 6 887 | 1 511 | 2 018 |
+| < 30 ans | 1 106 | 830 | 256 | 20 | 1 106 |
+| 30 ans | 63 | 29 | 32 | 2 | 63 |
+| 31 ans | 62 | 35 | 25 | 2 | 62 |
+| 32 ans | 59 | 30 | 24 | 5 | 59 |
+| 34 ans | 68 | 29 | 34 | 5 | 61 |
+| 35 ans | 58 | 15 | 39 | 4 | 44 |
+| 36 ans | 91 | 29 | 59 | 3 | 37 |
+| 37 ans | 174 | 43 | 128 | 3 | 33 |
+| 38 ans | 264 | 77 | 183 | 4 | 31 |
+| 39 ans | 446 | 143 | 300 | 3 | 50 |
+| 40 ans | 483 | 148 | 328 | 7 | 35 |
+| 41 ans | 534 | 144 | 382 | 8 | 39 |
+| 42 ans | 496 | 122 | 358 | 16 | 36 |
+| 43 ans | 489 | 105 | 369 | 15 | 38 |
+| 44 ans | 475 | 94 | 362 | 19 | 38 |
+| 45 ans | 432 | 87 | 303 | 42 | 33 |
+| 46 ans | 376 | 85 | 245 | 46 | 35 |
+| 47 ans | 370 | 76 | 239 | 55 | 24 |
+| 48 ans | 287 | 42 | 177 | 68 | 18 |
+| 49 ans | 240 | 43 | 137 | 60 | 23 |
+| 50 ans | 294 | 21 | 209 | 64 | 14 |
+| 51 ans | 398 | 12 | 290 | 96 | 22 |
+| 52 ans | 318 | 12 | 173 | 133 | 10 |
+| 53 ans | 238 | 4 | 186 | 48 | 12 |
+| 54 ans | 273 | 2 | 230 | 41 | 9 |
+| 55 ans | 337 | 2 | 280 | 55 | 8 |
+| 56 ans | 358 | 2 | 308 | 48 | 10 |
+| 57 ans | 363 | 1 | 306 | 56 | 15 |
+| 58 ans | 613 | 0 | 544 | 69 | 5 |
+| > 58 ans | 882 | 4 | 367 | 511 | 4 |
+| Âge moyen | 46,0 | 35,7 | 47,6 | 54,3 | 32,0 |
 <!-- /tableau -->
 
 <!-- p. 215 -->
@@ -7969,27 +7969,27 @@ Source : DGFiP (Service des retraites de l'État).
 <!-- tableau id=p215-t450 pages=215 -->
 Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2025
 
-|  | Total | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Total | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Âge à l'entrée en jouissance de la pension |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total |  | 38 279 |  | 15 855 |  | 22 424 |  | 12 512 |  | 2 401 | 2 220 |  | 8 516 |  | 3 179 | 5 337 | 46 897 |
-| < 40 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 121 |  | 45 | 76 | 121 |
-| 40 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 25 |  | 14 | 11 | 25 |
-| 41 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 25 |  | 4 | 21 | 25 |
-| 42 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 51 |  | 23 | 28 | 51 |
-| 43 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 50 |  | 17 | 33 | 50 |
-| 44 ans |  | 1 |  | 1 |  | 0 |  | 0 |  | 1 | 0 |  | 55 |  | 26 | 29 | 56 |
-| 45 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 70 |  | 22 | 48 | 70 |
-| 46 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 77 |  | 33 | 44 | 77 |
-| 47 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 94 |  | 30 | 64 | 94 |
-| 48 ans |  | 1 |  | 0 |  | 1 |  | 0 |  | 1 | 0 |  | 109 |  | 42 | 67 | 110 |
-| 49 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 99 |  | 25 | 74 | 99 |
-| 50 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 |  | 145 |  | 48 | 97 | 145 |
-| 51 ans |  | 2 |  | 1 |  | 1 |  | 0 |  | 2 | 0 |  | 180 |  | 71 | 109 | 182 |
-| 52 ans |  | 3 |  | 2 |  | 1 |  | 0 |  | 3 | 0 |  | 173 |  | 53 | 120 | 176 |
-| 53 ans |  | 9 |  | 1 |  | 8 |  | 0 |  | 9 | 0 |  | 206 |  | 79 | 127 | 215 |
-| 54 ans |  | 8 |  | 2 |  | 6 |  | 0 |  | 6 | 2 |  | 290 |  | 108 | 182 | 298 |
-| 55 ans |  | 46 |  | 26 |  | 20 |  | 0 |  | 16 | 1 |  | 289 |  | 98 | 191 | 345 |
+|  | Total | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Total | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Âge à l'entrée en jouissance de la pension |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 38 279 | 15 855 | 22 424 | 12 512 | 2 401 | 2 220 |  | 8 516 | 3 179 | 5 337 | 46 897 |
+| < 40 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 121 | 45 | 76 | 121 |
+| 40 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 25 | 14 | 11 | 25 |
+| 41 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 25 | 4 | 21 | 25 |
+| 42 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 51 | 23 | 28 | 51 |
+| 43 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 50 | 17 | 33 | 50 |
+| 44 ans |  | 1 | 1 | 0 | 0 | 1 | 0 |  | 55 | 26 | 29 | 56 |
+| 45 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 70 | 22 | 48 | 70 |
+| 46 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 77 | 33 | 44 | 77 |
+| 47 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 94 | 30 | 64 | 94 |
+| 48 ans |  | 1 | 0 | 1 | 0 | 1 | 0 |  | 109 | 42 | 67 | 110 |
+| 49 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 99 | 25 | 74 | 99 |
+| 50 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 145 | 48 | 97 | 145 |
+| 51 ans |  | 2 | 1 | 1 | 0 | 2 | 0 |  | 180 | 71 | 109 | 182 |
+| 52 ans |  | 3 | 2 | 1 | 0 | 3 | 0 |  | 173 | 53 | 120 | 176 |
+| 53 ans |  | 9 | 1 | 8 | 0 | 9 | 0 |  | 206 | 79 | 127 | 215 |
+| 54 ans |  | 8 | 2 | 6 | 0 | 6 | 2 |  | 290 | 108 | 182 | 298 |
+| 55 ans |  | 46 | 26 | 20 | 0 | 16 | 1 |  | 289 | 98 | 191 | 345 |
 <!-- /tableau -->
 
 <!-- p. 216 -->
@@ -8026,39 +8026,39 @@ Champ : Titulaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire
 <!-- tableau id=p216-t307 pages=216 -->
 Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2025
 
-|  | Total | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Total | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Départs pour motif d'invalidité › femmes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Âge à l'entrée en jouissance de la pension |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total |  | 19 391 |  | 3 778 |  | 15 613 |  | 2 542 |  | 1 746 |  | 8 377 |  | 3 346 |  | 606 |  | 2 740 | 22 753 |
-| < 40 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 60 |  | 11 |  | 49 | 60 |
-| 40 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 29 |  | 4 |  | 25 | 29 |
-| 41 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 38 |  | 5 |  | 33 | 38 |
-| 42 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 40 |  | 2 |  | 38 | 40 |
-| 43 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 43 |  | 6 |  | 37 | 43 |
-| 44 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 29 |  | 8 |  | 21 | 29 |
-| 45 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 43 |  | 3 |  | 40 | 43 |
-| 46 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 50 |  | 5 |  | 45 | 50 |
-| 47 ans |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 52 |  | 7 |  | 45 | 52 |
-| 48 ans |  | 1 |  | 0 |  | 1 |  | 0 |  | 1 |  | 0 |  | 54 |  | 6 |  | 48 | 55 |
-| 49 ans |  | 2 |  | 0 |  | 2 |  | 0 |  | 2 |  | 0 |  | 60 |  | 8 |  | 52 | 62 |
-| 50 ans |  | 3 |  | 0 |  | 3 |  | 0 |  | 3 |  | 0 |  | 81 |  | 14 |  | 67 | 84 |
-| 51 ans |  | 3 |  | 0 |  | 3 |  | 0 |  | 3 |  | 0 |  | 89 |  | 9 |  | 80 | 92 |
-| 52 ans |  | 6 |  | 0 |  | 6 |  | 0 |  | 6 |  | 0 |  | 110 |  | 11 |  | 99 | 116 |
-| 53 ans |  | 10 |  | 0 |  | 10 |  | 0 |  | 10 |  | 0 |  | 123 |  | 16 |  | 107 | 133 |
-| 54 ans |  | 10 |  | 0 |  | 10 |  | 0 |  | 10 |  | 0 |  | 137 |  | 19 |  | 118 | 147 |
-| 55 ans |  | 27 |  | 2 |  | 25 |  | 0 |  | 24 |  | 0 |  | 169 |  | 30 |  | 139 | 202 |
-| 56 ans |  | 35 |  | 2 |  | 33 |  | 0 |  | 33 |  | 0 |  | 195 |  | 38 |  | 157 | 230 |
-| 57 ans |  | 1 139 |  | 85 |  | 1 054 |  | 0 |  | 125 |  | 1 010 |  | 238 |  | 32 |  | 206 | 1 377 |
-| 58 ans |  | 920 |  | 81 |  | 839 |  | 0 |  | 133 |  | 782 |  | 217 |  | 44 |  | 173 | 1 137 |
-| 59 ans |  | 950 |  | 123 |  | 827 |  | 2 |  | 148 |  | 789 |  | 233 |  | 43 |  | 190 | 1 183 |
-| 60 ans |  | 1 957 |  | 493 |  | 1 464 |  | 509 |  | 248 |  | 1 013 |  | 261 |  | 64 |  | 197 | 2 225 |
-| 61 ans |  | 1 806 |  | 425 |  | 1 381 |  | 671 |  | 189 |  | 779 |  | 257 |  | 53 |  | 204 | 2 063 |
-| 62 ans |  | 5 395 |  | 987 |  | 4 408 |  | 584 |  | 284 |  | 1 786 |  | 235 |  | 59 |  | 176 | 5 631 |
-| 63 ans |  | 1 894 |  | 399 |  | 1 495 |  | 186 |  | 161 |  | 494 |  | 79 |  | 29 |  | 50 | 1 974 |
-| 64 ans |  | 1 132 |  | 274 |  | 858 |  | 122 |  | 68 |  | 328 |  | 39 |  | 9 |  | 30 | 1 171 |
-| 65 ans |  | 601 |  | 160 |  | 441 |  | 73 |  | 43 |  | 111 |  | 25 |  | 7 |  | 18 | 626 |
-| > 65 ans |  | 1 070 |  | 282 |  | 788 |  | 89 |  | 58 |  | 173 |  | 24 |  | 7 |  | 17 | 1 094 |
-| Âge moyen |  | 62,0 |  | 62,5 |  | 61,9 |  | 62,2 |  | 60,9 |  | 60,9 |  | 55,9 |  | 57,3 |  | 55,7 | 61,1 |
+|  | Total | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrière longue | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Total | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Âge à l'entrée en jouissance de la pension |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 19 391 | 3 778 | 15 613 | 2 542 | 1 746 | 8 377 |  | 3 346 | 606 | 2 740 | 22 753 |
+| < 40 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 60 | 11 | 49 | 60 |
+| 40 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 29 | 4 | 25 | 29 |
+| 41 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 38 | 5 | 33 | 38 |
+| 42 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 40 | 2 | 38 | 40 |
+| 43 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 43 | 6 | 37 | 43 |
+| 44 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 29 | 8 | 21 | 29 |
+| 45 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 43 | 3 | 40 | 43 |
+| 46 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 50 | 5 | 45 | 50 |
+| 47 ans |  | 0 | 0 | 0 | 0 | 0 | 0 |  | 52 | 7 | 45 | 52 |
+| 48 ans |  | 1 | 0 | 1 | 0 | 1 | 0 |  | 54 | 6 | 48 | 55 |
+| 49 ans |  | 2 | 0 | 2 | 0 | 2 | 0 |  | 60 | 8 | 52 | 62 |
+| 50 ans |  | 3 | 0 | 3 | 0 | 3 | 0 |  | 81 | 14 | 67 | 84 |
+| 51 ans |  | 3 | 0 | 3 | 0 | 3 | 0 |  | 89 | 9 | 80 | 92 |
+| 52 ans |  | 6 | 0 | 6 | 0 | 6 | 0 |  | 110 | 11 | 99 | 116 |
+| 53 ans |  | 10 | 0 | 10 | 0 | 10 | 0 |  | 123 | 16 | 107 | 133 |
+| 54 ans |  | 10 | 0 | 10 | 0 | 10 | 0 |  | 137 | 19 | 118 | 147 |
+| 55 ans |  | 27 | 2 | 25 | 0 | 24 | 0 |  | 169 | 30 | 139 | 202 |
+| 56 ans |  | 35 | 2 | 33 | 0 | 33 | 0 |  | 195 | 38 | 157 | 230 |
+| 57 ans |  | 1 139 | 85 | 1 054 | 0 | 125 | 1 010 |  | 238 | 32 | 206 | 1 377 |
+| 58 ans |  | 920 | 81 | 839 | 0 | 133 | 782 |  | 217 | 44 | 173 | 1 137 |
+| 59 ans |  | 950 | 123 | 827 | 2 | 148 | 789 |  | 233 | 43 | 190 | 1 183 |
+| 60 ans |  | 1 957 | 493 | 1 464 | 509 | 248 | 1 013 |  | 261 | 64 | 197 | 2 225 |
+| 61 ans |  | 1 806 | 425 | 1 381 | 671 | 189 | 779 |  | 257 | 53 | 204 | 2 063 |
+| 62 ans |  | 5 395 | 987 | 4 408 | 584 | 284 | 1 786 |  | 235 | 59 | 176 | 5 631 |
+| 63 ans |  | 1 894 | 399 | 1 495 | 186 | 161 | 494 |  | 79 | 29 | 50 | 1 974 |
+| 64 ans |  | 1 132 | 274 | 858 | 122 | 68 | 328 |  | 39 | 9 | 30 | 1 171 |
+| 65 ans |  | 601 | 160 | 441 | 73 | 43 | 111 |  | 25 | 7 | 18 | 626 |
+| > 65 ans |  | 1 070 | 282 | 788 | 89 | 58 | 173 |  | 24 | 7 | 17 | 1 094 |
+| Âge moyen |  | 62,0 | 62,5 | 61,9 | 62,2 | 60,9 | 60,9 |  | 55,9 | 57,3 | 55,7 | 61,1 |
 <!-- /tableau -->
 
 Source : Caisse des dépôts et consignations (CNRACL).
@@ -8364,23 +8364,23 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p222-t103 pages=222 -->
 Montant mensuel moyen des pensions de droit direct entrées en paiement en 2025 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
 
-|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ensemble |  | 36 840 | 2 550 |  | 44 357 | 2 485 | 38 279 | 1 420 | 19 391 | 1 702 | 57 670 | 1 515 |
-| › Hommes |  | 15 600 | 2 762 |  | 19 646 | 2 656 | 15 855 | 1 482 | 3 778 | 1 754 | 19 633 | 1 535 |
-| › Femmes |  | 21 240 | 2 395 |  | 24 711 | 2 349 | 22 424 | 1 376 | 15 613 | 1 690 | 38 037 | 1 505 |
-| Catégorie A |  | 22 329 | 3 029 |  | 25 278 | 2 989 | 5 026 | 2 459 | 4 594 | 2 355 | 9 620 | 2 409 |
-| › Hommes |  | 9 598 | 3 238 |  | 11 374 | 3 158 | 1 602 | 2 657 | 799 | 2 548 | 2 401 | 2 621 |
-| › Femmes |  | 12 731 | 2 871 |  | 13 904 | 2 850 | 3 424 | 2 367 | 3 795 | 2 314 | 7 219 | 2 339 |
-| Catégorie B |  | 8 545 | 2 036 |  | 10 181 | 2 036 | 6 226 | 1 709 | 8 741 | 1 686 | 14 967 | 1 696 |
-| › Hommes |  | 4 008 | 2 182 |  | 4 879 | 2 163 | 2 321 | 1 800 | 1 252 | 1 780 | 3 573 | 1 793 |
-| › Femmes |  | 4 537 | 1 908 |  | 5 302 | 1 919 | 3 905 | 1 655 | 7 489 | 1 671 | 11 394 | 1 665 |
-| Catégorie C |  | 5 966 | 1 494 |  | 8 898 | 1 567 | 26 921 | 1 160 | 5 883 | 1 214 | 32 804 | 1 170 |
-| › Hommes |  | 1 994 | 1 636 |  | 3 393 | 1 685 | 11 896 | 1 263 | 1 706 | 1 356 | 13 602 | 1 274 |
-| › Femmes |  | 3 972 | 1 423 |  | 5 505 | 1 495 | 15 025 | 1 079 | 4 177 | 1 156 | 19 202 | 1 095 |
-| Indéterminé |  |  |  |  |  |  | 106 | 1 186 | 173 | 1 736 | 279 | 1 529 |
-| › Hommes |  |  |  |  |  |  | 36 | 1 345 | 21 | 2 342 | 57 | 1 719 |
-| › Femmes |  |  |  |  |  |  | 70 | 1 105 | 152 | 1 652 | 222 | 1 480 |
+|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble | 36 840 | 2 550 | 44 357 | 2 485 | 38 279 | 1 420 | 19 391 | 1 702 | 57 670 | 1 515 |
+| › Hommes | 15 600 | 2 762 | 19 646 | 2 656 | 15 855 | 1 482 | 3 778 | 1 754 | 19 633 | 1 535 |
+| › Femmes | 21 240 | 2 395 | 24 711 | 2 349 | 22 424 | 1 376 | 15 613 | 1 690 | 38 037 | 1 505 |
+| Catégorie A | 22 329 | 3 029 | 25 278 | 2 989 | 5 026 | 2 459 | 4 594 | 2 355 | 9 620 | 2 409 |
+| › Hommes | 9 598 | 3 238 | 11 374 | 3 158 | 1 602 | 2 657 | 799 | 2 548 | 2 401 | 2 621 |
+| › Femmes | 12 731 | 2 871 | 13 904 | 2 850 | 3 424 | 2 367 | 3 795 | 2 314 | 7 219 | 2 339 |
+| Catégorie B | 8 545 | 2 036 | 10 181 | 2 036 | 6 226 | 1 709 | 8 741 | 1 686 | 14 967 | 1 696 |
+| › Hommes | 4 008 | 2 182 | 4 879 | 2 163 | 2 321 | 1 800 | 1 252 | 1 780 | 3 573 | 1 793 |
+| › Femmes | 4 537 | 1 908 | 5 302 | 1 919 | 3 905 | 1 655 | 7 489 | 1 671 | 11 394 | 1 665 |
+| Catégorie C | 5 966 | 1 494 | 8 898 | 1 567 | 26 921 | 1 160 | 5 883 | 1 214 | 32 804 | 1 170 |
+| › Hommes | 1 994 | 1 636 | 3 393 | 1 685 | 11 896 | 1 263 | 1 706 | 1 356 | 13 602 | 1 274 |
+| › Femmes | 3 972 | 1 423 | 5 505 | 1 495 | 15 025 | 1 079 | 4 177 | 1 156 | 19 202 | 1 095 |
+| Indéterminé |  |  |  |  | 106 | 1 186 | 173 | 1 736 | 279 | 1 529 |
+| › Hommes |  |  |  |  | 36 | 1 345 | 21 | 2 342 | 57 | 1 719 |
+| › Femmes |  |  |  |  | 70 | 1 105 | 152 | 1 652 | 222 | 1 480 |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consignations (CNRACL).
@@ -8431,24 +8431,24 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p223-t103 pages=223 -->
 Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2025 selon le grade et le sexe (hors pensions d'invalidité)
 
-|  | Pensions militaires › Effectif | Pensions militaires › Avantage principal moyen (en euros par mois) | Pensions militaires › Pension totale moyenne (en euros par mois) | Pensions militaires › Pension totale moyenne (en euros par mois) |
-| --- | --- | --- | --- | --- |
-| Ensemble | 8 673 | 1 943 |  | 2 009 |
-| Officiers généraux | 124 | 5 320 |  | 5 845 |
-| Officiers supérieurs | 874 | 3 114 |  | 3 297 |
-| Officiers subalternes | 417 | 2 431 |  | 2 501 |
-| Sous-officiers | 6 105 | 1 827 |  | 1 875 |
-| Caporaux et soldats | 1 153 | 1 126 |  | 1 156 |
-| Hommes | 7 386 | 2 021 |  | 2 093 |
-| Officiers généraux et supérieurs | 911 | 3 443 |  | 3 681 |
-| Officiers subalternes | 373 | 2 466 |  | 2 542 |
-| Sous-officiers | 5 176 | 1 895 |  | 1 945 |
-| Caporaux et soldats | 926 | 1 147 |  | 1 182 |
-| Femmes | 1 287 | 1 494 |  | 1 527 |
-| Officiers généraux et supérieurs | 87 | 2 812 |  | 2 906 |
-| Officiers subalternes | 44 | 2 135 |  | 2 158 |
-| Sous-officiers | 929 | 1 451 |  | 1 485 |
-| Caporaux et soldats | 227 | 1 041 |  | 1 052 |
+|  | Pensions militaires › Effectif | Pensions militaires › Avantage principal moyen (en euros par mois) | Pensions militaires › Pension totale moyenne (en euros par mois) |
+| --- | --- | --- | --- |
+| Ensemble | 8 673 | 1 943 | 2 009 |
+| Officiers généraux | 124 | 5 320 | 5 845 |
+| Officiers supérieurs | 874 | 3 114 | 3 297 |
+| Officiers subalternes | 417 | 2 431 | 2 501 |
+| Sous-officiers | 6 105 | 1 827 | 1 875 |
+| Caporaux et soldats | 1 153 | 1 126 | 1 156 |
+| Hommes | 7 386 | 2 021 | 2 093 |
+| Officiers généraux et supérieurs | 911 | 3 443 | 3 681 |
+| Officiers subalternes | 373 | 2 466 | 2 542 |
+| Sous-officiers | 5 176 | 1 895 | 1 945 |
+| Caporaux et soldats | 926 | 1 147 | 1 182 |
+| Femmes | 1 287 | 1 494 | 1 527 |
+| Officiers généraux et supérieurs | 87 | 2 812 | 2 906 |
+| Officiers subalternes | 44 | 2 135 | 2 158 |
+| Sous-officiers | 929 | 1 451 | 1 485 |
+| Caporaux et soldats | 227 | 1 041 | 1 052 |
 <!-- /tableau -->
 
 Source : DGFiP (Service des retraites de l'État).
@@ -8564,25 +8564,25 @@ Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaqu
 <!-- tableau id=p225-t103 pages=225 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2025
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La | Ensemble des pensions civiles de la FPE | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Poste et |  |  |  |  |  |  |  |  |  |
-| Orange |  |  |  |  |  |  |  |  |  |
-| Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe (« de |  | 39 146 |  | 47 104 | 10 691 |  | 46 897 |  | 22 753 |
-| dépaysement ») | bénéficiaires durée moyenne | 3 897 |  | 4 079 | 0 |  | 1 322 |  | 619 |
-| + |  | 19,7 |  | 19,9 | 0,0 |  | 35,8 |  | 33,9 |
-|  | bénéficiaires | 17 799 |  | 20 736 | 266 |  | 21 145 |  | 14 339 |
-| bonifications pour enfant | durée moyenne | 7,9 |  | 7,9 | 6,4 |  | 7,4 |  | 7,6 |
-|  | bénéficiaires | 350 |  | 442 | 8 486 |  | 395 |  | 101 |
-| bonifications pour bénéfices de campagne bonifications pour services aériens ou sous- | durée moyenne | 3,6 |  | 3,5 | 12,8 |  | 3,2 |  | 2,7 |
-|  | bénéficiaires | 172 |  | 179 | 6 160 |  | 221 |  | 12 |
-| marins (SASM) | durée moyenne | 14,1 |  | 13,6 | 12,2 |  | 9,4 |  | 2,9 |
-|  | bénéficiaires | 155 |  | 155 | 1 |  |  |  |  |
-| bonifications pour enseignement technique | durée moyenne | 17,1 |  | 17,1 | 12 |  |  |  |  |
-|  | bénéficiaires |  |  |  | 10 583 |  |  |  |  |
-| bonifications du cinquième militaire bonifications ne relevant pas de l'article L12 du | durée moyenne |  |  |  | 16,5 |  |  |  |  |
-|  | bénéficiaires | 3 631 |  | 3 631 | 367 |  |  |  |  |
-| CPCMR (2) | durée moyenne | 19,7 |  | 19,7 | 5,5 |  |  |  |  |
+| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Poste et |  |  |  |  |  |  |
+| Orange |  |  |  |  |  |  |
+| Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe (« de |  | 39 146 | 47 104 | 10 691 | 46 897 | 22 753 |
+| dépaysement ») | bénéficiaires durée moyenne | 3 897 | 4 079 | 0 | 1 322 | 619 |
+| + |  | 19,7 | 19,9 | 0,0 | 35,8 | 33,9 |
+|  | bénéficiaires | 17 799 | 20 736 | 266 | 21 145 | 14 339 |
+| bonifications pour enfant | durée moyenne | 7,9 | 7,9 | 6,4 | 7,4 | 7,6 |
+|  | bénéficiaires | 350 | 442 | 8 486 | 395 | 101 |
+| bonifications pour bénéfices de campagne bonifications pour services aériens ou sous- | durée moyenne | 3,6 | 3,5 | 12,8 | 3,2 | 2,7 |
+|  | bénéficiaires | 172 | 179 | 6 160 | 221 | 12 |
+| marins (SASM) | durée moyenne | 14,1 | 13,6 | 12,2 | 9,4 | 2,9 |
+|  | bénéficiaires | 155 | 155 | 1 |  |  |
+| bonifications pour enseignement technique | durée moyenne | 17,1 | 17,1 | 12 |  |  |
+|  | bénéficiaires |  |  | 10 583 |  |  |
+| bonifications du cinquième militaire bonifications ne relevant pas de l'article L12 du | durée moyenne |  |  | 16,5 |  |  |
+|  | bénéficiaires | 3 631 | 3 631 | 367 |  |  |
+| CPCMR (2) | durée moyenne | 19,7 | 19,7 | 5,5 |  |  |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consignations (CNRACL).
@@ -8607,37 +8607,37 @@ NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprim�
 <!-- tableau id=p226-t127 pages=226 -->
 Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2015 et 2025, hors invalidité
 
-| Effectifs | 2015 1 318 | 2015 1 318 | 2016 1 008 | 2016 1 008 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | 2024 1 041 | 2024 1 041 | 2025 1 227 | 2015 314 | 2015 314 | 2016 337 | 2016 337 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | 2025 316 | 2025 316 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Âges d'effet de la pension |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › < 35 ans | 2 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 35 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 36 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 37 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 38 |  |  | 2 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 39 | 1 |  |  |  |  |  |  |  | 2 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |
-| › 40 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 41 |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  | 1 |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |
-| › 42 | 3 |  | 2 |  | 1 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  | 2 |  |  |  |  |  |  |
-| › 43 | 4 |  | 2 |  | 1 |  | 1 |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  | 2 |  |  | 2 |  | 1 |  |  | 2 |  |  |  |  |  | 2 |
-| › 44 | 7 |  | 3 |  | 5 |  | 2 |  | 3 |  | 1 |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  | 2 |  |  |  |  |  | 1 |  |  |  |  | 2 |  |  |  |  |  | 1 |
-| › 45 | 6 |  | 3 |  | 3 |  | 3 |  | 3 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  | 2 |  | 1 |  |  |  |  |  |  |  |  |  | 2 |  | 1 |  |  |  |  |  |  |  |  |  |
-| › 46 | 9 |  | 4 |  | 8 |  | 6 |  | 3 |  | 2 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  |  | 1 |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 |
-| › 47 | 5 |  | 8 |  | 15 |  | 5 |  | 9 |  | 1 |  | 1 |  | 3 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  | 1 |  |  | 1 |  | 4 |  |  | 2 |  |  |  |  |  | 1 |
-| › 48 | 15 |  | 2 |  | 8 |  | 9 |  | 8 |  | 4 |  | 8 |  | 2 |  | 4 |  | 1 |  |  | 1 |  | 2 |  | 1 |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 1 |  |  |  |
-| › 49 | 11 |  | 18 |  | 14 |  | 13 |  | 16 |  | 8 |  | 9 |  | 3 |  | 5 |  | 1 |  |  | 1 |  | 3 |  | 2 | 2 |  |  | 1 |  |  | 3 |  |  |  |  | 1 |  |  |  |  |  |  |  |  | 1 |
-| › 50 | 6 |  | 11 |  | 12 |  | 21 |  | 11 |  | 14 |  | 14 |  | 17 |  | 9 |  | 4 |  | 1 | 1 |  | 4 |  |  | 2 |  |  | 1 |  |  |  |  |  | 1 |  | 1 |  |  | 1 |  |  |  |  |  |  |
-| › 51 | 12 |  | 13 |  | 23 |  | 16 |  | 13 |  | 12 |  | 16 |  | 15 |  | 27 |  | 8 |  | 3 | 2 |  | 5 |  | 5 | 3 |  |  | 3 |  |  | 2 |  |  |  |  | 2 |  |  | 4 |  |  | 1 |  |  | 1 |
-| › 52 | 12 |  | 20 |  | 23 |  | 13 |  | 24 |  | 31 |  | 28 |  | 27 |  | 37 |  | 15 |  | 9 |  |  | 4 |  | 3 | 2 |  |  | 4 |  |  | 2 |  |  | 3 |  | 1 |  |  | 2 |  |  | 2 |  |  | 4 |
-| › 53 | 16 |  | 27 |  | 42 |  | 22 |  | 20 |  | 23 |  | 26 |  | 36 |  | 37 |  | 31 |  | 24 | 1 |  | 5 |  | 3 | 2 |  |  | 3 |  |  | 4 |  |  | 3 |  | 1 |  |  | 4 |  |  | 2 |  |  | 1 |
-| › 54 | 57 |  | 23 |  | 58 |  | 38 |  | 39 |  | 35 |  | 31 |  | 44 |  | 58 |  | 32 |  | 23 | 8 |  | 3 |  | 17 | 6 |  |  | 8 |  |  | 5 |  |  | 4 |  | 5 |  |  | 4 |  |  | 3 |  |  | 5 |
-| › 55 | 143 |  | 68 |  | 64 |  | 64 |  | 65 |  | 54 |  | 59 |  | 63 |  | 81 |  | 45 |  | 51 | 49 |  | 49 |  | 49 | 49 |  |  | 36 |  |  | 28 |  |  | 28 |  | 34 |  |  | 35 |  |  | 29 |  |  | 30 |
-| › 56 | 136 |  | 120 |  | 130 |  | 103 |  | 89 |  | 126 |  | 105 |  | 126 |  | 129 |  | 55 |  | 68 | 40 |  | 35 |  | 36 | 40 |  |  | 29 |  |  | 36 |  |  | 36 |  | 33 |  |  | 34 |  |  | 21 |  |  | 40 |
-| › 57 | 84 |  | 68 |  | 112 |  | 73 |  | 89 |  | 102 |  | 101 |  | 122 |  | 155 |  | 58 |  | 96 | 31 |  | 45 |  | 34 | 38 |  |  | 40 |  |  | 38 |  |  | 36 |  | 32 |  |  | 37 |  |  | 26 |  |  | 27 |
-| › 58 | 122 |  | 65 |  | 127 |  | 121 |  | 113 |  | 127 |  | 164 |  | 189 |  | 211 |  | 93 |  | 125 | 50 |  | 40 |  | 58 | 50 |  |  | 50 |  |  | 30 |  |  | 37 |  | 52 |  |  | 42 |  |  | 39 |  |  | 48 |
-| › 59 | 169 |  | 101 |  | 171 |  | 176 |  | 191 |  | 200 |  | 257 |  | 260 |  | 300 |  | 159 |  | 157 | 57 |  | 58 |  | 68 | 52 |  |  | 54 |  |  | 44 |  |  | 36 |  | 57 |  |  | 57 |  |  | 50 |  |  | 53 |
-| › 60 | 352 |  | 262 |  | 289 |  | 308 |  | 332 |  | 363 |  | 436 |  | 439 |  | 457 |  | 270 |  | 333 | 47 |  | 54 |  | 68 | 73 |  |  | 63 |  |  | 50 |  |  | 54 |  | 68 |  |  | 74 |  |  | 51 |  |  | 51 |
-| › 61 | 141 |  | 186 |  | 262 |  | 212 |  | 222 |  | 242 |  | 327 |  | 332 |  | 342 |  | 268 |  | 336 | 24 |  | 24 |  | 50 | 51 |  |  | 43 |  |  | 37 |  |  | 49 |  | 70 |  |  | 42 |  |  | 44 |  |  | 50 |
+| Effectifs | 2015 1 318 | 2016 1 008 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | départs anticipés pour parents de trois enfants 2017 2018 2019 2020 2021 2022 2023 1 369 1 208 1 253 1 347 1 587 1 681 1 854 | 2024 1 041 | 2025 1 227 | 2015 314 | 2016 337 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | départs pour motifs familiaux hors parents de trois enfants (1) 2017 2018 2019 2020 2021 2022 2023 2024 397 370 340 284 296 365 346 270 | 2025 316 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Âges d'effet de la pension |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › < 35 ans | 2 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 35 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 36 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 37 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 38 |  | 2 | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › 39 | 1 |  |  |  | 2 |  | 1 |  |  |  |  |  | 1 |  |  |  |  | 1 |  | 1 |  |  |
+| › 40 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| › 41 |  |  |  | 1 |  |  | 1 | 1 |  | 1 |  |  | 1 |  |  |  |  |  | 1 |  | 1 |  |
+| › 42 | 3 | 2 | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  | 1 | 2 |  |  |
+| › 43 | 4 | 2 | 1 | 1 | 1 |  |  | 1 |  |  |  |  | 1 |  |  |  | 2 | 2 | 1 | 2 |  | 2 |
+| › 44 | 7 | 3 | 5 | 2 | 3 | 1 | 1 |  |  |  |  | 1 | 1 |  |  | 2 |  | 1 |  | 2 |  | 1 |
+| › 45 | 6 | 3 | 3 | 3 | 3 |  |  |  | 1 |  |  |  | 2 | 1 |  |  |  | 2 | 1 |  |  |  |
+| › 46 | 9 | 4 | 8 | 6 | 3 | 2 | 1 |  |  |  | 1 |  |  | 1 |  | 1 | 1 | 1 |  |  |  | 1 |
+| › 47 | 5 | 8 | 15 | 5 | 9 | 1 | 1 | 3 |  |  |  |  |  | 1 |  | 1 | 1 | 1 | 4 | 2 |  | 1 |
+| › 48 | 15 | 2 | 8 | 9 | 8 | 4 | 8 | 2 | 4 | 1 |  | 1 | 2 | 1 |  | 1 |  | 1 |  | 1 | 1 |  |
+| › 49 | 11 | 18 | 14 | 13 | 16 | 8 | 9 | 3 | 5 | 1 |  | 1 | 3 | 2 | 2 | 1 | 3 |  | 1 |  |  | 1 |
+| › 50 | 6 | 11 | 12 | 21 | 11 | 14 | 14 | 17 | 9 | 4 | 1 | 1 | 4 |  | 2 | 1 |  | 1 | 1 | 1 |  |  |
+| › 51 | 12 | 13 | 23 | 16 | 13 | 12 | 16 | 15 | 27 | 8 | 3 | 2 | 5 | 5 | 3 | 3 | 2 |  | 2 | 4 | 1 | 1 |
+| › 52 | 12 | 20 | 23 | 13 | 24 | 31 | 28 | 27 | 37 | 15 | 9 |  | 4 | 3 | 2 | 4 | 2 | 3 | 1 | 2 | 2 | 4 |
+| › 53 | 16 | 27 | 42 | 22 | 20 | 23 | 26 | 36 | 37 | 31 | 24 | 1 | 5 | 3 | 2 | 3 | 4 | 3 | 1 | 4 | 2 | 1 |
+| › 54 | 57 | 23 | 58 | 38 | 39 | 35 | 31 | 44 | 58 | 32 | 23 | 8 | 3 | 17 | 6 | 8 | 5 | 4 | 5 | 4 | 3 | 5 |
+| › 55 | 143 | 68 | 64 | 64 | 65 | 54 | 59 | 63 | 81 | 45 | 51 | 49 | 49 | 49 | 49 | 36 | 28 | 28 | 34 | 35 | 29 | 30 |
+| › 56 | 136 | 120 | 130 | 103 | 89 | 126 | 105 | 126 | 129 | 55 | 68 | 40 | 35 | 36 | 40 | 29 | 36 | 36 | 33 | 34 | 21 | 40 |
+| › 57 | 84 | 68 | 112 | 73 | 89 | 102 | 101 | 122 | 155 | 58 | 96 | 31 | 45 | 34 | 38 | 40 | 38 | 36 | 32 | 37 | 26 | 27 |
+| › 58 | 122 | 65 | 127 | 121 | 113 | 127 | 164 | 189 | 211 | 93 | 125 | 50 | 40 | 58 | 50 | 50 | 30 | 37 | 52 | 42 | 39 | 48 |
+| › 59 | 169 | 101 | 171 | 176 | 191 | 200 | 257 | 260 | 300 | 159 | 157 | 57 | 58 | 68 | 52 | 54 | 44 | 36 | 57 | 57 | 50 | 53 |
+| › 60 | 352 | 262 | 289 | 308 | 332 | 363 | 436 | 439 | 457 | 270 | 333 | 47 | 54 | 68 | 73 | 63 | 50 | 54 | 68 | 74 | 51 | 51 |
+| › 61 | 141 | 186 | 262 | 212 | 222 | 242 | 327 | 332 | 342 | 268 | 336 | 24 | 24 | 50 | 51 | 43 | 37 | 49 | 70 | 42 | 44 | 50 |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t526 pages=226-227 -->
@@ -9203,27 +9203,27 @@ Sources : DGFiP - Service des retraites de l'Etat  (ACCT jusqu’en 2005, INDIA-
 <!-- tableau id=p235-t103 pages=235 -->
 Taux des cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
 
-| 2001 | 2001 | 2002 | 2003 | 2004 | 2005 | 2005 | 2006 | 2007 | 2008 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 / Régime des pensions civiles et militaires de l'État Taux de cotisation salarié (1) 7,85 % 7,85 % |  |  | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
-| › Taux de contribution employeur pour les pensions civiles (2) Ministères (3) |  |  |  |  |  |  | 49,90 % | 50,74 % | 55,71 % |  | 58,47 % | 62,14 % | 65,39 % | 68,59 % | 71,78 % |
-| › Opérateurs, établissements de l’État et 33,00 % autres organismes Taux de contribution employeur pour les pensions militaires (2) |  | 33,00 % | 33,00 % | 33,00 % | 33,00 % |  | 33,00 % 39,50 % 50,00 % 60,14 % 62,14 % 65,39 % 100,00 % 101,05 % 103,50 % 108,39 % 108,63 % 114,14 % |  |  |  |  |  |  | 68,59 % 121,55 % | 74,28 % 126,07 % |
-| ›› Taux de contribution employeur pour 0,30 % l'ATI (4) |  |  |  |  |  |  |  | 0,31 % | 0,31 % |  | 0,32 % | 0,33 % | 0,33 % | 0,33 % | 0,32 % |
-| ›› 2 / Régime des ouvriers d'Etat Taux de cotisation salarié (1) | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
-| › Taux de cotisation employeur (5) | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 24,00 % |  | 24,00 % | 24,00 % | 24,00 % |  | 27,00 % | 30,00 % | 33,00 % | 33,04 % | 33,23 % |
-| 3 / Régime de la CNRACL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Taux de cotisation salarié (1) | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 7,85 % |  | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
-| › Taux de cotisation employeur (6) | 26,10 % | 26,10 % | 26,50 % | 26,90 % | 27,30 % |  | 27,30 % | 27,30 % | 27,30 % |  | 27,30 % | 27,30 % | 27,30 % | 27,32 % | 28,85 % |
-| › 2014 |  | 2015 | 2016 | 2017 | 2018 |  | 2019 | 2020 | 2021 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
-| › 1 / Régime des pensions civiles et militaires de l'État Taux de cotisation salarié (1) 9,14 % 9,54 % |  |  | 9,94 % | 10,29 % | 10,56 % |  | 10,83 % | 11,10 % | 11,10 % |  | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
-| › Taux de contribution employeur pour les pensions civiles (2) Ministères (3) 74,28 % 74,28 % |  |  | 74,28 % | 74,28 % | 74,28 % |  | 74,28 % | 74,28 % | 74,28 % |  | 74,28 % | 74,28 % | 74,28 % | 78,28 % | 82,28 % |
-| Opérateurs, établissements de l’État 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 78,28 % 82,28 % et autres organismes Taux de contribution employeur pour 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % les pensions militaires (2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Taux de contribution employeur pour 0,32 % l'ATI (4) |  | 0,32 % | 0,32 % | 0,32 % | 0,32 % |  | 0,32 % | 0,32 % | 0,32 % |  | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % |
-| ›› 2 / Régime des ouvriers d'Etat Taux de cotisation salarié (1) | 9,14 % | 9,54 % | 9,94 % | 10,29 % | 10,56 % |  | 10,83 % | 11,10 % | 11,10 % |  | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
-| › Taux de cotisation employeur (5) | 33,87 % | 34,28 % | 34,51 % | 34,63 % | 34,63 % |  | 35,01 % | 35,01 % | 35,01 % |  | 35,01 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % |
-| 3 / Régime de la CNRACL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Taux de cotisation salarié (1) | 9,14 % | 9,54 % | 9,94 % | 10,29 % | 10,56 % |  | 10,83 % | 11,10 % | 11,10 % |  | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
-| › Taux de cotisation employeur (6) | 30,40 % | 30,50 % | 30,60 % | 30,65 % | 30,65 % |  | 30,65 % | 30,65 % | 30,65 % |  | 30,65 % | 30,65 % | 31,65 % | 34,65 % | 37,65 % |
+| 2001 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 / Régime des pensions civiles et militaires de l'État Taux de cotisation salarié (1) 7,85 % 7,85 % |  |  | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
+| › Taux de contribution employeur pour les pensions civiles (2) Ministères (3) |  |  |  |  |  | 49,90 % | 50,74 % | 55,71 % | 58,47 % | 62,14 % | 65,39 % | 68,59 % | 71,78 % |
+| › Opérateurs, établissements de l’État et 33,00 % autres organismes Taux de contribution employeur pour les pensions militaires (2) |  | 33,00 % | 33,00 % | 33,00 % | 33,00 % | 33,00 % 39,50 % 50,00 % 60,14 % 62,14 % 65,39 % 100,00 % 101,05 % 103,50 % 108,39 % 108,63 % 114,14 % |  |  |  |  |  | 68,59 % 121,55 % | 74,28 % 126,07 % |
+| ›› Taux de contribution employeur pour 0,30 % l'ATI (4) |  |  |  |  |  |  | 0,31 % | 0,31 % | 0,32 % | 0,33 % | 0,33 % | 0,33 % | 0,32 % |
+| ›› 2 / Régime des ouvriers d'Etat Taux de cotisation salarié (1) | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
+| › Taux de cotisation employeur (5) | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 24,00 % | 27,00 % | 30,00 % | 33,00 % | 33,04 % | 33,23 % |
+| 3 / Régime de la CNRACL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Taux de cotisation salarié (1) | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % |
+| › Taux de cotisation employeur (6) | 26,10 % | 26,10 % | 26,50 % | 26,90 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,32 % | 28,85 % |
+| › 2014 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| › 1 / Régime des pensions civiles et militaires de l'État Taux de cotisation salarié (1) 9,14 % 9,54 % |  |  | 9,94 % | 10,29 % | 10,56 % | 10,83 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
+| › Taux de contribution employeur pour les pensions civiles (2) Ministères (3) 74,28 % 74,28 % |  |  | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 74,28 % | 78,28 % | 82,28 % |
+| Opérateurs, établissements de l’État 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 74,28 % 78,28 % 82,28 % et autres organismes Taux de contribution employeur pour 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % 126,07 % les pensions militaires (2) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Taux de contribution employeur pour 0,32 % l'ATI (4) |  | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % | 0,32 % |
+| ›› 2 / Régime des ouvriers d'Etat Taux de cotisation salarié (1) | 9,14 % | 9,54 % | 9,94 % | 10,29 % | 10,56 % | 10,83 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
+| › Taux de cotisation employeur (5) | 33,87 % | 34,28 % | 34,51 % | 34,63 % | 34,63 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % | 35,01 % |
+| 3 / Régime de la CNRACL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Taux de cotisation salarié (1) | 9,14 % | 9,54 % | 9,94 % | 10,29 % | 10,56 % | 10,83 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % | 11,10 % |
+| › Taux de cotisation employeur (6) | 30,40 % | 30,50 % | 30,60 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % | 31,65 % | 34,65 % | 37,65 % |
 <!-- /tableau -->
 
 Sources : DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations (CNRACL).

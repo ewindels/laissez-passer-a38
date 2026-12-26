@@ -3033,11 +3033,11 @@ Pour l’avenir, il est prévu d’une part de réduire la part de la DGF au pro
 <!-- tableau id=p073-t287 pages=73 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 9.936.066.129 |  | 9.703.626.036 |  | 232.440.093 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.511.886.636 |  | 421.609.900 |  | 1.090.276.736 |
-|  | Total pour le programme | 11.447.952.765 |  | 10.125.235.936 |  | 1.322.716.829 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 9.936.066.129 |  | 9.703.626.036 | 232.440.093 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.511.886.636 |  | 421.609.900 | 1.090.276.736 |
+|  | Total pour le programme | 11.447.952.765 |  | 10.125.235.936 | 1.322.716.829 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -4245,25 +4245,25 @@ DU PREMIER DEGRÉ
 <!-- tableau id=p096-t106 pages=96 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation initiale et continue du baccalauréat à la licence |  |  | 2.067.705.931 | \+954.295.893 | \+2.514.904.148 |  | 5.536.905.972 |
-| Formation initiale et continue de niveau master |  |  | 1.786.857.416 | \+896.610.537 | -7.700.452 |  | 2.675.767.501 |
-| Formation initiale et continue de niveau doctorat |  |  | 485.091.864 | \+81.478.606 | \+2.018.036 |  | 568.588.506 |
-| Établissements d’enseignement privés |  |  | 46.703.852 | \+450.805 | \+128.730 |  | 47.283.387 |
-| Bibliothèques et documentation |  |  | 372.109.835 | \+100.666.055 | \+2.059.130 |  | 474.835.020 |
-| Recherche universitaire en sciences de la vie, biotechnologies et santé |  |  | 784.587.240 | \+118.197.341 | \+63.218.675 |  | 966.003.256 |
-| Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  |  | 413.492.879 | \+58.517.726 | \+61.627.549 |  | 533.638.154 |
-| Recherche universitaire en physique, chimie et sciences pour l’ingénieur |  |  | 430.287.850 | \+105.395.303 | \+77.421.595 |  | 613.104.748 |
-| Recherche universitaire en physique nucléaire et des hautes énergies |  |  | 1.262.966 | 0 | 0 |  | 1.262.966 |
-| Recherche universitaire en sciences de la terre, de l’univers et de l’environnement |  |  | 119.392.500 | \+24.277.559 | \+15.264.825 |  | 158.934.884 |
-| Recherche universitaire en sciences de l’homme et de la société |  |  | 925.622.995 | \+90.330.359 | \+88.791.927 |  | 1.104.745.281 |
-| Recherche universitaire interdisciplinaire et transversale |  |  | 174.521.704 | \+3.981.500 | \+733.998 |  | 179.237.202 |
-| Diffusion des savoirs et musées |  |  | 79.603.715 | \+2.241.535 | \+2.774.128 |  | 84.619.378 |
-| Immobilier |  |  | 944.894.072 | -944.894.072 | 0 |  | 0 |
-| Pilotage et support du programme |  |  | 745.201.101 | -743.645.770 | -1.555.331 |  | 0 |
-| Dotations globalisées aux établissements publics d’enseignement supérieur |  |  | 747.900.016 | -747.903.377 | \+3.361 |  | 0 |
-|  | Total |  | 10.125.235.936 | 0 | \+2.819.690.319 |  | 12.944.926.255 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Formation initiale et continue du baccalauréat à la licence |  | 2.067.705.931 | \+954.295.893 | \+2.514.904.148 | 5.536.905.972 |
+| Formation initiale et continue de niveau master |  | 1.786.857.416 | \+896.610.537 | -7.700.452 | 2.675.767.501 |
+| Formation initiale et continue de niveau doctorat |  | 485.091.864 | \+81.478.606 | \+2.018.036 | 568.588.506 |
+| Établissements d’enseignement privés |  | 46.703.852 | \+450.805 | \+128.730 | 47.283.387 |
+| Bibliothèques et documentation |  | 372.109.835 | \+100.666.055 | \+2.059.130 | 474.835.020 |
+| Recherche universitaire en sciences de la vie, biotechnologies et santé |  | 784.587.240 | \+118.197.341 | \+63.218.675 | 966.003.256 |
+| Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  | 413.492.879 | \+58.517.726 | \+61.627.549 | 533.638.154 |
+| Recherche universitaire en physique, chimie et sciences pour l’ingénieur |  | 430.287.850 | \+105.395.303 | \+77.421.595 | 613.104.748 |
+| Recherche universitaire en physique nucléaire et des hautes énergies |  | 1.262.966 | 0 | 0 | 1.262.966 |
+| Recherche universitaire en sciences de la terre, de l’univers et de l’environnement |  | 119.392.500 | \+24.277.559 | \+15.264.825 | 158.934.884 |
+| Recherche universitaire en sciences de l’homme et de la société |  | 925.622.995 | \+90.330.359 | \+88.791.927 | 1.104.745.281 |
+| Recherche universitaire interdisciplinaire et transversale |  | 174.521.704 | \+3.981.500 | \+733.998 | 179.237.202 |
+| Diffusion des savoirs et musées |  | 79.603.715 | \+2.241.535 | \+2.774.128 | 84.619.378 |
+| Immobilier |  | 944.894.072 | -944.894.072 | 0 | 0 |
+| Pilotage et support du programme |  | 745.201.101 | -743.645.770 | -1.555.331 | 0 |
+| Dotations globalisées aux établissements publics d’enseignement supérieur |  | 747.900.016 | -747.903.377 | \+3.361 | 0 |
+|  | Total | 10.125.235.936 | 0 | \+2.819.690.319 | 12.944.926.255 |
 <!-- /tableau -->
 
 <!-- tableau id=p096-t580 pages=96 -->
@@ -5327,11 +5327,11 @@ Des éléments de justification complémentaire figurent dans la partie « opér
 <!-- tableau id=p122-t125 pages=122 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.738.392.465 |  | 1.738.392.465 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 1.738.392.465 |  | 1.738.392.465 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.738.392.465 |  | 1.738.392.465 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 1.738.392.465 |  | 1.738.392.465 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5535,13 +5535,13 @@ Pilotage et animation du programme
 <!-- tableau id=p127-t106 pages=127 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides directes |  |  | 1.376.480.629 | \+660.380 | \+1.292.454 |  | 1.378.433.463 |
-| Aides indirectes |  |  | 227.213.239 | \+58.468.573 | \+445.304 |  | 286.127.116 |
-| Santé des étudiants et activités associatives, culturelles et sportives |  |  | 75.569.644 | 0 | \+445.304 |  | 76.014.948 |
-| Pilotage et animation du programme |  |  | 59.128.953 | -59.128.953 |  |  | 0 |
-|  | Total |  | 1.738.392.465 | 0 | \+2.183.062 |  | 1.740.575.527 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Aides directes |  | 1.376.480.629 | \+660.380 | \+1.292.454 | 1.378.433.463 |
+| Aides indirectes |  | 227.213.239 | \+58.468.573 | \+445.304 | 286.127.116 |
+| Santé des étudiants et activités associatives, culturelles et sportives |  | 75.569.644 | 0 | \+445.304 | 76.014.948 |
+| Pilotage et animation du programme |  | 59.128.953 | -59.128.953 |  | 0 |
+|  | Total | 1.738.392.465 | 0 | \+2.183.062 | 1.740.575.527 |
 <!-- /tableau -->
 
 <!-- tableau id=p127-t246 pages=127 -->
@@ -6625,11 +6625,11 @@ En outre, 1 M€ sont également versés à l’IPEV, dont la présentation des 
 <!-- tableau id=p158-t373 pages=158 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.601.649.274 |  | 3.601.649.274 |  | 0 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 3.601.649.274 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.601.649.274 |  | 3.601.649.274 | 0 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 3.601.649.274 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -7453,19 +7453,19 @@ Moyens généraux et d’appui à la recherche
 <!-- tableau id=p177-t106 pages=177 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  |  | 1.051.649.137 | \+198.935.447 | \+14.629.317 |  | 1.265.213.901 |
-| Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  |  | 455.857.100 | \+155.502.286 | \+10.300.038 |  | 621.659.424 |
-| Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur |  |  | 490.835.516 | \+117.638.730 | \+10.252.104 |  | 618.726.350 |
-| Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies |  |  | 296.401.642 | \+73.570.603 | \+3.840.308 |  | 373.812.553 |
-| Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement |  |  | 264.774.904 | \+62.912.114 | \+3.937.999 |  | 331.625.017 |
-| Recherches scientifiques en sciences de l’homme et de la société |  |  | 277.508.521 | \+49.339.427 | \+4.139.132 |  | 330.987.080 |
-| Recherches interdisciplinaires et transversales |  |  | 52.803.739 | \+2.314.417 | \+422.955 |  | 55.541.111 |
-| Information scientifique et technique |  |  | 48.828.391 | \+2.777.300 | \+12.090.611 |  | 63.696.302 |
-| Très grandes infrastructures de recherche |  |  | 200.107.000 | -200.107.000 | 0 |  | 0 |
-| Moyens généraux et d’appui à la recherche |  |  | 462.883.324 | -462.883.324 | 0 |  | 0 |
-|  | Total |  | 3.601.649.274 | 0 | \+59.612.464 |  | 3.661.261.738 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  | 1.051.649.137 | \+198.935.447 | \+14.629.317 | 1.265.213.901 |
+| Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies |  | 455.857.100 | \+155.502.286 | \+10.300.038 | 621.659.424 |
+| Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur |  | 490.835.516 | \+117.638.730 | \+10.252.104 | 618.726.350 |
+| Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies |  | 296.401.642 | \+73.570.603 | \+3.840.308 | 373.812.553 |
+| Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement |  | 264.774.904 | \+62.912.114 | \+3.937.999 | 331.625.017 |
+| Recherches scientifiques en sciences de l’homme et de la société |  | 277.508.521 | \+49.339.427 | \+4.139.132 | 330.987.080 |
+| Recherches interdisciplinaires et transversales |  | 52.803.739 | \+2.314.417 | \+422.955 | 55.541.111 |
+| Information scientifique et technique |  | 48.828.391 | \+2.777.300 | \+12.090.611 | 63.696.302 |
+| Très grandes infrastructures de recherche |  | 200.107.000 | -200.107.000 | 0 | 0 |
+| Moyens généraux et d’appui à la recherche |  | 462.883.324 | -462.883.324 | 0 | 0 |
+|  | Total | 3.601.649.274 | 0 | \+59.612.464 | 3.661.261.738 |
 <!-- /tableau -->
 
 <!-- tableau id=p177-t495 pages=177 -->
@@ -8448,11 +8448,11 @@ Des éléments de justification complémentaire figurent dans la partie « Opér
 <!-- tableau id=p202-t125 pages=202 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.136.785.577 |  | 1.136.785.577 |  | 0 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 1.136.785.577 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.136.785.577 |  | 1.136.785.577 | 0 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 1.136.785.577 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -9051,30 +9051,30 @@ Les moyens hors personnel affectés aux unités de recherche (+ 1,800 M€) doiv
 <!-- pied-page: 216 -->
 
 <!-- tableau id=p216-t078 pages=216 -->
-|  |  | Action n° 01 : › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 01 : › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 01 : › Subventions pour charges de service public | 36 332 465 33 540 555 | LFI 2005 › Autorisations d’engagement › 36 332 465 33 540 555 | LFI 2005 › Crédits de paiement › 36 332 465 33 540 555 | 36 610 405 36 610 405 | PLF 2006 › Autorisations d’engagement › 36 610 405 36 610 405 | PLF 2006 › Crédits de paiement › 36 610 405 36 610 405 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 02 : |  |  | 18 140 110 16 806 475 |  |  | 18 547 121 18 547 121 |  |  |  |
-| › |  | Subventions pour charges de service public |  |  | 18 140 110 16 806 475 |  |  | 18 547 121 18 547 121 |  |  |  |
-| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 03 : |  |  | 19 748 860 17 877 905 |  |  | 20 966 311 20 966 311 |  |  |  |
-| › |  | Subventions pour charges de service public |  |  | 19 748 860 17 877 905 |  |  | 20 966 311 20 966 311 |  |  |  |
-| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 05 : |  |  | 3 565 285 2 867 850 |  |  | 2 903 028 2 903 028 |  |  |  |
-| › |  | Subventions pour charges de service public |  |  | 3 565 285 2 867 850 |  |  | 2 903 028 2 903 028 |  |  |  |
-| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 06 : |  |  | 8 095 730 6 052 795 |  |  | 8 063 966 8 063 966 |  |  |  |
-| › |  | Subventions pour charges de service public |  |  | 8 095 730 6 052 795 |  |  | 8 063 966 8 063 966 |  |  |  |
-| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 07 : |  |  | 42 653 000 54 872 000 |  |  | 44 190 532 44 190 532 |  |  |  |
-| › |  | Subventions pour charges de service public |  |  | 42 653 000 54 872 000 |  |  | 44 190 532 44 190 532 |  |  |  |
-| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |  |
-|  |  | Action n° 08 : |  |  | 29 742 006 26 259 876 |  |  | 29 997 953 29 997 953 |  |  |  |
-|  |  | Subventions pour charges de service public |  |  | 29 742 006 26 259 876 |  |  | 29 997 953 29 997 953 |  |  |  |
-| Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |  |
-|  | Sous total P 187 |  |  | 152 454 471 |  | 147 406 471 | 158 277 456 |  | 158 277 456 | 161 279 315 | 161 279 315 |
-|  | P 172 (Post-doctorants) |  |  | 41 651 |  | 41 651 | 83 486 |  | 83 486 | NC | NC |
-|  | Total |  |  | 152 496 122 |  | 147 448 122 | 158 360 942 |  | 158 360 942 | 161 279 315 | 161 279 315 |
+|  |  | Action n° 01 : › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 01 : › Subventions pour charges de service public | 36 332 465 33 540 555 | LFI 2005 › Autorisations d’engagement › 36 332 465 33 540 555 | LFI 2005 › Crédits de paiement › 36 332 465 33 540 555 | 36 610 405 36 610 405 | PLF 2006 › Autorisations d’engagement › 36 610 405 36 610 405 | PLF 2006 › Crédits de paiement › 36 610 405 36 610 405 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 02 : |  | 18 140 110 16 806 475 |  |  | 18 547 121 18 547 121 |  |  |  |
+| › |  | Subventions pour charges de service public |  | 18 140 110 16 806 475 |  |  | 18 547 121 18 547 121 |  |  |  |
+| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 03 : |  | 19 748 860 17 877 905 |  |  | 20 966 311 20 966 311 |  |  |  |
+| › |  | Subventions pour charges de service public |  | 19 748 860 17 877 905 |  |  | 20 966 311 20 966 311 |  |  |  |
+| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 05 : |  | 3 565 285 2 867 850 |  |  | 2 903 028 2 903 028 |  |  |  |
+| › |  | Subventions pour charges de service public |  | 3 565 285 2 867 850 |  |  | 2 903 028 2 903 028 |  |  |  |
+| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 06 : |  | 8 095 730 6 052 795 |  |  | 8 063 966 8 063 966 |  |  |  |
+| › |  | Subventions pour charges de service public |  | 8 095 730 6 052 795 |  |  | 8 063 966 8 063 966 |  |  |  |
+| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 07 : |  | 42 653 000 54 872 000 |  |  | 44 190 532 44 190 532 |  |  |  |
+| › |  | Subventions pour charges de service public |  | 42 653 000 54 872 000 |  |  | 44 190 532 44 190 532 |  |  |  |
+| › |  | Transferts ou dotations |  |  |  |  |  |  |  |  |
+|  |  | Action n° 08 : |  | 29 742 006 26 259 876 |  |  | 29 997 953 29 997 953 |  |  |  |
+|  |  | Subventions pour charges de service public |  | 29 742 006 26 259 876 |  |  | 29 997 953 29 997 953 |  |  |  |
+| Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |
+|  | Sous total P 187 |  | 152 454 471 |  | 147 406 471 | 158 277 456 |  | 158 277 456 | 161 279 315 | 161 279 315 |
+|  | P 172 (Post-doctorants) |  | 41 651 |  | 41 651 | 83 486 |  | 83 486 | NC | NC |
+|  | Total |  | 152 496 122 |  | 147 448 122 | 158 360 942 |  | 158 360 942 | 161 279 315 | 161 279 315 |
 <!-- /tableau -->
 
 #### Budget prévisionnel 2005 de l’opérateur (HT)
@@ -9570,17 +9570,17 @@ L’ÉDUCATION NATIONALE
 <!-- tableau id=p226-t120 pages=226 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité |  |  | 202.715.664 | \+96.160.966 | \+3.660.692 |  | 302.537.322 |
-| Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés |  |  | 228.384.390 | \+63.681.285 | \+4.792.830 |  | 296.858.505 |
-| Recherches scientifiques et technologiques sur les systèmes socio-économiques associés |  |  | 98.213.645 | \+35.664.023 | \+1.371.968 |  | 135.249.636 |
-| Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être |  |  | 114.221.417 | \+25.095.447 | \+1.916.505 |  | 141.233.369 |
-| Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels |  |  | 140.418.377 | \+36.940.475 | \+2.086.081 |  | 179.444.933 |
-| Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences |  |  | 65.110.854 | \+30.179.034 | \+7.809.928 |  | 103.099.816 |
-| Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques |  |  | 63.654.738 | -63.654.738 | 0 |  | 0 |
-| Moyens généraux |  |  | 224.066.492 | -224.066.492 | 0 |  | 0 |
-|  | Total |  | 1.136.785.577 | 0 | \+21.638.004 |  | 1.158.423.581 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité |  | 202.715.664 | \+96.160.966 | \+3.660.692 | 302.537.322 |
+| Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés |  | 228.384.390 | \+63.681.285 | \+4.792.830 | 296.858.505 |
+| Recherches scientifiques et technologiques sur les systèmes socio-économiques associés |  | 98.213.645 | \+35.664.023 | \+1.371.968 | 135.249.636 |
+| Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être |  | 114.221.417 | \+25.095.447 | \+1.916.505 | 141.233.369 |
+| Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels |  | 140.418.377 | \+36.940.475 | \+2.086.081 | 179.444.933 |
+| Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences |  | 65.110.854 | \+30.179.034 | \+7.809.928 | 103.099.816 |
+| Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques |  | 63.654.738 | -63.654.738 | 0 | 0 |
+| Moyens généraux |  | 224.066.492 | -224.066.492 | 0 | 0 |
+|  | Total | 1.136.785.577 | 0 | \+21.638.004 | 1.158.423.581 |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t486 pages=226 -->
@@ -10450,11 +10450,11 @@ Ce versement devrait en l'état actuel des prévisions de l'organisation permett
 <!-- tableau id=p248-t125 pages=248 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.248.188.000 |  | 1.248.188.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 1.248.188.000 |  | 1.248.188.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.248.188.000 |  | 1.248.188.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 1.248.188.000 |  | 1.248.188.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -10685,16 +10685,16 @@ Développement des satellites de météorologie
 <!-- tableau id=p254-t106 pages=254 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement de la technologie spatiale au service de la science |  |  | 157.810.000 | \+14.423.947 | \+332.546 |  | 172.566.493 |
-| Développement de la technologie spatiale au service de l’observation de la terre |  |  | 102.809.500 | \+33.276.299 | \+265.311 |  | 136.351.110 |
-| Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication |  |  | 94.270.500 | \+13.032.163 | \+210.416 |  | 107.513.079 |
-| Maîtrise de l’accès à l’espace |  |  | 429.424.149 | \+55.671.374 | \+888.164 |  | 485.983.687 |
-| Maîtrise des technologies orbitales et de l’innovation technologique |  |  | 300.760.000 | \+10.122.068 | \+576.739 |  | 311.458.807 |
-| Moyens généraux et d’appui à la recherche |  |  | 126.525.851 | -126.525.851 | 0 |  | 0 |
-| Développement des satellites de méteorologie |  |  | 36.588.000 | 0 | 0 |  | 36.588.000 |
-|  | Total |  | 1.248.188.000 | 0 | \+2.273.176 |  | 1.250.461.176 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Développement de la technologie spatiale au service de la science |  | 157.810.000 | \+14.423.947 | \+332.546 | 172.566.493 |
+| Développement de la technologie spatiale au service de l’observation de la terre |  | 102.809.500 | \+33.276.299 | \+265.311 | 136.351.110 |
+| Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication |  | 94.270.500 | \+13.032.163 | \+210.416 | 107.513.079 |
+| Maîtrise de l’accès à l’espace |  | 429.424.149 | \+55.671.374 | \+888.164 | 485.983.687 |
+| Maîtrise des technologies orbitales et de l’innovation technologique |  | 300.760.000 | \+10.122.068 | \+576.739 | 311.458.807 |
+| Moyens généraux et d’appui à la recherche |  | 126.525.851 | -126.525.851 | 0 | 0 |
+| Développement des satellites de méteorologie |  | 36.588.000 | 0 | 0 | 36.588.000 |
+|  | Total | 1.248.188.000 | 0 | \+2.273.176 | 1.250.461.176 |
 <!-- /tableau -->
 
 Ventilation des crédits de soutien et/ou polyvalents vers (+) ou en provenance (-)
@@ -11489,11 +11489,11 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p272-t502 pages=272 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignants chercheurs et assimilés |  |  | 11.800 | 11.850 |  | \+50 | 257.298.832 |
-| Personnels administratif, technique et de service |  |  | 309 | 7 |  | -302 | 383.000 |
-|  | Total |  | 12.109 | 11.857 |  | -252 | 257.681.832 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Enseignants chercheurs et assimilés |  |  | 11.800 | 11.850 | \+50 | 257.298.832 |
+| Personnels administratif, technique et de service |  |  | 309 | 7 | -302 | 383.000 |
+|  | Total |  | 12.109 | 11.857 | -252 | 257.681.832 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -11791,11 +11791,11 @@ Les crédits d’intervention de cette action se montent à 10,382 M€ en autor
 <!-- tableau id=p280-t217 pages=280 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 368.908.793 |  | 368.908.793 |  | 0 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 182.500 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 369.091.293 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 368.908.793 |  | 368.908.793 | 0 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 182.500 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 369.091.293 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -11982,13 +11982,13 @@ Renforcement des liens entre sciences et société
 <!-- tableau id=p285-t106 pages=285 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Pilotage et animation du programme et de la mission |  |  | 14.726.000 | 0 | -14.726.000 |  | 0 |
-| Actions incitatives et soutien à l’innovation |  |  | 16.760.500 | 0 | -16.760.500 |  | 0 |
-| Formations à et par la recherche (allocataires, CIFRE, CORTECHS, postdoctorants) |  |  | 326.772.793 | 0 | -326.772.793 |  | 0 |
-| Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  |  | 10.832.000 | 0 | -10.832.000 |  | 0 |
-|  | Total |  | 369.091.293 | 0 | -369.091.293 |  | 0 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Pilotage et animation du programme et de la mission |  | 14.726.000 | 0 | -14.726.000 | 0 |
+| Actions incitatives et soutien à l’innovation |  | 16.760.500 | 0 | -16.760.500 | 0 |
+| Formations à et par la recherche (allocataires, CIFRE, CORTECHS, postdoctorants) |  | 326.772.793 | 0 | -326.772.793 | 0 |
+| Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  | 10.832.000 | 0 | -10.832.000 | 0 |
+|  | Total | 369.091.293 | 0 | -369.091.293 | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p285-t309 pages=285 -->
@@ -13106,11 +13106,11 @@ Environ un tiers de ces crédits relève de la catégorie 2, transfert aux entre
 <!-- tableau id=p311-t125 pages=311 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 280.235.369 |  | 247.457.636 |  | 32.777.733 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.777.733 |  | 32.777.733 |  | 0 |
-|  | Total pour le programme | 313.013.102 |  | 280.235.369 |  | 32.777.733 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 280.235.369 |  | 247.457.636 | 32.777.733 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.777.733 |  | 32.777.733 | 0 |
+|  | Total pour le programme | 313.013.102 |  | 280.235.369 | 32.777.733 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -13293,14 +13293,14 @@ Pilotage du programme et recherche partenariale en appui aux politiques publique
 <!-- tableau id=p316-t106 pages=316 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions |  |  | 5.072.000 |  |  |  | 5.072.000 |
-| Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux |  |  | 1.524.000 |  |  |  | 1.524.000 |
-| Evaluation et prévention des risques nucléaires |  |  | 236.779.400 |  |  |  | 236.779.400 |
-| Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie |  |  | 29.023.000 |  |  |  | 29.023.000 |
-| Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable |  |  | 7.836.969 |  | \+2.602.202 |  | 10.439.171 |
-|  | Total |  | 280.235.369 |  | \+2.602.202 |  | 282.837.571 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions |  | 5.072.000 |  |  | 5.072.000 |
+| Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux |  | 1.524.000 |  |  | 1.524.000 |
+| Evaluation et prévention des risques nucléaires |  | 236.779.400 |  |  | 236.779.400 |
+| Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie |  | 29.023.000 |  |  | 29.023.000 |
+| Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable |  | 7.836.969 |  | \+2.602.202 | 10.439.171 |
+|  | Total | 280.235.369 |  | \+2.602.202 | 282.837.571 |
 <!-- /tableau -->
 
 <!-- tableau id=p316-t361 pages=316 -->
@@ -14213,11 +14213,11 @@ Les projets nouveaux qui se verront octroyer une aide du RTPG en 2006 ne sont pa
 <!-- tableau id=p340-t325 pages=340 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 657.315.030 |  | 650.015.030 |  | 7.300.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 73.348.500 |  | 8.148.500 |  | 65.200.000 |
-|  | Total pour le programme | 730.663.530 |  | 658.163.530 |  | 72.500.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 657.315.030 |  | 650.015.030 | 7.300.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 73.348.500 |  | 8.148.500 | 65.200.000 |
+|  | Total pour le programme | 730.663.530 |  | 658.163.530 | 72.500.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -14463,12 +14463,12 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p347-t136 pages=347 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Compétitivité, sécurité et développement de l’énergie nucléaire |  |  | 417.868.530 | 0 | \+532.422 |  | 418.400.952 |
-| Nouvelles technologies de l’énergie |  |  | 56.995.000 | 0 | \+364.434 |  | 57.359.434 |
-| Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves |  |  | 183.300.000 | 0 | \+557.771 |  | 183.857.771 |
-|  | Total |  | 658.163.530 | 0 | \+1.454.627 |  | 659.618.157 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Compétitivité, sécurité et développement de l’énergie nucléaire |  | 417.868.530 | 0 | \+532.422 | 418.400.952 |
+| Nouvelles technologies de l’énergie |  | 56.995.000 | 0 | \+364.434 | 57.359.434 |
+| Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves |  | 183.300.000 | 0 | \+557.771 | 183.857.771 |
+|  | Total | 658.163.530 | 0 | \+1.454.627 | 659.618.157 |
 <!-- /tableau -->
 
 <!-- tableau id=p347-t304 pages=347 -->
@@ -15394,11 +15394,11 @@ Suite aux décisions du CIADT du 12 juillet 2005 sur les pôles de compétitivit
 <!-- tableau id=p368-t571 pages=368 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 577.869.096 |  | 378.119.096 |  | 199.750.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 430.000.000 |  | 149.450.000 |  | 280.550.000 |
-|  | Total pour le programme | 1.007.869.096 |  | 527.569.096 |  | 480.300.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 577.869.096 |  | 378.119.096 | 199.750.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 430.000.000 |  | 149.450.000 | 280.550.000 |
+|  | Total pour le programme | 1.007.869.096 |  | 527.569.096 | 480.300.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -15632,12 +15632,12 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p374-t146 pages=374 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche publique sur les technologies de base |  |  | 82.819.096 | 0 | \+618.611 |  | 83.437.707 |
-| Soutien et diffusion de l’innovation technologique |  |  | 241.750.000 | 0 | \+1.430.115 |  | 243.180.115 |
-| Soutien de la recherche industrielle stratégique |  |  | 203.000.000 | 0 | \+8.463.262 |  | 211.463.262 |
-|  | Total |  | 527.569.096 | 0 | \+10.511.988 |  | 538.081.084 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherche publique sur les technologies de base |  | 82.819.096 | 0 | \+618.611 | 83.437.707 |
+| Soutien et diffusion de l’innovation technologique |  | 241.750.000 | 0 | \+1.430.115 | 243.180.115 |
+| Soutien de la recherche industrielle stratégique |  | 203.000.000 | 0 | \+8.463.262 | 211.463.262 |
+|  | Total | 527.569.096 | 0 | \+10.511.988 | 538.081.084 |
 <!-- /tableau -->
 
 <!-- tableau id=p374-t305 pages=374 -->
@@ -16545,11 +16545,11 @@ Les actions de capitalisation et de valorisation issues des programmes et action
 <!-- tableau id=p397-t310 pages=397 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 403.114.230 |  | 285.000.000 |  | 118.114.230 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 258.900.000 |  | 108.043.230 |  | 150.856.770 |
-|  | Total pour le programme | 662.014.230 |  | 393.043.230 |  | 268.971.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 403.114.230 |  | 285.000.000 | 118.114.230 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 258.900.000 |  | 108.043.230 | 150.856.770 |
+|  | Total pour le programme | 662.014.230 |  | 393.043.230 | 268.971.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -16747,13 +16747,13 @@ Recherche et développement dans le domaine de l’urbanisme et du logement
 <!-- tableau id=p403-t130 pages=403 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche et développement dans le domaine du génie civil et de l’aménagement |  |  | 44.281.270 |  | \+1.993.925 |  | 46.275.195 |
-| Recherche et développement dans le domaine de l’aéronautique civile |  |  | 274.229.000 |  | \+3.300.000 |  | 277.529.000 |
-| Recherche et développement dans le domaine des transports |  |  | 48.072.960 |  | \+2.441.008 |  | 50.513.968 |
-| Recherche et développement dans le domaine de l’urbanisme et du logement |  |  | 26.460.000 |  | \+1.036.085 |  | 27.496.085 |
-|  | Total |  | 393.043.230 |  | \+8.771.018 |  | 401.814.248 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherche et développement dans le domaine du génie civil et de l’aménagement |  | 44.281.270 |  | \+1.993.925 | 46.275.195 |
+| Recherche et développement dans le domaine de l’aéronautique civile |  | 274.229.000 |  | \+3.300.000 | 277.529.000 |
+| Recherche et développement dans le domaine des transports |  | 48.072.960 |  | \+2.441.008 | 50.513.968 |
+| Recherche et développement dans le domaine de l’urbanisme et du logement |  | 26.460.000 |  | \+1.036.085 | 27.496.085 |
+|  | Total | 393.043.230 |  | \+8.771.018 | 401.814.248 |
 <!-- /tableau -->
 
 <!-- tableau id=p403-t323 pages=403 -->
@@ -17267,11 +17267,11 @@ Des éléments de justification complémentaire figurent dans la partie « Opér
 <!-- tableau id=p417-t125 pages=417 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 200.000.000 |  | 200.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 200.000.000 |  | 200.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 200.000.000 |  | 200.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 200.000.000 |  | 200.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -18164,11 +18164,11 @@ En euros
 <!-- tableau id=p440-t324 pages=440 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 148.030.703 |  |  |  | 148.030.703 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 147.778.703 |  | -147.778.703 |
-|  | Total pour le programme | 148.030.703 |  | 147.778.703 |  | 252.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 148.030.703 |  |  | 148.030.703 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 147.778.703 | -147.778.703 |
+|  | Total pour le programme | 148.030.703 |  | 147.778.703 | 252.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -18364,13 +18364,13 @@ Recherche transversale et pilotage du programme
 <!-- tableau id=p445-t136 pages=445 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Recherche en faveur des patrimoines |  |  | 12.868.680 | \+23.942.190 |  |  | 36.810.870 |
-| Recherche en faveur de la création |  |  | 2.454.842 | \+239.191 |  |  | 2.694.033 |
-| Opérateurs de la culture scientifique et technique |  |  | 100.668.298 |  |  |  | 100.668.298 |
-| Recherches transversales et pilotage du programme |  |  | 31.786.883 | -24.181.381 |  |  | 7.605.502 |
-|  | Total |  | 147.778.703 | 0 |  |  | 147.778.703 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Recherche en faveur des patrimoines |  | 12.868.680 | \+23.942.190 |  | 36.810.870 |
+| Recherche en faveur de la création |  | 2.454.842 | \+239.191 |  | 2.694.033 |
+| Opérateurs de la culture scientifique et technique |  | 100.668.298 |  |  | 100.668.298 |
+| Recherches transversales et pilotage du programme |  | 31.786.883 | -24.181.381 |  | 7.605.502 |
+|  | Total | 147.778.703 | 0 |  | 147.778.703 |
 <!-- /tableau -->
 
 ##### Observations
@@ -18860,14 +18860,14 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p458-t437 pages=458 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| A administratifs |  |  | 84 | 85 |  | \+1 | 6.445.751 |
-| A techniques |  |  | 570 | 505 |  | -65 | 42.868.141 |
-| B et C administratifs |  |  | 354 | 352 |  | -2 | 13.798.996 |
-| B et C techniques |  |  | 752 | 752 |  | 0 | 26.609.415 |
-| Enseignants |  |  | 996 | 1.002 |  | \+6 | 70.984.638 |
-|  | Total |  | 2.756 | 2.696 |  | -60 | 160.706.941 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
+| --- | --- | --- | --- | --- | --- | --- |
+| A administratifs |  |  | 84 | 85 | \+1 | 6.445.751 |
+| A techniques |  |  | 570 | 505 | -65 | 42.868.141 |
+| B et C administratifs |  |  | 354 | 352 | -2 | 13.798.996 |
+| B et C techniques |  |  | 752 | 752 | 0 | 26.609.415 |
+| Enseignants |  |  | 996 | 1.002 | \+6 | 70.984.638 |
+|  | Total |  | 2.756 | 2.696 | -60 | 160.706.941 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** Ne comprend pas les prestations sociales.
 <!-- /tableau -->
@@ -19326,11 +19326,11 @@ L’ambition pour 2005 et 2006 est de constituer 6 réseaux.
 <!-- tableau id=p467-t606 pages=467 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 260.500.229 |  | 254.255.229 |  | 6.245.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 8.026.000 |  | 8.026.000 |  | 0 |
-|  | Total pour le programme | 268.526.229 |  | 262.281.229 |  | 6.245.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 260.500.229 |  | 254.255.229 | 6.245.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 8.026.000 |  | 8.026.000 | 0 |
+|  | Total pour le programme | 268.526.229 |  | 262.281.229 | 6.245.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -19678,11 +19678,11 @@ Recherche, développement et transfert de technologie
 <!-- tableau id=p474-t576 pages=474 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement supérieur |  |  | 221.009.406 |  | \+7.354.041 |  | 228.363.447 |
-| Recherche, développement et transfert de technologie |  |  | 41.271.823 |  | \+3.959.868 |  | 45.231.691 |
-|  | Total |  | 262.281.229 |  | \+11.313.909 |  | 273.595.138 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Enseignement supérieur |  | 221.009.406 |  | \+7.354.041 | 228.363.447 |
+| Recherche, développement et transfert de technologie |  | 41.271.823 |  | \+3.959.868 | 45.231.691 |
+|  | Total | 262.281.229 |  | \+11.313.909 | 273.595.138 |
 <!-- /tableau -->
 
 <!-- tableau id=p474-t701 pages=474 -->

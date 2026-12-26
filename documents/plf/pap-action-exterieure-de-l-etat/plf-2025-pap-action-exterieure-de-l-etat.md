@@ -1822,19 +1822,19 @@ Des subventions (titre 6), d’un montant total de 0,2 M€, seront allouées au
 <!-- tableau id=p052-t172 pages=52 -->
 02 – Action européenne
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 159 969 234 | 159 969 234 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 15 000 | 15 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 15 000 | 15 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 159 954 234 | 159 954 234 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 159 954 234 | 159 954 234 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 12 023 331 | 12 023 331 | 0 |  | 0 |
-| › Dépenses de personnel | 12 023 331 | 12 023 331 | 0 |  | 0 |
-| › Rémunérations d’activité | 8 941 517 | 8 941 517 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 3 007 272 | 3 007 272 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 74 542 | 74 542 | 0 |  | 0 |
-| Total | 171 992 565 | 171 992 565 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 159 969 234 | 159 969 234 | 0 | 0 |
+| › Dépenses de fonctionnement | 15 000 | 15 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 15 000 | 15 000 | 0 | 0 |
+| › Dépenses d’intervention | 159 954 234 | 159 954 234 | 0 | 0 |
+| › Transferts aux autres collectivités | 159 954 234 | 159 954 234 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 12 023 331 | 12 023 331 | 0 | 0 |
+| › Dépenses de personnel | 12 023 331 | 12 023 331 | 0 | 0 |
+| › Rémunérations d’activité | 8 941 517 | 8 941 517 | 0 | 0 |
+| › Cotisations et contributions sociales | 3 007 272 | 3 007 272 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 74 542 | 74 542 | 0 | 0 |
+| Total | 171 992 565 | 171 992 565 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses hors titre 2 de l’action 2 « Action européenne » s’élèvent à 160 M€. L’action regroupe les dépenses réalisées au titre des contributions européennes (159,2 M€ en AE et CP) et les activités hors contributions (0,77 M€ en AE et CP).
@@ -1910,14 +1910,14 @@ Le second pilier de l’instrument, adopté en mars 2021, devait consacrer en tr
 <!-- tableau id=p054-t172 pages=54 -->
 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 90 600 445 | 90 600 445 | 0 |  | 0 |
-| › Dépenses de personnel | 90 600 445 | 90 600 445 | 0 |  | 0 |
-| › Rémunérations d’activité | 73 825 269 | 73 825 269 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 15 771 710 | 15 771 710 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 003 466 | 1 003 466 | 0 |  | 0 |
-| Total | 90 600 445 | 90 600 445 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 90 600 445 | 90 600 445 | 0 | 0 |
+| › Dépenses de personnel | 90 600 445 | 90 600 445 | 0 | 0 |
+| › Rémunérations d’activité | 73 825 269 | 73 825 269 | 0 | 0 |
+| › Cotisations et contributions sociales | 15 771 710 | 15 771 710 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 003 466 | 1 003 466 | 0 | 0 |
+| Total | 90 600 445 | 90 600 445 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 03 du programme 105 a été créée dans le cadre du PLF 2025 suite au regroupement des effectifs et de la masse salariale sur le programme 105. Cette action est dédiée aux personnels concourant à la diplomatie culturelle et d’influence. Elle se substitue à l’action 06 du programme 185 qui est clôturée à compter du 1er janvier 2025.
@@ -2092,19 +2092,19 @@ Pour couvrir le risque de change affectant les contributions internationales pay
 <!-- tableau id=p058-t166 pages=58 -->
 05 – Coopération de sécurité et de défense
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 35 629 195 | 35 629 195 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 5 552 072 | 5 552 072 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 5 552 072 | 5 552 072 | 0 |  | 0 |
-| › Dépenses d’intervention | 30 077 123 | 30 077 123 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 30 077 123 | 30 077 123 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 82 651 513 | 82 651 513 | 0 |  | 0 |
-| › Dépenses de personnel | 82 651 513 | 82 651 513 | 0 |  | 0 |
-| › Rémunérations d’activité | 59 162 027 | 59 162 027 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 23 282 094 | 23 282 094 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 207 392 | 207 392 | 0 |  | 0 |
-| Total | 118 280 708 | 118 280 708 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 35 629 195 | 35 629 195 | 0 | 0 |
+| › Dépenses de fonctionnement | 5 552 072 | 5 552 072 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 5 552 072 | 5 552 072 | 0 | 0 |
+| › Dépenses d’intervention | 30 077 123 | 30 077 123 | 0 | 0 |
+| › Transferts aux autres collectivités | 30 077 123 | 30 077 123 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 82 651 513 | 82 651 513 | 0 | 0 |
+| › Dépenses de personnel | 82 651 513 | 82 651 513 | 0 | 0 |
+| › Rémunérations d’activité | 59 162 027 | 59 162 027 | 0 | 0 |
+| › Cotisations et contributions sociales | 23 282 094 | 23 282 094 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 207 392 | 207 392 | 0 | 0 |
+| Total | 118 280 708 | 118 280 708 | 0 | 0 |
 <!-- /tableau -->
 
 La direction de la coopération de sécurité et de défense (DCSD) met en œuvre la coopération structurelle de la France avec les États partenaires en matière de sécurité internationale et des Français à l’étranger dans une logique de défense des intérêts français et d’influence à long terme. A l’origine centrée sur la seule coopération de défense, cette direction a depuis étendu ses actions aux domaines de la sécurité intérieure et de la sécurité civile. Les crédits budgétaires issus du P105 dédiés à cette coopération (action 5) s’élèvent hors titre 2 à 35,6 M€ et se décomposent pour 2025, hors masse salariale, en 30,1 M€ de crédits d’intervention et en 5,5 M€ de crédits de fonctionnement.
@@ -2613,14 +2613,14 @@ Concernant les véhicules blindés, les dépenses sont dédiées à l’entretie
 <!-- tableau id=p074-t263 pages=74 -->
 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 172 043 247 | 172 043 247 | 0 |  | 0 |
-| › Dépenses de personnel | 172 043 247 | 172 043 247 | 0 |  | 0 |
-| › Rémunérations d’activité | 139 088 800 | 139 088 800 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 30 291 927 | 30 291 927 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 662 520 | 2 662 520 | 0 |  | 0 |
-| Total | 172 043 247 | 172 043 247 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 172 043 247 | 172 043 247 | 0 | 0 |
+| › Dépenses de personnel | 172 043 247 | 172 043 247 | 0 | 0 |
+| › Rémunérations d’activité | 139 088 800 | 139 088 800 | 0 | 0 |
+| › Cotisations et contributions sociales | 30 291 927 | 30 291 927 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 662 520 | 2 662 520 | 0 | 0 |
+| Total | 172 043 247 | 172 043 247 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 08 du programme 105 a été créée dans le cadre du PLF 2025 suite au regroupement des effectifs et de la masse salariale sur le programme 105. Cette action est dédiée aux personnels concourant à la solidarité à l’égard des pays en voie de développement. Elle se substitue à l’action 08 du programme 209 qui est clôturée à compter du 1er janvier 2025.
@@ -2632,14 +2632,14 @@ L’action 08 du programme 105 a été créée dans le cadre du PLF 2025 suite a
 <!-- tableau id=p074-t542 pages=74 -->
 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 207 614 421 | 207 614 421 | 0 |  | 0 |
-| › Dépenses de personnel | 207 614 421 | 207 614 421 | 0 |  | 0 |
-| › Rémunérations d’activité | 168 644 826 | 168 644 826 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 37 860 707 | 37 860 707 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 108 888 | 1 108 888 | 0 |  | 0 |
-| Total | 207 614 421 | 207 614 421 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 207 614 421 | 207 614 421 | 0 | 0 |
+| › Dépenses de personnel | 207 614 421 | 207 614 421 | 0 | 0 |
+| › Rémunérations d’activité | 168 644 826 | 168 644 826 | 0 | 0 |
+| › Cotisations et contributions sociales | 37 860 707 | 37 860 707 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 108 888 | 1 108 888 | 0 | 0 |
+| Total | 207 614 421 | 207 614 421 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 09 du programme 105 a été créée dans le cadre du PLF 2025 suite au regroupement des effectifs et de la masse salariale sur le programme 105. Cette action est dédiée aux personnels concourant à l’action « Offre d’un service public de qualité aux français à l’étranger ». Elle se substitue à l’action 01 du programme 151 qui est clôturée à compter du 1er janvier 2025.
@@ -2654,14 +2654,14 @@ L’action 09 du programme 105 a été créée dans le cadre du PLF 2025 suite a
 <!-- tableau id=p075-t172 pages=75 -->
 10 – Personnel concourant à l'action "Instruction des demandes de visa"
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 64 408 720 | 64 408 720 | 0 |  | 0 |
-| › Dépenses de personnel | 64 408 720 | 64 408 720 | 0 |  | 0 |
-| › Rémunérations d’activité | 54 644 766 | 54 644 766 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 9 487 483 | 9 487 483 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 276 471 | 276 471 | 0 |  | 0 |
-| Total | 64 408 720 | 64 408 720 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 64 408 720 | 64 408 720 | 0 | 0 |
+| › Dépenses de personnel | 64 408 720 | 64 408 720 | 0 | 0 |
+| › Rémunérations d’activité | 54 644 766 | 54 644 766 | 0 | 0 |
+| › Cotisations et contributions sociales | 9 487 483 | 9 487 483 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 276 471 | 276 471 | 0 | 0 |
+| Total | 64 408 720 | 64 408 720 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 10 du programme 105 a été créée dans le cadre du PLF 2025 suite au regroupement des effectifs et de la masse salariale sur le programme 105. Cette action est dédiée aux personnels concourant à l’action « Instruction des demandes de visa ». Elle se substitue à l’action 03 du programme 151 qui est clôturée à compter du 1er janvier 2025.
@@ -4099,15 +4099,15 @@ Ces crédits, majoritairement utilisés par le réseau culturel et de coopérati
 <!-- tableau id=p112-t328 pages=112 -->
 02 – Coopération culturelle et promotion du français
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 75 569 580 | 75 569 580 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 26 521 625 | 26 521 625 | 0 |  | 0 |
-| › Subventions pour charges de service public | 26 521 625 | 26 521 625 | 0 |  | 0 |
-| › Dépenses d’intervention | 49 047 955 | 49 047 955 | 0 |  | 0 |
-| › Transferts aux ménages | 5 636 945 | 5 636 945 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 43 411 010 | 43 411 010 | 0 |  | 0 |
-| Total | 75 569 580 | 75 569 580 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 75 569 580 | 75 569 580 | 0 | 0 |
+| › Dépenses de fonctionnement | 26 521 625 | 26 521 625 | 0 | 0 |
+| › Subventions pour charges de service public | 26 521 625 | 26 521 625 | 0 | 0 |
+| › Dépenses d’intervention | 49 047 955 | 49 047 955 | 0 | 0 |
+| › Transferts aux ménages | 5 636 945 | 5 636 945 | 0 | 0 |
+| › Transferts aux autres collectivités | 43 411 010 | 43 411 010 | 0 | 0 |
+| Total | 75 569 580 | 75 569 580 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Sous-action 1 : « Langue française et diversité linguistique » (21 600 000 €)
@@ -4258,13 +4258,13 @@ Enfin, de nombreuses initiatives seront poursuivies dans le cadre d’un renforc
 <!-- tableau id=p117-t542 pages=117 -->
 03 – Objectifs de développement durable
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 769 355 | 1 769 355 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 769 355 | 1 769 355 | 0 |  | 0 |
-| › Transferts aux ménages | 1 394 355 | 1 394 355 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 375 000 | 375 000 | 0 |  | 0 |
-| Total | 1 769 355 | 1 769 355 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 769 355 | 1 769 355 | 0 | 0 |
+| › Dépenses d’intervention | 1 769 355 | 1 769 355 | 0 | 0 |
+| › Transferts aux ménages | 1 394 355 | 1 394 355 | 0 | 0 |
+| › Transferts aux autres collectivités | 375 000 | 375 000 | 0 | 0 |
+| Total | 1 769 355 | 1 769 355 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action est destinée aux postes situés dans des pays ne relevant pas de l’APD et qui financent néanmoins des actions relevant des objectifs de développement durable (ODD).
@@ -4312,16 +4312,16 @@ Cette dotation regroupe les crédits d’intervention mis en œuvre par le minis
 <!-- tableau id=p119-t172 pages=119 -->
 04 – Enseignement supérieur et recherche
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 107 869 959 | 107 869 959 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 077 263 | 8 077 263 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 694 131 | 4 694 131 | 0 |  | 0 |
-| › Subventions pour charges de service public | 3 383 132 | 3 383 132 | 0 |  | 0 |
-| › Dépenses d’intervention | 99 792 696 | 99 792 696 | 0 |  | 0 |
-| › Transferts aux ménages | 75 605 712 | 75 605 712 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 24 186 984 | 24 186 984 | 0 |  | 0 |
-| Total | 107 869 959 | 107 869 959 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 107 869 959 | 107 869 959 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 077 263 | 8 077 263 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 694 131 | 4 694 131 | 0 | 0 |
+| › Subventions pour charges de service public | 3 383 132 | 3 383 132 | 0 | 0 |
+| › Dépenses d’intervention | 99 792 696 | 99 792 696 | 0 | 0 |
+| › Transferts aux ménages | 75 605 712 | 75 605 712 | 0 | 0 |
+| › Transferts aux autres collectivités | 24 186 984 | 24 186 984 | 0 | 0 |
+| Total | 107 869 959 | 107 869 959 | 0 | 0 |
 <!-- /tableau -->
 
 Mobilisant le réseau de coopération (SCAC, IFRE-UMIFRE) ainsi que l’opérateur Campus France, la conduite de la stratégie d’influence en matière de coopération universitaire et scientifique s’articule autour de quatre axes principaux :
@@ -4422,12 +4422,12 @@ Enfin, le ministère s’efforcera de préserver les moyens alloués au financem
 <!-- tableau id=p124-t172 pages=124 -->
 05 – Agence pour l'enseignement français à l'étranger
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 440 828 726 | 440 828 726 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 440 828 726 | 440 828 726 | 0 |  | 0 |
-| › Subventions pour charges de service public | 440 828 726 | 440 828 726 | 0 |  | 0 |
-| Total | 440 828 726 | 440 828 726 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 440 828 726 | 440 828 726 | 0 | 0 |
+| › Dépenses de fonctionnement | 440 828 726 | 440 828 726 | 0 | 0 |
+| › Subventions pour charges de service public | 440 828 726 | 440 828 726 | 0 | 0 |
+| Total | 440 828 726 | 440 828 726 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action est dédiée à la subvention pour charges de service public (SCSP) de l’Agence pour l’enseignement français à l’étranger (AEFE).
@@ -5558,15 +5558,15 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p158-t213 pages=158 -->
 01 – Offre d'un service public de qualité aux Français à l'étranger
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 39 247 100 | 39 650 800 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 18 827 100 | 19 172 600 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 18 827 100 | 19 172 600 | 0 |  | 0 |
-| › Dépenses d’intervention | 20 420 000 | 20 478 200 | 0 |  | 0 |
-| › Transferts aux ménages | 16 500 000 | 16 500 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 920 000 | 3 978 200 | 0 |  | 0 |
-| Total | 39 247 100 | 39 650 800 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 39 247 100 | 39 650 800 | 0 | 0 |
+| › Dépenses de fonctionnement | 18 827 100 | 19 172 600 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 18 827 100 | 19 172 600 | 0 | 0 |
+| › Dépenses d’intervention | 20 420 000 | 20 478 200 | 0 | 0 |
+| › Transferts aux ménages | 16 500 000 | 16 500 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 920 000 | 3 978 200 | 0 | 0 |
+| Total | 39 247 100 | 39 650 800 | 0 | 0 |
 <!-- /tableau -->
 
 Les dépenses de l’action 1 «  Offre d’un service public de qualité aux Français à l’étranger » comprennent un volet fonctionnement et un volet intervention. Cette action comprend 5 pôles distinguant les grands domaines de l’administration consulaire : Assemblée des Français de l’étranger, fonctionnement du service public consulaire, modernisation de l’administration consulaire, affaires sociales et élections.
@@ -5867,12 +5867,12 @@ Une expérimentation du « Pass enfants langue française » (PELF) a été lanc
 <!-- tableau id=p168-t172 pages=168 -->
 03 – Instruction des demandes de visa
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 780 000 | 3 780 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 780 000 | 3 780 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 780 000 | 3 780 000 | 0 |  | 0 |
-| Total | 3 780 000 | 3 780 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 780 000 | 3 780 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 780 000 | 3 780 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 780 000 | 3 780 000 | 0 | 0 |
+| Total | 3 780 000 | 3 780 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 3 « Instruction des demandes de visas » porte les crédits de titre 2 destinés à la sous-direction de la politique des visas (SDPV) et aux agents chargés de l’instruction des demandes de visas dans le réseau consulaire. Depuis 2022, elle comprend aussi la gestion des « Frais de justice de contentieux pour refus de visa ».

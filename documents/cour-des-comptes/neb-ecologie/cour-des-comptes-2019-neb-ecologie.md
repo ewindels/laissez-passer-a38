@@ -222,23 +222,23 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à
 <!-- tableau id=p013-t376 pages=13 -->
 périmètre constant
 
-| (en M€) | (en M€) | LFI 2019 | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › Évolution › Périmètre › courant | Autorisations d’engagements › Évolution › Périmètre › constant | LFI 2019 | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2018 | Crédits de paiement › LFI 2018 | Crédits de paiement › Évolution › Périmètre › courant | Crédits de paiement › Évolution › Périmètre › constant |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P 113 |  |  | 164,10 |  | 147,81 | 11,02 % | 11,02 % |  | 159,90 |  | 147,81 | 8,17 % | 8,17 % |
-| P 159 |  |  | 513,00 |  | 516,14 | - 0,61 % | - 0,57 % |  | 513,00 |  | 515,13 | - 0,41 % | - 0,38 % |
-| P 174 |  |  | 996,13 |  | 426,52 | 133,54 % | - 6,19 % |  | 996,13 |  | 426,52 | 133,54 % | - 6,19 % |
-| P 181 |  |  | 838,33 |  | 849,35 | - 1,29 % | - 1,29 % |  | 832,80 |  | 839,12 | - 0,75 % | - 0,75 % |
-|  | dont HT2 |  | 791,88 |  | 803,47 | - 1,44 % | - 1,44 % |  | 786,36 |  | 793,24 | - 0,86 % | - 0,86 % |
-|  | dont T2 |  | 46,45 |  | 45,89 | 1,22 % | 1,22 % |  | 46,45 |  | 45,89 | 1,22 % | 1,22 % |
-| P 203 |  |  | 3 365,60 |  | 3 209,09 | 4,87 % | 5,37 % |  | 3 193,64 |  | 3 141,52 | 1,66 % | 2,16 % |
-| P 205 |  |  | 163,06 |  | 158,12 | 3,12 % | 3,88 % |  | 157,34 |  | 158,12 | - 0,49 % | 0,2 % |
-| P 217 |  |  | 2 955,85 |  | 2 994,05 | - 1,27 % | - 0,82 % |  | 2 993,35 |  | 2 037,03 | - 1,44 % | - 0,99 % |
-|  | dont HT2 |  | 189,96 |  | 205,63 | - 7,62 % | - 0,99 % |  | 227,46 |  | 248,62 | - 8,51% | - 3,03 % |
-|  | dont T2 |  | 2 765,90 |  | 2788,42 | - 0,80 % | - 0,80 % |  | 2765,90 |  | 2 788,42 | - 0,80 % | - 0,80 % |
-| P 345 |  |  | 3 297,50 |  | 3 043,92 | 8,33 % | 8,33 % |  | 3 319,36 |  | 3 043,92 | 9,04 % | 9,04 % |
-| Total Mission |  |  | 12 293,57 |  | 11 345,00 | 8,36 % | 3,30 % |  | 12 165,52 |  | 11 309,18 | 7,57 % | 2,49 % |
-| dont HT2 |  |  | 9 481,23 |  | 8 510,69 | 11,40 % | 4,66 % |  | 9 353,18 |  | 8 474,87 | 10,36 % | 3,59 % |
-| dont T2 |  |  | 2 812,34 |  | 2 834,30 | - 0,77 % | - 0,77 % |  | 2 812,34 |  | 2 834,30 | - 0,77 % | - 0,77 % |
+| (en M€) | (en M€) | LFI 2019 | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › Évolution › Périmètre › courant | Autorisations d’engagements › Évolution › Périmètre › constant | LFI 2019 | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2018 | Crédits de paiement › Évolution › Périmètre › courant | Crédits de paiement › Évolution › Périmètre › constant |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P 113 |  |  | 164,10 | 147,81 | 11,02 % | 11,02 % |  | 159,90 | 147,81 | 8,17 % | 8,17 % |
+| P 159 |  |  | 513,00 | 516,14 | - 0,61 % | - 0,57 % |  | 513,00 | 515,13 | - 0,41 % | - 0,38 % |
+| P 174 |  |  | 996,13 | 426,52 | 133,54 % | - 6,19 % |  | 996,13 | 426,52 | 133,54 % | - 6,19 % |
+| P 181 |  |  | 838,33 | 849,35 | - 1,29 % | - 1,29 % |  | 832,80 | 839,12 | - 0,75 % | - 0,75 % |
+|  | dont HT2 |  | 791,88 | 803,47 | - 1,44 % | - 1,44 % |  | 786,36 | 793,24 | - 0,86 % | - 0,86 % |
+|  | dont T2 |  | 46,45 | 45,89 | 1,22 % | 1,22 % |  | 46,45 | 45,89 | 1,22 % | 1,22 % |
+| P 203 |  |  | 3 365,60 | 3 209,09 | 4,87 % | 5,37 % |  | 3 193,64 | 3 141,52 | 1,66 % | 2,16 % |
+| P 205 |  |  | 163,06 | 158,12 | 3,12 % | 3,88 % |  | 157,34 | 158,12 | - 0,49 % | 0,2 % |
+| P 217 |  |  | 2 955,85 | 2 994,05 | - 1,27 % | - 0,82 % |  | 2 993,35 | 2 037,03 | - 1,44 % | - 0,99 % |
+|  | dont HT2 |  | 189,96 | 205,63 | - 7,62 % | - 0,99 % |  | 227,46 | 248,62 | - 8,51% | - 3,03 % |
+|  | dont T2 |  | 2 765,90 | 2788,42 | - 0,80 % | - 0,80 % |  | 2765,90 | 2 788,42 | - 0,80 % | - 0,80 % |
+| P 345 |  |  | 3 297,50 | 3 043,92 | 8,33 % | 8,33 % |  | 3 319,36 | 3 043,92 | 9,04 % | 9,04 % |
+| Total Mission |  |  | 12 293,57 | 11 345,00 | 8,36 % | 3,30 % |  | 12 165,52 | 11 309,18 | 7,57 % | 2,49 % |
+| dont HT2 |  |  | 9 481,23 | 8 510,69 | 11,40 % | 4,66 % |  | 9 353,18 | 8 474,87 | 10,36 % | 3,59 % |
+| dont T2 |  |  | 2 812,34 | 2 834,30 | - 0,77 % | - 0,77 % |  | 2 812,34 | 2 834,30 | - 0,77 % | - 0,77 % |
 <!-- /tableau -->
 
 Source : Cour des comptes. La mission fait l’objet, en LFI pour 2019, d’une mesure appliquée à l’ensemble des ministères civils : la fin de la facturation des loyers budgétaires fait l’objet d’un débasage à hauteur de 16,9 M€ pour la mission.
@@ -375,19 +375,19 @@ Les annulations en gestion en 2019 ont été portées par la LFR. Un décret de 
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 21 -->
 
 <!-- tableau id=p021-t147 pages=21 -->
-| Tableau n° 4 : Annulations et ouvertures par programme en LFR › En M€ et en % | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › AE |  | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P113 | -4,91 M€ |  |  | -9,09 M€ |  | -3,0% |  |  | -5,7% |  | -2,7% |  |  | -5,1% |
-| › P159 | -5,69 M€ |  |  | -5,94 M€ |  | -1,1% |  |  | -1,2% |  | -1,1% |  |  | -1,2% |
-| ›› P174 | 83,71 M€ |  |  | 132,01 M€ |  | 8,4% |  |  | 13,3% |  | 7,1% |  |  | 10,7% |
-| ›› P181 | -35,49 M€ |  |  | -19,28 M€ |  | -4,5% |  |  | -2,5% |  | -4,5% |  |  | -2,4% |
-| ›› P203 | -182,93 M€ |  |  | -100,78 M€ |  | -5,4% |  |  | -3,2% |  | -3,0% |  |  | -1,9% |
-| ››› P205 | -3,63 M€ |  |  | -4,30 M€ |  | -2,2% |  |  | -2,7% |  | -2,1% |  |  | -2,7% |
-| ››› P217 | 0,00 M€ |  |  | -7,00 M€ |  | 0,0% |  |  | -3,1% |  | 0,0% |  |  | -3,0% |
-| ››› P345 | 70,54 M€ |  |  | -66,08 M€ |  | 2,1% |  |  | -2,0% |  | 1,8% |  |  | -2,0% |
-| › Total 2019 | -78,41 M€ |  |  | -80,46 M€ |  | -0,8% |  |  | -0,9% |  | -0,6% |  |  | -0,7% |
-| Dont annulations en LFR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | -232,65 M€ |  |  | -212,47 M€ |  | -2,5% |  |  | -2,3% |  | -1,8% |  |  | -1,8% |
+| Tableau n° 4 : Annulations et ouvertures par programme en LFR › En M€ et en % | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › AE |  | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P113 | -4,91 M€ |  | -9,09 M€ |  | -3,0% |  | -5,7% |  | -2,7% |  | -5,1% |
+| › P159 | -5,69 M€ |  | -5,94 M€ |  | -1,1% |  | -1,2% |  | -1,1% |  | -1,2% |
+| ›› P174 | 83,71 M€ |  | 132,01 M€ |  | 8,4% |  | 13,3% |  | 7,1% |  | 10,7% |
+| ›› P181 | -35,49 M€ |  | -19,28 M€ |  | -4,5% |  | -2,5% |  | -4,5% |  | -2,4% |
+| ›› P203 | -182,93 M€ |  | -100,78 M€ |  | -5,4% |  | -3,2% |  | -3,0% |  | -1,9% |
+| ››› P205 | -3,63 M€ |  | -4,30 M€ |  | -2,2% |  | -2,7% |  | -2,1% |  | -2,7% |
+| ››› P217 | 0,00 M€ |  | -7,00 M€ |  | 0,0% |  | -3,1% |  | 0,0% |  | -3,0% |
+| ››› P345 | 70,54 M€ |  | -66,08 M€ |  | 2,1% |  | -2,0% |  | 1,8% |  | -2,0% |
+| › Total 2019 | -78,41 M€ |  | -80,46 M€ |  | -0,8% |  | -0,9% |  | -0,6% |  | -0,7% |
+| Dont annulations en LFR |  |  |  |  |  |  |  |  |  |  |  |
+| › | -232,65 M€ |  | -212,47 M€ |  | -2,5% |  | -2,3% |  | -1,8% |  | -1,8% |
 <!-- /tableau -->
 
 Source : Cour des comptes.

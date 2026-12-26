@@ -8830,10 +8830,10 @@ Soutien aux établissements d’enseignements supérieur et insertion profession
 <!-- tableau id=p254-t207 pages=254 -->
 ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 259 196 522 |  |  | 259 196 522 | 591 |  |  |  | 263 864 272 |  | 263 864 863 |
-| Crédits de paiement 230 572 029 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 230 572 029 |  |  | 591 |  | 221 124 319 |  | 221 124 910 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 259 196 522 | 259 196 522 | 591 |  | 263 864 272 | 263 864 863 |
+| Crédits de paiement 230 572 029 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 230 572 029 |  | 591 | 221 124 319 | 221 124 910 |
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT

@@ -1975,44 +1975,44 @@ Construction de l’indicateur : le pourcentage d’AFS (respectivement de CP) a
 Finalité : la convention d’objectifs et de gestion (COG) conclue entre l’État et l’assurance maladie pour la période 2014-2017 a défini des plans d’action nationaux pour renforcer la prévention de trois risques : les troubles musculo-squelettiques (TMS), l’exposition à certains facteurs cancérigènes et le risque de chute dans la construction. Ces plans définissent un socle d’actions communes, au niveau régional. Leur mise en œuvre s’appuie sur des partenariats renforcés avec les autres acteurs de la prévention.
 
 <!-- tableau id=p050-t184 pages=50 -->
-| P rogramme | I di t n caeur › Données | I di t n caeur › Données | Réalisée | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 › Cible | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2015 › Réalisée | Valeur de l’indicateur › 2015 | Valeur de l’indicateur › 2015 › Cibles | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2016 › Réalisée | Valeur de l’indicateur › 2016 | Valeur de l’indicateur › 2016 › Cible | Valeur de l’indicateur | Valeur de l’indicateur › 2017 › Cible | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Réduire les troubles musculo-squelettiques (TMS) | % d’établissements inscrits |  | 53 |  |  |  | 82 |  |  |  | 89 |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 30 |  |  |  | 75 |  |  |  | 90 |  |  |  |  |
-| › | % d’établissements dont l’étape 1 (risques identifiés) est validée |  | 24 |  |  |  | 67 |  |  |  | 81 |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 25 |  |  |  | 70 |  |  |  | 85 |  |  |  |  |
-| › | % d’établissements dont l’étape 2 (priorités d’actions définies) est validée |  |  |  |  |  | 27 |  |  |  | 56 |  |  |  |  |  |  | Réduction de 5 % |
-| + |  |  |  |  |  |  |  |  |  | 55 |  |  |  | 65 |  | 80 |  | de l’écart de |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | sinistralité entre le panel et les |
-| › | % d’établissements dont l’étape 3 (plan d’action défini) est validée |  |  |  |  |  | 6 |  |  |  | 27 |  |  |  |  |  |  |  |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | autres entreprises |
-| › |  |  |  |  |  |  |  |  |  | 40 |  |  |  | 50 |  | 80 |  |  |
-| › | % d’établissements dont l’étape 4 (évaluation) est validée |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 50 |  |  |
-| ›› Prévention des cancérogènes, mutagènes et reprotoxiques (CMR) | 2014 : état des lieux 2015-2017 : maîtrise du risque CMR dans les 4 secteurs d’activité ciblés | Pressing (% SE) | 100 |  |  |  | 36 |  |  |  | 49 |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 100 |  |  |  | 30 |  |  |  | 40 |  | 60 |  |  |
-| ›› |  | Chaudronnerie (% SE) | 85 |  | 75 |  | 21 |  | 20 |  | 38 |  | 40 |  | 60 |  |  | Au moins la |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | moitié des |
-| ›› |  | Centre de contrôle technique (% SE) | 105 |  |  |  | 27 |  |  |  | 50 |  |  |  |  |  |  | entreprises |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | maîtrisentle |
-| › |  |  |  |  |  | 100 |  |  |  | 30 |  |  |  | 40 |  | 60 |  | risqueselonles |
-| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | critères préétablis |
-| ›› |  | Polyester stratifié (% SE) | 90 |  |  |  | 78 |  |  |  | 53 |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 75 |  |  |  | 60 |  |  |  | 40 |  | 60 |  |  |
-| ›› Prévention des chutes dans la construction | Nombre de MOA mobilisés sur le programme |  | - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Amener les |
-| ›› |  |  |  |  |  | 500 |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | acteurs de la |
-| ››› | Nombre de représentants de MOA formés |  |  |  |  |  | 1493 |  |  |  |  |  |  |  |  |  |  | construction à |
-| + |  |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  |  | prendre en |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | compte et à |
-| ››› | Nombre d'opérations lancées en cumul depuis le 01/01/2014 |  |  |  |  |  |  |  |  |  | 544 |  |  |  |  |  |  | développer la |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | prévention des |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  | 500 |  |  |  |  |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | chutes (de plain-iedetde |
-| ››› | Nombre d'opérations lancées sur l’année en cours |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | p hauteur) dans la |
-| ››› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 500 |  |  |
-| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | construction |
+| P rogramme | I di t n caeur › Données | I di t n caeur › Données | Réalisée | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 › Cible | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2015 › Réalisée | Valeur de l’indicateur › 2015 | Valeur de l’indicateur › 2015 › Cibles | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2016 › Réalisée | Valeur de l’indicateur › 2016 | Valeur de l’indicateur › 2016 › Cible | Valeur de l’indicateur | Valeur de l’indicateur › 2017 › Cible | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Réduire les troubles musculo-squelettiques (TMS) | % d’établissements inscrits |  | 53 |  |  | 82 |  |  |  | 89 |  |  |  |  |  |  |
+| + |  |  |  |  | 30 |  |  |  | 75 |  |  |  | 90 |  |  |  |
+| › | % d’établissements dont l’étape 1 (risques identifiés) est validée |  | 24 |  |  | 67 |  |  |  | 81 |  |  |  |  |  |  |
+| + |  |  |  |  | 25 |  |  |  | 70 |  |  |  | 85 |  |  |  |
+| › | % d’établissements dont l’étape 2 (priorités d’actions définies) est validée |  |  |  |  | 27 |  |  |  | 56 |  |  |  |  |  | Réduction de 5 % |
+| + |  |  |  |  |  |  |  |  | 55 |  |  |  | 65 |  | 80 | de l’écart de |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | sinistralité entre le panel et les |
+| › | % d’établissements dont l’étape 3 (plan d’action défini) est validée |  |  |  |  | 6 |  |  |  | 27 |  |  |  |  |  |  |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | autres entreprises |
+| › |  |  |  |  |  |  |  |  | 40 |  |  |  | 50 |  | 80 |  |
+| › | % d’établissements dont l’étape 4 (évaluation) est validée |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 50 |  |
+| ›› Prévention des cancérogènes, mutagènes et reprotoxiques (CMR) | 2014 : état des lieux 2015-2017 : maîtrise du risque CMR dans les 4 secteurs d’activité ciblés | Pressing (% SE) | 100 |  |  | 36 |  |  |  | 49 |  |  |  |  |  |  |
+| + |  |  |  |  | 100 |  |  |  | 30 |  |  |  | 40 |  | 60 |  |
+| ›› |  | Chaudronnerie (% SE) | 85 | 75 |  | 21 |  | 20 |  | 38 |  | 40 |  | 60 |  | Au moins la |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | moitié des |
+| ›› |  | Centre de contrôle technique (% SE) | 105 |  |  | 27 |  |  |  | 50 |  |  |  |  |  | entreprises |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | maîtrisentle |
+| › |  |  |  |  | 100 |  |  |  | 30 |  |  |  | 40 |  | 60 | risqueselonles |
+| › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | critères préétablis |
+| ›› |  | Polyester stratifié (% SE) | 90 |  |  | 78 |  |  |  | 53 |  |  |  |  |  |  |
+| + |  |  |  |  | 75 |  |  |  | 60 |  |  |  | 40 |  | 60 |  |
+| ›› Prévention des chutes dans la construction | Nombre de MOA mobilisés sur le programme |  | - |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Amener les |
+| ›› |  |  |  |  | 500 |  |  |  |  |  |  |  |  |  |  |  |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | acteurs de la |
+| ››› | Nombre de représentants de MOA formés |  |  |  |  | 1493 |  |  |  |  |  |  |  |  |  | construction à |
+| + |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  | prendre en |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | compte et à |
+| ››› | Nombre d'opérations lancées en cumul depuis le 01/01/2014 |  |  |  |  |  |  |  |  | 544 |  |  |  |  |  | développer la |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | prévention des |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  | 500 |  |  |  |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | chutes (de plain-iedetde |
+| ››› | Nombre d'opérations lancées sur l’année en cours |  |  |  |  |  |  |  |  |  |  |  |  |  |  | p hauteur) dans la |
+| ››› |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 500 |  |
+| ›› |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | construction |
 <!-- /tableau -->
 
 Source : Direction des risques professionnels – CNAMTS.

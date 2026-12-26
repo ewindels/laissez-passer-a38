@@ -97,13 +97,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Remboursements et dégrèvements |  | Ministre de l’économie, des finances | 55.038.000.000 |  | 55.038.000.000 |  |
-|  | d’impôts d’État (crédits évaluatifs) |  | et de l’industrie |  |  |  |  |
-|  | Remboursements et dégrèvements |  | Ministre de l’économie, des finances | 13.340.000.000 |  | 13.340.000.000 |  |
-|  | d’impôts locaux (crédits évaluatifs) |  | et de l’industrie |  |  |  |  |
-|  | Totaux |  |  |  | 68.378.000.000 |  | 68.378.000.000 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Remboursements et dégrèvements | Ministre de l’économie, des finances | 55.038.000.000 |  | 55.038.000.000 |  |
+| d’impôts d’État (crédits évaluatifs) | et de l’industrie |  |  |  |  |
+| Remboursements et dégrèvements | Ministre de l’économie, des finances | 13.340.000.000 |  | 13.340.000.000 |  |
+| d’impôts locaux (crédits évaluatifs) | et de l’industrie |  |  |  |  |
+| Totaux |  |  | 68.378.000.000 |  | 68.378.000.000 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -788,11 +788,11 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 <!-- tableau id=p024-t325 pages=24 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 55.038.000.000 |  | 55.038.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 55.038.000.000 |  | 55.038.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 55.038.000.000 |  | 55.038.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 55.038.000.000 |  | 55.038.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1353,11 +1353,11 @@ Années
 <!-- tableau id=p038-t314 pages=38 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 13.340.000.000 |  | 13.340.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 13.340.000.000 |  | 13.340.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 13.340.000.000 |  | 13.340.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 13.340.000.000 |  | 13.340.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

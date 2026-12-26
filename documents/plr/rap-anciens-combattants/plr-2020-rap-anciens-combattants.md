@@ -1007,12 +1007,12 @@ La formation professionnelle des VS incorporés au 1er RSMV au cours de l’exer
 <!-- tableau id=p030-t246 pages=30 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea u | Description | AE › LFI | AE › Prévision FDC/ADP du PAP | AE › Engagements hors TF | AE › Engagements hors TF | AE › Écart Utilisation / Prévisions | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consommation | CP › Écart Consommation / Prévisions | Volume | Unité d'œuvre | Ratio |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | -1 | -2 |  | -3 |  | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
-| › OB | Formation et soutien formation | 1 800 000 | 1 300 000 |  | 3 572 064 |  | 472 063 | 1 800 000 | 1 300 000 | 3 151 524 | 51 524 | 1 091 | Nbre volontaire | 2 888 |
-| › OB | Rayonnement et recrutement | 700 000 |  |  | 1 041 665 |  | 341665 | 700 000 |  | 740 880 | 40 880 | 1 091 | Nbre volontaire | 679 |
-|  | Total | 2 500 000 | 1 300 000 |  | 4 613 728 |  | 813 728 | 2 500 000 | 1 300 000 | 3 892 404 | 92 404 |  |  |  |
+| Nivea u | Description | AE › LFI | AE › Prévision FDC/ADP du PAP | AE › Engagements hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consommation | CP › Écart Consommation / Prévisions | Volume | Unité d'œuvre | Ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
+| › OB | Formation et soutien formation | 1 800 000 | 1 300 000 | 3 572 064 | 472 063 | 1 800 000 | 1 300 000 | 3 151 524 | 51 524 | 1 091 | Nbre volontaire | 2 888 |
+| › OB | Rayonnement et recrutement | 700 000 |  | 1 041 665 | 341665 | 700 000 |  | 740 880 | 40 880 | 1 091 | Nbre volontaire | 679 |
+|  | Total | 2 500 000 | 1 300 000 | 4 613 728 | 813 728 | 2 500 000 | 1 300 000 | 3 892 404 | 92 404 |  |  |  |
 <!-- /tableau -->
 
 ### Commentaires

@@ -2633,21 +2633,21 @@ Source : MEN-DEPP Champ : Public. France métropolitaine + DOM
 <!-- tableau id=p088-t506 pages=88 -->
 Les enseignants* dans le programme du second degré public en janvier 2010 :
 
-| France métropolitaine et DOM | France métropolitaine et DOM | Collèges | Collèges | LEGT & post-bac | LEGT & post-bac | LP & apprentissage | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers second degré | Total second degré |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agrégés et chaires supérieures |  |  | 8 702 |  | 38 304 |  | 261 | 80 | 1 377 | 487 | 49 211 |
-| Certifiés et assimilés |  |  | 146 865 |  | 77 713 |  | 4 495 | 867 | 11 036 | 1 992 | 242 968 |
-| Professeurs de lycée professionnel |  |  | 370 |  | 2 314 |  | 50 408 | 3 237 | 1 485 | 1 928 | 59 742 |
-| Adjoints et chargés enseignement |  |  | 1 460 |  | 459 |  | 268 | 11 | 89 | 22 | 2 309 |
-| PEGC |  |  | 5 871 |  | 5 |  | 13 | 16 | 169 | 70 | 6 144 |
-| Professeurs des écoles |  |  | 1 086 |  | 9 |  | 32 | 8 157 | 19 | 138 | 9 441 |
-| Instituteurs |  |  | 17 |  | 0 |  | 0 | 95 |  | 1 | 113 |
-|  | Total titulaires |  | 164 371 |  | 118 804 |  | 55 477 | 12 463 | 14 175 | 4 638 | 369 928 |
-| Maîtres auxiliaires |  |  | 115 |  | 36 |  | 35 | 22 | 2 067 | 8 | 2 283 |
-| Enseignants contractuels |  |  | 2 684 |  | 1 751 |  | 4 157 | 1 108 | 6 133 | 924 | 16 757 |
-| Autres non titulaires |  |  | 2 |  | 18 |  | 11 | 5 | 4 | 0 | 40 |
-|  | Total non-titulaires |  | 2 801 |  | 1 805 |  | 4 203 | 1 135 | 8 204 | 932 | 19 080 |
-| Total second degré |  |  | 167 172 |  | 120 609 |  | 59 680 | 13 598 | 22 379 | 5 570 | 389 008 |
+| France métropolitaine et DOM | France métropolitaine et DOM | Collèges | LEGT & post-bac | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers second degré | Total second degré |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agrégés et chaires supérieures |  | 8 702 | 38 304 | 261 | 80 | 1 377 | 487 | 49 211 |
+| Certifiés et assimilés |  | 146 865 | 77 713 | 4 495 | 867 | 11 036 | 1 992 | 242 968 |
+| Professeurs de lycée professionnel |  | 370 | 2 314 | 50 408 | 3 237 | 1 485 | 1 928 | 59 742 |
+| Adjoints et chargés enseignement |  | 1 460 | 459 | 268 | 11 | 89 | 22 | 2 309 |
+| PEGC |  | 5 871 | 5 | 13 | 16 | 169 | 70 | 6 144 |
+| Professeurs des écoles |  | 1 086 | 9 | 32 | 8 157 | 19 | 138 | 9 441 |
+| Instituteurs |  | 17 | 0 | 0 | 95 |  | 1 | 113 |
+|  | Total titulaires | 164 371 | 118 804 | 55 477 | 12 463 | 14 175 | 4 638 | 369 928 |
+| Maîtres auxiliaires |  | 115 | 36 | 35 | 22 | 2 067 | 8 | 2 283 |
+| Enseignants contractuels |  | 2 684 | 1 751 | 4 157 | 1 108 | 6 133 | 924 | 16 757 |
+| Autres non titulaires |  | 2 | 18 | 11 | 5 | 4 | 0 | 40 |
+|  | Total non-titulaires | 2 801 | 1 805 | 4 203 | 1 135 | 8 204 | 932 | 19 080 |
+| Total second degré |  | 167 172 | 120 609 | 59 680 | 13 598 | 22 379 | 5 570 | 389 008 |
 <!-- /tableau -->
 
 * Personnes physiques et non ETP Source : MEN – DEPP - fichiers de paye Champ : Public. France métropolitaine + DOM
@@ -4495,13 +4495,13 @@ Droits d’auteur : 0,59 M€ - Dépenses de fonctionnement L’utilisation des 
 De nouveaux accords couvrant la période 2009-2011 ont été signés le 4 décembre 2009 avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et, d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles. Renouvelables par tacite reconduction, ces accords prévoient que ces droits sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives. Par ailleurs, des négociations sont en cours pour renouveler les accords avec le CFC s’agissant des livres, de la musique imprimée et des publications périodiques et avec la société des Arts Visuels Associés (AVA) s’agissant des arts visuels. A ce stade, il est prévu un montant des contributions sur le programme de 0,59 M€, réparti comme suit :
 
 <!-- tableau id=p148-t292 pages=148 -->
-| Actions | Montant programmé en 2011 | Montant programmé en 2011 |
-| --- | --- | --- |
-| Action 01 Enseignement en collège |  | 0,34 M€ |
-| › Action 02 Enseignement général et technologique en lycée |  | 0,15 M€ |
-| › Action 03 Enseignement professionnel |  | 0,07 M€ |
-| › Action 05 Enseignement post-baccalauréat |  | 0,03 M€ |
-| TOTAL |  | 0,59 M€ |
+| Actions | Montant programmé en 2011 |
+| --- | --- |
+| Action 01 Enseignement en collège | 0,34 M€ |
+| › Action 02 Enseignement général et technologique en lycée | 0,15 M€ |
+| › Action 03 Enseignement professionnel | 0,07 M€ |
+| › Action 05 Enseignement post-baccalauréat | 0,03 M€ |
+| TOTAL | 0,59 M€ |
 <!-- /tableau -->
 
 <!-- p. 149 -->

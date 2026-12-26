@@ -1100,13 +1100,13 @@ péen ; c’est le cas d’EDF (+24,2 % vs. +3,3 % pour l’indice sectoriel)
 <!-- tableau id=p026-t502 pages=26 -->
 Composition sectorielle du portefeuille coté
 
-|  | Portefeuille coté APE | Énergie et mines | Aéronautique défense | Transport aérien et infrastructures | Transport aérien et infrastructures | Télécom | Automobile | Services financiers |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 30 juin 2018 | 100,0 % | 49,2 % | 26,7 % |  | 13,1 % | 6,6 % | 4,2 % | 0,2 % |
-| 31 décembre 2017 | 100,0 % | 49,8 % | 24,6 % |  | 12,6 % | 7,4 % | 5,4 % | 0,2 % |
-| 31 décembre 2016 | 100,0 % | 45,7 % | 24,7 % |  | 9,2 % | 8,8 % | 11,4 % | 0,2 % |
-| 31 décembre 2015 | 100,0 % | 51,8 % | 20,0 % |  | 8,7 % | 8,4 % | 10,9 % | 0,2 % |
-| 31 décembre 2014 | 100,0 % | 66,6 % | 14,3 % |  | 7,2 % | 6,7 % | 5,1 % | 0,2 % |
+|  | Portefeuille coté APE | Énergie et mines | Aéronautique défense | Transport aérien et infrastructures | Télécom | Automobile | Services financiers |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30 juin 2018 | 100,0 % | 49,2 % | 26,7 % | 13,1 % | 6,6 % | 4,2 % | 0,2 % |
+| 31 décembre 2017 | 100,0 % | 49,8 % | 24,6 % | 12,6 % | 7,4 % | 5,4 % | 0,2 % |
+| 31 décembre 2016 | 100,0 % | 45,7 % | 24,7 % | 9,2 % | 8,8 % | 11,4 % | 0,2 % |
+| 31 décembre 2015 | 100,0 % | 51,8 % | 20,0 % | 8,7 % | 8,4 % | 10,9 % | 0,2 % |
+| 31 décembre 2014 | 100,0 % | 66,6 % | 14,3 % | 7,2 % | 6,7 % | 5,1 % | 0,2 % |
 <!-- /tableau -->
 
 ###### ADAPTATION DE LA POLITIQUE DE DIVIDENDES AUX ENJEUX DES ENTREPRISES

@@ -1578,10 +1578,10 @@ Le programme d’achat exécuté en 2011 comprend l’acquisition d’un systèm
 Pour faire face aux catastrophes naturelles et assurer les opérations de sauvetage - déblaiement, le programme d’investissement réalisé en 2011 a notamment permis l’acquisition d’un châssis poids lourds et de divers équipements. ACTION n° 03 : Secours à personne par hélicoptère
 
 <!-- tableau id=p048-t523 pages=48 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 23 208 958 | 35 353 467 | 58 562 425 | 26 292 453 | 43 545 043 | 69 837 496 |
-| Crédits de paiement EFFECTIFS |  | 23 208 958 | 42 259 931 | 65 468 889 | 26 292 453 | 23 950 315 | 50 242 768 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 23 208 958 | 35 353 467 | 58 562 425 | 26 292 453 | 43 545 043 | 69 837 496 |
+| Crédits de paiement EFFECTIFS | 23 208 958 | 42 259 931 | 65 468 889 | 26 292 453 | 23 950 315 | 50 242 768 |
 <!-- /tableau -->
 
 Les 290 ETPT de l’action 3 se composent des personnels du groupement d’hélicoptères de Nîmes et des 22 bases d’hélicoptères, soit 219 personnels techniques, 1 personnel administratif, 13 ouvriers d’État, 24 personnels de la catégorie « Hauts-fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 33 agents du corps d’encadrement et d’application de la police nationale.
@@ -1730,10 +1730,10 @@ Ces dépenses sont relatives à l'acquisition de véhicules légers tout terrain
 - 1 camion frigo : 0,06 M€. Par ailleurs, on note une annulation de 0,8 M€ correspondant à des réserves de crédits (créées à l’occasion de la bascule d’ACCORD vers CHORUS) concernant des marchés immobiliers imputées par erreur sur l’action 4. ACTION n° 05 : Pilotage de la politique de sécurité civile
 
 <!-- tableau id=p052-t531 pages=52 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 17 776 753 | 0 | 17 776 753 | 16 474 723 | 26 865 | 16 501 588 |
-| Crédits de paiement EFFECTIFS |  | 17 776 753 | 0 | 17 776 753 | 16 474 723 | 26 865 | 16 501 588 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 17 776 753 | 0 | 17 776 753 | 16 474 723 | 26 865 | 16 501 588 |
+| Crédits de paiement EFFECTIFS | 17 776 753 | 0 | 17 776 753 | 16 474 723 | 26 865 | 16 501 588 |
 <!-- /tableau -->
 
 L’action 5 « Pilotage et mise en œuvre de la politique de sécurité civile », créée à la suite du transfert sur le programme 161 des ETPT du programme 128 compte 286 ETPT, composés de 122 personnels administratifs, 75 personnels techniques, 85 ouvriers d’État, 2 personnels de la catégorie « Hauts-fonctionnaires, corps de conception et de direction et corps de commandement » et 2 agents du corps d’encadrement et d’application de la police nationale. Ces agents sont répartis de la manière suivante au sein des services de la sécurité civile :
@@ -2446,9 +2446,9 @@ Si les colonnes curatives sont à la hausse, cela peut signifier une erreur d’
 <!-- tableau id=p073-t548 pages=73 -->
 INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-| (du point de vue du citoyen) | (du point de vue du citoyen) |
-| --- | --- |
-|  | indicateur de la mission |
+| (du point de vue du citoyen) |
+| --- |
+| indicateur de la mission |
 <!-- /tableau -->
 
 <!-- tableau id=p073-t570 pages=73 -->

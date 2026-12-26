@@ -453,24 +453,24 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 <!-- tableau id=p017-t144 pages=17 -->
 ET DES PRODUCTEURS TECHNIQUES
 
-| Indicateurs | Producteurs techniques | Producteurs techniques |
-| --- | --- | --- |
-| 1 - Part de la dépense courante de santé dans le PIB | DREES |  |
-| 2 - Montant des dépenses de santé par habitant | DREES |  |
-| 3 - Principales causes de décès | DREES |  |
-| 4 - Mortalité prématurée, par genre | DREES |  |
-| 5 - Évolution du taux de mortalité infantile | DREES |  |
-| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |  |
-| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |  |
-| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |  |
-| 9 – Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, perspective internationale 9-2 – Taux de recours aux soins et consommation moyenne par âge (omnipraticiens, spécialistes, auxiliaires médicaux) | DSS CNAMTS |  |
-| 10 - Honoraires totaux des médecins libéraux | DREES |  |
-| 11 - Évolution de l'offre hospitalière | DREES |  |
-| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS / DREES |  |
-| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel et des effectifs 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |  |
-| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |  |
-| 15 - Évolution des coûts moyens annuels des pathologies, traitements et épisodes de soins | CNAMTS |  |
-| 16 - Contribution de l'assurance maladie à la réduction des inégalités de revenus | DREES |  |
+| Indicateurs | Producteurs techniques |
+| --- | --- |
+| 1 - Part de la dépense courante de santé dans le PIB | DREES |
+| 2 - Montant des dépenses de santé par habitant | DREES |
+| 3 - Principales causes de décès | DREES |
+| 4 - Mortalité prématurée, par genre | DREES |
+| 5 - Évolution du taux de mortalité infantile | DREES |
+| 6 - Écarts d'espérance de vie par profession et catégorie socioprofessionnelle | DREES |
+| 7 - Espérance de vie à 65 ans… 7-1 - En comparaison internationale, par genre 7-2 - Sans incapacité, par genre | DSS DREES |
+| 8 - Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants | DREES |
+| 9 – Consommation de soins par habitant 9-1 - Nombre de consultations de médecins par habitant, perspective internationale 9-2 – Taux de recours aux soins et consommation moyenne par âge (omnipraticiens, spécialistes, auxiliaires médicaux) | DSS CNAMTS |
+| 10 - Honoraires totaux des médecins libéraux | DREES |
+| 11 - Évolution de l'offre hospitalière | DREES |
+| 12 - Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région par grande discipline et type d’hospitalisation | DGOS / DREES |
+| 13 - Évolution des effectifs et des dépenses de personnel des établissements de santé 13-1 - Évolution des dépenses de personnel et des effectifs 13-2 - Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical | DREES |
+| 14 - Effectif de malades pris en charge au titre d’une affection de longue durée (ALD30) et dépense associée 14 - 1 Effectif annuel des maladies admises au bénéfice de l’exonération du ticket modérateur au titre des affections de longue durée (ALD30) 14-2 - Évolution des dépenses d’assurance maladie des assurés en ALD | CNAMTS |
+| 15 - Évolution des coûts moyens annuels des pathologies, traitements et épisodes de soins | CNAMTS |
+| 16 - Contribution de l'assurance maladie à la réduction des inégalités de revenus | DREES |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -3473,18 +3473,18 @@ Afin d’assurer une protection générale, de la population il est souhaitable 
 <!-- tableau id=p105-t311 pages=105 -->
 Résultats : les taux de couverture vaccinale pour les enfants de 24 mois sont donnés dans le tableau suivant (en %).
 
-|  |  | 1990 |  | 1995 |  | 2000 |  | 2005 |  | 2010 | 2010 |  | 2011 | 2011 |  | 2012 | 2012 | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DT rappel | 84,7 |  | 88,5 |  | 88 |  | 89,4 |  | 91,3 |  |  | 91,3 |  |  | 91,7 |  |  |  |
-| Polio rappel | 84,3 |  | 88,1 |  | 87,7 |  | 89,2 |  | 91,3 |  |  | 91,3 |  |  | 92,7 |  |  |  |
-| Coqueluche rappel | 82,4 |  | 87,3 |  | 87,2 |  | 89 |  | 90,8 |  |  | 90,5 |  |  | 90,9 |  |  |  |
-| Hépathite B 3 doses |  |  |  |  | 26 |  | 35,1 |  | 64,6 |  |  | 74,2 |  |  | 78,1 |  |  |  |
-| Hib rappel |  |  |  |  |  |  | 87,5 |  | 89,6 |  |  | 88,6 |  |  | 89 |  |  |  |
-| Rougeole 1re dose | 67 |  | 82,6 |  | 84,1 |  | 87,2 |  |  |  |  |  |  |  |  |  |  | 95% |
-| Oreillons | 53,7 |  |  |  | 83,5 |  | 87 |  |  |  |  |  |  |  |  |  |  |  |
-| Rubéole | 63,7 |  | 81,5 |  | 83,8 |  | 87 |  |  |  |  |  |  |  |  |  |  |  |
-| Rougeole, oreillons, rubéole (ROR) |  |  |  |  |  |  |  |  | 1 dose |  | 2 doses | 1 dose |  | 2 doses | 1 dose |  | 2 doses |  |
-|  |  |  |  |  |  |  |  |  | 89,2 |  | 60,9 | 89,4 |  | 67,3 | 90,5 |  | 72 |  |
+|  |  | 1990 |  | 1995 |  | 2000 |  | 2005 |  | 2010 |  | 2011 |  | 2012 | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DT rappel | 84,7 |  | 88,5 |  | 88 |  | 89,4 |  | 91,3 |  | 91,3 |  | 91,7 |  |  |
+| Polio rappel | 84,3 |  | 88,1 |  | 87,7 |  | 89,2 |  | 91,3 |  | 91,3 |  | 92,7 |  |  |
+| Coqueluche rappel | 82,4 |  | 87,3 |  | 87,2 |  | 89 |  | 90,8 |  | 90,5 |  | 90,9 |  |  |
+| Hépathite B 3 doses |  |  |  |  | 26 |  | 35,1 |  | 64,6 |  | 74,2 |  | 78,1 |  |  |
+| Hib rappel |  |  |  |  |  |  | 87,5 |  | 89,6 |  | 88,6 |  | 89 |  |  |
+| Rougeole 1re dose | 67 |  | 82,6 |  | 84,1 |  | 87,2 |  |  |  |  |  |  |  | 95% |
+| Oreillons | 53,7 |  |  |  | 83,5 |  | 87 |  |  |  |  |  |  |  |  |
+| Rubéole | 63,7 |  | 81,5 |  | 83,8 |  | 87 |  |  |  |  |  |  |  |  |
+| Rougeole, oreillons, rubéole (ROR) |  |  |  |  |  |  |  |  | 1 dose | 2 doses | 1 dose | 2 doses | 1 dose | 2 doses |  |
+|  |  |  |  |  |  |  |  |  | 89,2 | 60,9 | 89,4 | 67,3 | 90,5 | 72 |  |
 <!-- /tableau -->
 
 Source : DREES, Remontées des services de PMI -Certificat de santé du 24eme  mois. Traitement INVS *en raison de problèmes concernant la mise à jour des logiciels d’extraction suite aux modifications de format des certificats de santé du 24e mois, il n’est pas possible de fournir des estimations de couverture vaccinale ROR au niveau national pour l’année 2009.
@@ -3897,20 +3897,20 @@ En 2006, 2337 établissements publics et privés français, représentant 94% de
 Les résultats de l’enquête nationale de prévalence 2012 ont été comparés, à périmètre constant, à ceux de la précédente enquête, menée en 2006, sur les 1 718 établissements de santé ayant participé aux deux enquêtes. Cette analyse montre une forte diminution de 21% dans les services de type soins de suite et de réadaptation (SSR), les unités de soins de longue durée (USLD) ou psychiatrie. Des évolutions plus contrastées sont observées selon le type d’établissement et de séjour, notamment en court séjour où la prévalence des patients infectés est restée stable entre 2006 et 2012.
 
 <!-- tableau id=p119-t384 pages=119 -->
-|  | Catégorie d'établissement de santé | 2006* › Patients | 2006* › Patients › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › % | 2012 › Patients | 2012 › Patients › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › % |  | Évolution (%) | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHR/CHU |  | 52 129 |  | 3 424 |  | 6,6 |  | 49 534 |  | 3 716 |  | 7,5 |  | 14,2 |  |  |  |
-| CH/CHG |  | 114 172 |  | 5 776 |  | 5,1 |  | 103 613 |  | 5 238 |  | 5,1 |  | -0,1 |  |  |  |
-| Établissements psychiatriques |  | 24 430 |  | 489 |  | 2 |  | 26 209 |  | 315 |  | 1,2 |  | -40 |  |  |  |
-| Hôpitaux locaux |  | 12 801 |  | 695 |  | 5,4 |  | 5 978 |  | 321 |  | 5,4 |  | -1,1 |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Diminution |
-| Cliniques (MCO) |  | 48 351 |  | 1 834 |  | 3,8 |  | 48 121 |  | 1 982 |  | 4,1 |  | 8,6 |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | de la prévalence |
-| HIA |  | 2 024 |  | 108 |  | 5,3 |  | 1 554 |  | 114 |  | 7,3 |  | 37,5 |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | des patients |
-| Soins de suite et de réadaptation – soins de longue durée |  | 25 668 |  | 1 556 |  | 6,1 |  | 29 732 |  | 1 511 |  | 5,1 |  | - 16,2 |  |  | infectés |
-| Centres de lutte contre le cancer |  | 2 086 |  | 197 |  | 9,4 |  | 2 213 |  | 220 |  | 9,9 |  | 5,3 |  |  |  |
-| Total |  | 281 661 |  | 14 079 |  | 5,0 |  | 266 954 |  | 13 417 |  | 5,0 |  | 0,5 |  |  |  |
+|  | Catégorie d'établissement de santé | 2006* › Patients | 2006* › Patients › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › % | 2012 › Patients | 2012 › Patients › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › % |  | Évolution (%) | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHR/CHU |  | 52 129 |  | 3 424 |  | 6,6 |  | 49 534 |  | 3 716 |  | 7,5 |  | 14,2 |  |  |
+| CH/CHG |  | 114 172 |  | 5 776 |  | 5,1 |  | 103 613 |  | 5 238 |  | 5,1 |  | -0,1 |  |  |
+| Établissements psychiatriques |  | 24 430 |  | 489 |  | 2 |  | 26 209 |  | 315 |  | 1,2 |  | -40 |  |  |
+| Hôpitaux locaux |  | 12 801 |  | 695 |  | 5,4 |  | 5 978 |  | 321 |  | 5,4 |  | -1,1 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Diminution |
+| Cliniques (MCO) |  | 48 351 |  | 1 834 |  | 3,8 |  | 48 121 |  | 1 982 |  | 4,1 |  | 8,6 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | de la prévalence |
+| HIA |  | 2 024 |  | 108 |  | 5,3 |  | 1 554 |  | 114 |  | 7,3 |  | 37,5 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | des patients |
+| Soins de suite et de réadaptation – soins de longue durée |  | 25 668 |  | 1 556 |  | 6,1 |  | 29 732 |  | 1 511 |  | 5,1 |  | - 16,2 |  | infectés |
+| Centres de lutte contre le cancer |  | 2 086 |  | 197 |  | 9,4 |  | 2 213 |  | 220 |  | 9,9 |  | 5,3 |  |  |
+| Total |  | 281 661 |  | 14 079 |  | 5,0 |  | 266 954 |  | 13 417 |  | 5,0 |  | 0,5 |  |  |
 <!-- /tableau -->
 
 Sources : INVS/Raisin, Enquêtes nationales de prévalence, France, 2006 et 2012 *  Analyse à champ constant entre 2006 et 2012. Les pourcentages d’évolution correspondent à des évolutions relatives

@@ -493,13 +493,13 @@ Les dépenses de l’action 200-11 - mécanique de l’impôt progressent de 1,3
 <!-- tableau id=p021-t200 pages=21 -->
 Tableau n° 8 : Crédits exécutés de l’action mécanique de l’impôt du programme 200
 
-| Intitulé | Exécution 2020 | Exécution 2020 | Exécution 2021 | Exécution 2021 | Évolution 2020 - 2021 › (en Md€) | Évolution 2020 - 2021 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- |
-| IS |  | 13,4 |  | 14,7 | \+1,3 | \+9,7 % |
-| TVA |  | 60,0 |  | 60,7 | \+0,7 | \+1,2 % |
-| IR |  | 11,5 |  | 10,8 | -0,7 | -6,1 % |
-| Autres |  | 0,2 |  | 0,2 | 0 | \+14,8 % |
-| Total |  | 85,1 |  | 86,4 | \+1,3 | \+1,5 % |
+| Intitulé | Exécution 2020 | Exécution 2021 | Évolution 2020 - 2021 › (en Md€) | Évolution 2020 - 2021 › (en %) |
+| --- | --- | --- | --- | --- |
+| IS | 13,4 | 14,7 | \+1,3 | \+9,7 % |
+| TVA | 60,0 | 60,7 | \+0,7 | \+1,2 % |
+| IR | 11,5 | 10,8 | -0,7 | -6,1 % |
+| Autres | 0,2 | 0,2 | 0 | \+14,8 % |
+| Total | 85,1 | 86,4 | \+1,3 | \+1,5 % |
 <!-- /tableau -->
 
 Source : DGFiP

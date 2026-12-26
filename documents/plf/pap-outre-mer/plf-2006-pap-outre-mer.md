@@ -120,12 +120,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Emploi outre-mer |  | Ministre de l’outre-mer | 1.310.533.053 | 1.109.246.032 | 3.715 |
-|  | Conditions de vie outre-mer |  | Ministre de l’outre-mer | 540.000.000 | 411.580.000 |  |
-|  | Intégration et valorisation de l’outre-mer |  | Ministre de l’outre-mer | 417.207.562 | 377.197.478 | 1.185 |
-|  | Totaux |  |  | 2.267.740.615 | 1.898.023.510 | 4.900 |
+| Programme | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- |
+| Emploi outre-mer | Ministre de l’outre-mer | 1.310.533.053 | 1.109.246.032 | 3.715 |
+| Conditions de vie outre-mer | Ministre de l’outre-mer | 540.000.000 | 411.580.000 |  |
+| Intégration et valorisation de l’outre-mer | Ministre de l’outre-mer | 417.207.562 | 377.197.478 | 1.185 |
+| Totaux |  | 2.267.740.615 | 1.898.023.510 | 4.900 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1108,11 +1108,11 @@ Les autorisations d’engagement correspondantes aux mesures engagées les anné
 <!-- tableau id=p029-t413 pages=29 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.310.533.053 |  |  |  | 1.310.533.053 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.109.246.032 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 1.109.246.032 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.310.533.053 |  |  | 1.310.533.053 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.109.246.032 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 1.109.246.032 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -1182,11 +1182,11 @@ Mesures d’insertion et aides directes à l’emploi
 <!-- tableau id=p031-t535 pages=31 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Abaissement du coût du travail et dialogue social |  |  | 687.590.821 |  | \+2.544.131 |  | 690.134.952 |
-| Mesures d’insertion et aides directes à l’emploi |  |  | 421.655.211 |  | \+2.544.131 |  | 424.199.342 |
-|  | Total |  | 1.109.246.032 |  | \+5.088.262 |  | 1.114.334.294 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Abaissement du coût du travail et dialogue social |  | 687.590.821 |  | \+2.544.131 | 690.134.952 |
+| Mesures d’insertion et aides directes à l’emploi |  | 421.655.211 |  | \+2.544.131 | 424.199.342 |
+|  | Total | 1.109.246.032 |  | \+5.088.262 | 1.114.334.294 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t669 pages=31 -->
@@ -2460,11 +2460,11 @@ Il participe également au financement de grandes manifestations sportives ultra
 <!-- tableau id=p057-t472 pages=57 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 540.000.000 |  |  |  | 540.000.000 |
-| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 411.580.000 n.d.** |  |  |  |
-|  | Total pour le programme |  | n.d.** |  | 411.580.000 |  | n.d.** |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  |  | 540.000.000 |  |  | 540.000.000 |
+| › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 411.580.000 n.d.** |  |  |
+|  | Total pour le programme |  | n.d.** |  | 411.580.000 | n.d.** |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 
@@ -2540,14 +2540,14 @@ Culture, jeunesse et sports
 <!-- tableau id=p059-t553 pages=59 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Logement |  |  | 173.000.000 |  | \+2.544.131 |  | 175.544.131 |
-| Aménagement du territoire |  |  | 93.580.000 |  | \+3.052.954 |  | 96.632.954 |
-| Continuité territoriale |  |  | 52.570.000 |  | \+2.544.131 |  | 55.114.131 |
-| Sanitaire et social |  |  | 89.430.000 |  | \+2.544.131 |  | 91.974.131 |
-| Culture, jeunesse et sports |  |  | 3.000.000 |  | \+2.544.131 |  | 5.544.131 |
-|  | Total |  | 411.580.000 |  | \+13.229.478 |  | 424.809.478 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Logement |  | 173.000.000 |  | \+2.544.131 | 175.544.131 |
+| Aménagement du territoire |  | 93.580.000 |  | \+3.052.954 | 96.632.954 |
+| Continuité territoriale |  | 52.570.000 |  | \+2.544.131 | 55.114.131 |
+| Sanitaire et social |  | 89.430.000 |  | \+2.544.131 | 91.974.131 |
+| Culture, jeunesse et sports |  | 3.000.000 |  | \+2.544.131 | 5.544.131 |
+|  | Total | 411.580.000 |  | \+13.229.478 | 424.809.478 |
 <!-- /tableau -->
 
 Ventilation des crédits de soutien et/ou polyvalents vers (+) ou en provenance (-)
@@ -3445,11 +3445,11 @@ Ratio : 80 €/ par m².
 <!-- tableau id=p080-t125 pages=80 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 417.207.562 |  | 283.020.000 |  | 134.187.562 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 119.512.478 |  | 94.177.478 |  | 25.335.000 |
-|  | Total pour le programme | 536.720.040 |  | 377.197.478 |  | 159.522.562 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 417.207.562 |  | 283.020.000 | 134.187.562 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 119.512.478 |  | 94.177.478 | 25.335.000 |
+|  | Total pour le programme | 536.720.040 |  | 377.197.478 | 159.522.562 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3489,12 +3489,12 @@ CONDITIONS DE VIE OUTRE-MER
 <!-- tableau id=p081-t531 pages=81 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Collectivités territoriales |  |  | 282.400.000 | \+9.627.574 |  |  | 292.027.574 |
-| Coopération régionale |  |  | 3.610.000 | \+3.307.370 |  |  | 6.917.370 |
-| Soutien et état-major |  |  | 91.187.478 | -12.934.944 | -18.317.740 |  | 59.934.794 |
-|  | Total |  | 377.197.478 | 0 | -18.317.740 |  | 358.879.738 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Collectivités territoriales |  | 282.400.000 | \+9.627.574 |  | 292.027.574 |
+| Coopération régionale |  | 3.610.000 | \+3.307.370 |  | 6.917.370 |
+| Soutien et état-major |  | 91.187.478 | -12.934.944 | -18.317.740 | 59.934.794 |
+|  | Total | 377.197.478 | 0 | -18.317.740 | 358.879.738 |
 <!-- /tableau -->
 
 <!-- tableau id=p081-t663 pages=81 -->

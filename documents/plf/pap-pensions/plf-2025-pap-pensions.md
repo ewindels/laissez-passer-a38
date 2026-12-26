@@ -1028,19 +1028,19 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p039-t213 pages=39 -->
 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 100 000 | 3 100 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 200 000 | 200 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 200 000 | 200 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 900 000 | 2 900 000 | 0 |  | 0 |
-| › Transferts aux ménages | 100 000 | 100 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 800 000 | 2 800 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 53 831 582 163 | 53 831 582 163 | 0 |  | 0 |
-| › Dépenses de personnel | 53 831 582 163 | 53 831 582 163 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 683 700 000 | 683 700 000 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 53 147 882 163 | 53 147 882 163 | 0 |  | 0 |
-| Total | 53 834 682 163 | 53 834 682 163 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 100 000 | 3 100 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 200 000 | 200 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 200 000 | 200 000 | 0 | 0 |
+| › Dépenses d’intervention | 2 900 000 | 2 900 000 | 0 | 0 |
+| › Transferts aux ménages | 100 000 | 100 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 800 000 | 2 800 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 53 831 582 163 | 53 831 582 163 | 0 | 0 |
+| › Dépenses de personnel | 53 831 582 163 | 53 831 582 163 | 0 | 0 |
+| › Cotisations et contributions sociales | 683 700 000 | 683 700 000 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 53 147 882 163 | 53 147 882 163 | 0 | 0 |
+| Total | 53 834 682 163 | 53 834 682 163 | 0 | 0 |
 <!-- /tableau -->
 
 Les prévisions de dépenses en 2025 des pensions civiles hors retraite progressive, qui tiennent compte de l’information disponible à fin juillet 2024, s’appuient sur les hypothèses démographiques suivantes :
@@ -1074,16 +1074,16 @@ Enfin, les autres dépenses correspondent aux frais de justice et aux intérêts
 <!-- tableau id=p040-t586 pages=40 -->
 02 – Militaires relevant du code des pensions civiles et militaires de retraite
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 100 000 | 100 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 11 166 194 372 | 11 166 194 372 | 0 |  | 0 |
-| › Dépenses de personnel | 11 166 194 372 | 11 166 194 372 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 143 928 120 | 143 928 120 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 11 022 266 252 | 11 022 266 252 | 0 |  | 0 |
-| Total | 11 166 294 372 | 11 166 294 372 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 100 000 | 100 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 11 166 194 372 | 11 166 194 372 | 0 | 0 |
+| › Dépenses de personnel | 11 166 194 372 | 11 166 194 372 | 0 | 0 |
+| › Cotisations et contributions sociales | 143 928 120 | 143 928 120 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 11 022 266 252 | 11 022 266 252 | 0 | 0 |
+| Total | 11 166 294 372 | 11 166 294 372 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1122,15 +1122,15 @@ Enfin, les autres dépenses correspondent aux frais de justice et intérêts mor
 <!-- tableau id=p042-t172 pages=42 -->
 03 – Allocations temporaires d'invalidité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 50 000 | 50 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 50 000 | 50 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 50 000 | 50 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 142 629 709 | 142 629 709 | 0 |  | 0 |
-| › Dépenses de personnel | 142 629 709 | 142 629 709 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 142 629 709 | 142 629 709 | 0 |  | 0 |
-| Total | 142 679 709 | 142 679 709 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 50 000 | 50 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 50 000 | 50 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 50 000 | 50 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 142 629 709 | 142 629 709 | 0 | 0 |
+| › Dépenses de personnel | 142 629 709 | 142 629 709 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 142 629 709 | 142 629 709 | 0 | 0 |
+| Total | 142 679 709 | 142 679 709 | 0 | 0 |
 <!-- /tableau -->
 
 La charge liée aux allocations temporaires d’invalidité (ATI) est estimée à 142,63 M€ pour l’année 2025. Entre 2025 et 2027, les dépenses d’ATI progresseraient régulièrement pour atteindre 144,21 M€. Les autres dépenses (remboursements, frais de justice et intérêts moratoires), sont estimées à 0,05 M€.
@@ -1498,12 +1498,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p054-t213 pages=54 -->
 01 – Prestations vieillesse et invalidité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 2 022 106 253 | 2 022 106 253 | 0 |  | 0 |
-| › Dépenses de personnel | 2 022 106 253 | 2 022 106 253 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 2 022 106 253 | 2 022 106 253 | 0 |  | 0 |
-| Total | 2 022 106 253 | 2 022 106 253 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 2 022 106 253 | 2 022 106 253 | 0 | 0 |
+| › Dépenses de personnel | 2 022 106 253 | 2 022 106 253 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 2 022 106 253 | 2 022 106 253 | 0 | 0 |
+| Total | 2 022 106 253 | 2 022 106 253 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action identifie les dépenses pour les pensions attribuées aux ouvriers de l’État au titre des décrets n° 2004-1056 relatif au régime des pensions des ouvriers des établissements industriels de l’État et n° 2004-1057 relatif à la limite d’âge du personnel relevant du régime des pensions des ouvriers des établissements industriels de l’État, du 5 octobre 2004. Les dépenses retracées au sein de cette action comprennent les pensions accordées au titre du risque vieillesse (93 % de l’ensemble des pensionnés) et les pensions accordées au titre du risque invalidité (7 %).
@@ -1545,12 +1545,12 @@ En 2025, les dépenses de pension devraient s’élever à 2 022,1 M€ :
 <!-- tableau id=p055-t166 pages=55 -->
 03 – Autres dépenses spécifiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 133 492 | 133 492 | 0 |  | 0 |
-| › Dépenses de personnel | 133 492 | 133 492 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 133 492 | 133 492 | 0 |  | 0 |
-| Total | 133 492 | 133 492 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 133 492 | 133 492 | 0 | 0 |
+| › Dépenses de personnel | 133 492 | 133 492 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 133 492 | 133 492 | 0 | 0 |
+| Total | 133 492 | 133 492 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les dépenses du FSPŒIE autres que les dépenses de pension, et hors frais de gestion et charges financières présentés dans l’action 04.
@@ -1564,12 +1564,12 @@ Ainsi, l’action retrace les prestations diverses et les allocations supplémen
 <!-- tableau id=p055-t535 pages=55 -->
 04 – Gestion du régime
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 726 036 | 6 726 036 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 6 726 036 | 6 726 036 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 726 036 | 6 726 036 | 0 |  | 0 |
-| Total | 6 726 036 | 6 726 036 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 726 036 | 6 726 036 | 0 | 0 |
+| › Dépenses de fonctionnement | 6 726 036 | 6 726 036 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 726 036 | 6 726 036 | 0 | 0 |
+| Total | 6 726 036 | 6 726 036 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les dépenses de gestion administrative du FSPŒIE, c’est-à-dire les frais facturés par la Caisse des dépôts et consignations au titre de sa gestion du FSPŒIE, et les charges financières liées au placement de trésorerie du régime. Les frais engagés sont évalués à partir des données prévisionnelles d’activité qui servent à déterminer les moyens nécessaires à la gestion. Les charges sont estimées sur la base d’hypothèses dont l’inflation (2,0 % en 2024), et les taux de contribution employeur au CAS Pensions (en hausse à 78,28 % en 2025 pour la retraite et toujours au taux de 0,32 % pour l’ATI).
@@ -1588,15 +1588,15 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2025 du FSPŒIE 
 <!-- tableau id=p056-t172 pages=56 -->
 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 675 335 | 675 335 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 675 335 | 675 335 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 675 335 | 675 335 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 60 369 788 | 60 369 788 | 0 |  | 0 |
-| › Dépenses de personnel | 60 369 788 | 60 369 788 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 60 369 788 | 60 369 788 | 0 |  | 0 |
-| Total | 61 045 123 | 61 045 123 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 675 335 | 675 335 | 0 | 0 |
+| › Dépenses de fonctionnement | 675 335 | 675 335 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 675 335 | 675 335 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 60 369 788 | 60 369 788 | 0 | 0 |
+| › Dépenses de personnel | 60 369 788 | 60 369 788 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 60 369 788 | 60 369 788 | 0 | 0 |
+| Total | 61 045 123 | 61 045 123 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les rentes d’accidents du travail des ouvriers civils des établissements militaires (RATOCEM) et les frais de gestion administrative facturés par la Caisse des dépôts et consignations au titre de la gestion de ce régime.
@@ -1859,12 +1859,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 <!-- tableau id=p064-t213 pages=64 -->
 01 – Reconnaissance de la Nation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 505 813 499 | 505 813 499 | 0 |  | 0 |
-| › Dépenses d’intervention | 505 813 499 | 505 813 499 | 0 |  | 0 |
-| › Transferts aux ménages | 505 813 499 | 505 813 499 | 0 |  | 0 |
-| Total | 505 813 499 | 505 813 499 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 505 813 499 | 505 813 499 | 0 | 0 |
+| › Dépenses d’intervention | 505 813 499 | 505 813 499 | 0 | 0 |
+| › Transferts aux ménages | 505 813 499 | 505 813 499 | 0 | 0 |
+| Total | 505 813 499 | 505 813 499 | 0 | 0 |
 <!-- /tableau -->
 
 ##### ALLOCATION DE RECONNAISSANCE DU COMBATTANT
@@ -1893,14 +1893,14 @@ Le programme 129 Coordination du travail gouvernemental, placé sous la responsa
 <!-- tableau id=p065-t250 pages=65 -->
 02 – Réparation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 662 080 762 | 662 080 762 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 100 000 | 100 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 661 980 762 | 661 980 762 | 0 |  | 0 |
-| › Transferts aux ménages | 661 980 762 | 661 980 762 | 0 |  | 0 |
-| Total | 662 080 762 | 662 080 762 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 662 080 762 | 662 080 762 | 0 | 0 |
+| › Dépenses de fonctionnement | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 100 000 | 100 000 | 0 | 0 |
+| › Dépenses d’intervention | 661 980 762 | 661 980 762 | 0 | 0 |
+| › Transferts aux ménages | 661 980 762 | 661 980 762 | 0 | 0 |
+| Total | 662 080 762 | 662 080 762 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de la guerre ainsi que les allocations rattachées. C’est la plus importante du programme en termes de montant.
@@ -1923,12 +1923,12 @@ Le montant inscrit en dépenses de fonctionnement, de 0,1 M€, correspond aux i
 <!-- tableau id=p066-t172 pages=66 -->
 03 – Pensions d'Alsace-Moselle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Titre 2 (dépenses de personnel) | 17 000 000 | 17 000 000 | 0 |  | 0 |
-| › Dépenses de personnel | 17 000 000 | 17 000 000 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 17 000 000 | 17 000 000 | 0 |  | 0 |
-| Total | 17 000 000 | 17 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Titre 2 (dépenses de personnel) | 17 000 000 | 17 000 000 | 0 | 0 |
+| › Dépenses de personnel | 17 000 000 | 17 000 000 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 17 000 000 | 17 000 000 | 0 | 0 |
+| Total | 17 000 000 | 17 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le régime des pensions d’Alsace-Moselle s’applique dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. C’est un héritage de la législation allemande de 1909, toujours en vigueur : les ministres des cultes catholique, protestant luthérien, protestant réformé et israélite, dans le cadre du régime concordataire, sont rémunérés par l’État, lequel assure également leur régime de retraite.
@@ -1954,12 +1954,12 @@ Ce régime bénéficie, au 31 décembre 2023, à 863 personnes. Pour 2024, la pr
 <!-- tableau id=p066-t699 pages=66 -->
 04 – Allocations de reconnaissance des anciens supplétifs
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 52 789 530 | 52 789 530 | 0 |  | 0 |
-| › Dépenses d’intervention | 52 789 530 | 52 789 530 | 0 |  | 0 |
-| › Transferts aux ménages | 52 789 530 | 52 789 530 | 0 |  | 0 |
-| Total | 52 789 530 | 52 789 530 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 52 789 530 | 52 789 530 | 0 | 0 |
+| › Dépenses d’intervention | 52 789 530 | 52 789 530 | 0 | 0 |
+| › Transferts aux ménages | 52 789 530 | 52 789 530 | 0 | 0 |
+| Total | 52 789 530 | 52 789 530 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -1990,14 +1990,14 @@ Le programme 169 Reconnaissance et réparation en faveur du monde combattant, pl
 <!-- tableau id=p067-t589 pages=67 -->
 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 27 206 | 27 206 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 7 622 | 7 622 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 7 622 | 7 622 | 0 |  | 0 |
-| › Dépenses d’intervention | 19 584 | 19 584 | 0 |  | 0 |
-| › Transferts aux ménages | 19 584 | 19 584 | 0 |  | 0 |
-| Total | 27 206 | 27 206 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 27 206 | 27 206 | 0 | 0 |
+| › Dépenses de fonctionnement | 7 622 | 7 622 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 7 622 | 7 622 | 0 | 0 |
+| › Dépenses d’intervention | 19 584 | 19 584 | 0 | 0 |
+| › Transferts aux ménages | 19 584 | 19 584 | 0 | 0 |
+| Total | 27 206 | 27 206 | 0 | 0 |
 <!-- /tableau -->
 
 En application de la convention signée entre l’État et la Caisse des dépôts et consignations (CDC), la gestion de la compagnie du chemin de fer franco-éthiopien a été confiée à la CDC qui procède aux opérations de paiement de pensions aux retraités justifiant de la nationalité française.
@@ -2018,14 +2018,14 @@ En 2025, la dépense prévisionnelle au titre de ces pensions s’établit à 0,
 <!-- tableau id=p068-t276 pages=68 -->
 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 12 188 694 | 12 188 694 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 363 055 | 363 055 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 363 055 | 363 055 | 0 |  | 0 |
-| › Dépenses d’intervention | 11 825 639 | 11 825 639 | 0 |  | 0 |
-| › Transferts aux ménages | 11 825 639 | 11 825 639 | 0 |  | 0 |
-| Total | 12 188 694 | 12 188 694 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 12 188 694 | 12 188 694 | 0 | 0 |
+| › Dépenses de fonctionnement | 363 055 | 363 055 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 363 055 | 363 055 | 0 | 0 |
+| › Dépenses d’intervention | 11 825 639 | 11 825 639 | 0 | 0 |
+| › Transferts aux ménages | 11 825 639 | 11 825 639 | 0 | 0 |
+| Total | 12 188 694 | 12 188 694 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action retrace les dépenses de pensions d’invalidité et de réversion, les allocations et rentes d’invalidité, les rentes de réversion et de pensions temporaires d’orphelins, dues au titre du régime d’indemnisation spécifique des sapeurs-pompiers volontaires et garanties par la loi n° 91-1389 du 31 décembre 1991 relative à la protection sociale des sapeurs-pompiers volontaires en cas d’accident survenu ou de maladie contractée en service. La gestion de ce régime a été confiée à la Caisse des dépôts et consignations (CDC), qui reçoit une subvention de l’État chaque année, afin de financer ces pensions.
@@ -2041,14 +2041,14 @@ Depuis le 1er janvier 2014, le programme 161 Sécurité civile relevant de la mi
 <!-- tableau id=p068-t664 pages=68 -->
 07 – Pensions de l'ORTF
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 000 | 62 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 22 883 | 22 883 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 22 883 | 22 883 | 0 |  | 0 |
-| › Dépenses d’intervention | 39 117 | 39 117 | 0 |  | 0 |
-| › Transferts aux ménages | 39 117 | 39 117 | 0 |  | 0 |
-| Total | 62 000 | 62 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 000 | 62 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 22 883 | 22 883 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 22 883 | 22 883 | 0 | 0 |
+| › Dépenses d’intervention | 39 117 | 39 117 | 0 | 0 |
+| › Transferts aux ménages | 39 117 | 39 117 | 0 | 0 |
+| Total | 62 000 | 62 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 69 -->

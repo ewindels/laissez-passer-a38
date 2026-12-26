@@ -3797,13 +3797,13 @@ Cette enveloppe a été réévaluée en budget rectificatif pour prendre en comp
 <!-- tableau id=p105-t140 pages=105 -->
 ACTION N° 3 : ASSURER LA FORMATION CONTINUE DES MAGISTRATS FRANÇAIS
 
-| AE | Personnel | Fonctionnement | Investissement |  |  | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévisions | 3 474 000 | 1 564 520 |  | 0 |  |  | 4 936 178 |
-| Réalisations | 3194560 | 1280730 |  | 0 |  |  | 4475290 |
-| CP | Personnel | Fonctionnement | Investissement |  |  |  | Total |
-| Prévisions | 3 474 000 | 1 564 520 |  |  | 0 |  | 5 038 520 |
-| Réalisations | 3 368 532 | 1 198 621 |  |  | 0 |  | 4 567 153 |
+| AE | Personnel | Fonctionnement | Investissement |  |  | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Prévisions | 3 474 000 | 1 564 520 |  | 0 |  | 4 936 178 |
+| Réalisations | 3194560 | 1280730 |  | 0 |  | 4475290 |
+| CP | Personnel | Fonctionnement | Investissement |  |  | Total |
+| Prévisions | 3 474 000 | 1 564 520 |  |  | 0 | 5 038 520 |
+| Réalisations | 3 368 532 | 1 198 621 |  |  | 0 | 4 567 153 |
 <!-- /tableau -->
 
 Les crédits dédiés à l’action n°3 couvrent l’ensemble des moyens en termes de personnel et de fonctionnement permettant d’assurer la formation continue des magistrats.

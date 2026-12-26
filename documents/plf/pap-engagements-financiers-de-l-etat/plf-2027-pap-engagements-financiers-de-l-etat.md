@@ -904,13 +904,13 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p037-t213 pages=37 -->
 01 – Dette
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 71 884 000 000 | 71 884 000 000 | 0 |  | 0 |
-| › Charges de la dette de l’État | 71 884 000 000 | 71 884 000 000 | 0 |  | 0 |
-| › Intérêt de la dette financière négociable | 71 809 000 000 | 71 809 000 000 | 0 |  | 0 |
-| › Intérêt de la dette financière non négociable | 75 000 000 | 75 000 000 | 0 |  | 0 |
-| Total | 71 884 000 000 | 71 884 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 71 884 000 000 | 71 884 000 000 | 0 | 0 |
+| › Charges de la dette de l’État | 71 884 000 000 | 71 884 000 000 | 0 | 0 |
+| › Intérêt de la dette financière négociable | 71 809 000 000 | 71 809 000 000 | 0 | 0 |
+| › Intérêt de la dette financière non négociable | 75 000 000 | 75 000 000 | 0 | 0 |
+| Total | 71 884 000 000 | 71 884 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La gestion de la dette répond à l’impératif de couvrir le besoin de financement de l’État tout en minimisant dans la durée la charge de la dette pour le contribuable. Cette gestion concerne à titre principal la dette négociable de l’État. À ce titre, elle consiste à assurer la conduite des émissions de dette sur le marché primaire.
@@ -2556,14 +2556,14 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 <!-- tableau id=p096-t213 pages=96 -->
 01 – Épargne logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 83 847 141 | 83 847 141 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 066 000 | 1 066 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 066 000 | 1 066 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 82 781 141 | 82 781 141 | 0 |  | 0 |
-| › Transferts aux ménages | 82 781 141 | 82 781 141 | 0 |  | 0 |
-| Total | 83 847 141 | 83 847 141 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 83 847 141 | 83 847 141 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 066 000 | 1 066 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 066 000 | 1 066 000 | 0 | 0 |
+| › Dépenses d’intervention | 82 781 141 | 82 781 141 | 0 | 0 |
+| › Transferts aux ménages | 82 781 141 | 82 781 141 | 0 | 0 |
+| Total | 83 847 141 | 83 847 141 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 porte sur le dispositif d’épargne-logement. Les produits d’épargne-logement (CEL et PEL) donnent à leur détenteur la possibilité d’octroi d’un prêt d’épargne-logement dont les caractéristiques sont déterminées dès l’ouverture du CEL ou du PEL, notamment le taux d’intérêt du prêt accordé au titre d’un PEL et le montant du prêt qui varie en fonction des intérêts acquis. Ces deux produits permettent également d’obtenir, sous certaines conditions (ouverture avant le 1 er janvier 2018 et souscription d’un prêt épargne-logement, à l’exception des plans ouverts avant le 12 décembre 2002 [1]), une prime versée par l’État dont le montant est plafonné et calculé en fonction des intérêts acquis pendant la phase d’épargne du produit. La principale différence entre un CEL et un PEL réside dans le degré de liquidité du produit : les dépôts d’un PEL sont bloqués pendant quatre ans et le seul retrait possible est celui de l’intégralité des fonds déposés. S’agissant d’un CEL, qui est sans limitation de durée, les retraits peuvent être partiels. Ces produits permettent aux ménages de se constituer un apport personnel en vue d’emprunter. Le CEL, dont le plafond (15 300 €) est inférieur à celui du PEL (61 200 €), est plutôt destiné au financement de petites opérations (travaux d’amélioration par exemple), tandis que le PEL cible des investissements immobiliers plus importants (achat de logement, rénovation de l’habitat ou réhabilitation, y compris dans le domaine de la rénovation énergétique).
@@ -2646,12 +2646,12 @@ En conclusion, s’agissant des dépenses d’intervention, le montant prévisio
 <!-- tableau id=p099-t197 pages=99 -->
 02 – Instruments de financement du logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 265 200 | 265 200 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 265 200 | 265 200 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 265 200 | 265 200 | 0 |  | 0 |
-| Total | 265 200 | 265 200 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 265 200 | 265 200 | 0 | 0 |
+| › Dépenses de fonctionnement | 265 200 | 265 200 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 265 200 | 265 200 | 0 | 0 |
+| Total | 265 200 | 265 200 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 retrace l’intervention de l’État au niveau des prêts conventionnés contrôlés par la FGAS, l’ensemble de ces prêts concourant à l’amélioration de l’accession à la propriété. Cette action finance les frais de gestion et de contrôle engagés par la FGAS au titre des prêts conventionnés.

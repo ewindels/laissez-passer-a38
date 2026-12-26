@@ -717,12 +717,12 @@ Ces taux d’exécution sont observés dans un contexte de crise qui a nécessit
 <!-- tableau id=p029-t300 pages=29 -->
 Tableau n° 4 : taux d’exécution des programmes de la mission en 2021
 
-| Programmes | AE | Taux de consommation* › AE | Taux de consommation* › CP | Taux de consommation* › CP |
-| --- | --- | --- | --- | --- |
-| P131 Création |  | 99,59% |  | 99,78% |
-| › P175 Patrimoines |  | 99,63% |  | 99,48% |
-| ›› P224 Soutien aux politiques du ministère de la culture |  | 98% |  | 99,63% |
-| › P 361 Transmission des savoirs et démocratisation de la culture |  | 99,70% |  | 99,54% |
+| Programmes | AE | Taux de consommation* › AE | Taux de consommation* › CP |
+| --- | --- | --- | --- |
+| P131 Création |  | 99,59% | 99,78% |
+| › P175 Patrimoines |  | 99,63% | 99,48% |
+| ›› P224 Soutien aux politiques du ministère de la culture |  | 98% | 99,63% |
+| › P 361 Transmission des savoirs et démocratisation de la culture |  | 99,70% | 99,54% |
 <!-- /tableau -->
 
 Source : ministère de la Culture. *Hors reports AENE et fonds de concours

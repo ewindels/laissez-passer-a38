@@ -7639,13 +7639,13 @@ Les effectifs de l’action 6 participent, en administration centrale (Direction
 <!-- tableau id=p217-t197 pages=217 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Catégorie | Catégorie |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement autres que celles de personnel |  |  | 8 237 500 |  | 8 137 500 |
-| Subventions pour charges de service public Fonctionnement courant |  | AE |  | 6 800 000 | 6 800 000 CP |
-| Etudes et statistiques (DARES) |  |  |  | 7,138 M€ | 7,038 M€ |
-| Etudes et statistiques (DIRECCTE) |  |  |  | 1,1 M€ | 1,1 M€ |
-| TOTAL |  |  |  | 8,238 M€ | 8,138 M€ |
+| Catégorie |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel |  | 8 237 500 |  | 8 137 500 |
+| Subventions pour charges de service public Fonctionnement courant | AE |  | 6 800 000 | 6 800 000 CP |
+| Etudes et statistiques (DARES) |  |  | 7,138 M€ | 7,038 M€ |
+| Etudes et statistiques (DIRECCTE) |  |  | 1,1 M€ | 1,1 M€ |
+| TOTAL |  |  | 8,238 M€ | 8,138 M€ |
 <!-- /tableau -->
 
 Les crédits de fonctionnement courant financent les coûts des actions menées d’une part par la Direction de l’animation de la recherche, des études et des statistiques (DARES), et d’autre part par les services chargés des études, statistiques et évaluations des Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE). DARES

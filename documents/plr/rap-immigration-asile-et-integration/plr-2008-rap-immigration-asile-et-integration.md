@@ -764,20 +764,20 @@ La mise en place progressive d'un cadre de gestion spécifique aux CRA conformé
 <!-- tableau id=p028-t504 pages=28 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
-|  | 1 | 2 |  | 3 |  |  |  |  | 4 |  |  | 5 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |  |  |
-| Catégorie A+ |  |  |  | 20 |  |  |  |  |  |  |  |  | 28 |  | \+8 |  | \+28 |  | 3 845 969 |
-| Catégorie A |  |  |  | 45 |  |  |  |  |  |  |  |  | 66 |  | \+21 |  | \+66 |  | 4 889 346 |
-| Catégorie B |  |  |  | 95 |  |  |  |  |  |  |  |  | 70 |  | -25 |  | \+70 |  | 3 537 033 |
-| Catégorie C |  |  |  | 210 |  |  |  |  |  |  |  | 162 |  |  | -48 |  | \+162 |  | 6 747 568 |
-| Total |  |  |  | 370 |  |  |  |  |  |  |  | 326 |  |  | -44 |  | \+326 |  | 19 019 916 |
-|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |
-| Catégorie |  |  |  | Prévision LFI |  |  |  |  | Consommation |  |  |  |  |  | Prévision LFI |  | Consommation |  |  |
-| Rémunérations d’activité |  |  |  | 11 196 575 |  |  |  |  | 13 |  |  | 528 980 |  |  | 11 196 575 |  | 13 528 | 980 |  |
-| Cotisations et contributions sociales |  |  |  | 7 029 264 |  |  |  |  |  | 5 |  | 996 638 |  |  | 7 029 264 |  | 5 996 | 638 |  |
-| Prestations sociales et allocations diverses |  |  |  | 137 | 675 |  |  |  |  |  |  | 82 687 |  |  | 137 675 |  | 82 | 687 |  |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
+|  | 1 | 2 |  | 3 |  |  |  | 4 |  |  | 5 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |  |  |
+| Catégorie A+ |  |  |  | 20 |  |  |  |  |  |  |  | 28 |  | \+8 |  | \+28 |  | 3 845 969 |
+| Catégorie A |  |  |  | 45 |  |  |  |  |  |  |  | 66 |  | \+21 |  | \+66 |  | 4 889 346 |
+| Catégorie B |  |  |  | 95 |  |  |  |  |  |  |  | 70 |  | -25 |  | \+70 |  | 3 537 033 |
+| Catégorie C |  |  |  | 210 |  |  |  |  |  |  | 162 |  |  | -48 |  | \+162 |  | 6 747 568 |
+| Total |  |  |  | 370 |  |  |  |  |  |  | 326 |  |  | -44 |  | \+326 |  | 19 019 916 |
+|  |  |  | Autorisations |  |  | d’engagement |  |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |
+| Catégorie |  |  |  | Prévision LFI |  |  |  | Consommation |  |  |  |  |  | Prévision LFI |  | Consommation |  |  |
+| Rémunérations d’activité |  |  |  | 11 196 575 |  |  |  | 13 |  |  | 528 980 |  |  | 11 196 575 |  | 13 528 | 980 |  |
+| Cotisations et contributions sociales |  |  |  | 7 029 264 |  |  |  |  | 5 |  | 996 638 |  |  | 7 029 264 |  | 5 996 | 638 |  |
+| Prestations sociales et allocations diverses |  |  |  | 137 | 675 |  |  |  |  |  | 82 687 |  |  | 137 675 |  | 82 | 687 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -1269,10 +1269,10 @@ Le service public hospitalier intervient dans les CRA en application des article
 Les dépenses d’accompagnement social comprennent d’une part les dépenses liées à une convention passée avec la Croix Rouge Française pour une intervention continue au sein de la ZAPI de Roissy, et d’autre part un marché public passé avec la CIMADE. Le décret susmentionné prévoit que pour permettre l’exercice effectif de leurs droits par les étrangers maintenus dans un CRA, l’État passe une convention avec une association à caractère national ayant pour objet d’informer les étrangers et de les aider à exercer leurs droits. L’association assure, à cette fin, dans chaque centre, des prestations d’information, par l’organisation de permanences et la mise à disposition de documentation. L’association CIMADE est titulaire d’un marché public avec l’État, qui a expiré fin 2008. La LFI 2008 a doté cette sous action de 5,16 M€ en AE et 3,86 M€ en CP pour le marché CIMADE et la convention Croix Rouge. La consommation 2008 atteint 4,56 M€ en AE et 3,99 M€ en CP. ACTION n° 04 : Soutien au programme "Immigration et asile"
 
 <!-- tableau id=p042-t544 pages=42 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  | 18 363 514 |  | 19 453 000 |  | 37 816 514 |  | 19 608 305 |  | 20 060 915 |  | 39 669 220 |
-| Crédits de paiement EFFECTIFS |  |  | 18 363 514 |  | 12 053 000 |  | 30 416 514 |  | 19 608 305 |  | 8 407 957 |  | 28 016 262 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 18 363 514 | 19 453 000 | 37 816 514 | 19 608 305 | 20 060 915 | 39 669 220 |
+| Crédits de paiement EFFECTIFS | 18 363 514 | 12 053 000 | 30 416 514 | 19 608 305 | 8 407 957 | 28 016 262 |
 <!-- /tableau -->
 
 La LFI 2008 a prévu 370 ETPT correspondant, pour la partie majoritaire (250), à des emplois transférés à partir d’effectifs relevant de services du ministère des affaires étrangères et européennes, (emplois du service des étrangers en France (SEF) de la Direction des français à l’étranger et des étrangers en France, dont ceux de la mission « Visas biométriques » (volet affaires étrangères), et de l’ambassadeur au co-développement)  et du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales (ETPT de la sous-direction des étrangers et de la circulation transfrontière (SDEC) de la DLPAJ, de la mission « visas biométriques » (volet intérieur) et du Comité interministériel de contrôle de l’immigration (CICI). La LFI 2008 a prévu la ventilation suivante de ces ETPT : SEF (137, dont 3 au titre de la mission « Visas biométriques »), Ambassadeur au co-développement (3, liés au programme 301 « co-développement »), SDEC (101), Mission visas biométriques (8) et CICI (1).
@@ -2867,17 +2867,17 @@ Le taux de réalisation des recettes propres de l’ANAEM est supérieur de 23% 
 <!-- tableau id=p091-t241 pages=91 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention Investissement | Intervention Investissement |  |  | Total | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 44 443 | 20 011 |  | 81 286 | 7 722 |  | 153 462 |  |  |
-| Précisions méthodologiques |  | 42 877 | 35 157 |  | 58 881 | 6 455 |  | 143 370 |  |  |
-| Les | dépenses (136,9 M€ hors investissement) sont moins importantes que celles prévues au budget primitif (145,7 M€) |  |  |  |  |  | en raison e |  | s | sentie |
-| étale | ment dans le temps du paiement des dépenses d'intervention relatives aux formations CAI et aux procédures de retours. CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
-|  |  |  | Réalisation 2007 |  | Prévision 2008 * | Réalisation 2008 |  |  |  |  |
-|  |  |  | (RAP) |  | (Budget prévisionnel) | (Compte financier) |  |  |  |  |
-| › Emplois rémunérés par l’opérateur |  |  | 882 |  |  |  |  |  |  |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  | 920 |  |  | 890 |  |  |
-| ›› - sous plafond opérateurs |  |  |  |  | 920 |  |  | 890 |  |  |
+|  | Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention Investissement |  |  | Total | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 44 443 | 20 011 | 81 286 | 7 722 |  | 153 462 |  |  |
+| Précisions méthodologiques |  | 42 877 | 35 157 | 58 881 | 6 455 |  | 143 370 |  |  |
+| Les | dépenses (136,9 M€ hors investissement) sont moins importantes que celles prévues au budget primitif (145,7 M€) |  |  |  |  | en raison e |  | s | sentie |
+| étale | ment dans le temps du paiement des dépenses d'intervention relatives aux formations CAI et aux procédures de retours. CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |
+|  |  |  | Réalisation 2007 | Prévision 2008 * | Réalisation 2008 |  |  |  |  |
+|  |  |  | (RAP) | (Budget prévisionnel) | (Compte financier) |  |  |  |  |
+| › Emplois rémunérés par l’opérateur |  |  | 882 |  |  |  |  |  |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  |  | 920 |  |  | 890 |  |  |
+| ›› - sous plafond opérateurs |  |  |  | 920 |  |  | 890 |  |  |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->

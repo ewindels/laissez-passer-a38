@@ -21701,17 +21701,17 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- tableau id=p561-t520 pages=561 -->
 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
-| Niveau |  |  | Libellé |  | AEANE | fin 2011 | fin 2011 | Affectations AE 2012 | Affectations AE 2012 | Total |  | Engagements 2012 | Engagements 2012 | Engagements 2012 |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACT |  | FREMM - FREDA |  |  |  |  | 30,56 |  | 2,29 | 32,85 |  |  | 32,85 |  |  |  |
-|  |  | Total |  |  |  |  | 30,56 |  | 2,29 | 32,85 |  |  | 32,85 |  |  |  |
-| 5.3 – Tableau des engagements et des paiements (en M€) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Niveau |  |  | Opérations | RàP à fin 2010 |  | Engagements Eng 2011 |  |  | Eng 2012 | 2011 | 2012 |  | Paiements 2013 2014 |  | >2014 | Total |
-| ›› ACT | FREMM |  | - FREDA | 4 548,54 |  |  |  |  |  | 468,00 | 492,08 |  | 461,00 | 472,07 | 2 655,39 | 4 548,54 |
-| ››› |  |  |  |  |  |  | 251,72 |  |  | 41,18 |  | 37,72 | 67,89 | 42,90 | 62,03 | 251,72 |
-| ››› |  |  |  |  |  |  |  |  | 32,85 |  |  | 27,71 | 0,64 | 3,50 | 1,00 | 32,85 |
-|  | Total |  |  | 4 548,54 |  |  | 251,72 |  | 32,85 | 509,18 | 557,51 |  | 529,53 | 518,47 | 2 718,42 | 4 833,11 |
-|  |  |  | Somme des engagements : |  |  |  |  |  | 4 833,11 |  |  | Somme des paiements : |  |  |  | 4 833,11 |
+| Niveau |  |  | Libellé |  | AEANE | fin 2011 | fin 2011 | Affectations AE 2012 | Total |  | Engagements 2012 | Engagements 2012 | Engagements 2012 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT |  | FREMM - FREDA |  |  |  |  | 30,56 | 2,29 | 32,85 |  |  | 32,85 |  |  |  |
+|  |  | Total |  |  |  |  | 30,56 | 2,29 | 32,85 |  |  | 32,85 |  |  |  |
+| 5.3 – Tableau des engagements et des paiements (en M€) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Niveau |  |  | Opérations | RàP à fin 2010 |  | Engagements Eng 2011 |  | Eng 2012 | 2011 | 2012 |  | Paiements 2013 2014 |  | >2014 | Total |
+| ›› ACT | FREMM |  | - FREDA | 4 548,54 |  |  |  |  | 468,00 | 492,08 |  | 461,00 | 472,07 | 2 655,39 | 4 548,54 |
+| ››› |  |  |  |  |  |  | 251,72 |  | 41,18 |  | 37,72 | 67,89 | 42,90 | 62,03 | 251,72 |
+| ››› |  |  |  |  |  |  |  | 32,85 |  |  | 27,71 | 0,64 | 3,50 | 1,00 | 32,85 |
+|  | Total |  |  | 4 548,54 |  |  | 251,72 | 32,85 | 509,18 | 557,51 |  | 529,53 | 518,47 | 2 718,42 | 4 833,11 |
+|  |  |  | Somme des engagements : |  |  |  |  | 4 833,11 |  |  | Somme des paiements : |  |  |  | 4 833,11 |
 <!-- /tableau -->
 
 Les principaux engagements 2012 concernent :

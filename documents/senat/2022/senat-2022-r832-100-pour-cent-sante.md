@@ -1883,20 +1883,20 @@ Source : Cour des comptes d’après données DSS
 <!-- tableau id=p101-t441 pages=101 -->
 Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
 
-|  | Secteur | Secteur |  | 2019 |  | 2020 |  | 2021 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Audioprothèses (en nombre) |  | Prévision | 889 900 |  | 1 083 600 |  | 1 283 100 |  |
-| › |  | Réalisation | 828 063 |  | 845 431 |  | 1 500 132 |  |
-| › |  | Écart | - 61 837 |  | - 238 169 |  | \+ 262 032 |  |
-| › Verres (en M) |  | Prévision | 26,8 |  | 26,8 |  | 26,8 |  |
-| › |  | Réalisation | 30,2 |  | 27,7 |  | ND |  |
-| › |  | Écart | \+ 3,4 |  | \+ 0,9 |  | ND |  |
-| › Montures (en M) |  | Prévision | 13 |  | 13 |  | 13 |  |
-| › |  | Réalisation | 14,2 |  | 13,1 |  | ND |  |
-| › |  | Écart | \+ 1,2108 |  | \+ 0,1 |  | ND |  |
-| › Dentaire |  | Prévision | ND |  |  |  |  |  |
-| › |  | Réalisation |  |  |  |  |  |  |
-| › |  | Écart |  |  |  |  |  |  |
+|  | Secteur |  | 2019 |  | 2020 |  | 2021 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Audioprothèses (en nombre) | Prévision | 889 900 |  | 1 083 600 |  | 1 283 100 |  |
+| › | Réalisation | 828 063 |  | 845 431 |  | 1 500 132 |  |
+| › | Écart | - 61 837 |  | - 238 169 |  | \+ 262 032 |  |
+| › Verres (en M) | Prévision | 26,8 |  | 26,8 |  | 26,8 |  |
+| › | Réalisation | 30,2 |  | 27,7 |  | ND |  |
+| › | Écart | \+ 3,4 |  | \+ 0,9 |  | ND |  |
+| › Montures (en M) | Prévision | 13 |  | 13 |  | 13 |  |
+| › | Réalisation | 14,2 |  | 13,1 |  | ND |  |
+| › | Écart | \+ 1,2108 |  | \+ 0,1 |  | ND |  |
+| › Dentaire | Prévision | ND |  |  |  |  |  |
+| › | Réalisation |  |  |  |  |  |  |
+| › | Écart |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données DSS, sauf pour les audioprothèses (données SNDS, en date de soins, de la Cnam, celles-ci disposant de données pour l’année 2021)

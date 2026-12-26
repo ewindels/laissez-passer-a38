@@ -778,14 +778,14 @@ Le plafond d’emploi indiqué pour le programme 138 comprend 3 715 ETPT. Les pe
 <!-- tableau id=p030-t658 pages=30 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  | 2922 |  | 793 |
-| › Effectifs gérants administrant et gérant | 46 |  | 1,57% |  | 5,80% |
-| › | 35 |  | 1,20% |  | 4,41% |
-| › organisant la formation consacrés aux conditions de travail | 4 |  | 0,14% |  | 0,50% |
-| › | 4 |  | 0,14% |  | 0,50% |
-| consacrés au pilotage et à la politique des compétences | 3 |  | 0,10% |  | 0,38% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  | 2922 | 793 |
+| › Effectifs gérants administrant et gérant | 46 | 1,57% | 5,80% |
+| › | 35 | 1,20% | 4,41% |
+| › organisant la formation consacrés aux conditions de travail | 4 | 0,14% | 0,50% |
+| › | 4 | 0,14% | 0,50% |
+| consacrés au pilotage et à la politique des compétences | 3 | 0,10% | 0,38% |
 <!-- /tableau -->
 
 <!-- p. 31 -->

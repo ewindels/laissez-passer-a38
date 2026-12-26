@@ -363,19 +363,19 @@ Les montants des crédits votés en LFI puis ouverts en 2012 en AE ont été inf
 <!-- tableau id=p016-t308 pages=16 -->
 Evolution des crédits de 2011 à 2012
 
-| M€ | M€ | M€ | AE | AE › 2011 | AE › 2012 | CP | CP › 2011 | CP › 2012 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Crédits ouverts |  | 302,6 | 282,8 |  | 286,8 | 300,5 |
-|  | Programme | Crédits disponibles |  | 328,5 | 266,0 |  | 278,4 | 254,3 |
-|  | 112 |  |  |  |  |  |  |  |
-|  |  | Dépenses exécutées |  | 326,9 | 245,32 |  | 276,7 | 251,0 |
-|  |  | Crédits ouverts |  | 47,6 | 47,0 |  | 34,9 | 36,1 |
-|  | Programme | Crédits disponibles |  | 62,7 | 44,5 |  | 65,2 | 53,7 |
-|  | 162 |  |  |  |  |  |  |  |
-|  |  | Dépenses exécutées |  | 62,7 | 43,7 |  | 43,4 | 19,2 |
-|  |  | Crédits ouverts |  | 350,2 | 329,8 |  | 321,7 | 336,5 |
-|  | Mission | Crédits disponibles |  | 391,2 | 310,5 |  | 343,6 | 308,0 |
-|  |  | Dépenses exécutées |  | 389,6 | 289,1 |  | 320,1 | 270,3 |
+| M€ | M€ | AE | AE › 2011 | AE › 2012 | CP | CP › 2011 | CP › 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Crédits ouverts |  | 302,6 | 282,8 |  | 286,8 | 300,5 |
+| Programme | Crédits disponibles |  | 328,5 | 266,0 |  | 278,4 | 254,3 |
+| 112 |  |  |  |  |  |  |  |
+|  | Dépenses exécutées |  | 326,9 | 245,32 |  | 276,7 | 251,0 |
+|  | Crédits ouverts |  | 47,6 | 47,0 |  | 34,9 | 36,1 |
+| Programme | Crédits disponibles |  | 62,7 | 44,5 |  | 65,2 | 53,7 |
+| 162 |  |  |  |  |  |  |  |
+|  | Dépenses exécutées |  | 62,7 | 43,7 |  | 43,4 | 19,2 |
+|  | Crédits ouverts |  | 350,2 | 329,8 |  | 321,7 | 336,5 |
+| Mission | Crédits disponibles |  | 391,2 | 310,5 |  | 343,6 | 308,0 |
+|  | Dépenses exécutées |  | 389,6 | 289,1 |  | 320,1 | 270,3 |
 <!-- /tableau -->
 
 Source : Cour des comptes

@@ -826,9 +826,9 @@ Tableau n° 10 :  Créations d’emploi annoncées depuis 2009
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 <!-- tableau id=p035-t187 pages=35 -->
-| Brexit (23/6/ 2016) | Brexit (23/6/ 2016) | 700 (250 en 2018, 350 emplois en 2019 et 100 en 2020) | 700 (250 en 2018, 350 emplois en 2019 et 100 en 2020) |
-| --- | --- | --- | --- |
-|  | Total |  | 1853 |
+| Brexit (23/6/ 2016) | 700 (250 en 2018, 350 emplois en 2019 et 100 en 2020) |
+| --- | --- |
+| Total | 1853 |
 <!-- /tableau -->
 
 Source : Cour des comptes

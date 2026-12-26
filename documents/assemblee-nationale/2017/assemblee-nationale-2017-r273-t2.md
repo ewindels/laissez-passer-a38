@@ -17344,9 +17344,9 @@ PRÉVISION D’EXÉCUTION DU CAS SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 <!-- tableau id=p685-t410 pages=685 -->
 DE VOYAGEURS POUR 2017
 
-| Année | Année | Fraction TAT | Fraction TAT | CST | CST | Recettes | TREF | TREF | total | total | Dépenses | Dépenses | Résultat | Résultat |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2017 |  | 92 |  | 130 |  |  | 452 |  | 674 |  | 758 |  | – 84 |
+| Année | Fraction TAT | CST | Recettes | TREF | total | Dépenses | Résultat |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2017 | 92 | 130 |  | 452 | 674 | 758 | – 84 |
 <!-- /tableau -->
 
 Source : réponse du Gouvernement au questionnaire du Rapporteur général.

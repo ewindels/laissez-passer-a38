@@ -335,11 +335,11 @@ Le NPNRU mobilise 14,1 Md€ de financements de l’ANRU représentant 12 Md€ 
 A la suite de la nouvelle hausse de 2 Md€ du montant du NPNRU annoncée par le Premier ministre fin janvier 2021, portant le programme à 12 Md€ en équivalent-subvention, l’avenant du 15 février 2021 a abondé de 1,4 Md€ en subventions la contribution d’Action Logement au programme. Les modalités de cette augmentation ont été précisées par la signature le 10 juillet 2021, en présence du Premier ministre, d’un avenant à la convention tripartite entre l’État, l’ANRU et Action Logement.
 
 <!-- tableau id=p013-t511 pages=13 -->
-| Engagements d'AL (M€) | Engagements d'AL (M€) | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul › 2018-2021 | Objectif › 2018-2022 | prorata d'exécutio n (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Subventions |  | 476 |  | 475 |  | 445 |  | 390 | 1 786 | 2 110 | 106% |
-|  | Prêts |  | 12 |  | 45 |  | 184 |  | 258 | 499 | 779 | 80% |
-|  | Total |  | 488 |  | 520 |  | 629 |  | 648 | 2 285 | 2 889 | 99% |
+| Engagements d'AL (M€) | 2018 | 2019 | 2020 | 2021 | Cumul › 2018-2021 | Objectif › 2018-2022 | prorata d'exécutio n (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions | 476 | 475 | 445 | 390 | 1 786 | 2 110 | 106% |
+| Prêts | 12 | 45 | 184 | 258 | 499 | 779 | 80% |
+| Total | 488 | 520 | 629 | 648 | 2 285 | 2 889 | 99% |
 <!-- /tableau -->
 
 Engagements financiers dans les comptes d’AL au titre des programmes de rénovation urbaine. Source : Rapport d’activité 2021 d’Action Logement.

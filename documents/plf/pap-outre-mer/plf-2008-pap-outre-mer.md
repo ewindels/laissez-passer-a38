@@ -631,13 +631,13 @@ ACTION n° 01 : Abaissement du coût du travail
 <!-- tableau id=p030-t346 pages=30 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie › Transferts aux entreprises Action 1 : abaissement du coût du travail et dialogue social | Autorisations d’engagement › 867 000 000 Titre 6 Catégorie 2 | Crédits de paiement › 867 000 000 Titre 6 Total Catégorie 4 | Crédits de paiement › 867 000 000 Titre 6 Total Catégorie 4 |
-| --- | --- | --- | --- |
-| Autorisations d’engagement | 867 000 000 |  | 867 000 000 |
-| Crédits de paiement | 867 000 000 |  | 867 000 000 |
-| dont crédits de paiement au titre des engagements nouveaux | 867 000 000 |  | 867 000 000 |
-| Crédits de paiement à ouvrir après 2008 au titre des engagements nouveaux |  |  |  |
-| Crédits de paiement à ouvrir après 2008 au titre des mesures antérieures |  |  |  |
+| Catégorie › Transferts aux entreprises Action 1 : abaissement du coût du travail et dialogue social | Autorisations d’engagement › 867 000 000 Titre 6 Catégorie 2 | Crédits de paiement › 867 000 000 Titre 6 Total Catégorie 4 |
+| --- | --- | --- |
+| Autorisations d’engagement | 867 000 000 | 867 000 000 |
+| Crédits de paiement | 867 000 000 | 867 000 000 |
+| dont crédits de paiement au titre des engagements nouveaux | 867 000 000 | 867 000 000 |
+| Crédits de paiement à ouvrir après 2008 au titre des engagements nouveaux |  |  |
+| Crédits de paiement à ouvrir après 2008 au titre des mesures antérieures |  |  |
 <!-- /tableau -->
 
 ## Catégorie 62 - Transferts aux entreprises AE = CP 867 000 000 €

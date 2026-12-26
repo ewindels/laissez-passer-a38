@@ -102,14 +102,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rénovation urbaine |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 400 000 000 |  | 386 000 000 |  |  |  |
-| Équité sociale et territoriale et soutien |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 755 983 000 |  | 794 983 000 |  |  |  |
-| Aide à l’accès au logement |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 4 918 990 000 |  | 4 918 990 000 |  |  |  |
-|  | Développement et amélioration de l’offre |  | Ministre de l’emploi, de la cohésion sociale | 1 231 432 000 |  | 1 058 132 000 |  | 3 088 |  |
-|  | de logement |  | et du logement |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 7 306 405 000 |  | 7 158 105 000 |  | 3 088 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rénovation urbaine |  | Ministre de l’emploi, de la cohésion sociale et du logement | 400 000 000 |  | 386 000 000 |  |  |  |
+| Équité sociale et territoriale et soutien |  | Ministre de l’emploi, de la cohésion sociale et du logement | 755 983 000 |  | 794 983 000 |  |  |  |
+| Aide à l’accès au logement |  | Ministre de l’emploi, de la cohésion sociale et du logement | 4 918 990 000 |  | 4 918 990 000 |  |  |  |
+|  | Développement et amélioration de l’offre | Ministre de l’emploi, de la cohésion sociale | 1 231 432 000 |  | 1 058 132 000 |  | 3 088 |  |
+|  | de logement | et du logement |  |  |  |  |  |  |
+|  | Totaux |  |  | 7 306 405 000 |  | 7 158 105 000 |  | 3 088 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

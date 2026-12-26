@@ -1007,14 +1007,14 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p038-t213 pages=38 -->
 11 – Pilotage de la politique de santé publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 40 980 313 | 41 007 090 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 316 373 | 1 343 150 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 316 373 | 1 343 150 | 0 |  | 0 |
-| › Dépenses d’intervention | 39 663 940 | 39 663 940 | 0 |  | 0 |
-| › Transferts aux ménages | 39 663 940 | 39 663 940 | 0 |  | 0 |
-| Total | 40 980 313 | 41 007 090 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 40 980 313 | 41 007 090 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 316 373 | 1 343 150 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 316 373 | 1 343 150 | 0 | 0 |
+| › Dépenses d’intervention | 39 663 940 | 39 663 940 | 0 | 0 |
+| › Transferts aux ménages | 39 663 940 | 39 663 940 | 0 | 0 |
+| Total | 40 980 313 | 41 007 090 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 11 vise à structurer, rationaliser et mieux piloter les actions de santé publique en France. Elle mobilise des usagers et des professionnels du système de santé en les associant à la conception et à la mise en œuvre de ces politiques. Cette action recouvre d’abord le soutien aux politiques de santé publique, avec d’une part le développement et l’exploitation des systèmes d’information en santé publique et d’autre part des actions d’information et de communication auprès du public et des professionnels de la santé. Cette action a pour objet de :
@@ -1236,13 +1236,13 @@ Un effort important sera poursuivi notamment pour sensibiliser, mobiliser, infor
 <!-- tableau id=p046-t675 pages=46 -->
 14 – Prévention des maladies chroniques et qualité de vie des malades
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 49 409 395 | 49 410 673 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 49 409 395 | 49 410 673 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 10 135 205 | 10 136 483 | 0 |  | 0 |
-| › Subventions pour charges de service public | 39 274 190 | 39 274 190 | 0 |  | 0 |
-| Total | 49 409 395 | 49 410 673 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 49 409 395 | 49 410 673 | 0 | 0 |
+| › Dépenses de fonctionnement | 49 409 395 | 49 410 673 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 10 135 205 | 10 136 483 | 0 | 0 |
+| › Subventions pour charges de service public | 39 274 190 | 39 274 190 | 0 | 0 |
+| Total | 49 409 395 | 49 410 673 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1412,13 +1412,13 @@ Il est constitué de 3 axes :
 <!-- tableau id=p054-t464 pages=54 -->
 15 – Prévention des risques liés à l'environnement et à l'alimentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 27 770 931 | 27 771 427 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 27 770 931 | 27 771 427 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 935 592 | 3 936 088 | 0 |  | 0 |
-| › Subventions pour charges de service public | 23 835 339 | 23 835 339 | 0 |  | 0 |
-| Total | 27 770 931 | 27 771 427 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 27 770 931 | 27 771 427 | 0 | 0 |
+| › Dépenses de fonctionnement | 27 770 931 | 27 771 427 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 935 592 | 3 936 088 | 0 | 0 |
+| › Subventions pour charges de service public | 23 835 339 | 23 835 339 | 0 | 0 |
+| Total | 27 770 931 | 27 771 427 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 15 regroupe des crédits affectés aux mesures de prévention des expositions à des risques pour l’homme liés à l’environnement et à la nutrition. Ces crédits regroupent principalement des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition-santé et de santé-environnement (Anses, SpF, OMS, INSERM, INRAE, Observatoire de la qualité de l’alimentation Oqali, Fredon France, Atmo France, collectivités territoriales, …) pour la mise en œuvre ou la poursuite de plans (plan priorité prévention, plan national santé-environnement, programme national nutrition santé, plan chlordécone) et la production d’expertises scientifiques ou la réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement et à la nutrition (alimentation et activité physique). Ces crédits ont également vocation à soutenir des politiques européennes et internationales dans ce domaine, l’information du public et des actions de communication. Ils permettent également de financer des dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante,). La subvention pour charges de service public versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) fait également partie de ces dépenses de fonctionnement.
@@ -1503,12 +1503,12 @@ La présentation détaillée de l’ANSES figure dans la partie « Opérateurs �
 <!-- tableau id=p057-t303 pages=57 -->
 16 – Veille et sécurité sanitaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 8 704 154 | 8 705 252 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 8 704 154 | 8 705 252 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 8 704 154 | 8 705 252 | 0 |  | 0 |
-| Total | 8 704 154 | 8 705 252 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 8 704 154 | 8 705 252 | 0 | 0 |
+| › Dépenses de fonctionnement | 8 704 154 | 8 705 252 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 8 704 154 | 8 705 252 | 0 | 0 |
+| Total | 8 704 154 | 8 705 252 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettront de poursuivre deux objectifs principaux, d’une part, le développement et la conduite d’une stratégie partagée d’anticipation et de préparation aux crises sanitaires ; d’autre part, la gestion des alertes et des crises sanitaires notamment lors de situations sanitaires exceptionnelles.
@@ -1668,14 +1668,14 @@ Le protocole État-Régions, signé le 14 mars 2022 entre le Premier Ministre et
 <!-- tableau id=p062-t534 pages=62 -->
 20 – Recherche et innovation en santé
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 150 000 | 5 150 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 450 000 | 1 450 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 450 000 | 1 450 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 700 000 | 3 700 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 700 000 | 3 700 000 | 0 |  | 0 |
-| Total | 5 150 000 | 5 150 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 150 000 | 5 150 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 450 000 | 1 450 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 450 000 | 1 450 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 700 000 | 3 700 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 700 000 | 3 700 000 | 0 | 0 |
+| Total | 5 150 000 | 5 150 000 | 0 | 0 |
 <!-- /tableau -->
 
 Le décret n° 2026-523 du 18 juin 2026 a créé direction générale de la recherche, de l’innovation et du numérique en santé (DGRINES), avec une entrée en fonction au 1er septembre 2026 et son installation effective au 1er novembre de la même année.
@@ -2818,12 +2818,12 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p104-t213 pages=104 -->
 02 – Ségur investissement du PNRR
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 242 000 000 | 242 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 242 000 000 | 242 000 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 242 000 000 | 242 000 000 | 0 |  | 0 |
-| Total | 242 000 000 | 242 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 242 000 000 | 242 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 242 000 000 | 242 000 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 242 000 000 | 242 000 000 | 0 | 0 |
+| Total | 242 000 000 | 242 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La part des recettes reversées à la sécurité sociale au titre du Ségur investissement représente 15,2 % du montant de l’enveloppe de la FRR allouée à la France fin 2021, soit 5,7 Md€. Les recettes FRR sont versées au budget de l’État qui les reverse partiellement à la sécurité sociale. Ce reversement a été réalisé en 2021 par l’affectation d’une fraction de TVA à hauteur de 765 M€. Depuis 2022, ce reversement est effectué par crédits budgétaires via le programme 379. Il permet de contribuer à la compensation à la sécurité sociale de la majeure partie des 6 Md€ prévus dans le cadre du plan France Relance pour contribuer à la relance de l’investissement dans les établissements de santé, les établissements médico-sociaux et le numérique en santé. Cet effort financier, refinancé via la FRR et s’intégrant à l’effort global de 19 Md€ du plan de relance de l’investissement dans le système de santé, est destiné à accélérer la transformation de l’offre de soins dans les territoires et à l’amélioration tant des conditions de travail des professionnels que de l’accueil des usagers.

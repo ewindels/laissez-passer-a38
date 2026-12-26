@@ -3398,23 +3398,23 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- tableau id=p097-t348 pages=97 unite="(En milliers d’euros)" -->
 dépréciations d’actifs.
 
-| Destination | Personnel |  | Fonctionnement | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration | 476 |  |  | 509 |  |  | 40 |  | 1 025 |
-| Bâtiments |  |  |  | 1 777 |  |  | 8 900 |  | 10 677 |
-| Conservation |  |  |  | 241 |  |  | 220 |  | 461 |
-| Festival de l'histoire de l'art |  |  |  | 549 |  |  |  |  | 549 |
-| Publics |  |  |  | 2 322 |  |  | 130 |  | 2 452 |
-| Total | 476 |  |  | 5 398 |  |  | 9 290 |  | 15 164 |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |
-|  | Réalisation 2014 (1) |  |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
-|  | ETP |  |  | ETPT | ETPT |  | ETPT |  |  |
-| › Emplois rémunérés par l'opérateur : |  | 5 |  | 5 |  | 10 |  | 10 |  |
-| ›› - sous plafond |  | 4 |  | 4 |  | 4 |  | 4 |  |
-| ›› - hors plafond |  | 1 |  | 1 |  | 6 |  | 6 |  |
-| › dont contrats aidés |  | 1 |  | 1 |  | 6 |  | 6 |  |
-| › Autres emplois en fonction dans l’opérateur : |  |  |  | 120 | 125 |  |  | 132 |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  |  | 120 | 125 |  |  | 132 |  |
+| Destination | Personnel |  | Fonctionnement | Intervention | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration | 476 |  | 509 |  |  | 40 |  | 1 025 |
+| Bâtiments |  |  | 1 777 |  |  | 8 900 |  | 10 677 |
+| Conservation |  |  | 241 |  |  | 220 |  | 461 |
+| Festival de l'histoire de l'art |  |  | 549 |  |  |  |  | 549 |
+| Publics |  |  | 2 322 |  |  | 130 |  | 2 452 |
+| Total | 476 |  | 5 398 |  |  | 9 290 |  | 15 164 |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |
+|  | Réalisation 2014 (1) |  |  | LFI 2015 (2) |  | PLF 2016 |  |  |
+|  | ETP |  | ETPT | ETPT |  | ETPT |  |  |
+| › Emplois rémunérés par l'opérateur : |  | 5 | 5 |  | 10 |  | 10 |  |
+| ›› - sous plafond |  | 4 | 4 |  | 4 |  | 4 |  |
+| ›› - hors plafond |  | 1 | 1 |  | 6 |  | 6 |  |
+| › dont contrats aidés |  | 1 | 1 |  | 6 |  | 6 |  |
+| › Autres emplois en fonction dans l’opérateur : |  |  | 120 | 125 |  |  | 132 |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  | 120 | 125 |  |  | 132 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014.

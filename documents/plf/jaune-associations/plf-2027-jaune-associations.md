@@ -1508,20 +1508,20 @@ N° Programme P305 stratégies économiques
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 49 -->
 
 <!-- tableau id=p049-t120 pages=49 -->
-| Total commandes publiques versées (CP données Chorus) 11 546,20 € | Total commandes publiques versées (CP données Chorus) 11 546,20 € | Total commandes publiques versées (CP données Chorus) 11 546,20 € |
-| --- | --- | --- |
-| Nbre bénéficiaires commandes publiques 9 |  |  |
-| (ATD QUART MONDE) 2011,23 € Compensation des frais de transport dans le cadre du projet participatif sur la mesure de la pauvreté mené en 2024. Participation de 3 groupes de travail de personnes en situation de Option : 1 ou 2 exemples pauvreté venant de St Brieuc, Chalon en Champagne et Villeneuve sur Lot à 2 réunions plénières qui ont eu lieu en région parisienne |  |  |
-| N° Programme | 235 |  |
-| N° Action | 2 |  |
-| Dépenses d’intervention : Objet des financements (1§ de la JPE) | Financement des Commissions Locales d’Information et de leur Association Nationale (ANCCLI) |  |
-| Total subventions et autres aides directes versées (CP données Chorus) | 1 365 005 |  |
-| Nbre bénéficiaires subventions et autres aides directes | 27 |  |
-| Option : 1 ou 2 exemples | Association Nationale des Commissions Locales d’Information (ANCCLI) Société Française de Radioprotection |  |
-| Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Partenariats, Cotisations aux organisations scientifiques, restaurants d’entreprise, adhésions aux sociétés savantes |  |
-| Total commandes publiques versées (CP données Chorus) | 990 104 |  |
-| Nbre bénéficiaires commandes publiques | 80 |  |
-| Option : 1 ou 2 exemples | MEDICEN, Conférence des présidents d’université, société Française de thermique |  |
+| Total commandes publiques versées (CP données Chorus) 11 546,20 € | Total commandes publiques versées (CP données Chorus) 11 546,20 € |
+| --- | --- |
+| Nbre bénéficiaires commandes publiques 9 |  |
+| (ATD QUART MONDE) 2011,23 € Compensation des frais de transport dans le cadre du projet participatif sur la mesure de la pauvreté mené en 2024. Participation de 3 groupes de travail de personnes en situation de Option : 1 ou 2 exemples pauvreté venant de St Brieuc, Chalon en Champagne et Villeneuve sur Lot à 2 réunions plénières qui ont eu lieu en région parisienne |  |
+| N° Programme | 235 |
+| N° Action | 2 |
+| Dépenses d’intervention : Objet des financements (1§ de la JPE) | Financement des Commissions Locales d’Information et de leur Association Nationale (ANCCLI) |
+| Total subventions et autres aides directes versées (CP données Chorus) | 1 365 005 |
+| Nbre bénéficiaires subventions et autres aides directes | 27 |
+| Option : 1 ou 2 exemples | Association Nationale des Commissions Locales d’Information (ANCCLI) Société Française de Radioprotection |
+| Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Partenariats, Cotisations aux organisations scientifiques, restaurants d’entreprise, adhésions aux sociétés savantes |
+| Total commandes publiques versées (CP données Chorus) | 990 104 |
+| Nbre bénéficiaires commandes publiques | 80 |
+| Option : 1 ou 2 exemples | MEDICEN, Conférence des présidents d’université, société Française de thermique |
 <!-- /tableau -->
 
 ### Santé, familles, autonomie et personnes handicapées

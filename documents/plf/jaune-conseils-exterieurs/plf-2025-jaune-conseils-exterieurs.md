@@ -1769,36 +1769,36 @@ Les 5 commandes suivantes représentent 22 % des prestations de conseil engagée
 <!-- entete-page: PLF Recours aux conseils extérieurs 55 -->
 
 <!-- tableau id=p055-t257 pages=55 -->
-|  | PRICEWATERHOUSECOOPERS ADVISORY SIREN n° 338112733 | PRICEWATERHOUSECOOPERS ADVISORY SIREN n° 338112733 |
-| --- | --- | --- |
-| Montant |  | 772 593 € |
-| › Programme |  | 146 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | PRICEWATERHOUSECOOPERS ADVISORY SIREN n° 338112733 |
+| --- | --- |
+| Montant | 772 593 € |
+| › Programme | 146 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p055-t401 pages=55 -->
-|  | PROVE&RUN SIREN n° 514510783 | PROVE&RUN SIREN n° 514510783 |
-| --- | --- | --- |
-| Montant |  | 750 156 € |
-| › Programme |  | 144 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | PROVE&RUN SIREN n° 514510783 |
+| --- | --- |
+| Montant | 750 156 € |
+| › Programme | 144 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p055-t545 pages=55 -->
-|  | THALES SIX GTS FRANCE SIREN n° 383470937 | THALES SIX GTS FRANCE SIREN n° 383470937 |
-| --- | --- | --- |
-| Montant |  | 747 558 € |
-| › Programme |  | 144 |
-| Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | THALES SIX GTS FRANCE SIREN n° 383470937 |
+| --- | --- |
+| Montant | 747 558 € |
+| › Programme | 144 |
+| Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 ### 2.2.5) Analyse du ministère sur les données de consommation présentées
@@ -2493,17 +2493,17 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- tableau id=p072-t142 pages=72 -->
 Détail des AE consommées par nature d’achat
 
-|  | MENJ, MSJOP et MESR : natures d’achat | MENJ, MSJOP et MESR : natures d’achat | AE 2022 | AE 2023 |
-| --- | --- | --- | --- | --- |
-| 38.02.04 |  | Conseil en communication | 213 265 € | 847 358 € |
-| › 40.01.01 |  | Audit comptable et financier | 244 550 € | 121 083 € |
-| › 40.01.02 |  | Conseil en stratégie et organisation | 3 237 092 € | 1 141 211 € |
-| › 40.01.03 |  | Conseil en recrutement | 28 610 € | 117 605 € |
-| › 40.01.06 |  | Prestation de conseil sur des problématiques métiers | 597 126 € | 534 903 € |
-| › 40.01.13 |  | Etude technique métier y compris recherche et développement |  | 20 000 € |
-| › 40.03.01 |  | Conseil et expertise juridique | 368 853 € | 337 358 € |
-| › 45.01.04 |  | Conseil et expertise en assurance | 20 100 € | 116 790 € |
-| TOTAL |  |  | 4 709 596 € | 3 236 308 € |
+|  | MENJ, MSJOP et MESR : natures d’achat | AE 2022 | AE 2023 |
+| --- | --- | --- | --- |
+| 38.02.04 | Conseil en communication | 213 265 € | 847 358 € |
+| › 40.01.01 | Audit comptable et financier | 244 550 € | 121 083 € |
+| › 40.01.02 | Conseil en stratégie et organisation | 3 237 092 € | 1 141 211 € |
+| › 40.01.03 | Conseil en recrutement | 28 610 € | 117 605 € |
+| › 40.01.06 | Prestation de conseil sur des problématiques métiers | 597 126 € | 534 903 € |
+| › 40.01.13 | Etude technique métier y compris recherche et développement |  | 20 000 € |
+| › 40.03.01 | Conseil et expertise juridique | 368 853 € | 337 358 € |
+| › 45.01.04 | Conseil et expertise en assurance | 20 100 € | 116 790 € |
+| TOTAL |  | 4 709 596 € | 3 236 308 € |
 <!-- /tableau -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
@@ -3225,15 +3225,15 @@ Les 10 commandes suivantes représentent 48 % des prestations de conseil engagé
 <!-- entete-page: 88 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p088-t274 pages=88 -->
-|  | CHAPSVISION SIREN n°851035329 | CHAPSVISION SIREN n°851035329 |
-| --- | --- | --- |
-| Numéro de commande |  | 1000157066 |
-| Montant |  | 666 667 € |
-| › Programme |  | 176 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | CHAPSVISION SIREN n°851035329 |
+| --- | --- |
+| Numéro de commande | 1000157066 |
+| Montant | 666 667 € |
+| › Programme | 176 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p088-t435 pages=88 -->
@@ -3284,15 +3284,15 @@ Les 10 commandes suivantes représentent 48 % des prestations de conseil engagé
 <!-- /tableau -->
 
 <!-- tableau id=p089-t472 pages=89 -->
-|  | ATHEA SAS SIREN n°892200940 | ATHEA SAS SIREN n°892200940 |
-| --- | --- | --- |
-| Numéro de commande |  | 1000157069 |
-| Montant |  | 166 667 € |
-| › Programme |  | 176 |
-| › Objet de la prestation |  | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
-| › Service bénéficiaire |  |  |
-| › Date de notification |  |  |
-| Date de fin d’exécution |  |  |
+|  | ATHEA SAS SIREN n°892200940 |
+| --- | --- |
+| Numéro de commande | 1000157069 |
+| Montant | 166 667 € |
+| › Programme | 176 |
+| › Objet de la prestation | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport |
+| › Service bénéficiaire |  |
+| › Date de notification |  |
+| Date de fin d’exécution |  |
 <!-- /tableau -->
 
 <!-- tableau id=p089-t633 pages=89 -->

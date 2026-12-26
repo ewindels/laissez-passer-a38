@@ -876,12 +876,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p029-t213 pages=29 -->
 01 – Dette
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 58 016 000 000 | 58 016 000 000 | 0 |  | 0 |
-| › Charges de la dette de l’État | 58 016 000 000 | 58 016 000 000 | 0 |  | 0 |
-| › Intérêt de la dette financière négociable | 58 016 000 000 | 58 016 000 000 | 0 |  | 0 |
-| Total | 58 016 000 000 | 58 016 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 58 016 000 000 | 58 016 000 000 | 0 | 0 |
+| › Charges de la dette de l’État | 58 016 000 000 | 58 016 000 000 | 0 | 0 |
+| › Intérêt de la dette financière négociable | 58 016 000 000 | 58 016 000 000 | 0 | 0 |
+| Total | 58 016 000 000 | 58 016 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 La gestion de la dette répond à l’impératif de couvrir le besoin de financement de l’État tout en minimisant dans la durée la charge de la dette pour le contribuable. Cette gestion concerne à titre principal la dette négociable de l’État. À ce titre, elle consiste à assurer la conduite des émissions de dette sur le marché primaire. En outre, pour la première fois, le programme enregistrera les dépenses d’intérêt liées au prêt contracté vis-à-vis de la Commission européenne dans le cadre de l’instrument Security action for Europe (SAFE). Le règlement SAFE, adopté par le Conseil de l’Union européenne (UE) le 28 mai 2025, met en place un instrument qui vise à créer une capacité d’emprunt commune au niveau de l’UE permettant de financer des acquisitions conjointes de matériel militaire entre les États membres de l’UE, de l’AELE ou de l’Ukraine. Au sein de l’action dette, ces dépenses sont enregistrées comme intérêts de la dette financière non négociable. Ces emprunts refinanceront des dépenses militaires déjà exécutées et les intérêts seront versés sur une base annuelle à partir de 2027.
@@ -2275,14 +2275,14 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 <!-- tableau id=p075-t213 pages=75 -->
 01 – Épargne logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 95 902 608 | 95 902 608 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 060 000 | 1 060 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 060 000 | 1 060 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 94 842 608 | 94 842 608 | 0 |  | 0 |
-| › Transferts aux ménages | 94 842 608 | 94 842 608 | 0 |  | 0 |
-| Total | 95 902 608 | 95 902 608 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 95 902 608 | 95 902 608 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 060 000 | 1 060 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 060 000 | 1 060 000 | 0 | 0 |
+| › Dépenses d’intervention | 94 842 608 | 94 842 608 | 0 | 0 |
+| › Transferts aux ménages | 94 842 608 | 94 842 608 | 0 | 0 |
+| Total | 95 902 608 | 95 902 608 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 1 porte sur le dispositif d’épargne-logement. Les produits d’épargne-logement (CEL et PEL) donnent à leur détenteur la possibilité d’octroi d’un prêt d’épargne-logement dont les caractéristiques sont déterminées dès l’ouverture du CEL ou du PEL, notamment le taux d’intérêt du prêt accordé au titre d’un PEL et le montant du prêt qui varie en fonction des intérêts acquis. Ces deux produits permettent également d’obtenir, sous certaines conditions (ouverture avant le 1er janvier 2018 et souscription d’un prêt épargne-logement, à l’exception des plans ouverts avant le 12 décembre 2002 [1]), une prime versée par l’État dont le montant est plafonné et calculé en fonction des intérêts acquis pendant la phase d’épargne du produit. La principale différence entre un CEL et un PEL réside dans le degré de liquidité du produit : les dépôts d’un PEL sont bloqués pendant quatre ans minimum et le seul retrait possible est celui de l’intégralité des fonds déposés. S’agissant d’un CEL, qui est sans limitation de durée, les retraits peuvent être partiels.
@@ -2363,12 +2363,12 @@ En conclusion, s’agissant des dépenses d’intervention, le montant prévisio
 <!-- tableau id=p078-t172 pages=78 -->
 02 – Instruments de financement du logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 264 000 | 264 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 264 000 | 264 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 264 000 | 264 000 | 0 |  | 0 |
-| Total | 264 000 | 264 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 264 000 | 264 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 264 000 | 264 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 264 000 | 264 000 | 0 | 0 |
+| Total | 264 000 | 264 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 2 retrace l’intervention de l’État au niveau des prêts conventionnés contrôlés par la SGFGAS, l’ensemble de ces prêts concourant à l’amélioration de l’accession à la propriété. Cette action finance les frais de gestion et de contrôle engagés par la SGFGAS au titre des prêts conventionnés.
@@ -2814,12 +2814,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p095-t213 pages=95 -->
 01 – Dotation du Mécanisme européen de stabilité
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 37 460 000 | 37 460 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 37 460 000 | 37 460 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 37 460 000 | 37 460 000 | 0 |  | 0 |
-| Total | 37 460 000 | 37 460 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 37 460 000 | 37 460 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 37 460 000 | 37 460 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 37 460 000 | 37 460 000 | 0 | 0 |
+| Total | 37 460 000 | 37 460 000 | 0 | 0 |
 <!-- /tableau -->
 
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3 Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Le capital libéré versé par la France a également varié de manière marginale à la suite de la fin de la période de transition de certains États membres fondateurs du MES qui avaient bénéficié, en raison de critères économiques, d’une correction temporaire de leur contribution au capital du MES durant douze ans à compter de la date d’adoption de l’euro. Afin de doter rapidement le MES de l’ensemble de son capital, les autres États membres (dont la France) ont alors contribué temporairement davantage au capital du MES. Le remboursement des avances a été effectué à la fin des périodes de transition, soit en janvier 2019 pour la Slovénie (avec un versement reçu par la France de 7,2 M€), en janvier 2020 pour Malte (versement reçu de 2,9 M€), en janvier 2021 pour la Slovaquie (versement reçu de 27,6 M€) et en janvier 2023 pour l’Estonie (versement reçu de 11,4 M€).

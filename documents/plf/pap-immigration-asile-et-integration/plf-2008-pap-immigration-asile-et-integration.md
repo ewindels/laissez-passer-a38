@@ -82,12 +82,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Immigration et asile |  | Ministre de l’immigration, de l’intégration, de l’identité nationale et du codéveloppement | 422 950 535 |  | 414 250 535 | 370 |  |
-| Intégration et accès à la nationalité |  | Ministre de l’immigration, de l’intégration, | 195 339 486 |  | 195 339 486 | 239 |  |
-| française (libellé modifié) |  | de l’identité nationale et du codéveloppement |  |  |  |  |  |
-| Totaux |  |  |  | 618 290 021 | 609 590 021 |  | 609 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Immigration et asile | Ministre de l’immigration, de l’intégration, de l’identité nationale et du codéveloppement | 422 950 535 |  | 414 250 535 | 370 |  |
+| Intégration et accès à la nationalité | Ministre de l’immigration, de l’intégration, | 195 339 486 |  | 195 339 486 | 239 |  |
+| française (libellé modifié) | de l’identité nationale et du codéveloppement |  |  |  |  |  |
+| Totaux |  |  | 618 290 021 | 609 590 021 |  | 609 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois

@@ -90,15 +90,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Charge de la dette et trésorerie de l’État |  | Ministre de l’économie, des finances et de | 40 796 000 000 |  | 40 796 000 000 |
-| (crédits évaluatifs) |  | l’emploi |  |  |  |
-| Appels en garantie de l’État (crédits |  | Ministre de l’économie, des finances et de | 287 650 000 |  | 287 650 000 |
-| évaluatifs) |  | l’emploi |  |  |  |
-| Épargne |  | Ministre de l’économie, des finances et de l’emploi | 1 128 800 000 |  | 1 128 800 000 |
-| Majoration de rentes |  | Ministre de l’économie, des finances et de l’emploi | 227 000 000 |  | 227 000 000 |
-| Totaux |  |  |  | 42 439 450 000 | 42 439 450 000 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Charge de la dette et trésorerie de l’État | Ministre de l’économie, des finances et de | 40 796 000 000 |  | 40 796 000 000 |
+| (crédits évaluatifs) | l’emploi |  |  |  |
+| Appels en garantie de l’État (crédits | Ministre de l’économie, des finances et de | 287 650 000 |  | 287 650 000 |
+| évaluatifs) | l’emploi |  |  |  |
+| Épargne | Ministre de l’économie, des finances et de l’emploi | 1 128 800 000 |  | 1 128 800 000 |
+| Majoration de rentes | Ministre de l’économie, des finances et de l’emploi | 227 000 000 |  | 227 000 000 |
+| Totaux |  |  | 42 439 450 000 | 42 439 450 000 |
 <!-- /tableau -->
 
 <!-- p. 8 -->

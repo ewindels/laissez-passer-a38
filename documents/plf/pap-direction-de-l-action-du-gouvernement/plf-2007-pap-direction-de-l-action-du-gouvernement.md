@@ -87,11 +87,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Coordination du travail gouvernemental |  | Premier ministre |  | 383 696 252 |  | 358 274 341 | 2 531 |
-|  | Fonction publique |  | Premier ministre |  | 175 100 034 |  | 173 732 317 | 0 |
-|  | Totaux |  |  |  | 558 796 286 |  | 532 006 658 | 2 531 |
+| Programme | Ministre intéressé | Autorisations d’engagement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- |
+| Coordination du travail gouvernemental | Premier ministre | 383 696 252 | 358 274 341 | 2 531 |
+| Fonction publique | Premier ministre | 175 100 034 | 173 732 317 | 0 |
+| Totaux |  | 558 796 286 | 532 006 658 | 2 531 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

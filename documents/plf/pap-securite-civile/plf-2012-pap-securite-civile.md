@@ -2064,9 +2064,9 @@ Compte tenu de l’importance du paramètre « anticipation » dans le cadre de 
 <!-- tableau id=p066-t297 pages=66 -->
 INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-| (du point de vue du citoyen) | (du point de vue du citoyen) |
-| --- | --- |
-|  | indicateur de la mission |
+| (du point de vue du citoyen) |
+| --- |
+| indicateur de la mission |
 <!-- /tableau -->
 
 <!-- tableau id=p066-t314 pages=66 -->

@@ -3456,15 +3456,15 @@ Pensions : la baisse de 30 points du taux de cotisation au CAS Pensions en déce
 <!-- tableau id=p150-t374 pages=150 -->
 La masse salariale en valeur (exécution en crédits de paiement, en Md€)
 
-| Année | Périmètre courant | Périmètre courant | Mesures de transfert et de périmètre | Mesures de transfert et de périmètre | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Évolution par rapport à l'année précédente à périmètre constant (%) | Périmètre de l’année précédente › Évolution par rapport à l'année précédente à périmètre constant (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2007 |  | 86,5 |  | 1,0 |  | 87,6 |  | 1,19 % |
-| 2008 |  | 85,8 |  | 1,4 |  | 87,2 |  | 0,75 % |
-| 2009 |  | 84,6 |  | 2,0 |  | 86,6 |  | 0,97 % |
-| 2010 |  | 82,5 |  | 2,7 |  | 85,2 |  | 0,68 % |
-| 2011 |  | 81,4 |  | 1,6 |  | 82,9 |  | 0,48 % |
-| 2012 |  | 80,8 |  | 0,6 |  | 81,4 |  | 0,07 % |
-| 2013 |  | 80,3 |  | 0,4 |  | 80,7 |  | -0,17 % |
+| Année | Périmètre courant | Mesures de transfert et de périmètre | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Évolution par rapport à l'année précédente à périmètre constant (%) |
+| --- | --- | --- | --- | --- |
+| 2007 | 86,5 | 1,0 | 87,6 | 1,19 % |
+| 2008 | 85,8 | 1,4 | 87,2 | 0,75 % |
+| 2009 | 84,6 | 2,0 | 86,6 | 0,97 % |
+| 2010 | 82,5 | 2,7 | 85,2 | 0,68 % |
+| 2011 | 81,4 | 1,6 | 82,9 | 0,48 % |
+| 2012 | 80,8 | 0,6 | 81,4 | 0,07 % |
+| 2013 | 80,3 | 0,4 | 80,7 | -0,17 % |
 <!-- /tableau -->
 
 Source : Données direction du budget, calculs Cour des Comptes. Titre 2 hors CAS pension hors fonds de concours.

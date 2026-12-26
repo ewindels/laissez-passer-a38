@@ -651,9 +651,9 @@ La dotation pour cette action est en légère diminution en 2026 au regard des n
 <!-- tableau id=p026-t504 pages=26 -->
 ACTION 06 – Sécurisation des fils nus (hors faible section)
 
-| Titre et catégorie | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total |  | 0 |  | 0 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- | --- |
+| Total | 0 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des crédits de paiement (CP). Depuis 2021, seule l’action 11 est abondée en loi de finances initiale (LFI) et des reports de CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribués avant 2021.

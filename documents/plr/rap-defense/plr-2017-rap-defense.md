@@ -2251,11 +2251,11 @@ Cette sous-action concerne les subventions versées à l’Office national d’�
 <!-- tableau id=p066-t609 pages=66 -->
 Autorisations d’engagements et crédits de paiement année 2017 (en €)
 
-| Nivea Description u Subvention OB s et transferts Total | Nivea Description u Subvention OB s et transferts Total | AE › LFI | AE › Prévisi on FDC/A DP du PAP | AE › Engagemen ts hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévisi on FDC/A DP du PAP | CP › Consommati on | CP › Ecart Consommatio n / Prévisions | Volum e | Unité d'œuvr e | Rati o |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) -(2) |  |  |  |
-|  | Subvention s et transferts | 279 278 527 | 0 | 290 058 527 | 10 780 000 | 284 828 527 | 0 | 295 608 527 | 10 780 000 | ND | ND | ND |
-|  |  | 279 278 527 | 0 | 290 058 527 | 10 780 000 | 284 828 527 | 0 | 295 608 527 | 10 780 000 |  |  |  |
+| Nivea Description u Subvention OB s et transferts Total | AE › LFI | AE › Prévisi on FDC/A DP du PAP | AE › Engagemen ts hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévisi on FDC/A DP du PAP | CP › Consommati on | CP › Ecart Consommatio n / Prévisions | Volum e | Unité d'œuvr e | Rati o |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) -(2) |  |  |  |
+| Subvention s et transferts | 279 278 527 | 0 | 290 058 527 | 10 780 000 | 284 828 527 | 0 | 295 608 527 | 10 780 000 | ND | ND | ND |
+|  | 279 278 527 | 0 | 290 058 527 | 10 780 000 | 284 828 527 | 0 | 295 608 527 | 10 780 000 |  |  |  |
 <!-- /tableau -->
 
 Cette OB présente une surconsommation de 10,78 M€ en AE et en CP (+ 4 %). Cet écart se justifie par les mesures retenues en gestion :
@@ -12486,13 +12486,13 @@ Les engagements à hauteur de 24,9 M€, ont été réalisés au profit de l’�
 <!-- tableau id=p325-t560 pages=325 -->
 Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
-| Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | affectation 2017 Total 0,00 0,01 | affectation 2017 Total 0,00 0,01 | Engagement 2017 sur TF 0,00 0,00 4,04 0,46 | Engagement 2017 sur TF 0,00 0,00 4,04 0,46 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total 7,88 |  | 3,85 |  | 0,01 | 4,04 | 0,46 |
-|  | DÉPENSES DE FONCTIONNEMENT |  |  |  |  |  |
-| › | Autorisations d’engagement |  |  | Crédits de paiement |  |  |
-| › | Catégorie Prévision LFI | Consommation |  | Prévision LFI | Consommation |  |
-| › Dépenses de fonctionnement autres que celles de personnel 5 590 951 |  | 10 995 944 |  | 5 590 951 | 13 494 661 |  |
+| Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | Retrait sur Niveau OS AEANE fin 2016 affectation Restructurations - gardiennage emprises OB 0,00 0,00 libérées OB Restructurations 7,88 3,85 | affectation 2017 Total 0,00 0,01 | Engagement 2017 sur TF 0,00 0,00 4,04 0,46 | Engagement 2017 sur TF 0,00 0,00 4,04 0,46 |
+| --- | --- | --- | --- | --- | --- |
+| Total 7,88 |  | 3,85 | 0,01 | 4,04 | 0,46 |
+|  | DÉPENSES DE FONCTIONNEMENT |  |  |  |  |
+| › | Autorisations d’engagement |  | Crédits de paiement |  |  |
+| › | Catégorie Prévision LFI | Consommation | Prévision LFI | Consommation |  |
+| › Dépenses de fonctionnement autres que celles de personnel 5 590 951 |  | 10 995 944 | 5 590 951 | 13 494 661 |  |
 <!-- /tableau -->
 
 <!-- p. 326 -->

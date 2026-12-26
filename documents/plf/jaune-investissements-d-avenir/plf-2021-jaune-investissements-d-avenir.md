@@ -1082,14 +1082,14 @@ Cette première section distingue les actions relevant de l’enseignement scola
 <!-- tableau id=p035-t586 pages=35 -->
 Aspects financiers au 30 juin 2020 (hors frais de gestion)
 
-| Actions En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Internats de la réussite | 2 | ANRU | 14 | 9 | 12,6 | 12,6 | 4,5 |  |
-| Internats d'excellence | 1 | ANRU | 409 | 97 | 397,0 | 388,8 | 283,4 |  |
-| Innovation numérique pour l'excellence éducative (INEE) | 2 | CDC | 287 | 30 | 260,4 | 253,2 | 247,6 |  |
-| Culture scientifique et technique industrielle (CSTI) | 1 | ANRU | 92 | 48 | 88,4 | 88,0 | 73,2 |  |
-| Favoriser des politiques de jeunesse intégrées, à l'échelle d'un territoire | 2 | ANRU | 94 | 19 | 92,2 | 92,2 | 57,6 |  |
-| Fonds national d'innovation - culture de l'innovation et de entrepreneuriat | 2 | CDC | 20 | 18 | 19,3 | 19,2 | 16,2 |  |
+| Actions En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Internats de la réussite | 2 | ANRU | 14 | 9 | 12,6 | 12,6 | 4,5 |
+| Internats d'excellence | 1 | ANRU | 409 | 97 | 397,0 | 388,8 | 283,4 |
+| Innovation numérique pour l'excellence éducative (INEE) | 2 | CDC | 287 | 30 | 260,4 | 253,2 | 247,6 |
+| Culture scientifique et technique industrielle (CSTI) | 1 | ANRU | 92 | 48 | 88,4 | 88,0 | 73,2 |
+| Favoriser des politiques de jeunesse intégrées, à l'échelle d'un territoire | 2 | ANRU | 94 | 19 | 92,2 | 92,2 | 57,6 |
+| Fonds national d'innovation - culture de l'innovation et de entrepreneuriat | 2 | CDC | 20 | 18 | 19,3 | 19,2 | 16,2 |
 <!-- /tableau -->
 
 #### Internats d’excellence et de la réussite (i) Présentation générale
@@ -1329,12 +1329,12 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p042-t197 pages=42 -->
 • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
-| Montants en M€ | Montants en M€ | Nombre de projets | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC | Montant contractualisé DNC | Contractualisations | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11 |  |
-|  | Initiatives d'excellence en formations innovantes hors Idex | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 76 |  |
-|  | Initiatives d'excellence en formations innovantes in Idex | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
-|  | Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 133,3 |
+| Montants en M€ | Nombre de projets | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC | Montant contractualisé DNC | Contractualisations | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11 |  |
+| Initiatives d'excellence en formations innovantes hors Idex | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 76 |  |
+| Initiatives d'excellence en formations innovantes in Idex | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
+| Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 133,3 |
 <!-- /tableau -->
 
 (ii) État d’avancement
@@ -2607,14 +2607,14 @@ L’ANR et le SGPI ont défini des indicateurs de suivi pour chaque type de proj
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 81 -->
 
 <!-- tableau id=p081-t113 pages=81 -->
-| publications |  | Brevets déposés | Brevets déposés | Nombre de publications |
-| --- | --- | --- | --- | --- |
-|  | Cohortes |  | / | 629 |
-|  | INBS |  | 279 | 2066 |
-|  | DPIB |  | 73 | 162 |
-|  | BTBR |  | 33 | 559 |
-|  | Bioinfo |  | 5 | 708 |
-|  | nanobiotechnologies |  | 30 | 104 |
+| publications |  | Brevets déposés | Nombre de publications |
+| --- | --- | --- | --- |
+|  | Cohortes | / | 629 |
+|  | INBS | 279 | 2066 |
+|  | DPIB | 73 | 162 |
+|  | BTBR | 33 | 559 |
+|  | Bioinfo | 5 | 708 |
+|  | nanobiotechnologies | 30 | 104 |
 <!-- /tableau -->
 
 (iii) Perspectives

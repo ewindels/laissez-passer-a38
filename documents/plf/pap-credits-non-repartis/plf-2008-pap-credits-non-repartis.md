@@ -70,13 +70,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-| Provision relative aux rémunérations |  | Ministre du budget, des comptes publics et | 150 000 000 |  | 150 000 000 |
-| publiques |  | de la fonction publique |  |  |  |
-| Dépenses accidentelles et |  | Ministre du budget, des comptes publics et | 75 000 000 |  | 75 000 000 |
-| imprévisibles |  | de la fonction publique |  |  |  |
-| Totaux |  |  |  | 225 000 000 | 225 000 000 |
+| Dotation | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Provision relative aux rémunérations | Ministre du budget, des comptes publics et | 150 000 000 |  | 150 000 000 |
+| publiques | de la fonction publique |  |  |  |
+| Dépenses accidentelles et | Ministre du budget, des comptes publics et | 75 000 000 |  | 75 000 000 |
+| imprévisibles | de la fonction publique |  |  |  |
+| Totaux |  |  | 225 000 000 | 225 000 000 |
 <!-- /tableau -->
 
 <!-- p. 8 -->

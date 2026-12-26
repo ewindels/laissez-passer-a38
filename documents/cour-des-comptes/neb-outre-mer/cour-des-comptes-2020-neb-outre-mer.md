@@ -1434,18 +1434,18 @@ Il s’écoule en conséquence deux ans entre l‘estimation initiale dans le PL
 <!-- tableau id=p072-t455 pages=72 -->
 Tableau n° 22 : Écarts entre prévisions et réalisations de dépenses fiscales
 
-| Exercice | PLF n › Prévision | PLF n+1 › Prévision de réalisation | PLF n+1 › Prévision de réalisation | PLF n+2 › Réalisation | PLF n+2 › Réalisation | Écart prév/réal. |
-| --- | --- | --- | --- | --- | --- | --- |
-| DF 2013 |  |  |  |  | 3 858 |  |
-| DF 2014 |  |  | 3 822 |  | 3 943 |  |
-| DF 2015 | 3 867 |  | 3 905 |  | 3 909 | 1% |
-| DF 2016 | 3 927 |  | 3 971 |  | 4 047 | 3% |
-| DF 2017 | 4 041 |  | 4 142 |  | 4 496 | 11% |
-| DF 2018 | 4 327 |  | 4 624 |  | 5 568 | 29% |
-| DF 2019 | 4 666 |  | 5 319 |  | 5 642 | 21% |
-| DF 2020 | 5 382 |  | 5 294 |  |  |  |
-| DF 2021 | 5 601 |  |  |  |  |  |
-| Evol. 7 ans | 44,84% |  | 38,51% |  | 46,24% |  |
+| Exercice | PLF n › Prévision | PLF n+1 › Prévision de réalisation | PLF n+2 › Réalisation | Écart prév/réal. |
+| --- | --- | --- | --- | --- |
+| DF 2013 |  |  | 3 858 |  |
+| DF 2014 |  | 3 822 | 3 943 |  |
+| DF 2015 | 3 867 | 3 905 | 3 909 | 1% |
+| DF 2016 | 3 927 | 3 971 | 4 047 | 3% |
+| DF 2017 | 4 041 | 4 142 | 4 496 | 11% |
+| DF 2018 | 4 327 | 4 624 | 5 568 | 29% |
+| DF 2019 | 4 666 | 5 319 | 5 642 | 21% |
+| DF 2020 | 5 382 | 5 294 |  |  |
+| DF 2021 | 5 601 |  |  |  |
+| Evol. 7 ans | 44,84% | 38,51% | 46,24% |  |
 <!-- /tableau -->
 
 Document source

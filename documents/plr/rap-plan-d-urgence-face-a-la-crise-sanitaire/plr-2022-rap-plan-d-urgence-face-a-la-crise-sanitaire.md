@@ -1668,17 +1668,17 @@ A la suite de l’émission d’instruments de quasi-fonds propres sur le march�
 <!-- tableau id=p053-t540 pages=53 -->
 L’ensemble de ces opérations peuvent être détaillées comme suit :
 
-| Date du versement | Nature de l’opération | Nature de l’opération | Montant de l’opération (M€) | Montant de l’opération (M€) |  | Date du rembour-sement | Montant du nominal remboursé (M€) | Montant du nominal remboursé (M€) |  | Montant des intérêts (M€) |  | Date de paiement des intérêts | Montant total payé (M€) | Montant total payé (M€) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20/04/2021 | Titres super subordonnés conversion en TSS |  |  | 3 000 |  |  |  |  |  | 217,5 |  | 20/04/2022 | 218 |  |
-| › |  |  |  | 2 362 |  | 16/06/2022 |  | 638,1 |  | 7,0 |  | 16/06/2022 | 645 |  |
-| ›› |  |  |  | 1 369 |  | 16/06/2022 |  | 992,7 |  | 11,0 |  | 16/06/2022 | 1 004 |  |
-| ›› |  |  |  | 882 |  | 29/07/2022 |  | 487,2 |  | 9,7 |  | 29/07 :2022 | 499 |  |
-|  |  |  |  | 595 |  | 09/12/2022 |  | 287,1 |  | 13,8 |  | 09/12/2022 | 301 |  |
-| › Clôture 31/12/2022 avr-21 |  | Solde restant du |  | 595 | Nombre Valeur d’actions unitaire |  |  | Date de cession | Intérêts 31,2 Montant de la cession ou montant à la clôture |  | dus : 31/12/2022 Date de Valeur paiement unitaire du des titre dividendes |  | Montant des dividendes | \+/- Value |
-|  |  | Acquisition d’actions |  | 593,0 | 122 560 251 4,84 |  |  |  |  |  |  |  |  |  |
-| › 16/06/2022 |  | Acquisition d’actions |  | 645,1 | 551 404 728 1,17 |  |  |  |  |  |  |  |  |  |
-| Clôture 31/12/2022 |  |  |  | 1 238,1 | 673 964 979 1,84 |  |  | Cours au 31/12/2022 |  | 829,7 | 1,231 |  |  | -408,4 |
+| Date du versement | Nature de l’opération | Nature de l’opération | Montant de l’opération (M€) |  | Date du rembour-sement | Montant du nominal remboursé (M€) |  | Montant des intérêts (M€) |  | Date de paiement des intérêts | Montant total payé (M€) | Montant total payé (M€) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20/04/2021 | Titres super subordonnés conversion en TSS |  | 3 000 |  |  |  |  | 217,5 |  | 20/04/2022 | 218 |  |
+| › |  |  | 2 362 |  | 16/06/2022 | 638,1 |  | 7,0 |  | 16/06/2022 | 645 |  |
+| ›› |  |  | 1 369 |  | 16/06/2022 | 992,7 |  | 11,0 |  | 16/06/2022 | 1 004 |  |
+| ›› |  |  | 882 |  | 29/07/2022 | 487,2 |  | 9,7 |  | 29/07 :2022 | 499 |  |
+|  |  |  | 595 |  | 09/12/2022 | 287,1 |  | 13,8 |  | 09/12/2022 | 301 |  |
+| › Clôture 31/12/2022 avr-21 |  | Solde restant du | 595 | Nombre Valeur d’actions unitaire |  | Date de cession | Intérêts 31,2 Montant de la cession ou montant à la clôture |  | dus : 31/12/2022 Date de Valeur paiement unitaire du des titre dividendes |  | Montant des dividendes | \+/- Value |
+|  |  | Acquisition d’actions | 593,0 | 122 560 251 4,84 |  |  |  |  |  |  |  |  |
+| › 16/06/2022 |  | Acquisition d’actions | 645,1 | 551 404 728 1,17 |  |  |  |  |  |  |  |  |
+| Clôture 31/12/2022 |  |  | 1 238,1 | 673 964 979 1,84 |  | Cours au 31/12/2022 |  | 829,7 | 1,231 |  |  | -408,4 |
 <!-- /tableau -->
 
 <!-- p. 54 -->

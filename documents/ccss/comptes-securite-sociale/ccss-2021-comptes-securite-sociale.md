@@ -4823,23 +4823,23 @@ Au dernier trimestre 2020, marqué par la seconde vague épidémique, les baisse
 #### 3.1 • L’impact de la crise sanitaire sur l’activité hospitalière en 2020
 
 <!-- tableau id=p119-t396 pages=119 -->
-|  |  | Catégories d'activité |  | de | soins (CAS) | soins (CAS) | soins (CAS) |  |  | Nombre de séjours (en miliers) | Nombre de séjours (en miliers) › 2020 | Nombre de séjours (en miliers) › 2020 | Evolution nombre de séjours › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID | Contribution à la croissance | Contribution à la croissance › 2019/2020 | Contribution à la croissance › 2019/2020 |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Chirurgie ambulatoire |  |  |  |  |  |  |  |  |  | 2 724,1 | -15,4% |  |  | -15,4% |  |  |  | \+23% |  |  |
-|  |  | Chirurgie non ambulatoire |  |  |  |  |  |  |  |  |  | 2 194,2 | -16,0% |  |  | -16,1% |  |  |  | \+19% |  |  |
-|  |  | Total chirurgie |  |  |  |  |  |  |  |  |  | 4 918,4 | -15,7% |  |  | -15,7% |  |  |  | \+42% |  |  |
-|  |  | Médecine en ambulatoire |  |  |  |  |  |  |  |  |  | 2 046,3 | -5,4% |  |  |  | -5,7% |  |  | \+5% |  |  |
-|  |  | Médecine en hospitalisation |  |  | complète |  |  |  |  |  |  | 4 857,9 | -11,3% |  |  | -15,1% |  |  |  | \+28% |  |  |
-|  |  | Total médecine |  |  |  |  |  |  |  |  |  | 6 904,2 | -9,7% |  |  | -12,5% |  |  |  | \+34% |  |  |
-|  |  | Obstétrique mère (CM 14) |  |  |  |  |  |  |  |  |  | 987,9 | -3,0% |  |  |  | -3,0% |  |  | \+1% |  |  |
-|  |  | Prise en charge des bébés (CM 15) |  |  |  |  |  |  |  |  |  | 758,3 | -2,5% |  |  |  | -2,5% |  |  | \+1% |  |  |
-|  |  | Total Obstétrique |  |  |  |  |  |  |  |  |  | 1 746,2 | -2,8% |  |  |  | -2,8% |  |  | \+2% |  |  |
-|  |  | Techniques peu invasives |  |  |  |  |  |  |  |  |  | 2 931,5 | -14,2% |  |  | -14,2% |  |  |  | \+22% |  |  |
-|  |  | Total France |  |  |  |  |  |  |  |  |  | 16 500,20 | -11,7% |  |  | -12,9% |  |  |  | \+100% |  |  |
-| Graphique | - 3<br>- Evolution du nombre |  |  |  |  |  | de | séjours par catégorie d’activité de soins |  |  |  |  |  |  |  |  |  |  |  | et par | m | ois |
-| entre 2019 | et 2020 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | \+10% 0 -10% -20% -30% -40% -50% -60% -70% -80% | Janv Fév | Mars |  |  | Avril |  |  | Mai |  |  | Juin | Juillet Août |  | Sept | Oct |  |  | Nov | Déc |  |  |
-| › (+1 JO*) Médecine Source : PMSI MCO – ATIH |  |  |  |  |  |  |  | (-2 JO*) Chirurgie |  |  |  | (+2 JO*)(-1 JO*) InTteercvhenniqtiounens el peu invasives |  |  | (+1 JO*)(-1 JO*)(+1 JO*)(+1 JO*) Obstétrique *JO = jours ouvrés (cf. encadré |  |  |  |  |  |  | 2) |
+|  |  | Catégories d'activité |  | de | soins (CAS) | soins (CAS) | soins (CAS) |  |  | Nombre de séjours (en miliers) | Nombre de séjours (en miliers) › 2020 | Evolution nombre de séjours › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID › 2019/2020 | Evolution nombre de séjours - Hors prise en charge COVID | Evolution nombre de séjours - Hors prise en charge COVID | Contribution à la croissance | Contribution à la croissance › 2019/2020 | Contribution à la croissance › 2019/2020 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Chirurgie ambulatoire |  |  |  |  |  |  |  |  | 2 724,1 | -15,4% |  |  | -15,4% |  |  |  | \+23% |  |  |
+|  |  | Chirurgie non ambulatoire |  |  |  |  |  |  |  |  | 2 194,2 | -16,0% |  |  | -16,1% |  |  |  | \+19% |  |  |
+|  |  | Total chirurgie |  |  |  |  |  |  |  |  | 4 918,4 | -15,7% |  |  | -15,7% |  |  |  | \+42% |  |  |
+|  |  | Médecine en ambulatoire |  |  |  |  |  |  |  |  | 2 046,3 | -5,4% |  |  |  | -5,7% |  |  | \+5% |  |  |
+|  |  | Médecine en hospitalisation |  |  | complète |  |  |  |  |  | 4 857,9 | -11,3% |  |  | -15,1% |  |  |  | \+28% |  |  |
+|  |  | Total médecine |  |  |  |  |  |  |  |  | 6 904,2 | -9,7% |  |  | -12,5% |  |  |  | \+34% |  |  |
+|  |  | Obstétrique mère (CM 14) |  |  |  |  |  |  |  |  | 987,9 | -3,0% |  |  |  | -3,0% |  |  | \+1% |  |  |
+|  |  | Prise en charge des bébés (CM 15) |  |  |  |  |  |  |  |  | 758,3 | -2,5% |  |  |  | -2,5% |  |  | \+1% |  |  |
+|  |  | Total Obstétrique |  |  |  |  |  |  |  |  | 1 746,2 | -2,8% |  |  |  | -2,8% |  |  | \+2% |  |  |
+|  |  | Techniques peu invasives |  |  |  |  |  |  |  |  | 2 931,5 | -14,2% |  |  | -14,2% |  |  |  | \+22% |  |  |
+|  |  | Total France |  |  |  |  |  |  |  |  | 16 500,20 | -11,7% |  |  | -12,9% |  |  |  | \+100% |  |  |
+| Graphique | - 3<br>- Evolution du nombre |  |  |  |  |  | de | séjours par catégorie d’activité de soins |  |  |  |  |  |  |  |  |  |  | et par | m | ois |
+| entre 2019 | et 2020 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | \+10% 0 -10% -20% -30% -40% -50% -60% -70% -80% | Janv Fév | Mars |  |  | Avril |  |  | Mai |  | Juin | Juillet Août |  | Sept | Oct |  |  | Nov | Déc |  |  |
+| › (+1 JO*) Médecine Source : PMSI MCO – ATIH |  |  |  |  |  |  |  | (-2 JO*) Chirurgie |  |  | (+2 JO*)(-1 JO*) InTteercvhenniqtiounens el peu invasives |  |  | (+1 JO*)(-1 JO*)(+1 JO*)(+1 JO*) Obstétrique *JO = jours ouvrés (cf. encadré |  |  |  |  |  |  | 2) |
 
 Source : PMSI MCO – ATIH
 <!-- /tableau -->

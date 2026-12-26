@@ -900,35 +900,35 @@ Graphique n° 7 :  Caractéristiques de profils types de BRSA (31/12/2017)
 <!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t309 pages=18 -->
-|  |  | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | Ancienneté dans le RSA de 10 ans ou plus | BRSA | BRSA | Population générale entre 15 et 64 ans7 | Population générale entre 15 et 64 ans7 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Effectif | 397 |  | 1898 |  | 1221 |  | 3559 |  | 2546 |  | 15813 |  |  |
-| Sexe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Femme | 84 % |  | 55 % |  | 46 % |  | 55 % |  | 59 % |  | 54 % |  | 51 % |
-| Homme |  | 16 % |  | 45 % |  | 54 % |  | 45 % |  | 41 % |  | 46 % |  | 49 % |
-|  | Tranche d'âge |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Moins de 25 ans |  | 100 % |  | 0 % |  | 0 % |  | 2 % |  | 0 % |  | 3 % |  | 19 % |
-|  | Entre 25 et 29 ans | 0 % |  | 100 % |  | 0 % |  | 8 % |  | 2 % |  | 12 % |  | 9 % |
-| Entre 30 et 39 ans |  | 0 % |  | 0 % |  | 0 % |  | 32 % |  | 20 % |  | 29 % |  | 20 % |
-|  | Entre 40 et 49 ans | 0 % |  | 0 % |  | 0 % |  | 27 % |  | 31 % |  | 26 % |  | 21 % |
-| Entre 50 et 59 ans |  | 0 % |  | 0 % |  | 0 % |  | 24 % |  | 33 % |  | 23 % |  | 21 % |
-|  | Au moins 60 ans | 0 % |  | 0 % |  | 100 % |  | 8 % |  | 14 % |  | 8 % |  | 10 % |
-| Configuration familiale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Célibataire avec enfant | 52 % |  | 28 % |  | 6 % |  | 29 % |  | 26 % |  | 27 % |  |  |
-| Célibataire sans enfant |  | 3 % |  | 50 % |  | 72 % |  | 46 % |  | 49 % |  | 47 % |  |  |
-|  | Couple avec enfant | 39 % |  | 18 % |  | 7 % |  | 20 % |  | 19 % |  | 21 % |  |  |
-| Couple sans enfant |  | 7 % |  | 3 % |  | 15 % |  | 4 % |  | 6 % |  | 5 % |  |  |
-|  | Nationalité |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Autre |  | 3 % |  | 5 % |  | 16 % |  | 12 % |  | 7 % |  | 11 % |  | 7 % |
-|  | Française | 97 % |  | 95 % |  | 84 % |  | 88 % |  | 93 % |  | 89 % |  | 93 % |
-| Niveau de formation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Bac+2 ou plus | 0 % |  | 7 % |  | 9 % |  | 6 % |  | 4 % |  | 8 % |  | 38% |
-| Bac |  | 8 % |  | 15 % |  | 10 % |  | 11 % |  | 7 % |  | 12 % |  | 19% |
-|  | CAP, BEP | 23 % |  | 30 % |  | 20 % |  | 25 % |  | 21 % |  | 26 % |  | 25% |
-| BEPC, CEP, aucun diplôme |  | 68 % |  | 49 % |  | 61 % |  | 58 % |  | 67 % |  | 54 % |  | 18% |
-|  | Lieu de résidence |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Commune rurale |  | 23 % |  | 23 % |  | 22 % |  | 19 % |  | 16 % |  | 21 % |  | 33% |
-|  | Commune urbaine | 77 % |  | 77 % |  | 78 % |  | 81 % |  | 84 % |  | 79 % |  | 67% |
+|  |  | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | BRSA | Population générale entre 15 et 64 ans7 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Effectif | 397 | 1898 | 1221 | 3559 | 2546 | 15813 |  |
+| Sexe |  |  |  |  |  |  |  |  |
+|  | Femme | 84 % | 55 % | 46 % | 55 % | 59 % | 54 % | 51 % |
+| Homme |  | 16 % | 45 % | 54 % | 45 % | 41 % | 46 % | 49 % |
+|  | Tranche d'âge |  |  |  |  |  |  |  |
+| Moins de 25 ans |  | 100 % | 0 % | 0 % | 2 % | 0 % | 3 % | 19 % |
+|  | Entre 25 et 29 ans | 0 % | 100 % | 0 % | 8 % | 2 % | 12 % | 9 % |
+| Entre 30 et 39 ans |  | 0 % | 0 % | 0 % | 32 % | 20 % | 29 % | 20 % |
+|  | Entre 40 et 49 ans | 0 % | 0 % | 0 % | 27 % | 31 % | 26 % | 21 % |
+| Entre 50 et 59 ans |  | 0 % | 0 % | 0 % | 24 % | 33 % | 23 % | 21 % |
+|  | Au moins 60 ans | 0 % | 0 % | 100 % | 8 % | 14 % | 8 % | 10 % |
+| Configuration familiale |  |  |  |  |  |  |  |  |
+|  | Célibataire avec enfant | 52 % | 28 % | 6 % | 29 % | 26 % | 27 % |  |
+| Célibataire sans enfant |  | 3 % | 50 % | 72 % | 46 % | 49 % | 47 % |  |
+|  | Couple avec enfant | 39 % | 18 % | 7 % | 20 % | 19 % | 21 % |  |
+| Couple sans enfant |  | 7 % | 3 % | 15 % | 4 % | 6 % | 5 % |  |
+|  | Nationalité |  |  |  |  |  |  |  |
+| Autre |  | 3 % | 5 % | 16 % | 12 % | 7 % | 11 % | 7 % |
+|  | Française | 97 % | 95 % | 84 % | 88 % | 93 % | 89 % | 93 % |
+| Niveau de formation |  |  |  |  |  |  |  |  |
+|  | Bac+2 ou plus | 0 % | 7 % | 9 % | 6 % | 4 % | 8 % | 38% |
+| Bac |  | 8 % | 15 % | 10 % | 11 % | 7 % | 12 % | 19% |
+|  | CAP, BEP | 23 % | 30 % | 20 % | 25 % | 21 % | 26 % | 25% |
+| BEPC, CEP, aucun diplôme |  | 68 % | 49 % | 61 % | 58 % | 67 % | 54 % | 18% |
+|  | Lieu de résidence |  |  |  |  |  |  |  |
+| Commune rurale |  | 23 % | 23 % | 22 % | 19 % | 16 % | 21 % | 33% |
+|  | Commune urbaine | 77 % | 77 % | 78 % | 81 % | 84 % | 79 % | 67% |
 <!-- /tableau -->
 
 [^7]: 7 Les chiffres proviennent d’études de l’INSEE : sexe, tranche d’âge, nationalité, niveau de formation, lieu de résidence
@@ -938,18 +938,18 @@ Graphique n° 7 :  Caractéristiques de profils types de BRSA (31/12/2017)
 <!-- pied-page: 19 -->
 
 <!-- tableau id=p019-t086 pages=19 -->
-|  |  | Jeune de moins de 25 ans | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | Ancienneté dans le RSA de 10 ans ou plus | BRSA | BRSA | Population générale entre 15 et 64 ans7 | Population générale entre 15 et 64 ans7 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ancienneté dans le RSA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Moins d'un an |  | 27 % |  | 31 % |  | 14 % |  | 0 % |  | 0 % |  | 21 % |  | _ |
-| ›› Entre 1 et 2 ans |  |  | 20 % |  | 19 % |  | 9 % |  | 0 % |  | 0 % |  | 13 % | _ |  |
-| ›› | Entre 2 et 3 ans |  | 16 % |  | 17 % |  | 8 % |  | 0 % |  | 0 % |  | 11 % |  | _ |
-| ›› Entre 3 et 5 ans |  |  | 24 % |  | 17 % |  | 15 % |  | 0 % |  | 0 % |  | 17 % | _ |  |
-| ›› | Entre 5 et 10 ans |  | 13 % |  | 14 % |  | 24 % |  | 100 % |  | 0 % |  | 23 % |  | _ |
-| › 10 ans ou plus |  |  | 0 % |  | 2 % |  | 30 % |  | 0 % |  | 100 % |  | 16 % | _ |  |
-|  | Emploi au 31/12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › En emploi |  |  | 9 % |  | 14 % |  | 12 % |  | 13 % |  | 11 % |  | 16 % |  |  |
-| › | Sans emploi |  | 91 % |  | 86 % |  | 88 % |  | 87 % |  | 89 % |  | 84 % |  |  |
+|  |  | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | BRSA | Population générale entre 15 et 64 ans7 | Population générale entre 15 et 64 ans7 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ancienneté dans le RSA |  |  |  |  |  |  |  |  |  |
+| › | Moins d'un an | 27 % | 31 % | 14 % | 0 % | 0 % | 21 % |  | _ |
+| ›› Entre 1 et 2 ans |  | 20 % | 19 % | 9 % | 0 % | 0 % | 13 % | _ |  |
+| ›› | Entre 2 et 3 ans | 16 % | 17 % | 8 % | 0 % | 0 % | 11 % |  | _ |
+| ›› Entre 3 et 5 ans |  | 24 % | 17 % | 15 % | 0 % | 0 % | 17 % | _ |  |
+| ›› | Entre 5 et 10 ans | 13 % | 14 % | 24 % | 100 % | 0 % | 23 % |  | _ |
+| › 10 ans ou plus |  | 0 % | 2 % | 30 % | 0 % | 100 % | 16 % | _ |  |
+|  | Emploi au 31/12 |  |  |  |  |  |  |  |  |
+| › En emploi |  | 9 % | 14 % | 12 % | 13 % | 11 % | 16 % |  |  |
+| › | Sans emploi | 91 % | 86 % | 88 % | 87 % | 89 % | 84 % |  |  |
 <!-- /tableau -->
 
 Source : juridictions financières, d’après ENIACRAMS, INSEE
@@ -1958,47 +1958,47 @@ L’analyse permet de constituer trois groupes :
 <!-- tableau id=p041-t253 pages=41 -->
 Tableau n° 9 : Caractéristiques des individus appartenant à chacune des trois classes de trajectoires
 
-| Caractéristiques des individus | Groupe 1 › Pas de RSA ni de PCV | Groupe 2 PCV non BRSA | Groupe 2 PCV non BRSA | Groupe 3 Alternance | Groupe 3 Alternance | p.value |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | -88 % |  | -8 % |  | -3 % |  |
-| Sexe |  |  |  |  |  | 0,014 |
-| › Homme | 90,9 |  | 5,8 |  | 3,2 |  |
-| › Femme | 85,7 |  | 10,7 |  | 3,6 |  |
-| Tranche d'âge |  |  |  |  |  | 0,1102 |
-| › Moins de 30 ans | 87,6 |  | 7,5 |  | 4,9 |  |
-| › Entre 30 et 39 ans | 86,3 |  | 8,9 |  | 4,7 |  |
-| › Entre 40 et 49 ans | 88,6 |  | 7,5 |  | 3,9 |  |
-| 50 ans et plus | 90,5 |  | 8,8 |  | 0,6 |  |
-| Situation (2014) |  |  |  |  |  | <0,001 |
-| › Occupe un emploi | 91,9 |  | 5,7 |  | 2,3 |  |
-| › Étudiant, stagiaire, apprenti | 87,4 |  | 10,8 |  | 1,8 |  |
-| › Chômage | 60,6 |  | 16,1 |  | 23,3 |  |
-| › Retraité | 91,1 |  | 8,6 |  | 0,3 |  |
-| › Inactif, femme/homme au foyer | 66,6 |  | 22,6 |  | 10,8 |  |
-| › Niveau de diplôme (2014) |  |  |  |  |  | 0,028 |
-| ›› Aucun diplôme ou certificat d’études primaires | 81,1 |  | 14,3 |  | 4,6 |  |
-| ›› CAP, BEP ou équivalent | 85,4 |  | 10,6 |  | 4,1 |  |
-| ›› BEPC, DNB, Brevet des collèges | 92,2 |  | 3,2 |  | 4,6 |  |
-| ›› Bac, Brevet professionnel ou équivalent | 90,5 |  | 5,3 |  | 4,2 |  |
-| ›› Diplôme de niveau Bac+2 | 95,3 |  | 4 |  | 0,7 |  |
-| ›› Diplôme de niveau Bac+3 ou plus | 93,2 |  | 5,5 |  | 1,3 |  |
-| Nombre d'enfants |  |  |  |  |  | <0,001 |
-| › 0 | 89,2 |  | 9,2 |  | 1,6 |  |
-| › 1 | 86,6 |  | 7,1 |  | 6,3 |  |
-| › 2 | 90,1 |  | 7,2 |  | 2,6 |  |
-| › 3 ou plus | 80,8 |  | 8 |  | 11,2 |  |
-| Type de ménage (2014) |  |  |  |  |  | <0,001 |
-| › Personne seule | 82,3 |  | 14,9 |  | 2,8 |  |
-| › Couple sans enfant | 93,5 |  | 5,4 |  | 1 |  |
-| › Famille monoparentale | 62,9 |  | 21,2 |  | 15,8 |  |
-| › Deux adultes avec un enfant | 91,9 |  | 3,2 |  | 4,9 |  |
-| › Deux adultes avec deux enfant | 90,9 |  | 7,7 |  | 1,4 |  |
-| › Deux adultes avec au moins trois enfant | 88,6 |  | 6,8 |  | 4,5 |  |
-| › Autre | 89,4 |  | 3,5 |  | 7,1 |  |
-| Pauvre en conditions de vie (2014) |  |  |  |  |  | <0,001 |
-| › Non | 95,1 |  | 2,9 |  | 2 |  |
-| › Oui | 29,3 |  | 55,3 |  | 15,4 |  |
-| Total | 88,2 |  | 8,3 |  | 3,4 |  |
+| Caractéristiques des individus | Groupe 1 › Pas de RSA ni de PCV | Groupe 2 PCV non BRSA | Groupe 3 Alternance | p.value |
+| --- | --- | --- | --- | --- |
+|  | -88 % | -8 % | -3 % |  |
+| Sexe |  |  |  | 0,014 |
+| › Homme | 90,9 | 5,8 | 3,2 |  |
+| › Femme | 85,7 | 10,7 | 3,6 |  |
+| Tranche d'âge |  |  |  | 0,1102 |
+| › Moins de 30 ans | 87,6 | 7,5 | 4,9 |  |
+| › Entre 30 et 39 ans | 86,3 | 8,9 | 4,7 |  |
+| › Entre 40 et 49 ans | 88,6 | 7,5 | 3,9 |  |
+| 50 ans et plus | 90,5 | 8,8 | 0,6 |  |
+| Situation (2014) |  |  |  | <0,001 |
+| › Occupe un emploi | 91,9 | 5,7 | 2,3 |  |
+| › Étudiant, stagiaire, apprenti | 87,4 | 10,8 | 1,8 |  |
+| › Chômage | 60,6 | 16,1 | 23,3 |  |
+| › Retraité | 91,1 | 8,6 | 0,3 |  |
+| › Inactif, femme/homme au foyer | 66,6 | 22,6 | 10,8 |  |
+| › Niveau de diplôme (2014) |  |  |  | 0,028 |
+| ›› Aucun diplôme ou certificat d’études primaires | 81,1 | 14,3 | 4,6 |  |
+| ›› CAP, BEP ou équivalent | 85,4 | 10,6 | 4,1 |  |
+| ›› BEPC, DNB, Brevet des collèges | 92,2 | 3,2 | 4,6 |  |
+| ›› Bac, Brevet professionnel ou équivalent | 90,5 | 5,3 | 4,2 |  |
+| ›› Diplôme de niveau Bac+2 | 95,3 | 4 | 0,7 |  |
+| ›› Diplôme de niveau Bac+3 ou plus | 93,2 | 5,5 | 1,3 |  |
+| Nombre d'enfants |  |  |  | <0,001 |
+| › 0 | 89,2 | 9,2 | 1,6 |  |
+| › 1 | 86,6 | 7,1 | 6,3 |  |
+| › 2 | 90,1 | 7,2 | 2,6 |  |
+| › 3 ou plus | 80,8 | 8 | 11,2 |  |
+| Type de ménage (2014) |  |  |  | <0,001 |
+| › Personne seule | 82,3 | 14,9 | 2,8 |  |
+| › Couple sans enfant | 93,5 | 5,4 | 1 |  |
+| › Famille monoparentale | 62,9 | 21,2 | 15,8 |  |
+| › Deux adultes avec un enfant | 91,9 | 3,2 | 4,9 |  |
+| › Deux adultes avec deux enfant | 90,9 | 7,7 | 1,4 |  |
+| › Deux adultes avec au moins trois enfant | 88,6 | 6,8 | 4,5 |  |
+| › Autre | 89,4 | 3,5 | 7,1 |  |
+| Pauvre en conditions de vie (2014) |  |  |  | <0,001 |
+| › Non | 95,1 | 2,9 | 2 |  |
+| › Oui | 29,3 | 55,3 | 15,4 |  |
+| Total | 88,2 | 8,3 | 3,4 |  |
 <!-- /tableau -->
 
 Note de lecture : les pourcentages sont en ligne. Les hommes de notre échantillon se situent à 90.9 % dans le groupe 1, c’est-à-dire ceux étant majoritairement non bénéficiaires du RSA et non pauvres en conditions de vie sur la période d’observation. Source : juridictions financières, d’après SRCV.
@@ -2050,13 +2050,13 @@ Tableau n° 10 : Niveau de vie mensuels et privations liées aux conditions de v
 <!-- tableau id=p043-t120 pages=43 -->
 du RSA
 
-|  | Nb ind | Nb ind | Moy | Niveau de vie mensuel › (en euros) › Moy | Niveau de vie mensuel › (en euros) › 1er quart. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › 3e quart. | Taux PVC | Taux PVC | Moy | Nombre de privations liées aux conditions de vie › Moy | Nombre de privations liées aux conditions de vie › 1er quart. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › 3e quart. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Un an ou moins au RSA |  | 234 |  | 1 344 | 945 |  | 1 292 | 1 498 |  | 27,8 |  | 5,9 | 3 |  | 5 | 9 |
-| Un à trois ans de suite au RSA |  | 235 |  | 1 149 | 831 |  | 1 057 | 1 370 |  | 37,8 |  | 5,9 | 2 |  | 5 | 9 |
-| Au moins trois ans de suite au RSA |  | 288 |  | 1 003 | 745 |  | 912 | 1 098 |  | 57,5 |  | 8,6 | 6 |  | 9 | 12 |
-| Pas au RSA |  | 31044 |  | 2 335 | 1 466 |  | 1 948 | 2 529 |  | 9,7 |  | 2,7 | 0 |  | 2 | 4 |
-| Ensemble |  | 31801 |  | 2 304 | 1 435 |  | 1 920 | 2 509 |  | 10,5 |  | 2,8 | 0 |  | 2 | 4 |
+|  | Nb ind | Moy | Niveau de vie mensuel › (en euros) › Moy | Niveau de vie mensuel › (en euros) › 1er quart. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › 3e quart. | Taux PVC | Moy | Nombre de privations liées aux conditions de vie › Moy | Nombre de privations liées aux conditions de vie › 1er quart. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › 3e quart. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Un an ou moins au RSA | 234 |  | 1 344 | 945 | 1 292 | 1 498 | 27,8 |  | 5,9 | 3 | 5 | 9 |
+| Un à trois ans de suite au RSA | 235 |  | 1 149 | 831 | 1 057 | 1 370 | 37,8 |  | 5,9 | 2 | 5 | 9 |
+| Au moins trois ans de suite au RSA | 288 |  | 1 003 | 745 | 912 | 1 098 | 57,5 |  | 8,6 | 6 | 9 | 12 |
+| Pas au RSA | 31044 |  | 2 335 | 1 466 | 1 948 | 2 529 | 9,7 |  | 2,7 | 0 | 2 | 4 |
+| Ensemble | 31801 |  | 2 304 | 1 435 | 1 920 | 2 509 | 10,5 |  | 2,8 | 0 | 2 | 4 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après SRCV Utilisation de pondérations longitudinales redressées

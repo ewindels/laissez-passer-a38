@@ -1552,28 +1552,28 @@ Sur les 30 dépenses fiscales recensées en 2022, soit une de plus qu’en 20213
 <!-- tableau id=p057-t343 pages=57-58 -->
 Tableau n° 21 : principales dépenses fiscales de la mission en 2022 (en M€)
 
-| Cat | N° | Prog | Libellé législatif | Libellé législatif | Réalisé 2021 |  | Estimation › 2022 (V&M › 2023) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| IR | 110224 | 123 |  | Réduction d'impôt sur le revenu à | 462 | 589 |  |
-|  |  |  |  | raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer |  |  |  |
-| IR | 110302 | 123 |  | Réduction, dans la limite d’un | 368 | 368 |  |
-|  |  |  |  | certain montant, pour les contribuables des départements d’ outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, |  |  |  |
-|  |  |  |  | Martinique et La Réunion ; 40 % en |  |  |  |
-|  |  |  |  | Guyane et à Mayotte) et de la retenue à la source sur les traitements, salaires, pensions et rentes viagères, servis à des personnes domiciliées fiscalement hors de France lorsque ces revenus proviennent de ces départements (8 % et 14,4 % au lieu |  |  |  |
-|  |  |  |  | de 12 % et 20 %) |  |  |  |
-| IS | 320136 | 123 |  | Crédit d'impôt à raison des | 208 | 208 |  |
-|  |  |  |  | investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025 |  |  |  |
-| TVA | 710102 | 138 |  | Exonération de certains produits et | 190 | 225 |  |
-|  |  |  |  | matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la |  |  |  |
-|  |  |  |  | Martinique et de la Réunion |  |  |  |
-| TVA | 710103 | 123 |  | Niveau des taux en Guadeloupe, en | 3100 | 3350 |  |
-|  |  |  |  | Martinique et à La Réunion. (8,5 % |  |  |  |
-|  |  |  |  | pour le taux normal et 2,1 % pour le taux réduit) |  |  |  |
-| TVA | 710105 | 138 |  | Non applicabilité provisoire de la | 200 | 215 |  |
-|  |  |  |  | TVA en Guyane et Mayotte |  |  |  |
-| TICPE | 800401 | 123 |  | Application au département de | 1511 | 1511 |  |
-|  |  |  |  | Mayotte et en Guadeloupe, Guyane, |  |  |  |
-|  |  |  |  | Martinique et à La Réunion, à la place de la taxe intérieure de consommation sur les produits énergétiques, de la taxe spéciale de consommation, aux tarifs plus bas et au champ plus étroit |  |  |  |
+| Cat | N° | Prog | Libellé législatif | Réalisé 2021 |  | Estimation › 2022 (V&M › 2023) |
+| --- | --- | --- | --- | --- | --- | --- |
+| IR | 110224 | 123 | Réduction d'impôt sur le revenu à | 462 | 589 |  |
+|  |  |  | raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer |  |  |  |
+| IR | 110302 | 123 | Réduction, dans la limite d’un | 368 | 368 |  |
+|  |  |  | certain montant, pour les contribuables des départements d’ outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, |  |  |  |
+|  |  |  | Martinique et La Réunion ; 40 % en |  |  |  |
+|  |  |  | Guyane et à Mayotte) et de la retenue à la source sur les traitements, salaires, pensions et rentes viagères, servis à des personnes domiciliées fiscalement hors de France lorsque ces revenus proviennent de ces départements (8 % et 14,4 % au lieu |  |  |  |
+|  |  |  | de 12 % et 20 %) |  |  |  |
+| IS | 320136 | 123 | Crédit d'impôt à raison des | 208 | 208 |  |
+|  |  |  | investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025 |  |  |  |
+| TVA | 710102 | 138 | Exonération de certains produits et | 190 | 225 |  |
+|  |  |  | matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la |  |  |  |
+|  |  |  | Martinique et de la Réunion |  |  |  |
+| TVA | 710103 | 123 | Niveau des taux en Guadeloupe, en | 3100 | 3350 |  |
+|  |  |  | Martinique et à La Réunion. (8,5 % |  |  |  |
+|  |  |  | pour le taux normal et 2,1 % pour le taux réduit) |  |  |  |
+| TVA | 710105 | 138 | Non applicabilité provisoire de la | 200 | 215 |  |
+|  |  |  | TVA en Guyane et Mayotte |  |  |  |
+| TICPE | 800401 | 123 | Application au département de | 1511 | 1511 |  |
+|  |  |  | Mayotte et en Guadeloupe, Guyane, |  |  |  |
+|  |  |  | Martinique et à La Réunion, à la place de la taxe intérieure de consommation sur les produits énergétiques, de la taxe spéciale de consommation, aux tarifs plus bas et au champ plus étroit |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 58 -->

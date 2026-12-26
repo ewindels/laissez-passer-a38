@@ -7424,16 +7424,16 @@ Les opérations d’entretien des infrastructures concourant à la dissuasion so
 <!-- tableau id=p174-t391 pages=174 -->
 Autorisations d’engagement et crédits de paiement (en €) :
 
-| Niv. |  | Description | LFI (1) | Prévision FDC / ADP du PAP (2) | Affectation sur TF (3) |  | AE › Engagemen Engagements ts sur TF hors TF | AE › Engagemen Engagements ts sur TF hors TF | Engagemen Engagements ts sur TF hors TF (4) | Écart Utilisation / Prévisions (3) +(4) - (1) - (2) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OB | EPM flotte navale |  | 658 337 000 | - | - |  |  | - | 207 284 204 | - 451 052 796 |
-| › OB | Entretien des ion | infrastructures de dissuas | 153 379 815 | - | - |  |  | 11 760 377 | 148 464 981 | - 4 914 834 |
-|  | Total |  | 811 716 815 | - | - | CP |  | 11 760 377 | 355 749 185 | - 455 967 630 |
-|  | Niv. | Description |  | LFI | Prévision FDC / AD P du PAP | Consommatio n |  |  | Écarts Consommation/ prévisions |  |
-|  |  |  |  | (1) | (2) |  |  | (3) | (3) - (1) - (2) |  |
-|  | OB | EPM flotte navale |  | 407 300 000 | - | 387 |  | 518 887 | -19 781 113 |  |
-|  | OB | Entretien des infrastructures de dissuas ion |  | 101 140 000 | - | 101 |  | 862 282 | 722 282 |  |
-|  |  | Total |  | 508 440 000 | - | 489 |  | 381 170 | - 19 058 830 |  |
+| Niv. |  | Description | LFI (1) | Prévision FDC / ADP du PAP (2) | Affectation sur TF (3) |  | AE › Engagemen Engagements ts sur TF hors TF | Engagemen Engagements ts sur TF hors TF (4) | Écart Utilisation / Prévisions (3) +(4) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OB | EPM flotte navale |  | 658 337 000 | - | - |  | - | 207 284 204 | - 451 052 796 |
+| › OB | Entretien des ion | infrastructures de dissuas | 153 379 815 | - | - |  | 11 760 377 | 148 464 981 | - 4 914 834 |
+|  | Total |  | 811 716 815 | - | - | CP | 11 760 377 | 355 749 185 | - 455 967 630 |
+|  | Niv. | Description |  | LFI | Prévision FDC / AD P du PAP | Consommatio n |  | Écarts Consommation/ prévisions |  |
+|  |  |  |  | (1) | (2) |  | (3) | (3) - (1) - (2) |  |
+|  | OB | EPM flotte navale |  | 407 300 000 | - | 387 | 518 887 | -19 781 113 |  |
+|  | OB | Entretien des infrastructures de dissuas ion |  | 101 140 000 | - | 101 | 862 282 | 722 282 |  |
+|  |  | Total |  | 508 440 000 | - | 489 | 381 170 | - 19 058 830 |  |
 <!-- /tableau -->
 
 ##### Commentaires :

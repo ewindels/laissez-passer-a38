@@ -86,11 +86,11 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Police nationale |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 8 407 875 594 |  | 8 199 187 761 |  | 149 965 |  |
-|  | Gendarmerie nationale |  | Ministre de la défense |  | 7 884 079 527 |  | 7 484 079 527 |  | 102 101 |
-|  | Totaux |  |  |  | 16 291 955 121 |  | 15 683 267 288 |  | 252 066 |
+| Programme |  | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Police nationale |  | Ministre de l’intérieur et de l’aménagement du territoire | 8 407 875 594 |  | 8 199 187 761 |  | 149 965 |  |
+|  | Gendarmerie nationale | Ministre de la défense |  | 7 884 079 527 |  | 7 484 079 527 |  | 102 101 |
+|  | Totaux |  |  | 16 291 955 121 |  | 15 683 267 288 |  | 252 066 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

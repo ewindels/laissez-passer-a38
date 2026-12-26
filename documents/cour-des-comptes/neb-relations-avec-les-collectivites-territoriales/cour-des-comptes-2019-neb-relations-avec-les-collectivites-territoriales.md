@@ -496,16 +496,16 @@ Ces évolutions s’expliquent notamment par :
 <!-- tableau id=p025-t236 pages=25 -->
 Tableau n° 4 : Comparaison LPFP-exécution 2019
 
-| En CP (Md€) | 2019 | 2019 |
-| --- | --- | --- |
-| Norme LPFP (a) |  | 3,44 |
-| Périmètre et transferts 2018 et 2019 (b) |  | 0,00 |
-| Norme LPFP format 2019 (I=a+b) |  | 3,44 |
-| Exécution 2019 (c ) |  | 3,49 |
-| Fonds de concours et attribution de produits (d) |  | 0,00 |
-| Contribution de la mission au CAS pensions (e) |  | 0,00 |
-| Exécution 2019 hors fonds de concours et pensions (II = c-d-e) |  | 3,49 |
-| Ecart Exécution-LPFP (III=I-II) |  | -0,05 |
+| En CP (Md€) | 2019 |
+| --- | --- |
+| Norme LPFP (a) | 3,44 |
+| Périmètre et transferts 2018 et 2019 (b) | 0,00 |
+| Norme LPFP format 2019 (I=a+b) | 3,44 |
+| Exécution 2019 (c ) | 3,49 |
+| Fonds de concours et attribution de produits (d) | 0,00 |
+| Contribution de la mission au CAS pensions (e) | 0,00 |
+| Exécution 2019 hors fonds de concours et pensions (II = c-d-e) | 3,49 |
+| Ecart Exécution-LPFP (III=I-II) | -0,05 |
 <!-- /tableau -->
 
 Source : DGCL

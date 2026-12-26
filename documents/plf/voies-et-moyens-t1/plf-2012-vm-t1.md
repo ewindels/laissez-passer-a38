@@ -5556,10 +5556,10 @@ La répartition des décisions de justice (y compris pour les affaires d’escro
 Les montants des dommages et intérêts accordés à l'État depuis 2005 (y compris pour les affaires d’escroquerie fiscale non initiées par la DGFIP et dans lesquelles l’Etat s’est constitué partie civile) sont présentés dans le tableau ci-dessous :
 
 <!-- tableau id=p204-t620 pages=204 -->
-|  | 2005 | 2006 | 2006 | 2007 | 2007 | 2007 | 2007 | 2007 | 2008 | 2008 | 2008 | Montants en 2009 | millions € 2010 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dommages-intérêts accordés | 13,2 |  | 32,8 | 118,8 |  |  |  |  |  |  | 26,0 | 73,0 | 160,7 |
-| 1,7 ♦ dont définitivement PROCÉDURES D’OPPOSITION A FONCTION (1) |  |  | 5,3 |  |  |  | 99,7 |  |  |  | 10,7 | 58,5 | 124,5 |
+|  | 2005 | 2006 | 2007 | 2007 | 2008 | Montants en 2009 | millions € 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dommages-intérêts accordés | 13,2 | 32,8 | 118,8 |  | 26,0 | 73,0 | 160,7 |
+| 1,7 ♦ dont définitivement PROCÉDURES D’OPPOSITION A FONCTION (1) |  | 5,3 |  | 99,7 | 10,7 | 58,5 | 124,5 |
 <!-- /tableau -->
 
 <!-- tableau id=p204-t740 pages=204 -->

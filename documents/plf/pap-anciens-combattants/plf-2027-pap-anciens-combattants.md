@@ -1459,16 +1459,16 @@ TABLEAU DES FDC-ADP (EN €)
 <!-- tableau id=p047-t172 pages=47 -->
 03 – Reconnaissance envers le monde combattant
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 703 833 627 | 703 833 627 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 65 031 209 | 65 031 209 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 080 000 | 6 080 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 58 951 209 | 58 951 209 | 0 |  | 0 |
-| › Dépenses d’intervention | 638 802 418 | 638 802 418 | 0 |  | 0 |
-| › Transferts aux ménages | 638 434 418 | 638 434 418 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 368 000 | 368 000 | 0 |  | 0 |
-| Total | 703 833 627 | 703 833 627 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 703 833 627 | 703 833 627 | 0 | 0 |
+| › Dépenses de fonctionnement | 65 031 209 | 65 031 209 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 080 000 | 6 080 000 | 0 | 0 |
+| › Subventions pour charges de service public | 58 951 209 | 58 951 209 | 0 | 0 |
+| › Dépenses d’intervention | 638 802 418 | 638 802 418 | 0 | 0 |
+| › Transferts aux ménages | 638 434 418 | 638 434 418 | 0 | 0 |
+| › Transferts aux autres collectivités | 368 000 | 368 000 | 0 | 0 |
+| Total | 703 833 627 | 703 833 627 | 0 | 0 |
 <!-- /tableau -->
 
 #### SOUS-ACTION
@@ -2959,19 +2959,19 @@ Conformément à la convention cadre conclue entre l’ONaC-VG et la DSAF le 9 m
 <!-- tableau id=p089-t227 pages=89 -->
 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 30 140 447 | 30 140 447 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 393 270 | 393 270 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 393 270 | 393 270 | 0 |  | 0 |
-| › Dépenses d’intervention | 29 747 177 | 29 747 177 | 0 |  | 0 |
-| › Transferts aux ménages | 29 747 177 | 29 747 177 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 1 594 473 | 1 594 473 | 0 |  | 0 |
-| › Dépenses de personnel | 1 594 473 | 1 594 473 | 0 |  | 0 |
-| › Rémunérations d’activité | 1 091 866 | 1 091 866 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 483 007 | 483 007 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 19 600 | 19 600 | 0 |  | 0 |
-| Total | 31 734 920 | 31 734 920 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 30 140 447 | 30 140 447 | 0 | 0 |
+| › Dépenses de fonctionnement | 393 270 | 393 270 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 393 270 | 393 270 | 0 | 0 |
+| › Dépenses d’intervention | 29 747 177 | 29 747 177 | 0 | 0 |
+| › Transferts aux ménages | 29 747 177 | 29 747 177 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 1 594 473 | 1 594 473 | 0 | 0 |
+| › Dépenses de personnel | 1 594 473 | 1 594 473 | 0 | 0 |
+| › Rémunérations d’activité | 1 091 866 | 1 091 866 | 0 | 0 |
+| › Cotisations et contributions sociales | 483 007 | 483 007 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 19 600 | 19 600 | 0 | 0 |
+| Total | 31 734 920 | 31 734 920 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action recouvre les dispositifs mis en place par les décrets de janvier 2024 et juillet 2000 :

@@ -113,13 +113,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Régimes sociaux et de retraite des transports terrestres |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 3.001.040.000 |  | 3.001.040.000 |  |
-| › Régimes de retraite et de sécurité sociale des marins |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 684.180.000 |  | 684.180.000 |  |
-| › | Régime de retraite des mines, de la |  | Ministre de l’économie, des finances | 806.240.000 |  | 806.240.000 |  |
-| › | SEITA et divers |  | et de l’industrie |  |  |  |  |
-|  | Totaux |  |  |  | 4.491.460.000 |  | 4.491.460.000 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Régimes sociaux et de retraite des transports terrestres |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 3.001.040.000 |  | 3.001.040.000 |  |
+| › Régimes de retraite et de sécurité sociale des marins |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 684.180.000 |  | 684.180.000 |  |
+| › | Régime de retraite des mines, de la | Ministre de l’économie, des finances | 806.240.000 |  | 806.240.000 |  |
+| › | SEITA et divers | et de l’industrie |  |  |  |  |
+|  | Totaux |  |  | 4.491.460.000 |  | 4.491.460.000 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -720,11 +720,11 @@ La dotation se décompose de la façon suivante :
 <!-- tableau id=p022-t585 pages=22 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 3.001.040.000 |  | 3.001.040.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 3.001.040.000 |  | 3.001.040.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 3.001.040.000 |  | 3.001.040.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 3.001.040.000 |  | 3.001.040.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1265,11 +1265,11 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p036-t460 pages=36 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 684.180.000 |  | 684.180.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 684.180.000 |  | 684.180.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 684.180.000 |  | 684.180.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 684.180.000 |  | 684.180.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1515,12 +1515,12 @@ Action sanitaire et sociale des marins
 <!-- tableau id=p041-t573 pages=41 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Pensions de retraite des marins |  |  | 675.180.000 | 0 | \+9.140.518 |  | 684.320.518 |
-| Prévoyance des marins |  |  | 0 | 0 |  |  | 0 |
-| Action sanitaire et sociale des marins |  |  | 9.000.000 | 0 | \+380.855 |  | 9.380.855 |
-|  | Total |  | 684.180.000 | 0 | \+9.521.373 |  | 693.701.373 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Pensions de retraite des marins |  | 675.180.000 | 0 | \+9.140.518 | 684.320.518 |
+| Prévoyance des marins |  | 0 | 0 |  | 0 |
+| Action sanitaire et sociale des marins |  | 9.000.000 | 0 | \+380.855 | 9.380.855 |
+|  | Total | 684.180.000 | 0 | \+9.521.373 | 693.701.373 |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t688 pages=41 -->
@@ -2130,11 +2130,11 @@ Les crédits demandés au titre de cette action correspondent aux rentes d’acc
 <!-- tableau id=p056-t388 pages=56 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 806.240.000 |  | 806.240.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 806.240.000 |  | 806.240.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 806.240.000 |  | 806.240.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 806.240.000 |  | 806.240.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Dans le cadre de ce programme destiné à assurer l’équilibre financier de régimes de retraite, autorisations d’engagement  et crédits de paiement se confondent  puisque la justification des crédits repose sur le résultat prévisionnel de chaque régime. Les crédits sont ordonnancés trimestriellement en fonction des prévisions de trésorerie que les régimes de retraite communiquent au ministère de l’économie, des finances et de l’industrie.
 <!-- /tableau -->

@@ -1208,16 +1208,16 @@ L’échéancier des crédits de paiements n’est pas retraité des crédits de
 <!-- tableau id=p045-t213 pages=45 -->
 21 – Adaptation des filières à l'évolution des marchés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 221 937 662 | 221 937 662 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 030 400 | 3 030 400 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 88 000 | 88 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 2 942 400 | 2 942 400 | 0 |  | 0 |
-| › Dépenses d’intervention | 218 907 262 | 218 907 262 | 0 |  | 0 |
-| › Transferts aux entreprises | 212 242 962 | 212 242 962 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 6 664 300 | 6 664 300 | 0 |  | 0 |
-| Total | 221 937 662 | 221 937 662 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 221 937 662 | 221 937 662 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 030 400 | 3 030 400 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 88 000 | 88 000 | 0 | 0 |
+| › Subventions pour charges de service public | 2 942 400 | 2 942 400 | 0 | 0 |
+| › Dépenses d’intervention | 218 907 262 | 218 907 262 | 0 | 0 |
+| › Transferts aux entreprises | 212 242 962 | 212 242 962 | 0 | 0 |
+| › Transferts aux autres collectivités | 6 664 300 | 6 664 300 | 0 | 0 |
+| Total | 221 937 662 | 221 937 662 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action a pour finalité, à travers diverses formes d’interventions en faveur des opérateurs des filières agricoles et agroalimentaires, d’agir sur l’offre française en favorisant son adéquation avec la demande formulée sur les marchés. Elle permet de renforcer la structuration des filières, d’organiser et d’optimiser la mise en marché des produits et d’améliorer leurs conditions de production, de transformation et de commercialisation selon cinq axes : la valorisation et la promotion des produits et politique de qualité, l’organisation et la modernisation des filières, l’aide aux entreprises de transformation et de commercialisation des produits, le soutien aux entreprises pour favoriser la présence française à l’international dans le domaine agroalimentaire et le soutien aux marchés en crise
@@ -1313,14 +1313,14 @@ L’ensemble de ces crédits est géré par FranceAgriMer.
 <!-- tableau id=p047-t626 pages=47 -->
 22 – Gestion des crises et des aléas de la production agricole
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 157 186 256 | 157 186 256 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 300 000 | 1 300 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 1 300 000 | 1 300 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 155 886 256 | 155 886 256 | 0 |  | 0 |
-| › Prêts et avances | 155 886 256 | 155 886 256 | 0 |  | 0 |
-| Total | 157 186 256 | 157 186 256 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 157 186 256 | 157 186 256 | 0 | 0 |
+| › Dépenses d’intervention | 1 300 000 | 1 300 000 | 0 | 0 |
+| › Transferts aux entreprises | 1 300 000 | 1 300 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 155 886 256 | 155 886 256 | 0 | 0 |
+| › Prêts et avances | 155 886 256 | 155 886 256 | 0 | 0 |
+| Total | 157 186 256 | 157 186 256 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 22 « Gestion des crises et des aléas de la production agricole » regroupe les dispositifs relatifs à l’appui financier à des exploitations en difficultés structurelles ou conjoncturelles.
@@ -1355,15 +1355,15 @@ Suite à la réforme de l’assurance récolte de 2022, le nouveau régime repos
 <!-- tableau id=p048-t605 pages=48 -->
 23 – Appui au renouvellement et à la modernisation des exploitations agricoles
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 340 000 | 5 460 272 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 640 000 | 4 760 272 | 0 |  | 0 |
-| › Transferts aux ménages | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 3 640 000 | 3 760 272 | 0 |  | 0 |
-| Total | 5 340 000 | 5 460 272 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 340 000 | 5 460 272 | 0 | 0 |
+| › Dépenses de fonctionnement | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 700 000 | 700 000 | 0 | 0 |
+| › Dépenses d’intervention | 4 640 000 | 4 760 272 | 0 | 0 |
+| › Transferts aux ménages | 1 000 000 | 1 000 000 | 0 | 0 |
+| › Transferts aux entreprises | 3 640 000 | 3 760 272 | 0 | 0 |
+| Total | 5 340 000 | 5 460 272 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action vise à soutenir le renouvellement et la modernisation des exploitations agricoles à travers des actions d’accompagnement des entreprises.
@@ -1606,17 +1606,17 @@ Le coût de la mesure est donc compensé intégralement par le programme 149 à 
 <!-- tableau id=p056-t263 pages=56 -->
 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 517 263 702 | 517 263 702 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 431 257 206 | 431 257 206 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 140 000 000 | 140 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 291 257 206 | 291 257 206 | 0 |  | 0 |
-| › Dépenses d’investissement | 73 311 496 | 73 311 496 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 73 311 496 | 73 311 496 | 0 |  | 0 |
-| › Dépenses d’intervention | 12 695 000 | 12 695 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 12 695 000 | 12 695 000 | 0 |  | 0 |
-| Total | 517 263 702 | 517 263 702 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 517 263 702 | 517 263 702 | 0 | 0 |
+| › Dépenses de fonctionnement | 431 257 206 | 431 257 206 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 140 000 000 | 140 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 291 257 206 | 291 257 206 | 0 | 0 |
+| › Dépenses d’investissement | 73 311 496 | 73 311 496 | 0 | 0 |
+| › Subventions pour charges d'investissement | 73 311 496 | 73 311 496 | 0 | 0 |
+| › Dépenses d’intervention | 12 695 000 | 12 695 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 12 695 000 | 12 695 000 | 0 | 0 |
+| Total | 517 263 702 | 517 263 702 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les moyens de fonctionnement des opérateurs chargés de la mise en œuvre, pour le compte de l’État et de l’Union européenne, des actions en faveur des entreprises agricoles et agroalimentaires. Il s’agit de :
@@ -3650,18 +3650,18 @@ Le niveau global de la dotation correspond aux besoins prévisionnels.
 <!-- tableau id=p113-t172 pages=113 -->
 04 – Actions transversales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 128 249 299 | 116 550 571 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 93 694 011 | 98 305 313 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 20 562 040 | 25 173 342 | 0 |  | 0 |
-| › Subventions pour charges de service public | 73 131 971 | 73 131 971 | 0 |  | 0 |
-| › Dépenses d’investissement | 30 663 809 | 12 137 167 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 21 563 809 | 11 837 167 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 9 100 000 | 300 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 3 891 479 | 6 108 091 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 3 891 479 | 6 108 091 | 0 |  | 0 |
-| Total | 128 249 299 | 116 550 571 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 128 249 299 | 116 550 571 | 0 | 0 |
+| › Dépenses de fonctionnement | 93 694 011 | 98 305 313 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 20 562 040 | 25 173 342 | 0 | 0 |
+| › Subventions pour charges de service public | 73 131 971 | 73 131 971 | 0 | 0 |
+| › Dépenses d’investissement | 30 663 809 | 12 137 167 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 21 563 809 | 11 837 167 | 0 | 0 |
+| › Subventions pour charges d'investissement | 9 100 000 | 300 000 | 0 | 0 |
+| › Dépenses d’intervention | 3 891 479 | 6 108 091 | 0 | 0 |
+| › Transferts aux autres collectivités | 3 891 479 | 6 108 091 | 0 | 0 |
+| Total | 128 249 299 | 116 550 571 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT 93 694 011 € en AE et 98 305 313 € en CP
@@ -3793,12 +3793,12 @@ Cette dépense correspond notamment à CalypsoVet pour 1,8 M€. Cet outil est u
 <!-- tableau id=p117-t328 pages=117 -->
 05 – Elimination des cadavres et des sous-produits animaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 939 207 | 3 939 207 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 939 207 | 3 939 207 | 0 |  | 0 |
-| › Subventions pour charges de service public | 3 939 207 | 3 939 207 | 0 |  | 0 |
-| Total | 3 939 207 | 3 939 207 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 939 207 | 3 939 207 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 939 207 | 3 939 207 | 0 | 0 |
+| › Subventions pour charges de service public | 3 939 207 | 3 939 207 | 0 | 0 |
+| Total | 3 939 207 | 3 939 207 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AE = 3 939 207 € CP = 3 939 207 €
@@ -3825,17 +3825,17 @@ Le MAASA a délégué à FranceAgriMer la gestion du SPE au travers du décret n
 <!-- tableau id=p118-t210 pages=118 -->
 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 884 207 | 884 509 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 884 207 | 884 509 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 884 207 | 884 509 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 376 024 122 | 376 024 122 | 0 |  | 0 |
-| › Dépenses de personnel | 376 024 122 | 376 024 122 | 0 |  | 0 |
-| › Rémunérations d’activité | 234 519 031 | 234 519 031 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 137 803 962 | 137 803 962 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 3 701 129 | 3 701 129 | 0 |  | 0 |
-| Total | 376 908 329 | 376 908 631 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 884 207 | 884 509 | 0 | 0 |
+| › Dépenses de fonctionnement | 884 207 | 884 509 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 884 207 | 884 509 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 376 024 122 | 376 024 122 | 0 | 0 |
+| › Dépenses de personnel | 376 024 122 | 376 024 122 | 0 | 0 |
+| › Rémunérations d’activité | 234 519 031 | 234 519 031 | 0 | 0 |
+| › Cotisations et contributions sociales | 137 803 962 | 137 803 962 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 3 701 129 | 3 701 129 | 0 | 0 |
+| Total | 376 908 329 | 376 908 631 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 884 207 € CP = 884 509 € Dépenses de fonctionnement autres que de personnel (catégorie 31)
@@ -3856,16 +3856,16 @@ Cette action regroupe les crédits relatifs à l’action sociale et à la resta
 <!-- tableau id=p119-t172 pages=119 -->
 08 – Politique de l'alimentation pour la Souveraineté Alimentaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 6 422 192 | 6 424 143 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 270 712 | 907 548 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 270 712 | 907 548 | 0 |  | 0 |
-| › Dépenses d’intervention | 6 151 480 | 5 516 595 | 0 |  | 0 |
-| › Transferts aux entreprises | 123 866 | 18 135 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 475 743 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 6 027 614 | 5 022 717 | 0 |  | 0 |
-| Total | 6 422 192 | 6 424 143 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 6 422 192 | 6 424 143 | 0 | 0 |
+| › Dépenses de fonctionnement | 270 712 | 907 548 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 270 712 | 907 548 | 0 | 0 |
+| › Dépenses d’intervention | 6 151 480 | 5 516 595 | 0 | 0 |
+| › Transferts aux entreprises | 123 866 | 18 135 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 475 743 | 0 | 0 |
+| › Transferts aux autres collectivités | 6 027 614 | 5 022 717 | 0 | 0 |
+| Total | 6 422 192 | 6 424 143 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : AE = 270 712 € CP = 907 548 €

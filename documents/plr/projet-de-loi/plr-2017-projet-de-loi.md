@@ -1388,38 +1388,38 @@ Périmètre : Missions du budget général, hors remboursements et dégrèvement
 <!-- tableau id=p051-t175 pages=51 unite="(En M€)" -->
 A. Les modifications liées aux mesures législatives
 
-| Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | To tal des lo is de finances |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| I. A uto risatio ns d'engagement |  |  |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |  |  |
-| Dépenses brutes | 446 254 | 4 398 |  | 4 398 | 3 671 | 125 | 3 546 | 454 198 |
-| A déduire : Remboursements et dégrèvements d'impôts | 108 834 | 4 398 |  | 4 398 | 100 | 50 | 50 | 113 282 |
-| Dépenses nettes | 337 421 |  |  |  | 3 571 | 75 | 3 496 | 340 917 |
-| Fonds de concours | 3 899 |  |  |  |  |  |  | 3 899 |
-| To tal des dépenses du budget général y co mpris fo nds de co nco urs | 341 320 |  |  |  | 3 571 | 75 | 3 496 | 344 816 |
-| B UD GETS A N N EXES |  |  |  |  |  |  |  |  |
-| To tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 386 |  |  |  |  | 10 | -10 | 2 376 |
-| C OM P TES SP ÉC IA UX |  |  |  |  |  |  |  |  |
-| Comptes d'affectation spéciale | 76 095 |  |  |  | 2 795 | 907 | 1 888 | 77 983 |
-| Comptes de concours financiers | 128 196 |  |  |  | 269 | 153 | 116 | 128 312 |
-| To tal des dépenses des co mptes spéciaux | 204 291 |  |  |  | 3 064 | 1 060 | 2 004 | 206 295 |
-| TOTA L GÉN ÉR A L D ES A UTOR ISA TION S D 'EN GA GEM EN T | 547 997 |  |  |  | 6 635 | 1 145 | 5 490 | 553 487 |
-| II. C rédits de paiement |  |  |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |  |  |
-| Dépenses brutes | 427 369 | 4 398 |  | 4 398 | 3 514 | 114 | 3 400 | 435 167 |
-| A déduire : Remboursements et dégrèvements d'impôts | 108 834 | 4 398 |  | 4 398 | 100 | 50 | 50 | 113 282 |
-| Dépenses nettes | 318 536 |  |  |  | 3 414 | 64 | 3 350 | 321 886 |
-| Fonds de concours | 3 930 |  |  |  |  |  |  | 3 930 |
-| To tal des dépenses du budget général y co mpris fo nds de co nco urs | 322 466 |  |  |  | 3 414 | 64 | 3 350 | 325 816 |
-| B UD GETS A N N EXES |  |  |  |  |  |  |  |  |
-| To tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 366 |  |  |  |  | 10 | -10 | 2 356 |
-| C OM P TES SP ÉC IA UX |  |  |  |  |  |  |  |  |
-| Comptes d'affectation spéciale | 76 143 |  |  |  | 2 795 | 907 | 1 888 | 78 031 |
-| Comptes de concours financiers | 126 893 |  |  |  |  | 153 | -153 | 126 740 |
-| Comptes de commerce (solde) | -4 360 |  |  |  |  | -500 | 500 | -3 860 |
-| Comptes d'opérations monétaires (solde) | -59 |  |  |  |  |  |  | -59 |
-| To tal des dépenses des co mptes spéciaux | 198 617 |  |  |  | 2 795 | 560 | 2 235 | 200 852 |
-| TOTA L GÉN ÉR A L D ES C R ÉD ITS D E P A IEM EN T | 523 449 |  |  |  | 6 209 | 634 | 5 575 | 529 024 |
+| Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | To tal des lo is de finances |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| I. A uto risatio ns d'engagement |  |  |  |  |  |  |  |
+| B UD GET GÉN ÉR A L |  |  |  |  |  |  |  |
+| Dépenses brutes | 446 254 | 4 398 | 4 398 | 3 671 | 125 | 3 546 | 454 198 |
+| A déduire : Remboursements et dégrèvements d'impôts | 108 834 | 4 398 | 4 398 | 100 | 50 | 50 | 113 282 |
+| Dépenses nettes | 337 421 |  |  | 3 571 | 75 | 3 496 | 340 917 |
+| Fonds de concours | 3 899 |  |  |  |  |  | 3 899 |
+| To tal des dépenses du budget général y co mpris fo nds de co nco urs | 341 320 |  |  | 3 571 | 75 | 3 496 | 344 816 |
+| B UD GETS A N N EXES |  |  |  |  |  |  |  |
+| To tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 386 |  |  |  | 10 | -10 | 2 376 |
+| C OM P TES SP ÉC IA UX |  |  |  |  |  |  |  |
+| Comptes d'affectation spéciale | 76 095 |  |  | 2 795 | 907 | 1 888 | 77 983 |
+| Comptes de concours financiers | 128 196 |  |  | 269 | 153 | 116 | 128 312 |
+| To tal des dépenses des co mptes spéciaux | 204 291 |  |  | 3 064 | 1 060 | 2 004 | 206 295 |
+| TOTA L GÉN ÉR A L D ES A UTOR ISA TION S D 'EN GA GEM EN T | 547 997 |  |  | 6 635 | 1 145 | 5 490 | 553 487 |
+| II. C rédits de paiement |  |  |  |  |  |  |  |
+| B UD GET GÉN ÉR A L |  |  |  |  |  |  |  |
+| Dépenses brutes | 427 369 | 4 398 | 4 398 | 3 514 | 114 | 3 400 | 435 167 |
+| A déduire : Remboursements et dégrèvements d'impôts | 108 834 | 4 398 | 4 398 | 100 | 50 | 50 | 113 282 |
+| Dépenses nettes | 318 536 |  |  | 3 414 | 64 | 3 350 | 321 886 |
+| Fonds de concours | 3 930 |  |  |  |  |  | 3 930 |
+| To tal des dépenses du budget général y co mpris fo nds de co nco urs | 322 466 |  |  | 3 414 | 64 | 3 350 | 325 816 |
+| B UD GETS A N N EXES |  |  |  |  |  |  |  |
+| To tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 366 |  |  |  | 10 | -10 | 2 356 |
+| C OM P TES SP ÉC IA UX |  |  |  |  |  |  |  |
+| Comptes d'affectation spéciale | 76 143 |  |  | 2 795 | 907 | 1 888 | 78 031 |
+| Comptes de concours financiers | 126 893 |  |  |  | 153 | -153 | 126 740 |
+| Comptes de commerce (solde) | -4 360 |  |  |  | -500 | 500 | -3 860 |
+| Comptes d'opérations monétaires (solde) | -59 |  |  |  |  |  | -59 |
+| To tal des dépenses des co mptes spéciaux | 198 617 |  |  | 2 795 | 560 | 2 235 | 200 852 |
+| TOTA L GÉN ÉR A L D ES C R ÉD ITS D E P A IEM EN T | 523 449 |  |  | 6 209 | 634 | 5 575 | 529 024 |
 <!-- /tableau -->
 
 ###### 1. La loi de finances rectificative n° 2017-1640 du 1er décembre 2017
@@ -1617,11 +1617,11 @@ Exposé des motifs : Le solde public nominal exécuté en 2017 de l’ensemble d
 <!-- pied-page: 64 -->
 
 <!-- tableau id=p065-t134 pages=65 -->
-|  | Exécuté › 2017 | LPFP 2018 - 2022 | LPFP 2018 - 2022 › Prévision › 2017 | LPFP 2018 - 2022 › Écart | LPFP 2018 - 2022 › Écart | LFI 2017 | LFI 2017 › Prévision › 2017 | LFI 2017 › Écart | LFI 2017 › Écart |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ecart de production | -0,6 |  | -1,1 |  | 0,5 |  | -2,9 |  | 2,3 |
-| Croissance potentielle | 1,25 |  | 1,25 |  | 0,0 |  | 1,5 |  | -0,2 |
-| Croissance réelle | 2,2 |  | 1,7 |  | 0,5 |  | 1,5 |  | 0,7 |
+|  | Exécuté › 2017 | LPFP 2018 - 2022 | LPFP 2018 - 2022 › Prévision › 2017 | LPFP 2018 - 2022 › Écart | LFI 2017 | LFI 2017 › Prévision › 2017 | LFI 2017 › Écart |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart de production | -0,6 |  | -1,1 | 0,5 |  | -2,9 | 2,3 |
+| Croissance potentielle | 1,25 |  | 1,25 | 0,0 |  | 1,5 | -0,2 |
+| Croissance réelle | 2,2 |  | 1,7 | 0,5 |  | 1,5 | 0,7 |
 <!-- /tableau -->
 
 Par rapport à la LPFP 2018-2022, le solde nominal est plus élevé de 0,3 point de PIB en 2017 : prévu à - 2,9 % du PIB, celui-ci ressort à -2,6 % du PIB selon l’Insee. Cette révision à la hausse serait due exclusivement à une croissance plus élevée que prévu (2,2 % contre 1,7 % dans la LPFP). Ceci se traduit par une amélioration de 0,3 point du solde conjoncturel (-0,3 % du PIB au lieu de -0,6 %). Les mesures exceptionnelles et temporaires n’ont pas changé en 2017 par rapport à la LPFP 2018-2022. Le solde structurel en 2017 est le même que celui inscrit dans la LPFP 2018-2022 (-2,2 % PIB potentiel) et aucun écart important à la trajectoire n’est à signaler, au sens de l’article 23 de la loi organique n° 2012-1403 du 17 décembre 2012. Par rapport à 2016, le déficit public s’est réduit de 0,8 point de PIB pour atteindre 2,6 %, après 3,4 %. Cette évolution est le résultat d’un ajustement structurel de 0,3 point de PIB, porté essentiellement par une forte élasticité des prélèvements obligatoires (pour 0,5 point de PIB), estimée à 1,4 en 2017.

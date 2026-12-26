@@ -743,12 +743,12 @@ Les remboursements de l’État réalisés correspondent aux montants des compen
 <!-- tableau id=p025-t165 pages=25 -->
 Les articles 26 du PLF 2018 et 18 du PLFSS 2018 organisent de nouveaux transferts de dépenses et de recettes entre la sécurité sociale et l’Etat :
 
-| Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) |
-| --- | --- | --- | --- | --- |
-|  | Rétrocession à l'Etat du gain lié à la mesure CSG | -5,9 | Baisse de la fraction de TVA affectée à la sécurité sociale | -1,7 |
-|  | Compensation 2017 non pérennes à compenser à nouveau en 2018 | 1,3 | Affectation à l'Etat du prélèvement de solidarité | -2,6 |
-|  | Mesures de transfert en PLF et PLFSS 2018 | 0,3 | Modalités de la restitution | -4,3 |
-|  | Montant à restituer à l'Etat | -4,3 |  |  |
+| Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) | Bilan de l’ensemble des transferts entre l’Etat et la sécurité sociale (en Md€) |
+| --- | --- | --- | --- |
+| Rétrocession à l'Etat du gain lié à la mesure CSG | -5,9 | Baisse de la fraction de TVA affectée à la sécurité sociale | -1,7 |
+| Compensation 2017 non pérennes à compenser à nouveau en 2018 | 1,3 | Affectation à l'Etat du prélèvement de solidarité | -2,6 |
+| Mesures de transfert en PLF et PLFSS 2018 | 0,3 | Modalités de la restitution | -4,3 |
+| Montant à restituer à l'Etat | -4,3 |  |  |
 <!-- /tableau -->
 
 ### 2.2.1. Les différentes mesures à compenser en 2018

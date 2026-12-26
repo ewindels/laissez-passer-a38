@@ -990,17 +990,17 @@ Globalement, le délai moyen de paiement a été de 5,5 mois, avec un écart imp
 <!-- tableau id=p037-t141 pages=37 -->
 ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
-| En M€ | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE |  | PLF 2021 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE |  |  |  |  |  |  |  |  |
-| Mission Recherche et enseignement supérieur |  |  |  |  |  |  |  |  |
-| Programme 172 - Recherches scientifiques et technologiques pluridisciplinaires | 70,37 | 74,57 |  | 71,74 | 71,74 |  | 75,61 | 75,61 |
-| 1. Actions destinées spécifiquement aux PME | 0,00 | 0,00 |  | 0,00 | 0,00 |  | 0,00 | 0,00 |
-| 2. Actions bénéficiant à l'ensemble des entreprises | 70,37 | 74,57 |  | 71,74 | 71,74 |  | 75,61 | 75,61 |
-| › CIFRE | 58,50 | 63,78 |  | 60,22 | 60,22 |  | 63,58 | 63,58 |
-| › Concours i-Lab | 11,52 | 10,43 |  | 11,53 | 11,53 |  | 12,03 | 12,03 |
-| › prix PEPITE* | 0,35 | 0,35 |  |  |  |  |  |  |
-| TOTAL MINISTERE | 70,37 | 74,57 |  | 71,74 | 71,74 |  | 75,61 | 75,61 |
+| En M€ | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE |  | PLF 2021 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE |  |  |  |  |  |  |  |
+| Mission Recherche et enseignement supérieur |  |  |  |  |  |  |  |
+| Programme 172 - Recherches scientifiques et technologiques pluridisciplinaires | 70,37 | 74,57 | 71,74 | 71,74 |  | 75,61 | 75,61 |
+| 1. Actions destinées spécifiquement aux PME | 0,00 | 0,00 | 0,00 | 0,00 |  | 0,00 | 0,00 |
+| 2. Actions bénéficiant à l'ensemble des entreprises | 70,37 | 74,57 | 71,74 | 71,74 |  | 75,61 | 75,61 |
+| › CIFRE | 58,50 | 63,78 | 60,22 | 60,22 |  | 63,58 | 63,58 |
+| › Concours i-Lab | 11,52 | 10,43 | 11,53 | 11,53 |  | 12,03 | 12,03 |
+| › prix PEPITE* | 0,35 | 0,35 |  |  |  |  |  |
+| TOTAL MINISTERE | 70,37 | 74,57 | 71,74 | 71,74 |  | 75,61 | 75,61 |
 
 *A partir de 2020, le financement du prix PEPITE est pris en charge par la DGESIP sur le P 150.
 <!-- /tableau -->

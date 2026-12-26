@@ -3602,11 +3602,11 @@ SYNTHÈSE ACTION 03
 <!-- tableau id=p097-t135 pages=97 -->
 ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
-| OS | PLF/PLR | Engagements Eng restant à payer à fin Eng 2011 2010 | Engagements Eng restant à payer à fin Eng 2011 2010 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › >2013 | Paiements › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Reconnaissance et réparation | PLF |  | 345,96 | 345,96 |  |  |  | 345,96 |
-|  | PLR |  | 338,91 | 338,91 |  |  |  | 338,91 |
-| Total écarts |  |  | - 7,05 | - 7,05 |  |  |  | - 7,05 |
+| OS | PLF/PLR | Engagements Eng restant à payer à fin Eng 2011 2010 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › >2013 | Paiements › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Reconnaissance et réparation | PLF | 345,96 | 345,96 |  |  |  | 345,96 |
+|  | PLR | 338,91 | 338,91 |  |  |  | 338,91 |
+| Total écarts |  | - 7,05 | - 7,05 |  |  |  | - 7,05 |
 <!-- /tableau -->
 
 ### ACTION n° 05 : Soutien

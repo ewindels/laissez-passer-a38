@@ -893,38 +893,38 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p027-t139 pages=27 -->
 Classement des dépenses fiscales par nature d'impôt
 
-| Codes | Catégories d'impôt | Catégories d'impôt |
-| --- | --- | --- |
-| 0 |  | Impôts locaux |
-| › 05 |  | Taxe foncière sur les propriétés bâties |
-| › 06 |  | Taxe foncière sur les propriétés non bâties |
-| › 07 |  | Taxe d'habitation |
-| › 08 |  | Taxe professionnelle |
-| 1 |  | Impôt sur le revenu |
-| › 10 |  | Déductions et abattements pratiqués sur le revenu global |
-| › 11 |  | Calcul de l'impôt |
-| › 12 |  | Traitements, salaires, pensions et rentes viagères |
-| › 13 |  | Revenus fonciers |
-| › 14 |  | Revenus de capitaux mobiliers |
-| › 15 |  | Plus-values des particuliers |
-| › 16 |  | Bénéfices non commerciaux |
-| › 17 |  | Bénéfices agricoles |
-| › 18 |  | Bénéfices industriels et commerciaux |
-| › 19 |  | Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux |
-| 2 |  | Impôt sur le revenu et impôt sur les sociétés |
-| › 20 |  | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices agricoles) et à l'impôt sur les sociétés |
-| › 21 |  | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés |
-| › 22 |  | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés |
-| › 23 |  | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés |
-| › 24 |  | Contribution représentative du droit de bail et contribution sur les revenus locatifs |
-| 3 |  | Impôt sur les sociétés |
-| › 30 |  | Exonérations |
-| › 31 |  | Provisions et amortissements |
-| › 32 |  | Modalités particulières d'imposition |
-| › 33 |  | Régimes spéciaux |
-| › 34 |  | Dispositions relatives à l'imposition forfaitaire annuelle |
-| › 35 |  | Disositions relatives à la contribution sur les revenus locatifs |
-| 4 |  | Autres impôts directs |
+| Codes | Catégories d'impôt |
+| --- | --- |
+| 0 | Impôts locaux |
+| › 05 | Taxe foncière sur les propriétés bâties |
+| › 06 | Taxe foncière sur les propriétés non bâties |
+| › 07 | Taxe d'habitation |
+| › 08 | Taxe professionnelle |
+| 1 | Impôt sur le revenu |
+| › 10 | Déductions et abattements pratiqués sur le revenu global |
+| › 11 | Calcul de l'impôt |
+| › 12 | Traitements, salaires, pensions et rentes viagères |
+| › 13 | Revenus fonciers |
+| › 14 | Revenus de capitaux mobiliers |
+| › 15 | Plus-values des particuliers |
+| › 16 | Bénéfices non commerciaux |
+| › 17 | Bénéfices agricoles |
+| › 18 | Bénéfices industriels et commerciaux |
+| › 19 | Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux |
+| 2 | Impôt sur le revenu et impôt sur les sociétés |
+| › 20 | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices agricoles) et à l'impôt sur les sociétés |
+| › 21 | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés |
+| › 22 | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés |
+| › 23 | Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés |
+| › 24 | Contribution représentative du droit de bail et contribution sur les revenus locatifs |
+| 3 | Impôt sur les sociétés |
+| › 30 | Exonérations |
+| › 31 | Provisions et amortissements |
+| › 32 | Modalités particulières d'imposition |
+| › 33 | Régimes spéciaux |
+| › 34 | Dispositions relatives à l'imposition forfaitaire annuelle |
+| › 35 | Disositions relatives à la contribution sur les revenus locatifs |
+| 4 | Autres impôts directs |
 <!-- /tableau -->
 
 <!-- p. 28 -->

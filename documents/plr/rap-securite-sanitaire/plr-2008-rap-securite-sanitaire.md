@@ -1569,18 +1569,18 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p049-t322 pages=49 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Intervention | Investissement | Investissement |  | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 19 730 | 42 942 |  |  |  |  |  | 2 111 |  |  | 64 783 |
-|  | CONSOLIDATION DES EMPLOIS | DE | 18 369 38 541 L’OPÉRATEUR |  |  |  |  | 0 |  | 1 467 |  |  | 58 377 |
-|  |  |  |  | Réalisation | 2007 |  |  | Prévision 2008 * |  | Réalisation 2008 |  |  |  |
-|  |  |  |  | (RAP) |  |  | (Budget prévisionnel) |  |  | (Compte | financier) |  |  |
-| Emplois rémunérés par l’opérateur |  |  |  | 226 |  |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 250 |  |  |  | 245 |  |
-| › - sous plafond opérateurs |  |  |  |  |  |  |  | 246 |  |  |  | 243 |  |
-| › - hors plafond opérateurs |  |  |  |  |  |  |  |  | 4 |  |  | 2 |  |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 6 |  |  |  |  |  |  |  |  |
-| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  | 6 |  |  |  |  |  |  |  |  |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Investissement | Investissement |  | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 19 730 | 42 942 |  |  |  |  | 2 111 |  |  | 64 783 |
+|  | CONSOLIDATION DES EMPLOIS | DE | 18 369 38 541 L’OPÉRATEUR |  |  |  | 0 |  | 1 467 |  |  | 58 377 |
+|  |  |  |  | Réalisation | 2007 |  | Prévision 2008 * |  | Réalisation 2008 |  |  |  |
+|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  | (Compte | financier) |  |  |
+| Emplois rémunérés par l’opérateur |  |  |  | 226 |  |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 250 |  |  |  | 245 |  |
+| › - sous plafond opérateurs |  |  |  |  |  |  | 246 |  |  |  | 243 |  |
+| › - hors plafond opérateurs |  |  |  |  |  |  |  | 4 |  |  | 2 |  |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 6 |  |  |  |  |  |  |  |
+| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  | 6 |  |  |  |  |  |  |  |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
@@ -1703,18 +1703,18 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p053-t519 pages=53 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Intervention |  | Investissement | Investissement |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 67 334 | 25 390 |  |  |  | 5 001 |  |  | 12 092 |  | 109 817 |
-|  | CONSOLIDATION DES EMPLOIS | DE | 67 702 29 427 L’OPÉRATEUR |  |  |  |  | 0 |  |  | 5 199 |  | 102 328 |
-|  |  |  |  | Réalisation | 2007 |  |  | Prévision 2008 * |  |  | Réalisation 2008 |  |  |
-|  |  |  |  | (RAP) |  |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |  |
-| Emplois rémunérés par l’opérateur |  |  |  | 950 |  |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 998 |  |  |  |  | 990 |
-| › - sous plafond opérateurs |  |  |  |  |  |  |  | 988 |  |  |  |  | 983 |
-| › - hors plafond opérateurs |  |  |  |  |  |  |  |  | 10 |  |  |  | 7 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 4 |  |  |  |  | 4 |  |  | 4 |
-| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  | 4 |  |  |  |  | 4 |  |  | 4 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention |  | Investissement | Investissement |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 67 334 | 25 390 |  |  | 5 001 |  |  | 12 092 |  | 109 817 |
+|  | CONSOLIDATION DES EMPLOIS | DE | 67 702 29 427 L’OPÉRATEUR |  |  |  | 0 |  |  | 5 199 |  | 102 328 |
+|  |  |  |  | Réalisation | 2007 |  | Prévision 2008 * |  |  | Réalisation 2008 |  |  |
+|  |  |  |  | (RAP) |  | (Budget prévisionnel) |  |  |  | (Compte | financier) |  |
+| Emplois rémunérés par l’opérateur |  |  |  | 950 |  |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  | 998 |  |  |  |  | 990 |
+| › - sous plafond opérateurs |  |  |  |  |  |  | 988 |  |  |  |  | 983 |
+| › - hors plafond opérateurs |  |  |  |  |  |  |  | 10 |  |  |  | 7 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 4 |  |  |  | 4 |  |  | 4 |
+| › - rémunérés par d'autres collectivités ou organismes |  |  |  |  | 4 |  |  |  | 4 |  |  | 4 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
@@ -1838,11 +1838,11 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p057-t174 pages=57 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention | Intervention | Intervention › 110 300 0 Prévision 2008 * (Budget prévisionnel) | Investissement |  | 0 129 980 133 70 935 Réalisation 2008 (Compte financier) | Total › 0 129 980 133 70 935 Réalisation 2008 (Compte financier) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Emplois rémunérés par l’opérateur |  | 1 |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 35 |  | 29 |
-| › - sous plafond opérateurs |  |  |  |  |  |  |  | 35 |  | 29 |
+| Destination Prévision Consommation › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 2 500 17 180 1 840 68 962 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention › 110 300 0 Prévision 2008 * (Budget prévisionnel) | Investissement |  | 0 129 980 133 70 935 Réalisation 2008 (Compte financier) | Total › 0 129 980 133 70 935 Réalisation 2008 (Compte financier) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Emplois rémunérés par l’opérateur |  | 1 |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 35 |  | 29 |
+| › - sous plafond opérateurs |  |  |  |  |  | 35 |  | 29 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->

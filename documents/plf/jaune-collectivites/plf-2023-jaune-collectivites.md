@@ -1879,33 +1879,33 @@ Source : LFI pour 2022 et PLF pour 2023
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 73 -->
 
 <!-- tableau id=p073-t119 pages=73 -->
-| En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › Dotation d'équipement des territoires ruraux (DETR) | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |  | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Dotation de soutien à l'investissement des communes et de leurs groupements (DSIL) |  | 800 570 615 570 570 570 907 570 |  |  |  |  |  |
-| Dotation de soutien à l'investissement des départements (DSID) (ex-dotation globale d'équipement 224 219 224 219 216 212 212 296 212 212 212 212 des départements - DGE) Dotation de politique de la ville (DPV) (ex- dotation de développement urbain - DDU) 50 75 75 100 100 150 150 150 150 150 150 150 Dotation générale de décentralisation (yc crédits culture) (1) 1 513 1 527 1 542 1 614 1 615 1 617 1 541 1 546 1 546 1 550 1 550 1 552 |  |  |  |  |  |  |  |
-| Dotations outre-mer 110 153 144 150 139 139 140 141 143 145 145 |  |  |  |  |  |  | 148 |
-| Subvention pour travaux divers d'intérêt local (TDIL) 19 125 17 105 94 92 |  |  |  |  |  |  |  |
-| Dotation de compensation régions frais de gestion TH |  |  |  |  | 293 | 293 | 293 |
-| Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB (EI) |  |  |  |  | 17 | 19 | 29 |
-| Compensation de compensation de la baisse du DCP |  |  |  |  |  | 52 | 0 |
-| Dotation départementale plan d'action Seine-Saint-Denis |  |  |  |  |  | 20 | 0 |
-| Dotation de compensation des frais de gestion CVAE des régions |  |  |  |  |  |  | 91 |
-| Autres dotations 50 653 3 0 3 31 61 47 104 |  |  |  | 117 | 147 | 141 | 191 |
-| TOTAL MISSION RCT 2 551 2 743 2 638 3 022 3 897 4 244 3 790 3 892 3 830 4 175 4 583 4 281 |  |  |  |  |  |  |  |
-| › En CP ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 |  |  |  |  |  |  |  |
-| › Dotation d'équipement des territoires ruraux (DETR) 581 578 570 610 667 |  |  | 719 816 807 901 888 902 906 |  |  |  |  |
-| › Dotation de soutien à l'investissement des communes et de leurs groupements (DSIL) |  | 120 | 323 456 503 527 526 547 577 |  |  |  |  |
-| › Dotation de soutien à l'investissement des départements (DSID) (ex-dotation globale d'équipement 224 219 224 219 216 212 212 149 105 161 144 153 des départements - DGE) Dotation de politique de la ville (DPV) (ex- dotation de développement urbain - DDU) 50 80 60 70 74 88 101 111 124 129 133 130 Dotation générale de décentralisation 1 513 1 527 1 542 1 614 1 615 1 617 1 533 1 546 1 546 1 550 1 550 1 552 |  |  |  |  |  |  |  |
-| › Dotations outre-mer 110 153 144 150 139 139 140 141 143 145 145 |  |  |  |  |  |  | 148 |
-| › Subvention pour travaux divers d'intérêt local (TDIL) 12 125 17 105 94 92 77 45 19 8 3 5 |  |  |  |  |  |  |  |
-| › Dotation de compensation régions frais de gestion TH |  |  |  |  | 293 | 293 | 293 |
-| › Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB (EI) |  |  |  |  | 17 | 19 | 29 |
-| › Compensation de compensation de la baisse du DCP |  |  |  |  |  | 52 | 0 |
-| › Dotation départementale plan d'action Seine-Saint-Denis |  |  |  |  |  | 10 | 10 |
-| › Dotation de compensation des frais de gestion CVAE des régions |  |  |  |  |  |  | 91 |
-| Autres dotations 3 24 15 27 20 26 35 94 57 157 393 476 |  |  |  |  |  |  |  |
-| TOTAL MISSION RCT 2 510 2 735 2 577 2 813 3 031 3 433 3 659 3 436 3 468 3 919 4 237 4 369 |  |  |  |  |  |  |  |
-| (1) 95 % des crédits ont été intégrés en DGF en 2004. Depuis le PLF 2015, les dotations pour Saint-Martin et Saint-Barthélemy sont passées de la ligne DGD à la li |  |  |  | gne dotation | s outre-mer. |  |  |
+| En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › Dotation d'équipement des territoires ruraux (DETR) | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |  | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dotation de soutien à l'investissement des communes et de leurs groupements (DSIL) | 800 570 615 570 570 570 907 570 |  |  |  |  |  |
+| Dotation de soutien à l'investissement des départements (DSID) (ex-dotation globale d'équipement 224 219 224 219 216 212 212 296 212 212 212 212 des départements - DGE) Dotation de politique de la ville (DPV) (ex- dotation de développement urbain - DDU) 50 75 75 100 100 150 150 150 150 150 150 150 Dotation générale de décentralisation (yc crédits culture) (1) 1 513 1 527 1 542 1 614 1 615 1 617 1 541 1 546 1 546 1 550 1 550 1 552 |  |  |  |  |  |  |
+| Dotations outre-mer 110 153 144 150 139 139 140 141 143 145 145 |  |  |  |  |  | 148 |
+| Subvention pour travaux divers d'intérêt local (TDIL) 19 125 17 105 94 92 |  |  |  |  |  |  |
+| Dotation de compensation régions frais de gestion TH |  |  |  | 293 | 293 | 293 |
+| Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB (EI) |  |  |  | 17 | 19 | 29 |
+| Compensation de compensation de la baisse du DCP |  |  |  |  | 52 | 0 |
+| Dotation départementale plan d'action Seine-Saint-Denis |  |  |  |  | 20 | 0 |
+| Dotation de compensation des frais de gestion CVAE des régions |  |  |  |  |  | 91 |
+| Autres dotations 50 653 3 0 3 31 61 47 104 |  |  | 117 | 147 | 141 | 191 |
+| TOTAL MISSION RCT 2 551 2 743 2 638 3 022 3 897 4 244 3 790 3 892 3 830 4 175 4 583 4 281 |  |  |  |  |  |  |
+| › En CP ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 |  |  |  |  |  |  |
+| › Dotation d'équipement des territoires ruraux (DETR) 581 578 570 610 667 |  | 719 816 807 901 888 902 906 |  |  |  |  |
+| › Dotation de soutien à l'investissement des communes et de leurs groupements (DSIL) | 120 | 323 456 503 527 526 547 577 |  |  |  |  |
+| › Dotation de soutien à l'investissement des départements (DSID) (ex-dotation globale d'équipement 224 219 224 219 216 212 212 149 105 161 144 153 des départements - DGE) Dotation de politique de la ville (DPV) (ex- dotation de développement urbain - DDU) 50 80 60 70 74 88 101 111 124 129 133 130 Dotation générale de décentralisation 1 513 1 527 1 542 1 614 1 615 1 617 1 533 1 546 1 546 1 550 1 550 1 552 |  |  |  |  |  |  |
+| › Dotations outre-mer 110 153 144 150 139 139 140 141 143 145 145 |  |  |  |  |  | 148 |
+| › Subvention pour travaux divers d'intérêt local (TDIL) 12 125 17 105 94 92 77 45 19 8 3 5 |  |  |  |  |  |  |
+| › Dotation de compensation régions frais de gestion TH |  |  |  | 293 | 293 | 293 |
+| › Dotation de compensation de la réduction des taxes additionnelles de CFE et TFPB (EI) |  |  |  | 17 | 19 | 29 |
+| › Compensation de compensation de la baisse du DCP |  |  |  |  | 52 | 0 |
+| › Dotation départementale plan d'action Seine-Saint-Denis |  |  |  |  | 10 | 10 |
+| › Dotation de compensation des frais de gestion CVAE des régions |  |  |  |  |  | 91 |
+| Autres dotations 3 24 15 27 20 26 35 94 57 157 393 476 |  |  |  |  |  |  |
+| TOTAL MISSION RCT 2 510 2 735 2 577 2 813 3 031 3 433 3 659 3 436 3 468 3 919 4 237 4 369 |  |  |  |  |  |  |
+| (1) 95 % des crédits ont été intégrés en DGF en 2004. Depuis le PLF 2015, les dotations pour Saint-Martin et Saint-Barthélemy sont passées de la ligne DGD à la li |  |  | gne dotation | s outre-mer. |  |  |
 <!-- /tableau -->
 
 Figure 61 : Crédits de la mission « Relations avec les collectivités territoriales » (hors crédits DGCL), inscrits en LFI et dans le PLF pour 2023 (périmètre courant)

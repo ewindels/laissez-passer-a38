@@ -2248,20 +2248,20 @@ Le montant prévisionnel des engagements non couverts par des paiements au 31 d�
 <!-- tableau id=p062-t213 pages=62 -->
 01 – Coordination du travail gouvernemental
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 38 438 709 | 38 438 709 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 17 438 709 | 17 438 709 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 17 438 709 | 17 438 709 | 0 |  | 0 |
-| › Dépenses d’intervention | 21 000 000 | 21 000 000 | 0 |  | 0 |
-| › Transferts aux ménages | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 7 000 000 | 7 000 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 76 009 702 | 76 009 702 | 0 |  | 0 |
-| › Dépenses de personnel | 76 009 702 | 76 009 702 | 0 |  | 0 |
-| › Rémunérations d’activité | 53 208 269 | 53 208 269 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 21 024 376 | 21 024 376 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 777 057 | 1 777 057 | 0 |  | 0 |
-| Total | 114 448 411 | 114 448 411 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 38 438 709 | 38 438 709 | 0 | 0 |
+| › Dépenses de fonctionnement | 17 438 709 | 17 438 709 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 17 438 709 | 17 438 709 | 0 | 0 |
+| › Dépenses d’intervention | 21 000 000 | 21 000 000 | 0 | 0 |
+| › Transferts aux ménages | 14 000 000 | 14 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 7 000 000 | 7 000 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 76 009 702 | 76 009 702 | 0 | 0 |
+| › Dépenses de personnel | 76 009 702 | 76 009 702 | 0 | 0 |
+| › Rémunérations d’activité | 53 208 269 | 53 208 269 | 0 | 0 |
+| › Cotisations et contributions sociales | 21 024 376 | 21 024 376 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 777 057 | 1 777 057 | 0 | 0 |
+| Total | 114 448 411 | 114 448 411 | 0 | 0 |
 <!-- /tableau -->
 
 ##### 1. Cabinets ministériels
@@ -2372,23 +2372,23 @@ Une enveloppe de 14 M€ en AE et en CP est prévue en PLF 2025 pour le financem
 <!-- tableau id=p065-t166 pages=65 -->
 02 – Coordination de la sécurité et de la défense
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 314 437 756 | 314 992 779 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 177 147 882 | 184 001 632 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 169 582 514 | 176 436 264 | 0 |  | 0 |
-| › Subventions pour charges de service public | 7 565 368 | 7 565 368 | 0 |  | 0 |
-| › Dépenses d’investissement | 132 761 107 | 126 344 334 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 126 433 405 | 120 355 035 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 6 327 702 | 5 989 299 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 528 767 | 4 646 813 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 4 528 767 | 4 646 813 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 110 502 821 | 110 502 821 | 0 |  | 0 |
-| › Dépenses de personnel | 110 502 821 | 110 502 821 | 0 |  | 0 |
-| › Rémunérations d’activité | 76 075 153 | 76 075 153 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 32 591 308 | 32 591 308 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 1 836 360 | 1 836 360 | 0 |  | 0 |
-| Total | 424 940 577 | 425 495 600 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 314 437 756 | 314 992 779 | 0 | 0 |
+| › Dépenses de fonctionnement | 177 147 882 | 184 001 632 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 169 582 514 | 176 436 264 | 0 | 0 |
+| › Subventions pour charges de service public | 7 565 368 | 7 565 368 | 0 | 0 |
+| › Dépenses d’investissement | 132 761 107 | 126 344 334 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 126 433 405 | 120 355 035 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 6 327 702 | 5 989 299 | 0 | 0 |
+| › Dépenses d’intervention | 4 528 767 | 4 646 813 | 0 | 0 |
+| › Transferts aux autres collectivités | 4 528 767 | 4 646 813 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 110 502 821 | 110 502 821 | 0 | 0 |
+| › Dépenses de personnel | 110 502 821 | 110 502 821 | 0 | 0 |
+| › Rémunérations d’activité | 76 075 153 | 76 075 153 | 0 | 0 |
+| › Cotisations et contributions sociales | 32 591 308 | 32 591 308 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 1 836 360 | 1 836 360 | 0 | 0 |
+| Total | 424 940 577 | 425 495 600 | 0 | 0 |
 <!-- /tableau -->
 
 ##### SOUS-ACTION N° 1. SECRETARIAT GENERAL DE LA DEFENSE ET DE LA SECURITE NATIONALE
@@ -2558,19 +2558,19 @@ Le SGDSN a prévu une dotation de près de 4,5 M€ en AE et 4,6 M€ en CP pour
 <!-- tableau id=p071-t172 pages=71 -->
 03 – Coordination de la politique européenne
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 900 000 | 3 900 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 300 000 | 3 300 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 300 000 | 3 300 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 600 000 | 600 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 600 000 | 600 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 14 655 928 | 14 655 928 | 0 |  | 0 |
-| › Dépenses de personnel | 14 655 928 | 14 655 928 | 0 |  | 0 |
-| › Rémunérations d’activité | 9 437 286 | 9 437 286 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 977 697 | 4 977 697 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 240 945 | 240 945 | 0 |  | 0 |
-| Total | 18 555 928 | 18 555 928 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 900 000 | 3 900 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 300 000 | 3 300 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 300 000 | 3 300 000 | 0 | 0 |
+| › Dépenses d’intervention | 600 000 | 600 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 600 000 | 600 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 14 655 928 | 14 655 928 | 0 | 0 |
+| › Dépenses de personnel | 14 655 928 | 14 655 928 | 0 | 0 |
+| › Rémunérations d’activité | 9 437 286 | 9 437 286 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 977 697 | 4 977 697 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 240 945 | 240 945 | 0 | 0 |
+| Total | 18 555 928 | 18 555 928 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits de rémunération et les crédits de fonctionnement du secrétariat général des affaires européennes (SGAE). Le SGAE est un service du Premier ministre, chargé de la coordination interministérielle pour les questions européennes et les activités de l’Organisation de coopération et de développement économiques (OCDE).
@@ -3003,14 +3003,14 @@ Pour 2025, les prévisions de rattachement d’attributions de produits s’éta
 <!-- tableau id=p082-t367 pages=82 -->
 13 – Ordre de la Légion d'honneur
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 31 500 000 | 31 500 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 28 506 693 | 28 506 693 | 0 |  | 0 |
-| › Subventions pour charges de service public | 28 506 693 | 28 506 693 | 0 |  | 0 |
-| › Dépenses d’investissement | 2 993 307 | 2 993 307 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 2 993 307 | 2 993 307 | 0 |  | 0 |
-| Total | 31 500 000 | 31 500 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 31 500 000 | 31 500 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 28 506 693 | 28 506 693 | 0 | 0 |
+| › Subventions pour charges de service public | 28 506 693 | 28 506 693 | 0 | 0 |
+| › Dépenses d’investissement | 2 993 307 | 2 993 307 | 0 | 0 |
+| › Subventions pour charges d'investissement | 2 993 307 | 2 993 307 | 0 | 0 |
+| Total | 31 500 000 | 31 500 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’action de la Grande chancellerie de la Légion d’honneur est détaillée dans la partie « Opérateurs » du présent projet annuel de performance.
@@ -3343,18 +3343,18 @@ Elles sont ponctuellement versées à diverses associations par les département
 <!-- tableau id=p092-t352 pages=92 -->
 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 46 630 000 | 46 630 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 46 630 000 | 46 630 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 6 000 000 | 6 000 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 40 630 000 | 40 630 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 3 372 822 | 3 372 822 | 0 |  | 0 |
-| › Dépenses de personnel | 3 372 822 | 3 372 822 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 367 476 | 2 367 476 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 974 546 | 974 546 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 30 800 | 30 800 | 0 |  | 0 |
-| Total | 50 002 822 | 50 002 822 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 46 630 000 | 46 630 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 46 630 000 | 46 630 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 6 000 000 | 6 000 000 | 0 | 0 |
+| › Subventions pour charges de service public | 40 630 000 | 40 630 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 3 372 822 | 3 372 822 | 0 | 0 |
+| › Dépenses de personnel | 3 372 822 | 3 372 822 | 0 | 0 |
+| › Rémunérations d’activité | 2 367 476 | 2 367 476 | 0 | 0 |
+| › Cotisations et contributions sociales | 974 546 | 974 546 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 30 800 | 30 800 | 0 | 0 |
+| Total | 50 002 822 | 50 002 822 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte, d’une part, la subvention pour charges de service public de l’Institut national du service public (INSP), 40,63 M€ en AE et CP et, d’autre part, le financement des dispositifs d’accompagnement et de formation des cadres dirigeants et supérieurs pilotés par la délégation interministérielle à l’encadrement supérieur de l’État (DIESE) (6 M€ en AE et en CP).
@@ -5389,21 +5389,21 @@ La prévision des engagements non-couverts par des paiements au 31 décembre 202
 <!-- tableau id=p143-t213 pages=143 -->
 02 – Commission nationale de l'informatique et des libertés
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 4 402 239 | 4 402 239 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 4 367 239 | 4 367 239 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 4 367 239 | 4 367 239 | 0 |  | 0 |
-| › Dépenses d’investissement | 20 000 | 20 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 20 000 | 20 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 15 000 | 15 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 15 000 | 15 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 26 190 262 | 26 190 262 | 0 |  | 0 |
-| › Dépenses de personnel | 26 190 262 | 26 190 262 | 0 |  | 0 |
-| › Rémunérations d’activité | 18 482 511 | 18 482 511 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 7 102 389 | 7 102 389 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 605 362 | 605 362 | 0 |  | 0 |
-| Total | 30 592 501 | 30 592 501 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 4 402 239 | 4 402 239 | 0 | 0 |
+| › Dépenses de fonctionnement | 4 367 239 | 4 367 239 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 4 367 239 | 4 367 239 | 0 | 0 |
+| › Dépenses d’investissement | 20 000 | 20 000 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 20 000 | 20 000 | 0 | 0 |
+| › Dépenses d’intervention | 15 000 | 15 000 | 0 | 0 |
+| › Transferts aux entreprises | 15 000 | 15 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 26 190 262 | 26 190 262 | 0 | 0 |
+| › Dépenses de personnel | 26 190 262 | 26 190 262 | 0 | 0 |
+| › Rémunérations d’activité | 18 482 511 | 18 482 511 | 0 | 0 |
+| › Cotisations et contributions sociales | 7 102 389 | 7 102 389 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 605 362 | 605 362 | 0 | 0 |
+| Total | 30 592 501 | 30 592 501 | 0 | 0 |
 <!-- /tableau -->
 
 La Commission nationale de l’informatique et des libertés (CNIL), autorité administrative indépendante instituée par la loi du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés, modifiée par la loi du 20 juin 2018 relative à la protection des données personnelles, a pour mission de veiller au respect des principes généraux énoncés par cette loi et des textes européens applicables, en particulier du règlement général sur la protection des données (RGPD) entré en vigueur le 25 mai 2018.
@@ -5583,17 +5583,17 @@ Enfin, l’ARCOM installera son siège et ses équipes parisiennes dans un nouve
 <!-- tableau id=p149-t237 pages=149 -->
 05 – Contrôleur général des lieux de privation de liberté
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 736 674 | 1 213 557 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 736 674 | 1 213 557 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 736 674 | 1 213 557 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 5 074 748 | 5 074 748 | 0 |  | 0 |
-| › Dépenses de personnel | 5 074 748 | 5 074 748 | 0 |  | 0 |
-| › Rémunérations d’activité | 3 338 003 | 3 338 003 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 700 364 | 1 700 364 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 36 381 | 36 381 | 0 |  | 0 |
-| Total | 5 811 422 | 6 288 305 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 736 674 | 1 213 557 | 0 | 0 |
+| › Dépenses de fonctionnement | 736 674 | 1 213 557 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 736 674 | 1 213 557 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 5 074 748 | 5 074 748 | 0 | 0 |
+| › Dépenses de personnel | 5 074 748 | 5 074 748 | 0 | 0 |
+| › Rémunérations d’activité | 3 338 003 | 3 338 003 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 700 364 | 1 700 364 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 36 381 | 36 381 | 0 | 0 |
+| Total | 5 811 422 | 6 288 305 | 0 | 0 |
 <!-- /tableau -->
 
 Le Contrôleur général des lieux de privation de liberté (CGLPL) est une autorité administrative indépendante créée par la loi n° 2007-1545 du 30 octobre 2007 modifiée par les lois n° 2014-528 du 26 mai 2014 et n° 2017-55 du 20 janvier 2017.
@@ -5635,19 +5635,19 @@ En 2024, l’institution a conclu une convention de sous-location de locaux de b
 <!-- tableau id=p151-t172 pages=151 -->
 06 – Autres autorités indépendantes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 423 651 | 1 423 651 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 1 353 651 | 1 353 651 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 1 353 651 | 1 353 651 | 0 |  | 0 |
-| › Dépenses d’intervention | 70 000 | 70 000 | 0 |  | 0 |
-| › Transferts aux ménages | 70 000 | 70 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 3 633 739 | 3 633 739 | 0 |  | 0 |
-| › Dépenses de personnel | 3 633 739 | 3 633 739 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 581 369 | 2 581 369 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 003 481 | 1 003 481 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 48 889 | 48 889 | 0 |  | 0 |
-| Total | 5 057 390 | 5 057 390 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 423 651 | 1 423 651 | 0 | 0 |
+| › Dépenses de fonctionnement | 1 353 651 | 1 353 651 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 1 353 651 | 1 353 651 | 0 | 0 |
+| › Dépenses d’intervention | 70 000 | 70 000 | 0 | 0 |
+| › Transferts aux ménages | 70 000 | 70 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 3 633 739 | 3 633 739 | 0 | 0 |
+| › Dépenses de personnel | 3 633 739 | 3 633 739 | 0 | 0 |
+| › Rémunérations d’activité | 2 581 369 | 2 581 369 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 003 481 | 1 003 481 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 48 889 | 48 889 | 0 | 0 |
+| Total | 5 057 390 | 5 057 390 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 06 retrace les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’homme.
@@ -5787,17 +5787,17 @@ Les dépenses d’intervention figurant sur cette action correspondent à la rem
 <!-- tableau id=p155-t542 pages=155 -->
 09 – Défenseur des droits
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 9 344 148 | 9 344 148 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 9 344 148 | 9 344 148 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 9 344 148 | 9 344 148 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 22 113 231 | 22 113 231 | 0 |  | 0 |
-| › Dépenses de personnel | 22 113 231 | 22 113 231 | 0 |  | 0 |
-| › Rémunérations d’activité | 15 477 535 | 15 477 535 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 6 102 870 | 6 102 870 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 532 826 | 532 826 | 0 |  | 0 |
-| Total | 31 457 379 | 31 457 379 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 9 344 148 | 9 344 148 | 0 | 0 |
+| › Dépenses de fonctionnement | 9 344 148 | 9 344 148 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 9 344 148 | 9 344 148 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 22 113 231 | 22 113 231 | 0 | 0 |
+| › Dépenses de personnel | 22 113 231 | 22 113 231 | 0 | 0 |
+| › Rémunérations d’activité | 15 477 535 | 15 477 535 | 0 | 0 |
+| › Cotisations et contributions sociales | 6 102 870 | 6 102 870 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 532 826 | 532 826 | 0 | 0 |
+| Total | 31 457 379 | 31 457 379 | 0 | 0 |
 <!-- /tableau -->
 
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a créé l’institution du Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés. Depuis le 1er mai 2011, l’institution regroupe les missions de quatre anciennes autorités, à savoir le Médiateur de la République, la Haute autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité.
@@ -5843,17 +5843,17 @@ La répartition prévisionnelle des dépenses, pour 2025, se décline comme suit
 <!-- tableau id=p157-t596 pages=157 -->
 10 – Haute autorité pour la transparence de la vie publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 18 090 000 | 5 340 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 18 090 000 | 5 340 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 18 090 000 | 5 340 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 7 206 275 | 7 206 275 | 0 |  | 0 |
-| › Dépenses de personnel | 7 206 275 | 7 206 275 | 0 |  | 0 |
-| › Rémunérations d’activité | 4 885 372 | 4 885 372 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 2 229 035 | 2 229 035 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 91 868 | 91 868 | 0 |  | 0 |
-| Total | 25 296 275 | 12 546 275 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 18 090 000 | 5 340 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 18 090 000 | 5 340 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 18 090 000 | 5 340 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 7 206 275 | 7 206 275 | 0 | 0 |
+| › Dépenses de personnel | 7 206 275 | 7 206 275 | 0 | 0 |
+| › Rémunérations d’activité | 4 885 372 | 4 885 372 | 0 | 0 |
+| › Cotisations et contributions sociales | 2 229 035 | 2 229 035 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 91 868 | 91 868 | 0 | 0 |
+| Total | 25 296 275 | 12 546 275 | 0 | 0 |
 <!-- /tableau -->
 
 La Haute Autorité pour la transparence de la vie publique (HATVP) est une autorité administrative indépendante (AAI) qui assure les missions suivantes depuis sa création :
@@ -5907,17 +5907,17 @@ Les crédits de titre 3 de la Haute autorité pour la transparence de la vie pub
 <!-- tableau id=p159-t594 pages=159 -->
 12 – Commission nationale de contrôle des techniques de renseignement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 368 823 | 368 823 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 368 823 | 368 823 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 368 823 | 368 823 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 3 161 387 | 3 161 387 | 0 |  | 0 |
-| › Dépenses de personnel | 3 161 387 | 3 161 387 | 0 |  | 0 |
-| › Rémunérations d’activité | 2 080 414 | 2 080 414 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 1 052 185 | 1 052 185 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 28 788 | 28 788 | 0 |  | 0 |
-| Total | 3 530 210 | 3 530 210 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 368 823 | 368 823 | 0 | 0 |
+| › Dépenses de fonctionnement | 368 823 | 368 823 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 368 823 | 368 823 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 3 161 387 | 3 161 387 | 0 | 0 |
+| › Dépenses de personnel | 3 161 387 | 3 161 387 | 0 | 0 |
+| › Rémunérations d’activité | 2 080 414 | 2 080 414 | 0 | 0 |
+| › Cotisations et contributions sociales | 1 052 185 | 1 052 185 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 28 788 | 28 788 | 0 | 0 |
+| Total | 3 530 210 | 3 530 210 | 0 | 0 |
 <!-- /tableau -->
 
 La Commission nationale de contrôle des techniques de renseignement (CNCTR) est une autorité administrative indépendante qui a été créée par la loi n° 2015-912 du 24 juillet 2015 relative au renseignement. Sa composition, son organisation, ses missions et ses règles de fonctionnement sont définies au titre III du livre VIII du code de la sécurité intérieure (CSI).
@@ -5992,17 +5992,17 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 <!-- tableau id=p162-t262 pages=162 -->
 13 – Commission du secret de la Défense nationale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 71 694 | 71 694 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 71 694 | 71 694 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 71 694 | 71 694 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 675 397 | 675 397 | 0 |  | 0 |
-| › Dépenses de personnel | 675 397 | 675 397 | 0 |  | 0 |
-| › Rémunérations d’activité | 497 442 | 497 442 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 173 790 | 173 790 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 4 165 | 4 165 | 0 |  | 0 |
-| Total | 747 091 | 747 091 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 71 694 | 71 694 | 0 | 0 |
+| › Dépenses de fonctionnement | 71 694 | 71 694 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 71 694 | 71 694 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 675 397 | 675 397 | 0 | 0 |
+| › Dépenses de personnel | 675 397 | 675 397 | 0 | 0 |
+| › Rémunérations d’activité | 497 442 | 497 442 | 0 | 0 |
+| › Cotisations et contributions sociales | 173 790 | 173 790 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 4 165 | 4 165 | 0 | 0 |
+| Total | 747 091 | 747 091 | 0 | 0 |
 <!-- /tableau -->
 
 La Commission du secret de la défense nationale (CSDN), créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donner un avis à l’autorité administrative sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article L. 413-9 du Code pénal, à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la CSDN est rendu à la suite de la demande motivée d’une juridiction française. Le président de la CSDN exerce en outre certaines compétences particulières dans les perquisitions intervenant dans des locaux abritant des informations protégées au titre du secret de la défense nationale.

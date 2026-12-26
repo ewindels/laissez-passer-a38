@@ -3018,10 +3018,10 @@ L’absence de prévision a pour origine le fait que la dotation de la Cour de c
 <!-- tableau id=p077-t542 pages=77 -->
 Le montant mentionné en crédits de paiement résulte d’erreurs d’imputation. ACTION n° 05 : Enregistrement des décisions judiciaires
 
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 12 027 975 |  | 1 525 000 |  | 13 552 975 | 11 841 698 |  | 1 489 387 |  | 13 331 085 |
-| Crédits de paiement EFFECTIFS |  | 12 027 975 |  | 1 525 000 |  | 13 552 975 | 11 841 698 |  | 1 503 031 |  | 13 344 729 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 12 027 975 | 1 525 000 | 13 552 975 | 11 841 698 | 1 489 387 | 13 331 085 |
+| Crédits de paiement EFFECTIFS | 12 027 975 | 1 525 000 | 13 552 975 | 11 841 698 | 1 503 031 | 13 344 729 |
 <!-- /tableau -->
 
 La masse salariale consommée sur cette action (11,84 M€) est très proche de la prévision (12,04 M€). Cette stabilité par rapport à la prévision de titre 2 traduit en crédits le même phénomène constaté en emplois (−6 ETPT).

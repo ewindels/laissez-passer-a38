@@ -1109,17 +1109,17 @@ Les crédits de titre 5 de l’action 1 sont constitués principalement des dép
 <!-- tableau id=p039-t581 pages=39 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie | Autorisations d’engagement | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Transferts aux ménages |  | 1 255 531 |  |  | 1 255 531 |  |
-| Transferts aux autres collectivités |  | 2 447 906 |  | 4 413 887 | 2 447 906 | 4 358 876 |
-| Titre 6 |  |  |  | 4.358.876 |  |  |
-| › Interventions Cabinet |  |  |  | 1.439.927 |  |  |
-| › Abondement |  |  |  | 25.000 |  |  |
-| › Autres interventions |  |  |  | 279.359 |  |  |
-| › Changement d'affectation T6 action 2 (50è anniversaire traité de Rome) |  |  |  | 662.699 |  |  |
-| › Consommation CAP |  |  |  | 1.594.891 |  |  |
-| › CAPE |  |  |  | 357.000 |  |  |
+| Catégorie | Autorisations d’engagement | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Consommation |
+| --- | --- | --- | --- | --- | --- |
+| Transferts aux ménages |  | 1 255 531 |  | 1 255 531 |  |
+| Transferts aux autres collectivités |  | 2 447 906 | 4 413 887 | 2 447 906 | 4 358 876 |
+| Titre 6 |  |  | 4.358.876 |  |  |
+| › Interventions Cabinet |  |  | 1.439.927 |  |  |
+| › Abondement |  |  | 25.000 |  |  |
+| › Autres interventions |  |  | 279.359 |  |  |
+| › Changement d'affectation T6 action 2 (50è anniversaire traité de Rome) |  |  | 662.699 |  |  |
+| › Consommation CAP |  |  | 1.594.891 |  |  |
+| › CAPE |  |  | 357.000 |  |  |
 <!-- /tableau -->
 
 La LFI est supérieure de 640 000 € au PAP 2006. Cette différence est due :

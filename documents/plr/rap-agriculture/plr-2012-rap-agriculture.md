@@ -5188,16 +5188,16 @@ L’année 2012 se termine avec :
 <!-- tableau id=p136-t490 pages=136 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 483 610 | 303 750 |  |  | 106 590 | 893 950 |
-|  |  | 471 028 | 291 361 |  |  | 89 132 | 851 521 |
-|  | CONSOLIDATION DES EMPLOIS | DE L’OPÉRATEUR |  |  |  |  |  |
-|  |  |  | Réalisation 2011 (1) | Prévision 2012 (2) |  | Réalisation 2012 |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  |  | 9 072 | 9 700 |  |  | 9 130 |
-| ›› - sous plafond |  |  | 9 072 | 9 700 |  |  | 9 011 |
-| ›› - hors plafond |  |  |  |  |  |  | 119 |
-| › | dont contrats aidés |  |  |  |  |  | 119 |
+|  | Destination › Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 483 610 | 303 750 |  | 106 590 | 893 950 |
+|  |  | 471 028 | 291 361 |  | 89 132 | 851 521 |
+|  | CONSOLIDATION DES EMPLOIS | DE L’OPÉRATEUR |  |  |  |  |
+|  |  |  | Réalisation 2011 (1) | Prévision 2012 (2) | Réalisation 2012 |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  | 9 072 | 9 700 |  | 9 130 |
+| ›› - sous plafond |  |  | 9 072 | 9 700 |  | 9 011 |
+| ›› - hors plafond |  |  |  |  |  | 119 |
+| › | dont contrats aidés |  |  |  |  | 119 |
 <!-- /tableau -->
 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. L’effectif total au 31 décembre 2012 est de 9 130 ETP, dont 119 emplois sous contrats aidés, comptabilisés hors plafond. Il correspond à un effectif moyen mensuel de 9 278 ETPT. La saisonnalité des travaux forestiers dont l’activité est plus élevée entre mai et novembre explique l’écart sensible entre l’effectif moyen annuel et celui du mois de décembre. Ainsi, les ouvriers forestiers sont 2 992 en moyenne en 2012 et 2 808 ETP au 31/12.

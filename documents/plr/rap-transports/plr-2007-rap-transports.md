@@ -6738,17 +6738,17 @@ En 2007, le taux de clôture des enquêtes dans le délai prescrit de douze mois
 <!-- tableau id=p216-t539 pages=216 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 | ETPT › 2007 | Transferts de gestion | Transferts de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A | 319 |  | 369 |  |  |  | 360 |  | -9 |  | 33 898 938 |
-| Catégorie B | 188 |  | 210 |  |  |  | 205 |  | -5 |  | 10 026 279 |
-| Catégorie C | 246 |  | 282 |  |  |  | 276 |  | -6 |  | 15 577 922 |
-| Totaux | 753 |  | 861 |  |  |  | 841 |  | -20 |  | 59 503 139 |
-|  | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |
-| Catégorie | Prévision LFI |  | Consommation |  |  |  | Prévision LFI |  | Consommation |  |  |
-| Rémunérations d’activité | 40 | 985 948 |  | 42 | 056 379 |  | 40 985 948 |  | 42 056 379 |  |  |
-| Cotisations et contributions sociales | 17 | 933 446 |  | 17 | 119 834 |  | 17 933 446 |  | 17 119 834 |  |  |
-| Prestations sociales et allocations diverses |  | 514 598 |  |  | 326 926 |  | 514 598 |  | 326 926 |  |  |
+| Catégorie d’emplois | Emplois exprimés en › Réalisation › 2006 | Emplois exprimés en › LFI › 2007 | ETPT › 2007 | Transferts de gestion | Transferts de gestion | Réalisation Écart | Réalisation Écart › 2007 (après transferts) | à la LFI 2007 › 2007 (après transferts) | Dépenses › Réalisation | Dépenses › Réalisation › 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A | 319 |  | 369 |  |  |  | 360 | -9 |  | 33 898 938 |
+| Catégorie B | 188 |  | 210 |  |  |  | 205 | -5 |  | 10 026 279 |
+| Catégorie C | 246 |  | 282 |  |  |  | 276 | -6 |  | 15 577 922 |
+| Totaux | 753 |  | 861 |  |  |  | 841 | -20 |  | 59 503 139 |
+|  | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |
+| Catégorie | Prévision LFI |  | Consommation |  |  |  | Prévision LFI | Consommation |  |  |
+| Rémunérations d’activité | 40 | 985 948 |  | 42 | 056 379 |  | 40 985 948 | 42 056 379 |  |  |
+| Cotisations et contributions sociales | 17 | 933 446 |  | 17 | 119 834 |  | 17 933 446 | 17 119 834 |  |  |
+| Prestations sociales et allocations diverses |  | 514 598 |  |  | 326 926 |  | 514 598 | 326 926 |  |  |
 <!-- /tableau -->
 
 #### ÉVOLUTION DES EMPLOIS
@@ -7132,10 +7132,10 @@ Les consommations de crédits restituées ne correspondent pas aux dépenses eff
 - enfin, l’État a été amené à verser plusieurs subventions dans le cadre du transfert des aérodromes aux collectivités (0,7 M€ en autorisations d’engagement et crédits de paiement). ACTION n° 04 : Enquêtes de sécurité aérienne
 
 <!-- tableau id=p228-t238 pages=228 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 8 998 550 | 3 778 727 |  | 12 777 277 |  | 8 428 514 |  | 4 707 580 |  | 13 136 094 |
-| Crédits de paiement 8 998 550 3 775 069 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 12 773 619 |  | 8 428 514 |  | 4 285 289 |  | 12 713 803 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 8 998 550 | 3 778 727 | 12 777 277 | 8 428 514 | 4 707 580 | 13 136 094 |
+| Crédits de paiement 8 998 550 3 775 069 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 12 773 619 | 8 428 514 | 4 285 289 | 12 713 803 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT

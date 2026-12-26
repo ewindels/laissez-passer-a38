@@ -431,16 +431,16 @@ En application de la loi de programmation des finances publiques pour les année
 <!-- tableau id=p020-t390 pages=20 -->
 Tableau n° 4 :  Respect de la norme de dépenses (LPFP 2014- 2019)
 
-| En CP (Md€) | En CP (Md€) | 2016 | 2016 |
-| --- | --- | --- | --- |
-| Norme LPFP (a) |  |  | 8,32 |
-| Périmètre et transferts (b) |  |  | -0,05 |
-|  | Norme LPFP au format 2016 (I=a+b) |  | 8,27 |
-| Exécution 2016 (c ) |  |  | 10.85 |
-| Fonds de concours et attribution de produits (d) |  |  | 0,06 |
-| Contribution de la mission au CAS pensions (e) |  |  | 2,69 |
-|  | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) |  | 8,10 |
-| Écart LPFP –exécution (III=I-II) |  |  | 0,17 |
+| En CP (Md€) | En CP (Md€) | 2016 |
+| --- | --- | --- |
+| Norme LPFP (a) |  | 8,32 |
+| Périmètre et transferts (b) |  | -0,05 |
+|  | Norme LPFP au format 2016 (I=a+b) | 8,27 |
+| Exécution 2016 (c ) |  | 10.85 |
+| Fonds de concours et attribution de produits (d) |  | 0,06 |
+| Contribution de la mission au CAS pensions (e) |  | 2,69 |
+|  | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 8,10 |
+| Écart LPFP –exécution (III=I-II) |  | 0,17 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données des responsables des programmes

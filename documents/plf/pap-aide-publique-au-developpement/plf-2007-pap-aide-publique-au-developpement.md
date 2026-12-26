@@ -87,12 +87,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Aide économique et financière au |  | Ministre de l’économie, des finances et de | 1 822 525 000 |  | 994 105 000 |  |  |  |
-|  | développement |  | l’industrie |  |  |  |  |  |  |
-|  | Solidarité à l’égard des pays en développement | Ministre des affaires étrangères |  | 2 150 971 781 |  | 2 126 671 781 |  | 2 983 |  |
-|  | Totaux |  |  |  | 3 973 496 781 |  | 3 120 776 781 |  | 2 983 |
+| Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aide économique et financière au |  | Ministre de l’économie, des finances et de | 1 822 525 000 |  | 994 105 000 |  |  |  |
+| développement |  | l’industrie |  |  |  |  |  |  |
+| Solidarité à l’égard des pays en développement | Ministre des affaires étrangères |  | 2 150 971 781 |  | 2 126 671 781 |  | 2 983 |  |
+| Totaux |  |  |  | 3 973 496 781 |  | 3 120 776 781 |  | 2 983 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

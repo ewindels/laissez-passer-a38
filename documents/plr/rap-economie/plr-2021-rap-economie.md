@@ -1895,18 +1895,18 @@ Cette dépense correspond à la dotation versée à l’agence nationale des fr�
 <!-- tableau id=p058-t165 pages=58 -->
 ACTION 07 – Développement international des entreprises et attractivité du territoire
 
-| Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Autres titres | Total | Crédits de paiement › Titre 2 | Autres titres | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP Réalisation |  |  |  |  |  |  |  |
-| 07 – Développement international des |  |  | 140 215 113 | 140 215 113 |  | 140 215 113 | 140 215 113 |
-| entreprises et attractivité du territoire |  |  | 139 635 187 | 139 635 187 |  | 139 622 176 | 139 622 176 |
-|  |  |  | AE | CP |  |  |  |
-| LFI |  |  | 140 215 113 | 140 215 | 113 |  |  |
-| Mouvements réglementaires |  |  | -2 184 989 | -2 010 | 314 |  |  |
-| LFR |  |  | 3 108 028 | 3 086 | 209 |  |  |
-| Total des crédits ouverts |  |  | 141 138 152 | 141 291 | 008 |  |  |
-| Total des crédits consommés |  |  | 139 635 187 | 139 622 | 176 |  |  |
-| Ecart crédits ouverts / crédits consommés |  |  | 1 502 965 | 1 668 | 832 |  |  |
+| Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Total | Crédits de paiement › Titre 2 | Autres titres | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Prévision LFI y.c. FdC et AdP Réalisation |  |  |  |  |  |  |
+| 07 – Développement international des |  | 140 215 113 | 140 215 113 |  | 140 215 113 | 140 215 113 |
+| entreprises et attractivité du territoire |  | 139 635 187 | 139 635 187 |  | 139 622 176 | 139 622 176 |
+|  |  | AE | CP |  |  |  |
+| LFI |  | 140 215 113 | 140 215 | 113 |  |  |
+| Mouvements réglementaires |  | -2 184 989 | -2 010 | 314 |  |  |
+| LFR |  | 3 108 028 | 3 086 | 209 |  |  |
+| Total des crédits ouverts |  | 141 138 152 | 141 291 | 008 |  |  |
+| Total des crédits consommés |  | 139 635 187 | 139 622 | 176 |  |  |
+| Ecart crédits ouverts / crédits consommés |  | 1 502 965 | 1 668 | 832 |  |  |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

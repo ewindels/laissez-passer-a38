@@ -875,14 +875,14 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p039-t241 pages=39 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
-| --- | --- | --- | --- | --- |
-|  |  |  |  | 615 |
-| › Effectifs gérants administrant et gérant | 16 |  |  | 2,60 % |
-| › | 7 |  |  | 1,14 % |
-| › organisant la formation consacrés aux conditions de travail | 2 |  |  | 0,32 % |
-| › | 3 |  |  | 0,49 % |
-| consacrés au pilotage et à la politique des compétences | 4 |  |  | 0,65 % |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
+| --- | --- | --- | --- |
+|  |  |  | 615 |
+| › Effectifs gérants administrant et gérant | 16 |  | 2,60 % |
+| › | 7 |  | 1,14 % |
+| › organisant la formation consacrés aux conditions de travail | 2 |  | 0,32 % |
+| › | 3 |  | 0,49 % |
+| consacrés au pilotage et à la politique des compétences | 4 |  | 0,65 % |
 <!-- /tableau -->
 
 Compte tenu de la modestie des effectifs des agents exerçant des fonctions RH, ceux-ci sont nécessairement polyvalents et sont appelés à intervenir sur plusieurs activités. Le MIIINDS ne possède pas de corps en propre. Les agents continuent d'être gérés par leur ministère d'origine à l'exception des actes de gestion de proximité énumérés par les conventions de délégation de gestion passées avec ces ministères d'origine. Les quatre ministères partenaires sont les finances, l'intérieur, les affaires étrangères et la santé.

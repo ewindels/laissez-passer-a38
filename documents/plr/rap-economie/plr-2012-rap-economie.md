@@ -6340,14 +6340,14 @@ La consommation des emplois du programme pour 2012, soit 5 034 ETPT, se ventile 
 <!-- tableau id=p176-t150 pages=176 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) | Effectifs gérés (inclus dans le plafond d'emplois) |
-| --- | --- | --- | --- |
-| (Effectifs physiques ou ETP) |  |  | 5 576 |
-| Effectifs gérants | 220,2 |  | 3,95 % |
-| administrant et gérant | 113,9 |  | 2,04 % |
-| organisant la formation | 65 |  | 1,17 % |
-| consacrés aux conditions de travail | 20,2 |  | 0,36 % |
-| consacrés au pilotage et à la politique des compétences | 21,1 |  | 0,38 % |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
+| --- | --- | --- |
+| (Effectifs physiques ou ETP) |  | 5 576 |
+| Effectifs gérants | 220,2 | 3,95 % |
+| administrant et gérant | 113,9 | 2,04 % |
+| organisant la formation | 65 | 1,17 % |
+| consacrés aux conditions de travail | 20,2 | 0,36 % |
+| consacrés au pilotage et à la politique des compétences | 21,1 | 0,38 % |
 <!-- /tableau -->
 
 Après une forte baisse entre 2010 et 2011, le ratio gestionnaire/effectifs gérés, pour l’année 2012 se stabilise au niveau de 2011, à savoir 3,9 %. Les agents gérés par l’Insee pour un autre ministère sont notamment ceux en poste au GENES, en services statistiques ministériels ou en détachement.

@@ -4888,16 +4888,16 @@ Une autre façon de présenter les choses est de ne pas mobiliser la notion de c
 <!-- tableau id=p181-t141 pages=181 unite="(en milliards d’euros)" -->
 Tableau 24 – Décomposition de l’excédent brut d’exploitation en cinq emplois, année 2021
 
-|  | Ressources | Ressources |  | « Emplois » | « Emplois » |
-| --- | --- | --- | --- | --- | --- |
-| Excédent brut d’exploitation |  | 437 | Formation brute de capital fixe |  | 330 |
-|  |  |  | Impôt sur le revenu des sociétés |  | 52 |
-|  |  |  | Dividendes versés nets |  | 40 |
-|  |  |  | Intérêts versés nets |  | -1 |
-|  |  |  | Loyers |  | 4 |
-|  |  |  | « Autres emplois nets »(1) |  | -5 |
-|  |  |  | Capacité (+) ou besoin (-) de financement |  | 16 |
-| Total |  | 437 | Total |  | 437 |
+|  | Ressources |  | « Emplois » |
+| --- | --- | --- | --- |
+| Excédent brut d’exploitation | 437 | Formation brute de capital fixe | 330 |
+|  |  | Impôt sur le revenu des sociétés | 52 |
+|  |  | Dividendes versés nets | 40 |
+|  |  | Intérêts versés nets | -1 |
+|  |  | Loyers | 4 |
+|  |  | « Autres emplois nets »(1) | -5 |
+|  |  | Capacité (+) ou besoin (-) de financement | 16 |
+| Total | 437 | Total | 437 |
 <!-- /tableau -->
 
 (1) Ces « autres emplois nets » additionnent les bénéfices réinvestis d’investissement direct à l’étranger payés moins reçus, les autres prestations d’assurance sociale payées nettes des cotisations sociales reçues, les transferts courants divers payés moins reçus, les primes nettes d’assurance-dommages moins les indemnités d’assurance-dommages, les acquisitions moins cessions d’actifs non produits, les transferts en capital à payer moins ceux à recevoir et les variations de stocks.

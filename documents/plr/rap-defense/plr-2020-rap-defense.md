@@ -9211,42 +9211,42 @@ Cette OB a porté en 2020 des dépenses pour un montant de 0,006 M€.
 <!-- tableau id=p216-t161 pages=216 -->
 BILAN FINANCIER DE L’ENSEMBLE DES DEPENSES LIEES AUX MISSINT EN 2020 (PERIMETRE HORS TITRE 2)
 
-| Armée / service | Imputation des surcoûts MISSINT | Imputation des surcoûts MISSINT | Ressources (en M€) | Ressources (en M€) | Dépenses (en M€) |
-| --- | --- | --- | --- | --- | --- |
-| EMA | Action 7 – Surcoûts liés aux MISSINT |  |  | - | 24,6 |
-| › DIRISI | Action 1–14 – Systèmes d'information et de communication |  |  | - | 0,0 |
-| › Armée de terre | Action 2 – Préparation des forces terrestres |  |  | - | 7,3 |
-| ›› Marine | Action 3 – Préparation | des forces navales |  | - | 7,8 |
-| › Armée de l'air | Action 4 – Préparation des forces aériennes |  |  | - | 3,8 |
-| › SOUTIEN | Action 5 – logistique et soutien interarmées |  |  | - | 27,3 |
-| › S.S.A | Action 5-80 – Fonction santé |  |  | - | 2,4 |
-|  | Total |  |  | - | 73,2 |
-| › Répartition des dépenses par nature |  | Imputation |  | Consommation |  |
-|  | Soutien aux forces | Action 7 |  | 24 587 377 |  |
-|  | Soutien aux opérations | Action 7 |  | 5 585 |  |
-|  | Total |  |  | 24 592 962 |  |
-| › Répartition des dépenses par nature |  | Imputation |  | Consommation |  |
-|  | EAC | Action 1-14 |  | 26 201 |  |
-|  | Total |  |  | 26 201 |  |
-| › Répartition des dépenses par nature |  | Imputation |  | Consommation |  |
-|  | EPM Terrestre | Action 2 |  | 344 726 |  |
-|  | EPM Aéronautique | Action 2 |  | 848 278 |  |
-|  | Carburant | Action 2 |  | 643 198 |  |
-|  | EAC | Action 2 |  | 459 975 |  |
-|  | AOP | Action 2 |  | 5 041 820 |  |
-|  | Total |  |  | 7 337 997 |  |
-| › Répartition des dépenses par nature |  | Imputation |  | Consommation |  |
-|  | EPM Aéronautique | Action 3 |  | 267 472 |  |
-|  | EPM Naval | Action 3 |  | 6 290 841 |  |
-|  | EAC | Action 3 |  | 1 311 |  |
-|  | AOP | Action 3 |  | 1 163 171 |  |
-|  | FAS | Action 3 |  | 37 516 |  |
-|  | Total |  |  | 7 760 311 |  |
-| › Répartition des dépenses par nature |  | Imputation |  | Consommation |  |
-|  | EPM Aéronautique | Action 4 |  | 2 819 925 |  |
-|  | AOP | Action 4 |  | 751 200 |  |
-|  | FAS | Action 4 |  | 208 898 |  |
-|  | Total |  |  | 3 780 023 |  |
+| Armée / service | Imputation des surcoûts MISSINT | Imputation des surcoûts MISSINT | Ressources (en M€) | Dépenses (en M€) |
+| --- | --- | --- | --- | --- |
+| EMA | Action 7 – Surcoûts liés aux MISSINT |  | - | 24,6 |
+| › DIRISI | Action 1–14 – Systèmes d'information et de communication |  | - | 0,0 |
+| › Armée de terre | Action 2 – Préparation des forces terrestres |  | - | 7,3 |
+| ›› Marine | Action 3 – Préparation | des forces navales | - | 7,8 |
+| › Armée de l'air | Action 4 – Préparation des forces aériennes |  | - | 3,8 |
+| › SOUTIEN | Action 5 – logistique et soutien interarmées |  | - | 27,3 |
+| › S.S.A | Action 5-80 – Fonction santé |  | - | 2,4 |
+|  | Total |  | - | 73,2 |
+| › Répartition des dépenses par nature |  | Imputation | Consommation |  |
+|  | Soutien aux forces | Action 7 | 24 587 377 |  |
+|  | Soutien aux opérations | Action 7 | 5 585 |  |
+|  | Total |  | 24 592 962 |  |
+| › Répartition des dépenses par nature |  | Imputation | Consommation |  |
+|  | EAC | Action 1-14 | 26 201 |  |
+|  | Total |  | 26 201 |  |
+| › Répartition des dépenses par nature |  | Imputation | Consommation |  |
+|  | EPM Terrestre | Action 2 | 344 726 |  |
+|  | EPM Aéronautique | Action 2 | 848 278 |  |
+|  | Carburant | Action 2 | 643 198 |  |
+|  | EAC | Action 2 | 459 975 |  |
+|  | AOP | Action 2 | 5 041 820 |  |
+|  | Total |  | 7 337 997 |  |
+| › Répartition des dépenses par nature |  | Imputation | Consommation |  |
+|  | EPM Aéronautique | Action 3 | 267 472 |  |
+|  | EPM Naval | Action 3 | 6 290 841 |  |
+|  | EAC | Action 3 | 1 311 |  |
+|  | AOP | Action 3 | 1 163 171 |  |
+|  | FAS | Action 3 | 37 516 |  |
+|  | Total |  | 7 760 311 |  |
+| › Répartition des dépenses par nature |  | Imputation | Consommation |  |
+|  | EPM Aéronautique | Action 4 | 2 819 925 |  |
+|  | AOP | Action 4 | 751 200 |  |
+|  | FAS | Action 4 | 208 898 |  |
+|  | Total |  | 3 780 023 |  |
 <!-- /tableau -->
 
 <!-- p. 217 -->

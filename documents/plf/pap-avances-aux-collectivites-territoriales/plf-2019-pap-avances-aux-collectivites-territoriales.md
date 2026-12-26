@@ -783,10 +783,10 @@ Avances sur le montant des impositions revenant aux régions, départements, com
 <!-- tableau id=p034-t359 pages=34 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 102 727 800 351 102 727 800 351 | 102 727 800 351 102 727 800 351 |
-| Total |  | 102 727 800 351 | 102 727 800 351 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 102 727 800 351 102 727 800 351 | 102 727 800 351 102 727 800 351 |
+| Total | 102 727 800 351 | 102 727 800 351 |
 <!-- /tableau -->
 
 Les crédits inscrits pour 2019 sur cette action constituent le support budgétaire des versements aux collectivités territoriales des douzièmes mensuels relatifs aux impôts locaux qu’elles ont votés. L’État garantit ainsi aux collectivités territoriales, par le moyen de cette action, des recettes régulières et prévisibles, indépendantes du calendrier effectif de recouvrement, ainsi qu’un montant de ressources conforme au produit voté, quel que soit son recouvrement effectif. Les crédits sont ajustés du montant des nouvelles impositions transitant par le programme depuis 2011 (CVAE, CFE, IFER). Une perte de recettes fiscales reversées aux collectivités est prise en charge par l’État sous forme de dégrèvements. Elle se trouve justifiée au programme 201 du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ». Par ailleurs, un article du PLF pour 2019 prévoit de remettre à la charge des collectivités territoriales une partie des dégrèvements contentieux relatifs à la TEOM actuellement assumés par l’État via le programme 201 du budget général.
@@ -842,10 +842,10 @@ Avances aux départements sur les frais de gestion de la taxe foncière sur les 
 <!-- tableau id=p036-t306 pages=36 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
-| --- | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances |  | 970 009 914 970 009 914 | 970 009 914 970 009 914 |
-| Total |  | 970 009 914 | 970 009 914 |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Dépenses d'opérations financières Prêts et avances | 970 009 914 970 009 914 | 970 009 914 970 009 914 |
+| Total | 970 009 914 | 970 009 914 |
 <!-- /tableau -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale perçue par l’État, l’année précédente, au titre des frais de gestion nets de la taxe foncière sur les propriétés bâties. Le montant à percevoir par les départements en 2019 est évalué à 970 009 914 €. Cette recette dynamique à progressé de 1,1 % (soit plus de 10 M€) depuis 2018. Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale. Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.

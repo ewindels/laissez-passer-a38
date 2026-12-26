@@ -466,26 +466,26 @@ Le PLF 2026 ne reconduit pas la subvention pour charges de service public de l�
 <!-- tableau id=p028-t122 pages=28 unite="(En M€)" -->
 Tableau de crédits Etat pour la formation professionnelle (dont dépenses fiscales)
 
-|  | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP | Variation 2026/2025 › AE | Variation 2026/2025 › CP | Variation 2026/2025 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dispositifs listés en faveur de l'alternance | 5 916 |  | 6 126 |  | 4 989 |  | 5 360 | 3 746 |  | 3 957 | -1 243 |  | -1 403 |
-| AUEA | 0 |  | 139 |  | 0 |  | 8 | 0 |  | 0 | 0 |  | -8 |
-| AECA | 3 805 |  | 3 835 |  | 3 127 |  | 3 425 | 2 158 |  | 2 369 | -969 |  | -1 056 |
-| Exonération fiscale d’impôt sur le revenu des personnes physiques des salaires des apprentis et des stagiaires | 424 |  | 424 |  | 533 |  | 533 | 526 |  | 526 | -7 |  | -7 |
-| Exonération des cotisations salariales spécifique aux contrats d’apprentissage du secteur privé | 1 547 |  | 1 547 |  | 1 310 |  | 1 310 | 1 043 |  | 1 043 | -267 |  | -267 |
-| AECP | 43 |  | 153 |  | 0 |  | 26 | 0 |  | 0 | 0 |  | -26 |
-| Echanges franco-allemands | 0 |  | 1 |  | 1 |  | 1 | 1 |  | 1 | 0 |  | 0 |
-| Ecoles de production | 12 |  | 11 |  | 16 |  | 16 | 16 |  | 16 | 0 |  | 0 |
-| Validation des acquis de l'expérience (VAE) | 85 |  | 17 |  | 3 |  | 42 | 3 |  | 3 | 0 |  | -39 |
-| Dispositifs en faveur de la formation des salariés | 117 |  | 123 |  | 108 |  | 109 | 8 |  | 24 | -100 |  | -85 |
-| FNE-Formation | 109 |  | 112 |  | 100 |  | 101 | 0 |  | 17 | -100 |  | -84 |
-| Transco | 8 |  | 11 |  | 8 |  | 8 | 8 |  | 7 | 0 |  | -1 |
-| PIC* | 654 |  | 827 |  | 539 |  | 587 | 312 |  | 481 | -226 |  | -106 |
-| PRIC* | 331 |  | 256 |  | 197 |  | 199 | 0 |  | 148 | -197 |  | -51 |
-| Structures participant à la formation professionnelle | 1 688 |  | 1 676 |  | 967 |  | 967 | 737 |  | 737 | -230 |  | -230 |
-| France compétences | 1 350 |  | 1 350 |  | 850 |  | 850 | 613 |  | 613 | -237 |  | -237 |
-| AFPA | 334 |  | 322 |  | 114 |  | 114 | 124 |  | 124 | 10 |  | 10 |
-| Centre inffo | 4 |  | 4 |  | 3 |  | 3 | 0 |  | 0 | -3 |  | -3 |
+|  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP | Variation 2026/2025 › AE | Variation 2026/2025 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dispositifs listés en faveur de l'alternance | 5 916 | 6 126 | 4 989 | 5 360 | 3 746 | 3 957 | -1 243 | -1 403 |
+| AUEA | 0 | 139 | 0 | 8 | 0 | 0 | 0 | -8 |
+| AECA | 3 805 | 3 835 | 3 127 | 3 425 | 2 158 | 2 369 | -969 | -1 056 |
+| Exonération fiscale d’impôt sur le revenu des personnes physiques des salaires des apprentis et des stagiaires | 424 | 424 | 533 | 533 | 526 | 526 | -7 | -7 |
+| Exonération des cotisations salariales spécifique aux contrats d’apprentissage du secteur privé | 1 547 | 1 547 | 1 310 | 1 310 | 1 043 | 1 043 | -267 | -267 |
+| AECP | 43 | 153 | 0 | 26 | 0 | 0 | 0 | -26 |
+| Echanges franco-allemands | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
+| Ecoles de production | 12 | 11 | 16 | 16 | 16 | 16 | 0 | 0 |
+| Validation des acquis de l'expérience (VAE) | 85 | 17 | 3 | 42 | 3 | 3 | 0 | -39 |
+| Dispositifs en faveur de la formation des salariés | 117 | 123 | 108 | 109 | 8 | 24 | -100 | -85 |
+| FNE-Formation | 109 | 112 | 100 | 101 | 0 | 17 | -100 | -84 |
+| Transco | 8 | 11 | 8 | 8 | 8 | 7 | 0 | -1 |
+| PIC* | 654 | 827 | 539 | 587 | 312 | 481 | -226 | -106 |
+| PRIC* | 331 | 256 | 197 | 199 | 0 | 148 | -197 | -51 |
+| Structures participant à la formation professionnelle | 1 688 | 1 676 | 967 | 967 | 737 | 737 | -230 | -230 |
+| France compétences | 1 350 | 1 350 | 850 | 850 | 613 | 613 | -237 | -237 |
+| AFPA | 334 | 322 | 114 | 114 | 124 | 124 | 10 | 10 |
+| Centre inffo | 4 | 4 | 3 | 3 | 0 | 0 | -3 | -3 |
 
 *Les montants inscrits n’incluent pas les crédits fonds de concours
 <!-- /tableau -->
@@ -804,19 +804,19 @@ En 2024, les dépenses de formation des organismes exerçant une mission de serv
 <!-- tableau id=p043-t322 pages=43 -->
 Tableau 7. Dépenses des organismes exerçant une mission de service public* par public bénéficiaire en 2023 et 2024
 
-|  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Pour les dispositifs ciblés sur les jeunes Apprentissage | 219 219 |  |  | 222 | 1,3 | 3,2 3,2 |  |
-| + |  |  |  | 222 | 1,3 |  |  |
-| Pour les personnes en recherche d'emploi Compte personnel de formation (CPF) Autres dépenses pédagogiques Rémunération (Aref, RFPE, R2F, CSP)** | 4 527 587 1 237 2 686 |  |  | 4 191 | -7,4 |  | 61,2 |
-| + |  |  |  | 680 | 15,9 |  | 9,9 |
-| + |  |  |  | 868 | -29,8 |  | 12,7 |
-| + |  |  |  | 2 592 | -3,5 |  | 37,8 |
-| Pour les actifs occupés du secteur privé Compte personnel de formation (CPF) | 1 313 1 248 |  |  | 1 281 | -2,5 |  | 18,7 |
-| + |  |  |  | 1 212 | -2,9 |  | 17,7 |
-| Ensemble des organismes exerçant une mission de service public (hors formations des agents publics) * |  | 6 060 |  | 5 694 | -6,0 |  | 83,1 |
-| Fonction publique hospitalière pour ses propres agents*** |  | 1 123 |  | 1 158 | 3,1 |  | 16,9 |
-| Ensemble avec formation des agents publics |  | 7 183 |  | 6 852 | -4,6 |  | 100,0 |
+|  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pour les dispositifs ciblés sur les jeunes Apprentissage | 219 219 |  | 222 | 1,3 | 3,2 3,2 |  |
+| + |  |  | 222 | 1,3 |  |  |
+| Pour les personnes en recherche d'emploi Compte personnel de formation (CPF) Autres dépenses pédagogiques Rémunération (Aref, RFPE, R2F, CSP)** | 4 527 587 1 237 2 686 |  | 4 191 | -7,4 |  | 61,2 |
+| + |  |  | 680 | 15,9 |  | 9,9 |
+| + |  |  | 868 | -29,8 |  | 12,7 |
+| + |  |  | 2 592 | -3,5 |  | 37,8 |
+| Pour les actifs occupés du secteur privé Compte personnel de formation (CPF) | 1 313 1 248 |  | 1 281 | -2,5 |  | 18,7 |
+| + |  |  | 1 212 | -2,9 |  | 17,7 |
+| Ensemble des organismes exerçant une mission de service public (hors formations des agents publics) * |  | 6 060 | 5 694 | -6,0 |  | 83,1 |
+| Fonction publique hospitalière pour ses propres agents*** |  | 1 123 | 1 158 | 3,1 |  | 16,9 |
+| Ensemble avec formation des agents publics |  | 7 183 | 6 852 | -4,6 |  | 100,0 |
 <!-- /tableau -->
 
 (p) L’estimation de la dépense 2024 est encore provisoire et pourra faire l’objet d’une révision.
@@ -2192,32 +2192,32 @@ Les dépenses allouées à la formation professionnelle continue se décomposent
 <!-- tableau id=p103-t170 pages=103 -->
 TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2024 (EN M€)
 
-| Région | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* | Dépenses de fonctionnement* › En faveur des actifs | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de rémunérati on des stagiaires | Dépenses de rémunérati on des stagiaires | Dépenses d'investisse ment**** | Dépenses d'investisse ment**** | Ensembl e | Ensembl e |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | occupé s |  |  |  |  |  |  |  |  |
-|  | Auvergne-Rhône- |  | 84,0 |  | 80,5 |  | 0 |  | 3,5 |  | 42,3 |  | 1,4 |  | 127,8 |
-|  | Alpes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Bourgogne-Franche- |  | 92,9 |  | 82,4 |  | 3 |  | 7,5 |  | 46,7 |  | 0 |  | 139,6 |
-|  | Comté |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Bretagne |  | 94,0 |  | 94 |  | 0 |  | 0 |  | 7,6 |  | 0 |  | 101,5 |
-|  | Centre-Val de Loire |  | 93,9 |  | 75,9 |  | 0,5 |  | 17,5 |  | 47 |  | 0,9 |  | 141,8 |
-|  | Corse |  | 14,1 |  | 12,6 |  | 1,5 |  | 0 |  | 0 |  | 0 |  | 14,1 |
-|  | Grand Est |  | 167,4 |  | 145,9 |  | 2,7 |  | 18,8 |  | 49,9 |  | 3,3 |  | 220,6 |
-|  | Hauts-de-France |  | 180,8 |  | 166,3 |  | 0 |  | 14,4 |  | 124,2 |  | 1,8 |  | 306,8 |
-|  | Île-de-France |  | 291,8 |  | 274,9 |  | 2 |  | 15 |  | 166,2 |  | 0,1 |  | 458,1 |
-|  | Normandie |  | 123,5 |  | 109,1 |  | 0 |  | 14,4 |  | 55,2 |  | 1,8 |  | 180,5 |
-|  | Nouvelle-Aquitaine |  | 132,5 |  | 126,9 |  | 4,2 |  | 1,4 |  | 85 |  | 0 |  | 217,5 |
-|  | Occitanie |  | 137,2 |  | 115,5 |  | 0,2 |  | 21,4 |  | 77,3 |  | 1,2 |  | 215,6 |
-|  | Pays de la Loire |  | 67,9 |  | 60,7 |  | 1,6 |  | 5,6 |  | 32,5 |  | 0 |  | 100,4 |
-|  | Provence-Alpes-Côte d'Azur |  | 58,3 |  | 39,1 |  | 0,2 |  | 19,1 |  | 40,8 |  | 0,3 |  | 99,5 |
-|  | Guadeloupe |  | 21,8 |  | 11,9 |  | 0 |  | 9,9 |  | 7 |  | 0,2 |  | 29 |
-|  | Guyane |  | 2,4 |  | 1,5 |  | 0 |  | 0,9 |  | 1,1 |  | 1,1 |  | 4,6 |
-|  | La Réunion |  | 50,7 |  | 28,1 |  | 0 |  | 22,7 |  | 21,6 |  | 11,7 |  | 84,1 |
-|  | Martinique |  | 19,0 |  | 18,4 |  | 0,2 |  | 0,4 |  | 0,2 |  | 1,6 |  | 20,8 |
-|  | Ensemble |  | 1632,1 |  | 1443,6 |  | 16,1 |  | 172,5 |  | 804,7 |  | 25,6 |  | 2462,4 |
-|  | Structure (en %) |  | 66,3 |  | 58,6 |  | 0,7 |  | 7,0 |  | 32,7 |  | 1,0 |  | 100,0 |
-|  | Evolution de l’ensemble entre | -16,3% |  | -16,6% |  | -17,9% |  | -14,0% |  | -6,2% |  | 54,2% |  | -12,8% |  |
-|  | 2023 et 2024 (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* | Dépenses de fonctionnement* › En faveur des actifs | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de rémunérati on des stagiaires | Dépenses de rémunérati on des stagiaires | Dépenses d'investisse ment**** | Dépenses d'investisse ment**** | Ensembl e | Ensembl e |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | occupé s |  |  |  |  |  |  |  |  |
+| Auvergne-Rhône- |  | 84,0 |  | 80,5 |  | 0 |  | 3,5 |  | 42,3 |  | 1,4 |  | 127,8 |
+| Alpes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bourgogne-Franche- |  | 92,9 |  | 82,4 |  | 3 |  | 7,5 |  | 46,7 |  | 0 |  | 139,6 |
+| Comté |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bretagne |  | 94,0 |  | 94 |  | 0 |  | 0 |  | 7,6 |  | 0 |  | 101,5 |
+| Centre-Val de Loire |  | 93,9 |  | 75,9 |  | 0,5 |  | 17,5 |  | 47 |  | 0,9 |  | 141,8 |
+| Corse |  | 14,1 |  | 12,6 |  | 1,5 |  | 0 |  | 0 |  | 0 |  | 14,1 |
+| Grand Est |  | 167,4 |  | 145,9 |  | 2,7 |  | 18,8 |  | 49,9 |  | 3,3 |  | 220,6 |
+| Hauts-de-France |  | 180,8 |  | 166,3 |  | 0 |  | 14,4 |  | 124,2 |  | 1,8 |  | 306,8 |
+| Île-de-France |  | 291,8 |  | 274,9 |  | 2 |  | 15 |  | 166,2 |  | 0,1 |  | 458,1 |
+| Normandie |  | 123,5 |  | 109,1 |  | 0 |  | 14,4 |  | 55,2 |  | 1,8 |  | 180,5 |
+| Nouvelle-Aquitaine |  | 132,5 |  | 126,9 |  | 4,2 |  | 1,4 |  | 85 |  | 0 |  | 217,5 |
+| Occitanie |  | 137,2 |  | 115,5 |  | 0,2 |  | 21,4 |  | 77,3 |  | 1,2 |  | 215,6 |
+| Pays de la Loire |  | 67,9 |  | 60,7 |  | 1,6 |  | 5,6 |  | 32,5 |  | 0 |  | 100,4 |
+| Provence-Alpes-Côte d'Azur |  | 58,3 |  | 39,1 |  | 0,2 |  | 19,1 |  | 40,8 |  | 0,3 |  | 99,5 |
+| Guadeloupe |  | 21,8 |  | 11,9 |  | 0 |  | 9,9 |  | 7 |  | 0,2 |  | 29 |
+| Guyane |  | 2,4 |  | 1,5 |  | 0 |  | 0,9 |  | 1,1 |  | 1,1 |  | 4,6 |
+| La Réunion |  | 50,7 |  | 28,1 |  | 0 |  | 22,7 |  | 21,6 |  | 11,7 |  | 84,1 |
+| Martinique |  | 19,0 |  | 18,4 |  | 0,2 |  | 0,4 |  | 0,2 |  | 1,6 |  | 20,8 |
+| Ensemble |  | 1632,1 |  | 1443,6 |  | 16,1 |  | 172,5 |  | 804,7 |  | 25,6 |  | 2462,4 |
+| Structure (en %) |  | 66,3 |  | 58,6 |  | 0,7 |  | 7,0 |  | 32,7 |  | 1,0 |  | 100,0 |
+| Evolution de l’ensemble entre | -16,3% |  | -16,6% |  | -17,9% |  | -14,0% |  | -6,2% |  | 54,2% |  | -12,8% |  |
+| 2023 et 2024 (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Note : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. *** Comprend les dépenses d'orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses de formation professionnelle non ventilées par type de public. **** achats de biens durables et immobiliers, rénovations importantes. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
@@ -4565,33 +4565,33 @@ La durée moyenne de formation est en légère hausse : 4,4 mois, contre 4,3 moi
 <!-- p. 213 -->
 
 <!-- tableau id=p213-t028 pages=213 -->
-| formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Total | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Entrées en 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Auvergne-Rhône-Alpes |  | 11 700 |  | 31 000 |  | 3 000 |  | 700 |  | 500 |  | 3 600 |  | 38 700 |  | 2 300 |  | 91 600 |
-| › | Bourgogne-Franche-Comté |  | 16 000 |  | 6 900 |  | 800 |  | 300 |  | 100 |  | 700 |  | 9 600 |  | 700 |  | 35 200 |
-| › | Bretagne |  | 31 000 |  | 7 800 |  | 1 600 |  | 300 |  | 200 |  | 1 400 |  | 14 000 |  | 2 600 |  | 58 900 |
-| › | Centre-Val de Loire |  | 18 800 |  | 8 600 |  | 700 |  | 200 |  | 100 |  | 700 |  | 10 400 |  | 700 |  | 40 100 |
-| › | Corse |  | 1 400 |  | 1 100 |  | 100 |  | < 100 |  | < 100 |  | 100 |  | 1 300 |  | 100 |  | 4 000 |
-| › | Grand Est |  | 25 100 |  | 19 700 |  | 1 400 |  | 600 |  | 100 |  | 1 400 |  | 20 300 |  | 1 400 |  | 70 100 |
-| › | Hauts-de-France |  | 53 700 |  | 24 200 |  | 3 400 |  | 1 200 |  | 300 |  | 1 300 |  | 24 700 |  | 3 500 |  | 112 500 |
-| ›› Ile-de-France |  | 50 900 |  | 45 400 |  | 6 900 |  | 1 500 |  |  | 2 | 5 800 |  | 69 600 |  | 7 200 |  |  | 190 |
-| + |  |  |  |  |  |  |  |  |  |  | 900 |  |  |  |  |  |  |  | 200 |
-| › | Normandie |  | 18 000 |  | 11 500 |  | 1 300 |  | 300 |  | 100 |  | 800 |  | 13 700 |  | 1 100 |  | 47 000 |
-| › | Nouvelle Aquitaine |  | 29 600 |  | 24 200 |  | 2 900 |  | 500 |  | 300 |  | 1 900 |  | 26 700 |  | 2 500 |  | 88 500 |
-| › | Occitanie |  | 26 700 |  | 27 500 |  | 2 300 |  | 700 |  | 500 |  | 1 900 |  | 31 100 |  | 3 100 |  | 93 900 |
-| › | Pays-de-la-Loire |  | 14 200 |  | 10 700 |  | 1 900 |  | 600 |  | 100 |  | 1 900 |  | 16 500 |  | 1 200 |  | 47 200 |
-| › | Provence-Alpes-Côte d'Azur |  | 12 600 |  | 33 000 |  | 3 400 |  | 600 |  | 300 |  | 2 100 |  | 29 000 |  | 2 600 |  | 83 600 |
-| ›› France métropolitaine |  | 309 800 |  | 251 800 |  | 29 700 |  | 7 500 |  |  | 5 | 23 500 |  | 305 700 |  | 29 200 |  |  | 962 |
-| + |  |  |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  |  | 800 |
-| › | Guadeloupe |  | 800 |  | 3 700 |  | 200 |  | < 100 |  | < 100 |  | 100 |  | 1 400 |  | 100 |  | 6 500 |
-| › | Guyane |  | 100 |  | 2 300 |  | 200 |  | < 100 |  | < 100 |  | < 100 |  | 500 |  | < 100 |  | 3 100 |
-| › | La Réunion |  | 9 500 |  | 9 200 |  | 300 |  | 100 |  | < 100 |  | 400 |  | 3 900 |  | 500 |  | 23 800 |
-| › | Martinique (5) |  | 200 |  | 4 900 |  | 300 |  | 100 |  | < 100 |  | 100 |  | 1 100 |  | 100 |  | 6 600 |
-| › | Mayotte |  | 1 000 |  | 800 |  | 100 |  | 100 |  | < 100 |  | < 100 |  | < 100 |  | < 100 |  | 2 200 |
-| › | DROM |  | 11 600 |  | 21 000 |  | 1 100 |  | 300 |  | <100 |  | 600 |  | 6 900 |  | 600 |  | 42 200 |
-| ›› FRANCE |  | 321 400 |  | 272 700 |  | 30 800 |  | 7 900 |  |  | 5 | 24 100 |  | 312 500 |  | 29 800 |  |  | 1 005 |
-| + |  |  |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  |  | 000 |
+| formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Conseils Régionaux | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › France Travail (1) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › POEC (2) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › État (3) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Opc o | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Financeme nt par le stagiaire | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › CPF non cofinancé par France Travail | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Autres (4) | Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2024 par commanditaire de la formation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Entrées en 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | Auvergne-Rhône-Alpes |  | 11 700 |  | 31 000 |  | 3 000 |  | 700 | 500 |  | 3 600 |  | 38 700 |  | 2 300 | 91 600 |
+| › | Bourgogne-Franche-Comté |  | 16 000 |  | 6 900 |  | 800 |  | 300 | 100 |  | 700 |  | 9 600 |  | 700 | 35 200 |
+| › | Bretagne |  | 31 000 |  | 7 800 |  | 1 600 |  | 300 | 200 |  | 1 400 |  | 14 000 |  | 2 600 | 58 900 |
+| › | Centre-Val de Loire |  | 18 800 |  | 8 600 |  | 700 |  | 200 | 100 |  | 700 |  | 10 400 |  | 700 | 40 100 |
+| › | Corse |  | 1 400 |  | 1 100 |  | 100 |  | < 100 | < 100 |  | 100 |  | 1 300 |  | 100 | 4 000 |
+| › | Grand Est |  | 25 100 |  | 19 700 |  | 1 400 |  | 600 | 100 |  | 1 400 |  | 20 300 |  | 1 400 | 70 100 |
+| › | Hauts-de-France |  | 53 700 |  | 24 200 |  | 3 400 |  | 1 200 | 300 |  | 1 300 |  | 24 700 |  | 3 500 | 112 500 |
+| ›› Ile-de-France |  | 50 900 |  | 45 400 |  | 6 900 |  | 1 500 |  | 2 | 5 800 |  | 69 600 |  | 7 200 |  | 190 |
+| + |  |  |  |  |  |  |  |  |  | 900 |  |  |  |  |  |  | 200 |
+| › | Normandie |  | 18 000 |  | 11 500 |  | 1 300 |  | 300 | 100 |  | 800 |  | 13 700 |  | 1 100 | 47 000 |
+| › | Nouvelle Aquitaine |  | 29 600 |  | 24 200 |  | 2 900 |  | 500 | 300 |  | 1 900 |  | 26 700 |  | 2 500 | 88 500 |
+| › | Occitanie |  | 26 700 |  | 27 500 |  | 2 300 |  | 700 | 500 |  | 1 900 |  | 31 100 |  | 3 100 | 93 900 |
+| › | Pays-de-la-Loire |  | 14 200 |  | 10 700 |  | 1 900 |  | 600 | 100 |  | 1 900 |  | 16 500 |  | 1 200 | 47 200 |
+| › | Provence-Alpes-Côte d'Azur |  | 12 600 |  | 33 000 |  | 3 400 |  | 600 | 300 |  | 2 100 |  | 29 000 |  | 2 600 | 83 600 |
+| ›› France métropolitaine |  | 309 800 |  | 251 800 |  | 29 700 |  | 7 500 |  | 5 | 23 500 |  | 305 700 |  | 29 200 |  | 962 |
+| + |  |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  | 800 |
+| › | Guadeloupe |  | 800 |  | 3 700 |  | 200 |  | < 100 | < 100 |  | 100 |  | 1 400 |  | 100 | 6 500 |
+| › | Guyane |  | 100 |  | 2 300 |  | 200 |  | < 100 | < 100 |  | < 100 |  | 500 |  | < 100 | 3 100 |
+| › | La Réunion |  | 9 500 |  | 9 200 |  | 300 |  | 100 | < 100 |  | 400 |  | 3 900 |  | 500 | 23 800 |
+| › | Martinique (5) |  | 200 |  | 4 900 |  | 300 |  | 100 | < 100 |  | 100 |  | 1 100 |  | 100 | 6 600 |
+| › | Mayotte |  | 1 000 |  | 800 |  | 100 |  | 100 | < 100 |  | < 100 |  | < 100 |  | < 100 | 2 200 |
+| › | DROM |  | 11 600 |  | 21 000 |  | 1 100 |  | 300 | <100 |  | 600 |  | 6 900 |  | 600 | 42 200 |
+| ›› FRANCE |  | 321 400 |  | 272 700 |  | 30 800 |  | 7 900 |  | 5 | 24 100 |  | 312 500 |  | 29 800 |  | 1 005 |
+| + |  |  |  |  |  |  |  |  |  | 700 |  |  |  |  |  |  | 000 |
 <!-- /tableau -->
 
 <!-- p. 214 -->

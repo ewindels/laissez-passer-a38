@@ -1070,29 +1070,29 @@ numérique ou la reprise d’entreprises en difficulté, sous la forme de financ
 <!-- tableau id=p052-t216 pages=52 -->
 Programmation et exécution des crédits en 2019
 
-| En M€ | Programme 180 › AE | Programme 180 › AE | Programme 180 › CP | Programme 180 › CP | Programme 334 › AE | Programme 334 › AE | Programme 334 › CP | Programme 334 › CP | Total mission › AE | Total mission › AE | Total mission › CP | Total mission › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LFI |  | 284,05 |  | 280,05 |  | 282,01 |  | 299,40 |  | 566,06 |  | 579,45 |
-| LFR |  |  |  |  |  |  |  |  |  | 0,00 |  | 0,00 |
-| Autres mouvements de crédits Reports |  | 2,63 |  | 7,25 |  | 1,39 |  | 1,54 |  | 4,01 |  | 8,79 |
-| Virements |  |  |  |  |  | 0,48 |  | 0,48 |  | 0,48 |  | 0,48 |
-| Transferts |  |  |  |  |  |  |  |  |  | 0,00 |  | 0,00 |
-| Répartitions / |  |  |  |  |  |  |  |  |  |  |  |  |
-| › crédits bloqués (pas Retrait AE = de recyclage) |  | -1,50 |  |  |  | -1,04 |  |  |  | -2,54 |  | 0,00 |
-| › Annulations |  | -1,27 |  | -1,27 |  | -4,94 |  | -5,01 |  | -6,21 |  | -6,28 |
-| › Fonds de concours et attributions de produits |  |  |  |  |  |  |  |  |  | 0,00 |  | 0,00 |
-| Total des crédits ouvert |  | 283,90 |  | 286,03 |  | 277,90 |  | 296,41 |  | 561,80 |  | 582,44 |
-| Réserve en fin de |  |  |  |  |  |  |  |  |  |  |  |  |
-| gestion |  | 0,00 |  | 0 € |  | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |
-| ( e ) = (a) + (b) - (c) - |  |  |  |  |  |  |  |  |  |  |  |  |
-| (d) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gel initial ( a ) |  | 8,52 |  | 8,40 |  | 4,94 |  | 5,46 |  | 13,46 |  | 13,86 |
-| Surgels (b) |  |  |  |  |  |  |  |  |  | 0,00 |  | 0,00 |
-| Dégels en gestion (c) |  | 7,25 |  | 7,13 |  |  |  | 0,45 |  | 7,25 |  | 7,58 |
-| crédits gelés (d) Annulation de |  | 1,27 |  | 1,27 |  | 4,94 |  | 5,01 |  | 6,21 |  | 6,28 |
-| Crédits disponibles |  | 283,90 |  | 286,03 |  | 277,90 |  | 296,41 |  | 561,80 |  | 582,44 |
-| Crédits consommés |  | 277,64 |  | 281,58 |  | 275,86 |  | 295,04 |  | 553,50 |  | 576,62 |
-| Taux d'exécution |  | 97,8% |  | 98,4% |  | 99,3% |  | 99,5% |  | 98,5% |  | 99,0% |
+| En M€ | Programme 180 › AE | Programme 180 › CP | Programme 334 › AE | Programme 334 › CP | Total mission › AE | Total mission › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| LFI | 284,05 | 280,05 | 282,01 | 299,40 | 566,06 | 579,45 |
+| LFR |  |  |  |  | 0,00 | 0,00 |
+| Autres mouvements de crédits Reports | 2,63 | 7,25 | 1,39 | 1,54 | 4,01 | 8,79 |
+| Virements |  |  | 0,48 | 0,48 | 0,48 | 0,48 |
+| Transferts |  |  |  |  | 0,00 | 0,00 |
+| Répartitions / |  |  |  |  |  |  |
+| › crédits bloqués (pas Retrait AE = de recyclage) | -1,50 |  | -1,04 |  | -2,54 | 0,00 |
+| › Annulations | -1,27 | -1,27 | -4,94 | -5,01 | -6,21 | -6,28 |
+| › Fonds de concours et attributions de produits |  |  |  |  | 0,00 | 0,00 |
+| Total des crédits ouvert | 283,90 | 286,03 | 277,90 | 296,41 | 561,80 | 582,44 |
+| Réserve en fin de |  |  |  |  |  |  |
+| gestion | 0,00 | 0 € | 0,00 | 0,00 | 0,00 | 0,00 |
+| ( e ) = (a) + (b) - (c) - |  |  |  |  |  |  |
+| (d) |  |  |  |  |  |  |
+| Gel initial ( a ) | 8,52 | 8,40 | 4,94 | 5,46 | 13,46 | 13,86 |
+| Surgels (b) |  |  |  |  | 0,00 | 0,00 |
+| Dégels en gestion (c) | 7,25 | 7,13 |  | 0,45 | 7,25 | 7,58 |
+| crédits gelés (d) Annulation de | 1,27 | 1,27 | 4,94 | 5,01 | 6,21 | 6,28 |
+| Crédits disponibles | 283,90 | 286,03 | 277,90 | 296,41 | 561,80 | 582,44 |
+| Crédits consommés | 277,64 | 281,58 | 275,86 | 295,04 | 553,50 | 576,62 |
+| Taux d'exécution | 97,8% | 98,4% | 99,3% | 99,5% | 98,5% | 99,0% |
 <!-- /tableau -->
 
 Source : DGMIC

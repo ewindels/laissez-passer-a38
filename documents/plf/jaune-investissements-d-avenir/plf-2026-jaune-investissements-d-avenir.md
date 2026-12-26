@@ -716,54 +716,54 @@ Dotations décennales Avances remboursables Dotation en fonds de garantie Prise 
 <!-- tableau id=p029-t155 pages=29 -->
 TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
-| ACTIONS PIA 1 | Opérateurs LFR 2010 | Opérateurs LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 1er janvier 2017 | 1er janvier 2018 | 30-juin-19 | 30-juin-20 | 30-juin-21 | 30-juin-22 | 30-juin-23 | 30-juin-24 | 30-juin-25 | 30-juin-25 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Démonstrateurs | ADEME | 1 350 | 1 350 | 1 187 | 1 187 | 917 | 867 | 670 | 670 | 659 | 634 | 484 | 484 | 484 | 484 | 484 | 484 |  |
-| Tri et valorisation des déchets (économie circulaire) | ADEME | 250 | 250 | 194 | 194 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 |  |
-| Véhicules du futur | ADEME | 1 000 | 1 000 | 920 | 920 | 920 | 810 | 804 | 804 | 764 | 764 | 764 | 764 | 764 | 764 | 764 | 764 |  |
-| Systèmes électriques intelligents | ADEME | 250 | 250 | 199 | 184 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 |  |
-| Fonds Ecotechnologies | ADEME/CDC | 0 | 0 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 225 | 225 | 225 | 225 | 225 | 225 | 225 |  |
-| Rénovation thermique des logements privés | ANAH | 500 | 500 | 500 | 365 | 365 | 537 | 687 | 687 | 687 | 687 | 615 | 615 | 615 | 615 | 615 | 615 |  |
-| Recherche sur les déchets nucléaires | ANDRA | 100 | 100 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 |  |
-| Instituts d’excellence sur les énergies décarbonnées (IEED)/ ITE | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 889 | 889 | 889 | 889 | 871 | 871 | 851 | 851 | 851 | 851 | 851 | 851 |  |
-| Initiatives d'excellence (Idex) | ANR | 7 700 | 7 700 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 |  |
-| Opération Campus | ANR | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 |  |
-| Plateau de Saclay | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 |  |
-| Sûreté nucléaire | ANR | 0 | 0 | 50 | 50 | 50 | 50 | 50 | 50 | 68 | 68 | 68 | 68 | 68 | 68 | 68 | 68 |  |
-| Laboratoire d'excellence (Labex) | ANR | 1 000 | 1 000 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 |  |
-| Fonds national de valorisation : sociétés d'accélération du transfert technologique et consortiums de valorisation thématiques (SATT-CVT) | ANR | 950 | 950 | 950 | 913 | 911 | 911 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 |  |
-| Instituts Carnot | ANR | 500 | 500 | 500 | 500 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 |  |
-| Instituts de recherche technologique (IRT) | ANR | 2 000 | 2 000 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 |  |
-| Equipements d'excellence (Equipex) | ANR | 1 000 | 1 000 | 853 | 853 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 |  |
-| Instituts hospitalo-universitaires (IHU) | ANR | 850 | 850 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 |  |
-| Santé et biotechnologie | ANR | 1 550 | 1 550 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 |  |
-| France Brevet | ANR | 50 | 50 | 50 | 50 | 50 | 50 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 |  |
-| Internats d'excellence | ANRU | 300 | 300 | 400 | 400 | 400 | 400 | 400 | 400 | 409 | 409 | 409 | 409 | 409 | 409 | 409 | 409 |  |
-| Culture scientifique et technique | ANRU | 200 | 200 | 100 | 100 | 100 | 100 | 92 | 92 | 92 | 92 | 92 | 92 | 92 | 92 | 88 | 88 |  |
-| Rénovation thermique des logements-prime exceptionnelle | ASP | 0 | 0 | 0 | 135 | 135 | 41 | 41 | 41 | 41 | 37 | 37 | 37 | 37 | 37 | 37 | 37 |  |
-| Economie numérique | BPI |  |  | 0 | 0 | 854 | 854 | 841 | 841 | 841 | 837 | 837 | 837 | 837 | 837 | 837 | 837 |  |
-| Augmentation de capital d'OSEO | BPI | 140 | 140 | 970 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 |  |
-| Projets structurants pour la compétitivité (PSPC) | BPI | 300 | 300 | 300 | 280 | 250 | 250 | 250 | 251 | 251 | 251 | 251 | 251 | 251 | 251 | 251 | 161 |  |
-| Refinancement OSEO | BPI | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 |  |
-| Etats généraux de l'industrie - Prêts verts | BPI | 500 | 500 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 |  |
-| Etats généraux de l'industrie - Aides à la réindustrialisation | BPI | 200 | 200 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 |  |
-| Etats généraux de l'industrie - Compétitivité des filières industrielles (Filières industrielles stratégiques) | BPI | 300 | 300 | 420 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 556 | 556 | 556 | 556 |  |
-| Prêts numériques | BPI | 0 | 0 | 0 | 76 | 76 | 76 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 |  |
-| Industrialisation des pôles de compétitivité (PIPC) - Prêts croissance automobile (PCA) | BPI | 0 | 0 | 0 | 30 | 30 | 30 | 30 | 30 | 30 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |  |
-| Concours mondial d'innovation (CMI) (PSIM) | BPI | 0 | 0 | 0 | 150 | 150 | 150 | 150 | 150 | 150 | 130 | 130 | 130 | 130 | 130 | 130 | 121 |  |
-| Capital risque capital développement (MC2) | CDC | 0 | 0 | 0 | 594 | 594 | 694 | 794 | 794 | 794 | 719 | 719 | 719 | 719 | 719 | 719 | 719 |  |
-| Ville de demain | CDC | 1 000 | 1 000 | 850 | 750 | 668 | 668 | 668 | 668 | 668 | 665 | 665 | 665 | 660 | 660 | 660 | 660 |  |
-| Formation professionnelle en alternance et hébergement | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 | 415 | 415 |  |
-| Economie sociale et solidaire | CDC | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |  |
-| Plateformes mutualisées d'innovation des pôles de comptétitivité (PFMI) | CDC | 200 | 200 | 50 | 37 | 37 | 37 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 |  |
-| Fonds national d'amorçage (FNA) | CDC | 400 | 400 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 |  |
-| Economie numérique | CDC | 2 250 | 2 250 | 1 600 | 1 516 | 662 | 662 | 827 | 827 | 827 | 527 | 527 | 527 | 527 | 527 | 527 | 527 |  |
-| Infrastructure THD | CDC | 2 000 | 2 000 | 2 000 | 1 770 | 1 770 | 1 070 | 1 070 | 1 070 | 1 078 | 1 080 | 1 030 | 980 | 980 | 980 | 980 | 980 |  |
-| Nucléaire de demain : réacteur de 4e génération | CEA | 652 | 652 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 608 | 608 | 608 | 608 | 608 |  |
-| Nucléaire de demain : réacteur Jules Horowitz | CEA | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 |  |
-| Espace | CNES | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 548 | 548 | 548 | 548 | 548 | 548 |  |
-| Recherche dans le domaine aéronautique | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |  |
-| TOTAL |  | 34 640 | 34 640 | 34 967 | 34 967 | 34 684 | 34 002 | 34 262 | 34 262 | 34 229 | 33 856 | 33 608 | 33 524 | 33 486 | 33 486 | 33 482 | 33 383 |  |
+| ACTIONS PIA 1 | Opérateurs LFR 2010 | Opérateurs LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 1er janvier 2017 | 1er janvier 2018 | 30-juin-19 | 30-juin-20 | 30-juin-21 | 30-juin-22 | 30-juin-23 | 30-juin-24 | 30-juin-25 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Démonstrateurs | ADEME | 1 350 | 1 350 | 1 187 | 1 187 | 917 | 867 | 670 | 670 | 659 | 634 | 484 | 484 | 484 | 484 | 484 | 484 |
+| Tri et valorisation des déchets (économie circulaire) | ADEME | 250 | 250 | 194 | 194 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 | 144 |
+| Véhicules du futur | ADEME | 1 000 | 1 000 | 920 | 920 | 920 | 810 | 804 | 804 | 764 | 764 | 764 | 764 | 764 | 764 | 764 | 764 |
+| Systèmes électriques intelligents | ADEME | 250 | 250 | 199 | 184 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 | 149 |
+| Fonds Ecotechnologies | ADEME/CDC | 0 | 0 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 225 | 225 | 225 | 225 | 225 | 225 | 225 |
+| Rénovation thermique des logements privés | ANAH | 500 | 500 | 500 | 365 | 365 | 537 | 687 | 687 | 687 | 687 | 615 | 615 | 615 | 615 | 615 | 615 |
+| Recherche sur les déchets nucléaires | ANDRA | 100 | 100 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 |
+| Instituts d’excellence sur les énergies décarbonnées (IEED)/ ITE | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 889 | 889 | 889 | 889 | 871 | 871 | 851 | 851 | 851 | 851 | 851 | 851 |
+| Initiatives d'excellence (Idex) | ANR | 7 700 | 7 700 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 | 7 246 |
+| Opération Campus | ANR | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 |
+| Plateau de Saclay | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 |
+| Sûreté nucléaire | ANR | 0 | 0 | 50 | 50 | 50 | 50 | 50 | 50 | 68 | 68 | 68 | 68 | 68 | 68 | 68 | 68 |
+| Laboratoire d'excellence (Labex) | ANR | 1 000 | 1 000 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 | 1 943 |
+| Fonds national de valorisation : sociétés d'accélération du transfert technologique et consortiums de valorisation thématiques (SATT-CVT) | ANR | 950 | 950 | 950 | 913 | 911 | 911 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 | 914 |
+| Instituts Carnot | ANR | 500 | 500 | 500 | 500 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 |
+| Instituts de recherche technologique (IRT) | ANR | 2 000 | 2 000 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 | 1 975 |
+| Equipements d'excellence (Equipex) | ANR | 1 000 | 1 000 | 853 | 853 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 | 866 |
+| Instituts hospitalo-universitaires (IHU) | ANR | 850 | 850 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 |
+| Santé et biotechnologie | ANR | 1 550 | 1 550 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 |
+| France Brevet | ANR | 50 | 50 | 50 | 50 | 50 | 50 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 | 150 |
+| Internats d'excellence | ANRU | 300 | 300 | 400 | 400 | 400 | 400 | 400 | 400 | 409 | 409 | 409 | 409 | 409 | 409 | 409 | 409 |
+| Culture scientifique et technique | ANRU | 200 | 200 | 100 | 100 | 100 | 100 | 92 | 92 | 92 | 92 | 92 | 92 | 92 | 92 | 88 | 88 |
+| Rénovation thermique des logements-prime exceptionnelle | ASP | 0 | 0 | 0 | 135 | 135 | 41 | 41 | 41 | 41 | 37 | 37 | 37 | 37 | 37 | 37 | 37 |
+| Economie numérique | BPI |  |  | 0 | 0 | 854 | 854 | 841 | 841 | 841 | 837 | 837 | 837 | 837 | 837 | 837 | 837 |
+| Augmentation de capital d'OSEO | BPI | 140 | 140 | 970 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 | 505 |
+| Projets structurants pour la compétitivité (PSPC) | BPI | 300 | 300 | 300 | 280 | 250 | 250 | 250 | 251 | 251 | 251 | 251 | 251 | 251 | 251 | 251 | 161 |
+| Refinancement OSEO | BPI | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 |
+| Etats généraux de l'industrie - Prêts verts | BPI | 500 | 500 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 | 380 |
+| Etats généraux de l'industrie - Aides à la réindustrialisation | BPI | 200 | 200 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 | 320 |
+| Etats généraux de l'industrie - Compétitivité des filières industrielles (Filières industrielles stratégiques) | BPI | 300 | 300 | 420 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 583 | 556 | 556 | 556 | 556 |
+| Prêts numériques | BPI | 0 | 0 | 0 | 76 | 76 | 76 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 | 62 |
+| Industrialisation des pôles de compétitivité (PIPC) - Prêts croissance automobile (PCA) | BPI | 0 | 0 | 0 | 30 | 30 | 30 | 30 | 30 | 30 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| Concours mondial d'innovation (CMI) (PSIM) | BPI | 0 | 0 | 0 | 150 | 150 | 150 | 150 | 150 | 150 | 130 | 130 | 130 | 130 | 130 | 130 | 121 |
+| Capital risque capital développement (MC2) | CDC | 0 | 0 | 0 | 594 | 594 | 694 | 794 | 794 | 794 | 719 | 719 | 719 | 719 | 719 | 719 | 719 |
+| Ville de demain | CDC | 1 000 | 1 000 | 850 | 750 | 668 | 668 | 668 | 668 | 668 | 665 | 665 | 665 | 660 | 660 | 660 | 660 |
+| Formation professionnelle en alternance et hébergement | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 | 415 | 415 |
+| Economie sociale et solidaire | CDC | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| Plateformes mutualisées d'innovation des pôles de comptétitivité (PFMI) | CDC | 200 | 200 | 50 | 37 | 37 | 37 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 |
+| Fonds national d'amorçage (FNA) | CDC | 400 | 400 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600 |
+| Economie numérique | CDC | 2 250 | 2 250 | 1 600 | 1 516 | 662 | 662 | 827 | 827 | 827 | 527 | 527 | 527 | 527 | 527 | 527 | 527 |
+| Infrastructure THD | CDC | 2 000 | 2 000 | 2 000 | 1 770 | 1 770 | 1 070 | 1 070 | 1 070 | 1 078 | 1 080 | 1 030 | 980 | 980 | 980 | 980 | 980 |
+| Nucléaire de demain : réacteur de 4e génération | CEA | 652 | 652 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 608 | 608 | 608 | 608 | 608 |
+| Nucléaire de demain : réacteur Jules Horowitz | CEA | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 |
+| Espace | CNES | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 548 | 548 | 548 | 548 | 548 | 548 |
+| Recherche dans le domaine aéronautique | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
+| TOTAL |  | 34 640 | 34 640 | 34 967 | 34 967 | 34 684 | 34 002 | 34 262 | 34 262 | 34 229 | 33 856 | 33 608 | 33 524 | 33 486 | 33 486 | 33 482 | 33 383 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1173,34 +1173,34 @@ Les cofinancements sont enregistrés au moment de la contractualisation des proj
 <!-- entete-page: 38 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2026 -->
 
 <!-- tableau id=p040-t114 pages=40 -->
-| OPERATEUR | Action | Action | PRIVE | PUBLIC |  | UE (Y COMPRIS › COLLECTIVITES › TERRITORIALES) | Total général |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| ADEME |  | Accélération du développement des écosystèmes d'innovation performants_Transports et mobilité durables | 386 558 042 | 2 130 589 |  |  | 388 688 631 |
-| ADEME |  | Concours d'innovation_ADEME | 142 468 465 |  |  |  | 142 468 465 |
-| ADEME |  | Démonstrateurs (y compris Economie circulaire & systèmes electriques intelligents) | 2 032 158 452 | 167 996 794 | 31 868 389 |  | 2 232 023 635 |
-| ADEME |  | Démonstrateurs et territoires d'innovation de grande ambition_Aides d'Etat | 806 647 642 | 44 260 597 | 164 832 |  | 851 073 071 |
-| ADEME |  | Démonstrateurs et territoires d'innovation de grande ambition_Fonds First of a kind | 807 046 969 |  |  |  | 807 046 969 |
-| ADEME |  | Démonstration en conditions réelles, amorçage et premières commerciales | 976 770 448 | 31 363 300 | 7 470 278 |  | 1 015 604 026 |
-| ADEME |  | Fonds Ecotechnologies | 614 070 176 |  |  |  | 614 070 176 |
-| ADEME |  | Industrialisation et déploiement | 2 935 098 591 | 24 424 625 |  | 2 833 988 | 2 962 357 204 |
-| ADEME |  | Soutien au déploiement | 1 572 977 475 | 19 383 146 |  | 34 450 911 | 1 626 811 532 |
-| ADEME |  | Véhicules du futur | 1 410 836 251 | 45 272 788 |  | 192 990 454 | 1 649 099 493 |
-| ANDRA |  | Traitement et stockage des déchets | 111 380 853 |  |  |  | 111 380 853 |
-| ANR |  | Accélération du developpement des écosystèmes d'innovation performants_RHU | 259 006 | 3 217 963 | 481 442 |  | 3 958 411 |
-| ANR |  | Constitution d'écoles universitaires de recherche | 59 662 192 | 172 040 142 |  | 71 547 646 | 303 249 980 |
-| ANR |  | Démonstrateurs et territoires d'innovation de grande ambition_Nucléaire de demain | 494 145 576 |  |  |  | 494 145 576 |
-| ANR |  | Démonstration en conditions réelles, amorçage et premières commerciales | 42 000 | 663 660 | 1 258 662 |  | 1 964 322 |
-| ANR |  | Equipements d'excellence 1 | 43 630 077 | 294 723 992 |  | 87 214 279 | 425 568 348 |
-| ANR |  | Equipements structurants de recherche | 912 820 | 46 291 418 |  | 6 520 831 | 53 725 069 |
-| ANR |  | Financement structurel de l'écosystème de l'enseignement supérieur, de la recherche et sa valorisation (ESRI) | 1 396 563 | 6 508 330 | 1 971 991 |  | 9 876 884 |
-| ANR |  | Initiatives d'excellence 1 | 313 974 785 | 737 874 711 |  | 314 051 487 | 1 365 900 983 |
-| ANR |  | Initiatives d'excellence 2 | 36 754 955 | 93 156 716 |  | 31 181 293 | 161 092 964 |
-| ANR |  | Instituts convergences | 24 386 962 | 48 842 708 |  | 32 025 003 | 105 254 673 |
-| ANR |  | Instituts de recherche technologique | 777 478 106 | 86 620 214 |  | 62 437 093 | 926 535 413 |
-| ANR |  | Instituts hospitalo-universitaires | 303 759 077 | 261 460 563 |  | 70 190 696 | 635 410 336 |
-| ANR |  | Instituts pour la transition energétique | 425 949 670 | 57 791 936 |  | 47 163 544 | 530 905 150 |
-| ANR |  | Laboratoires d'excellence | 239 304 377 | 834 618 741 |  | 318 054 803 | 1 391 977 921 |
-| ANR |  | Maturation de technologies, R&D, valorisation de la recherche | 310 305 | 2 309 319 | 891 834 |  | 3 511 458 |
+| OPERATEUR | Action | PRIVE | PUBLIC |  | UE (Y COMPRIS › COLLECTIVITES › TERRITORIALES) | Total général |
+| --- | --- | --- | --- | --- | --- | --- |
+| ADEME | Accélération du développement des écosystèmes d'innovation performants_Transports et mobilité durables | 386 558 042 | 2 130 589 |  |  | 388 688 631 |
+| ADEME | Concours d'innovation_ADEME | 142 468 465 |  |  |  | 142 468 465 |
+| ADEME | Démonstrateurs (y compris Economie circulaire & systèmes electriques intelligents) | 2 032 158 452 | 167 996 794 | 31 868 389 |  | 2 232 023 635 |
+| ADEME | Démonstrateurs et territoires d'innovation de grande ambition_Aides d'Etat | 806 647 642 | 44 260 597 | 164 832 |  | 851 073 071 |
+| ADEME | Démonstrateurs et territoires d'innovation de grande ambition_Fonds First of a kind | 807 046 969 |  |  |  | 807 046 969 |
+| ADEME | Démonstration en conditions réelles, amorçage et premières commerciales | 976 770 448 | 31 363 300 | 7 470 278 |  | 1 015 604 026 |
+| ADEME | Fonds Ecotechnologies | 614 070 176 |  |  |  | 614 070 176 |
+| ADEME | Industrialisation et déploiement | 2 935 098 591 | 24 424 625 |  | 2 833 988 | 2 962 357 204 |
+| ADEME | Soutien au déploiement | 1 572 977 475 | 19 383 146 |  | 34 450 911 | 1 626 811 532 |
+| ADEME | Véhicules du futur | 1 410 836 251 | 45 272 788 |  | 192 990 454 | 1 649 099 493 |
+| ANDRA | Traitement et stockage des déchets | 111 380 853 |  |  |  | 111 380 853 |
+| ANR | Accélération du developpement des écosystèmes d'innovation performants_RHU | 259 006 | 3 217 963 | 481 442 |  | 3 958 411 |
+| ANR | Constitution d'écoles universitaires de recherche | 59 662 192 | 172 040 142 |  | 71 547 646 | 303 249 980 |
+| ANR | Démonstrateurs et territoires d'innovation de grande ambition_Nucléaire de demain | 494 145 576 |  |  |  | 494 145 576 |
+| ANR | Démonstration en conditions réelles, amorçage et premières commerciales | 42 000 | 663 660 | 1 258 662 |  | 1 964 322 |
+| ANR | Equipements d'excellence 1 | 43 630 077 | 294 723 992 |  | 87 214 279 | 425 568 348 |
+| ANR | Equipements structurants de recherche | 912 820 | 46 291 418 |  | 6 520 831 | 53 725 069 |
+| ANR | Financement structurel de l'écosystème de l'enseignement supérieur, de la recherche et sa valorisation (ESRI) | 1 396 563 | 6 508 330 | 1 971 991 |  | 9 876 884 |
+| ANR | Initiatives d'excellence 1 | 313 974 785 | 737 874 711 |  | 314 051 487 | 1 365 900 983 |
+| ANR | Initiatives d'excellence 2 | 36 754 955 | 93 156 716 |  | 31 181 293 | 161 092 964 |
+| ANR | Instituts convergences | 24 386 962 | 48 842 708 |  | 32 025 003 | 105 254 673 |
+| ANR | Instituts de recherche technologique | 777 478 106 | 86 620 214 |  | 62 437 093 | 926 535 413 |
+| ANR | Instituts hospitalo-universitaires | 303 759 077 | 261 460 563 |  | 70 190 696 | 635 410 336 |
+| ANR | Instituts pour la transition energétique | 425 949 670 | 57 791 936 |  | 47 163 544 | 530 905 150 |
+| ANR | Laboratoires d'excellence | 239 304 377 | 834 618 741 |  | 318 054 803 | 1 391 977 921 |
+| ANR | Maturation de technologies, R&D, valorisation de la recherche | 310 305 | 2 309 319 | 891 834 |  | 3 511 458 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -3235,13 +3235,13 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p115-t150 pages=115 -->
 Aspects financiers au 30 juin 2025
 
-| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,6 |  |
-|  | Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 82,4 |  |
-|  | Idex |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Initiatives d'excellence en formations innovantes in Idex | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
-|  | Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 140,3 |
+| Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,6 |  |
+| Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 82,4 |  |
+| Idex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Initiatives d'excellence en formations innovantes in Idex | 18 |  | 138,9 |  | 41,9 |  | 138,9 |  | 41,9 |  | 46,3 |  |
+| Total |  | 48 |  | 275,3 |  | 106,6 |  | 275,3 |  | 106,6 |  | 140,3 |
 <!-- /tableau -->
 
 (ii) État d’avancement
@@ -3429,18 +3429,18 @@ Le financement des LABEX s’étendait initialement jusqu’à fin 2019. Pour ma
 <!-- entete-page: 120 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2026 -->
 
 <!-- tableau id=p122-t214 pages=122 -->
-| Indicateur | Indicateur | Valeur mesurée au 31/12/2024 | Valeur mesurée au 31/12/2024 |
-| --- | --- | --- | --- |
-|  | Recrutements Doctorants sur fonds PIA |  | 58 |
-|  | Recrutements Post-Doc |  | 502 |
-|  | % étrangers sur les recrutements de Post-Doc |  | 24% |
-|  | Nombre de professeurs invités |  | 51 |
-|  | Nombre de mois de professeurs invités |  | 194 |
-|  | Nombre de publications dans les revues internationales |  | 2406 |
-|  | Monographies, actes et ouvrages collectifs |  | 461 |
-|  | Brevets déposés |  | 75 |
-|  | Start-up créées |  | 1 |
-|  | Nombre d'ERC |  | 32 |
+| Indicateur | Valeur mesurée au 31/12/2024 |
+| --- | --- |
+| Recrutements Doctorants sur fonds PIA | 58 |
+| Recrutements Post-Doc | 502 |
+| % étrangers sur les recrutements de Post-Doc | 24% |
+| Nombre de professeurs invités | 51 |
+| Nombre de mois de professeurs invités | 194 |
+| Nombre de publications dans les revues internationales | 2406 |
+| Monographies, actes et ouvrages collectifs | 461 |
+| Brevets déposés | 75 |
+| Start-up créées | 1 |
+| Nombre d'ERC | 32 |
 <!-- /tableau -->
 
 (iii) Perspectives

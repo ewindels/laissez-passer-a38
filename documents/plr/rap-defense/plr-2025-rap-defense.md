@@ -8212,15 +8212,15 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 <!-- tableau id=p205-t172 pages=205 -->
 \2. ASPECTS FINANCIERS Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau |  | Description | LFI (1) | Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | Engagement hors TF | Engagement hors TF › (4) | Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) | Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OB | Démantèlement des munitions |  | 3 262 326 | - | - |  | 1 695 591 |  | -1 566 735 |
-|  | Total |  | 3 262 326 | - | - |  | 1 695 591 |  | -1 566 735 |
-|  |  |  |  |  |  | CP |  |  |  |
-| › Niveau |  | Description |  | LFI | Prévision FDC/ADP du PAP |  | Consommation |  | Écart Consommation /prévision |
-|  |  |  |  | (1) | (2) |  | (3) |  | (4) = (3) - (1) - (2) |
-| › OB |  | Démantèlement des munitions |  | 3 115 879 | - |  | 134 014 |  | -2 981 865 |
-|  |  | Total |  | 3 115 879 | - |  | 134 014 |  | -2 981 865 |
+| Niveau |  | Description | LFI (1) | Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | Engagement hors TF | Engagement hors TF › (4) | Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OB | Démantèlement des munitions |  | 3 262 326 | - | - |  | 1 695 591 | -1 566 735 |
+|  | Total |  | 3 262 326 | - | - |  | 1 695 591 | -1 566 735 |
+|  |  |  |  |  |  | CP |  |  |
+| › Niveau |  | Description |  | LFI | Prévision FDC/ADP du PAP |  | Consommation | Écart Consommation /prévision |
+|  |  |  |  | (1) | (2) |  | (3) | (4) = (3) - (1) - (2) |
+| › OB |  | Démantèlement des munitions |  | 3 115 879 | - |  | 134 014 | -2 981 865 |
+|  |  | Total |  | 3 115 879 | - |  | 134 014 | -2 981 865 |
 <!-- /tableau -->
 
 La sous consommation sur cette OS (-3 M€) s’explique par les raisons suivantes :
@@ -8417,22 +8417,22 @@ La sur-consommation sur l’OB « Achat et entretien de véhicules spécialisés
 La sous-consommation sur l’OB « Applicatifs métiers soutien » est liée principalement à des reports d’engagements et des paiements de factures sur 2026. Dans une moindre mesure, le maintien de certaines dépenses prévues sur la nouvelle activité dédiée aux projets numériques du service sur les activités historiques relevant de l’OS FAS explique une partie de la sous-consommation. FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
 <!-- tableau id=p210-t536 pages=210 -->
-|  | Code | Niveau | Prévision LFI |  | Exécution |  | Écart Exécution / | Écart Exécution / | Prévision LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0178-05-85 | Sous-action | 30 593 654 |  | 29 914 921 |  |  | -678 733 |  |
-| › | OS | OB | Prévision LFI |  | Consommation |  |  | Écart Consommation / Prévisions |  |
-| › | AOP | Alimentation | 27 105 247 |  | 25 004 209 |  |  | -2 101 038 |  |
-| › | AOP | Déplacements et transports | 0 |  | 0 |  |  |  | - |
-| › | FAS | Relations bilatérales et EM interalliés | 0 |  | 0 |  |  |  | - |
-|  |  | Total | 27 105 247 |  | 25 004 209 |  |  | -2 101 038 |  |
-| › | OS | OB | Prévision LFI | Consommation |  | Écart Consommation |  |  | / Prévisions |
-|  |  | Soutien collectif | 98 125 |  | 299 782 |  |  | 201 657 |  |
-| › | EPP | Soutien individuel-service courant | 817 701 |  | 599 565 |  |  | -218 136 |  |
-|  |  | Soutien individuel combat | 0 |  | 0 |  |  | - |  |
-|  |  | Total | 915 826 |  | 899 347 |  |  | -16 479 |  |
-| › | OS | OB | Prévision LFI |  | Consommation |  |  | Écart Consommation / Prévisions |  |
-| › EAC |  | Achat et entretien de véhicules spécialisés 2 572 581 |  |  | 4 011 365 |  |  | 1 | 1 438 784 |
-|  |  | Total | 2 572 581 |  | 4 011 365 |  |  | 1 | 1 438 784 |
+|  | Code | Niveau | Prévision LFI |  | Exécution |  | Écart Exécution / | Prévision LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 0178-05-85 | Sous-action | 30 593 654 |  | 29 914 921 |  | -678 733 |  |
+| › | OS | OB | Prévision LFI |  | Consommation |  | Écart Consommation / Prévisions |  |
+| › | AOP | Alimentation | 27 105 247 |  | 25 004 209 |  | -2 101 038 |  |
+| › | AOP | Déplacements et transports | 0 |  | 0 |  |  | - |
+| › | FAS | Relations bilatérales et EM interalliés | 0 |  | 0 |  |  | - |
+|  |  | Total | 27 105 247 |  | 25 004 209 |  | -2 101 038 |  |
+| › | OS | OB | Prévision LFI | Consommation |  | Écart Consommation |  | / Prévisions |
+|  |  | Soutien collectif | 98 125 |  | 299 782 |  | 201 657 |  |
+| › | EPP | Soutien individuel-service courant | 817 701 |  | 599 565 |  | -218 136 |  |
+|  |  | Soutien individuel combat | 0 |  | 0 |  | - |  |
+|  |  | Total | 915 826 |  | 899 347 |  | -16 479 |  |
+| › | OS | OB | Prévision LFI |  | Consommation |  | Écart Consommation / Prévisions |  |
+| › EAC |  | Achat et entretien de véhicules spécialisés 2 572 581 |  |  | 4 011 365 |  | 1 | 1 438 784 |
+|  |  | Total | 2 572 581 |  | 4 011 365 |  | 1 | 1 438 784 |
 <!-- /tableau -->
 
 <!-- p. 211 -->
@@ -8742,29 +8742,29 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- tableau id=p217-t343 pages=217 -->
 Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, dans les tableaux suivants.
 
-| Armée / service | Imputation des surcoûts OPEX | Ressources (en M€) | Ressources (en M€) |  | Dépenses (en M€) |
-| --- | --- | --- | --- | --- | --- |
-| EMA | Action 6 – Surcoûts liés aux OPEX |  | 570,0 |  | 290,4 |
-| EMA/EOI | Action 1-10 - Emploi des forces |  | - |  | 0,8 |
-| › DIRISI | Action 1-14 - Systèmes d’information et de communication |  | - |  | 0,08 |
-| Armée de terre | Action 2 – Préparation des forces terrestres |  | - |  | 90,6 |
-| Marine | Action 3 – Préparation des forces navales |  | - |  | 235,9 |
-| Armée de l’air | Action 4 – Préparation des forces aériennes |  | - |  | 46,2 |
-| Service de santé des armées | Action 5 – logistique et soutien interarmées |  | - |  | 4,5 |
-| Soutien des Forces | Action 5 – logistique et soutien interarmées |  | - |  | 14,0 |
-| Total Type de dépense par OB ou activité (détailler les dépenses Imputation liées à CAPES Francce) |  |  | 570,0 682,4 Consommation |  |  |
-| Actions civilo-militaire Action 6 |  |  |  | 8 005 022 |  |
-| Externalisation du soutien hors Action 6 CAPES |  |  |  | 55 605 750 |  |
-| Soutien aux forces | Action 6 |  |  | 92 487 067 |  |
-| Soutien aux opérations Action 6 |  |  |  | 17 617 736 |  |
-| Subventions | Action 6 |  |  | 47 008 765 |  |
-| Télécommunications | Action 6 |  |  | 20 477 166 |  |
-| Transport | Action 6 |  |  | 49 244 218 |  |
-| Total Type de dépense par OB Imputation |  |  | 290 445 724 Consommation |  |  |
-| EOI | Action 1 |  |  | 0 |  |
-| DRM | Action 1 |  |  | 792 057 |  |
-| DIRISI | Action 1 |  |  | 0 |  |
-| Total |  |  |  | 792 057 |  |
+| Armée / service | Imputation des surcoûts OPEX | Ressources (en M€) |  | Dépenses (en M€) |
+| --- | --- | --- | --- | --- |
+| EMA | Action 6 – Surcoûts liés aux OPEX | 570,0 |  | 290,4 |
+| EMA/EOI | Action 1-10 - Emploi des forces | - |  | 0,8 |
+| › DIRISI | Action 1-14 - Systèmes d’information et de communication | - |  | 0,08 |
+| Armée de terre | Action 2 – Préparation des forces terrestres | - |  | 90,6 |
+| Marine | Action 3 – Préparation des forces navales | - |  | 235,9 |
+| Armée de l’air | Action 4 – Préparation des forces aériennes | - |  | 46,2 |
+| Service de santé des armées | Action 5 – logistique et soutien interarmées | - |  | 4,5 |
+| Soutien des Forces | Action 5 – logistique et soutien interarmées | - |  | 14,0 |
+| Total Type de dépense par OB ou activité (détailler les dépenses Imputation liées à CAPES Francce) |  | 570,0 682,4 Consommation |  |  |
+| Actions civilo-militaire Action 6 |  |  | 8 005 022 |  |
+| Externalisation du soutien hors Action 6 CAPES |  |  | 55 605 750 |  |
+| Soutien aux forces | Action 6 |  | 92 487 067 |  |
+| Soutien aux opérations Action 6 |  |  | 17 617 736 |  |
+| Subventions | Action 6 |  | 47 008 765 |  |
+| Télécommunications | Action 6 |  | 20 477 166 |  |
+| Transport | Action 6 |  | 49 244 218 |  |
+| Total Type de dépense par OB Imputation |  | 290 445 724 Consommation |  |  |
+| EOI | Action 1 |  | 0 |  |
+| DRM | Action 1 |  | 792 057 |  |
+| DIRISI | Action 1 |  | 0 |  |
+| Total |  |  | 792 057 |  |
 <!-- /tableau -->
 
 <!-- p. 218 -->

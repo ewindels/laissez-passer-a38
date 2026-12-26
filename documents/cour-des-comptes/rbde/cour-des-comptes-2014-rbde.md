@@ -639,11 +639,11 @@ Pour l’État, la LFI pour 2014 n’a pas été construite conformément aux ob
 <!-- tableau id=p028-t338 pages=28 -->
 Tableau n° 9 : la trajectoire de l’État et l’exécution de 2014
 
-| En points de PIB | En points de PIB | Trajectoire de l’État dans la LPFP 2012-2017 › 2013 | Trajectoire de l’État dans la LPFP 2012-2017 › 2014 | Trajectoire de l’État dans la LPFP 2012-2017 › 2015 | LFI 2014 | LFI 2014 | Exécution 2014 | Exécution 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Dépenses | 20,4 | 19,9 | 19,5 |  | - |  |  |
-|  | Recettes | 17,8 | 17,9 | 18,0 |  | - |  |  |
-|  | Solde (*) | -2,5 | -2,0 | -1,5 |  | -3,2 |  | -3,5 |
+| En points de PIB | Trajectoire de l’État dans la LPFP 2012-2017 › 2013 | Trajectoire de l’État dans la LPFP 2012-2017 › 2014 | Trajectoire de l’État dans la LPFP 2012-2017 › 2015 | LFI 2014 | Exécution 2014 |
+| --- | --- | --- | --- | --- | --- |
+| Dépenses | 20,4 | 19,9 | 19,5 | - |  |
+| Recettes | 17,8 | 17,9 | 18,0 | - |  |
+| Solde (*) | -2,5 | -2,0 | -1,5 | -3,2 | -3,5 |
 <!-- /tableau -->
 
 Source : Cour des comptes – Annexe à la LPFP 2012-2017 – INSEE (*) : il s’agit du solde de l’État en comptabilité nationale.

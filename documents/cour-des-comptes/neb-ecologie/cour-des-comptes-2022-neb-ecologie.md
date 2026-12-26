@@ -1568,21 +1568,21 @@ Parmi ces cinq dépenses fiscales, seule la DF 800201 relative au gazole non rou
 <!-- tableau id=p070-t134 pages=70 -->
 Tableau n° 16 : les cinq principales dépenses fiscales de la mission EDMD
 
-| Prog | N°DF | Intitulé dans PLF 2023 | Intitulé dans PLF 2023 | PLF 2022 | PLF 2022 › prévision › 2021 | PLF 2022 | PLF 2022 › prévision › 2022 | PLF 2023 | PLF 2023 › montant › 2021 | PLF 2023 | PLF 2023 › prévision › 2022 | PLF 2023 | PLF 2023 › prévision › 2023 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 205 | 320119 |  | Détermination du résultat | 52 |  | 52 |  | 395 |  | 3810 |  | 3810 |  |
-|  |  |  | imposable des entreprises de transport maritime en fonction du tonnage de leurs navires |  |  |  |  |  |  |  |  |  |  |
-| 174 | 800201 |  | Tarif réduit des gazoles non | 1150 |  | 1150 |  | 1115 |  | 1115 |  | 1115 |  |
-|  |  |  | routiers autre que celui utilisé pour les usages agricoles |  |  |  |  |  |  |  |  |  |  |
-| 174 | 800216 |  | Tarif particulier pour le | 193 |  | 193 |  | 256 |  | 256 |  | 256 |  |
-|  |  |  | superéthanol E85, carburant essence comprenant au moins |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | 65 % d'éthanol |  |  |  |  |  |  |  |  |  |  |
-| 203 | 800221 |  | Tarif réduit (remboursement) | 1408 |  | 1408 |  | 1268 |  | 1247 |  | 1247 |  |
-|  |  |  | pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d'au moins |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | 7,5 tonnes |  |  |  |  |  |  |  |  |  |  |
-| 174 | 830201 |  | Tarif réduit pour les gaz | 467 |  | 470 |  | 432 |  | 432 |  | 432 |  |
-|  |  |  | naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
+| Prog | N°DF | Intitulé dans PLF 2023 | PLF 2022 | PLF 2022 › prévision › 2021 | PLF 2022 | PLF 2022 › prévision › 2022 | PLF 2023 | PLF 2023 › montant › 2021 | PLF 2023 | PLF 2023 › prévision › 2022 | PLF 2023 | PLF 2023 › prévision › 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 205 | 320119 | Détermination du résultat | 52 |  | 52 |  | 395 |  | 3810 |  | 3810 |  |
+|  |  | imposable des entreprises de transport maritime en fonction du tonnage de leurs navires |  |  |  |  |  |  |  |  |  |  |
+| 174 | 800201 | Tarif réduit des gazoles non | 1150 |  | 1150 |  | 1115 |  | 1115 |  | 1115 |  |
+|  |  | routiers autre que celui utilisé pour les usages agricoles |  |  |  |  |  |  |  |  |  |  |
+| 174 | 800216 | Tarif particulier pour le | 193 |  | 193 |  | 256 |  | 256 |  | 256 |  |
+|  |  | superéthanol E85, carburant essence comprenant au moins |  |  |  |  |  |  |  |  |  |  |
+|  |  | 65 % d'éthanol |  |  |  |  |  |  |  |  |  |  |
+| 203 | 800221 | Tarif réduit (remboursement) | 1408 |  | 1408 |  | 1268 |  | 1247 |  | 1247 |  |
+|  |  | pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d'au moins |  |  |  |  |  |  |  |  |  |  |
+|  |  | 7,5 tonnes |  |  |  |  |  |  |  |  |  |  |
+| 174 | 830201 | Tarif réduit pour les gaz | 467 |  | 470 |  | 432 |  | 432 |  | 432 |  |
+|  |  | naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de |  |  |  |  |  |  |  |  |  |  |
+|  |  | production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : Voies et Moyens tome 2, annexé aux PLF 2022 et 2023

@@ -4451,13 +4451,13 @@ Le montant des rattachements de fonds de concours s’est élevé à 87 248 € 
 <!-- tableau id=p121-t351 pages=121 -->
 Crédits ouverts au titre de l’exercice
 
-| AE CP | AE CP | AE CP | AE CP |
-| --- | --- | --- | --- |
-| LFI 2010 |  | 60 441 280 € | 61 035 848 € |
-| › Solde des annulations Fonds de concours + report hors AENE - annulations |  | -4 234 551 € | -3 808 847 € |
-| › Crédits ouverts hors AENE en 2010 |  | 56 206 729 € | 57 227 001 € |
-| 4 281 287 € Reports techniques - AE d'années antérieures |  |  |  |
-| › Crédits ouverts avec AENE en 2010 |  | 60 488 016 € | 57 227 001 € |
+| AE CP | AE CP | AE CP |
+| --- | --- | --- |
+| LFI 2010 | 60 441 280 € | 61 035 848 € |
+| › Solde des annulations Fonds de concours + report hors AENE - annulations | -4 234 551 € | -3 808 847 € |
+| › Crédits ouverts hors AENE en 2010 | 56 206 729 € | 57 227 001 € |
+| 4 281 287 € Reports techniques - AE d'années antérieures |  |  |
+| › Crédits ouverts avec AENE en 2010 | 60 488 016 € | 57 227 001 € |
 <!-- /tableau -->
 
 <!-- tableau id=p121-t460 pages=121 -->

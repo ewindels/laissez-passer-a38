@@ -2802,10 +2802,10 @@ DÉPENSES D’INVESTISSEMENT
 Aucune dépense n’était prévue en LFI. Il s’agit d’une dépense initialement budgétée en titre 3 et exécutée en titre 5 compte-tenu des règles d’imputation comptable des dépenses (effet de seuil). ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 
 <!-- tableau id=p082-t593 pages=82 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  | 27 613 867 |  | 1 963 446 |  | 29 577 313 |  | 28 202 516 |  | 1 310 102 |  | 29 512 617 |
-| Crédits de paiement EFFECTIFS |  |  | 27 613 867 |  | 1 963 446 |  | 29 577 313 |  | 28 202 516 |  | 1 275 822 |  | 29 478 338 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 27 613 867 | 1 963 446 | 29 577 313 | 28 202 516 | 1 310 102 | 29 512 617 |
+| Crédits de paiement EFFECTIFS | 27 613 867 | 1 963 446 | 29 577 313 | 28 202 516 | 1 275 822 | 29 478 338 |
 <!-- /tableau -->
 
 L’action n°4 « Pilotage territorial des politiques gouvernementales » concerne les activités de coordination exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 634 ETPT à cette action. Pour mémoire, la prévision inscrite au PAP était de 625 ETPT, soit une réalisation conforme à la prévision.

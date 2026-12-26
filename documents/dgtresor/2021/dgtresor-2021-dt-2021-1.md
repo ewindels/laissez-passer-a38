@@ -703,22 +703,22 @@ Le Tableau A2.1 résume les résultats de nos tests de robustesse qui font varie
 <!-- tableau id=p026-t082 pages=26 -->
 Tableau A2.1 : Robustesse des résultats
 
-| Modèle |  | Chiffre d’affaires › DiD | Chiffre d’affaires › DiD | Chiffre d’affaires › se | Chiffre d’affaires › se | Intensité R&D › DiD | Intensité R&D › DiD | Intensité R&D › se | Intensité R&D › se | Traité | Traité | Contrôle | Contrôle |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PS, k=1, T-2 | T+1 |  | 0,26 |  | (0,11)** |  | −0,11 |  | (0,14) |  |  |  |  |
-|  | T+2 |  | 0,32 |  | (0,15)** |  | 0,09 |  | (0,22) |  | 234 |  | 203 |
-| › PS, k=2 | T+1 |  | 0,2 |  | (0,12)* |  | −0,09 |  | (0,11) |  |  |  |  |
-|  | T+2 |  | 0,2 |  | (0,14) |  | −0,02 |  | (0,14) |  | 256 |  | 509 |
-| › PS, k=3 | T+1 |  | 0,21 |  | (0,12)* |  | 0,01 |  | (0,13) |  |  |  |  |
-|  | T+2 |  | 0,17 |  | (0,13) |  | −0,01 |  | (0,13) |  | 356 |  | 659 |
-| › Mah., k=1 | T+1 |  | 0,25 |  | (0,13)* |  | −0,04 |  | (0,13) |  |  |  |  |
-|  | T+2 |  | 0,25 |  | (0,16) |  | 0,24 |  | (0,19) |  | 372 |  | 294 |
-| › Mah., k=3 | T+1 |  | 0,26 |  | (0,11)** |  | 0,01 |  | (0,11) |  |  |  |  |
-|  | T+2 |  | 0,3 |  | (0,13)** |  | 0,05 |  | (0,13) |  | 372 |  | 692 |
-| › Stat., k=1 | T+1 |  | 0,21 |  | (0,08)** |  | −0,03 |  | (0,11) |  |  |  |  |
-|  | T+2 |  | 0,29 |  | (0,09)*** |  | 0,11 |  | (0,14) |  | 372 |  | 306 |
-| › Tableau 4 | T+1 |  | 0,42 |  | (0,13)*** |  | 0,12 |  | (0,17) |  |  |  |  |
-|  | T+2 |  | 0,38 |  | (0,15)** |  | 0,03 |  | (0,18) |  | 356 |  | 292 |
+| Modèle |  | Chiffre d’affaires › DiD | Chiffre d’affaires › se | Intensité R&D › DiD | Intensité R&D › se | Traité | Contrôle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PS, k=1, T-2 | T+1 | 0,26 | (0,11)** | −0,11 | (0,14) |  |  |
+|  | T+2 | 0,32 | (0,15)** | 0,09 | (0,22) | 234 | 203 |
+| › PS, k=2 | T+1 | 0,2 | (0,12)* | −0,09 | (0,11) |  |  |
+|  | T+2 | 0,2 | (0,14) | −0,02 | (0,14) | 256 | 509 |
+| › PS, k=3 | T+1 | 0,21 | (0,12)* | 0,01 | (0,13) |  |  |
+|  | T+2 | 0,17 | (0,13) | −0,01 | (0,13) | 356 | 659 |
+| › Mah., k=1 | T+1 | 0,25 | (0,13)* | −0,04 | (0,13) |  |  |
+|  | T+2 | 0,25 | (0,16) | 0,24 | (0,19) | 372 | 294 |
+| › Mah., k=3 | T+1 | 0,26 | (0,11)** | 0,01 | (0,11) |  |  |
+|  | T+2 | 0,3 | (0,13)** | 0,05 | (0,13) | 372 | 692 |
+| › Stat., k=1 | T+1 | 0,21 | (0,08)** | −0,03 | (0,11) |  |  |
+|  | T+2 | 0,29 | (0,09)*** | 0,11 | (0,14) | 372 | 306 |
+| › Tableau 4 | T+1 | 0,42 | (0,13)*** | 0,12 | (0,17) |  |  |
+|  | T+2 | 0,38 | (0,15)** | 0,03 | (0,18) | 356 | 292 |
 <!-- /tableau -->
 
 Source : JEI (ACOSS) – LIFI – FICUS/FARE – GECIR. Champ : Cf. 2.2. Calculs DG Trésor. ***,**,* représente la significativité des résultats au seuil de 1 %, 5 % et 10 % respectivement. Le tableau représente les résultats des estimations par Dif-in-Dif conditionnelle pour quelques variables d’intérêt (chiffre d’affaires et intensité en R&D en log(x +1)) par appariement en utilisant différentes distances et différents paramètres d’appariement. Les modèles correspondent à ces différents tests de robustesse : PS signifie distance par score de propension, Mah. Signifie distance de Mahanalobis, Stat. Signifie distance statistique au sens de Dettmann et al. (2019). K correspond au nombre de voisins maximal dans l’appariement. Pour le modèle PS, k=1, T-2 cela signifie que l’on a restreint l’échantillon pour les entreprises ayant connu une prise de participation aux entreprises observées au moins 2 ans avant la prise de participation, l’appariement étant réalisé sur ces covariables 2 ans avant la prise de participation et non pas 1 an comme pour les autres modèles. T+1 et T+2 correspondent aux effets de la prise de participation financière (au seuil de 0,1 %) sur les performances d’une entreprise respectivement 1 an et 2 ans après le traitement. Les erreurs type sont consolidées au niveau de l’entreprise. Traité correspond au nombre de firmes entrant dans l’estimation et ayant connu une prise de participation, Contrôle correspond au nombre de firmes non traitées et sauvegardées à l’issu de l’appariement. Lecture : En appariant les entreprises ayant connu une prise de participation (au seuil de 0,1 %) en utilisant une distance de Mahanalobis au 1 plus proches voisins (Mah., k=1) on constate que la prise de participation conduit à augmenter le chiffre d’affaires de 25 % 1 ans après le traitement (significatif au seuil de 10 %).
@@ -759,20 +759,20 @@ Enfin le modèle 6 réplique le modèle 1 mais estime l’impact du rachat par u
 <!-- tableau id=p029-t082 pages=29 -->
 Tableau A3.1 : Robustesse des résultats
 
-| Modèle |  | Chiffre d’affaires › DiD | Chiffre d’affaires › DiD | Chiffre d’affaires › se | Chiffre d’affaires › se | Intensité R&D › DiD | Intensité R&D › DiD | Intensité R&D › se | Intensité R&D › se | Traité | Contrôle |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Modèle 1 | T+1 |  | 0,27 |  | (0,12)** |  | −0,12 |  | (0,15) | 367 | 268 |
-|  | T+2 |  | 0,27 |  | (0,16)** |  | −0,06 |  | (0,20) |  |  |
-| › Modèle 2 | T+1 |  | 0,27 |  | (0,21) |  | −0,27 |  | (0,20) | 112 | 94 |
-|  | T+2 |  | 0,46 |  | (0,26)* |  | −0,14 |  | (0,33) |  |  |
-| › Modèle 3 | T+1 |  | 0,16 |  | (0,22) |  | −0,05 |  | (0,40) | 54 | 52 |
-|  | T+2 |  | 0,09 |  | (0,28) |  | 0,08 |  | (0,35) |  |  |
-| › Modèle 4 | T+1 |  | 0,27 |  | (0,11)** |  | −0,29 |  | (0,50) | 79 | 76 |
-|  | T+2 |  | 0,17 |  | (0,13) |  | −0,34 |  | (0,59) |  |  |
-| › Modèle 5 | T+1 |  | 0,13 |  | (0,07)** |  | 0,25 |  | (0,28) | 376 | 284 |
-|  | T+2 |  | 0,17 |  | (0,09)* |  | −0,17 |  | (0,28) |  |  |
-| › Modèle 6 | T+1 |  | 0,44 |  | (0,14)** |  | 0,04 |  | (0,18) | 200 | 156 |
-|  | T+2 |  | 0,45 |  | (0,17)** |  | −0,2 |  | (0,25) |  |  |
+| Modèle |  | Chiffre d’affaires › DiD | Chiffre d’affaires › se | Intensité R&D › DiD | Intensité R&D › se | Traité | Contrôle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Modèle 1 | T+1 | 0,27 | (0,12)** | −0,12 | (0,15) | 367 | 268 |
+|  | T+2 | 0,27 | (0,16)** | −0,06 | (0,20) |  |  |
+| › Modèle 2 | T+1 | 0,27 | (0,21) | −0,27 | (0,20) | 112 | 94 |
+|  | T+2 | 0,46 | (0,26)* | −0,14 | (0,33) |  |  |
+| › Modèle 3 | T+1 | 0,16 | (0,22) | −0,05 | (0,40) | 54 | 52 |
+|  | T+2 | 0,09 | (0,28) | 0,08 | (0,35) |  |  |
+| › Modèle 4 | T+1 | 0,27 | (0,11)** | −0,29 | (0,50) | 79 | 76 |
+|  | T+2 | 0,17 | (0,13) | −0,34 | (0,59) |  |  |
+| › Modèle 5 | T+1 | 0,13 | (0,07)** | 0,25 | (0,28) | 376 | 284 |
+|  | T+2 | 0,17 | (0,09)* | −0,17 | (0,28) |  |  |
+| › Modèle 6 | T+1 | 0,44 | (0,14)** | 0,04 | (0,18) | 200 | 156 |
+|  | T+2 | 0,45 | (0,17)** | −0,2 | (0,25) |  |  |
 <!-- /tableau -->
 
 Source : JEI (ACOSS) – LIFI – FICUS/FARE – GECIR - DADS. Champ : cf 2.2. Calculs DG Trésor. ***,**,* représent la significativité des résultats au seuil de 1 %, 5 % et 10 % respectivement. Le tableau représente les résultats des estimations par Dif-in-Dif conditionnelle pour quelques variables d’intérêt (chiffre d’affaires et intensité en R&D en log(x +1)) par appariement en utilisant différentes sous-échantillon. Les modèles correspondent à ces différents tests de robustesse. Le modèle 1 correspond au modèle de base estimé comme en Annexe 1. Le modèle 2 exclut les acquisitions dont la prise de participation dépasse 50 % et est le fait d’une entreprise du secteur financier, exclut également les acquisitions par des groupes étrangers. Le modèle 3 restreint l’analyse aux acquisitions par des groupes étrangers. Le modèle 4 restreint l’analyse aux acquisitions par des groupes étrangers mais utilise un appariement avec les données DADS pour augmenter le nombre d’acquisitions disponibles. Le modèle 5 réplique le modèle 1 mais sur l’appariement avec les données DADS. Le modèle 6 réplique le modèle 1 mais en restreignant l’analyse aux prises de participation supérieures à 50 %. Traité correspond au nombre de firmes entrant dans l’estimation et ayant connu une prise de participation, Contrôle correspond au nombre de firmes non traitées et sauvegardées à l’issu de l’appariement. Lecture : en restreignant l’analyse aux prises de participation supérieures à 50 %, on constate que le rachat conduit à augmenter le chiffre d’affaires de 44 % 1 ans après le traitement (significatif au seuil de 5 %).

@@ -1097,25 +1097,25 @@ P 310 fonctionnement – Triennal 2009 2011 en M€ de CP
 <!-- tableau id=p050-t274 pages=50 -->
 Ecart avec l'exécution du budget triennal 2011-2013
 
-| Mission Justice › En Md€ | Autorisations d'engagement (AE) › 2011 | Autorisations d'engagement (AE) › 2011 | Autorisations d'engagement (AE) › 2012 |  | Autorisations d'engagement (AE) › 2013 |
-| --- | --- | --- | --- | --- | --- |
-| Budget triennal |  | 8,91 |  | 9,68 | 10,03 |
-| Crédits disponibles (hors fonds de concours) |  | 9,73 |  |  |  |
-| Ecart 2011 - crédits alloués |  | -0,82 |  |  |  |
-| Dépenses de la mission (hors fonds de concours) |  | 7,25 |  |  |  |
-| Ecart 2011 - dépenses |  | -1,66 |  |  |  |
+| Mission Justice › En Md€ | Autorisations d'engagement (AE) › 2011 | Autorisations d'engagement (AE) › 2012 |  | Autorisations d'engagement (AE) › 2013 |
+| --- | --- | --- | --- | --- |
+| Budget triennal | 8,91 |  | 9,68 | 10,03 |
+| Crédits disponibles (hors fonds de concours) | 9,73 |  |  |  |
+| Ecart 2011 - crédits alloués | -0,82 |  |  |  |
+| Dépenses de la mission (hors fonds de concours) | 7,25 |  |  |  |
+| Ecart 2011 - dépenses | -1,66 |  |  |  |
 <!-- /tableau -->
 
 <!-- tableau id=p050-t438 pages=50 -->
 Ecart avec l'exécution du budget triennal 2011-2013
 
-| Mission Justice › En Md€ | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 |  | Crédits de paiement (CP) › 2013 |
-| --- | --- | --- | --- | --- | --- |
-| Budget triennal |  | 7,13 |  | 7,30 | 7,33 |
-| Crédits disponibles (hors fonds de concours) |  | 7,15 |  |  |  |
-| Ecart 2011 - crédits alloués |  | -0,02 |  |  |  |
-| Dépenses de la mission (hors fonds de concours) |  | 7,11 |  |  |  |
-| Ecart 2011 - dépenses |  | -0,02 |  |  |  |
+| Mission Justice › En Md€ | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 |  | Crédits de paiement (CP) › 2013 |
+| --- | --- | --- | --- | --- |
+| Budget triennal | 7,13 |  | 7,30 | 7,33 |
+| Crédits disponibles (hors fonds de concours) | 7,15 |  |  |  |
+| Ecart 2011 - crédits alloués | -0,02 |  |  |  |
+| Dépenses de la mission (hors fonds de concours) | 7,11 |  |  |  |
+| Ecart 2011 - dépenses | -0,02 |  |  |  |
 <!-- /tableau -->
 
 Sans revenir sur le détail de l’exécution par rapport à la première année du triennal qui est identique à celle prévue dans la LFI hors variations de périmètre, il sera noté en synthèse que l’exécution, en grandes masses est très proche dans la prévision en CP mais connaît un écart significatif en AE dont le niveau de sous-consommation atteint 0,82 Md€ en dotation et 1,66 Md€ en exécution.

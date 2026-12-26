@@ -526,16 +526,16 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 <!-- tableau id=p025-t247 pages=25 -->
 OBJECTIF n° 1 : Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-| INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | n-2 ayant | n-2 ayant | donné lieu à | donné lieu à | donné lieu à |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| l’imputation d’un contrat dans les deux ans après la signature. |  |  |  |  |  |  |  |  |  |  |
-| (du point de vue du citoyen) |  |  |  |  |  |  |  |  |  |  |
-| › Unité 2009 2010 Réalisation Réalisation |  | 2011 Prévision PAP 2011 |  |  | 2011 Prévision mi 2011 |  | 2011 Réalisation |  | 2013 Cible PAP 2011 |  |
-| › Pourcentage de protocoles de prêt signés % 80 80 au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation) |  |  | 80 |  | 77 |  |  | 77 |  | 80 |
-| Commentaires techniques |  |  |  |  |  |  |  |  |  |  |
-| Explication sur la construction de l’indicateur : la période de deux ans a été choisie concessionnels retenu dans le cadre de l’OCDE. L’indicateur de l’année « n » est disponible en début d’année n+1. |  | en | référence au |  | délai de validité des |  |  | offres de | financements |  |
-| Année « n » de l’indicateur : 2005 2006 | 2007 |  | 2008 |  | 2009 | 2010 |  | 2011 |  |  |
-| Nombre de protocoles de prêts pris en compte par l’indicateur : 8 5 |  | 9 | 5 |  | 5 |  | 10 | 13 |  |  |
+| INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année | n-2 ayant | donné lieu à | donné lieu à | donné lieu à |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| l’imputation d’un contrat dans les deux ans après la signature. |  |  |  |  |  |  |  |  |  |
+| (du point de vue du citoyen) |  |  |  |  |  |  |  |  |  |
+| › Unité 2009 2010 Réalisation Réalisation |  | 2011 Prévision PAP 2011 |  | 2011 Prévision mi 2011 |  | 2011 Réalisation |  | 2013 Cible PAP 2011 |  |
+| › Pourcentage de protocoles de prêt signés % 80 80 au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation) |  |  | 80 | 77 |  |  | 77 |  | 80 |
+| Commentaires techniques |  |  |  |  |  |  |  |  |  |
+| Explication sur la construction de l’indicateur : la période de deux ans a été choisie concessionnels retenu dans le cadre de l’OCDE. L’indicateur de l’année « n » est disponible en début d’année n+1. |  | en | référence au | délai de validité des |  |  | offres de | financements |  |
+| Année « n » de l’indicateur : 2005 2006 | 2007 |  | 2008 | 2009 | 2010 |  | 2011 |  |  |
+| Nombre de protocoles de prêts pris en compte par l’indicateur : 8 5 |  | 9 | 5 | 5 |  | 10 | 13 |  |  |
 
 Source des données : Secrétariat du Comité interministériel d’examen des projets.
 <!-- /tableau -->

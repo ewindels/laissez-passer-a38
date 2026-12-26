@@ -1328,20 +1328,20 @@ Ces crédits relèvent du périmètre financier de la LPM Ces crédits d'opérat
 <!-- tableau id=p042-t580 pages=42 -->
 \1. Subventions aux opérateurs En crédits de paiement
 
-| Musée de l’armée | catégorie | AE | AE | CP |
-| --- | --- | --- | --- | --- |
-| Subvention de fonctionnement | Subvention pour charges de service public |  | 4 482 214 | 4 482 214 |
-| Subvention d’investissement | Subvention pour charges de service public |  | 0 | 3 457 800 |
-| Subvention d’investissement | Dotations en fonds propres |  | 6 712 200 | 6 712 200 |
-| Total Musée de l’air et de l’espace | catégorie |  | 11 194 414 AE | 14 652 214 CP |
-| Subvention de fonctionnement | Subvention pour charges de service public |  | 4 088 644 | 4 088 644 |
-| Subvention d’investissement | Subvention pour charges de service public |  | 868 000 | 868 000 |
-| Subvention d’investissement | Dotations en fonds propres |  | 3 200 000 | 3 200 000 |
-| Total Musée de la marine | catégorie |  | 8 156 644 AE | 8 156 644 CP |
-| Subvention de fonctionnement | Subvention pour charges de service public |  | 3 838 858 | 3 838 858 |
-| Subvention d’investissement | Subvention pour charges de service public |  | 1 895 960 | 1 830 600 |
-| Subvention d’investissement | Dotations en fonds propres |  | 0 | 0 |
-| Total |  |  | 5 734 818 | 5 669 458 |
+| Musée de l’armée | catégorie | AE | CP |
+| --- | --- | --- | --- |
+| Subvention de fonctionnement | Subvention pour charges de service public | 4 482 214 | 4 482 214 |
+| Subvention d’investissement | Subvention pour charges de service public | 0 | 3 457 800 |
+| Subvention d’investissement | Dotations en fonds propres | 6 712 200 | 6 712 200 |
+| Total Musée de l’air et de l’espace | catégorie | 11 194 414 AE | 14 652 214 CP |
+| Subvention de fonctionnement | Subvention pour charges de service public | 4 088 644 | 4 088 644 |
+| Subvention d’investissement | Subvention pour charges de service public | 868 000 | 868 000 |
+| Subvention d’investissement | Dotations en fonds propres | 3 200 000 | 3 200 000 |
+| Total Musée de la marine | catégorie | 8 156 644 AE | 8 156 644 CP |
+| Subvention de fonctionnement | Subvention pour charges de service public | 3 838 858 | 3 838 858 |
+| Subvention d’investissement | Subvention pour charges de service public | 1 895 960 | 1 830 600 |
+| Subvention d’investissement | Dotations en fonds propres | 0 | 0 |
+| Total |  | 5 734 818 | 5 669 458 |
 <!-- /tableau -->
 
 <!-- p. 43 -->

@@ -1365,12 +1365,12 @@ Cette convention fera l’objet d’un renouvellement en 2025.
 <!-- tableau id=p045-t473 pages=45 -->
 03 – Pilotage des politiques des outre-mer
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 3 610 000 | 3 373 101 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 3 610 000 | 3 373 101 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 610 000 | 3 373 101 | 0 |  | 0 |
-| Total | 3 610 000 | 3 373 101 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 3 610 000 | 3 373 101 | 0 | 0 |
+| › Dépenses de fonctionnement | 3 610 000 | 3 373 101 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 610 000 | 3 373 101 | 0 | 0 |
+| Total | 3 610 000 | 3 373 101 | 0 | 0 |
 <!-- /tableau -->
 
 Cette dotation de fonctionnement des services est inscrite au budget de la mission « outre-mer » depuis 2013, année du transfert par le ministère chargé des outre-mer d’une partie des crédits initialement portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
@@ -1389,13 +1389,13 @@ Le ministère chargé des outre-mer prend en charge plusieurs catégories de dé
 <!-- tableau id=p046-t172 pages=46 -->
 04 – Financement de l'économie
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 124 447 | 8 094 775 | 0 |  | 0 |
-| › Dépenses d’intervention | 10 124 447 | 8 094 775 | 0 |  | 0 |
-| › Transferts aux entreprises | 7 464 447 | 5 474 775 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 660 000 | 2 620 000 | 0 |  | 0 |
-| Total | 10 124 447 | 8 094 775 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 124 447 | 8 094 775 | 0 | 0 |
+| › Dépenses d’intervention | 10 124 447 | 8 094 775 | 0 | 0 |
+| › Transferts aux entreprises | 7 464 447 | 5 474 775 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 660 000 | 2 620 000 | 0 | 0 |
+| Total | 10 124 447 | 8 094 775 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte à la fois des mesures historiques, ainsi que des dispositifs issus des ressources dégagées par les réformes fiscales d’extinction de la TVA non perçue récupérable (NPR). Ces mesures spécifiques de soutien aux entreprises et associations ultramarines ont pour objectif d’accompagner le développement économique et l’attractivité des territoires ultramarins.
@@ -2317,14 +2317,14 @@ Les actions qui comptent le plus de restes à payer sont celles qui financent le
 <!-- tableau id=p076-t213 pages=76 -->
 01 – Logement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 259 954 982 | 184 132 123 | 0 |  | 0 |
-| › Dépenses d’intervention | 259 954 982 | 184 132 123 | 0 |  | 0 |
-| › Transferts aux ménages | 61 600 000 | 45 480 000 | 0 |  | 0 |
-| › Transferts aux entreprises | 166 114 982 | 115 082 123 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 32 240 000 | 23 570 000 | 0 |  | 0 |
-| Total | 259 954 982 | 184 132 123 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 259 954 982 | 184 132 123 | 0 | 0 |
+| › Dépenses d’intervention | 259 954 982 | 184 132 123 | 0 | 0 |
+| › Transferts aux ménages | 61 600 000 | 45 480 000 | 0 | 0 |
+| › Transferts aux entreprises | 166 114 982 | 115 082 123 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 32 240 000 | 23 570 000 | 0 | 0 |
+| Total | 259 954 982 | 184 132 123 | 0 | 0 |
 <!-- /tableau -->
 
 Afin de prendre en compte les particularités de chaque collectivité territoriale d’outre-mer, l’action de l’État dans le domaine du logement et de la résorption de l’habitat insalubre relève, depuis 1997, de la responsabilité du ministère chargé des outre-mer. Il développe et finance sur son budget des actions spécifiques d’aide à la pierre, d’amélioration de l’habitat et de résorption de l’habitat insalubre. L’objectif est de promouvoir un habitat décent et adapté aux populations ultramarines, notamment aux plus modestes d’entre elles. Les moyens budgétaires du ministère sont complétés par des mesures d’incitation fiscale à l’investissement, par le crédit d’impôt, qui a été prolongé jusqu’au 31 décembre 2025 afin de soutenir les bailleurs sociaux dans l’équilibre financier de leurs opérations de logements locatifs sociaux.
@@ -2558,15 +2558,15 @@ Au sein de cette ligne budgétaire, une enveloppe spécifique de 0,40 M€ est r
 <!-- tableau id=p083-t484 pages=83 -->
 03 – Continuité territoriale
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 62 896 485 | 62 791 512 | 0 |  | 0 |
-| › Dépenses d’intervention | 62 896 485 | 62 791 512 | 0 |  | 0 |
-| › Transferts aux ménages | 51 813 434 | 51 408 461 | 0 |  | 0 |
-| › Transferts aux entreprises | 6 163 901 | 6 463 901 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 879 150 | 2 879 150 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 2 040 000 | 2 040 000 | 0 |  | 0 |
-| Total | 62 896 485 | 62 791 512 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 62 896 485 | 62 791 512 | 0 | 0 |
+| › Dépenses d’intervention | 62 896 485 | 62 791 512 | 0 | 0 |
+| › Transferts aux ménages | 51 813 434 | 51 408 461 | 0 | 0 |
+| › Transferts aux entreprises | 6 163 901 | 6 463 901 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 879 150 | 2 879 150 | 0 | 0 |
+| › Transferts aux autres collectivités | 2 040 000 | 2 040 000 | 0 | 0 |
+| Total | 62 896 485 | 62 791 512 | 0 | 0 |
 <!-- /tableau -->
 
 La continuité territoriale est un principe relevant de l’aménagement du territoire. La notion de continuité territoriale renvoie au principe de service public qui se donne pour objectif de :
@@ -2631,13 +2631,13 @@ Le FEBECS a vocation à participer exclusivement au financement de l’achat de 
 <!-- tableau id=p086-t172 pages=86 -->
 04 – Sanitaire, social, culture, jeunesse et sports
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 150 000 | 10 150 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 10 150 000 | 10 150 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 9 150 000 | 9 150 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 000 000 | 1 000 000 | 0 |  | 0 |
-| Total | 10 150 000 | 10 150 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 150 000 | 10 150 000 | 0 | 0 |
+| › Dépenses d’intervention | 10 150 000 | 10 150 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 9 150 000 | 9 150 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 000 000 | 1 000 000 | 0 | 0 |
+| Total | 10 150 000 | 10 150 000 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action regroupe plusieurs interventions, d’une part dans le domaine sanitaire et social et, d’autre part, en matière culturelle, sportive, éducative et en faveur de la jeunesse. Elle vise à améliorer la cohésion sociale et à favoriser l’égalité des chances outre-mer.
@@ -2725,16 +2725,16 @@ En 2025, il continue à soutenir :
 <!-- tableau id=p088-t406 pages=88 -->
 06 – Collectivités territoriales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 257 099 947 | 202 220 993 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 2 932 101 | 2 932 101 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 932 101 | 2 932 101 | 0 |  | 0 |
-| › Dépenses d’intervention | 254 167 846 | 199 288 892 | 0 |  | 0 |
-| › Transferts aux entreprises | 5 300 000 | 4 212 792 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 232 867 846 | 177 076 100 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 16 000 000 | 18 000 000 | 0 |  | 0 |
-| Total | 257 099 947 | 202 220 993 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 257 099 947 | 202 220 993 | 0 | 0 |
+| › Dépenses de fonctionnement | 2 932 101 | 2 932 101 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 932 101 | 2 932 101 | 0 | 0 |
+| › Dépenses d’intervention | 254 167 846 | 199 288 892 | 0 | 0 |
+| › Transferts aux entreprises | 5 300 000 | 4 212 792 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 232 867 846 | 177 076 100 | 0 | 0 |
+| › Transferts aux autres collectivités | 16 000 000 | 18 000 000 | 0 | 0 |
+| Total | 257 099 947 | 202 220 993 | 0 | 0 |
 <!-- /tableau -->
 
 Les objectifs de cette action sont les suivants :
@@ -2865,14 +2865,14 @@ Cette catégorie regroupe les crédits mobilisables pour les collectivités ultr
 <!-- tableau id=p093-t172 pages=93 -->
 07 – Insertion économique et coopération régionales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 969 500 | 969 500 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 80 000 | 80 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 80 000 | 80 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 889 500 | 889 500 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 889 500 | 889 500 | 0 |  | 0 |
-| Total | 969 500 | 969 500 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 969 500 | 969 500 | 0 | 0 |
+| › Dépenses de fonctionnement | 80 000 | 80 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 80 000 | 80 000 | 0 | 0 |
+| › Dépenses d’intervention | 889 500 | 889 500 | 0 | 0 |
+| › Transferts aux autres collectivités | 889 500 | 889 500 | 0 | 0 |
+| Total | 969 500 | 969 500 | 0 | 0 |
 <!-- /tableau -->
 
 Les fonds de coopération régionale (FCR) contribuent à l’insertion des départements, régions et collectivités des outre-mer, dans leur environnement géographique et concourent aux actions de coopération économique, sociale et culturelle avec les pays de la région. Ces fonds sont mis en œuvre en liaison avec les différents postes diplomatiques des pays de l’océan Indien ou de la zone Atlantique avec l’appui des ambassadeurs délégués à la coopération régionale dans l’océan Atlantique et dans l’océan Indien. Ils constituent l’un des principaux instruments de la coopération régionale de l’État et des collectivités territoriales pour les actions de coopération menées avec les États des Caraïbes, les pays de la zone sud océan Indien, ou les Provinces atlantiques du Canada.
@@ -2888,12 +2888,12 @@ Cette coopération constitue non seulement un vecteur de développement économi
 <!-- tableau id=p093-t582 pages=93 -->
 08 – Fonds exceptionnel d'investissement
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 110 000 000 | 70 940 491 | 0 |  | 0 |
-| › Dépenses d’intervention | 110 000 000 | 70 940 491 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 110 000 000 | 70 940 491 | 0 |  | 0 |
-| Total | 110 000 000 | 70 940 491 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 110 000 000 | 70 940 491 | 0 | 0 |
+| › Dépenses d’intervention | 110 000 000 | 70 940 491 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 110 000 000 | 70 940 491 | 0 | 0 |
+| Total | 110 000 000 | 70 940 491 | 0 | 0 |
 <!-- /tableau -->
 
 L’objet du fonds exceptionnel d’investissement (FEI) est d’apporter une aide financière de l’État aux personnes publiques qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local en complément des opérations arrêtées dans le cadre des contrats de projets et de développement.
@@ -2920,13 +2920,13 @@ Enfin, les crédits du FEI contribuent également à la poursuite de l’effort 
 <!-- tableau id=p094-t482 pages=94 -->
 09 – Appui à l'accès aux financements bancaires
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 23 346 329 | 32 944 108 | 0 |  | 0 |
-| › Dépenses d’intervention | 23 346 329 | 32 944 108 | 0 |  | 0 |
-| › Transferts aux entreprises | 0 | 2 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 23 346 329 | 30 944 108 | 0 |  | 0 |
-| Total | 23 346 329 | 32 944 108 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 23 346 329 | 32 944 108 | 0 | 0 |
+| › Dépenses d’intervention | 23 346 329 | 32 944 108 | 0 | 0 |
+| › Transferts aux entreprises | 0 | 2 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 23 346 329 | 30 944 108 | 0 | 0 |
+| Total | 23 346 329 | 32 944 108 | 0 | 0 |
 <!-- /tableau -->
 
 L’objectif de cette action est de favoriser les investissements des acteurs publics en réduisant le coût des ressources empruntées et d’assurer l’accompagnement des collectivités ultramarines dans la mise en œuvre de leurs projets d’investissements. Cette action est mise en œuvre par l’intermédiaire de l’Agence française de développement (AFD).

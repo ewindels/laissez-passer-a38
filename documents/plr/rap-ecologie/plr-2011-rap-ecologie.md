@@ -9580,29 +9580,29 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p273-t472 pages=273 -->
 FONCTIONNEMENT COURANT
 
-|  | AE | CP | CP | Dont Grenelle AE | Dont Grenelle AE | CP sur AE antérieures | CP sur AE antérieures | CP sur AE nouvelles | CP sur AE nouvelles |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Milieux et espaces marins | 4 177 112 |  | 3 271 597 |  | 112 754 |  |  |  | 3 271 597 |
-| Milieux et espaces marins | 4 177 112 |  | 3 271 597 |  | 112 754 |  |  |  | 3 271 597 |
-| Mesures territoriales dans le domaine de l’eau |  |  |  |  |  |  |  |  |  |
-|  | 14 022 368 |  | 14 776 377 |  | 1 011 582 |  | 1 390 622 |  | 13 385 755 |
-| Police de l’eau | 4 991 885 |  | 5 385 546 |  |  |  | 393 635 |  | 4 991 911 |
-| Bon état des eaux | 4 821 095 |  | 4 155 416 |  | 886 674 |  |  |  | 4 265 916 |
-| Adaptation au changement climatique | 124 908 |  | 1 064 246 |  | 124 908 |  | 939 338 |  | 124 908 |
-| Gouvernance dans le domaine de l’eau | 484 759 |  | 500 793 |  |  |  | 12 197 |  | 488 596 |
-| Gestion des cours d’eau domaniaux non navigables | 3 599 721 |  | 3 670 376 |  |  |  | 45 452 |  | 3 624 924 |
-| Espaces protégés | 1 805 505 |  | 1 128 082 |  | 805 397 |  | 23 815 |  | 1 104 267 |
-| Création et gestion de réserves naturelles | 380 581 |  | 386 127 |  | 63 389 |  | 23 815 |  | 362 312 |
-| Création et gestion des parcs nationaux | 3 154 |  | 3 154 |  |  |  |  |  | 3 154 |
-| Incitation à la gestion durable du patrimoine naturel | 1 421 770 |  | 738 801 |  | 742 008 |  |  |  | 738 801 |
-| Natura 2000 | 3 708 778 |  | 4 358 573 |  | 0 |  | 593 215 |  | 3 765 358 |
-| Natura 2000 | 3 708 778 |  | 4 358 573 |  |  |  | 593 215 |  | 3 765 358 |
-| Biodiversité | 4 772 683 |  | 5 019 646 |  | 1 650 819 |  | 348 412 |  | 4 671 234 |
-| Connaissance de la biodiversité | 2 991 276 |  | 3 200 509 |  | 1 196 267 |  | 303 760 |  | 2 896 749 |
-| Préservation des espèces | 1 781 407 |  | 1 819 137 |  | 454 552 |  | 44 652 |  | 1 774 485 |
-| Matières premières non énergétiques | 408 025 |  | 116 762 |  | 0 |  |  |  | 116 762 |
-| Sécurité d’approvisionnement des matières premières et coopération minière | 408 025 |  | 116 762 |  |  |  |  |  | 116 762 |
-| TOTAL | 28 894 471 |  | 28 671 037 |  | 3 580 552 |  | 2 356 064 |  | 26 314 973 |
+|  | AE | CP | Dont Grenelle AE | CP sur AE antérieures | CP sur AE nouvelles |
+| --- | --- | --- | --- | --- | --- |
+| Milieux et espaces marins | 4 177 112 | 3 271 597 | 112 754 |  | 3 271 597 |
+| Milieux et espaces marins | 4 177 112 | 3 271 597 | 112 754 |  | 3 271 597 |
+| Mesures territoriales dans le domaine de l’eau |  |  |  |  |  |
+|  | 14 022 368 | 14 776 377 | 1 011 582 | 1 390 622 | 13 385 755 |
+| Police de l’eau | 4 991 885 | 5 385 546 |  | 393 635 | 4 991 911 |
+| Bon état des eaux | 4 821 095 | 4 155 416 | 886 674 |  | 4 265 916 |
+| Adaptation au changement climatique | 124 908 | 1 064 246 | 124 908 | 939 338 | 124 908 |
+| Gouvernance dans le domaine de l’eau | 484 759 | 500 793 |  | 12 197 | 488 596 |
+| Gestion des cours d’eau domaniaux non navigables | 3 599 721 | 3 670 376 |  | 45 452 | 3 624 924 |
+| Espaces protégés | 1 805 505 | 1 128 082 | 805 397 | 23 815 | 1 104 267 |
+| Création et gestion de réserves naturelles | 380 581 | 386 127 | 63 389 | 23 815 | 362 312 |
+| Création et gestion des parcs nationaux | 3 154 | 3 154 |  |  | 3 154 |
+| Incitation à la gestion durable du patrimoine naturel | 1 421 770 | 738 801 | 742 008 |  | 738 801 |
+| Natura 2000 | 3 708 778 | 4 358 573 | 0 | 593 215 | 3 765 358 |
+| Natura 2000 | 3 708 778 | 4 358 573 |  | 593 215 | 3 765 358 |
+| Biodiversité | 4 772 683 | 5 019 646 | 1 650 819 | 348 412 | 4 671 234 |
+| Connaissance de la biodiversité | 2 991 276 | 3 200 509 | 1 196 267 | 303 760 | 2 896 749 |
+| Préservation des espèces | 1 781 407 | 1 819 137 | 454 552 | 44 652 | 1 774 485 |
+| Matières premières non énergétiques | 408 025 | 116 762 | 0 |  | 116 762 |
+| Sécurité d’approvisionnement des matières premières et coopération minière | 408 025 | 116 762 |  |  | 116 762 |
+| TOTAL | 28 894 471 | 28 671 037 | 3 580 552 | 2 356 064 | 26 314 973 |
 <!-- /tableau -->
 
 #### Milieux et espaces marins : 4,18 M€ en AE et 3,27 M€ en CP
@@ -20660,10 +20660,10 @@ Le domaine fonctionnel de l’action 8 étant réservé à l’exécution de dé
 <!-- tableau id=p591-t151 pages=591 -->
 ACTION n° 09 : Personnels oeuvrant pour les politiques du programme "Sécurité et circulation routières"
 
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement | 128 381 363 | 0 |  |  | 128 381 363 |  | 136 347 761 | 120 | 136 347 881 |
-| Crédits de paiement 128 381 363 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 128 381 363 |  | 136 347 761 | 120 | 136 347 881 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 128 381 363 | 0 |  | 128 381 363 | 136 347 761 | 120 | 136 347 881 |
+| Crédits de paiement 128 381 363 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 128 381 363 | 136 347 761 | 120 | 136 347 881 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT

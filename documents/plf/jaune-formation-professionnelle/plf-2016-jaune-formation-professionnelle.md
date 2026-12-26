@@ -1041,12 +1041,12 @@ Ces dépenses correspondent au montant de la taxe d’apprentissage assise sur l
 Le fonds social européen (FSE) intervient en complément de financements nationaux, régionaux, publics ou privés, dans un but de cohésion économique et sociale entre les différentes régions de l’Union européenne. À ce titre, il peut être sollicité pour cofinancer des actions de formation professionnelle. Les financements servant exclusivement à la formation sont parfois difficiles à isoler, car le champ d’action du FSE inclut d’autres types de dépenses. Les contributions comptabilisées ici ne prennent en compte que celles au titre du programme « compétitivité régionale et emploi » 2007-2013 en matière de formation professionnelle continue et d’apprentissage. Tableau C  Transferts entre financeurs en 2013
 
 <!-- tableau id=p037-t373 pages=37 -->
-| En millions d'euros › De | En millions d'euros › De | En millions d'euros › Vers | État | État | Régions | Régions | Entreprises |  | Organismes Paritaires Collecteurs Agréés | Organismes Paritaires Collecteurs Agréés | Organismes Collecteurs de la Taxe d'Apprentissage |  | Autres publics (associations, CT, …) | Autres publics (associations, CT, …) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | État |  |  |  |  | 2 029 |  | 87 |  |  |  |  |  | 34 |
-|  | Régions |  |  |  |  |  |  | 59 |  |  |  |  |  |  |
-| Entreprises/FPSPP |  |  |  |  |  |  |  |  |  | 6 780 |  | 2 080 |  |  |
-|  | Fonds Social Européen |  |  | 12 |  | 117 |  | 2 |  | 119 |  |  |  | 63 |
+| En millions d'euros › De | En millions d'euros › De | En millions d'euros › Vers | État | Régions | Entreprises |  | Organismes Paritaires Collecteurs Agréés | Organismes Collecteurs de la Taxe d'Apprentissage |  | Autres publics (associations, CT, …) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | État |  |  | 2 029 |  | 87 |  |  |  | 34 |
+|  | Régions |  |  |  |  | 59 |  |  |  |  |
+| Entreprises/FPSPP |  |  |  |  |  |  | 6 780 |  | 2 080 |  |
+|  | Fonds Social Européen |  | 12 | 117 |  | 2 | 119 |  |  | 63 |
 
 Champ : France entière.
 
@@ -3057,20 +3057,20 @@ Les formations suivies dans le cadre du CIF-CDD sont généralement de longue du
 <!-- tableau id=p108-t229 pages=108 -->
 CIF-CDD : catégorie socioprofessionnelle (CSP) selon le dispositif
 
-| CSP ↓  | Nombre de bénéficiaires | Durée moyenne d’un CIF 2014 | Rappel Durée moyenne d’un CIF 2013 | Rappel Durée moyenne d’un CIF 2013 |
-| --- | --- | --- | --- | --- |
-| Ouvriers | 1590 | 670 h | 655 h |  |
-| % | 19% |  |  |  |
-| Employés | 5974 | 792 h | 799 h |  |
-| % | 70% |  |  |  |
-| TAM intermédiaires et professions | 586 | 873 h | 865 h |  |
-| % | 7% |  |  |  |
-| Ingénieurs et cadres | 316 | 670 h | 708 h |  |
-| % | 4% |  |  |  |
-| Non répartis | 20 | 741 h | 730 h |  |
-| % | 0% |  |  |  |
-| TOTAL | 8486 | 770 h | 773 h |  |
-| % | 100,00 % |  |  |  |
+| CSP ↓ | Nombre de bénéficiaires | Durée moyenne d’un CIF 2014 | Rappel Durée moyenne d’un CIF 2013 |
+| --- | --- | --- | --- |
+| Ouvriers | 1590 | 670 h | 655 h |
+| % | 19% |  |  |
+| Employés | 5974 | 792 h | 799 h |
+| % | 70% |  |  |
+| TAM intermédiaires et professions | 586 | 873 h | 865 h |
+| % | 7% |  |  |
+| Ingénieurs et cadres | 316 | 670 h | 708 h |
+| % | 4% |  |  |
+| Non répartis | 20 | 741 h | 730 h |
+| % | 0% |  |  |
+| TOTAL | 8486 | 770 h | 773 h |
+| % | 100,00 % |  |  |
 <!-- /tableau -->
 
 Données provisoires 2014- Source ESF – exploitation DGEFP Les salariés bénéficiaires d'un congé de bilan de compétence sont des employés à plus de 71 %, des femmes (74 %), âgés de 25 à 34 ans (à 52 %). Les salariés bénéficiaires d'un congé de validation des acquis de l'expérience sont des employés à près de 75 %, âgés de 25 à 34 ans à 36% et de 35 à 44 ans à 32% et sont des femmes (81 %). Les congés de VAE conduisent à 91 % à un à un titre enregistré au 1er registre du Répertoire national des certifications professionnelles.
@@ -4205,25 +4205,25 @@ Champ : organismes ayant réalisé des actions de formation continue
 <!-- entete-page: 150 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p150-t333 pages=150 -->
-| Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ensemble |  |  | 62 658 |  | 6,8 |  | 13 555 |  | 3,6 |  | 24 355 |  | 2,2 |  | 1 155 471 |  | 4,1 |
-| Selon le statut (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Privé à but lucratif |  | 54 |  | 8,2 |  | 50 |  | 5,3 |  | 54 |  | 5,4 |  | 45 |  | 7,4 |
-| › | Privé à but non lucratif |  | 20 |  | 2,9 |  | 25 |  | 0,9 |  | 26 |  | -3,4 |  | 22 |  | -0,6 |
-| › | Formateurs individuels |  | 23 |  | 7,6 |  | 3 |  | -4,4 |  | 7 |  | 5,6 |  | 6 |  | -10,0 |
-| › | Public et parapublic |  | 3 |  | 1,4 |  | 21 |  | 4,5 |  | 14 |  | -0,7 |  | 27 |  | 6,5 |
-| Selon le chiffre d'affaires (en %) (1) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Moins de 75 000 euros |  | 73 |  | 8,6 |  | 6 |  | 6,1 |  | 15 |  | 8,0 |  | 9 |  | 3,7 |
-| › | 75 000 à 150 000 euros |  | 9 |  | 1,6 |  | 5 |  | 1,5 |  | 7 |  | 3,5 |  | 6 |  | -9,2 |
-| › | 150 000 à 750 000 euros |  | 13 |  | 1,8 |  | 19 |  | 1,3 |  | 22 |  | 0,0 |  | 24 |  | -7,9 |
-| › | 750 000 à 1 500 000 euros (4) |  | 3 |  | 5,8 |  | 13 |  | 5,0 |  | 13 |  | 8,5 |  | 17 |  | 30,3 |
-| › | 1 500 000 à 3 000 000 euros |  | 1 |  | 2,1 |  | 14 |  | 3,0 |  | 12 |  | -4,0 |  | 11 |  | -2,2 |
-| › | Plus de 3 000 000 euros |  | 1 |  | 0,2 |  | 44 |  | 4,3 |  | 31 |  | 0,6 |  | 32 |  | 9,3 |
-|  | Selon l'ancienneté de la déclaration d'activité (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Moins de 3 ans |  | 33 |  | 13,9 |  | 9 |  | 8,2 |  | 12 |  | 9,8 |  | 9 |  | 4,0 |
-| › | Entre 3 et 10 ans |  | 37 |  | 3,4 |  | 30 |  | 0,4 |  | 34 |  | 0,0 |  | 31 |  | 5,0 |
-| › | 11 ans et plus |  | 30 |  | 3,7 |  | 61 |  | 4,7 |  | 54 |  | 2,1 |  | 60 |  | 3,6 |
+| Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble |  | 62 658 | 6,8 | 13 555 | 3,6 | 24 355 | 2,2 | 1 155 471 | 4,1 |
+| Selon le statut (en %) |  |  |  |  |  |  |  |  |  |
+| › | Privé à but lucratif | 54 | 8,2 | 50 | 5,3 | 54 | 5,4 | 45 | 7,4 |
+| › | Privé à but non lucratif | 20 | 2,9 | 25 | 0,9 | 26 | -3,4 | 22 | -0,6 |
+| › | Formateurs individuels | 23 | 7,6 | 3 | -4,4 | 7 | 5,6 | 6 | -10,0 |
+| › | Public et parapublic | 3 | 1,4 | 21 | 4,5 | 14 | -0,7 | 27 | 6,5 |
+| Selon le chiffre d'affaires (en %) (1) |  |  |  |  |  |  |  |  |  |
+| › | Moins de 75 000 euros | 73 | 8,6 | 6 | 6,1 | 15 | 8,0 | 9 | 3,7 |
+| › | 75 000 à 150 000 euros | 9 | 1,6 | 5 | 1,5 | 7 | 3,5 | 6 | -9,2 |
+| › | 150 000 à 750 000 euros | 13 | 1,8 | 19 | 1,3 | 22 | 0,0 | 24 | -7,9 |
+| › | 750 000 à 1 500 000 euros (4) | 3 | 5,8 | 13 | 5,0 | 13 | 8,5 | 17 | 30,3 |
+| › | 1 500 000 à 3 000 000 euros | 1 | 2,1 | 14 | 3,0 | 12 | -4,0 | 11 | -2,2 |
+| › | Plus de 3 000 000 euros | 1 | 0,2 | 44 | 4,3 | 31 | 0,6 | 32 | 9,3 |
+|  | Selon l'ancienneté de la déclaration d'activité (en %) |  |  |  |  |  |  |  |  |
+| › | Moins de 3 ans | 33 | 13,9 | 9 | 8,2 | 12 | 9,8 | 9 | 4,0 |
+| › | Entre 3 et 10 ans | 37 | 3,4 | 30 | 0,4 | 34 | 0,0 | 31 | 5,0 |
+| › | 11 ans et plus | 30 | 3,7 | 61 | 4,7 | 54 | 2,1 | 60 | 3,6 |
 
 (1) - Ressources pour les prestataires publics ou parapublics
 

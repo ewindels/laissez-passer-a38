@@ -1269,15 +1269,15 @@ Source : MAEDI.
 <!-- tableau id=p066-t265 pages=66 -->
 \5. Les dépenses d’intervention du programme 151 en 2016
 
-| Catégorie | Liste | 2016 › AE (en M€) | 2016 › AE (en M€) | 2016 › CP (en M€) | 2016 › CP (en M€) |
-| --- | --- | --- | --- | --- | --- |
-| P151 |  |  |  |  |  |
-| Dépenses discrétionnaires |  |  |  |  |  |
-| › Aide à la scolarité |  |  | 87,26 |  | 87,26 |
-| › Aides sociales |  |  | 13,27 |  | 13,27 |
-| › Autres (rapatriements, CFE, CMS, OLES, RP, etc.) |  |  | 2,4 |  | 2,45 |
-| Total |  |  | 102,93 |  | 102,98 |
-| Total des dépenses d'intervention P151 |  |  | 102,93 |  | 102,98 |
+| Catégorie | Liste | 2016 › AE (en M€) | 2016 › CP (en M€) |
+| --- | --- | --- | --- |
+| P151 |  |  |  |
+| Dépenses discrétionnaires |  |  |  |
+| › Aide à la scolarité |  | 87,26 | 87,26 |
+| › Aides sociales |  | 13,27 | 13,27 |
+| › Autres (rapatriements, CFE, CMS, OLES, RP, etc.) |  | 2,4 | 2,45 |
+| Total |  | 102,93 | 102,98 |
+| Total des dépenses d'intervention P151 |  | 102,93 | 102,98 |
 <!-- /tableau -->
 
 Source : MAEDI.

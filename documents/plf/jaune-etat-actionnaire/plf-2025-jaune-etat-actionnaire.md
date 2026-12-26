@@ -748,16 +748,16 @@ un impact contenu sur les notations des sociétés de portefeuille, même si cel
 <!-- tableau id=p033-t288 pages=33 -->
 Figure 9. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 30 juin 2024
 
-| SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EDF | BB- | 4 |  | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
-| Groupe La Poste | BBB | 3 |  | A | - | - | - | BBB+ | 3 | A+ |
-| Orano | BB- | 3 |  | BBB- | - | - | - | - | - | - |
-| Airbus | A | - |  | A | A3 | 1 | A2 | A- | - | A- |
-| Thales | A- | - |  | A- | Baa1 | 2 | A2 | - | - | - |
-| Orange | BBB+ | - |  | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
-| RATP | - | - |  | - | A2 | 3 | Aa2 | - | Même notation que l’État français | AA- |
-| Bpifrance | - | - |  | - | - | Même notation que l’État français | Aa2 | - | Même notation que l’État français | AA- |
+| SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EDF | BB- | 4 | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
+| Groupe La Poste | BBB | 3 | A | - | - | - | BBB+ | 3 | A+ |
+| Orano | BB- | 3 | BBB- | - | - | - | - | - | - |
+| Airbus | A | - | A | A3 | 1 | A2 | A- | - | A- |
+| Thales | A- | - | A- | Baa1 | 2 | A2 | - | - | - |
+| Orange | BBB+ | - | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
+| RATP | - | - | - | A2 | 3 | Aa2 | - | Même notation que l’État français | AA- |
+| Bpifrance | - | - | - | - | Même notation que l’État français | Aa2 | - | Même notation que l’État français | AA- |
 <!-- /tableau -->
 
 * A noter que les critères pour accorder le soutien de l’État varient en fonction des agences, expliquant ainsi des différences notables entre les participations de l’APE.
@@ -4301,18 +4301,18 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- tableau id=p140-t494 pages=140 -->
-| Entreprises | Taux de féminisation des administrateurs | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
-| --- | --- | --- | --- | --- |
-| AIRBUS |  | 42 % | Non applicable | Droit NL |
-| › ADP |  | 42 % | AG 2017 | code de commerce 40 % |
-| › AIR FRANCE-KLM |  | 47 % | AG 2017 | code de commerce 40 % |
-| › ERAMET |  | 41 % | AG 2017 | code de commerce 40 % |
-| › ENGIE |  | 55 % | AG 2017 | code de commerce 40 % |
-| › FDJ |  | 50 % | AG 2017 | code de commerce 40 % |
-| › ORANGE |  | 42 % | AG 2017 | code de commerce 40 % |
-| › RENAULT |  | 33 % | AG 2017 | code de commerce 40 % |
-| › SAFRAN |  | 42 % | AG 2017 | code de commerce 40 % |
-| › THALES |  | 43 % | AG 2017 | code de commerce 40 % |
+| Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
+| --- | --- | --- | --- |
+| AIRBUS | 42 % | Non applicable | Droit NL |
+| › ADP | 42 % | AG 2017 | code de commerce 40 % |
+| › AIR FRANCE-KLM | 47 % | AG 2017 | code de commerce 40 % |
+| › ERAMET | 41 % | AG 2017 | code de commerce 40 % |
+| › ENGIE | 55 % | AG 2017 | code de commerce 40 % |
+| › FDJ | 50 % | AG 2017 | code de commerce 40 % |
+| › ORANGE | 42 % | AG 2017 | code de commerce 40 % |
+| › RENAULT | 33 % | AG 2017 | code de commerce 40 % |
+| › SAFRAN | 42 % | AG 2017 | code de commerce 40 % |
+| › THALES | 43 % | AG 2017 | code de commerce 40 % |
 <!-- /tableau -->
 
 <!-- p. 141 -->

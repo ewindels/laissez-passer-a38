@@ -4331,23 +4331,23 @@ En 2023, les structures des urgences accueillent chacune, en moyenne, 30 400 pa
 <!-- tableau id=p139-t222 pages=139 -->
 Tableau 2  Nombre de passages aux urgences selon le statut et l’autorisation en 2023
 
-| Établissements publics › Évolution 2023 2022-2023 (en %) | Établissements privés à but non lucratif › 2023 | Établissements privés à but non lucratif › Évolution 2022-2023 (en %) |  |  | Établissements privés à but lucratif | Établissements privés à but lucratif › 2023 | Établissements privés à but lucratif › Évolution 2022-2023 (en %) | Établissements privés à but lucratif › Évolution 2022-2023 (en %) |  | Ensemble › 2023 | Ensemble › Évolution 2022-2023 (en %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Structures 11 332 488 -3,5 générales | 851 670 | 1,9 |  |  | 2 | 845 691 |  | -1,7 | 15 | 029 849 | -2,8 |
-| Structures 592 246 -8,7 pédiatriques | 50 475 | -13,8 |  |  |  | 0 |  | - |  | 642 721 | -9,1 |
-| Structures générales et 4 986 291 -4,3 pédiatriques, | 153 238 | -5,2 |  |  |  | 0 |  | - | 5 | 139 529 | -4,4 |
-| dont : |  |  |  |  |  |  |  |  |  |  |  |
-| urgences 3 443 075 -0,9 générales | 92 354 | -2,2 |  |  |  | 0 |  | - | 3 | 535 429 | -0,9 |
-| urgences 1 543 216 -11,3 pédiatriques | 60 884 | -9,5 |  |  |  | 0 |  | - | 1 | 604 100 | -11,2 |
-| Ensemble 16 911 025 -3,9 | 1 055 383 | -0,1 |  |  | 2 | 845 691 |  | -1,7 | 20 | 812 099 | -3,4 |
-| Champ > France (incluant Saint-Martin et Saint-Barthélemy), y |  |  | compris le SSA. |  |  |  |  |  |  |  |  |
-| Graphique 1 Évolution du nombre de passages |  |  |  | annuels aux urgences |  |  |  |  |  | depuis | 1996 |
-| France métropolitaine hors En millions 25 |  | SSA |  | France y compris |  |  |  | le SSA |  |  |  |
-| 20 |  |  |  |  |  |  |  |  |  |  |  |
-| 15 |  |  |  |  |  |  |  |  |  |  |  |
-| 10 |  |  |  |  |  |  |  |  |  |  |  |
-| 5 |  |  |  |  |  |  |  |  |  |  |  |
-| 0 |  |  |  |  |  |  |  |  |  |  |  |
+| Établissements publics › Évolution 2023 2022-2023 (en %) | Établissements privés à but non lucratif › 2023 | Établissements privés à but non lucratif › Évolution 2022-2023 (en %) |  |  | Établissements privés à but lucratif | Établissements privés à but lucratif › 2023 | Établissements privés à but lucratif › Évolution 2022-2023 (en %) |  | Ensemble › 2023 | Ensemble › Évolution 2022-2023 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Structures 11 332 488 -3,5 générales | 851 670 | 1,9 |  |  | 2 | 845 691 | -1,7 | 15 | 029 849 | -2,8 |
+| Structures 592 246 -8,7 pédiatriques | 50 475 | -13,8 |  |  |  | 0 | - |  | 642 721 | -9,1 |
+| Structures générales et 4 986 291 -4,3 pédiatriques, | 153 238 | -5,2 |  |  |  | 0 | - | 5 | 139 529 | -4,4 |
+| dont : |  |  |  |  |  |  |  |  |  |  |
+| urgences 3 443 075 -0,9 générales | 92 354 | -2,2 |  |  |  | 0 | - | 3 | 535 429 | -0,9 |
+| urgences 1 543 216 -11,3 pédiatriques | 60 884 | -9,5 |  |  |  | 0 | - | 1 | 604 100 | -11,2 |
+| Ensemble 16 911 025 -3,9 | 1 055 383 | -0,1 |  |  | 2 | 845 691 | -1,7 | 20 | 812 099 | -3,4 |
+| Champ > France (incluant Saint-Martin et Saint-Barthélemy), y |  |  | compris le SSA. |  |  |  |  |  |  |  |
+| Graphique 1 Évolution du nombre de passages |  |  |  | annuels aux urgences |  |  |  |  | depuis | 1996 |
+| France métropolitaine hors En millions 25 |  | SSA |  | France y compris |  |  | le SSA |  |  |  |
+| 20 |  |  |  |  |  |  |  |  |  |  |
+| 15 |  |  |  |  |  |  |  |  |  |  |
+| 10 |  |  |  |  |  |  |  |  |  |  |
+| 5 |  |  |  |  |  |  |  |  |  |  |
+| 0 |  |  |  |  |  |  |  |  |  |  |
 
 Sources > DREES, SAE 2022-2023, traitements DREES.
 

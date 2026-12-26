@@ -3634,19 +3634,19 @@ Défini comme le revenu issu de la différence entre le prix de vente et le prix
 <!-- tableau id=p108-t107 pages=108 -->
 Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
 
-| Montant de la plus-value imposable | Montant de base de l'IR + › Prélèvements sociaux | Montant de la surtaxe | Montant de la surtaxe |
-| --- | --- | --- | --- |
-| De 0 à 50 000€ | 36,2% * PV |  | 0 |
-| De 50 001€ à 60 000€ | 36,2% * PV |  | 2% PV - (60 000 - PV) * 1/20 |
-| De 60 001€ à 100 000€ | 36,2% * PV |  | 2% PV |
-| De 100 001€ à 110 000€ | 36,2% * PV |  | 3% PV - (110 000 - PV) * 1/10 |
-| De 110 001€ à 150 000€ | 36,2% * PV |  | 3% PV |
-| De 150 001€ à 160 000€ | 36,2% * PV |  | 4% PV - (160 000 - PV) * 15/100 |
-| De 160 001€ à 200 000€ | 36,2% * PV |  | 4% PV |
-| De 200 001€ à 210 000€ | 36,2% * PV |  | 5% PV - (210 000 - PV) * 20/100 |
-| De 210 001€ à 250 000€ | 36,2% * PV |  | 5% PV |
-| De 250 001€ à 260 000€ | 36,2% * PV |  | 6% PV - (260 000 - PV) * 25/100 |
-| Supérieur à 260 001€ | 36,2% * PV |  | 6% PV |
+| Montant de la plus-value imposable | Montant de base de l'IR + › Prélèvements sociaux | Montant de la surtaxe |
+| --- | --- | --- |
+| De 0 à 50 000€ | 36,2% * PV | 0 |
+| De 50 001€ à 60 000€ | 36,2% * PV | 2% PV - (60 000 - PV) * 1/20 |
+| De 60 001€ à 100 000€ | 36,2% * PV | 2% PV |
+| De 100 001€ à 110 000€ | 36,2% * PV | 3% PV - (110 000 - PV) * 1/10 |
+| De 110 001€ à 150 000€ | 36,2% * PV | 3% PV |
+| De 150 001€ à 160 000€ | 36,2% * PV | 4% PV - (160 000 - PV) * 15/100 |
+| De 160 001€ à 200 000€ | 36,2% * PV | 4% PV |
+| De 200 001€ à 210 000€ | 36,2% * PV | 5% PV - (210 000 - PV) * 20/100 |
+| De 210 001€ à 250 000€ | 36,2% * PV | 5% PV |
+| De 250 001€ à 260 000€ | 36,2% * PV | 6% PV - (260 000 - PV) * 25/100 |
+| Supérieur à 260 001€ | 36,2% * PV | 6% PV |
 <!-- /tableau -->
 
 Source : Bulletin officiel des finances publiques

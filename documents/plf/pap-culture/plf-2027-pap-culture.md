@@ -1488,17 +1488,17 @@ Ces dépenses de dotation en fonds propres destinées aux dépenses d’investis
 <!-- tableau id=p049-t172 pages=49 -->
 02 – Architecture et sites patrimoniaux
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 43 494 060 | 39 682 349 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 18 735 597 | 18 734 810 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 352 815 | 352 028 | 0 |  | 0 |
-| › Subventions pour charges de service public | 18 382 782 | 18 382 782 | 0 |  | 0 |
-| › Dépenses d’investissement | 5 775 114 | 1 970 430 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 5 775 114 | 1 970 430 | 0 |  | 0 |
-| › Dépenses d’intervention | 18 983 349 | 18 977 109 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 18 983 349 | 18 977 109 | 0 |  | 0 |
-| Total | 43 494 060 | 39 682 349 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 43 494 060 | 39 682 349 | 0 | 0 |
+| › Dépenses de fonctionnement | 18 735 597 | 18 734 810 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 352 815 | 352 028 | 0 | 0 |
+| › Subventions pour charges de service public | 18 382 782 | 18 382 782 | 0 | 0 |
+| › Dépenses d’investissement | 5 775 114 | 1 970 430 | 0 | 0 |
+| › Subventions pour charges d'investissement | 5 775 114 | 1 970 430 | 0 | 0 |
+| › Dépenses d’intervention | 18 983 349 | 18 977 109 | 0 | 0 |
+| › Transferts aux autres collectivités | 18 983 349 | 18 977 109 | 0 | 0 |
+| Total | 43 494 060 | 39 682 349 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministère de la Culture poursuit son action en faveur de l’architecture et du patrimoine urbain et paysager, dans le cadre du code du patrimoine et de la loi n° 77-2 du 3 janvier 1977 sur l’architecture. Elle s’appuie également sur la stratégie nationale pour l’architecture élaborée en 2015 et renouvelée en 2025 (SNA 2, 2025-2029), dans une optique très opérationnelle et visant à accorder notamment toute sa place aux enjeux des transitions écologiques. L’action du ministère en matière d’architecture et de patrimoine urbain s’articule aussi avec l’ensemble des politiques publiques menées en matière de développement durable et de cadre de vie. Les services du ministère de la Culture collaborent ainsi avec les ministères chargés de l’urbanisme, du logement, de la transition écologique, de la cohésion des territoires et de l’économie.
@@ -1594,19 +1594,19 @@ Les crédits d’intervention de l’État sont également complétés par la mi
 <!-- tableau id=p053-t172 pages=53 -->
 03 – Patrimoine des musées de France
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 403 798 135 | 454 568 260 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 331 605 421 | 337 079 318 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 24 844 140 | 30 318 037 | 0 |  | 0 |
-| › Subventions pour charges de service public | 306 761 281 | 306 761 281 | 0 |  | 0 |
-| › Dépenses d’investissement | 36 353 925 | 72 065 993 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 13 820 778 | 14 202 922 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 22 533 147 | 57 863 071 | 0 |  | 0 |
-| › Dépenses d’intervention | 35 838 789 | 45 422 949 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 22 000 000 | 33 589 344 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 13 838 789 | 11 833 605 | 0 |  | 0 |
-| Total | 403 798 135 | 454 568 260 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 403 798 135 | 454 568 260 | 0 | 0 |
+| › Dépenses de fonctionnement | 331 605 421 | 337 079 318 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 24 844 140 | 30 318 037 | 0 | 0 |
+| › Subventions pour charges de service public | 306 761 281 | 306 761 281 | 0 | 0 |
+| › Dépenses d’investissement | 36 353 925 | 72 065 993 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 13 820 778 | 14 202 922 | 0 | 0 |
+| › Subventions pour charges d'investissement | 22 533 147 | 57 863 071 | 0 | 0 |
+| › Dépenses d’intervention | 35 838 789 | 45 422 949 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 22 000 000 | 33 589 344 | 0 | 0 |
+| › Transferts aux autres collectivités | 13 838 789 | 11 833 605 | 0 | 0 |
+| Total | 403 798 135 | 454 568 260 | 0 | 0 |
 <!-- /tableau -->
 
 La politique menée en faveur des musées s’inscrit dans le cadre des dispositions du code du patrimoine qui fixent un cadre commun à tous les musées ayant reçu l’appellation « Musée de France ». En 2027, les trois axes structurants qui relient les musées aux priorités ministérielles sont donc de nouveau pleinement réaffirmés : l’attention portée à tous les publics, l’insertion des musées dans tous les territoires, leur rôle majeur dans l’éducation artistique et culturelle. Les actions qui seront entreprises ou poursuivies en 2027 viseront à inscrire systématiquement les musées de France dans cette dynamique, soit directement via les opérateurs du ministère de la Culture soit, par l’intermédiaire des directions régionales des affaires culturelles (DRAC), auprès des musées territoriaux. La conservation des collections à des fins d’étude, de présentation au public et de transmission aux générations futures constitue le cœur de la mission des musées. L’État a trois priorités en matière de gestion des collections :
@@ -1759,18 +1759,18 @@ Par ailleurs, ces subventions permettent également de soutenir les musées terr
 <!-- tableau id=p058-t604 pages=58 -->
 04 – Patrimoine archivistique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 36 350 394 | 50 472 594 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 16 498 150 | 13 921 009 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 16 334 950 | 13 757 809 | 0 |  | 0 |
-| › Subventions pour charges de service public | 163 200 | 163 200 | 0 |  | 0 |
-| › Dépenses d’investissement | 11 681 512 | 28 381 947 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 11 681 512 | 28 381 947 | 0 |  | 0 |
-| › Dépenses d’intervention | 8 170 732 | 8 169 638 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 6 744 668 | 6 744 668 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 426 064 | 1 424 970 | 0 |  | 0 |
-| Total | 36 350 394 | 50 472 594 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 36 350 394 | 50 472 594 | 0 | 0 |
+| › Dépenses de fonctionnement | 16 498 150 | 13 921 009 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 16 334 950 | 13 757 809 | 0 | 0 |
+| › Subventions pour charges de service public | 163 200 | 163 200 | 0 | 0 |
+| › Dépenses d’investissement | 11 681 512 | 28 381 947 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 11 681 512 | 28 381 947 | 0 | 0 |
+| › Dépenses d’intervention | 8 170 732 | 8 169 638 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 6 744 668 | 6 744 668 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 426 064 | 1 424 970 | 0 | 0 |
+| Total | 36 350 394 | 50 472 594 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1868,18 +1868,18 @@ Les dépenses d’intervention s’élèvent à 8,2 M€ en AE et CP.
 <!-- tableau id=p062-t172 pages=62 -->
 08 – Acquisition et enrichissement des collections publiques
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 10 097 271 | 10 080 386 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 48 000 | 48 000 | 0 |  | 0 |
-| › Subventions pour charges de service public | 48 000 | 48 000 | 0 |  | 0 |
-| › Dépenses d’investissement | 5 528 185 | 5 515 981 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 453 564 | 2 448 088 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 3 074 621 | 3 067 893 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 521 086 | 4 516 405 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 836 846 | 2 832 165 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 1 684 240 | 1 684 240 | 0 |  | 0 |
-| Total | 10 097 271 | 10 080 386 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 10 097 271 | 10 080 386 | 0 | 0 |
+| › Dépenses de fonctionnement | 48 000 | 48 000 | 0 | 0 |
+| › Subventions pour charges de service public | 48 000 | 48 000 | 0 | 0 |
+| › Dépenses d’investissement | 5 528 185 | 5 515 981 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 453 564 | 2 448 088 | 0 | 0 |
+| › Subventions pour charges d'investissement | 3 074 621 | 3 067 893 | 0 | 0 |
+| › Dépenses d’intervention | 4 521 086 | 4 516 405 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 836 846 | 2 832 165 | 0 | 0 |
+| › Transferts aux autres collectivités | 1 684 240 | 1 684 240 | 0 | 0 |
+| Total | 10 097 271 | 10 080 386 | 0 | 0 |
 <!-- /tableau -->
 
 L’enrichissement des collections est mis au service de la connaissance et de l’étude du patrimoine. Il contribue à assurer, sur l’ensemble du territoire national, l’accès du plus large public aux œuvres du patrimoine de la France et de l’humanité dans toute la diversité de la création. Il participe à la circulation croissante des œuvres d’art, entre les institutions françaises, notamment à travers les prêts et les dépôts des musées nationaux vers les musées de France territoriaux et dans le cadre de réseaux internationaux. Il contribue ainsi au rayonnement des collections publiques françaises. L’État a également pour objectif de maintenir sur le territoire français des trésors nationaux, en réglementant la circulation des biens culturels qui sortent de France, sans pour autant entraver le développement du marché de l’art en France. À cet égard, la procédure de contrôle à l’exportation des biens culturels, qui donne lieu à la délivrance d’autorisations, principalement le certificat d’exportation, fait actuellement l’objet d’un projet informatique de dématérialisation afin d’en accroître l’efficience et de simplifier les démarches des usagers, qui sont en grande majorité des professionnels.
@@ -1956,19 +1956,19 @@ Les dépenses d’intervention s’élèvent à 4,5 M€ en AE et CP et permette
 <!-- tableau id=p065-t172 pages=65 -->
 09 – Patrimoine archéologique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 166 696 956 | 165 011 987 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 98 930 938 | 98 981 010 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 296 857 | 3 346 929 | 0 |  | 0 |
-| › Subventions pour charges de service public | 95 634 081 | 95 634 081 | 0 |  | 0 |
-| › Dépenses d’investissement | 4 460 048 | 4 258 426 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 2 800 000 | 2 800 000 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 1 660 048 | 1 458 426 | 0 |  | 0 |
-| › Dépenses d’intervention | 63 305 970 | 61 772 551 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 27 982 449 | 26 522 111 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 35 323 521 | 35 250 440 | 0 |  | 0 |
-| Total | 166 696 956 | 165 011 987 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 166 696 956 | 165 011 987 | 0 | 0 |
+| › Dépenses de fonctionnement | 98 930 938 | 98 981 010 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 296 857 | 3 346 929 | 0 | 0 |
+| › Subventions pour charges de service public | 95 634 081 | 95 634 081 | 0 | 0 |
+| › Dépenses d’investissement | 4 460 048 | 4 258 426 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 2 800 000 | 2 800 000 | 0 | 0 |
+| › Subventions pour charges d'investissement | 1 660 048 | 1 458 426 | 0 | 0 |
+| › Dépenses d’intervention | 63 305 970 | 61 772 551 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 27 982 449 | 26 522 111 | 0 | 0 |
+| › Transferts aux autres collectivités | 35 323 521 | 35 250 440 | 0 | 0 |
+| Total | 166 696 956 | 165 011 987 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministère de la Culture poursuit une double mission en matière de patrimoine archéologique :
@@ -4171,20 +4171,20 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 <!-- tableau id=p132-t213 pages=132 -->
 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 797 442 031 | 737 589 245 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 276 665 942 | 276 665 942 | 0 |  | 0 |
-| › Subventions pour charges de service public | 276 665 942 | 276 665 942 | 0 |  | 0 |
-| › Dépenses d’investissement | 85 015 799 | 27 023 021 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 71 387 799 | 13 395 021 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 13 628 000 | 13 628 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 435 760 290 | 433 900 282 | 0 |  | 0 |
-| › Transferts aux ménages | 697 216 | 650 850 | 0 |  | 0 |
-| › Transferts aux entreprises | 98 438 249 | 99 319 775 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 52 116 931 | 46 514 110 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 284 507 894 | 287 415 547 | 0 |  | 0 |
-| Total | 797 442 031 | 737 589 245 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 797 442 031 | 737 589 245 | 0 | 0 |
+| › Dépenses de fonctionnement | 276 665 942 | 276 665 942 | 0 | 0 |
+| › Subventions pour charges de service public | 276 665 942 | 276 665 942 | 0 | 0 |
+| › Dépenses d’investissement | 85 015 799 | 27 023 021 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 71 387 799 | 13 395 021 | 0 | 0 |
+| › Subventions pour charges d'investissement | 13 628 000 | 13 628 000 | 0 | 0 |
+| › Dépenses d’intervention | 435 760 290 | 433 900 282 | 0 | 0 |
+| › Transferts aux ménages | 697 216 | 650 850 | 0 | 0 |
+| › Transferts aux entreprises | 98 438 249 | 99 319 775 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 52 116 931 | 46 514 110 | 0 | 0 |
+| › Transferts aux autres collectivités | 284 507 894 | 287 415 547 | 0 | 0 |
+| Total | 797 442 031 | 737 589 245 | 0 | 0 |
 <!-- /tableau -->
 
 Dans le champ du spectacle vivant, l’action de l’État vise à articuler les objectifs suivants conformément aux dispositions prévues dans la loi n° 2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) :
@@ -4430,20 +4430,20 @@ Ces crédits permettront de financer des opérations telles que l’acquisition 
 <!-- tableau id=p139-t408 pages=139 -->
 02 – Soutien à la création, à la production et à la diffusion des arts visuels
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 152 070 453 | 155 650 124 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 67 471 920 | 67 471 920 | 0 |  | 0 |
-| › Subventions pour charges de service public | 67 471 920 | 67 471 920 | 0 |  | 0 |
-| › Dépenses d’investissement | 24 391 891 | 29 871 562 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 17 676 891 | 23 156 562 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 6 715 000 | 6 715 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 60 206 642 | 58 306 642 | 0 |  | 0 |
-| › Transferts aux ménages | 258 888 | 262 380 | 0 |  | 0 |
-| › Transferts aux entreprises | 11 963 060 | 12 209 411 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 8 103 814 | 5 521 639 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 39 880 880 | 40 313 212 | 0 |  | 0 |
-| Total | 152 070 453 | 155 650 124 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 152 070 453 | 155 650 124 | 0 | 0 |
+| › Dépenses de fonctionnement | 67 471 920 | 67 471 920 | 0 | 0 |
+| › Subventions pour charges de service public | 67 471 920 | 67 471 920 | 0 | 0 |
+| › Dépenses d’investissement | 24 391 891 | 29 871 562 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 17 676 891 | 23 156 562 | 0 | 0 |
+| › Subventions pour charges d'investissement | 6 715 000 | 6 715 000 | 0 | 0 |
+| › Dépenses d’intervention | 60 206 642 | 58 306 642 | 0 | 0 |
+| › Transferts aux ménages | 258 888 | 262 380 | 0 | 0 |
+| › Transferts aux entreprises | 11 963 060 | 12 209 411 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 8 103 814 | 5 521 639 | 0 | 0 |
+| › Transferts aux autres collectivités | 39 880 880 | 40 313 212 | 0 | 0 |
+| Total | 152 070 453 | 155 650 124 | 0 | 0 |
 <!-- /tableau -->
 
 La création contemporaine dans le secteur des arts visuels est un vecteur essentiel d’émancipation individuelle et collective ainsi qu’un facteur de cohésion sociale. C’est un secteur économique à forte valeur ajoutée, porteur d’innovation, de créativité, d’emplois et d’attractivité.
@@ -4647,13 +4647,13 @@ b) Opérations inscrites hors CPER et hors CCT : 6,66 M€ en AE et 5,59 M€ en
 <!-- tableau id=p146-t172 pages=146 -->
 06 – Soutien à l'emploi et structurations des professions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 69 719 160 | 69 719 160 | 0 |  | 0 |
-| › Dépenses d’intervention | 69 719 160 | 69 719 160 | 0 |  | 0 |
-| › Transferts aux entreprises | 64 000 000 | 64 000 000 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 5 719 160 | 5 719 160 | 0 |  | 0 |
-| Total | 69 719 160 | 69 719 160 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 69 719 160 | 69 719 160 | 0 | 0 |
+| › Dépenses d’intervention | 69 719 160 | 69 719 160 | 0 | 0 |
+| › Transferts aux entreprises | 64 000 000 | 64 000 000 | 0 | 0 |
+| › Transferts aux autres collectivités | 5 719 160 | 5 719 160 | 0 | 0 |
+| Total | 69 719 160 | 69 719 160 | 0 | 0 |
 <!-- /tableau -->
 
 Le ministère de la Culture mène une action en faveur de l’emploi dans le secteur culturel à travers différents dispositifs :
@@ -6323,20 +6323,20 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- tableau id=p195-t213 pages=195 -->
 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 311 781 592 | 310 172 666 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 164 142 348 | 164 142 348 | 0 |  | 0 |
-| › Subventions pour charges de service public | 164 142 348 | 164 142 348 | 0 |  | 0 |
-| › Dépenses d’investissement | 31 627 463 | 28 708 096 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 24 431 559 | 22 260 594 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 1 537 037 | 788 635 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 5 658 867 | 5 658 867 | 0 |  | 0 |
-| › Dépenses d’intervention | 116 011 781 | 117 322 222 | 0 |  | 0 |
-| › Transferts aux ménages | 40 850 065 | 40 850 065 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 33 717 242 | 35 027 683 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 41 444 474 | 41 444 474 | 0 |  | 0 |
-| Total | 311 781 592 | 310 172 666 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 311 781 592 | 310 172 666 | 0 | 0 |
+| › Dépenses de fonctionnement | 164 142 348 | 164 142 348 | 0 | 0 |
+| › Subventions pour charges de service public | 164 142 348 | 164 142 348 | 0 | 0 |
+| › Dépenses d’investissement | 31 627 463 | 28 708 096 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 24 431 559 | 22 260 594 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 1 537 037 | 788 635 | 0 | 0 |
+| › Subventions pour charges d'investissement | 5 658 867 | 5 658 867 | 0 | 0 |
+| › Dépenses d’intervention | 116 011 781 | 117 322 222 | 0 | 0 |
+| › Transferts aux ménages | 40 850 065 | 40 850 065 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 33 717 242 | 35 027 683 | 0 | 0 |
+| › Transferts aux autres collectivités | 41 444 474 | 41 444 474 | 0 | 0 |
+| Total | 311 781 592 | 310 172 666 | 0 | 0 |
 <!-- /tableau -->
 
 Organisés en réseaux par filière, les 97 établissements d’enseignement supérieur culture (ESC), accueillent environ 37 000 étudiants et les forment à des métiers et des pratiques diversifiés relevant des domaines des arts visuels, du spectacle vivant, de l’audiovisuel, du design, du patrimoine, de l’architecture et du paysage. L’ESC fait actuellement face à de multiples enjeux qui nécessitent une capacité d’adaptation constante : concurrence internationale, qualité des formations et évolution des métiers, enjeux écologiques et numériques, insertion professionnelle et personnalisation des parcours. Pour répondre à ces enjeux, l’action 1 du programme 361 dédiée au financement des acteurs de l’enseignement supérieur culture s’attachera en 2027 à mettre en œuvre la stratégie ministérielle de l’enseignement supérieur culture 2024-2029, validée par le Conseil national de l’enseignement supérieur et de la recherche artistiques et culturels (CNESERAC) le 27 juin 2024. Cette dernière est structurée autour des 5 axes suivants :
@@ -6883,18 +6883,18 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 <!-- tableau id=p215-t224 pages=215 -->
 04 – Recherche culturelle et culture scientifique et technique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 128 314 809 | 125 496 408 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 108 090 111 | 107 528 133 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 2 346 855 | 1 784 877 | 0 |  | 0 |
-| › Subventions pour charges de service public | 105 743 256 | 105 743 256 | 0 |  | 0 |
-| › Dépenses d’investissement | 15 799 330 | 13 542 907 | 0 |  | 0 |
-| › Dépenses pour immobilisations corporelles de l’État | 451 140 | 513 499 | 0 |  | 0 |
-| › Subventions pour charges d'investissement | 15 348 190 | 13 029 408 | 0 |  | 0 |
-| › Dépenses d’intervention | 4 425 368 | 4 425 368 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 4 425 368 | 4 425 368 | 0 |  | 0 |
-| Total | 128 314 809 | 125 496 408 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 128 314 809 | 125 496 408 | 0 | 0 |
+| › Dépenses de fonctionnement | 108 090 111 | 107 528 133 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 2 346 855 | 1 784 877 | 0 | 0 |
+| › Subventions pour charges de service public | 105 743 256 | 105 743 256 | 0 | 0 |
+| › Dépenses d’investissement | 15 799 330 | 13 542 907 | 0 | 0 |
+| › Dépenses pour immobilisations corporelles de l’État | 451 140 | 513 499 | 0 | 0 |
+| › Subventions pour charges d'investissement | 15 348 190 | 13 029 408 | 0 | 0 |
+| › Dépenses d’intervention | 4 425 368 | 4 425 368 | 0 | 0 |
+| › Transferts aux autres collectivités | 4 425 368 | 4 425 368 | 0 | 0 |
+| Total | 128 314 809 | 125 496 408 | 0 | 0 |
 <!-- /tableau -->
 
 Les crédits de l’action 4 du programme 361 s’élèvent en 2027 à 128,31 M€ en AE et 125,50 M€ en CP, et se répartissent comme suit :

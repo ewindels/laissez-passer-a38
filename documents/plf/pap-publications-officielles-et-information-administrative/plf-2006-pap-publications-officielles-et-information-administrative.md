@@ -174,18 +174,18 @@ Section des opérations courantes
 <!-- tableau id=p008-t373 pages=8 -->
 Section des opérations en capital
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | Reprise du résultat d’exploitation Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.736.965 5.736.965 5.736.965 |  | 11.605.760 | \+5.868.795 644.598 +6.513.393 5.868.795 |
-|  | 9800 |  |  |  |  |  |
-|  | 9300 |  |  |  |  |  |
-|  | 9700 |  |  |  |  |  |
-|  | 9900 |  |  |  |  |  |
-|  |  |  |  |  | 644.598 |  |
-|  | Totaux recettes brutes en capital |  |  |  | 12.250.358 |  |
-|  | A déduire : |  |  |  |  |  |
-|  | Reprise du résultat d’exploitation |  |  |  | 11.605.760 |  |
-|  | Totaux recettes nettes en capital |  |  | 0 | 644.598 | \+644.598 |
+| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
+| --- | --- | --- | --- | --- | --- |
+|  | Reprise du résultat d’exploitation Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.736.965 5.736.965 5.736.965 |  | 11.605.760 | \+5.868.795 644.598 +6.513.393 5.868.795 |
+| 9800 |  |  |  |  |  |
+| 9300 |  |  |  |  |  |
+| 9700 |  |  |  |  |  |
+| 9900 |  |  |  |  |  |
+|  |  |  |  | 644.598 |  |
+| Totaux recettes brutes en capital |  |  |  | 12.250.358 |  |
+| A déduire : |  |  |  |  |  |
+| Reprise du résultat d’exploitation |  |  |  | 11.605.760 |  |
+| Totaux recettes nettes en capital |  |  | 0 | 644.598 | \+644.598 |
 <!-- /tableau -->
 
 Totaux recettes nettes du budget annexe 157.927.066 171.181.902 +13.254.836
@@ -293,10 +293,10 @@ Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 <!-- tableau id=p012-t153 pages=12 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Journaux officiels |  | 170.421.902 |  | 171.181.902 | 574 |
-|  | Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 170.421.902 |  | 171.181.902 |  | 574 |
+| Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- |
+| Journaux officiels |  | 170.421.902 |  | 171.181.902 | 574 |
+| Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 170.421.902 |  | 171.181.902 |  | 574 |
 <!-- /tableau -->
 
 ### Récapitulation des crédits par section et programme
@@ -304,12 +304,12 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p012-t309 pages=12 -->
 Récapitulation des crédits par section et programme
 
-| Section / programme | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Crédits de paiement pour 2006 |
-| --- | --- | --- | --- |
-| Section des opérations courantes Journaux officiels 158.931.544 158.931.544 |  |  |  |
-| Totaux hors résultat d’exploitation 158.931.544 158.931.544 |  |  |  |
-| Section des opérations en capital Journaux officiels 11.490.358 12.250.358 |  |  |  |
-| Totaux hors variation du fonds de roulement 11.490.358 12.250.358 |  |  |  |
+| Section / programme | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 |
+| --- | --- | --- |
+| Section des opérations courantes Journaux officiels 158.931.544 158.931.544 |  |  |
+| Totaux hors résultat d’exploitation 158.931.544 158.931.544 |  |  |
+| Section des opérations en capital Journaux officiels 11.490.358 12.250.358 |  |  |
+| Totaux hors variation du fonds de roulement 11.490.358 12.250.358 |  |  |
 <!-- /tableau -->
 
 12
@@ -977,13 +977,13 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p034-t466 pages=34 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A+ |  |  | 3 | 3 |  | 0 |  |
-| Catégorie A |  |  | 141 | 140 |  | -1 |  |
-| Catégorie B |  |  | 98 | 95 |  | -3 |  |
-| Catégorie C |  |  | 348 | 336 |  | -12 |  |
-|  | Total |  | 590 | 574 |  | -16 |  |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | 3 | 3 | 0 |  |
+| Catégorie A |  |  | 141 | 140 | -1 |  |
+| Catégorie B |  |  | 98 | 95 | -3 |  |
+| Catégorie C |  |  | 348 | 336 | -12 |  |
+|  | Total |  | 590 | 574 | -16 |  |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -1970,11 +1970,11 @@ DÉPENSES D’IMMOBILIER
 <!-- tableau id=p053-t339 pages=53 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 170.421.902 |  | 170.381.902 |  | 40.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.830.000 |  | 800.000 |  | 10.030.000 |
-|  | Total pour le programme | 181.251.902 |  | 171.181.902 |  | 10.070.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 170.421.902 |  | 170.381.902 | 40.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.830.000 |  | 800.000 | 10.030.000 |
+|  | Total pour le programme | 181.251.902 |  | 171.181.902 | 10.070.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

@@ -1658,12 +1658,12 @@ Source : CADES. (p) : montants prévisionnels. Le montant de la dette amortie ch
 Finalité : ce sous-indicateur permet d’apprécier l’évolution de la durée nécessaire à l’amortissement complet de la dette sociale dont le refinancement a été confié à la CADES. Résultats : les estimations de la CADES relatives à la durée d’amortissement de la dette sociale transférée sont présentées dans le tableau suivant :
 
 <!-- tableau id=p072-t251 pages=72 -->
-|  |  | 5% des scénarios les plus favorables | Scénario médian | 5% des scénarios les plus défavorables | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- |
-| Date d’extinction | Hors reprise de dette du PLFSS 2011 | Avant 2020 | 2021 | 2023 au plus tôt |  | Allongement de |
-|  |  |  |  |  |  | la durée inférieur ou égal |
-| › | Avec reprise de dette du PLFSS 2011 | Avant 2023 | 2025 | 2028 au plus tôt |  |  |
-|  |  |  |  |  |  | à 4 ans dans le scénario médian |
+|  |  | 5% des scénarios les plus favorables | Scénario médian | 5% des scénarios les plus défavorables | Objectif |
+| --- | --- | --- | --- | --- | --- |
+| Date d’extinction | Hors reprise de dette du PLFSS 2011 | Avant 2020 | 2021 | 2023 au plus tôt | Allongement de |
+|  |  |  |  |  | la durée inférieur ou égal |
+| › | Avec reprise de dette du PLFSS 2011 | Avant 2023 | 2025 | 2028 au plus tôt |  |
+|  |  |  |  |  | à 4 ans dans le scénario médian |
 <!-- /tableau -->
 
 Source : CADES. Lecture : après reprise de dette programmée dans le PLFSS pour 2011, dans le scénario médian, la CADES aura intégralement amorti en 2025 la dette dont le refinancement lui a été confié. Si l’on ne considère que les 5 % de scénarios d’amortissement les plus favorables, la date d’extinction de la CADES interviendra au plus tard en 2023. Dans le cas des 5 % de scénarios les plus défavorables, cette date est repoussée à 2028 au plus tôt. Depuis la loi organique du 2 août 2005 et la décision n° 2005-519 DC du 29 juillet 2005 du Conseil constitutionnel, aucune nouvelle dette ne peut être transférée à la CADES sans être accompagnée d’une recette supplémentaire permettant de ne pas accroître la durée d’amortissement de la dette sociale. Néanmoins, le projet de loi organique relatif à la gestion de la dette sociale adopté par le Sénat le 13 septembre 2010 prévoit que la loi de financement de la sécurité sociale pour 2011 pourra, par dérogation à ce principe général, prévoir des transferts de dette à la CADES conduisant à l’allongement de sa durée de vie, dans la limite de quatre années. Le tableau fait apparaître que, après prise en compte des paramètres de la reprise de dette prévue dans le PLFSS pour 2011, le nouveau cadre organique est bien respecté : en effet, la reprise de dette conduit, dans le scénario médian, à décaler de 4 années la date prévisionnelle d’extinction de la CADES, qui passe de 2021 à 2025. Construction de l’indicateur : la CADES présente au passif de son bilan une dette constituée d’un portefeuille d'instruments financiers souscrits par des investisseurs, et à l'actif de son bilan les ressources qui lui permettent de verser les intérêts et d’amortir cette dette. L'activité de la CADES la place en situation de risque d'inadéquation entre l’actif et le passif. Elle a donc élaboré un modèle de gestion actif-passif afin de déterminer une stratégie optimale d’amortissement de la dette. Celui-ci procède en deux étapes :
@@ -1711,11 +1711,11 @@ Précisions méthodologiques : les montants d’exonération mentionnés pour un
 <!-- tableau id=p075-t188 pages=75 -->
 Résultats : le taux de couverture instantané des prestations est présenté ci-dessous :
 
-| Prestations (en Md€) | 2008 | 2009 | 2010 (p) | Moyenne 2008-2010 | Objectif | Objectif |
-| --- | --- | --- | --- | --- | --- | --- |
-| Coût des mesures(*) | 15,4 | 17,7 | 17,3 | 16,8 |  |  |
-| Versement de l'Etat (**) | 15,1 | 17,9 | 16,9 | 16,6 |  |  |
-| Taux de couverture global | 98% | 101% | 98% | 99% |  | 100% |
+| Prestations (en Md€) | 2008 | 2009 | 2010 (p) | Moyenne 2008-2010 | Objectif |
+| --- | --- | --- | --- | --- | --- |
+| Coût des mesures(*) | 15,4 | 17,7 | 17,3 | 16,8 |  |
+| Versement de l'Etat (**) | 15,1 | 17,9 | 16,9 | 16,6 |  |
+| Taux de couverture global | 98% | 101% | 98% | 99% | 100% |
 <!-- /tableau -->
 
 Source : DSS. Champ : régime général. (*) Montants des dépenses de prestations effectuées pour le compte de l’Etat au cours de cet exercice. (**) Montants des versements au régime général effectués par l'Etat au cours de l'exercice comprenant les versements sur la période complémentaire (en application de la loi de finances rectificative de l’année). (p) Montants prévisionnels, fondés sur les dotations de LFI pour 2009 affectées au régime général, et avant LFR 2010. Le taux de couverture instantané est passé de 98 % en 2008 à 101 % en 2009. Sur ce dernier exercice, les versements des crédits votés en loi de finances initiale ainsi que les crédits complémentaires votés en loi de finances rectificative ont permis de couvrir la totalité du coût des prestations. Le dépassement de la couverture globale des dépenses en 2009 est dû à l’avance de financement réalisée d’une part par le fonds national des solidarités actives, qui finance le RSA « chapeau », à la CNAF à hauteur de 0,2 Md€ et d’autre part à la CNAV pour le financement du revenu supplémentaire temporaire d’activité - RSTA - dans les DOM à hauteur de 0,1 Md€. Pour 2010, le taux de couverture de 98 % prend en compte les montants des dotations initiales votées en LFI ou retenues dans les états prévisionnels des recettes et des dépenses des fonds concernés. Ne sont pas prises en compte les opérations qui seront réalisées en fin de gestion (notamment des ouvertures de crédits en LFR). Construction de l’indicateur : cet indicateur rapproche les montants versés par l’Etat au titre du financement des prestations gérées pour le compte de l’Etat sur une année donnée (y compris les éventuels versements complémentaires en LFR de l’exercice pour les années antérieures) aux montants des dépenses réalisées par le régime général au titre de cette même année. Il reflète le niveau de remboursement instantané des prestations atteint (ou prévu pour l’année en cours). A ce titre, il n’intègre pas les opérations d’apurement de dettes anciennes (décidées au titre d’une année postérieurement à la dernière LFR de l’année). Ces opérations sont prises en compte dans le 3e sous-indicateur portant sur la dette de l’Etat envers la sécurité sociale.

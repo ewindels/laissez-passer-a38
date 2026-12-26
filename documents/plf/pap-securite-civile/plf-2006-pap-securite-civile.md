@@ -1183,11 +1183,11 @@ Le marché d'acquisition de certains matériels lourds, estimé à 1 600 000 €
 <!-- tableau id=p032-t441 pages=32 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 260.177.171 |  | 219.132.636 |  | 41.044.535 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 46.806.000 |  | 36.975.535 |  | 9.830.465 |
-|  | Total pour le programme | 306.983.171 |  | 256.108.171 |  | 50.875.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 260.177.171 |  | 219.132.636 | 41.044.535 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 46.806.000 |  | 36.975.535 | 9.830.465 |
+|  | Total pour le programme | 306.983.171 |  | 256.108.171 | 50.875.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1273,13 +1273,13 @@ COORDINATION DES MOYENS DE SECOURS
 <!-- tableau id=p034-t106 pages=34 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Participation de l’État à la lutte contre les feux de forêts |  |  | 127.623.555 |  | \+13.333.706 |  | 140.957.261 |
-| Interventions spécialisées sur les autres catastrophes naturelles et technologiques |  |  | 32.111.377 |  | \+7.082.195 |  | 39.193.572 |
-| Secours à personne par hélicoptère |  |  | 66.394.347 |  | \+8.889.621 |  | 75.283.968 |
-| Neutralisation des engins explosifs |  |  | 29.978.892 |  | \+8.339.706 |  | 38.318.598 |
-|  | Total |  | 256.108.171 |  | \+37.645.228 |  | 293.753.399 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Participation de l’État à la lutte contre les feux de forêts |  | 127.623.555 |  | \+13.333.706 | 140.957.261 |
+| Interventions spécialisées sur les autres catastrophes naturelles et technologiques |  | 32.111.377 |  | \+7.082.195 | 39.193.572 |
+| Secours à personne par hélicoptère |  | 66.394.347 |  | \+8.889.621 | 75.283.968 |
+| Neutralisation des engins explosifs |  | 29.978.892 |  | \+8.339.706 | 38.318.598 |
+|  | Total | 256.108.171 |  | \+37.645.228 | 293.753.399 |
 <!-- /tableau -->
 
 <!-- tableau id=p034-t314 pages=34 -->
@@ -2175,11 +2175,11 @@ Ces subventions traduisent la reconnaissance de la Nation envers les sapeurs-pom
 <!-- tableau id=p057-t125 pages=57 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 209.539.795 |  | 174.029.062 |  | 35.510.733 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 33.360.733 |  | 33.360.733 |  | 0 |
-|  | Total pour le programme | 242.900.528 |  | 207.389.795 |  | 35.510.733 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 209.539.795 |  | 174.029.062 | 35.510.733 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 33.360.733 |  | 33.360.733 | 0 |
+|  | Total pour le programme | 242.900.528 |  | 207.389.795 | 35.510.733 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2264,11 +2264,11 @@ Un contrat d’établissement pluriannuel conclu avec l’État et le centre nat
 L’ENSOSP fait partie de la mission “ sécurité civile ” et est rattachée à l’action “ coordination des acteurs de la sécurité civile ” du programme “ coordination des moyens de secours ”.
 
 <!-- tableau id=p059-t314 pages=59 -->
-| Action intéressée / nature de la dépense › Action n° 02 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de service public |  | 4 789 407 |  | 4 789 407 |  | 6 323 744 |  | 6 323 744 | 7 323 744 |  | 7 323 744 |  |
-| Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total |  | 4 789 407 |  | 4 789 407 |  | 6 323 744 |  | 6 323 744 | 7 323 744 |  | 7 323 744 |  |
+| Action intéressée / nature de la dépense › Action n° 02 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 4 789 407 |  | 4 789 407 |  | 6 323 744 |  | 6 323 744 | 7 323 744 |  | 7 323 744 |
+| Transferts ou dotations |  |  |  |  |  |  |  |  |  |  |  |
+| Total |  | 4 789 407 |  | 4 789 407 |  | 6 323 744 |  | 6 323 744 | 7 323 744 |  | 7 323 744 |
 <!-- /tableau -->
 
 La subvention attribuée par l’Etat permet de réaliser des actions de formation.
@@ -2404,12 +2404,12 @@ POLICE NATIONALE
 <!-- tableau id=p062-t106 pages=62 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Préparation et gestion des crises |  |  | 6.377.511 | \+6.373.051 | \+449.588 |  | 13.200.150 |
-| Coordination des acteurs de la sécurité civile |  |  | 162.287.847 | \+6.545.771 | \+684.155 |  | 169.517.773 |
-| Soutien à la politique de sécurité civile |  |  | 38.724.437 | -12.918.822 | -25.805.615 |  | 0 |
-|  | Total |  | 207.389.795 | 0 | -24.671.872 |  | 182.717.923 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Préparation et gestion des crises |  | 6.377.511 | \+6.373.051 | \+449.588 | 13.200.150 |
+| Coordination des acteurs de la sécurité civile |  | 162.287.847 | \+6.545.771 | \+684.155 | 169.517.773 |
+| Soutien à la politique de sécurité civile |  | 38.724.437 | -12.918.822 | -25.805.615 | 0 |
+|  | Total | 207.389.795 | 0 | -24.671.872 | 182.717.923 |
 <!-- /tableau -->
 
 <!-- tableau id=p062-t247 pages=62 -->

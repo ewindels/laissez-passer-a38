@@ -989,14 +989,14 @@ Les prévisions de créances théoriques 2013 ont été revues de la manière su
 <!-- tableau id=p046-t440 pages=46 -->
 Tableau n°16 : Evolution des estimations de la créance théorique totale pour l’année 2013
 
-| Md€ | Md€ |  | Montant de la créance théorique CICE | Données | Données |
-| --- | --- | --- | --- | --- | --- |
-| Prévisions initiales (2012/2013) |  | 13 |  |  | Estimations à partir de la masse salariale |
-|  |  |  |  |  | 2011 |
-| › | Prévisions revues par l’ACOSS | 12,3 Estimations à partir de la masse salariale 2013 |  |  |  |
-| › | (2014) |  |  |  |  |
-| ›› | Déclarations sociales des | 12,2 |  |  | Données déclaratives semi-définitives et |
-| ›› | entreprises (ACOSS) |  |  |  | estimations pour le champ MSA |
+| Md€ | Md€ |  | Montant de la créance théorique CICE | Données |
+| --- | --- | --- | --- | --- |
+| Prévisions initiales (2012/2013) |  | 13 |  | Estimations à partir de la masse salariale |
+|  |  |  |  | 2011 |
+| › | Prévisions revues par l’ACOSS | 12,3 Estimations à partir de la masse salariale 2013 |  |  |
+| › | (2014) |  |  |  |
+| ›› | Déclarations sociales des | 12,2 |  | Données déclaratives semi-définitives et |
+| ›› | entreprises (ACOSS) |  |  | estimations pour le champ MSA |
 <!-- /tableau -->
 
 Source : rapport de suivi du CICE, septembre 2014 b) Une différence entre créance théorique et créance fiscale déclarée
@@ -1078,10 +1078,10 @@ Conformément aux principes du PIA, l’intégralité des fonds ouverts en loi d
 <!-- tableau id=p050-t428 pages=50 -->
 Tableau n°19 : Répartition des crédits par opérateur
 
-| M€ | M€ | Montants prévus en PLF | Montants prévus en PLF | Montant réellement transférés aux opérateurs |
-| --- | --- | --- | --- | --- |
-|  | CDC |  | 215 | 609 |
-|  | BPI |  | 1 460 | 1 228 |
+| M€ | Montants prévus en PLF | Montant réellement transférés aux opérateurs |
+| --- | --- | --- |
+| CDC | 215 | 609 |
+| BPI | 1 460 | 1 228 |
 <!-- /tableau -->
 
 Source : Cour des comptes  partir des conventions Etat/opérateurs Hors rétablissements de crédits entre PIA1 et PIA2 de 30 M€
@@ -1129,10 +1129,10 @@ o Par ailleurs, la convention signée entre la CDC et le CGI a acté le fait que
 <!-- tableau id=p052-t543 pages=52 -->
 Tableau n°20 : Répartition des crédits entre les différentes formes de financement
 
-| M€ | M€ | Subventions | Subventions | Avances remboursables | Prises de participation |
-| --- | --- | --- | --- | --- | --- |
-|  | Prévisions initiales |  | 450 | 400 | 825 |
-|  | « Consommation » |  | 742 | 270 | 825 |
+| M€ | Subventions | Avances remboursables | Prises de participation |
+| --- | --- | --- | --- |
+| Prévisions initiales | 450 | 400 | 825 |
+| « Consommation » | 742 | 270 | 825 |
 <!-- /tableau -->
 
 Source : Cour des comptes (hors rétablissements de crédits du PIA1)

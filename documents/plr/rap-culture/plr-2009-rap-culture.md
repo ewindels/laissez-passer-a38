@@ -3462,15 +3462,15 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p098-t519 pages=98 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  |  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 81 750 | 59 419 |  |  | 4 427 | 145 596 |
-|  | CONSOLIDATION DES EMPLOIS |  | 82 407 67 754 DE L’OPÉRATEUR |  |  |  |  | 2 842 | 153 003 |
-|  |  |  |  |  | Réalisation 2008 | Prévision 2009 |  | Réalisation 2009 |  |
-|  |  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  | 1 953 | 1 953 |  |  | 2 018 |
-| › - sous plafond |  | (1) |  |  | 1 953 | 1 953 |  |  | 1 953 |
-| › - hors plafond |  |  |  |  |  |  |  |  | 65 |
+|  |  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 81 750 | 59 419 |  | 4 427 | 145 596 |
+|  | CONSOLIDATION DES EMPLOIS |  | 82 407 67 754 DE L’OPÉRATEUR |  |  |  | 2 842 | 153 003 |
+|  |  |  |  |  | Réalisation 2008 | Prévision 2009 | Réalisation 2009 |  |
+|  |  |  |  |  | (RAP) | (Budget prévisionnel) | (Compte | financier) |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  | 1 953 | 1 953 |  | 2 018 |
+| › - sous plafond |  | (1) |  |  | 1 953 | 1 953 |  | 1 953 |
+| › - hors plafond |  |  |  |  |  |  |  | 65 |
 <!-- /tableau -->
 
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009.
@@ -6213,10 +6213,10 @@ Les crédits d’intervention en région ont permis de financer le soutien :
 - au développement des structures régionales pour le livre : centres pour le livre, agences régionales de coopération, etc. Enfin, concernant l’investissement, 0,56 M€ de CP ont permis de poursuivre le paiement des dettes dues au titre d’opérations sur le programme des médiathèques de proximité. Les opérations nouvelles sont désormais financées par le concours particulier « Bibliothèques » de la dotation générale de décentralisation attribuée par le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales. ACTION n° 04 : Économie des professions et des industries culturelles
 
 <!-- tableau id=p168-t478 pages=168 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  | 1 509 577 |  | 40 214 193 |  | 41 723 770 |  | 1 150 089 |  | 33 461 336 |  | 34 611 425 |
-| Crédits de paiement EFFECTIFS |  |  |  | 1 509 577 |  | 40 214 193 |  | 41 723 770 |  | 1 150 089 |  | 33 627 186 |  | 34 777 275 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 1 509 577 | 40 214 193 | 41 723 770 | 1 150 089 | 33 461 336 | 34 611 425 |
+| Crédits de paiement EFFECTIFS | 1 509 577 | 40 214 193 | 41 723 770 | 1 150 089 | 33 627 186 | 34 777 275 |
 <!-- /tableau -->
 
 Ces effectifs recouvrent les personnels servant au Centre national du livre (CNL). Au global de l’action 04 hors dépenses de personnel, ce sont 33,5 M€ qui ont été consommés en 2009 contre une prévision LFI de 40,2 M€. Cette sous-consommation de 6,7 M€ correspond exactement aux dépenses prévues pour la mise en place de la HADOPI et non réalisées compte tenu du calendrier retardé d’installation de cette autorité. Hors HADOPI, les dépenses de l’action 4 ont été conformes aux prévisions de la LFI.
@@ -9205,16 +9205,16 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p260-t174 pages=260 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 30 848 | 11 448 |  |  |  | 3 447 | 45 743 |
-|  | CONSOLIDATION DES EMPLOIS | 30 609 13 647 DE L’OPÉRATEUR |  |  |  |  |  | 2 786 | 47 042 |
-|  |  |  |  | Réalisation 2008 | Prévision | 2009 |  | Réalisation 2009 |  |
-|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  | (Compte | financier) |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 599 | 596 |  |  |  | 584 |
-| › - sous plafond (1) |  |  |  | 599 | 596 |  |  |  | 584 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 120 | 130 |  |  |  | 123 |
-| › - rémunérés par l'État par ce programme |  |  |  | 120 | 130 |  |  |  | 123 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention |  | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 30 848 | 11 448 |  |  | 3 447 | 45 743 |
+|  | CONSOLIDATION DES EMPLOIS | 30 609 13 647 DE L’OPÉRATEUR |  |  |  |  | 2 786 | 47 042 |
+|  |  |  |  | Réalisation 2008 | Prévision | 2009 | Réalisation 2009 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 599 | 596 |  |  | 584 |
+| › - sous plafond (1) |  |  |  | 599 | 596 |  |  | 584 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 120 | 130 |  |  | 123 |
+| › - rémunérés par l'État par ce programme |  |  |  | 120 | 130 |  |  | 123 |
 <!-- /tableau -->
 
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009. ANALYSE DES RÉSULTATS
@@ -9424,16 +9424,16 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p265-t174 pages=265 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 20 935 | 12 939 |  |  |  | 4 101 | 37 975 |
-|  | CONSOLIDATION DES EMPLOIS | 21 252 13 510 DE L’OPÉRATEUR |  |  |  |  |  | 7 452 | 42 214 |
-|  |  |  |  | Réalisation 2008 | Prévision | 2009 |  | Réalisation 2009 |  |
-|  |  |  |  | (RAP) | (Budget prévisionnel) |  |  | (Compte | financier) |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 446 | 451 |  |  |  | 449 |
-| › - sous plafond (1) |  |  |  | 446 | 451 |  |  |  | 449 |
-| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 437 | 437 |  |  |  | 427 |
-| › - rémunérés par l'État par ce programme |  |  |  | 437 | 437 |  |  |  | 427 |
+|  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention |  | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 20 935 | 12 939 |  |  | 4 101 | 37 975 |
+|  | CONSOLIDATION DES EMPLOIS | 21 252 13 510 DE L’OPÉRATEUR |  |  |  |  | 7 452 | 42 214 |
+|  |  |  |  | Réalisation 2008 | Prévision | 2009 | Réalisation 2009 |  |
+|  |  |  |  | (RAP) | (Budget prévisionnel) |  | (Compte | financier) |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  | 446 | 451 |  |  | 449 |
+| › - sous plafond (1) |  |  |  | 446 | 451 |  |  | 449 |
+| Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 437 | 437 |  |  | 427 |
+| › - rémunérés par l'État par ce programme |  |  |  | 437 | 437 |  |  | 427 |
 <!-- /tableau -->
 
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009. ANALYSE DES RÉSULTATS

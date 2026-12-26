@@ -113,13 +113,13 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Gestion fiscale et financière de l’État et |  | Ministre de l’économie, des finances | 8.308.862.711 |  | 8.100.176.711 |  | 131.541 |  |
-|  | du secteur public local |  | et de l’industrie |  |  |  |  |  |  |
-|  | Conduite et pilotage des politiques |  | Ministre de l’économie, des finances | 720.293.531 |  | 715.398.604 |  | 5.213 |  |
-|  | économique, financière et industrielle |  | et de l’industrie |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 9.029.156.242 |  | 8.815.575.315 |  | 136.754 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion fiscale et financière de l’État et | Ministre de l’économie, des finances | 8.308.862.711 |  | 8.100.176.711 |  | 131.541 |  |
+| du secteur public local | et de l’industrie |  |  |  |  |  |  |
+| Conduite et pilotage des politiques | Ministre de l’économie, des finances | 720.293.531 |  | 715.398.604 |  | 5.213 |  |
+| économique, financière et industrielle | et de l’industrie |  |  |  |  |  |  |
+| Totaux |  |  | 9.029.156.242 |  | 8.815.575.315 |  | 136.754 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -2552,11 +2552,11 @@ Pour la sous-action Soutien autre que Copernic, les dépenses du titre 5 relève
 <!-- tableau id=p056-t380 pages=56 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 8.308.862.711 |  | 7.934.626.711 |  | 374.236.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 247.194.000 |  | 165.550.000 |  | 81.644.000 |
-|  | Total pour le programme | 8.556.056.711 |  | 8.100.176.711 |  | 455.880.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 8.308.862.711 |  | 7.934.626.711 | 374.236.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 247.194.000 |  | 165.550.000 | 81.644.000 |
+|  | Total pour le programme | 8.556.056.711 |  | 8.100.176.711 | 455.880.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -2648,18 +2648,18 @@ Soutien
 <!-- tableau id=p059-t136 pages=59 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fiscalité des grandes entreprises |  |  | 55.503.542 | \+20.729.432 | \+2.821.820 |  | 79.054.794 |
-| Fiscalité des PME |  |  | 1.714.325.452 | \+747.784.299 | \+91.136.817 |  | 2.553.246.568 |
-| Fiscalité des particuliers et fiscalité directe locale |  |  | 1.959.767.994 | \+827.737.486 | \+101.716.664 |  | 2.889.222.144 |
-| Fiscalité des marchandises et des moyens de transport |  |  | 50.092.188 | 0 | \+15.966.490 |  | 66.058.678 |
-| Gestion financière de l’État hors fiscalité |  |  | 468.079.524 | \+174.221.544 | \+22.344.307 |  | 664.645.375 |
-| Gestion des pensions |  |  | 66.020.381 | \+11.028.754 | \+12.941.202 |  | 89.990.337 |
-| Gestion financière du secteur public local hors fiscalité |  |  | 1.262.112.446 | \+463.799.758 | \+65.321.440 |  | 1.791.233.644 |
-| Gestion des fonds déposés |  |  | 72.813.585 | \+31.500.326 | \+3.914.393 |  | 108.228.304 |
-| Soutien |  |  | 2.451.461.599 | -2.276.801.599 | \+6.465.169 |  | 181.125.169 |
-|  | Total |  | 8.100.176.711 | 0 | \+322.628.302 |  | 8.422.805.013 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Fiscalité des grandes entreprises |  | 55.503.542 | \+20.729.432 | \+2.821.820 | 79.054.794 |
+| Fiscalité des PME |  | 1.714.325.452 | \+747.784.299 | \+91.136.817 | 2.553.246.568 |
+| Fiscalité des particuliers et fiscalité directe locale |  | 1.959.767.994 | \+827.737.486 | \+101.716.664 | 2.889.222.144 |
+| Fiscalité des marchandises et des moyens de transport |  | 50.092.188 | 0 | \+15.966.490 | 66.058.678 |
+| Gestion financière de l’État hors fiscalité |  | 468.079.524 | \+174.221.544 | \+22.344.307 | 664.645.375 |
+| Gestion des pensions |  | 66.020.381 | \+11.028.754 | \+12.941.202 | 89.990.337 |
+| Gestion financière du secteur public local hors fiscalité |  | 1.262.112.446 | \+463.799.758 | \+65.321.440 | 1.791.233.644 |
+| Gestion des fonds déposés |  | 72.813.585 | \+31.500.326 | \+3.914.393 | 108.228.304 |
+| Soutien |  | 2.451.461.599 | -2.276.801.599 | \+6.465.169 | 181.125.169 |
+|  | Total | 8.100.176.711 | 0 | \+322.628.302 | 8.422.805.013 |
 <!-- /tableau -->
 
 <!-- tableau id=p059-t398 pages=59 -->
@@ -4222,11 +4222,11 @@ L’installation des services sur ce site à compter de juillet 2006 va induire 
 <!-- tableau id=p093-t413 pages=93 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 720.293.531 |  | 700.718.604 |  | 19.574.927 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 19.800.000 |  | 14.680.000 |  | 5.120.000 |
-|  | Total pour le programme | 740.093.531 |  | 715.398.604 |  | 24.694.927 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 720.293.531 |  | 700.718.604 | 19.574.927 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 19.800.000 |  | 14.680.000 | 5.120.000 |
+|  | Total pour le programme | 740.093.531 |  | 715.398.604 | 24.694.927 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
@@ -4354,14 +4354,14 @@ DEVELOPPEMENT
 <!-- tableau id=p096-t130 pages=96 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Etat-major, médiation et politiques transversales |  |  | 316.128.097 | \+19.944.598 | -241.010.091 |  | 95.062.604 |
-| Expertise, audit, évaluation et contrôle |  |  | 55.609.565 | \+12.559.916 | 0 |  | 68.169.481 |
-| Promotion de l’action du ministère |  |  | 23.665.781 | -196.774 | -23.414.415 |  | 54.592 |
-| Contribution au respect du droit et à la sécurité juridique |  |  | 21.239.840 | \+5.897.137 | 0 |  | 27.136.977 |
-| Prestations d’appui et support |  |  | 298.755.321 | -38.204.877 | -235.794.407 |  | 24.756.037 |
-|  | Total |  | 715.398.604 | 0 | -500.218.913 |  | 215.179.691 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Etat-major, médiation et politiques transversales |  | 316.128.097 | \+19.944.598 | -241.010.091 | 95.062.604 |
+| Expertise, audit, évaluation et contrôle |  | 55.609.565 | \+12.559.916 | 0 | 68.169.481 |
+| Promotion de l’action du ministère |  | 23.665.781 | -196.774 | -23.414.415 | 54.592 |
+| Contribution au respect du droit et à la sécurité juridique |  | 21.239.840 | \+5.897.137 | 0 | 27.136.977 |
+| Prestations d’appui et support |  | 298.755.321 | -38.204.877 | -235.794.407 | 24.756.037 |
+|  | Total | 715.398.604 | 0 | -500.218.913 | 215.179.691 |
 <!-- /tableau -->
 
 <!-- tableau id=p096-t310 pages=96 -->

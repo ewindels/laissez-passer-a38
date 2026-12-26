@@ -245,16 +245,16 @@ Le compromis trouvé lors du Conseil européen du 10 décembre 2020 sur le méca
 L’accord final adopté prévoit un plafond en crédits d’engagement (CE) de 1 077 Md€2018, soit 1 216 Md€courants, et en crédits de paiement (CP) de 1 066 Md€2018, soit 1 201 Md€courants9, soit en tenant compte du plan de relance près de 1 850 Md€2018. Historiquement limité autour de 1 % du RNB de l’Union, le budget 2021-2027 atteindra près de 1,8 % y compris plan de relance. L’accord final adopté par les chefs d’États et de gouvernements le 21 juillet 2020 prévoit en outre un objectif transversal de 30 % des dépenses du CFP 2021-2027 et du plan de relance NextGenerationEU dédiés à des actions en faveur du climat. Le paquet budgétaire adopté constitue un changement majeur pour l’Union européenne, tant par son volume que par ses modalités de financement (recours à l’endettement commun pour 40 % du montant), dans un contexte où l’Union doit faire face au départ de son troisième plus gros contributeur net, le Royaume-Uni, et à une crise économique majeure en 2020. Le remboursement de l’endettement commun interviendra à compter de 2028, grâce à une révision de la décision ressources propres (DRP).
 
 <!-- tableau id=p012-t283 pages=12 -->
-| CFP 2021-2027 et plan de relance adoptés › En M€courants | CFP 2021-2027 et plan de relance adoptés › CFP 2014-2020 (UE27) | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | Next Generation EU | Total 2021-2027 |
-| --- | --- | --- | --- | --- | --- |
-| 1. Marché unique, innovation et digital | 114 511 |  | 151 318 | 11 486 | 162 804 |
-| 2. Cohésion, résilience et valeurs | 386 065 |  | 429 408 | 776 500 | 1 205 908 |
-| 3. Ressources naturelles et environnement | 391 836 |  | 400 997 | 18 939 | 419 936 |
-| 4. Migration et gestion des frontières | 3 607 |  | 26 152 | - | 26 152 |
-| 5. Sécurité et défense | 4 080 |  | 14 925 | - | 14 925 |
-| 6. Voisinnage et le monde | 94 365 |  | 110 597 | - | 110 597 |
-| 7. Administration publique européenne | 69 584 |  | 82 474 | - | 82 474 |
-| TOTAL | 1 064 049 |  | 1 215 871 | 806 925 | 2 022 796 |
+| CFP 2021-2027 et plan de relance adoptés › En M€courants | CFP 2021-2027 et plan de relance adoptés › CFP 2014-2020 (UE27) | CFP 2021-2027 et plan de relance adoptés › CFP 2021-2027 | Next Generation EU | Total 2021-2027 |
+| --- | --- | --- | --- | --- |
+| 1. Marché unique, innovation et digital | 114 511 | 151 318 | 11 486 | 162 804 |
+| 2. Cohésion, résilience et valeurs | 386 065 | 429 408 | 776 500 | 1 205 908 |
+| 3. Ressources naturelles et environnement | 391 836 | 400 997 | 18 939 | 419 936 |
+| 4. Migration et gestion des frontières | 3 607 | 26 152 | - | 26 152 |
+| 5. Sécurité et défense | 4 080 | 14 925 | - | 14 925 |
+| 6. Voisinnage et le monde | 94 365 | 110 597 | - | 110 597 |
+| 7. Administration publique européenne | 69 584 | 82 474 | - | 82 474 |
+| TOTAL | 1 064 049 | 1 215 871 | 806 925 | 2 022 796 |
 <!-- /tableau -->
 
 Source : Commission européenne.
@@ -2524,36 +2524,36 @@ Concernant le FEADER, la France connait une baisse tendancielle avec un taux de 
 <!-- tableau id=p087-t126 pages=87 -->
 Retours en valeur absolue, en valeur relative et en euros par habitant en 2023 au titre de la PAC
 
-| Rang | 2023 › Pays | Montant en M€ | Montant en M€ | En % du total | Rang | 2023 › Pays | Montant en M€ | Montant en M€ | en € / habitant |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France |  | 9 390 | 17,1% | 1 | Lituanie |  | 836 | 292 € |
-| 2 | Espagne |  | 6 759 | 12,3% | 2 | Irlande |  | 1 471 | 279 € |
-| 3 | Allemagne |  | 6 175 | 11,2% | 3 | Grèce |  | 2 862 | 275 € |
-| 4 | Italie |  | 5 883 | 10,7% | 4 | Lettonie |  | 438 | 234 € |
-| 5 | Pologne |  | 4 764 | 8,7% | 5 | Estonie |  | 310 | 227 € |
-| 6 | Roumanie |  | 3 049 | 5,5% | 6 | Hongrie |  | 2 133 | 222 € |
-| 7 | Grèce |  | 2 862 | 5,2% | 7 | Croatie |  | 713 | 185 € |
-| 8 | Hongrie |  | 2 133 | 3,9% | 8 | Bulgarie |  | 1 110 | 172 € |
-| 9 | Irlande |  | 1 471 | 2,7% | 9 | Roumanie |  | 3 049 | 160 € |
-| 10 | Portugal |  | 1 413 | 2,6% | 10 | Danemark |  | 919 | 155 € |
-| 11 | Autriche |  | 1 293 | 2,4% | 11 | Autriche |  | 1 293 | 142 € |
-| 12 | Tchéquie |  | 1 178 | 2,1% | 12 | Espagne |  | 6 759 | 141 € |
-| 13 | Bulgarie |  | 1 110 | 2,0% | 13 | France |  | 9 390 | 138 € |
-| 14 | Suède |  | 966 | 1,8% | 14 | Portugal |  | 1 413 | 134 € |
-| 15 | Danemark |  | 919 | 1,7% | 15 | Slovénie |  | 283 | 134 € |
-| 19 | Finlande |  | 725 | 1,3% | 16 | Pologne |  | 4 764 | 130 € |
-| 16 | Pays-Bas |  | 864 | 1,6% | 17 | Finlande |  | 725 | 130 € |
-| 20 | Croatie |  | 713 | 1,3% | 18 | Tchéquie |  | 1 178 | 109 € |
-| 17 | Lituanie |  | 836 | 1,5% | 19 | Slovaquie |  | 553 | 102 € |
-| 21 | Slovaquie |  | 553 | 1,0% | 20 | Italie |  | 5 883 | 100 € |
-| 18 | Belgique |  | 731 | 1,3% | 21 | Suède |  | 966 | 92 € |
-| 22 | Lettonie |  | 438 | 0,8% | 22 | Chypre |  | 76 | 83 € |
-| 24 | Slovénie |  | 283 | 0,5% | 23 | Luxembourg |  | 50 | 76 € |
-| 23 | Estonie |  | 310 | 0,6% | 24 | Allemagne |  | 6 175 | 74 € |
-| 25 | Chypre |  | 76 | 0,1% | 25 | Belgique |  | 731 | 62 € |
-| 26 | Luxembourg |  | 50 | 0,1% | 26 | Pays-Bas |  | 864 | 49 € |
-| 27 | Malte |  | 17 | 0,0% | 27 | Malte |  | 17 | 31 € |
-| Total | EU-27 |  | 54 960 | 100% | TOTAL UE-27 |  |  | 54 960 | 145 € |
+| Rang | 2023 › Pays | Montant en M€ | En % du total | Rang | 2023 › Pays | Montant en M€ | en € / habitant |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | France | 9 390 | 17,1% | 1 | Lituanie | 836 | 292 € |
+| 2 | Espagne | 6 759 | 12,3% | 2 | Irlande | 1 471 | 279 € |
+| 3 | Allemagne | 6 175 | 11,2% | 3 | Grèce | 2 862 | 275 € |
+| 4 | Italie | 5 883 | 10,7% | 4 | Lettonie | 438 | 234 € |
+| 5 | Pologne | 4 764 | 8,7% | 5 | Estonie | 310 | 227 € |
+| 6 | Roumanie | 3 049 | 5,5% | 6 | Hongrie | 2 133 | 222 € |
+| 7 | Grèce | 2 862 | 5,2% | 7 | Croatie | 713 | 185 € |
+| 8 | Hongrie | 2 133 | 3,9% | 8 | Bulgarie | 1 110 | 172 € |
+| 9 | Irlande | 1 471 | 2,7% | 9 | Roumanie | 3 049 | 160 € |
+| 10 | Portugal | 1 413 | 2,6% | 10 | Danemark | 919 | 155 € |
+| 11 | Autriche | 1 293 | 2,4% | 11 | Autriche | 1 293 | 142 € |
+| 12 | Tchéquie | 1 178 | 2,1% | 12 | Espagne | 6 759 | 141 € |
+| 13 | Bulgarie | 1 110 | 2,0% | 13 | France | 9 390 | 138 € |
+| 14 | Suède | 966 | 1,8% | 14 | Portugal | 1 413 | 134 € |
+| 15 | Danemark | 919 | 1,7% | 15 | Slovénie | 283 | 134 € |
+| 19 | Finlande | 725 | 1,3% | 16 | Pologne | 4 764 | 130 € |
+| 16 | Pays-Bas | 864 | 1,6% | 17 | Finlande | 725 | 130 € |
+| 20 | Croatie | 713 | 1,3% | 18 | Tchéquie | 1 178 | 109 € |
+| 17 | Lituanie | 836 | 1,5% | 19 | Slovaquie | 553 | 102 € |
+| 21 | Slovaquie | 553 | 1,0% | 20 | Italie | 5 883 | 100 € |
+| 18 | Belgique | 731 | 1,3% | 21 | Suède | 966 | 92 € |
+| 22 | Lettonie | 438 | 0,8% | 22 | Chypre | 76 | 83 € |
+| 24 | Slovénie | 283 | 0,5% | 23 | Luxembourg | 50 | 76 € |
+| 23 | Estonie | 310 | 0,6% | 24 | Allemagne | 6 175 | 74 € |
+| 25 | Chypre | 76 | 0,1% | 25 | Belgique | 731 | 62 € |
+| 26 | Luxembourg | 50 | 0,1% | 26 | Pays-Bas | 864 | 49 € |
+| 27 | Malte | 17 | 0,0% | 27 | Malte | 17 | 31 € |
+| Total | EU-27 | 54 960 | 100% | TOTAL UE-27 |  | 54 960 | 145 € |
 <!-- /tableau -->
 
 Source : Commission européenne et Eurostat.
@@ -3030,11 +3030,11 @@ La rubrique 7 « Administration publique européenne » du CFP 2021-2027 regroup
 <!-- tableau id=p103-t179 pages=103 -->
 Ventilation des plafonds annuels de la rubrique 7 de 2021 à 2027 (en M€courants)
 
-| CE en M€ courants | CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
-|  | Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
-|  | Ecoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
+| CE en M€ courants | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |  | TOTAL › 2021-2027 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plafonds de la rubrique 7 |  | 10 635 |  | 11 058 |  | 11 419 |  | 11 773 |  | 12 124 |  | 12 506 |  | 12 959 |  | 82 474 |
+| Dépenses administratives des institutions | 8 217 |  | 8 528 |  | 8 773 |  | 9 006 |  | 9 219 |  | 9 464 |  | 9 786 |  | 62 993 |  |
+| Ecoles européennes et pensions |  | 2 418 |  | 2 530 |  | 2 646 |  | 2 767 |  | 2 905 |  | 3 042 |  | 3 173 |  | 19 481 |
 <!-- /tableau -->
 
 Source : Accord interinstitutionnel du 16 décembre 2020, données Commission Compte tenu des enjeux budgétaires significatifs de cette rubrique, le Conseil européen, dans ses conclusions de juillet 2020, a exprimé la volonté de maitriser et moderniser les dépenses relatives à l’administration publique européenne à travers plusieurs leviers :
@@ -5083,14 +5083,14 @@ En 2023, le taux d’exécution de la sous-rubrique 2a s’élève à 98 % en CE
 <!-- tableau id=p151-t215 pages=151 -->
 RAL de la rubrique 2a
 
-| En M€ | 2021 Au 31/12/2021 Au 31/12/2022 Au 31/12/2023 Evolution 2023-2022 84 149 85 960 91 069 5 110 18 402 15 198 12 460 -2 738 7 026 6 648 6 080 -568 7 6 3 -3 43 257 46 489 45 251 -1 238 152 840 154 302 154 864 563 | 2021 Au 31/12/2021 Au 31/12/2022 Au 31/12/2023 Evolution 2023-2022 84 149 85 960 91 069 5 110 18 402 15 198 12 460 -2 738 7 026 6 648 6 080 -568 7 6 3 -3 43 257 46 489 45 251 -1 238 152 840 154 302 154 864 563 |
-| --- | --- | --- |
-| Fonds européen de développement régional (FEDER) Fonds de Cohésion Fonds de Cohésion (Contribution MIE Transport) Projets pilotes et actions préparatoires Fonds Social européen (FSE+) |  |  |
-| -2 738 |  |  |
-| -568 |  |  |
-| › -3 |  |  |
-| ›› |  | -1 238 563 |
-| Total |  |  |
+| En M€ | 2021 Au 31/12/2021 Au 31/12/2022 Au 31/12/2023 Evolution 2023-2022 84 149 85 960 91 069 5 110 18 402 15 198 12 460 -2 738 7 026 6 648 6 080 -568 7 6 3 -3 43 257 46 489 45 251 -1 238 152 840 154 302 154 864 563 |
+| --- | --- |
+| Fonds européen de développement régional (FEDER) Fonds de Cohésion Fonds de Cohésion (Contribution MIE Transport) Projets pilotes et actions préparatoires Fonds Social européen (FSE+) |  |
+| -2 738 |  |
+| -568 |  |
+| › -3 |  |
+| ›› | -1 238 563 |
+| Total |  |
 <!-- /tableau -->
 
 Source : Commission européenne, tableau d'exécution au 31/12/2023 Le RAL sur la politique de cohésion représente la majorité du RAL sur le budget de l’UE, au niveau national comme au niveau de l’ensemble de l’UE. L’importance du montant des engagements restant à liquider pour les programmes de la politique de cohésion est intrinsèquement liée au fonctionnement même de la politique de cohésion : les engagements sont effectués automatiquement chaque année, alors que les paiements, après versement des montants correspondant aux avances, ne s’effectuent qu’à due concurrence des dépenses réellement effectuées. Le stock de RAL se renouvelle donc chaque année : les engagements de l’année, non-couverts par des paiements, augmentent le niveau du RAL, les paiements de l’année apurant une partie du RAL des années antérieures. Au 1er janvier 2024, le RAL de la sous-rubrique 2a, lié à des engagements antérieurs à 2024 qui n’avaient pas encore donné lieu à paiement, s’élevait ainsi à 154,9 Md€. Soit 3 fois le montant des crédits de paiement inscrits au budget initial pour 2023 au niveau de cette sous-rubrique (50,9 Md€). Le niveau du RAL est en hausse par rapport à 2022 (+0,6 Md€), en raison de la reprise des engagements sur l’année 2022. Le montant du RAL de la sous-rubrique 2a dans le RAL total atteint 35,4 % du RAL total à fin 2023 (contre 34,4 % fin 2022).

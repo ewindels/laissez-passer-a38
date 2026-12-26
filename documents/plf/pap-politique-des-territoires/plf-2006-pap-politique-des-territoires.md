@@ -136,15 +136,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stratégie en matière d’équipement |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 99.463.772 |  | 99.473.772 |  | 847 |  |
-| Aménagement, urbanisme et ingénierie publique |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 93.452.786 |  | 92.357.000 |  | 259 |  |
-| Information géographique et cartographique |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 75.000.000 |  | 75.000.000 |  | 0 |  |
-| Tourisme |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 79.788.000 |  | 78.298.000 |  | 326 |  |
-| Aménagement du territoire |  |  | Ministre de l’intérieur et de l’aménagement du territoire | 382.013.650 |  | 275.507.650 |  | 117 |  |
-|  | Interventions territoriales de l’État |  | Premier ministre |  | 134.827.560 |  | 81.174.280 |  |  |
-|  | Totaux |  |  |  | 864.545.768 |  | 701.810.702 |  | 1.549 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Stratégie en matière d’équipement |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 99.463.772 |  | 99.473.772 |  | 847 |  |
+| Aménagement, urbanisme et ingénierie publique |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 93.452.786 |  | 92.357.000 |  | 259 |  |
+| Information géographique et cartographique |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 75.000.000 |  | 75.000.000 |  | 0 |  |
+| Tourisme |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 79.788.000 |  | 78.298.000 |  | 326 |  |
+| Aménagement du territoire |  | Ministre de l’intérieur et de l’aménagement du territoire | 382.013.650 |  | 275.507.650 |  | 117 |  |
+|  | Interventions territoriales de l’État | Premier ministre |  | 134.827.560 |  | 81.174.280 |  |  |
+|  | Totaux |  |  | 864.545.768 |  | 701.810.702 |  | 1.549 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -993,12 +993,12 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p024-t532 pages=24 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A |  |  | 488 | 560 |  | \+72 | 44.373.212 |
-| Catégorie B |  |  | 147 | 145 |  | -2 | 6.965.232 |
-| Catégorie C |  |  | 143 | 142 |  | -1 | 5.092.000 |
-|  | Total |  | 778 | 847 |  | \+69 | 56.430.444 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  |  | 488 | 560 | \+72 | 44.373.212 |
+| Catégorie B |  |  | 147 | 145 | -2 | 6.965.232 |
+| Catégorie C |  |  | 143 | 142 | -1 | 5.092.000 |
+|  | Total |  | 778 | 847 | \+69 | 56.430.444 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -1482,11 +1482,11 @@ Il s’agit de subventions à des projets et non pas de subventions de fonctionn
 <!-- tableau id=p034-t264 pages=34 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 99.463.772 |  | 97.959.516 |  | 1.504.256 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 4.147.957 |  | 1.514.256 |  | 2.633.701 |
-|  | Total pour le programme | 103.611.729 |  | 99.473.772 |  | 4.137.957 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 99.463.772 |  | 97.959.516 | 1.504.256 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 4.147.957 |  | 1.514.256 | 2.633.701 |
+|  | Total pour le programme | 103.611.729 |  | 99.473.772 | 4.137.957 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -1730,16 +1730,16 @@ Information et communication
 <!-- tableau id=p040-t130 pages=40 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Stratégie, observation, évaluation, prospective et soutien au programme |  |  | 61.677.034 | -37.793.912 | \+31.123.348 |  | 55.006.470 |
-| Ecoles, pilotage des services et de l’encadrement |  |  | 31.531.173 | \+2.479.521 | \+22.605.160 |  | 56.615.854 |
-| Action européenne et internationale |  |  | 1.682.340 | \+7.663.974 | \+1.539.241 |  | 10.885.555 |
-| Pilotage du réseau scientifique et technique |  |  | 2.003.092 | \+2.329.248 | -1.231.041 |  | 3.101.299 |
-| Inspection des services, conseil et expertise |  |  | 340.000 | \+19.761.031 | \+14.172.137 |  | 34.273.168 |
-| Sûreté, sécurité et défense |  |  | 270.000 | \+2.028.699 | \+407.446 |  | 2.706.145 |
-| Information et communication |  |  | 1.970.133 | \+3.531.439 | \+709.258 |  | 6.210.830 |
-|  | Total |  | 99.473.772 | 0 | \+69.325.549 |  | 168.799.321 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Stratégie, observation, évaluation, prospective et soutien au programme |  | 61.677.034 | -37.793.912 | \+31.123.348 | 55.006.470 |
+| Ecoles, pilotage des services et de l’encadrement |  | 31.531.173 | \+2.479.521 | \+22.605.160 | 56.615.854 |
+| Action européenne et internationale |  | 1.682.340 | \+7.663.974 | \+1.539.241 | 10.885.555 |
+| Pilotage du réseau scientifique et technique |  | 2.003.092 | \+2.329.248 | -1.231.041 | 3.101.299 |
+| Inspection des services, conseil et expertise |  | 340.000 | \+19.761.031 | \+14.172.137 | 34.273.168 |
+| Sûreté, sécurité et défense |  | 270.000 | \+2.028.699 | \+407.446 | 2.706.145 |
+| Information et communication |  | 1.970.133 | \+3.531.439 | \+709.258 | 6.210.830 |
+|  | Total | 99.473.772 | 0 | \+69.325.549 | 168.799.321 |
 <!-- /tableau -->
 
 <!-- tableau id=p040-t361 pages=40 -->
@@ -2504,12 +2504,12 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p058-t536 pages=58 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A |  |  | 141 | 150 |  | \+9 | 13.006.000 |
-| Catégorie B |  |  | 41 | 41 |  | 0 | 1.964.000 |
-| Catégorie C |  |  | 69 | 68 |  | -1 | 2.387.000 |
-|  | Total |  | 251 | 259 |  | \+8 | 17.357.000 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  |  | 141 | 150 | \+9 | 13.006.000 |
+| Catégorie B |  |  | 41 | 41 | 0 | 1.964.000 |
+| Catégorie C |  |  | 69 | 68 | -1 | 2.387.000 |
+|  | Total |  | 251 | 259 | \+8 | 17.357.000 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -2925,11 +2925,11 @@ La dotation en CP est de 1,15 M€ dans la mesure où une partie des engagements
 <!-- tableau id=p067-t125 pages=67 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 93.452.786 |  | 71.553.418 |  | 21.899.368 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 105.118.850 |  | 20.803.582 |  | 84.315.268 |
-|  | Total pour le programme | 198.571.636 |  | 92.357.000 |  | 106.214.636 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 93.452.786 |  | 71.553.418 | 21.899.368 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 105.118.850 |  | 20.803.582 | 84.315.268 |
+|  | Total pour le programme | 198.571.636 |  | 92.357.000 | 106.214.636 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Comme le montre le tableau ci-dessus, le total des AE engagées ou affectées et non soldées au 31 décembre 2005 est estimé à 105 M€. Cette estimation s’appuie, pour les années antérieures à 2005, sur les données de la comptabilité spéciale des investissements de l’Etat, et, pour l’année 2005, sur une prévision d’exécution réaliste.
 <!-- /tableau -->
@@ -3009,15 +3009,15 @@ Soutien au programme
 <!-- tableau id=p069-t136 pages=69 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Urbanisme, planification et aménagement |  |  | 49.180.000 | \+23.498.550 | \+191.212.796 |  | 263.891.346 |
-| Appui technique de proximité aux collectivités territoriales et tiers |  |  |  | \+16.384.740 | \+764.851.182 |  | 781.235.922 |
-| Appui technique au ministère chargé de l’écologie |  |  |  | \+938.140 | \+56.239.058 |  | 57.177.198 |
-| Appui technique aux autres ministères |  |  |  | \+2.355.570 | \+112.478.115 |  | 114.833.685 |
-| Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  |  |  |  |  |  |  |
-| Soutien au programme |  |  | 43.177.000 | -43.177.000 |  |  | 0 |
-|  | Total |  | 92.357.000 | 0 | \+1.124.781.151 |  | 1.217.138.151 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Urbanisme, planification et aménagement |  | 49.180.000 | \+23.498.550 | \+191.212.796 | 263.891.346 |
+| Appui technique de proximité aux collectivités territoriales et tiers |  |  | \+16.384.740 | \+764.851.182 | 781.235.922 |
+| Appui technique au ministère chargé de l’écologie |  |  | \+938.140 | \+56.239.058 | 57.177.198 |
+| Appui technique aux autres ministères |  |  | \+2.355.570 | \+112.478.115 | 114.833.685 |
+| Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  |  |  |  |  |
+| Soutien au programme |  | 43.177.000 | -43.177.000 |  | 0 |
+|  | Total | 92.357.000 | 0 | \+1.124.781.151 | 1.217.138.151 |
 <!-- /tableau -->
 
 <!-- tableau id=p069-t370 pages=69 -->
@@ -3644,11 +3644,11 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p084-t277 pages=84 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 75.000.000 |  | 75.000.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 75.000.000 |  | 75.000.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 75.000.000 |  | 75.000.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 75.000.000 |  | 75.000.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3784,17 +3784,17 @@ Les chiffres 2004 et 2005 de l’action n°2 « Recherche » ne comprennent que 
 <!-- tableau id=p087-t285 pages=87 unite="(en milliers d’euros)" -->
 Budget prévisionnel 2005 (HT)
 
-|  | Subventions de l’État | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 64.416 | 0 |  | 0 |  |  | 52.350 |  | 116.766 |  |  |
-|  |  |  |  |  |  |  |  |  |  | (en | (en milliers d’euros) |
-|  |  |  |  |  |  |  | Dépenses de | l’opérateur |  |  |  |
-|  | Destination |  | Personnel |  |  | Fonctionnement |  | Investissement |  |  | Total |
-| Action 1 Production |  |  |  | 49.000 |  |  | 14.900 |  | 4.600 |  | 68.500 |
-| Action 2 Recherche |  |  |  | 8.500 |  |  | 1.500 |  | 800 |  | 10.800 |
-| Activités propres |  |  |  | 27.500 |  |  | 12.700 |  | 1.000 |  | 41.200 |
-| Non ventilé |  |  |  |  |  |  |  |  |  |  | 1.000 |
-|  | Total |  |  | 85.000 |  |  | 29.100 |  | 6.400 |  | 121.500 |
+|  | Subventions de l’État | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 64.416 | 0 |  | 0 |  | 52.350 |  | 116.766 |  |  |
+|  |  |  |  |  |  |  |  |  | (en | (en milliers d’euros) |
+|  |  |  |  |  |  | Dépenses de | l’opérateur |  |  |  |
+|  | Destination |  | Personnel |  | Fonctionnement |  | Investissement |  |  | Total |
+| Action 1 Production |  |  |  | 49.000 |  | 14.900 |  | 4.600 |  | 68.500 |
+| Action 2 Recherche |  |  |  | 8.500 |  | 1.500 |  | 800 |  | 10.800 |
+| Activités propres |  |  |  | 27.500 |  | 12.700 |  | 1.000 |  | 41.200 |
+| Non ventilé |  |  |  |  |  |  |  |  |  | 1.000 |
+|  | Total |  |  | 85.000 |  | 29.100 |  | 6.400 |  | 121.500 |
 <!-- /tableau -->
 
 Le Budget 2005 est équilibré par une diminution du fond de roulement de 4 730 k€.
@@ -3872,11 +3872,11 @@ Recherche dans le domaine de l’information géographique
 <!-- tableau id=p089-t130 pages=89 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Production de l’information géographique |  |  | 63.000.000 |  | \+102.531 |  | 63.102.531 |
-| Recherche dans le domaine de l’information géographique |  |  | 12.000.000 |  | \+19.530 |  | 12.019.530 |
-|  | Total |  | 75.000.000 |  | \+122.061 |  | 75.122.061 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Production de l’information géographique |  | 63.000.000 |  | \+102.531 | 63.102.531 |
+| Recherche dans le domaine de l’information géographique |  | 12.000.000 |  | \+19.530 | 12.019.530 |
+|  | Total | 75.000.000 |  | \+122.061 | 75.122.061 |
 <!-- /tableau -->
 
 <!-- tableau id=p089-t264 pages=89 -->
@@ -4627,12 +4627,12 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p108-t462 pages=108 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A |  |  | 174 | 176 |  | \+2 | 14.687.919 |
-| Catégorie B |  |  | 48 | 46 |  | -2 | 2.755.000 |
-| Catégorie C |  |  | 104 | 104 |  | 0 | 3.925.000 |
-|  | Total |  | 326 | 326 |  | 0 | 21.367.919 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  |  | 174 | 176 | \+2 | 14.687.919 |
+| Catégorie B |  |  | 48 | 46 | -2 | 2.755.000 |
+| Catégorie C |  |  | 104 | 104 | 0 | 3.925.000 |
+|  | Total |  | 326 | 326 | 0 | 21.367.919 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -5053,11 +5053,11 @@ Le parc automobile est composé de 34 véhicules dont 9 en administration centra
 <!-- tableau id=p117-t125 pages=117 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 79.788.000 |  | 73.991.909 |  | 5.796.091 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 97.752.000 |  | 4.306.091 |  | 93.445.909 |
-|  | Total pour le programme | 177.540.000 |  | 78.298.000 |  | 99.242.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 79.788.000 |  | 73.991.909 | 5.796.091 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 97.752.000 |  | 4.306.091 | 93.445.909 |
+|  | Total pour le programme | 177.540.000 |  | 78.298.000 | 99.242.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Le total des AE engagées ou affectées en 2005 et non soldées au 31 décembre est estimé à 97,752 M€.
 <!-- /tableau -->
@@ -5158,11 +5158,11 @@ Ses objectifs et indicateurs sont présentés dans la partie objectifs et indica
 <!-- tableau id=p120-t131 pages=120 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense › (en euros TTC) | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 01 : |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |  |
-| › Subventions pour charges de service public |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |  |
-| Total |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |  |
+| Action intéressée / nature de la dépense › (en euros TTC) | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 01 : |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |
+| › Subventions pour charges de service public |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |
+| Total |  | 28 300 000 |  | 28 300 000 | 30 300 000 |  |  | 30 300 000 |  | 29 000 000 |  | 29 000 000 |
 <!-- /tableau -->
 
 #### Budget prévisionnel de l’opérateur (2005)
@@ -5443,13 +5443,13 @@ Soutien du programme
 <!-- tableau id=p125-t130 pages=125 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Promotion de l’image touristique de la France et de ses savoir-faire |  |  | 37.334.000 | \+1.806.161 | \+201.627 |  | 39.341.788 |
-| Économie du tourisme |  |  | 28.200.000 | \+6.492.987 | \+345.949 |  | 35.038.936 |
-| Accès aux vacances |  |  | 3.708.000 | \+756.852 | \+40.326 |  | 4.505.178 |
-| Soutien au programme |  |  | 9.056.000 | -9.056.000 |  |  | 0 |
-|  | Total |  | 78.298.000 | 0 | \+587.902 |  | 78.885.902 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Promotion de l’image touristique de la France et de ses savoir-faire |  | 37.334.000 | \+1.806.161 | \+201.627 | 39.341.788 |
+| Économie du tourisme |  | 28.200.000 | \+6.492.987 | \+345.949 | 35.038.936 |
+| Accès aux vacances |  | 3.708.000 | \+756.852 | \+40.326 | 4.505.178 |
+| Soutien au programme |  | 9.056.000 | -9.056.000 |  | 0 |
+|  | Total | 78.298.000 | 0 | \+587.902 | 78.885.902 |
 <!-- /tableau -->
 
 <!-- tableau id=p125-t286 pages=125 -->
@@ -6702,11 +6702,11 @@ Le coût par agent travaillant à la DATAR, y compris les agents mis à disposit
 <!-- tableau id=p152-t368 pages=152 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 382.013.650 |  | 126.140.000 |  | 255.873.650 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 869.154.000 |  | 149.367.650 |  | 719.786.350 |
-|  | Total pour le programme | 1.251.167.650 |  | 275.507.650 |  | 975.660.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 382.013.650 |  | 126.140.000 | 255.873.650 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 869.154.000 |  | 149.367.650 | 719.786.350 |
+|  | Total pour le programme | 1.251.167.650 |  | 275.507.650 | 975.660.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -6791,12 +6791,12 @@ Partie « performance » : le total des crédits d’État prévus pour l’agen
 <!-- tableau id=p154-t396 pages=154 -->
 Financements de l’État
 
-| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 01: |  |  |  | 7.445.084 |  |  | 7.445.084 |  | 7.500.000 |  | 7.500.000 |  |
-| › Subventions pour charges de service public |  |  |  | 7.445.084 |  |  | 7.445.084 |  | 7.500.000 |  | 7.500.000 |  |
-| Programme n134:Développement des entreprises |  |  |  | 15.428.669 |  |  | 15.428.669 |  | 20.430.000 |  | 20.430.000 |  |
-| Totaux |  |  |  | 22.873.753 |  |  | 22.873.753 |  | 27.930.000 |  | 27.930.000 |  |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 01: |  |  |  | 7.445.084 |  |  | 7.445.084 |  | 7.500.000 |  | 7.500.000 |
+| › Subventions pour charges de service public |  |  |  | 7.445.084 |  |  | 7.445.084 |  | 7.500.000 |  | 7.500.000 |
+| Programme n134:Développement des entreprises |  |  |  | 15.428.669 |  |  | 15.428.669 |  | 20.430.000 |  | 20.430.000 |
+| Totaux |  |  |  | 22.873.753 |  |  | 22.873.753 |  | 27.930.000 |  | 27.930.000 |
 <!-- /tableau -->
 
 Pour le programme « Développement des entreprises », la subvention tient compte d’une dotation spécifique de 15 M€ en 2006 pour la campagne « Image de la France » décidée en 2004.
@@ -6886,13 +6886,13 @@ GOUVERNEMENTAL
 <!-- tableau id=p157-t136 pages=157 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Attractivité et développement économique |  |  | 71.300.000 | \+3.374.525 | \+1.163.340 |  | 75.837.865 |
-| Développement territorial et solidarité |  |  | 153.767.650 | \+4.918.468 | \+1.590.139 |  | 160.276.257 |
-| Identification des enjeux d’aménagement du territoire et grands projets interministériels |  |  | 37.600.000 | \+4.547.007 | \+1.460.478 |  | 43.607.485 |
-| Soutien |  |  | 12.840.000 | -12.840.000 |  |  | 0 |
-|  | Total |  | 275.507.650 | 0 | \+4.213.957 |  | 279.721.607 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Attractivité et développement économique |  | 71.300.000 | \+3.374.525 | \+1.163.340 | 75.837.865 |
+| Développement territorial et solidarité |  | 153.767.650 | \+4.918.468 | \+1.590.139 | 160.276.257 |
+| Identification des enjeux d’aménagement du territoire et grands projets interministériels |  | 37.600.000 | \+4.547.007 | \+1.460.478 | 43.607.485 |
+| Soutien |  | 12.840.000 | -12.840.000 |  | 0 |
+|  | Total | 275.507.650 | 0 | \+4.213.957 | 279.721.607 |
 <!-- /tableau -->
 
 <!-- tableau id=p157-t311 pages=157 -->
@@ -8318,11 +8318,11 @@ Pour ce faire, il convient de généraliser le contrat d’accueil et d’intég
 <!-- tableau id=p187-t568 pages=187 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 134.827.560 |  | 81.174.280 |  | 53.653.280 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 134.827.560 |  | 81.174.280 |  | 53.653.280 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 134.827.560 |  | 81.174.280 | 53.653.280 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 134.827.560 |  | 81.174.280 | 53.653.280 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Observation sur la ligne “ incidence des AP engagées avant 2006 (estimations) ”
 <!-- /tableau -->

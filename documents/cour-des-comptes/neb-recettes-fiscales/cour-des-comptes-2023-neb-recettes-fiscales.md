@@ -1411,21 +1411,21 @@ ANNEXES
 <!-- tableau id=p057-t150 pages=57 -->
 Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
-| Libellé | Libellé | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,3 |  | 0,3 |  | 33,0 % |  |
-|  | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 4,0 |  | 5,0 |  | 0,9 |  | 23,2 % |  |
-|  | Impôt sur la fortune immobilière |  | 2,4 |  | 2,4 |  | 0,0 |  | 0,1 % |
-|  | Prélèvement de solidarité |  | 13,2 |  | 14,2 |  | 1,0 |  | 7,2 % |
-|  | Droits de donation |  | 3,4 |  | 4,3 |  | 0,9 |  | 27,9 % |
-|  | Droits de succession |  | 15,3 |  | 16,6 |  | 1,6 |  | 10,7 % |
-|  | Taxe intérieure sur les consommations de gaz naturel | 2,3 |  | 1,9 |  | -0,4 |  | -16,6 % |  |
-|  | (TICGN) |  |  |  |  |  |  |  |  |
-|  | Taxe intérieure sur la consommation finale d’électricité TICFE) | 2,5 |  | 0,5 |  | 0,0 |  | 0,0 % |  |
-|  | Produits des jeux exploités par La Française des jeux | 2,8 |  | 2,7 |  | -0,1 |  | -3,1 % |  |
-|  | (hors paris sportifs) |  |  |  |  |  |  |  |  |
-|  | Prélèvements sur le produit des jeux dans les casinos |  | 0,9 |  | 0,9 |  | 0,1 |  | 7,7 % |
-|  | Total |  | 53,4 |  | 60,4 |  | 4,9 |  | 9,1 % |
+| Libellé | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,3 |  | 0,3 |  | 33,0 % |  |
+| Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 4,0 |  | 5,0 |  | 0,9 |  | 23,2 % |  |
+| Impôt sur la fortune immobilière |  | 2,4 |  | 2,4 |  | 0,0 |  | 0,1 % |
+| Prélèvement de solidarité |  | 13,2 |  | 14,2 |  | 1,0 |  | 7,2 % |
+| Droits de donation |  | 3,4 |  | 4,3 |  | 0,9 |  | 27,9 % |
+| Droits de succession |  | 15,3 |  | 16,6 |  | 1,6 |  | 10,7 % |
+| Taxe intérieure sur les consommations de gaz naturel | 2,3 |  | 1,9 |  | -0,4 |  | -16,6 % |  |
+| (TICGN) |  |  |  |  |  |  |  |  |
+| Taxe intérieure sur la consommation finale d’électricité TICFE) | 2,5 |  | 0,5 |  | 0,0 |  | 0,0 % |  |
+| Produits des jeux exploités par La Française des jeux | 2,8 |  | 2,7 |  | -0,1 |  | -3,1 % |  |
+| (hors paris sportifs) |  |  |  |  |  |  |  |  |
+| Prélèvements sur le produit des jeux dans les casinos |  | 0,9 |  | 0,9 |  | 0,1 |  | 7,7 % |
+| Total |  | 53,4 |  | 60,4 |  | 4,9 |  | 9,1 % |
 <!-- /tableau -->
 
 Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique

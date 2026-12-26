@@ -17854,11 +17854,11 @@ SYNTHESE ACTION 1
 <!-- /tableau -->
 
 <!-- tableau id=p615-t440 pages=615 -->
-| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 1 |  | 19,00 |  |  |  |  |  |
-|  | Paiements associés | 2009 | 20100 |  | 2011 | Après 2011 | Total |
-| Action 1 19,00 |  |  |  |  |  |  | 19,00 |
+| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 1 |  | 19,00 |  |  |  |  |
+|  | Paiements associés | 2009 | 20100 | 2011 | Après 2011 | Total |
+| Action 1 19,00 |  |  |  |  |  | 19,00 |
 <!-- /tableau -->
 
 ###### ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
@@ -18013,11 +18013,11 @@ SYNTHESE ACTION 3
 <!-- /tableau -->
 
 <!-- tableau id=p618-t440 pages=618 -->
-| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 3 |  | 165,00 |  |  |  |  |  |
-|  | Paiements associés | 2009 | 20100 |  | 2011 | Après 2011 | Total |
-| Action 3 165,00 |  |  |  |  |  |  | 165,00 |
+| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 3 |  | 165,00 |  |  |  |  |
+|  | Paiements associés | 2009 | 20100 | 2011 | Après 2011 | Total |
+| Action 3 165,00 |  |  |  |  |  | 165,00 |
 <!-- /tableau -->
 
 ###### ACTION n° 04 : Autres recherches et développements technologiques duaux
@@ -18085,11 +18085,11 @@ SYNTHESE ACTION 4
 <!-- /tableau -->
 
 <!-- tableau id=p619-t587 pages=619 -->
-| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 4 |  | 12,00 |  |  |  |  |  |
-|  | Paiements associés | 2009 | 20100 |  | 2011 | Après 2011 | Total |
-| Action 4 12,00 |  |  |  |  |  |  | 12,00 |
+| AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |  | AU TITRE DE L’EXERCICE 2009 Engagements 2009 | AU TITRE DE L’EXERCICE 2009 Engagements 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 4 |  | 12,00 |  |  |  |  |
+|  | Paiements associés | 2009 | 20100 | 2011 | Après 2011 | Total |
+| Action 4 12,00 |  |  |  |  |  | 12,00 |
 <!-- /tableau -->
 
 <!-- p. 620 -->
@@ -18872,12 +18872,12 @@ ACTION n° 02 : Recherche en faveur de la création
 <!-- tableau id=p648-t210 pages=648 -->
 DÉPENSES DE FONCTIONNEMENT
 
-| Catégorie Subventions pour charges de service public | Autorisations Crédits d’engagement de paiement 1 702 317 1 702 317 AE CP | Autorisations Crédits d’engagement de paiement 1 702 317 1 702 317 AE CP | Autorisations Crédits d’engagement de paiement 1 702 317 1 702 317 AE CP |
-| --- | --- | --- | --- |
-| DAPA - Ecoles nationales supérieures d’architecture : soutien aux programmes des unités de recherche des 20 établissements, en lien avec la politique doctorale mise en place par le décret LMD : financement des appels à projets des programmes de recherche |  | 0,96 | 0,96 |
-| DAP - Ecoles d’art |  | 0,02 | 0,02 |
-| IRCAM : Institut de Recherche et Coordination Acoustique-Musique |  | 0,72 | 0,72 |
-| TOTAL |  | 1,7 | 1,7 |
+| Catégorie Subventions pour charges de service public | Autorisations Crédits d’engagement de paiement 1 702 317 1 702 317 AE CP | Autorisations Crédits d’engagement de paiement 1 702 317 1 702 317 AE CP |
+| --- | --- | --- |
+| DAPA - Ecoles nationales supérieures d’architecture : soutien aux programmes des unités de recherche des 20 établissements, en lien avec la politique doctorale mise en place par le décret LMD : financement des appels à projets des programmes de recherche | 0,96 | 0,96 |
+| DAP - Ecoles d’art | 0,02 | 0,02 |
+| IRCAM : Institut de Recherche et Coordination Acoustique-Musique | 0,72 | 0,72 |
+| TOTAL | 1,7 | 1,7 |
 <!-- /tableau -->
 
 ###### DÉPENSES D’INTERVENTION
@@ -18885,12 +18885,12 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p648-t400 pages=648 -->
 DÉPENSES D’INTERVENTION
 
-| Catégorie Transferts aux autres collectivités | Autorisations d’engagement 376 510 | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP |
-| --- | --- | --- | --- | --- |
-| DAP : appels à projets annuels dans le domaine de l’art contemporain |  |  | 0,1 | 0,1 |
-| DMDTS : soutien aux laboratoires de recherche sur la création musicale (Institut national polytechnique de Grenoble, laboratoire SCRIME) et sur le spectacle |  |  | 0,15 | 0,15 |
-| DAPA : valorisation et publication de la recherche |  |  | 0,13 | 0,13 |
-| TOTAL |  |  | 0,38 | 0,38 |
+| Catégorie Transferts aux autres collectivités | Autorisations d’engagement 376 510 | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP |
+| --- | --- | --- | --- |
+| DAP : appels à projets annuels dans le domaine de l’art contemporain |  | 0,1 | 0,1 |
+| DMDTS : soutien aux laboratoires de recherche sur la création musicale (Institut national polytechnique de Grenoble, laboratoire SCRIME) et sur le spectacle |  | 0,15 | 0,15 |
+| DAPA : valorisation et publication de la recherche |  | 0,13 | 0,13 |
+| TOTAL |  | 0,38 | 0,38 |
 <!-- /tableau -->
 
 ###### ACTION n° 03 : Opérateurs de la culture scientifique et technique

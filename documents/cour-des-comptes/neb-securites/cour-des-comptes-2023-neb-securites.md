@@ -2020,31 +2020,31 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p076-t161 pages=76 -->
 Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
-| N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2022 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | (DGPN, DB) : Intensifier l’effort de réduction du stock d’heures supplémentaires, notamment en accroissant leur rythme d’indemnisation et freinant le rythme de création d’heures supplémentaires nouvelles. (recommandation reformulée) |  |  | La DGPN précise que l’effort |  | Le montant | Appréciation impossible, en l’absence de données à fin 2023 sur le stock d’heures supplémentaires |  |
-|  |  |  |  | d’apurement du stock d’heures |  | d’indemnisation a été |  |  |
-|  |  |  |  | supplémentaires a été poursuivi en |  | revu à la hausse en 2023. |  |  |
-| › |  |  |  | 2023 avec la mise en place d’une |  | Cependant, les données à |  |  |
-| › |  |  |  | campagne d’indemnisation, à l’instar |  | fin 2023 n’ayant pas été |  |  |
-| › |  |  |  | des années précédentes. Celle-ci a |  | communiquées à la Cour, |  |  |
-| › |  |  |  | permisl’indemnisationdeprèsde39 |  | les informations sur la |  |  |
-| › |  |  |  | , millions d’heures pour un montant |  | trajectoire ne sont pas |  |  |
-| › |  |  |  | total de 52,3 M€. |  | disponibles.. |  |  |
-| 2 | (DGPN, DGGN, DB) : Coter au titre de leur incidence sur l’environnement les dépenses de fonctionnement et d’investissement de la mission Sécurités. (recommandation reformulée) |  |  | La DGPN précise que, à l’instar de l’année précédente, le responsable de programme a été en mesure de retracer les dépenses immobilières favorables à l’environnement. Pour le reste des dépenses, les travaux sont toujours en cours pour définir une méthodologie de suivi. Elle précise que les fonctionnalités Chorus ne permettent pas pour l’heure d’effectuer un cotation des dépenses selon si elles sont favorables, neutres ou défavorables. | Si des groupes de travail se sont tenus, ils n’ont abouti à aucune action concrète pour coter les dépenses plus finement |  | Recommandation non-mise en œuvre |  |
-| › |  |  |  | La DGGN précise que, si les dépenses restaient en 2023 « non côtés » pour les forces de sécurité intérieure, les travaux de cotations menés conjointement par la Direction du |  |  |  |  |
-| › |  |  |  | Budget et par le groupe de travail interministériel du budget vert se sont poursuivis avec une méthodologie affinée pour le PLF 2024. Ainsi, dès le |  |  |  |  |
-| › |  |  |  | PLF 2024, la direction du budget met en œuvre la méthodologie suivante : |  |  |  |  |
-| › |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
-| › |  |  |  | (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |  |
-| › |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
-| › |  |  |  | les dépenses liées au carburant sont cotées défavorablement |  |  |  |  |
-| › |  |  |  | (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |  |  |
-| › |  |  |  | En réponse aux questionnements posés par le P 152 à la direction du budget, la gendarmerie est dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier (travaux de rénovation énergétique, isolation) mais aussi celles relevant du verdissement du parc automobile. |  |  |  |  |
-| 3 |  | (FIPHFP, DGPN, DB) : Modifier |  | Le responsable du programme est | Le compte rendu de gestion n°1, datant de mai 2023, signale la prise |  |  | Même si la police |
-|  |  | le cadre règlementaire de |  | favorable à la modification du cadre |  |  |  | nationale ne partage pas |
-|  |  | contribution de la police nationale |  | réglementaire de contribution au |  |  |  | cet avis, la Cour |
-|  |  | au FIPHFP pour en réduire la |  | FIPHFP car le cadre actuel prend en |  |  |  | considère que la |
+| N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | (DGPN, DB) : Intensifier l’effort de réduction du stock d’heures supplémentaires, notamment en accroissant leur rythme d’indemnisation et freinant le rythme de création d’heures supplémentaires nouvelles. (recommandation reformulée) |  | La DGPN précise que l’effort |  | Le montant | Appréciation impossible, en l’absence de données à fin 2023 sur le stock d’heures supplémentaires |  |
+|  |  |  | d’apurement du stock d’heures |  | d’indemnisation a été |  |  |
+|  |  |  | supplémentaires a été poursuivi en |  | revu à la hausse en 2023. |  |  |
+| › |  |  | 2023 avec la mise en place d’une |  | Cependant, les données à |  |  |
+| › |  |  | campagne d’indemnisation, à l’instar |  | fin 2023 n’ayant pas été |  |  |
+| › |  |  | des années précédentes. Celle-ci a |  | communiquées à la Cour, |  |  |
+| › |  |  | permisl’indemnisationdeprèsde39 |  | les informations sur la |  |  |
+| › |  |  | , millions d’heures pour un montant |  | trajectoire ne sont pas |  |  |
+| › |  |  | total de 52,3 M€. |  | disponibles.. |  |  |
+| 2 | (DGPN, DGGN, DB) : Coter au titre de leur incidence sur l’environnement les dépenses de fonctionnement et d’investissement de la mission Sécurités. (recommandation reformulée) |  | La DGPN précise que, à l’instar de l’année précédente, le responsable de programme a été en mesure de retracer les dépenses immobilières favorables à l’environnement. Pour le reste des dépenses, les travaux sont toujours en cours pour définir une méthodologie de suivi. Elle précise que les fonctionnalités Chorus ne permettent pas pour l’heure d’effectuer un cotation des dépenses selon si elles sont favorables, neutres ou défavorables. | Si des groupes de travail se sont tenus, ils n’ont abouti à aucune action concrète pour coter les dépenses plus finement |  | Recommandation non-mise en œuvre |  |
+| › |  |  | La DGGN précise que, si les dépenses restaient en 2023 « non côtés » pour les forces de sécurité intérieure, les travaux de cotations menés conjointement par la Direction du |  |  |  |  |
+| › |  |  | Budget et par le groupe de travail interministériel du budget vert se sont poursuivis avec une méthodologie affinée pour le PLF 2024. Ainsi, dès le |  |  |  |  |
+| › |  |  | PLF 2024, la direction du budget met en œuvre la méthodologie suivante : |  |  |  |  |
+| › |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
+| › |  |  | (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |  |
+| › |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
+| › |  |  | les dépenses liées au carburant sont cotées défavorablement |  |  |  |  |
+| › |  |  | (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |  |  |
+| › |  |  | En réponse aux questionnements posés par le P 152 à la direction du budget, la gendarmerie est dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier (travaux de rénovation énergétique, isolation) mais aussi celles relevant du verdissement du parc automobile. |  |  |  |  |
+| 3 |  | (FIPHFP, DGPN, DB) : Modifier | Le responsable du programme est | Le compte rendu de gestion n°1, datant de mai 2023, signale la prise |  |  | Même si la police |
+|  |  | le cadre règlementaire de | favorable à la modification du cadre |  |  |  | nationale ne partage pas |
+|  |  | contribution de la police nationale | réglementaire de contribution au |  |  |  | cet avis, la Cour |
+|  |  | au FIPHFP pour en réduire la | FIPHFP car le cadre actuel prend en |  |  |  | considère que la |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2054,21 +2054,21 @@ ANNEXES
 77
 
 <!-- tableau id=p077-t114 pages=77 -->
-| N ° | contribution ou, à défaut, adapter les crédits de la mission Sécurités pour qu’elle puisse prendre en charge le montant de ladite contribution. (recommandation nouvelle) | Recommandation formulée au titre de la note d’exécution budgétaire 2022 contribution ou, à défaut, adapter les crédits de la mission Sécurités pour qu’elle puisse prendre en charge le montant de ladite contribution. (recommandation nouvelle) | Réponse de l’administration comptes les personnes en situation de handicap dans les personnels actifs ce qui pénalise lourdement le programme 176 au regard de la nature des missions confiées à ses agents (28,7 M€ à rembourser en 2023). | Réponse de l’administration comptes les personnes en situation de handicap dans les personnels actifs ce qui pénalise lourdement le programme 176 au regard de la nature des missions confiées à ses agents (28,7 M€ à rembourser en 2023). | Analyse de la Cour | Analyse de la Cour › en compte de la contribution au FIPHFP. | recommandation est mise en œuvre. | Appréciation par la Cour du degré de mise en œuvre recommandation est mise en œuvre. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | Par ailleurs, le projet annuel de performance pour 2024 fait référence à la contribution du programme au FIPHFP, ce qui laisse à penser que les crédits sont inscrits en programmation. |  |  |
-| 4 | (DMAé, DGSCGC, DGGN, DB) : Refuser la prise en charge financière par l’État des défaillances du prestataire de maintien en condition opérationnelle des hélicoptères de la sécurité civile. (recommandation nouvelle) |  |  | Le responsable du programme 152 indique que la DMAé a validé avec | Le dossier a été pris en charge par le ministère des armées. Seules les imprévisions et prestations non prévues au marché sont étudiés à ce stade, pour une éventuelle indemnisation. A ce stade, le ministère de l’intérieur indique refuser de prendre en charge les défaillances du prestataire. Une action contentieuse pourrait être amorcée. Le dossier n’est pas clos étant donné que le marché court jusqu’en mai 2024. Ceci justifie le maintien de la recommandation. |  | Recommandation non mise en œuvre. |  |
-| › |  |  |  | INEO un accord permettant la poursuite jusqu’au 30/04/2024. Une négociation est en cours pour le règlement du litige entre l’Etat et |  |  |  |  |
-| › |  |  |  | INEO. Aucun surcoût n’a été payé par le P 152. La disponibilité des EC-145 |  |  |  |  |
-| › |  |  |  | est toutefois passée de 75,7% en 2022 |  |  |  |  |
-| › |  |  |  | à 72,3% en 2023 impactant de fait la capacité opérationnelle de la gendarmerie nationale. |  |  |  |  |
-| › |  |  |  | Pour sa part, le responsable du programme 161 précise qu’en avril |  |  |  |  |
-| › |  |  |  | 2023, le ministère de l’intérieur a conféré mandat au ministère des armées pour mener une expertise du montant de l’indemnisation sollicitée par le prestataire. Cette expertise porte exclusivement sur une indemnisation au titre de l’imprévision et des éventuelles opérations de remplacement de pièces non prévues dans le cadre du marché pour les 23 mois d’exécution passés. Seule la question de l’indemnisation au titre de l’imprévision des marchés pourrait être examinée si elle s’avérait juridiquement et financièrement justifiée. Toutefois, à ce stade, la |  |  |  |  |
-| › |  |  |  | DGSCGC n’a été saisie d’aucun élément documentant sérieusement le montant avancé par le titulaire. Par conséquent, aucune indemnisation n’a été actée, ni mise en œuvre en 2023 et ce dossier en est toujours au même point en début d’année 2024. |  |  |  |  |
-| 5 | (DGPN, DGGN et DB) Donner une base légale à la dépense fiscale n°120-127 relative à l’exonération d’impôt sur les revenus des indemnités versées aux réservistes de la police et de la gendarmerie nationales, et compléter les documents budgétaires des programmes concernés. (recommandation reformulée) |  |  | Le responsable du programme 176 confirme ne pas disposer des moyens de recenser et d’estimer précisément les dépenses fiscales relatives à l’exonération d’im ôt sur les revenus p des indemnités versées aux réservistes | Compte tenu du refus de la DLF quant à la régularisation de la législation et son choix de préférer le statu quo, cette dépense fiscale reste sans base légale. |  | Recommandation non mise en œuvre. |  |
-|  |  |  |  | (les données publiées dans les PAP et |  |  |  |  |
-| › |  |  |  | RAP sont renseignées par la DB). En revanche, il estime qu’il convient de formalisercettedépensesafinqueson coût puisse être évalué chaque année. |  |  |  |  |
-|  |  |  |  | Dans un contexte de montée en puissance de la réserve, cette mesure d’exonération constitue un facteur d’attractivité. Enfin, toute évolution devra être mise en œuvre en conservant une équité de traitement avec les |  |  |  |  |
+| N ° | contribution ou, à défaut, adapter les crédits de la mission Sécurités pour qu’elle puisse prendre en charge le montant de ladite contribution. (recommandation nouvelle) | Recommandation formulée au titre de la note d’exécution budgétaire 2022 contribution ou, à défaut, adapter les crédits de la mission Sécurités pour qu’elle puisse prendre en charge le montant de ladite contribution. (recommandation nouvelle) | Réponse de l’administration comptes les personnes en situation de handicap dans les personnels actifs ce qui pénalise lourdement le programme 176 au regard de la nature des missions confiées à ses agents (28,7 M€ à rembourser en 2023). | Analyse de la Cour | Analyse de la Cour › en compte de la contribution au FIPHFP. | recommandation est mise en œuvre. | Appréciation par la Cour du degré de mise en œuvre recommandation est mise en œuvre. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Par ailleurs, le projet annuel de performance pour 2024 fait référence à la contribution du programme au FIPHFP, ce qui laisse à penser que les crédits sont inscrits en programmation. |  |  |
+| 4 | (DMAé, DGSCGC, DGGN, DB) : Refuser la prise en charge financière par l’État des défaillances du prestataire de maintien en condition opérationnelle des hélicoptères de la sécurité civile. (recommandation nouvelle) |  | Le responsable du programme 152 indique que la DMAé a validé avec | Le dossier a été pris en charge par le ministère des armées. Seules les imprévisions et prestations non prévues au marché sont étudiés à ce stade, pour une éventuelle indemnisation. A ce stade, le ministère de l’intérieur indique refuser de prendre en charge les défaillances du prestataire. Une action contentieuse pourrait être amorcée. Le dossier n’est pas clos étant donné que le marché court jusqu’en mai 2024. Ceci justifie le maintien de la recommandation. |  | Recommandation non mise en œuvre. |  |
+| › |  |  | INEO un accord permettant la poursuite jusqu’au 30/04/2024. Une négociation est en cours pour le règlement du litige entre l’Etat et |  |  |  |  |
+| › |  |  | INEO. Aucun surcoût n’a été payé par le P 152. La disponibilité des EC-145 |  |  |  |  |
+| › |  |  | est toutefois passée de 75,7% en 2022 |  |  |  |  |
+| › |  |  | à 72,3% en 2023 impactant de fait la capacité opérationnelle de la gendarmerie nationale. |  |  |  |  |
+| › |  |  | Pour sa part, le responsable du programme 161 précise qu’en avril |  |  |  |  |
+| › |  |  | 2023, le ministère de l’intérieur a conféré mandat au ministère des armées pour mener une expertise du montant de l’indemnisation sollicitée par le prestataire. Cette expertise porte exclusivement sur une indemnisation au titre de l’imprévision et des éventuelles opérations de remplacement de pièces non prévues dans le cadre du marché pour les 23 mois d’exécution passés. Seule la question de l’indemnisation au titre de l’imprévision des marchés pourrait être examinée si elle s’avérait juridiquement et financièrement justifiée. Toutefois, à ce stade, la |  |  |  |  |
+| › |  |  | DGSCGC n’a été saisie d’aucun élément documentant sérieusement le montant avancé par le titulaire. Par conséquent, aucune indemnisation n’a été actée, ni mise en œuvre en 2023 et ce dossier en est toujours au même point en début d’année 2024. |  |  |  |  |
+| 5 | (DGPN, DGGN et DB) Donner une base légale à la dépense fiscale n°120-127 relative à l’exonération d’impôt sur les revenus des indemnités versées aux réservistes de la police et de la gendarmerie nationales, et compléter les documents budgétaires des programmes concernés. (recommandation reformulée) |  | Le responsable du programme 176 confirme ne pas disposer des moyens de recenser et d’estimer précisément les dépenses fiscales relatives à l’exonération d’im ôt sur les revenus p des indemnités versées aux réservistes | Compte tenu du refus de la DLF quant à la régularisation de la législation et son choix de préférer le statu quo, cette dépense fiscale reste sans base légale. |  | Recommandation non mise en œuvre. |  |
+|  |  |  | (les données publiées dans les PAP et |  |  |  |  |
+| › |  |  | RAP sont renseignées par la DB). En revanche, il estime qu’il convient de formalisercettedépensesafinqueson coût puisse être évalué chaque année. |  |  |  |  |
+|  |  |  | Dans un contexte de montée en puissance de la réserve, cette mesure d’exonération constitue un facteur d’attractivité. Enfin, toute évolution devra être mise en œuvre en conservant une équité de traitement avec les |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 78 -->

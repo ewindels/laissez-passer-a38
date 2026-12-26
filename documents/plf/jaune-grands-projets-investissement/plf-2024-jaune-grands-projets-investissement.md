@@ -778,17 +778,17 @@ L’inventaire permet de mettre en lumière la pratique des évaluations par les
 <!-- tableau id=p029-t517 pages=29 -->
 Inventaire 2023 du SGPI
 
-| Domaine | Domaine | Nombre d'évaluation socio-économique |
-| --- | --- | --- |
-|  | Agriculture | 2 |
-|  | Immobilier | 13 |
-|  | Recherche | 13 |
-|  | Armées | 3 |
-|  | Culture | 6 |
-|  | Justice | 9 |
-|  | Transition écologique | 68 |
-|  | Transports | 43 |
-|  | Total général | 157 |
+| Domaine | Nombre d'évaluation socio-économique |
+| --- | --- |
+| Agriculture | 2 |
+| Immobilier | 13 |
+| Recherche | 13 |
+| Armées | 3 |
+| Culture | 6 |
+| Justice | 9 |
+| Transition écologique | 68 |
+| Transports | 43 |
+| Total général | 157 |
 <!-- /tableau -->
 
 Ainsi, 54% des projets ont déjà réalisé une évaluation socio-économique (hors projets du Ségur de la

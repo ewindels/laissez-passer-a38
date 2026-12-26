@@ -1337,12 +1337,12 @@ Selon une analyse faite par Carbon Pulse, qui a synthétisé le prix du carbone 
 <!-- tableau id=p088-t371 pages=88 -->
 Tableau n° 6 :  Estimation des recettes françaises du SEQE/ETS 1 en 2030 (en Md€)
 
-|  |  | 2030 | 2030 |
-| --- | --- | --- | --- |
-| Estimation de la recette maximale |  |  | 4,8 |
-| Estimation de la recette minimale |  |  | 2,6 |
-|  | Estimation sur la base du prix moyen |  | 3,0 |
-|  | Estimation sur la base du prix médian |  | 2,9 |
+|  |  | 2030 |
+| --- | --- | --- |
+| Estimation de la recette maximale |  | 4,8 |
+| Estimation de la recette minimale |  | 2,6 |
+|  | Estimation sur la base du prix moyen | 3,0 |
+|  | Estimation sur la base du prix médian | 2,9 |
 <!-- /tableau -->
 
 Source : CPO, à partir des données de la commission européenne et de Carbone Pulse

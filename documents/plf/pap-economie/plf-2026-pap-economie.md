@@ -1680,16 +1680,16 @@ La majorité des engagements non couverts au 31 décembre 2025 concerne :
 <!-- tableau id=p054-t213 pages=54 -->
 04 – Développement des postes, des télécommunications et du numérique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 633 409 865 | 633 108 694 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 39 493 151 | 39 493 151 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 284 051 | 284 051 | 0 |  | 0 |
-| › Subventions pour charges de service public | 39 209 100 | 39 209 100 | 0 |  | 0 |
-| › Dépenses d’intervention | 593 916 714 | 593 615 543 | 0 |  | 0 |
-| › Transferts aux entreprises | 583 769 401 | 583 468 230 | 0 |  | 0 |
-| › Transferts aux autres collectivités | 10 147 313 | 10 147 313 | 0 |  | 0 |
-| Total | 633 409 865 | 633 108 694 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 633 409 865 | 633 108 694 | 0 | 0 |
+| › Dépenses de fonctionnement | 39 493 151 | 39 493 151 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 284 051 | 284 051 | 0 | 0 |
+| › Subventions pour charges de service public | 39 209 100 | 39 209 100 | 0 | 0 |
+| › Dépenses d’intervention | 593 916 714 | 593 615 543 | 0 | 0 |
+| › Transferts aux entreprises | 583 769 401 | 583 468 230 | 0 | 0 |
+| › Transferts aux autres collectivités | 10 147 313 | 10 147 313 | 0 | 0 |
+| Total | 633 409 865 | 633 108 694 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 04, mise en œuvre par la direction générale des entreprises (DGE), a pour objet, d’une part, de favoriser le développement des services de communications électroniques par une politique d’ouverture à la concurrence et à l’innovation, ainsi que par le maintien d’un service public de qualité et, d’autre part, de permettre l’essor des technologies de l’information qui sont au cœur de la croissance et de la compétitivité.
@@ -1755,13 +1755,13 @@ Ces crédits recouvrent les subventions versées aux organismes internationaux d
 <!-- tableau id=p056-t326 pages=56 -->
 07 – Développement international des entreprises et attractivité du territoire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 89 743 503 | 170 843 358 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 89 743 503 | 170 843 358 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 3 720 000 | 84 819 855 | 0 |  | 0 |
-| › Subventions pour charges de service public | 86 023 503 | 86 023 503 | 0 |  | 0 |
-| Total | 89 743 503 | 170 843 358 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 89 743 503 | 170 843 358 | 0 | 0 |
+| › Dépenses de fonctionnement | 89 743 503 | 170 843 358 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 3 720 000 | 84 819 855 | 0 | 0 |
+| › Subventions pour charges de service public | 86 023 503 | 86 023 503 | 0 | 0 |
+| Total | 89 743 503 | 170 843 358 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 07 - « Développement international des entreprises et attractivité du territoire » a pour objectifs :
@@ -1806,17 +1806,17 @@ Les flux financiers liés aux garanties octroyées sont, pour leur part, retrac�
 <!-- tableau id=p057-t636 pages=57 -->
 08 – Expertise, conseil et inspection
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 89 409 | 89 409 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 89 409 | 89 409 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 89 409 | 89 409 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 17 249 674 | 17 249 674 | 0 |  | 0 |
-| › Dépenses de personnel | 17 249 674 | 17 249 674 | 0 |  | 0 |
-| › Rémunérations d’activité | 10 778 387 | 10 778 387 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 6 019 051 | 6 019 051 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 452 236 | 452 236 | 0 |  | 0 |
-| Total | 17 339 083 | 17 339 083 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 89 409 | 89 409 | 0 | 0 |
+| › Dépenses de fonctionnement | 89 409 | 89 409 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 89 409 | 89 409 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 17 249 674 | 17 249 674 | 0 | 0 |
+| › Dépenses de personnel | 17 249 674 | 17 249 674 | 0 | 0 |
+| › Rémunérations d’activité | 10 778 387 | 10 778 387 | 0 | 0 |
+| › Cotisations et contributions sociales | 6 019 051 | 6 019 051 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 452 236 | 452 236 | 0 | 0 |
+| Total | 17 339 083 | 17 339 083 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1835,21 +1835,21 @@ La dotation de 89 409 € finance la contribution du CGE au fonds pour l’inser
 <!-- tableau id=p058-t402 pages=58 -->
 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP)
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 467 903 | 7 899 590 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 5 249 903 | 7 681 590 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 5 249 903 | 7 681 590 | 0 |  | 0 |
-| › Dépenses d’investissement | 200 000 | 200 000 | 0 |  | 0 |
-| › Dépenses pour immobilisations incorporelles de l’État | 200 000 | 200 000 | 0 |  | 0 |
-| › Dépenses d’opérations financières | 18 000 | 18 000 | 0 |  | 0 |
-| › Prêts et avances | 18 000 | 18 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 17 670 613 | 17 670 613 | 0 |  | 0 |
-| › Dépenses de personnel | 17 670 613 | 17 670 613 | 0 |  | 0 |
-| › Rémunérations d’activité | 12 341 810 | 12 341 810 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 4 863 528 | 4 863 528 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 465 275 | 465 275 | 0 |  | 0 |
-| Total | 23 138 516 | 25 570 203 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 467 903 | 7 899 590 | 0 | 0 |
+| › Dépenses de fonctionnement | 5 249 903 | 7 681 590 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 5 249 903 | 7 681 590 | 0 | 0 |
+| › Dépenses d’investissement | 200 000 | 200 000 | 0 | 0 |
+| › Dépenses pour immobilisations incorporelles de l’État | 200 000 | 200 000 | 0 | 0 |
+| › Dépenses d’opérations financières | 18 000 | 18 000 | 0 | 0 |
+| › Prêts et avances | 18 000 | 18 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 17 670 613 | 17 670 613 | 0 | 0 |
+| › Dépenses de personnel | 17 670 613 | 17 670 613 | 0 | 0 |
+| › Rémunérations d’activité | 12 341 810 | 12 341 810 | 0 | 0 |
+| › Cotisations et contributions sociales | 4 863 528 | 4 863 528 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 465 275 | 465 275 | 0 | 0 |
+| Total | 23 138 516 | 25 570 203 | 0 | 0 |
 <!-- /tableau -->
 
 Autorité de régulation des réseaux d’échanges (télécoms, internet, postaux, de distribution de la presse…), l’Arcep œuvre à l’amélioration continue de la connectivité fixe et mobile et à la qualité des services postaux. Elle met en place des conditions favorables à une concurrence effective et loyale et à l’innovation, et prend en compte les objectifs de politique publique d’aménagement du territoire. A la faveur des mutations de la vie économique, des technologies et d’un développement accéléré des usages numériques, l’action de l’Arcep évolue pour répondre aux nouvelles attentes des utilisateurs : équité en matière d’accès à Internet fixe et mobile, qualité et résilience des réseaux, accompagnement de la fermeture de certains réseaux (cuivre, 2G, 3G).
@@ -2130,14 +2130,14 @@ Par ailleurs, une dotation de 8 M€ est inscrite afin de couvrir le scenario de
 <!-- tableau id=p067-t172 pages=67 -->
 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 15 940 652 | 15 940 652 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 240 000 | 240 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 240 000 | 240 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 15 700 652 | 15 700 652 | 0 |  | 0 |
-| › Transferts aux entreprises | 15 700 652 | 15 700 652 | 0 |  | 0 |
-| Total | 15 940 652 | 15 940 652 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 15 940 652 | 15 940 652 | 0 | 0 |
+| › Dépenses de fonctionnement | 240 000 | 240 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 240 000 | 240 000 | 0 | 0 |
+| › Dépenses d’intervention | 15 700 652 | 15 700 652 | 0 | 0 |
+| › Transferts aux entreprises | 15 700 652 | 15 700 652 | 0 | 0 |
+| Total | 15 940 652 | 15 940 652 | 0 | 0 |
 <!-- /tableau -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (0,24 M€ EN AE ET EN CP)
@@ -2817,12 +2817,12 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 <!-- tableau id=p090-t213 pages=90 -->
 ACTION 01 – Réseaux d'initiative publique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 258 431 384 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 258 431 384 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 258 431 384 | 0 |  | 0 |
-| Total | 0 | 258 431 384 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 258 431 384 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 258 431 384 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 258 431 384 | 0 | 0 |
+| Total | 0 | 258 431 384 | 0 | 0 |
 <!-- /tableau -->
 
 Le Gouvernement a renforcé les moyens mobilisés sur le Plan France Très haut débit (PFTHD) afin d’accroître le soutien aux RIP portés par les collectivités territoriales dans les zones rurales. Ce soutien s’élevait au 31 décembre 2022 à 3,5 Md€ sur trois vecteurs de financements : -900 M€ de crédits non budgétaires issus du Fonds pour la société numérique (FSN) ; -2,4 Md€ de crédits ouverts et engagés au 31 décembre 2021 sur le programme 343 ;
@@ -2845,12 +2845,12 @@ Un nouvel appel à projet « Création d’infrastructure de génie civile néce
 <!-- tableau id=p091-t184 pages=91 -->
 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 2 132 323 | 14 089 687 | 0 |  | 0 |
-| › Dépenses d’intervention | 2 132 323 | 14 089 687 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 2 132 323 | 14 089 687 | 0 |  | 0 |
-| Total | 2 132 323 | 14 089 687 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 2 132 323 | 14 089 687 | 0 | 0 |
+| › Dépenses d’intervention | 2 132 323 | 14 089 687 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 2 132 323 | 14 089 687 | 0 | 0 |
+| Total | 2 132 323 | 14 089 687 | 0 | 0 |
 <!-- /tableau -->
 
 Pour l’année 2026, un montant de 2 132 323 € en AE et de 14 089 687 € en CP est ouvert pour permettre le financement de cette seconde action.
@@ -2875,12 +2875,12 @@ Afin de contribuer aux objectifs de connectivité, une nouvelle action nommée �
 <!-- tableau id=p092-t172 pages=92 -->
 03 – Inclusion numérique
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| › Dépenses d’intervention | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 14 000 000 | 14 000 000 | 0 |  | 0 |
-| Total | 14 000 000 | 14 000 000 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 14 000 000 | 14 000 000 | 0 | 0 |
+| › Dépenses d’intervention | 14 000 000 | 14 000 000 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 14 000 000 | 14 000 000 | 0 | 0 |
+| Total | 14 000 000 | 14 000 000 | 0 | 0 |
 <!-- /tableau -->
 
 L’État a financé la formation et l’activité des conseillers numériques France Services accueillis par des collectivités territoriales et les acteurs privés, associatifs ou relevant de l’économie sociale et solidaire. Cet investissement inédit a marqué un tournant dans l’action publique en faveur de la médiation numérique.
@@ -4738,17 +4738,17 @@ Par ailleurs, suite à l’engagement en 2019 de 7 M€ en AE et au versement la
 <!-- tableau id=p142-t172 pages=142 -->
 02 – Développement international de l'économie française
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 5 770 000 | 5 770 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement | 5 770 000 | 5 770 000 | 0 |  | 0 |
-| › Dépenses de fonctionnement autres que celles de personnel | 5 770 000 | 5 770 000 | 0 |  | 0 |
-| Titre 2 (dépenses de personnel) | 66 907 639 | 66 907 639 | 0 |  | 0 |
-| › Dépenses de personnel | 66 907 639 | 66 907 639 | 0 |  | 0 |
-| › Rémunérations d’activité | 57 112 788 | 57 112 788 | 0 |  | 0 |
-| › Cotisations et contributions sociales | 9 653 548 | 9 653 548 | 0 |  | 0 |
-| › Prestations sociales et allocations diverses | 141 303 | 141 303 | 0 |  | 0 |
-| Total | 72 677 639 | 72 677 639 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 5 770 000 | 5 770 000 | 0 | 0 |
+| › Dépenses de fonctionnement | 5 770 000 | 5 770 000 | 0 | 0 |
+| › Dépenses de fonctionnement autres que celles de personnel | 5 770 000 | 5 770 000 | 0 | 0 |
+| Titre 2 (dépenses de personnel) | 66 907 639 | 66 907 639 | 0 | 0 |
+| › Dépenses de personnel | 66 907 639 | 66 907 639 | 0 | 0 |
+| › Rémunérations d’activité | 57 112 788 | 57 112 788 | 0 | 0 |
+| › Cotisations et contributions sociales | 9 653 548 | 9 653 548 | 0 | 0 |
+| › Prestations sociales et allocations diverses | 141 303 | 141 303 | 0 | 0 |
+| Total | 72 677 639 | 72 677 639 | 0 | 0 |
 <!-- /tableau -->
 
 Cette action porte une partie des dépenses du réseau international de la DG Trésor, la majeure partie des dépenses exécutées à l’étranger étant supportée par le programme 105 relevant du ministère de l’Europe et des affaires étrangères depuis le 1er janvier 2019. Constitué de 33 circonscriptions depuis l’automne 2024 au lieu de 32 précédemment placées sous l’autorité des chefs des services économiques régionaux en charge de coordonner et d’animer l’activité des services économiques des ambassades de leur zone de compétence, ce réseau a pour missions :

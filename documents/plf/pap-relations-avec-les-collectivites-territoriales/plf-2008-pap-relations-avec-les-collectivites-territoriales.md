@@ -99,14 +99,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Concours financiers aux communes et |  | Ministre de l’intérieur, de l’outre-mer et des | 745 685 888 |  | 694 762 698 |  |  |
-| groupements de communes |  | collectivités territoriales |  |  |  |  |  |
-| Concours financiers aux départements |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 482 820 601 |  | 478 491 860 |  |  |
-| Concours financiers aux régions |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 823 419 100 |  | 823 419 100 |  |  |
-|  |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 210 867 671 |  | 202 297 671 | 0 |  |
-| Totaux |  |  |  | 2 262 793 260 | 2 198 971 329 |  | 0 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Concours financiers aux communes et | Ministre de l’intérieur, de l’outre-mer et des | 745 685 888 |  | 694 762 698 |  |  |
+| groupements de communes | collectivités territoriales |  |  |  |  |  |
+| Concours financiers aux départements | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 482 820 601 |  | 478 491 860 |  |  |
+| Concours financiers aux régions | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 823 419 100 |  | 823 419 100 |  |  |
+|  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 210 867 671 |  | 202 297 671 | 0 |  |
+| Totaux |  |  | 2 262 793 260 | 2 198 971 329 |  | 0 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois

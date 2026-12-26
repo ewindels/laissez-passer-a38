@@ -1006,11 +1006,11 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p034-t174 pages=34 unite="(en milliers d’euros)" -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention | Intervention | Intervention › 460 743 397 702 Prévision 2008 * (Budget prévisionnel) | Investissement |  | Investissement | 978 479 605 671 414 843 Réalisation 2008 (Compte financier) | Total › 978 479 605 671 414 843 Réalisation 2008 (Compte financier) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Emplois rémunérés par l’opérateur |  | 70 |  |  |  |  |  |  |  |  |  |
-| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  |  |  | 81 |  |  | 74 |
-| › - sous plafond opérateurs |  |  |  |  |  |  |  | 81 |  |  | 74 |
+| Destination Prévision Consommation › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 5 970 11 914 5 719 10 751 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Intervention | Intervention › 460 743 397 702 Prévision 2008 * (Budget prévisionnel) | Investissement |  | Investissement | 978 479 605 671 414 843 Réalisation 2008 (Compte financier) | Total › 978 479 605 671 414 843 Réalisation 2008 (Compte financier) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Emplois rémunérés par l’opérateur |  | 70 |  |  |  |  |  |  |  |
+| Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 81 |  |  | 74 |
+| › - sous plafond opérateurs |  |  |  |  |  | 81 |  |  | 74 |
 
 * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->

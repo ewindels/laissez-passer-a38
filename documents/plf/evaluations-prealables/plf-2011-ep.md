@@ -3239,36 +3239,36 @@ L’essentiel des ressources de l’AMF provient aujourd’hui des contributions
 <!-- tableau id=p096-t158 pages=96 -->
 TABLEAU 3 – EVOLUTION DES RECETTES 2008-2009 (EN EUROS)
 
-| Ressources | Ressources › Opérations et informations financières | 2008 | 2008 | 2009 | Variation 2008-2009 | Variation 2008-2009 | % du total 2009 | % du total 2009 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Franchissements de seuil, pactes d'actionnaires, dérogation offres publiques |  |  | 897 450 | 789 341 |  | -12% |  | 2% |
-| Introductions sur un marché réglementé |  |  | 1 270 492 | 172 906 |  | -86% |  | 0% |
-| Fusions, apports, scissions |  |  | 7 100 414 | 1 024 669 |  | -86% |  | 2% |
-| Emissions - Admissions ou cessions de titres de capital |  |  | 4 562 338 | 4 260 488 |  | -7% |  | 8% |
-| Programmes de rachat |  |  | 5 251 376 | 3 227 697 |  | -39% |  | 6% |
-| Offres publiques d'acquisition |  |  | 2 048 766 | 488 153 |  | -76% |  | 1% |
-| Contributions sur titres de créances dont offres publiques |  |  | 237 009 | 486 321 |  | 105% |  | 1% |
-| Contributions forfaitaires sur programmes EMTN |  |  | 18 000 | 27 000 |  | 50% |  | 0% |
-| Contributions forfaitaires sur documents de référence |  |  | 374 000 | 359 000 |  | -4% |  | 1% |
-| Contributions forfaitaires sur émission admission Warrants |  |  | 1 618 800 | 643 124 |  | -60% |  | 1% |
-| Sous-total opérations et informations financières (i) |  |  | 23 378 645 | 11 478 699 |  | -51% |  | 22% |
-|  | Prestataires et produits d'épargne |  |  |  |  |  |  |  |
-| PSI services d'investissement (droits constatés) |  |  | 6 328 000 | 6 461 281 |  | 2% |  | 13% |
-| Infrastructures de marché (droits constatés) |  |  | 2 233 818 | 2 140 040 |  | -4% |  | 4% |
-| Contributions annuelle sur l'encours des SICAV |  |  | 22 278 485 | 20 341 602 |  | -9% |  | 40% |
-| Contributions annuelle sur l'encours des FCC |  |  | 126 281 | 203 205 |  | 61% |  | 0% |
-| Contributions annuelle sur l'encours des SCPI |  |  | 333 276 | 325 956 |  | -2% |  | 1% |
-| Contributions annuelles sur les OPCVM étrangers |  |  | 4 096 500 | 4 278 000 |  | 4% |  | 8% |
-| Contributions annuelle sur l'encours des PSI 4 |  |  | 763 817 | 665 263 |  | -13% |  | 1% |
-| Contributions annuelles CIF |  |  | 1 572 000 | 1 789 200 |  | 14% |  | 3% |
-| Contributions forfaitaire OPCVM étrangers autorisation commerciale |  |  | 941 000 | 616 000 |  | -35% |  | 1% |
-| Sous-total prestataires et produits d'épargne (ii) |  |  | 38 673 177 | 36 820 547 |  | -5% |  | 72% |
-|  | Autres produits non contributifs |  |  |  |  |  |  |  |
-| › Ventes de publications et colloques organisés |  |  | 1 458 249 | 682 759 |  | -53% |  | 1% |
-| › Subventions OICV 2008 / Produits gestion courante |  |  | 720 385 | 47 |  | -100% |  | 0% |
-| › Produits financiers, exceptionnels et reprises sur provisions |  |  | 4 109 868 | 2 345 502 |  | -43% |  | 5% |
-| Sous-total autres produits non contributifs |  |  | 6 288 501 | 3 028 308 |  | -52% |  | 6% |
-|  | TOTAL GENERAL (i)+(ii)+(iii) |  | 68 340 324 | 51 327 554 |  | -25% |  | 100% |
+| Ressources | Ressources › Opérations et informations financières | 2008 | 2009 | Variation 2008-2009 | % du total 2009 |
+| --- | --- | --- | --- | --- | --- |
+| Franchissements de seuil, pactes d'actionnaires, dérogation offres publiques |  | 897 450 | 789 341 | -12% | 2% |
+| Introductions sur un marché réglementé |  | 1 270 492 | 172 906 | -86% | 0% |
+| Fusions, apports, scissions |  | 7 100 414 | 1 024 669 | -86% | 2% |
+| Emissions - Admissions ou cessions de titres de capital |  | 4 562 338 | 4 260 488 | -7% | 8% |
+| Programmes de rachat |  | 5 251 376 | 3 227 697 | -39% | 6% |
+| Offres publiques d'acquisition |  | 2 048 766 | 488 153 | -76% | 1% |
+| Contributions sur titres de créances dont offres publiques |  | 237 009 | 486 321 | 105% | 1% |
+| Contributions forfaitaires sur programmes EMTN |  | 18 000 | 27 000 | 50% | 0% |
+| Contributions forfaitaires sur documents de référence |  | 374 000 | 359 000 | -4% | 1% |
+| Contributions forfaitaires sur émission admission Warrants |  | 1 618 800 | 643 124 | -60% | 1% |
+| Sous-total opérations et informations financières (i) |  | 23 378 645 | 11 478 699 | -51% | 22% |
+|  | Prestataires et produits d'épargne |  |  |  |  |
+| PSI services d'investissement (droits constatés) |  | 6 328 000 | 6 461 281 | 2% | 13% |
+| Infrastructures de marché (droits constatés) |  | 2 233 818 | 2 140 040 | -4% | 4% |
+| Contributions annuelle sur l'encours des SICAV |  | 22 278 485 | 20 341 602 | -9% | 40% |
+| Contributions annuelle sur l'encours des FCC |  | 126 281 | 203 205 | 61% | 0% |
+| Contributions annuelle sur l'encours des SCPI |  | 333 276 | 325 956 | -2% | 1% |
+| Contributions annuelles sur les OPCVM étrangers |  | 4 096 500 | 4 278 000 | 4% | 8% |
+| Contributions annuelle sur l'encours des PSI 4 |  | 763 817 | 665 263 | -13% | 1% |
+| Contributions annuelles CIF |  | 1 572 000 | 1 789 200 | 14% | 3% |
+| Contributions forfaitaire OPCVM étrangers autorisation commerciale |  | 941 000 | 616 000 | -35% | 1% |
+| Sous-total prestataires et produits d'épargne (ii) |  | 38 673 177 | 36 820 547 | -5% | 72% |
+|  | Autres produits non contributifs |  |  |  |  |
+| › Ventes de publications et colloques organisés |  | 1 458 249 | 682 759 | -53% | 1% |
+| › Subventions OICV 2008 / Produits gestion courante |  | 720 385 | 47 | -100% | 0% |
+| › Produits financiers, exceptionnels et reprises sur provisions |  | 4 109 868 | 2 345 502 | -43% | 5% |
+| Sous-total autres produits non contributifs |  | 6 288 501 | 3 028 308 | -52% | 6% |
+|  | TOTAL GENERAL (i)+(ii)+(iii) | 68 340 324 | 51 327 554 | -25% | 100% |
 <!-- /tableau -->
 
 Source : DG Trésor d’après données AMF Les recettes de l’AMF sont fluctuantes et ne correspondent pas à l’activité de l’AMF relative à chacune de ces catégories de personnes régulées. Si les professionnels réglementés financent à proportion de leur activité et de leur taille, sous quelques réserves (plafonnement groupe, surpondération des professionnels de la gestion, participation limitée des infrastructures de marchés), en revanche, la contribution des émetteurs, fondée sur les opérations ponctuelles, est limitée par rapport à la charge de travail importante que leur consacre l’AMF. Mais l’occurrence de certaines grandes opérations est aléatoire alors que le budget de l’AMF en dépend significativement. Le financement de l’AMF dépend donc en partie d’opérations atypiques dont la fréquence est aléatoire et le profil général de ses recettes apparait non seulement déconnecté de l’activité permanente de régulation, mais également volatil, d’où la nécessité d’une réforme structurelle de son modèle de ressources propres. Par ailleurs, les activités de prestations de service d’investissement, et en particulier de prestation de services d’investissement pour compte propre contribuent comparativement peu.

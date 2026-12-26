@@ -125,14 +125,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rénovation urbaine |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 305.000.000 |  | 233.000.000 |  |  |  |
-| Équité sociale et territoriale et soutien |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 585.560.980 |  | 610.760.980 |  |  |  |
-| Aide à l’accès au logement |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 5.114.650.000 |  | 5.114.650.000 |  |  |  |
-|  | Développement et amélioration de |  | Ministre de l’emploi, de la cohésion | 1.216.704.200 |  | 1.231.589.200 |  | 3.103 |  |
-|  | l’offre de logement |  | sociale et du logement |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 7.221.915.180 |  | 7.190.000.180 |  | 3.103 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rénovation urbaine |  | Ministre de l’emploi, de la cohésion sociale et du logement | 305.000.000 |  | 233.000.000 |  |  |  |
+| Équité sociale et territoriale et soutien |  | Ministre de l’emploi, de la cohésion sociale et du logement | 585.560.980 |  | 610.760.980 |  |  |  |
+| Aide à l’accès au logement |  | Ministre de l’emploi, de la cohésion sociale et du logement | 5.114.650.000 |  | 5.114.650.000 |  |  |  |
+|  | Développement et amélioration de | Ministre de l’emploi, de la cohésion | 1.216.704.200 |  | 1.231.589.200 |  | 3.103 |  |
+|  | l’offre de logement | sociale et du logement |  |  |  |  |  |  |
+|  | Totaux |  |  | 7.221.915.180 |  | 7.190.000.180 |  | 3.103 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -834,11 +834,11 @@ Opérations antérieures au programme de rénovation urbaine.
 <!-- tableau id=p025-t263 pages=25 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 305.000.000 |  |  |  | 305.000.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 850.700.000 |  | 233.000.000 |  | 617.700.000 |
-|  | Total pour le programme | 1.155.700.000 |  | 233.000.000 |  | 922.700.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 305.000.000 |  |  | 305.000.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 850.700.000 |  | 233.000.000 | 617.700.000 |
+|  | Total pour le programme | 1.155.700.000 |  | 233.000.000 | 922.700.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les autorisations d’engagement demandées en 2006 n’engendreront pas de consommation de crédits de paiement cette année là.
 <!-- /tableau -->
@@ -928,15 +928,15 @@ L’agence est sous la tutelle du ministre chargé de la politique de la ville. 
 <!-- tableau id=p027-t455 pages=27 -->
 Financements de l’État
 
-| Action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 01 : Logements participant à la rénovation urbaine |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |  |
-| › Transferts ou dotations |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |  |
-| Action n° 02 : Aménagement des quartiers participant à la rénovation urbaine |  | 215.000.000 |  |  |  | 192.000.000 |  |  | 74.500.000 |  | 91.500.000 |  | 57.000.000 |  |
-| › Transferts ou dotations |  | 215.000.000 |  |  |  | 192.000.000 |  |  | 74.500.000 |  | 91.500.000 |  | 57.000.000 |  |
-| FRU (dotations en AE=CP) |  |  |  | 50.000.000 |  | 50.000.000 |  |  | 100.000.000 |  | 100.000.000 |  |  |  |
-| Ressources non budgétaires (dotations en AE=CP) |  |  |  |  |  |  |  |  |  |  | 60.000.000 |  | 60.000.000 |  |
-| Total |  | 465.000.000 |  | 50.000.000 |  | 465.000.000 |  |  | 273.000.000 |  | 465.000.000 |  | 250.000.000 |  |
+| Action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action n° 01 : Logements participant à la rénovation urbaine |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |
+| › Transferts ou dotations |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |
+| Action n° 02 : Aménagement des quartiers participant à la rénovation urbaine |  | 215.000.000 |  |  |  | 192.000.000 |  |  | 74.500.000 |  | 91.500.000 |  | 57.000.000 |
+| › Transferts ou dotations |  | 215.000.000 |  |  |  | 192.000.000 |  |  | 74.500.000 |  | 91.500.000 |  | 57.000.000 |
+| FRU (dotations en AE=CP) |  |  |  | 50.000.000 |  | 50.000.000 |  |  | 100.000.000 |  | 100.000.000 |  |  |
+| Ressources non budgétaires (dotations en AE=CP) |  |  |  |  |  |  |  |  |  |  | 60.000.000 |  | 60.000.000 |
+| Total |  | 465.000.000 |  | 50.000.000 |  | 465.000.000 |  |  | 273.000.000 |  | 465.000.000 |  | 250.000.000 |
 <!-- /tableau -->
 
 #### Budget prévisionnel de l’opérateur en 2005
@@ -1006,11 +1006,11 @@ Aménagement des quartiers participants à la rénovation urbaine
 <!-- tableau id=p030-t106 pages=30 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Logements participant à la rénovation urbaine |  |  | 133.000.000 |  | \+5.233.760 |  | 138.233.760 |
-| Aménagement des quartiers participant à la rénovation urbaine |  |  | 100.000.000 |  | \+2.241.476 |  | 102.241.476 |
-|  | Total |  | 233.000.000 |  | \+7.475.236 |  | 240.475.236 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Logements participant à la rénovation urbaine |  | 133.000.000 |  | \+5.233.760 | 138.233.760 |
+| Aménagement des quartiers participant à la rénovation urbaine |  | 100.000.000 |  | \+2.241.476 | 102.241.476 |
+|  | Total | 233.000.000 |  | \+7.475.236 | 240.475.236 |
 <!-- /tableau -->
 
 <!-- tableau id=p030-t240 pages=30 -->
@@ -2212,11 +2212,11 @@ La ventilation des crédits de l’action « stratégie, ressources et évaluati
 <!-- tableau id=p060-t633 pages=60 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 585.560.980 |  | 573.560.980 |  | 12.000.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 175.640.000 |  | 37.200.000 |  | 138.440.000 |
-|  | Total pour le programme | 761.200.980 |  | 610.760.980 |  | 150.440.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 585.560.980 |  | 573.560.980 | 12.000.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 175.640.000 |  | 37.200.000 | 138.440.000 |
+|  | Total pour le programme | 761.200.980 |  | 610.760.980 | 150.440.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2276,12 +2276,12 @@ D’ÉQUIPEMENT
 <!-- tableau id=p063-t106 pages=63 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévention et développement social |  |  | 219.240.980 | \+15.685.656 | \+3.699.804 |  | 238.626.440 |
-| Revitalisation économique et emploi |  |  | 357.360.000 | \+5.679.984 | \+752.750 |  | 363.792.734 |
-| Stratégie, ressources et évaluation |  |  | 34.160.000 | -21.365.640 | -5.017.626 |  | 7.776.734 |
-|  | Total |  | 610.760.980 | 0 | -565.072 |  | 610.195.908 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Prévention et développement social |  | 219.240.980 | \+15.685.656 | \+3.699.804 | 238.626.440 |
+| Revitalisation économique et emploi |  | 357.360.000 | \+5.679.984 | \+752.750 | 363.792.734 |
+| Stratégie, ressources et évaluation |  | 34.160.000 | -21.365.640 | -5.017.626 | 7.776.734 |
+|  | Total | 610.760.980 | 0 | -565.072 | 610.195.908 |
 <!-- /tableau -->
 
 <!-- tableau id=p063-t238 pages=63 -->
@@ -2654,12 +2654,12 @@ Tableau 1 : financement des aides personnelles au logement en 2004
 <!-- tableau id=p072-t372 pages=72 -->
 Tableau 2 : bénéficiaires des aides personnelles au loge-ment en 2004 (chiffres provisoires)
 
-|  |  | Bénéficiaires (en milliers) | Bénéficiaires (en milliers) |
-| --- | --- | --- | --- |
-| ALF |  |  | 1 235 |
-| ALS |  |  | 2 234 |
-| APL |  |  | 2 586 |
-|  | Total |  | 6 055 |
+|  |  | Bénéficiaires (en milliers) |
+| --- | --- | --- |
+| ALF |  | 1 235 |
+| ALS |  | 2 234 |
+| APL |  | 2 586 |
+|  | Total | 6 055 |
 <!-- /tableau -->
 
 <!-- tableau id=p072-t494 pages=72 -->
@@ -3018,11 +3018,11 @@ En 2006, une dotation d'1,740 M€ en AE=CP est prévue à ce titre.
 <!-- tableau id=p080-t395 pages=80 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 5.114.650.000 |  | 5.114.650.000 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
-|  | Total pour le programme | 5.114.650.000 |  | 5.114.650.000 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 5.114.650.000 |  | 5.114.650.000 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
+|  | Total pour le programme | 5.114.650.000 |  | 5.114.650.000 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Compte tenu de leur nature, l’ensemble des dépenses imputées sur le présent programme sont inscrites et exécutées en AE=CP.
 <!-- /tableau -->
@@ -3070,11 +3070,11 @@ D’ÉQUIPEMENT
 <!-- tableau id=p082-t106 pages=82 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides personnelles |  |  | 5.107.000.000 |  | \+3.735.458 |  | 5.110.735.458 |
-| Accompagnement des publics en difficulté |  |  | 7.650.000 |  | \+33.455.376 |  | 41.105.376 |
-|  | Total |  | 5.114.650.000 |  | \+37.190.834 |  | 5.151.840.834 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Aides personnelles |  | 5.107.000.000 |  | \+3.735.458 | 5.110.735.458 |
+| Accompagnement des publics en difficulté |  | 7.650.000 |  | \+33.455.376 | 41.105.376 |
+|  | Total | 5.114.650.000 |  | \+37.190.834 | 5.151.840.834 |
 <!-- /tableau -->
 
 <!-- tableau id=p082-t231 pages=82 -->
@@ -4468,11 +4468,11 @@ La dotation en CP est de 1,2 M€ dans la mesure où une partie des engagements 
 <!-- tableau id=p113-t257 pages=113 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.216.704.200 |  | 374.827.192 |  | 841.877.008 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.972.765.508 |  | 856.762.008 |  | 1.116.003.500 |
-|  | Total pour le programme | 3.189.469.708 |  | 1.231.589.200 |  | 1.957.880.508 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 1.216.704.200 |  | 374.827.192 | 841.877.008 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.972.765.508 |  | 856.762.008 | 1.116.003.500 |
+|  | Total pour le programme | 3.189.469.708 |  | 1.231.589.200 | 1.957.880.508 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Comme le montre le tableau ci-dessus, le total des AE engagées ou affectées et non soldées au 31 décembre 2005 est estimé à plus de 1 972 M€. Cette estimation s’appuie, pour les années antérieures à 2005, sur les données issues de la comptabilité spéciale des investissements de l’Etat, et, pour l’année 2005, sur une prévision d’exécution réaliste.
 <!-- /tableau -->
@@ -4712,14 +4712,14 @@ Soutien
 <!-- tableau id=p119-t106 pages=119 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Construction locative et amélioration du parc |  |  | 944.200.000 | \+84.701.587 | \+26.202.307 |  | 1.055.103.894 |
-| Soutien à l’accession à la propriété |  |  | 107.000.000 | \+1.513.436 | \+458.350 |  | 108.971.786 |
-| Lutte contre l’habitat indigne |  |  | 18.000.000 | \+4.540.307 | \+1.604.223 |  | 24.144.530 |
-| Réglementation de l’habitat, politique technique et qualité de la construction |  |  | 5.900.000 | \+32.532.145 | \+9.930.904 |  | 48.363.049 |
-| Soutien |  |  | 156.489.200 | -123.287.475 | -34.201.725 |  | -1.000.000 |
-|  | Total |  | 1.231.589.200 | 0 | \+3.994.059 |  | 1.235.583.259 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Construction locative et amélioration du parc |  | 944.200.000 | \+84.701.587 | \+26.202.307 | 1.055.103.894 |
+| Soutien à l’accession à la propriété |  | 107.000.000 | \+1.513.436 | \+458.350 | 108.971.786 |
+| Lutte contre l’habitat indigne |  | 18.000.000 | \+4.540.307 | \+1.604.223 | 24.144.530 |
+| Réglementation de l’habitat, politique technique et qualité de la construction |  | 5.900.000 | \+32.532.145 | \+9.930.904 | 48.363.049 |
+| Soutien |  | 156.489.200 | -123.287.475 | -34.201.725 | -1.000.000 |
+|  | Total | 1.231.589.200 | 0 | \+3.994.059 | 1.235.583.259 |
 <!-- /tableau -->
 
 <!-- tableau id=p119-t288 pages=119 -->

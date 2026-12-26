@@ -155,35 +155,35 @@ Avertissement Le présent document contient des données relatives aux autorisat
 - l’exécution en emplois du programme correspond à la consommation des ETPT du programme pour l’année 2009 sur le périmètre de gestion du ministère (c'est-à-dire après transferts de gestion éventuels).
 
 <!-- tableau id=p010-t407 pages=10 -->
-| Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration territoriale |  |  |  |  |  |  |  |  |
-| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |  |  |  |
-| › Exécution | 1 618 686 508 | -13 273 724 |  | 1 631 960 232 |  | 1 635 605 780 |  | 27 437 |
-| › Prévision |  |  |  | 1 709 216 651 |  | 1 678 468 002 |  | 27 793 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 1 667 437 359 |  | 1 667 437 359 |  | 27 754 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 41 779 292 |  | 11 030 643 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  | 39 |
-| Administration territoriale : expérimentations Chorus |  |  |  |  |  |  |  |  |
-| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |  |  |  |
-| › Exécution | 105 149 622 | 0 |  | 105 149 622 |  | 106 265 915 |  | 1 998 |
-| › Prévision |  |  |  | 109 156 000 |  | 109 105 693 |  | 2 046 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 106 675 724 |  | 106 675 724 |  | 2 044 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 2 480 276 |  | 2 429 969 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  | 2 |
-| Vie politique, cultuelle et associative |  |  |  |  |  |  |  |  |
-| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |  |  |  |
-| › Exécution | 210 970 961 | -369 |  | 210 971 330 |  | 205 242 192 |  | 37 |
-| › Prévision |  |  |  | 225 645 294 |  | 218 050 246 |  | 41 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 244 604 803 |  | 237 908 895 |  | 41 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | -18 959 509 |  | -19 858 649 |  |  |
-| Conduite et pilotage des politiques de l’intérieur |  |  |  |  |  |  |  |  |
-| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |  |  |  |
-| › Exécution | 617 319 950 | -259 873 |  | 617 579 823 |  | 614 867 742 |  | 5 051 |
-| › Prévision |  |  |  | 669 045 804 |  | 660 443 872 |  | 5 058 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  | 582 926 184 |  | 580 772 191 |  | 5 065 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  | 86 119 620 |  | 79 671 681 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  | -7 |
+| Programme / Ministre intéressé › Crédits | Autorisations d’engagement › Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
+| --- | --- | --- | --- | --- | --- |
+| Administration territoriale |  |  |  |  |  |
+| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |
+| › Exécution | 1 618 686 508 | -13 273 724 | 1 631 960 232 | 1 635 605 780 | 27 437 |
+| › Prévision |  |  | 1 709 216 651 | 1 678 468 002 | 27 793 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 1 667 437 359 | 1 667 437 359 | 27 754 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 41 779 292 | 11 030 643 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | 39 |
+| Administration territoriale : expérimentations Chorus |  |  |  |  |  |
+| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |
+| › Exécution | 105 149 622 | 0 | 105 149 622 | 106 265 915 | 1 998 |
+| › Prévision |  |  | 109 156 000 | 109 105 693 | 2 046 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 106 675 724 | 106 675 724 | 2 044 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 2 480 276 | 2 429 969 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | 2 |
+| Vie politique, cultuelle et associative |  |  |  |  |  |
+| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |
+| › Exécution | 210 970 961 | -369 | 210 971 330 | 205 242 192 | 37 |
+| › Prévision |  |  | 225 645 294 | 218 050 246 | 41 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 244 604 803 | 237 908 895 | 41 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -18 959 509 | -19 858 649 |  |
+| Conduite et pilotage des politiques de l’intérieur |  |  |  |  |  |
+| › Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  |  |  |  |  |
+| › Exécution | 617 319 950 | -259 873 | 617 579 823 | 614 867 742 | 5 051 |
+| › Prévision |  |  | 669 045 804 | 660 443 872 | 5 058 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 582 926 184 | 580 772 191 | 5 065 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 86 119 620 | 79 671 681 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | -7 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -3809,10 +3809,10 @@ DÉPENSES D’INTERVENTION
 Le financement des partis politiques s’inscrit dans le cadre de la mise en œuvre des lois n°88-227 du 11 mars 1988 et n°90-55 du 15 janvier 1990 sur le financement des partis politiques et des campagnes électorales. Les modalités de calcul de l’aide publique effectivement versée sont exposées dans le projet annuel de performance 2009. Le montant inscrit en loi de finances au titre de l’aide publique aux partis politiques n’a pas varié depuis 1995. Il est de 40,1 M€ pour chacune des deux fractions. Le montant effectivement réparti depuis 2008 est toutefois de 74,9 M€, une somme de 5,4 M€ n’étant pas répartie au titre de la première fraction en raison des sanctions prévues pour les partis qui n’ont pas respecté les règles de parité fixées par la loi n° 2000-493 du 6 juin 2000 lors du renouvellement général de l’Assemblée nationale en juin 2007. ACTION n° 02 : Organisation des élections
 
 <!-- tableau id=p112-t586 pages=112 -->
-| (y.c. FDC et ADP) | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  | 28 999 633 |  | 128 068 547 |  | 157 068 180 |  | 15 211 189 |  | 114 265 186 |  | 129 476 375 |
-| Crédits de paiement EFFECTIFS |  |  | 28 999 633 |  | 125 568 547 |  | 154 568 180 |  | 15 211 189 |  | 108 529 434 |  | 123 740 623 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement | 28 999 633 | 128 068 547 | 157 068 180 | 15 211 189 | 114 265 186 | 129 476 375 |
+| Crédits de paiement EFFECTIFS | 28 999 633 | 125 568 547 | 154 568 180 | 15 211 189 | 108 529 434 | 123 740 623 |
 <!-- /tableau -->
 
 Cette action ne compte pas d’effectifs, la masse salariale du programme, hors Commission nationale des comptes de campagne et des financements politiques, étant regroupée sur le programme « conduite et pilotage des politiques de l’intérieur ». 15,2 M€ ont néanmoins été consommés sur le titre 2 de cette action en 2009. Ces crédits correspondent :

@@ -790,12 +790,12 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p033-t213 pages=33 -->
 01 – Soutien aux projets des communes et groupements de communes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 1 899 448 468 | 1 727 017 671 | 0 |  | 0 |
-| › Dépenses d’intervention | 1 899 448 468 | 1 727 017 671 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 1 899 448 468 | 1 727 017 671 | 0 |  | 0 |
-| Total | 1 899 448 468 | 1 727 017 671 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 1 899 448 468 | 1 727 017 671 | 0 | 0 |
+| › Dépenses d’intervention | 1 899 448 468 | 1 727 017 671 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 1 899 448 468 | 1 727 017 671 | 0 | 0 |
+| Total | 1 899 448 468 | 1 727 017 671 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 01 « Soutien aux projets des communes et groupements de communes » du programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » regroupe notamment les crédits de la dotation d’équipement des territoires ruraux (DETR), de la dotation politique de la ville (DPV) et de la dotation de soutien à l’investissement local (DSIL). Cette action porte également les crédits de la dotation titres sécurisés (DTS), la dotation de soutien aux communes pour les aménités rurales (ex-dotation biodiversité), la dotation « indemnités régisseur de police municipale » (IRPM) et la dotation communale d’insularité (DCI). DETR - Dotation d’équipement des territoires ruraux (1,046 Md€ en AE et 888,7 M€ en CP) :
@@ -864,12 +864,12 @@ En 2027, le Gouvernement confirme cet engagement financier en maintenant les cr�
 <!-- tableau id=p036-t172 pages=36 -->
 02 – Dotation générale de décentralisation des communes
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 190 986 416 | 190 986 416 | 0 |  | 0 |
-| › Dépenses d’intervention | 190 986 416 | 190 986 416 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 190 986 416 | 190 986 416 | 0 |  | 0 |
-| Total | 190 986 416 | 190 986 416 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 190 986 416 | 190 986 416 | 0 | 0 |
+| › Dépenses d’intervention | 190 986 416 | 190 986 416 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 190 986 416 | 190 986 416 | 0 | 0 |
+| Total | 190 986 416 | 190 986 416 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 02 regroupe les différents concours de la dotation générale de décentralisation (DGD) attribués aux communes et à leurs groupements afin d’assurer la compensation financière des charges qui leur sont transférées.
@@ -912,12 +912,12 @@ Ainsi, pour les communes et leurs groupements, des transferts, créations ou ext
 <!-- tableau id=p037-t338 pages=37 -->
 03 – Soutien aux projets des départements et des régions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 151 841 760 | 143 806 185 | 0 |  | 0 |
-| › Dépenses d’intervention | 151 841 760 | 143 806 185 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 151 841 760 | 143 806 185 | 0 |  | 0 |
-| Total | 151 841 760 | 143 806 185 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 151 841 760 | 143 806 185 | 0 | 0 |
+| › Dépenses d’intervention | 151 841 760 | 143 806 185 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 151 841 760 | 143 806 185 | 0 | 0 |
+| Total | 151 841 760 | 143 806 185 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 03 « Soutien aux projets des départements et des régions » porte les crédits affectés à la dotation de soutien à l’investissement des départements (DSID), créée en 2019 en remplacement de l’ancienne DGE. Pour rappel, la LFI 2022 a réformé l’architecture de la DSID, en fusionnant la part « péréquation », versée directement aux départements, dans la part « projets ». L’intégralité de l’enveloppe est désormais attribuée sur appel à projets par le préfet de région dans le but d’améliorer le ciblage de la dotation et son effet de levier sur les investissements structurants. Le montant d’AE ouvertes en 2026 est reconduit en 2027 et s’élève à 151,8 M€. Les CP ouverts pour 2027 s’élèveront à 143,8 M€.
@@ -955,12 +955,12 @@ Sur ce fondement, le projet de loi de finances pour 2027 intègre un transfert s
 <!-- tableau id=p038-t494 pages=38 -->
 05 – Dotation générale de décentralisation des régions
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 940 236 658 | 940 236 658 | 0 |  | 0 |
-| › Dépenses d’intervention | 940 236 658 | 940 236 658 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 940 236 658 | 940 236 658 | 0 |  | 0 |
-| Total | 940 236 658 | 940 236 658 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 940 236 658 | 940 236 658 | 0 | 0 |
+| › Dépenses d’intervention | 940 236 658 | 940 236 658 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 940 236 658 | 940 236 658 | 0 | 0 |
+| Total | 940 236 658 | 940 236 658 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 05 regroupe la dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées, en complément d’autres dispositifs financiers de compensation, notamment des fonds ou de la fiscalité transférée.
@@ -997,12 +997,12 @@ Le projet de loi de finances pour 2027 poursuit le processus d’intégration de
 <!-- tableau id=p039-t649 pages=39 -->
 06 – Dotation générale de décentralisation concours particuliers
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 274 417 677 | 274 417 677 | 0 |  | 0 |
-| › Dépenses d’intervention | 274 417 677 | 274 417 677 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 274 417 677 | 274 417 677 | 0 |  | 0 |
-| Total | 274 417 677 | 274 417 677 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 274 417 677 | 274 417 677 | 0 | 0 |
+| › Dépenses d’intervention | 274 417 677 | 274 417 677 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 274 417 677 | 274 417 677 | 0 | 0 |
+| Total | 274 417 677 | 274 417 677 | 0 | 0 |
 <!-- /tableau -->
 
 L’action n° 06 regroupe les crédits de la dotation générale de décentralisation (DGD) attribués, dans le cadre de concours particuliers, indistinctement aux communes, départements, régions ou groupements de collectivités territoriales en raison de transferts de compétences ou de compensations fiscales.
@@ -1067,12 +1067,12 @@ En 2027, le montant de cette dotation est fixé à 1 912 603 € en AE = CP, con
 <!-- tableau id=p042-t172 pages=42 -->
 ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 0 | 60 264 169 | 0 |  | 0 |
-| › Dépenses d’intervention | 0 | 60 264 169 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 0 | 60 264 169 | 0 |  | 0 |
-| Total | 0 | 60 264 169 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 0 | 60 264 169 | 0 | 0 |
+| › Dépenses d’intervention | 0 | 60 264 169 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 0 | 60 264 169 | 0 | 0 |
+| Total | 0 | 60 264 169 | 0 | 0 |
 <!-- /tableau -->
 
 950 millions d’euros en AE de DSIL ont, à titre exceptionnel, été ouverts en 2020 afin d’accompagner un effort de relance rapide et massif des projets des communes et de leurs groupements sur les exercices 2020-2021. Les crédits ont été répartis selon les mêmes critères que ceux de l’enveloppe de DSIL dite « classique », définis à l’article L. 2334 42 du CGCT. La totalité des AE ouvertes a été engagée fin 2021, tandis qu’au 31 décembre 2025, 736,8 M€ de CP ont été décaissés, soit un taux d’exécution équivalent à 77,5 % des crédits engagés en 2020 et 2021. 95 M€ de CP de DSIL exceptionnelle ont été ouverts par la LFI 2026.
@@ -1314,12 +1314,12 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 <!-- tableau id=p052-t213 pages=52 -->
 01 – Aides exceptionnelles aux collectivités territoriales
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 235 300 000 | 224 463 136 | 0 |  | 0 |
-| › Dépenses d’intervention | 235 300 000 | 224 463 136 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 235 300 000 | 224 463 136 | 0 |  | 0 |
-| Total | 235 300 000 | 224 463 136 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 235 300 000 | 224 463 136 | 0 | 0 |
+| › Dépenses d’intervention | 235 300 000 | 224 463 136 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 235 300 000 | 224 463 136 | 0 | 0 |
+| Total | 235 300 000 | 224 463 136 | 0 | 0 |
 <!-- /tableau -->
 
 ##### Subventions exceptionnelles aux communes en difficulté (109 M€ en AE = CP)
@@ -1428,12 +1428,12 @@ Par ailleurs, 92 200 € en AE et en CP sont fléchés pour des dépenses de mat
 <!-- tableau id=p056-t172 pages=56 -->
 04 – Dotations Outre-Mer
 
-| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) | FdC et Adp attendus (CP) |
-| --- | --- | --- | --- | --- | --- |
-| Hors titre 2 | 153 402 087 | 153 402 087 | 0 |  | 0 |
-| › Dépenses d’intervention | 153 402 087 | 153 402 087 | 0 |  | 0 |
-| › Transferts aux collectivités territoriales | 153 402 087 | 153 402 087 | 0 |  | 0 |
-| Total | 153 402 087 | 153 402 087 | 0 |  | 0 |
+| Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
+| --- | --- | --- | --- | --- |
+| Hors titre 2 | 153 402 087 | 153 402 087 | 0 | 0 |
+| › Dépenses d’intervention | 153 402 087 | 153 402 087 | 0 | 0 |
+| › Transferts aux collectivités territoriales | 153 402 087 | 153 402 087 | 0 | 0 |
+| Total | 153 402 087 | 153 402 087 | 0 | 0 |
 <!-- /tableau -->
 
 L’action 04 « Dotations Outre-mer » regroupe les crédits de la dotation globale de fonctionnement versée par l’État aux provinces de Nouvelle-Calédonie ainsi que les crédits destinés à compenser les charges de la Nouvelle-Calédonie et de la Polynésie française qui résultent d’un transfert de compétences.

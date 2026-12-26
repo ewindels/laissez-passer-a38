@@ -3066,49 +3066,49 @@ Seul le croisement de ces différentes sources d’information permet en pratiqu
 <!-- tableau id=p127-t145 pages=127 -->
 \3. Les 80 plus grands groupes mondiaux par l’ampleur de leurs dépenses annuelles de R & D
 
-| Rang | Rang | Groupe | Pays | Secteur | R & D › 2019 (millions €) | Chiffre d’affaires (millions €) | Intensité en R & D (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1 | Alphabet (Google) | États-Unis | Software & Computer Services | 23 160,1 | 144 077,8 | 16,1 |
-|  | 2 | Microsoft | États-Unis | Software & Computer Services | 17 152,4 | 127 305,5 | 13,5 |
-|  | 3 | Huawei | Chine | Technology Hardware & Equipment | 16 712,7 | 109 416,7 | 15,3 |
-|  | 4 | Samsung | Corée du Sud | Electronic & Electrical Equipment | 15 525,0 | 177 139,8 | 8,8 |
-|  | 5 | Apple | États-Unis | Technology Hardware & Equipment | 14 435,6 | 231 595,2 | 6,2 |
-|  | 6 | Volkswagen | Allemagne | Automobiles & Parts | 14 306,0 | 252 632,0 | 5,7 |
-|  | 7 | Facebook | États-Unis | Software & Computer Services | 12 106,1 | 62 931,3 | 19,2 |
-|  | 8 | Intel | États-Unis | Technology Hardware & Equipment | 11 894,3 | 64 060,0 | 18,6 |
-|  | 9 | Roche | Suisse | Pharmaceuticals & Biotechnology | 10 753,2 | 56 511,3 | 19,0 |
-|  | 10 | Johnson & Johnson | États-Unis | Pharmaceuticals & Biotechnology | 10 107,7 | 73 045,2 | 13,8 |
-|  | 11 | Daimler | Allemagne | Automobiles & Parts | 9 630,0 | 172745,0 | 5,6 |
-|  | 12 | Toyota | Japon | Automobiles & Parts | 9057,9 | 244156,3 | 3,7 |
-|  | 13 | Merck US | États-Unis | Pharmaceuticals & Biotechnology | 8234,8 | 41694,9 | 19,8 |
-|  | 14 | Novartis | Suisse | Pharmaceuticals & Biotechnology | 7713,2 | 44940,4 | 17,2 |
-|  | 15 | Gilead Sciences | États-Unis | Pharmaceuticals & Biotechnology | 7393,6 | 19983,1 | 37,0 |
-|  | 16 | Pfizer | États-Unis | Pharmaceuticals & Biotechnology | 7373,2 | 46065,5 | 16,0 |
-|  | 17 | Honda | Japon | Automobiles & Parts | 6834,8 | 121800,9 | 5,6 |
-|  | 18 | Ford | États-Unis | Automobiles & Parts | 6587,1 | 138775,2 | 4,7 |
-|  | 19 | BMW | Allemagne | Automobiles & Parts | 6419,0 | 104210,0 | 6,2 |
-|  | 20 | Robert Bosch | Allemagne | Automobiles & Parts | 6229,0 | 77721,0 | 8,0 |
-|  | 21 | Siemens | Allemagne | Electronic & Electrical Equipment | 6086,0 | 86849,0 | 7,0 |
-|  | 22 | General Motors | États-Unis | Automobiles & Parts | 6053,1 | 122162,2 | 5,0 |
-|  | 23 | Sanofi | France | Pharmaceuticals & Biotechnology | 6015,0 | 36126,0 | 16,7 |
-|  | 24 | Cisco Systems | États-Unis | Technology Hardware & Equipment | 5854,5 | 46202,6 | 12,7 |
-|  | 25 | Bayer | Allemagne | Pharmaceuticals & Biotechnology | 5628,0 | 46287,0 | 12,2 |
-|  | 26 | Alibaba | Chine | Software & Computer Services | 5488,5 | 64938,0 | 8,5 |
-|  | 27 | Oracle | États-Unis | Software & Computer Services | 5400,6 | 34776,6 | 15,5 |
-|  | 28 | Bristol-Myers Squibb | États-Unis | Pharmaceuticals & Biotechnology | 5373,9 | 23273,1 | 23,1 |
-|  | 29 | GloxoSmithKline | Royaume-Uni | Pharmaceuticals & Biotechnology | 5068,0 | 39425,2 | 12,9 |
-|  | 30 | Abbvie | États-Unis | Pharmaceuticals & Biotechnology | 4813,1 | 29611,9 | 16,3 |
-|  | 31 | Qualcomm | États-Unis | Technology Hardware & Equipment | 4805,1 | 17423,0 | 27,6 |
-|  | 32 | AstraZeneca | Royaume-Uni | Pharmaceuticals & Biotechnology | 4795,3 | 21705,5 | 22,1 |
-|  | 33 | IBM | États-Unis | Software & Computer Services | 4767,7 | 68672,8 | 6,9 |
-|  | 34 | Dell Technologies | États-Unis | Technology Hardware & Equipment | 4741,9 | 82031,3 | 5,8 |
-|  | 35 | Nissan | Japon | Automobiles & Parts | 4444,0 | 80587,6 | 5,5 |
-|  | 36 | Nokia | Finlande | Technology Hardware & Equipment | 4411,0 | 23315,0 | 18,9 |
-|  | 37 | Uber Technologies | États-Unis | Software & Computer Services | 4304,8 | 12593,0 | 34,2 |
-|  | 38 | SAP | Allemagne | Software & Computer Services | 4283,0 | 27553,0 | 15,5 |
-|  | 39 | Panasonic | Japon | Leisure Goods | 4230,9 | 61105,2 | 6,9 |
-|  | 40 | Fiat Chrysler | Pays-Bas | Automobiles & Parts | 4194,0 | 109844,0 | 3,8 |
-|  | 41 | Broadcom | États-Unis | Technology Hardware & Equipment | 4180,2 | 20114,8 | 20,8 |
+| Rang | Groupe | Pays | Secteur | R & D › 2019 (millions €) | Chiffre d’affaires (millions €) | Intensité en R & D (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Alphabet (Google) | États-Unis | Software & Computer Services | 23 160,1 | 144 077,8 | 16,1 |
+| 2 | Microsoft | États-Unis | Software & Computer Services | 17 152,4 | 127 305,5 | 13,5 |
+| 3 | Huawei | Chine | Technology Hardware & Equipment | 16 712,7 | 109 416,7 | 15,3 |
+| 4 | Samsung | Corée du Sud | Electronic & Electrical Equipment | 15 525,0 | 177 139,8 | 8,8 |
+| 5 | Apple | États-Unis | Technology Hardware & Equipment | 14 435,6 | 231 595,2 | 6,2 |
+| 6 | Volkswagen | Allemagne | Automobiles & Parts | 14 306,0 | 252 632,0 | 5,7 |
+| 7 | Facebook | États-Unis | Software & Computer Services | 12 106,1 | 62 931,3 | 19,2 |
+| 8 | Intel | États-Unis | Technology Hardware & Equipment | 11 894,3 | 64 060,0 | 18,6 |
+| 9 | Roche | Suisse | Pharmaceuticals & Biotechnology | 10 753,2 | 56 511,3 | 19,0 |
+| 10 | Johnson & Johnson | États-Unis | Pharmaceuticals & Biotechnology | 10 107,7 | 73 045,2 | 13,8 |
+| 11 | Daimler | Allemagne | Automobiles & Parts | 9 630,0 | 172745,0 | 5,6 |
+| 12 | Toyota | Japon | Automobiles & Parts | 9057,9 | 244156,3 | 3,7 |
+| 13 | Merck US | États-Unis | Pharmaceuticals & Biotechnology | 8234,8 | 41694,9 | 19,8 |
+| 14 | Novartis | Suisse | Pharmaceuticals & Biotechnology | 7713,2 | 44940,4 | 17,2 |
+| 15 | Gilead Sciences | États-Unis | Pharmaceuticals & Biotechnology | 7393,6 | 19983,1 | 37,0 |
+| 16 | Pfizer | États-Unis | Pharmaceuticals & Biotechnology | 7373,2 | 46065,5 | 16,0 |
+| 17 | Honda | Japon | Automobiles & Parts | 6834,8 | 121800,9 | 5,6 |
+| 18 | Ford | États-Unis | Automobiles & Parts | 6587,1 | 138775,2 | 4,7 |
+| 19 | BMW | Allemagne | Automobiles & Parts | 6419,0 | 104210,0 | 6,2 |
+| 20 | Robert Bosch | Allemagne | Automobiles & Parts | 6229,0 | 77721,0 | 8,0 |
+| 21 | Siemens | Allemagne | Electronic & Electrical Equipment | 6086,0 | 86849,0 | 7,0 |
+| 22 | General Motors | États-Unis | Automobiles & Parts | 6053,1 | 122162,2 | 5,0 |
+| 23 | Sanofi | France | Pharmaceuticals & Biotechnology | 6015,0 | 36126,0 | 16,7 |
+| 24 | Cisco Systems | États-Unis | Technology Hardware & Equipment | 5854,5 | 46202,6 | 12,7 |
+| 25 | Bayer | Allemagne | Pharmaceuticals & Biotechnology | 5628,0 | 46287,0 | 12,2 |
+| 26 | Alibaba | Chine | Software & Computer Services | 5488,5 | 64938,0 | 8,5 |
+| 27 | Oracle | États-Unis | Software & Computer Services | 5400,6 | 34776,6 | 15,5 |
+| 28 | Bristol-Myers Squibb | États-Unis | Pharmaceuticals & Biotechnology | 5373,9 | 23273,1 | 23,1 |
+| 29 | GloxoSmithKline | Royaume-Uni | Pharmaceuticals & Biotechnology | 5068,0 | 39425,2 | 12,9 |
+| 30 | Abbvie | États-Unis | Pharmaceuticals & Biotechnology | 4813,1 | 29611,9 | 16,3 |
+| 31 | Qualcomm | États-Unis | Technology Hardware & Equipment | 4805,1 | 17423,0 | 27,6 |
+| 32 | AstraZeneca | Royaume-Uni | Pharmaceuticals & Biotechnology | 4795,3 | 21705,5 | 22,1 |
+| 33 | IBM | États-Unis | Software & Computer Services | 4767,7 | 68672,8 | 6,9 |
+| 34 | Dell Technologies | États-Unis | Technology Hardware & Equipment | 4741,9 | 82031,3 | 5,8 |
+| 35 | Nissan | Japon | Automobiles & Parts | 4444,0 | 80587,6 | 5,5 |
+| 36 | Nokia | Finlande | Technology Hardware & Equipment | 4411,0 | 23315,0 | 18,9 |
+| 37 | Uber Technologies | États-Unis | Software & Computer Services | 4304,8 | 12593,0 | 34,2 |
+| 38 | SAP | Allemagne | Software & Computer Services | 4283,0 | 27553,0 | 15,5 |
+| 39 | Panasonic | Japon | Leisure Goods | 4230,9 | 61105,2 | 6,9 |
+| 40 | Fiat Chrysler | Pays-Bas | Automobiles & Parts | 4194,0 | 109844,0 | 3,8 |
+| 41 | Broadcom | États-Unis | Technology Hardware & Equipment | 4180,2 | 20114,8 | 20,8 |
 <!-- /tableau -->
 
 <!-- p. 128 -->

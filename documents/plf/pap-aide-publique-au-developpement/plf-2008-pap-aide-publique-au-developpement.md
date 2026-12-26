@@ -89,14 +89,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aide économique et financière au |  | Ministre de l’économie, des finances et de | 2 250 303 279 |  | 984 802 395 |  |  |
-| développement |  | l’emploi |  |  |  |  |  |
-| Solidarité à l’égard des pays en |  | Ministre des affaires étrangères et | 2 187 431 828 |  | 2 092 431 828 | 2 873 |  |
-| développement |  | européennes |  |  |  |  |  |
-| Codéveloppement |  | Ministre de l’immigration, de l’intégration, de l’identité nationale et du codéveloppement | 60 000 000 |  | 29 000 000 |  |  |
-| Totaux |  |  |  | 4 497 735 107 | 3 106 234 223 |  | 2 873 |
+| Programme | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aide économique et financière au | Ministre de l’économie, des finances et de | 2 250 303 279 |  | 984 802 395 |  |  |
+| développement | l’emploi |  |  |  |  |  |
+| Solidarité à l’égard des pays en | Ministre des affaires étrangères et | 2 187 431 828 |  | 2 092 431 828 | 2 873 |  |
+| développement | européennes |  |  |  |  |  |
+| Codéveloppement | Ministre de l’immigration, de l’intégration, de l’identité nationale et du codéveloppement | 60 000 000 |  | 29 000 000 |  |  |
+| Totaux |  |  | 4 497 735 107 | 3 106 234 223 |  | 2 873 |
 <!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
@@ -2182,14 +2182,14 @@ Ces 2 873 ETPT rassemblent les personnels relevant :
 <!-- tableau id=p083-t225 pages=83 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total | Effectifs gérés (inclus dans le plafond d'emplois) › total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 15 168 |  | 914 |  | 16 082 |
-| › Effectifs gérants administrant et gérant | 384,4 |  | 2,25% |  | 0,14% |  | 2,39% |
-| › | 217 |  | 1,27% |  | 0,08% |  | 1,35% |
-| › organisant la formation consacrés aux conditions de travail | 65 |  | 0,38% |  | 0,02% |  | 0,40% |
-| › | 46,8 |  | 0,27% |  | 0,02% |  | 0,29% |
-| consacrés au pilotage et à la politique des compétences | 55,6 |  | 0,33% |  | 0,02% |  | 0,35% |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés (inclus dans le plafond d'emplois) › total |
+| --- | --- | --- | --- | --- |
+|  |  | 15 168 | 914 | 16 082 |
+| › Effectifs gérants administrant et gérant | 384,4 | 2,25% | 0,14% | 2,39% |
+| › | 217 | 1,27% | 0,08% | 1,35% |
+| › organisant la formation consacrés aux conditions de travail | 65 | 0,38% | 0,02% | 0,40% |
+| › | 46,8 | 0,27% | 0,02% | 0,29% |
+| consacrés au pilotage et à la politique des compétences | 55,6 | 0,33% | 0,02% | 0,35% |
 <!-- /tableau -->
 
 Nota : les sous-totaux sont pondérés par la part relative de chacune des deux catégories d’effectifs gérés.

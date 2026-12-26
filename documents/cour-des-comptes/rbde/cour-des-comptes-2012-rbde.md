@@ -2942,25 +2942,25 @@ L’augmentation initiale du taux de mise en réserve et l’ajustement continu 
 <!-- tableau id=p123-t319 pages=123 -->
 Mouvements de crédits sur le budget général98
 
-| En millions d'euros | En millions d'euros | Ouvertures › AE | Ouvertures › AE | Ouvertures › CP | Ouvertures › CP | Annulations › AE | Annulations › AE | Annulations › CP | Annulations › CP | Impact sur le solde99 | Impact sur le solde99 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1ère LFR (mars) |  | 16 647 |  | 6 861 |  | 2 087 |  | 2 087 |  | -4 773 |
-|  | Crédits nets du BG hors MES et charge de la dette |  | 0 |  | 0 |  | 1 187 |  | 1 187 |  | \+1 187 |
-|  | MES |  | 16 647 |  | 6 861 |  | 200 |  | 200 |  | -6 661 |
-|  | Charge de la dette |  | 0 |  | 0 |  | 700 |  | 700 |  | \+700 |
-|  | 2ème LFR (août) |  | 90 |  | 90 |  | 790 |  | 790 |  | \+700 |
-|  | Crédits nets du BG hors charge de la dette |  | 90 |  | 90 |  | 90 |  | 90 |  | 0 |
-|  | Charge de la dette |  | 0 |  | 0 |  | 700 |  | 700 |  | \+700 |
-|  | Décret d'avance (novembre) |  | 1 501 |  | 1 310 |  | 1 501 |  | 1 310 |  | 0 |
-| Crédits nets du BG hors charge de la dette |  |  | 1 501 |  | 1 310 |  | 1 501 |  | 1 310 |  | 0 |
-|  | 3ème LFR (décembre) |  | 4 470 |  | 3 580 |  | 2 902 |  | 2 083 |  | -1 497 |
-|  | Crédits nets du BG hors Dexia et charge de la dette |  | 1 885 |  | 995 |  | 1 888 |  | 1 069 |  | \+74 |
-|  | Dexia |  | 2 585 |  | 2 585 |  | 0 |  | 0 |  | -2 585 |
-|  | Charge de la dette |  | 0 |  | 0 |  | 1 014 |  | 1 014 |  | \+1 014 |
-|  | Total |  | 22 708 |  | 11 841 |  | 7 280 |  | 6 270 |  | -5 571 |
-|  | Crédits nets du BG hors MES, Dexia et charge de la dette |  | 3 476 |  | 2 395 |  | 4 666 |  | 3 656 |  | \+ 1 261 |
-|  | MES, Dexia |  | 19 232 |  | 9 446 |  | 200 |  | 200 |  | -9 246 |
-|  | Charge de la dette |  | 0 |  | 0 |  | 2 414 |  | 2 414 |  | \+ 2 414 |
+| En millions d'euros | En millions d'euros | Ouvertures › AE | Ouvertures › CP | Annulations › AE | Annulations › CP | Impact sur le solde99 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 1ère LFR (mars) | 16 647 | 6 861 | 2 087 | 2 087 | -4 773 |
+|  | Crédits nets du BG hors MES et charge de la dette | 0 | 0 | 1 187 | 1 187 | \+1 187 |
+|  | MES | 16 647 | 6 861 | 200 | 200 | -6 661 |
+|  | Charge de la dette | 0 | 0 | 700 | 700 | \+700 |
+|  | 2ème LFR (août) | 90 | 90 | 790 | 790 | \+700 |
+|  | Crédits nets du BG hors charge de la dette | 90 | 90 | 90 | 90 | 0 |
+|  | Charge de la dette | 0 | 0 | 700 | 700 | \+700 |
+|  | Décret d'avance (novembre) | 1 501 | 1 310 | 1 501 | 1 310 | 0 |
+| Crédits nets du BG hors charge de la dette |  | 1 501 | 1 310 | 1 501 | 1 310 | 0 |
+|  | 3ème LFR (décembre) | 4 470 | 3 580 | 2 902 | 2 083 | -1 497 |
+|  | Crédits nets du BG hors Dexia et charge de la dette | 1 885 | 995 | 1 888 | 1 069 | \+74 |
+|  | Dexia | 2 585 | 2 585 | 0 | 0 | -2 585 |
+|  | Charge de la dette | 0 | 0 | 1 014 | 1 014 | \+1 014 |
+|  | Total | 22 708 | 11 841 | 7 280 | 6 270 | -5 571 |
+|  | Crédits nets du BG hors MES, Dexia et charge de la dette | 3 476 | 2 395 | 4 666 | 3 656 | \+ 1 261 |
+|  | MES, Dexia | 19 232 | 9 446 | 200 | 200 | -9 246 |
+|  | Charge de la dette | 0 | 0 | 2 414 | 2 414 | \+ 2 414 |
 <!-- /tableau -->
 
 Source : Cour des comptes

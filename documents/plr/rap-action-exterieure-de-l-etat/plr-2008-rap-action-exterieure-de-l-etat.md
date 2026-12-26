@@ -1596,14 +1596,14 @@ Périmètre du projet, son état d'avancement et son impact sur les comptes publ
 - la valeur actuelle nette des loyers restant à la charge de l'Etat (2009 et suivantes) : Sans objet.
 
 <!-- tableau id=p056-t300 pages=56 unite="(en millions d’euros)" -->
-|  |  | Années antérieures | Années antérieures | Années antérieures | 2007 | 2007 | 2007 | 2008 | 2008 | 2008 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | Prévision | Consommation |  | Prévision | Consommation |  | Prévision | Consommation |
-|  | Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-|  | Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| Investissement |  |  |  |  |  |  |  |  |  |  |
-| Fonctionnement |  |  |  |  |  |  |  |  |  |  |
-| Financement |  |  |  |  |  |  |  |  |  |  |
+|  |  | Années antérieures | Années antérieures | 2007 | 2007 | 2008 | 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Prévision | Consommation | Prévision | Consommation | Prévision | Consommation |
+|  | Autorisations d’engagement |  |  |  |  |  |  |
+|  | Crédits de paiement |  |  |  |  |  |  |
+| Investissement |  |  |  |  |  |  |  |
+| Fonctionnement |  |  |  |  |  |  |  |
+| Financement |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Investissement : frais de portage financier + coût des travaux au titre de l’avenant n° 2 à l’AOT de La Courneuve (dont une partie (971 047€) reste à payer en 2009 suite à l’acceptation à la date du 31/12/2008 du projet par l’État). Fonctionnement : indemnisation des causes légitimes au titre de l’avenant n° 2 à l’AOT de La Courneuve. Financement : affectation des AE sur une durée de 28 ans. Ces AE ont été engagées en 2009 pour commencer à payer le loyer et les charges locatives.
@@ -5625,10 +5625,10 @@ DÉPENSES D’INTERVENTION
 - Réserves parlementaires Dotation : 107.500 € consommés dans l’action 1 du programme ACTION n° 03 : Instruction des demandes de visa
 
 <!-- tableau id=p180-t597 pages=180 -->
-| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Autres titres | Réalisation › Total | Réalisation › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  | 34 115 679 | 16 846 764 |  | 50 962 443 |  | 38 116 194 |  | 7 460 260 |  | 45 576 454 |
-| Crédits de paiement 34 115 679 16 846 764 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  |  | 50 962 443 |  | 38 116 194 |  | 7 014 338 |  | 45 130 532 |
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 34 115 679 | 16 846 764 | 50 962 443 | 38 116 194 | 7 460 260 | 45 576 454 |
+| Crédits de paiement 34 115 679 16 846 764 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 50 962 443 | 38 116 194 | 7 014 338 | 45 130 532 |
 <!-- /tableau -->
 
 #### DÉPENSES DE FONCTIONNEMENT

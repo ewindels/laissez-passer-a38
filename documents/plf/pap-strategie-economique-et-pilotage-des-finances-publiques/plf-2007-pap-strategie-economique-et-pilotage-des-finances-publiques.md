@@ -86,12 +86,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Stratégie économique et financière et |  | Ministre de l’économie, des finances et de | 369 440 828 |  | 414 149 828 |  | 1 559 |  |
-|  | réforme de l’État |  | l’industrie |  |  |  |  |  |  |
-| › Statistiques et études économiques |  |  | Ministre de l’économie, des finances et de l’industrie | 446 763 071 |  | 445 963 071 |  | 6 242 |  |
-|  | Totaux |  |  |  | 816 203 899 |  | 860 112 899 |  | 7 801 |
+| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Stratégie économique et financière et | Ministre de l’économie, des finances et de | 369 440 828 |  | 414 149 828 |  | 1 559 |  |
+|  | réforme de l’État | l’industrie |  |  |  |  |  |  |
+| › Statistiques et études économiques |  | Ministre de l’économie, des finances et de l’industrie | 446 763 071 |  | 445 963 071 |  | 6 242 |  |
+|  | Totaux |  |  | 816 203 899 |  | 860 112 899 |  | 7 801 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

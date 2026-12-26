@@ -185,17 +185,17 @@ Au total, cette hétérogénéité territoriale dans l’utilisation des AFD s�
 <!-- tableau id=p004-t456 pages=4 -->
 Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
 
-|  | 2019 | 2019 | 2020 | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | 2024 | 2024 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Défaut d’assurance |  | 41 | 55 | 61 |  |  | 65 |  | 70 |  |  |  | 77 |  |
-| Défaut de permis | 20 |  | 25 | 27 |  |  | 29 |  | 36 |  |  |  | 45 |  |
-| Dépôt illégal de déchets |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| Détention/usage de fumigènes dans une enceinte sportive |  |  |  |  |  |  |  | 6 |  |  |  |  | 41 |  |
-| Installation en réunion sur le terrain d’autrui |  |  |  |  |  | 1 |  |  |  |  | 2 |  |  |  |
-| Occupation en réunion d'espaces communs d’immeuble |  |  |  |  | 48 |  | 90 |  |  | 93 |  |  |  | 95 |
-| Usage illicite de stupéfiants |  |  | 26 | 59 |  |  | 67 |  | 71 |  |  |  | 76 |  |
-| Vente à la sauvette |  |  |  |  |  |  |  |  | 40 |  |  |  | 69 |  |
-| Vol simple |  |  |  |  |  |  |  | 1 |  |  | 5 |  |  |  |
+|  | 2019 | 2019 | 2020 | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | 2024 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Défaut d’assurance |  | 41 | 55 | 61 |  |  | 65 |  | 70 |  |  | 77 |  |
+| Défaut de permis | 20 |  | 25 | 27 |  |  | 29 |  | 36 |  |  | 45 |  |
+| Dépôt illégal de déchets |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| Détention/usage de fumigènes dans une enceinte sportive |  |  |  |  |  |  |  | 6 |  |  |  | 41 |  |
+| Installation en réunion sur le terrain d’autrui |  |  |  |  |  | 1 |  |  |  |  | 2 |  |  |
+| Occupation en réunion d'espaces communs d’immeuble |  |  |  |  | 48 |  | 90 |  |  | 93 |  |  | 95 |
+| Usage illicite de stupéfiants |  |  | 26 | 59 |  |  | 67 |  | 71 |  |  | 76 |  |
+| Vente à la sauvette |  |  |  |  |  |  |  |  | 40 |  |  | 69 |  |
+| Vol simple |  |  |  |  |  |  |  | 1 |  |  | 5 |  |  |
 <!-- /tableau -->
 
 Lecture : Entre 2021 et 2024, la part d’AFD parmi les délits pour occupation en réunion d’espaces communs d’immeuble enregistrés est passée de 48 % à 95 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.

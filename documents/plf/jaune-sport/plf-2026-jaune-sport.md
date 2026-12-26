@@ -521,20 +521,20 @@ Les initiatives/projets financés dans le domaine du sport sur l’enveloppe du 
 <!-- tableau id=p032-t122 pages=32 -->
 Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
-| En M€ | En M€ | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Ministère de la Justice |  | 51,8 |  | 51,7 |  | 54,2 |  | 54,2 |  | 54,3 |  | 54,2 |
-| Programme 182 « Protection judiciaire de la jeunesse » |  |  | 34,0 |  | 34,0 |  | 36,5 |  | 36,5 |  | 36,5 |  | 36,5 |
-| › Action 1 - Mise en œuvre des décisions judiciaires |  |  | 34,0 |  | 34,0 |  | 36,5 |  | 36,4 |  | 36,5 |  | 36,4 |
-| › Action 3 - Soutien |  |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
-| › Action 4 - Formation |  |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
-| Programme 107 « Administration pénitentiaire » |  |  | 16,8 |  | 16,7 |  | 17,2 |  | 17,2 |  | 17,3 |  | 17,3 |
-| › Action 02 - Accueil et accompagnement des personnes placées sous-main de Justice |  |  | 16,8 |  | 16,7 |  | 17,2 |  | 17,2 |  | 17,3 |  | 17,3 |
-| Programme 310 « Conduite et pilotage de la politique de la justice » |  |  | 1,0 |  | 1,0 |  | 0,5 |  | 0,5 |  | 0,5 |  | 0,5 |
-| › Action 10 - Politiques RH transverses |  |  | 0,5 |  | 0,5 |  | 0,5 |  | 0,5 |  | 0,5 |  | 0,5 |
-| › Action 4 - Gestion de l'administration centrale |  |  | 0,5 |  | 0,5 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
-| dont T2 |  |  | 45,0 |  | 45,0 |  | 47,0 |  | 47,0 |  | 47,1 |  | 47,1 |
-| dont Ht2 |  |  | 6,8 |  | 6,7 |  | 7,2 |  | 7,2 |  | 6,8 |  | 6,7 |
+| En M€ | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Ministère de la Justice | 51,8 | 51,7 | 54,2 | 54,2 | 54,3 | 54,2 |
+| Programme 182 « Protection judiciaire de la jeunesse » |  | 34,0 | 34,0 | 36,5 | 36,5 | 36,5 | 36,5 |
+| › Action 1 - Mise en œuvre des décisions judiciaires |  | 34,0 | 34,0 | 36,5 | 36,4 | 36,5 | 36,4 |
+| › Action 3 - Soutien |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › Action 4 - Formation |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Programme 107 « Administration pénitentiaire » |  | 16,8 | 16,7 | 17,2 | 17,2 | 17,3 | 17,3 |
+| › Action 02 - Accueil et accompagnement des personnes placées sous-main de Justice |  | 16,8 | 16,7 | 17,2 | 17,2 | 17,3 | 17,3 |
+| Programme 310 « Conduite et pilotage de la politique de la justice » |  | 1,0 | 1,0 | 0,5 | 0,5 | 0,5 | 0,5 |
+| › Action 10 - Politiques RH transverses |  | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 |
+| › Action 4 - Gestion de l'administration centrale |  | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | 0,0 |
+| dont T2 |  | 45,0 | 45,0 | 47,0 | 47,0 | 47,1 | 47,1 |
+| dont Ht2 |  | 6,8 | 6,7 | 7,2 | 7,2 | 6,8 | 6,7 |
 <!-- /tableau -->
 
 ### PROGRAMME 182 – PROTECTION JUDICIAIRE DE LA JEUNESSE

@@ -961,17 +961,17 @@ Le lien stratégique entre l’État et ses participations est pris en compte au
 <!-- tableau id=p039-t277 pages=39 -->
 Figure  11. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 1er octobre 2025
 
-| SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 2 | Notation de crédit finale A1 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale A+ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EDF | BB- | 4 |  | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
-| Groupe La Poste | BBB | 3 |  | A | - | - | - | BBB+ | 3 | A+ |
-| Orano | BB- | 3 |  | BBB- | - | - | - | - | - | - |
-| RTE | BBB+ | 2 |  | A | - | - | - | - | - | - |
-| Airbus | A | - |  | A | A3 | 1 | A2 | A- | - | A- |
-| Thales | A- | - |  | A- | Baa1 | 2 | A2 | - | - | - |
-| Orange | BBB+ | - |  | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
-| RATP | - | - |  | - | A2 | 2 | Aa3 | - | Même notation que l’État français | A+ |
-| Bpifrance | - | - |  | - | - | Même notation que l’État français | Aa3 | - | Même notation que l’État français | A+ |
+| SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 2 | Notation de crédit finale A1 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale A+ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EDF | BB- | 4 | BBB | Ba1 | 3 | Baa1 | BBB- | 2 | BBB+ |
+| Groupe La Poste | BBB | 3 | A | - | - | - | BBB+ | 3 | A+ |
+| Orano | BB- | 3 | BBB- | - | - | - | - | - | - |
+| RTE | BBB+ | 2 | A | - | - | - | - | - | - |
+| Airbus | A | - | A | A3 | 1 | A2 | A- | - | A- |
+| Thales | A- | - | A- | Baa1 | 2 | A2 | - | - | - |
+| Orange | BBB+ | - | BBB+ | Baa2 | 1 | Baa1 | BBB+ | - | BBB+ |
+| RATP | - | - | - | A2 | 2 | Aa3 | - | Même notation que l’État français | A+ |
+| Bpifrance | - | - | - | - | Même notation que l’État français | Aa3 | - | Même notation que l’État français | A+ |
 <!-- /tableau -->
 
 * A noter que les critères pour accorder le soutien de l’État varient en fonction des agences, expliquant ainsi des différences notables entre les participations de l’APE.

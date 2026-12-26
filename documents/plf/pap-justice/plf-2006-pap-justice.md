@@ -132,15 +132,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Justice judiciaire |  |  | Garde des sceaux, ministre de la justice | 2.671.509.329 |  | 2.476.269.329 |  | 29.475 |  |
-| Administration pénitentiaire |  |  | Garde des sceaux, ministre de la justice | 2.823.146.261 |  | 2.134.836.260 |  | 31.020 |  |
-| Protection judiciaire de la jeunesse |  |  | Garde des sceaux, ministre de la justice | 741.736.053 |  | 737.736.053 |  | 8.730 |  |
-| Accès au droit et à la justice |  |  | Garde des sceaux, ministre de la justice | 345.840.885 |  | 345.840.885 |  | 660 |  |
-|  | Conduite et pilotage de la politique de |  | Garde des sceaux, ministre de la | 322.710.080 |  | 264.688.790 |  | 1.590 |  |
-|  | la justice et organismes rattachés |  | justice |  |  |  |  |  |  |
-|  | Totaux |  |  |  | 6.904.942.608 |  | 5.959.371.317 |  | 71.475 |
+| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Justice judiciaire |  | Garde des sceaux, ministre de la justice | 2.671.509.329 |  | 2.476.269.329 |  | 29.475 |  |
+| Administration pénitentiaire |  | Garde des sceaux, ministre de la justice | 2.823.146.261 |  | 2.134.836.260 |  | 31.020 |  |
+| Protection judiciaire de la jeunesse |  | Garde des sceaux, ministre de la justice | 741.736.053 |  | 737.736.053 |  | 8.730 |  |
+| Accès au droit et à la justice |  | Garde des sceaux, ministre de la justice | 345.840.885 |  | 345.840.885 |  | 660 |  |
+|  | Conduite et pilotage de la politique de | Garde des sceaux, ministre de la | 322.710.080 |  | 264.688.790 |  | 1.590 |  |
+|  | la justice et organismes rattachés | justice |  |  |  |  |  |  |
+|  | Totaux |  |  | 6.904.942.608 |  | 5.959.371.317 |  | 71.475 |
 <!-- /tableau -->
 
 <!-- p. 7 -->
@@ -1181,14 +1181,14 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p028-t516 pages=28 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Magistrats de l’ordre judiciaire |  |  | 7.507 | 7.600 |  | \+93 | 764.548.148 |
-| Personnels d’encadrement |  |  | 1.986 | 1.992 |  | \+6 | 116.400.282 |
-| B métiers du greffe, de l’insertion et de l’éducatif |  |  | 8.563 | 8.562 |  | -1 | 372.312.047 |
-| B administratifs et techniques |  |  | 56 | 56 |  | 0 | 2.260.203 |
-| C administratifs et techniques |  |  | 11.280 | 11.265 |  | -15 | 408.963.037 |
-|  | Total |  | 29.392 | 29.475 |  | \+83 | 1.664.483.717 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l’ordre judiciaire |  |  | 7.507 | 7.600 | \+93 | 764.548.148 |
+| Personnels d’encadrement |  |  | 1.986 | 1.992 | \+6 | 116.400.282 |
+| B métiers du greffe, de l’insertion et de l’éducatif |  |  | 8.563 | 8.562 | -1 | 372.312.047 |
+| B administratifs et techniques |  |  | 56 | 56 | 0 | 2.260.203 |
+| C administratifs et techniques |  |  | 11.280 | 11.265 | -15 | 408.963.037 |
+|  | Total |  | 29.392 | 29.475 | \+83 | 1.664.483.717 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -1763,11 +1763,11 @@ Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 
 <!-- tableau id=p043-t214 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.671.509.329 |  | 2.364.769.329 |  | 306.740.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.060.710.000 |  | 111.500.000 |  | 1.949.210.000 |
-|  | Total pour le programme | 4.732.219.329 |  | 2.476.269.329 |  | 2.255.950.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.671.509.329 |  | 2.364.769.329 | 306.740.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.060.710.000 |  | 111.500.000 | 1.949.210.000 |
+|  | Total pour le programme | 4.732.219.329 |  | 2.476.269.329 | 2.255.950.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -2027,16 +2027,16 @@ Formation (ENM, ENG)
 <!-- tableau id=p049-t129 pages=49 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Traitement et jugement des contentieux civils |  |  | 706.972.545 | \+327.594.301 | \+48.096.338 |  | 1.082.663.184 |
-| Conduite de la politique pénale et jugement des affaires pénales |  |  | 978.416.462 | \+402.436.398 | \+54.478.027 |  | 1.435.330.887 |
-| Cassation |  |  | 44.895.619 | \+1.836.421 | \+1.886.004 |  | 48.618.044 |
-| Conseil supérieur de la magistrature |  |  | 2.129.457 |  | \+75.874 |  | 2.205.331 |
-| Enregistrement des décisions judiciaires |  |  | 11.988.126 |  | \+924.937 |  | 12.913.063 |
-| Soutien |  |  | 666.822.238 | -666.822.238 |  |  | 0 |
-| Formation |  |  | 65.044.882 | -65.044.882 |  |  | 0 |
-|  | Total |  | 2.476.269.329 | 0 | \+105.461.180 |  | 2.581.730.509 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Traitement et jugement des contentieux civils |  | 706.972.545 | \+327.594.301 | \+48.096.338 | 1.082.663.184 |
+| Conduite de la politique pénale et jugement des affaires pénales |  | 978.416.462 | \+402.436.398 | \+54.478.027 | 1.435.330.887 |
+| Cassation |  | 44.895.619 | \+1.836.421 | \+1.886.004 | 48.618.044 |
+| Conseil supérieur de la magistrature |  | 2.129.457 |  | \+75.874 | 2.205.331 |
+| Enregistrement des décisions judiciaires |  | 11.988.126 |  | \+924.937 | 12.913.063 |
+| Soutien |  | 666.822.238 | -666.822.238 |  | 0 |
+| Formation |  | 65.044.882 | -65.044.882 |  | 0 |
+|  | Total | 2.476.269.329 | 0 | \+105.461.180 | 2.581.730.509 |
 <!-- /tableau -->
 
 <!-- tableau id=p049-t351 pages=49 -->
@@ -3788,11 +3788,11 @@ Il s’agit de dépenses de matériel et de mobilier immobilisé.
 <!-- tableau id=p083-t223 pages=83 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.823.146.261 |  | 1.923.586.260 |  | 899.560.001 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.719.706.000 |  | 211.250.000 |  | 2.508.456.000 |
-|  | Total pour le programme | 5.542.852.261 |  | 2.134.836.260 |  | 3.408.016.001 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 2.823.146.261 |  | 1.923.586.260 | 899.560.001 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.719.706.000 |  | 211.250.000 | 2.508.456.000 |
+|  | Total pour le programme | 5.542.852.261 |  | 2.134.836.260 | 3.408.016.001 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -3988,14 +3988,14 @@ Formation (ENAP)
 <!-- tableau id=p088-t129 pages=88 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Garde et contrôle des personnes placées sous main de justice |  |  | 1.238.164.366 | \+108.461.325 | \+70.146.769 |  | 1.416.772.460 |
-| Accueil des personnes en détention |  |  | 508.658.439 | \+19.512.420 | \+12.619.550 |  | 540.790.409 |
-| Accompagnement et réinsertion des personnes placées sous main de justice |  |  | 240.527.290 | \+19.512.420 | \+12.619.550 |  | 272.659.260 |
-| Soutien |  |  | 104.446.384 | -104.446.384 | 0 |  | 0 |
-| Formation (ENAP) |  |  | 43.039.781 | -43.039.781 | 0 |  | 0 |
-|  | Total |  | 2.134.836.260 | 0 | \+95.385.869 |  | 2.230.222.129 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Garde et contrôle des personnes placées sous main de justice |  | 1.238.164.366 | \+108.461.325 | \+70.146.769 | 1.416.772.460 |
+| Accueil des personnes en détention |  | 508.658.439 | \+19.512.420 | \+12.619.550 | 540.790.409 |
+| Accompagnement et réinsertion des personnes placées sous main de justice |  | 240.527.290 | \+19.512.420 | \+12.619.550 | 272.659.260 |
+| Soutien |  | 104.446.384 | -104.446.384 | 0 | 0 |
+| Formation (ENAP) |  | 43.039.781 | -43.039.781 | 0 | 0 |
+|  | Total | 2.134.836.260 | 0 | \+95.385.869 | 2.230.222.129 |
 <!-- /tableau -->
 
 Ventilation des crédits de soutien et/ou polyvalents vers (+) ou en provenance (-)
@@ -5652,11 +5652,11 @@ Echéancier des crédits de paiement associés aux autorisations d'engagement
 <!-- tableau id=p125-t125 pages=125 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 741.736.053 |  | 722.638.053 |  | 19.098.000 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 96.008.000 |  | 15.098.000 |  | 80.910.000 |
-|  | Total pour le programme | 837.744.053 |  | 737.736.053 |  | 100.008.000 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 741.736.053 |  | 722.638.053 | 19.098.000 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 96.008.000 |  | 15.098.000 | 80.910.000 |
+|  | Total pour le programme | 837.744.053 |  | 737.736.053 | 100.008.000 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -5704,13 +5704,13 @@ Formation (CNFE)
 <!-- tableau id=p127-t130 pages=127 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Mise en oeuvre des mesures judiciaires : mineurs délinquants |  |  | 335.828.005 | \+80.324.421 | \+15.173.721 |  | 431.326.147 |
-| Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs |  |  | 259.502.282 | \+62.081.345 | \+11.730.040 |  | 333.313.667 |
-| Soutien |  |  | 104.743.602 | -104.743.602 |  |  | 0 |
-| Formation (Centre national de formation et d’études) |  |  | 37.662.164 | -37.662.164 |  |  | 0 |
-|  | Total |  | 737.736.053 | 0 | \+26.903.761 |  | 764.639.814 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Mise en oeuvre des mesures judiciaires : mineurs délinquants |  | 335.828.005 | \+80.324.421 | \+15.173.721 | 431.326.147 |
+| Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs |  | 259.502.282 | \+62.081.345 | \+11.730.040 | 333.313.667 |
+| Soutien |  | 104.743.602 | -104.743.602 |  | 0 |
+| Formation (Centre national de formation et d’études) |  | 37.662.164 | -37.662.164 |  | 0 |
+|  | Total | 737.736.053 | 0 | \+26.903.761 | 764.639.814 |
 <!-- /tableau -->
 
 <!-- tableau id=p127-t314 pages=127 -->
@@ -6786,11 +6786,11 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 <!-- tableau id=p154-t125 pages=154 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 345.840.885 |  | 345.840.885 |  | 0 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
-|  | Total pour le programme | 345.840.885 |  | 345.840.885 |  | 0 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 345.840.885 |  | 345.840.885 | 0 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
+|  | Total pour le programme | 345.840.885 |  | 345.840.885 | 0 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -6864,12 +6864,12 @@ JUSTICE JUDICIAIRE
 <!-- tableau id=p156-t535 pages=156 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Aide juridictionnelle |  |  | 322.686.370 |  | \+1.595.906 |  | 324.282.276 |
-| Développement de l’accès au droit et du réseau judiciaire de proximité |  |  | 12.364.340 |  | \+487.001 |  | 12.851.341 |
-| Aide aux victimes |  |  | 10.790.175 |  | \+856.147 |  | 11.646.322 |
-|  | Total |  | 345.840.885 |  | \+2.939.054 |  | 348.779.939 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| Aide juridictionnelle |  | 322.686.370 |  | \+1.595.906 | 324.282.276 |
+| Développement de l’accès au droit et du réseau judiciaire de proximité |  | 12.364.340 |  | \+487.001 | 12.851.341 |
+| Aide aux victimes |  | 10.790.175 |  | \+856.147 | 11.646.322 |
+|  | Total | 345.840.885 |  | \+2.939.054 | 348.779.939 |
 <!-- /tableau -->
 
 <!-- tableau id=p156-t676 pages=156 -->
@@ -7646,14 +7646,14 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p174-t536 pages=174 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Magistrats de l’ordre judiciaire |  |  | 196 | 194 |  | -2 | 22.611.306 |
-| Personnels d’encadrement |  |  | 554 | 575 |  | \+21 | 43.579.882 |
-| B métiers du greffe, de l’insertion et de l’éducatif |  |  | 57 | 57 |  | 0 | 2.932.530 |
-| B administratifs et techniques |  |  | 223 | 224 |  | \+1 | 9.702.015 |
-| C administratifs et techniques |  |  | 526 | 540 |  | \+14 | 21.245.994 |
-|  | Total |  | 1.556 | 1.590 |  | \+34 | 100.071.727 |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l’ordre judiciaire |  |  | 196 | 194 | -2 | 22.611.306 |
+| Personnels d’encadrement |  |  | 554 | 575 | \+21 | 43.579.882 |
+| B métiers du greffe, de l’insertion et de l’éducatif |  |  | 57 | 57 | 0 | 2.932.530 |
+| B administratifs et techniques |  |  | 223 | 224 | \+1 | 9.702.015 |
+| C administratifs et techniques |  |  | 526 | 540 | \+14 | 21.245.994 |
+|  | Total |  | 1.556 | 1.590 | \+34 | 100.071.727 |
 
 * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
@@ -8588,11 +8588,11 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 <!-- tableau id=p193-t125 pages=193 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Incidence des autorisations d’engagement demandées pour 2006 |  | 322.710.080 |  | 262.688.790 |  | 60.021.290 |
-| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 29.580.000 |  | 2.000.000 |  | 27.580.000 |
-|  | Total pour le programme | 352.290.080 |  | 264.688.790 |  | 87.601.290 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
+| --- | --- | --- | --- | --- | --- |
+| Incidence des autorisations d’engagement demandées pour 2006 |  | 322.710.080 |  | 262.688.790 | 60.021.290 |
+| Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 29.580.000 |  | 2.000.000 | 27.580.000 |
+|  | Total pour le programme | 352.290.080 |  | 264.688.790 | 87.601.290 |
 
 * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
@@ -8755,15 +8755,15 @@ Financements de l’État
 <!-- tableau id=p197-t105 pages=197 unite="(en milliers d’euros)" -->
 Budget prévisionnel de l’opérateur
 
-|  | Subventions de l’État | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 864 | 170 |  |  |  |  |  |  | 1 034 |  |  |
-|  |  |  |  |  |  |  |  |  | (en milliers | d’euros) |  |
-|  |  |  |  |  |  |  | Dépenses de | l'opérateur |  |  |  |
-|  | destination |  | Personnel |  |  | Fonctionnement |  | Investissement |  |  | Total |
-| Soutien |  |  |  | 33 |  |  | 94 |  |  |  | 127 |
-| Recherche (CP) |  |  |  | 33 |  |  |  |  | 1 002 |  | 1 035 |
-|  | Total |  |  | 66 |  |  | 94 |  | 1 002 |  | 1 162 |
+|  | Subventions de l’État | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 864 | 170 |  |  |  |  |  | 1 034 |  |  |
+|  |  |  |  |  |  |  |  | (en milliers | d’euros) |  |
+|  |  |  |  |  |  | Dépenses de | l'opérateur |  |  |  |
+|  | destination |  | Personnel |  | Fonctionnement |  | Investissement |  |  | Total |
+| Soutien |  |  |  | 33 |  | 94 |  |  |  | 127 |
+| Recherche (CP) |  |  |  | 33 |  |  |  | 1 002 |  | 1 035 |
+|  | Total |  |  | 66 |  | 94 |  | 1 002 |  | 1 162 |
 <!-- /tableau -->
 
 #### Consolidation des emplois de l’opérateur
@@ -8815,10 +8815,10 @@ fondés, non pas sur la sélection des meilleures élèves, mais sur la qualité
 <!-- tableau id=p198-t293 pages=198 -->
 Financements de l’État
 
-| Action n° 7 Grande Chancellerie de la Légion d’Honneur | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de service public |  | 16.827.340 |  |  | 16.827.340 |  | 23.113.122 |  |  | 23.113.122 |  |
-| Total |  | 16.827.340 |  |  | 16.827.340 |  | 23.113.122 |  |  | 23.113.122 |  |
+| Action n° 7 Grande Chancellerie de la Légion d’Honneur | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 16.827.340 |  | 16.827.340 |  | 23.113.122 |  | 23.113.122 |
+| Total |  | 16.827.340 |  | 16.827.340 |  | 23.113.122 |  | 23.113.122 |
 <!-- /tableau -->
 
 En 2006, la subvention comprend l’impact des pensions pour les personnels.
@@ -8895,10 +8895,10 @@ L’Ordre de la Libération a attribué au cours de l’année 2004, 27 secours 
 <!-- tableau id=p199-t526 pages=199 -->
 Financements de l’État
 
-| Action 8 Chancellerie de l’Ordre de la Libération | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de service public |  | 685.429 |  |  | 685.429 |  | 810.000 |  |  | 810.000 |  |
-| Total |  | 685.429 |  |  | 685.429 |  | 810.000 |  |  | 810.000 |  |
+| Action 8 Chancellerie de l’Ordre de la Libération | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 685.429 |  | 685.429 |  | 810.000 |  | 810.000 |
+| Total |  | 685.429 |  | 685.429 |  | 810.000 |  | 810.000 |
 <!-- /tableau -->
 
 En 2006, la subvention comprend l’impact des pensions pour les personnels.
@@ -8996,17 +8996,17 @@ Ordre de la Libération
 <!-- tableau id=p202-t129 pages=202 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| État major : ministres, cabinets, bureau du cabinet, communication |  |  | 11.650.622 | \+7.895.204 | -19.545.826 |  | 0 |
-| Activité normative |  |  | 20.709.001 | \+16.898.158 | -37.607.159 |  | 0 |
-| Évaluation, contrôle, études et recherche |  |  | 11.430.855 | \+4.280.030 | -15.710.885 |  | 0 |
-| Gestion administrative commune |  |  | 186.899.386 | -29.073.392 | -157.825.994 |  | 0 |
-| Commission nationale informatique et libertés |  |  | 8.999.943 |  |  |  | 8.999.943 |
-| Haut Conseil au commissariat aux comptes |  |  | 1.075.861 |  |  |  | 1.075.861 |
-| Ordre de la Légion d’honneur |  |  | 23.113.122 |  |  |  | 23.113.122 |
-| Ordre de la Libération |  |  | 810.000 |  |  |  | 810.000 |
-|  | Total |  | 264.688.790 | 0 | -230.689.864 |  | 33.998.926 |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| --- | --- | --- | --- | --- | --- |
+| État major : ministres, cabinets, bureau du cabinet, communication |  | 11.650.622 | \+7.895.204 | -19.545.826 | 0 |
+| Activité normative |  | 20.709.001 | \+16.898.158 | -37.607.159 | 0 |
+| Évaluation, contrôle, études et recherche |  | 11.430.855 | \+4.280.030 | -15.710.885 | 0 |
+| Gestion administrative commune |  | 186.899.386 | -29.073.392 | -157.825.994 | 0 |
+| Commission nationale informatique et libertés |  | 8.999.943 |  |  | 8.999.943 |
+| Haut Conseil au commissariat aux comptes |  | 1.075.861 |  |  | 1.075.861 |
+| Ordre de la Légion d’honneur |  | 23.113.122 |  |  | 23.113.122 |
+| Ordre de la Libération |  | 810.000 |  |  | 810.000 |
+|  | Total | 264.688.790 | 0 | -230.689.864 | 33.998.926 |
 <!-- /tableau -->
 
 Ventilation des crédits de soutien et/ou polyvalents vers (+)

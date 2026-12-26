@@ -702,42 +702,42 @@ MISSION, POUR L’ANNEE 2009 (en euros)
 <!-- tableau id=p024-t162 pages=24 -->
 REPORTS DE CRÉDITS, PAR MISSION,
 
-| Désignation | Désignation › A. Budget général | Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Crédits de paiement | Reports 2008 à 2009 (Ouvertures sur 2009) › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-|  | Action extérieure de l'État |  | 237 529 377 |  | 9 885 261 |
-|  | Administration générale et territoriale de l'État |  | 87 518 520 |  | 53 453 494 |
-|  | Agriculture, pêche, alimentation, forêt et affaires rurales |  | 64 401 792 |  | 72 073 906 |
-|  | Aide publique au développement |  | 64 948 645 |  | 33 951 062 |
-|  | Anciens combattants, mémoire et liens avec la Nation |  | 6 943 197 |  | 11 376 787 |
-|  | Conseil et contrôle de l'État |  | 12 066 848 |  | 7 894 847 |
-|  | Culture |  | 327 769 260 |  | 19 995 420 |
-|  | Défense |  | 2 124 088 896 |  | 1 260 537 914 |
-|  | Direction d'e l'action du Gouvernement |  | 34 865 847 |  | 18 356 499 |
-|  | Écologie, développement et aménagement durables |  | 2 385 771 169 |  | 787 928 369 |
-|  | Économie |  | 60 275 479 |  | 50 453 556 |
-|  | Engagements financiers de l'État |  |  |  |  |
-|  | Enseignement scolaire |  | 73 374 641 |  | 6 519 645 |
-|  | Gestion des finances publiques et des ressources humaines |  | 657 802 436 |  | 179 911 163 |
-|  | Immigration, asile et intégration |  | 9 135 606 |  | 15 058 577 |
-|  | Justice |  | 1 014 098 740 |  | 19 075 071 |
-|  | Médias |  | 2 211 025 |  | 8 398 290 |
-|  | Outre-Mer |  | 21 501 462 |  | 23 796 082 |
-|  | Plan de relance |  |  |  |  |
-|  | Politique des territoires |  | 2 465 266 |  | 10 659 160 |
-|  | Pouvoirs publics |  |  |  |  |
-|  | Provisions |  |  |  |  |
-|  | Recherche et enseignement supérieur |  | 373 978 565 |  | 194 212 134 |
-|  | Régimes sociaux et de retraite |  |  |  | 100 000 |
-|  | Relations avec les collectivités territoriales |  | 89 605 418 |  | 61 234 533 |
-|  | Remboursements et dégrèvements |  |  |  |  |
-|  | Santé |  | 4 657 709 |  | 9 987 902 |
-|  | Sécurité |  | 482 593 623 |  | 99 854 671 |
-|  | Sécurité civile |  | 19 904 933 |  | 3 875 900 |
-|  | Solidarité, insertion et égalité des chances |  | 30 371 432 |  | 63 790 174 |
-|  | Sport, jeunesse et vie associative |  | 28 941 529 |  | 3 408 033 |
-|  | Travail et emploi |  | 107 687 539 |  | 110 308 109 |
-|  | Ville et logement |  | 65 515 583 |  | 35 576 680 |
-|  | TOTAL DU BUDGET GÉNÉRAL |  | 8 390 024 537 |  | 3 171 673 239 |
+| Désignation | Désignation › A. Budget général | Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 (Ouvertures sur 2009) › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+|  | Action extérieure de l'État |  | 237 529 377 | 9 885 261 |
+|  | Administration générale et territoriale de l'État |  | 87 518 520 | 53 453 494 |
+|  | Agriculture, pêche, alimentation, forêt et affaires rurales |  | 64 401 792 | 72 073 906 |
+|  | Aide publique au développement |  | 64 948 645 | 33 951 062 |
+|  | Anciens combattants, mémoire et liens avec la Nation |  | 6 943 197 | 11 376 787 |
+|  | Conseil et contrôle de l'État |  | 12 066 848 | 7 894 847 |
+|  | Culture |  | 327 769 260 | 19 995 420 |
+|  | Défense |  | 2 124 088 896 | 1 260 537 914 |
+|  | Direction d'e l'action du Gouvernement |  | 34 865 847 | 18 356 499 |
+|  | Écologie, développement et aménagement durables |  | 2 385 771 169 | 787 928 369 |
+|  | Économie |  | 60 275 479 | 50 453 556 |
+|  | Engagements financiers de l'État |  |  |  |
+|  | Enseignement scolaire |  | 73 374 641 | 6 519 645 |
+|  | Gestion des finances publiques et des ressources humaines |  | 657 802 436 | 179 911 163 |
+|  | Immigration, asile et intégration |  | 9 135 606 | 15 058 577 |
+|  | Justice |  | 1 014 098 740 | 19 075 071 |
+|  | Médias |  | 2 211 025 | 8 398 290 |
+|  | Outre-Mer |  | 21 501 462 | 23 796 082 |
+|  | Plan de relance |  |  |  |
+|  | Politique des territoires |  | 2 465 266 | 10 659 160 |
+|  | Pouvoirs publics |  |  |  |
+|  | Provisions |  |  |  |
+|  | Recherche et enseignement supérieur |  | 373 978 565 | 194 212 134 |
+|  | Régimes sociaux et de retraite |  |  | 100 000 |
+|  | Relations avec les collectivités territoriales |  | 89 605 418 | 61 234 533 |
+|  | Remboursements et dégrèvements |  |  |  |
+|  | Santé |  | 4 657 709 | 9 987 902 |
+|  | Sécurité |  | 482 593 623 | 99 854 671 |
+|  | Sécurité civile |  | 19 904 933 | 3 875 900 |
+|  | Solidarité, insertion et égalité des chances |  | 30 371 432 | 63 790 174 |
+|  | Sport, jeunesse et vie associative |  | 28 941 529 | 3 408 033 |
+|  | Travail et emploi |  | 107 687 539 | 110 308 109 |
+|  | Ville et logement |  | 65 515 583 | 35 576 680 |
+|  | TOTAL DU BUDGET GÉNÉRAL |  | 8 390 024 537 | 3 171 673 239 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -790,24 +790,24 @@ DE 2008 A 2009 ET DE 2009 A 2010 (en euros)
 <!-- tableau id=p026-t162 pages=26 -->
 REPORTS DE CRÉDITS, PAR MISSION,
 
-| Désignation | Désignation › B. Budgets annexes | Reports 2008 à 2009 › Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Crédits de paiement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- |
-|  | Contrôle et exploitation aériens |  | 164 165 820 |  | 2 457 697 |
-|  | Publications officielles et information administrative |  | 14 511 556 |  | 816 340 |
-|  | TOTAL DES BUDGETS ANNEXES |  | 178 677 376 |  | 3 274 037 |
-|  | C. Comptes spéciaux |  |  |  |  |
-| › | Comptes à crédits |  |  |  |  |
-| › | Comptes d'affectation spéciale |  |  |  |  |
-| › | Contrôle et sanction automatisés des infractions au code de la route |  | 33 460 354 |  | 122 821 851 |
-| › | Développement agricole et rural |  | 14 481 850 |  | 34 441 055 |
-| › | Gestion du patrimoine immobilier de l'État |  | 804 813 902 |  | 929 004 775 |
-| › | Participations financières de l'État |  | 4 000 895 562 |  | 4 001 866 822 |
-| › | Pensions |  | 201 318 804 |  | 201 504 636 |
-|  | Total des comptes d'affectation spéciale |  | 5 054 970 472 |  | 5 289 639 139 |
-|  | Comptes de concours financiers |  |  |  |  |
-|  | Prêts et avances à des particuliers ou à des organismes privés |  | 2 820 000 |  | 5 320 000 |
-|  | TOTAL DES COMPTES SPÉCIAUX |  | 5 057 790 472 |  | 5 294 959 139 |
-|  | TOTAL GÉNÉRAL (A + B + C) |  | 13 626 492 385 |  | 8 469 906 415 |
+| Désignation | Désignation › B. Budgets annexes | Reports 2008 à 2009 › Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Autorisations d'engagement | Reports 2008 à 2009 › (Ouvertures sur 2009) › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+|  | Contrôle et exploitation aériens |  | 164 165 820 | 2 457 697 |
+|  | Publications officielles et information administrative |  | 14 511 556 | 816 340 |
+|  | TOTAL DES BUDGETS ANNEXES |  | 178 677 376 | 3 274 037 |
+|  | C. Comptes spéciaux |  |  |  |
+| › | Comptes à crédits |  |  |  |
+| › | Comptes d'affectation spéciale |  |  |  |
+| › | Contrôle et sanction automatisés des infractions au code de la route |  | 33 460 354 | 122 821 851 |
+| › | Développement agricole et rural |  | 14 481 850 | 34 441 055 |
+| › | Gestion du patrimoine immobilier de l'État |  | 804 813 902 | 929 004 775 |
+| › | Participations financières de l'État |  | 4 000 895 562 | 4 001 866 822 |
+| › | Pensions |  | 201 318 804 | 201 504 636 |
+|  | Total des comptes d'affectation spéciale |  | 5 054 970 472 | 5 289 639 139 |
+|  | Comptes de concours financiers |  |  |  |
+|  | Prêts et avances à des particuliers ou à des organismes privés |  | 2 820 000 | 5 320 000 |
+|  | TOTAL DES COMPTES SPÉCIAUX |  | 5 057 790 472 | 5 294 959 139 |
+|  | TOTAL GÉNÉRAL (A + B + C) |  | 13 626 492 385 | 8 469 906 415 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -2090,63 +2090,63 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 2
 
 <!-- tableau id=p072-t292 pages=72 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux › COMPTES A CREDITS › Comptes d'affectation spéciale | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Contrôle et sanction automatisés des infractions au code de la route |  | 223 438 212,19 |  |  | 2,81 |
-| › | - Radars |  | 212 878 194,75 |  |  | 1,25 |
-| › | - Fichier national du permis de conduire |  | 10 560 017,44 |  |  | 1,56 |
-|  | Développement agricole et rural |  | 116 854 115,51 |  |  | 2 943 221,49 |
-| › | - Développement et transfert en agriculture |  | 48 788 651,75 |  |  | 1 351 029,25 |
-| › | - Recherche appliquée et innovation en agriculture |  | 68 065 463,76 |  |  | 1 592 192,24 |
-|  | Gestion du patrimoine immobilier de l'État |  | 475 168 269,68 |  |  | 582 660 454,32 |
-| › | - Contribution au désendettement de l'État |  | 32 227 774,72 |  |  | 16 577 221,28 |
-| › | - Contributions aux dépenses immobilières |  | 442 940 494,96 |  |  | 566 083 233,04 |
-|  | Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien |  |  |  |  |  |
-| › | - Désendettement de l'État |  |  |  |  |  |
-| › | - Optimisation de l'usage du spectre hertzien |  |  |  |  |  |
-| › | Participations financières de l'État |  | 1 796 844 062,96 |  |  | 544 811 360,04 |
-| ›› | - Opérations en capital intéressant les participations financières de l'État |  | 1 796 844 062,96 |  |  | 382 123 063,04 |
-| ›› | - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  | 162 688 297,00 |
-| › | Pensions |  | 49 403 772 528,32 |  |  | 42 926 997,68 |
-| ›› | - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité |  | 44 937 016 352,55 |  |  | 5 549,45 |
-| ›› | - Ouvriers des établissements industriels de l'État |  | 1 785 252 401,47 |  |  | 19 979 860,53 |
-| ›› | - Pensions militaires d'invalidité et des victimes de guerre et autres pensions |  | 2 681 503 774,30 |  |  | 22 941 587,70 |
-|  | Total des comptes d'affectation spéciale |  | 52 016 077 188,66 |  |  | 1 173 342 036,34 |
+| Désignation des comptes spéciaux | Désignation des comptes spéciaux › COMPTES A CREDITS › Comptes d'affectation spéciale | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
+| --- | --- | --- | --- | --- |
+|  | Contrôle et sanction automatisés des infractions au code de la route | 223 438 212,19 |  | 2,81 |
+| › | - Radars | 212 878 194,75 |  | 1,25 |
+| › | - Fichier national du permis de conduire | 10 560 017,44 |  | 1,56 |
+|  | Développement agricole et rural | 116 854 115,51 |  | 2 943 221,49 |
+| › | - Développement et transfert en agriculture | 48 788 651,75 |  | 1 351 029,25 |
+| › | - Recherche appliquée et innovation en agriculture | 68 065 463,76 |  | 1 592 192,24 |
+|  | Gestion du patrimoine immobilier de l'État | 475 168 269,68 |  | 582 660 454,32 |
+| › | - Contribution au désendettement de l'État | 32 227 774,72 |  | 16 577 221,28 |
+| › | - Contributions aux dépenses immobilières | 442 940 494,96 |  | 566 083 233,04 |
+|  | Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien |  |  |  |
+| › | - Désendettement de l'État |  |  |  |
+| › | - Optimisation de l'usage du spectre hertzien |  |  |  |
+| › | Participations financières de l'État | 1 796 844 062,96 |  | 544 811 360,04 |
+| ›› | - Opérations en capital intéressant les participations financières de l'État | 1 796 844 062,96 |  | 382 123 063,04 |
+| ›› | - Désendettement de l'État et d'établissements publics de l'État |  |  | 162 688 297,00 |
+| › | Pensions | 49 403 772 528,32 |  | 42 926 997,68 |
+| ›› | - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 44 937 016 352,55 |  | 5 549,45 |
+| ›› | - Ouvriers des établissements industriels de l'État | 1 785 252 401,47 |  | 19 979 860,53 |
+| ›› | - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2 681 503 774,30 |  | 22 941 587,70 |
+|  | Total des comptes d'affectation spéciale | 52 016 077 188,66 |  | 1 173 342 036,34 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 73 -->
 
 <!-- tableau id=p073-t128 pages=73 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Avances à divers services de l'État ou organismes gérant des services publics |  | 7 319 594 607,27 |  |  |  | 912 721 392,73 |
-| › | - Avances à l'Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 6 587 278 607,27 |  |  |  | 912 721 392,73 |
-| › | - Avances à des organismes distincts de l'État et gérant des services publics |  | 450 500 000,00 |  |  |  |  |
-| › | - Avances à des services de l'État |  | 281 816 000,00 |  |  |  |  |
-|  | Avances à l'audiovisuel public |  | 2 997 645 613,00 |  |  |  |  |
-| › | - France Télévisions |  | 2 039 141 200,00 |  |  |  |  |
-| › | - ARTE-France |  | 232 348 970,00 |  |  |  |  |
-| › | - Radio France |  | 559 694 843,00 |  |  |  |  |
-| › | - Contribution au financement de l'action audiovisuelle extérieure |  | 65 288 200,00 |  |  |  |  |
-| › | - Institut national de l'audiovisuel |  | 86 172 400,00 |  |  |  |  |
-| › | - Passage à la télévision tout numérique |  | 15 000 000,00 |  |  |  |  |
-|  | Avances au fonds d'aide à l'acquisition de véhicules propres |  | 680 937 597,37 |  |  |  | 47 062 402,63 |
-| › | - Avances au titre du paiement de l'aide à l'acquisition de véhicules propres |  | 694 192 190,96 |  |  |  | 28 807 809,04 |
-| › | - Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de quinze ans |  | -13 254 593,59 |  |  |  | 18 254 593,59 |
-|  | Avances aux collectivités territoriales |  | 86 254 828 656,00 |  |  |  | 566 971 344,00 |
-| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  |  |  | 6 800 000,00 |
-| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 86 254 828 656,00 |  |  |  | 560 171 344,00 |
-|  | Prêts à des États étrangers |  | 3 091 892 979,06 |  | 32 375 203,68 |  | 28 962 224,62 |
-| › | - Prêts à des États étrangers, de la réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures |  | 718 675 203,68 |  | 18 675 203,68 |  |  |
-| › | - Prêts à des États étrangers pour consolidation de dettes envers la France |  | 1 989 517 775,38 |  |  |  | 28 962 224,62 |
-| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 383 700 000,00 |  | 13 700 000,00 |  |  |
-|  | Prêts et avances à des particuliers ou à des organismes privés |  | 6 302 675 157,75 |  |  |  | 183 359,25 |
-| › | - Prêts et avances à des particuliers ou à des associations |  | 616 641,08 |  |  |  | 183 358,92 |
-| › | - Prêts pour le développement économique et social |  | 52 058 516,67 |  |  |  | 0,33 |
-| › | - Prêts à la filière automobile |  | 6 250 000 000,00 |  |  |  |  |
-|  | Total des comptes de concours financiers |  | 106 647 574 610,45 |  | 32 375 203,68 |  | 1 555 900 723,23 |
-|  | TOTAL COMPTES A CREDITS |  | 158 663 651 799,11 |  | 32 375 203,68 |  | 2 729 242 759,57 |
+| Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
+| --- | --- | --- | --- | --- |
+|  | Avances à divers services de l'État ou organismes gérant des services publics | 7 319 594 607,27 |  | 912 721 392,73 |
+| › | - Avances à l'Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 6 587 278 607,27 |  | 912 721 392,73 |
+| › | - Avances à des organismes distincts de l'État et gérant des services publics | 450 500 000,00 |  |  |
+| › | - Avances à des services de l'État | 281 816 000,00 |  |  |
+|  | Avances à l'audiovisuel public | 2 997 645 613,00 |  |  |
+| › | - France Télévisions | 2 039 141 200,00 |  |  |
+| › | - ARTE-France | 232 348 970,00 |  |  |
+| › | - Radio France | 559 694 843,00 |  |  |
+| › | - Contribution au financement de l'action audiovisuelle extérieure | 65 288 200,00 |  |  |
+| › | - Institut national de l'audiovisuel | 86 172 400,00 |  |  |
+| › | - Passage à la télévision tout numérique | 15 000 000,00 |  |  |
+|  | Avances au fonds d'aide à l'acquisition de véhicules propres | 680 937 597,37 |  | 47 062 402,63 |
+| › | - Avances au titre du paiement de l'aide à l'acquisition de véhicules propres | 694 192 190,96 |  | 28 807 809,04 |
+| › | - Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de quinze ans | -13 254 593,59 |  | 18 254 593,59 |
+|  | Avances aux collectivités territoriales | 86 254 828 656,00 |  | 566 971 344,00 |
+| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  | 6 800 000,00 |
+| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 86 254 828 656,00 |  | 560 171 344,00 |
+|  | Prêts à des États étrangers | 3 091 892 979,06 | 32 375 203,68 | 28 962 224,62 |
+| › | - Prêts à des États étrangers, de la réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures | 718 675 203,68 | 18 675 203,68 |  |
+| › | - Prêts à des États étrangers pour consolidation de dettes envers la France | 1 989 517 775,38 |  | 28 962 224,62 |
+| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 383 700 000,00 | 13 700 000,00 |  |
+|  | Prêts et avances à des particuliers ou à des organismes privés | 6 302 675 157,75 |  | 183 359,25 |
+| › | - Prêts et avances à des particuliers ou à des associations | 616 641,08 |  | 183 358,92 |
+| › | - Prêts pour le développement économique et social | 52 058 516,67 |  | 0,33 |
+| › | - Prêts à la filière automobile | 6 250 000 000,00 |  |  |
+|  | Total des comptes de concours financiers | 106 647 574 610,45 | 32 375 203,68 | 1 555 900 723,23 |
+|  | TOTAL COMPTES A CREDITS | 158 663 651 799,11 | 32 375 203,68 | 2 729 242 759,57 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2159,64 +2159,64 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 4
 
 <!-- tableau id=p074-t171 pages=74 -->
-| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A. COMPTES A CREDITS |  |  |  |  |  |  |  |  |
-| Comptes d'affectation spéciale |  |  |  |  |  |  |  |  |
-| Contrôle et sanction automatisés des infractions au code de la route |  | 180 145 306,35 |  | 212 050 000,00 |  |  |  | 0,65 |
-| › - Radars |  | 168 518 948,89 |  |  |  |  |  | 0,11 |
-| › - Fichier national du permis de conduire |  | 11 626 357,46 |  |  |  |  |  | 0,54 |
-| Développement agricole et rural |  | 112 344 583,22 |  | 110 556 778,14 |  |  |  | 2 943 221,78 |
-| › - Développement et transfert en agriculture |  | 49 191 437,56 |  |  |  |  |  | 1 351 029,44 |
-| › - Recherche appliquée et innovation en agriculture |  | 63 153 145,66 |  |  |  |  |  | 1 592 192,34 |
-| Gestion du patrimoine immobilier de l'État |  | 900 529 499,38 |  | 615 531 723,86 |  |  |  | 225 294 428,62 |
-| › - Contribution au désendettement de l'État |  | 32 227 774,72 |  |  |  |  |  | 16 577 221,28 |
-| › - Contributions aux dépenses immobilières |  | 868 301 724,66 |  |  |  |  |  | 208 717 207,34 |
-| Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien - Désendettement de l'État |  |  |  |  |  |  |  |  |
-| › - Optimisation de l'usage du spectre hertzien |  |  |  |  |  |  |  |  |
-| › Participations financières de l'État |  | 1 797 815 322,96 |  | 3 455 188 640,31 |  |  |  | 544 811 360,04 |
-| ›› - Opérations en capital intéressant les participations financières de l'État |  | 1 797 815 322,96 |  |  |  |  |  | 382 123 063,04 |
-| ›› - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |  |  |  | 162 688 297,00 |
-| › Pensions |  | 49 403 794 510,62 |  | 49 749 332 214,46 |  | 5 278,58 |  | 43 085 297,96 |
-| ›› - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité |  | 44 937 016 352,55 |  |  |  | 5 278,58 |  | 0,03 |
-| ›› - Ouvriers des établissements industriels de l'État |  | 1 785 252 401,47 |  |  |  |  |  | 19 979 860,53 |
-| ›› - Pensions militaires d'invalidité et des victimes de guerre et autres pensions |  | 2 681 525 756,60 |  |  |  |  |  | 23 105 437,40 |
-| Total des comptes d'affectation spéciale |  | 52 394 629 222,53 |  | 54 142 659 356,77 |  | 5 278,58 |  | 816 134 309,05 |
+| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| --- | --- | --- | --- | --- |
+| A. COMPTES A CREDITS |  |  |  |  |
+| Comptes d'affectation spéciale |  |  |  |  |
+| Contrôle et sanction automatisés des infractions au code de la route | 180 145 306,35 | 212 050 000,00 |  | 0,65 |
+| › - Radars | 168 518 948,89 |  |  | 0,11 |
+| › - Fichier national du permis de conduire | 11 626 357,46 |  |  | 0,54 |
+| Développement agricole et rural | 112 344 583,22 | 110 556 778,14 |  | 2 943 221,78 |
+| › - Développement et transfert en agriculture | 49 191 437,56 |  |  | 1 351 029,44 |
+| › - Recherche appliquée et innovation en agriculture | 63 153 145,66 |  |  | 1 592 192,34 |
+| Gestion du patrimoine immobilier de l'État | 900 529 499,38 | 615 531 723,86 |  | 225 294 428,62 |
+| › - Contribution au désendettement de l'État | 32 227 774,72 |  |  | 16 577 221,28 |
+| › - Contributions aux dépenses immobilières | 868 301 724,66 |  |  | 208 717 207,34 |
+| Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien - Désendettement de l'État |  |  |  |  |
+| › - Optimisation de l'usage du spectre hertzien |  |  |  |  |
+| › Participations financières de l'État | 1 797 815 322,96 | 3 455 188 640,31 |  | 544 811 360,04 |
+| ›› - Opérations en capital intéressant les participations financières de l'État | 1 797 815 322,96 |  |  | 382 123 063,04 |
+| ›› - Désendettement de l'État et d'établissements publics de l'État |  |  |  | 162 688 297,00 |
+| › Pensions | 49 403 794 510,62 | 49 749 332 214,46 | 5 278,58 | 43 085 297,96 |
+| ›› - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 44 937 016 352,55 |  | 5 278,58 | 0,03 |
+| ›› - Ouvriers des établissements industriels de l'État | 1 785 252 401,47 |  |  | 19 979 860,53 |
+| ›› - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2 681 525 756,60 |  |  | 23 105 437,40 |
+| Total des comptes d'affectation spéciale | 52 394 629 222,53 | 54 142 659 356,77 | 5 278,58 | 816 134 309,05 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 75 -->
 
 <!-- tableau id=p075-t133 pages=75 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux › - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Avances à divers services de l'État ou organismes gérant des services publics |  | 7 319 594 607,27 |  | 6 852 798 085,71 |  |  |  | 912 721 392,73 |
-| › | - Avances à l'Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 6 587 278 607,27 |  |  |  |  |  | 912 721 392,73 |
-| › | - Avances à des organismes distincts de l'État et gérant des services publics |  | 450 500 000,00 |  |  |  |  |  |  |
-| › | - Avances à des services de l'État |  | 281 816 000,00 |  |  |  |  |  |  |
-|  | Avances à l'audiovisuel public |  | 2 997 645 613,00 |  | 2 997 739 578,48 |  |  |  |  |
-| › | - France Télévisions |  | 2 039 141 200,00 |  |  |  |  |  |  |
-| › | - ARTE-France |  | 232 348 970,00 |  |  |  |  |  |  |
-| › | - Radio France |  | 559 694 843,00 |  |  |  |  |  |  |
-| › | - Contribution au financement de l'action audiovisuelle extérieure |  | 65 288 200,00 |  |  |  |  |  |  |
-| › | - Institut national de l'audiovisuel |  | 86 172 400,00 |  |  |  |  |  |  |
-| › | - Passage à la télévision tout numérique |  | 15 000 000,00 |  |  |  |  |  |  |
-|  | Avances au fonds d'aide à l'acquisition de véhicules propres |  | 724 564 728,25 |  | 199 528 505,40 |  |  |  | 3 435 271,75 |
-| › | - Avances au titre du paiement de l'aide à l'acquisition de véhicules propres |  | 721 701 375,97 |  |  |  |  |  | 1 298 624,03 |
-| › | - Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de quinze ans |  | 2 863 352,28 |  |  |  |  |  | 2 136 647,72 |
-|  | Avances aux collectivités territoriales |  | 86 332 992 697,98 |  | 84 879 033 972,50 |  |  |  | 488 807 302,02 |
-| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  |  |  |  |  | 6 800 000,00 |
-| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 86 332 992 697,98 |  |  |  |  |  | 482 007 302,02 |
-|  | Prêts à des États étrangers |  | 2 300 710 652,37 |  | 745 877 467,73 |  |  |  | 56 769 347,63 |
-| › | - Prêts à des États étrangers, de la réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures |  | 147 349 390,67 |  |  |  |  |  | 32 650 609,33 |
-| › | - Prêts à des États étrangers pour consolidation de dettes envers la France |  | 1 994 361 261,70 |  |  |  |  |  | 24 118 738,30 |
-| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 159 000 000,00 |  |  |  |  |  |  |
-|  | Prêts et avances à des particuliers ou à des organismes privés |  | 6 293 976 059,59 |  | 4 668 454,96 |  |  |  | 182 457,41 |
-| › | - Prêts et avances à des particuliers ou à des associations |  | 617 542,92 |  |  |  |  |  | 182 457,08 |
-| › | - Prêts pour le développement économique et social |  | 43 358 516,67 |  |  |  |  |  | 0,33 |
-| › | - Prêts à la filière automobile |  | 6 250 000 000,00 |  |  |  |  |  |  |
-|  | Total des comptes de concours financiers |  | 105 969 484 358,46 |  | 95 679 646 064,78 |  |  |  | 1 461 915 771,54 |
-|  | TOTAL COMPTES A CREDITS |  | 158 364 113 580,99 |  | 149 822 305 421,55 |  | 5 278,58 |  | 2 278 050 080,59 |
+| Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux › - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| --- | --- | --- | --- | --- | --- |
+|  | Avances à divers services de l'État ou organismes gérant des services publics | 7 319 594 607,27 | 6 852 798 085,71 |  | 912 721 392,73 |
+| › | - Avances à l'Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 6 587 278 607,27 |  |  | 912 721 392,73 |
+| › | - Avances à des organismes distincts de l'État et gérant des services publics | 450 500 000,00 |  |  |  |
+| › | - Avances à des services de l'État | 281 816 000,00 |  |  |  |
+|  | Avances à l'audiovisuel public | 2 997 645 613,00 | 2 997 739 578,48 |  |  |
+| › | - France Télévisions | 2 039 141 200,00 |  |  |  |
+| › | - ARTE-France | 232 348 970,00 |  |  |  |
+| › | - Radio France | 559 694 843,00 |  |  |  |
+| › | - Contribution au financement de l'action audiovisuelle extérieure | 65 288 200,00 |  |  |  |
+| › | - Institut national de l'audiovisuel | 86 172 400,00 |  |  |  |
+| › | - Passage à la télévision tout numérique | 15 000 000,00 |  |  |  |
+|  | Avances au fonds d'aide à l'acquisition de véhicules propres | 724 564 728,25 | 199 528 505,40 |  | 3 435 271,75 |
+| › | - Avances au titre du paiement de l'aide à l'acquisition de véhicules propres | 721 701 375,97 |  |  | 1 298 624,03 |
+| › | - Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de quinze ans | 2 863 352,28 |  |  | 2 136 647,72 |
+|  | Avances aux collectivités territoriales | 86 332 992 697,98 | 84 879 033 972,50 |  | 488 807 302,02 |
+| › | - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  | 6 800 000,00 |
+| › | - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 86 332 992 697,98 |  |  | 482 007 302,02 |
+|  | Prêts à des États étrangers | 2 300 710 652,37 | 745 877 467,73 |  | 56 769 347,63 |
+| › | - Prêts à des États étrangers, de la réserve pays émergents, en vue de faciliter la réalisation de projets d'infrastructures | 147 349 390,67 |  |  | 32 650 609,33 |
+| › | - Prêts à des États étrangers pour consolidation de dettes envers la France | 1 994 361 261,70 |  |  | 24 118 738,30 |
+| › | - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 159 000 000,00 |  |  |  |
+|  | Prêts et avances à des particuliers ou à des organismes privés | 6 293 976 059,59 | 4 668 454,96 |  | 182 457,41 |
+| › | - Prêts et avances à des particuliers ou à des associations | 617 542,92 |  |  | 182 457,08 |
+| › | - Prêts pour le développement économique et social | 43 358 516,67 |  |  | 0,33 |
+| › | - Prêts à la filière automobile | 6 250 000 000,00 |  |  |  |
+|  | Total des comptes de concours financiers | 105 969 484 358,46 | 95 679 646 064,78 |  | 1 461 915 771,54 |
+|  | TOTAL COMPTES A CREDITS | 158 364 113 580,99 | 149 822 305 421,55 | 5 278,58 | 2 278 050 080,59 |
 <!-- /tableau -->
 
 <!-- p. 76 -->
