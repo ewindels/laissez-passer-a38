@@ -4,13 +4,314 @@ sens: mission budgétaire
 # l'identité du point, car 402 programmes ont changé de mission d'une édition à l'autre.
 rattachement-avec:
 - programme
-# Ids : ceux de referentiels/entites/nomenclature-budgetaire.json (mission:<slug>).
+# Une valeur par nom de mission imprimé dans les PAP : un renommage est une autre valeur, car le périmètre
+# peut changer avec le nom.
 valeurs:
-  justice:
-    nom: Justice
+  action-et-transformation-publiques:
+    nom: Action et transformation publiques
     motifs:
-    - ^justice$
+    - ^action et transformation publiques$
+  action-exterieure-de-l-etat:
+    nom: Action extérieure de l'État
+    motifs:
+    - ^action exterieure de l etat$
+  administration-generale-et-territoriale-de-l-etat:
+    nom: Administration générale et territoriale de l'État
+    motifs:
+    - ^administration generale et territoriale de l etat$
+  agriculture-alimentation-foret-et-affaires-rurales:
+    nom: Agriculture, alimentation, forêt et affaires rurales
+    motifs:
+    - ^agriculture alimentation foret et affaires rurales$
+  agriculture-et-alimentation:
+    nom: Agriculture et alimentation
+    motifs:
+    - ^agriculture et alimentation$
+  agriculture-peche-alimentation-foret-et-affaires-rurales:
+    nom: Agriculture, pêche, alimentation, forêt et affaires rurales
+    motifs:
+    - ^agriculture peche alimentation foret et affaires rurales$
+  agriculture-peche-foret-et-affaires-rurales:
+    nom: Agriculture, pêche, forêt et affaires rurales
+    motifs:
+    - ^agriculture peche foret et affaires rurales$
+  aide-publique-au-developpement:
+    nom: Aide publique au développement
+    motifs:
+    - ^aide publique au developpement$
+  anciens-combattants-memoire-et-liens-avec-la-nation:
+    nom: Anciens combattants, mémoire et liens avec la Nation
+    motifs:
+    - ^anciens combattants memoire et liens avec la nation$
+  audiovisuel-public:
+    nom: Audiovisuel public
+    motifs:
+    - ^audiovisuel public$
+  avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics:
+    nom: Avances à divers services de l'État ou organismes gérant des services publics
+    motifs:
+    - ^avances a divers services de l etat ou organismes gerant des services publics$
+  avances-a-l-audiovisuel-public:
+    nom: Avances à l'audiovisuel public
+    motifs:
+    - ^avances a l audiovisuel public$
+  avances-aux-collectivites-territoriales:
+    nom: Avances aux collectivités territoriales
+    motifs:
+    - ^avances aux collectivites territoriales$
+  cohesion-des-territoires:
+    nom: Cohésion des territoires
+    motifs:
+    - ^cohesion des territoires$
+  conseil-et-controle-de-l-etat:
+    nom: Conseil et contrôle de l'État
+    motifs:
+    - ^conseil et controle de l etat$
+  controle-de-la-circulation-et-du-stationnement-routiers:
+    nom: Contrôle de la circulation et du stationnement routiers
+    motifs:
+    - ^controle de la circulation et du stationnement routiers$
+  controle-et-exploitation-aeriens:
+    nom: Contrôle et exploitation aériens
+    motifs:
+    - ^controle et exploitation aeriens$
+  credits-non-repartis:
+    nom: Crédits non répartis
+    motifs:
+    - ^credits non repartis$
+  culture:
+    nom: Culture
+    motifs:
+    - ^culture$
   defense:
     nom: Défense
     motifs:
     - ^defense$
+  developpement-agricole-et-rural:
+    nom: Développement agricole et rural
+    motifs:
+    - ^developpement agricole et rural$
+  developpement-et-regulation-economiques:
+    nom: Développement et régulation économiques
+    motifs:
+    - ^developpement et regulation economiques$
+  direction-de-l-action-du-gouvernement:
+    nom: Direction de l'action du Gouvernement
+    motifs:
+    - ^direction de l action du gouvernement$
+  ecologie-developpement-et-amenagement-durables:
+    nom: Écologie, développement et aménagement durables
+    motifs:
+    - ^ecologie developpement et amenagement durables$
+  ecologie-developpement-et-mobilite-durables:
+    nom: Écologie, développement et mobilité durables
+    motifs:
+    - ^ecologie developpement et mobilite durables$
+  ecologie-et-developpement-durable:
+    nom: Écologie et développement durable
+    motifs:
+    - ^ecologie et developpement durable$
+  economie:
+    nom: Économie
+    motifs:
+    - ^economie$
+  egalite-des-territoires-et-logement:
+    nom: Égalité des territoires et logement
+    motifs:
+    - ^egalite des territoires et logement$
+  egalite-des-territoires-logement-et-ville:
+    nom: Égalité des territoires, logement et ville
+    motifs:
+    - ^egalite des territoires logement et ville$
+  engagements-financiers-de-l-etat:
+    nom: Engagements financiers de l'État
+    motifs:
+    - ^engagements financiers de l etat$
+  enseignement-scolaire:
+    nom: Enseignement scolaire
+    motifs:
+    - ^enseignement scolaire$
+  financement-des-aides-aux-collectivites-pour-l-electrification-rurale:
+    nom: Financement des aides aux collectivités pour l'électrification rurale
+    motifs:
+    - ^financement des aides aux collectivites pour l electrification rurale$
+  gestion-des-finances-publiques:
+    nom: Gestion des finances publiques
+    motifs:
+    - ^gestion des finances publiques$
+  gestion-des-finances-publiques-et-des-ressources-humaines:
+    nom: Gestion des finances publiques et des ressources humaines
+    motifs:
+    - ^gestion des finances publiques et des ressources humaines$
+  gestion-du-patrimoine-immobilier-de-l-etat:
+    nom: Gestion du patrimoine immobilier de l'État
+    motifs:
+    - ^gestion du patrimoine immobilier de l etat$
+  gestion-et-controle-des-finances-publiques:
+    nom: Gestion et contrôle des finances publiques
+    motifs:
+    - ^gestion et controle des finances publiques$
+  immigration-asile-et-integration:
+    nom: Immigration, asile et intégration
+    motifs:
+    - ^immigration asile et integration$
+  investir-pour-la-france-de-2030:
+    nom: Investir pour la France de 2030
+    motifs:
+    - ^investir pour la france de 2030$
+  investissements-d-avenir:
+    nom: Investissements d'avenir
+    motifs:
+    - ^investissements d avenir$
+  justice:
+    nom: Justice
+    motifs:
+    - ^justice$
+  medias:
+    nom: Médias
+    motifs:
+    - ^medias$
+  medias-livre-et-industries-culturelles:
+    nom: Médias, livre et industries culturelles
+    motifs:
+    - ^medias livre et industries culturelles$
+  monde-combattant-memoire-et-liens-avec-la-nation:
+    nom: Monde combattant, mémoire et liens avec la Nation
+    motifs:
+    - ^monde combattant memoire et liens avec la nation$
+  outre-mer:
+    nom: Outre-mer
+    motifs:
+    - ^outre mer$
+  participation-de-la-france-au-desendettement-de-la-grece:
+    nom: Participation de la France au désendettement de la Grèce
+    motifs:
+    - ^participation de la france au desendettement de la grece$
+  participations-financieres-de-l-etat:
+    nom: Participations financières de l'État
+    motifs:
+    - ^participations financieres de l etat$
+  pensions:
+    nom: Pensions
+    motifs:
+    - ^pensions$
+  pilotage-de-l-economie-francaise:
+    nom: Pilotage de l'économie française
+    motifs:
+    - ^pilotage de l economie francaise$
+  plan-d-urgence-face-a-la-crise-sanitaire:
+    nom: Plan d'urgence face à la crise sanitaire
+    motifs:
+    - ^plan d urgence face a la crise sanitaire$
+  plan-de-relance:
+    nom: Plan de relance
+    motifs:
+    - ^plan de relance$
+  plan-de-relance-de-l-economie:
+    nom: Plan de relance de l'économie
+    motifs:
+    - ^plan de relance de l economie$
+  politique-des-territoires:
+    nom: Politique des territoires
+    motifs:
+    - ^politique des territoires$
+  pouvoirs-publics:
+    nom: Pouvoirs publics
+    motifs:
+    - ^pouvoirs publics$
+  prets-a-des-etats-etrangers:
+    nom: Prêts à des États étrangers
+    motifs:
+    - ^prets a des etats etrangers$
+  prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives:
+    nom: Prêts et avances à des particuliers ou à des organismes privés
+    motifs:
+    - ^prets et avances a des particuliers ou a des organismes prives$
+  prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics:
+    nom: Prêts et avances à divers services de l'État ou organismes gérant des services publics
+    motifs:
+    - ^prets et avances a divers services de l etat ou organismes gerant des services publics$
+  publications-officielles-et-information-administrative:
+    nom: Publications officielles et information administrative
+    motifs:
+    - ^publications officielles et information administrative$
+  recherche-et-enseignement-superieur:
+    nom: Recherche et enseignement supérieur
+    motifs:
+    - ^recherche et enseignement superieur$
+  regimes-sociaux-et-de-retraite:
+    nom: Régimes sociaux et de retraite
+    motifs:
+    - ^regimes sociaux et de retraite$
+  relations-avec-les-collectivites-territoriales:
+    nom: Relations avec les collectivités territoriales
+    motifs:
+    - ^relations avec les collectivites territoriales$
+  remboursements-et-degrevements:
+    nom: Remboursements et dégrèvements
+    motifs:
+    - ^remboursements et degrevements$
+  sante:
+    nom: Santé
+    motifs:
+    - ^sante$
+  securite:
+    nom: Sécurité
+    motifs:
+    - ^securite$
+  securite-civile:
+    nom: Sécurité civile
+    motifs:
+    - ^securite civile$
+  securite-sanitaire:
+    nom: Sécurité sanitaire
+    motifs:
+    - ^securite sanitaire$
+  securites:
+    nom: Sécurités
+    motifs:
+    - ^securites$
+  services-nationaux-de-transport-conventionnes-de-voyageurs:
+    nom: Services nationaux de transport conventionnés de voyageurs
+    motifs:
+    - ^services nationaux de transport conventionnes de voyageurs$
+  solidarite-et-integration:
+    nom: Solidarité et intégration
+    motifs:
+    - ^solidarite et integration$
+  solidarite-insertion-et-egalite-des-chances:
+    nom: Solidarité, insertion et égalité des chances
+    motifs:
+    - ^solidarite insertion et egalite des chances$
+  sport-jeunesse-et-vie-associative:
+    nom: Sport, jeunesse et vie associative
+    motifs:
+    - ^sport jeunesse et vie associative$
+  strategie-economique-et-pilotage-des-finances-publiques:
+    nom: Stratégie économique et pilotage des finances publiques
+    motifs:
+    - ^strategie economique et pilotage des finances publiques$
+  transformation-et-fonction-publiques:
+    nom: Transformation et fonction publiques
+    motifs:
+    - ^transformation et fonction publiques$
+  transition-energetique:
+    nom: Transition énergétique
+    motifs:
+    - ^transition energetique$
+  transports:
+    nom: Transports
+    motifs:
+    - ^transports$
+  travail-emploi-et-administration-des-ministeres-sociaux:
+    nom: Travail, emploi et administration des ministères sociaux
+    motifs:
+    - ^travail emploi et administration des ministeres sociaux$
+  travail-et-emploi:
+    nom: Travail et emploi
+    motifs:
+    - ^travail et emploi$
+  ville-et-logement:
+    nom: Ville et logement
+    motifs:
+    - ^ville et logement$
