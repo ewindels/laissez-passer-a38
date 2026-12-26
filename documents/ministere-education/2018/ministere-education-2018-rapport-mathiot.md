@@ -1559,7 +1559,7 @@ Il est important que ce travail soit mené en liens étroits avec les associatio
 
 Pour essayer de répondre le mieux possible aux points avancés ci-dessus, nous pensons que l'organisation du lycée des possibles devrait reposer sur trois unités d'enseignement et de formation proposées tout au long des trois années.
 
-####  Un fonctionnement en Unités
+#### • Un fonctionnement en Unités
 
 Une Unité doit être entendue comme un ensemble d'enseignements et/ou de séquences d'accompagnement des élèves. Les trois Unités structureraient donc le cursus des élèves durant les trois années du lycée.
 
@@ -1574,7 +1574,7 @@ Cette Unité est elle-même organisée en trois catégories d'enseignements : Ma
 
 - L'Unité d'Accompagnement (3), enfin, correspondrait au temps scolaire dédié à la préparation des élèves à la poursuite d'études dans l'enseignement supérieur. Cela concerne entre autres choses, mais pas uniquement, l'information sur l'orientation (y compris de la seconde vers le cycle terminal), les méthodes de travail, la construction de projets collectifs, et peut prendre des formes diverses (enseignements, travail en petits groupes, mentorat, etc.). Il nous semble que cette Unité devrait bénéficier d'un temps hebdomadaire et d'un volant d'heures annualisées « sanctuarisé » dans les emplois du temps et être entièrement dédiée aux objets indiqués plus haut.
 
-####  La proposition d'un nouveau rythme
+#### • La proposition d'un nouveau rythme
 
 Pour parvenir à structurer au mieux cette nouvelle organisation, nous pensons opportun d'envisager le passage à un rythme semestriel, d'une durée de dix-huit semaines, de septembre à janvier et de février à juin. La structure commune des trois années serait donc une architecture en trois Unités et six semestres. Les raisons qui motivent cette proposition sur le rythme relèvent à la fois du constat d'une forme d'essoufflement de l'organisation trimestrielle et de l'idée que le semestre correspondrait mieux aux objectifs d'un lycée aux parcours évolutifs tourné vers l'enseignement supérieur. Le fonctionnement en trimestres ne nous semble pas donner assez de points de repères clairs aux élèves. Les résultats du 1er trimestre arrivent vite pour des élèves qui entrent en seconde ou viennent d'intégrer une série en première. Le troisième trimestre est très souvent tronqué tant par sa durée que par le fait que, surtout en terminale, il n'a aucune utilité pour l'orientation. La proposition de passer à un rythme semestriel relève en partie de l'objectif de lycée dans le même tempo que l'enseignement supérieur mais cela n'est pas la justification centrale. Il nous semble intéressant de permettre aux élèves d'inscrire leur travail dans une relative continuité, cinq mois, et d'avoir la possibilité de disposer de la sorte d'un nombre plus important d'évaluations constitutives de leurs bulletins. De même, la possibilité de changer quelques enseignements en cours d'année que nous voulons proposer impliquerait également une évolution du rythme afin que les enseignements en question puissent être proposés pendant des durées acceptables. Si la suppression induite d'un conseil de classe peut priver les élèves et leurs parents d'un moyen de faire le point en cours d'année, il est possible de réguler cela en laissant les équipes enseignantes  organiser des temps informels de bilans en cours de semestres. Cette pratique existe d'ailleurs déjà dans plusieurs lycées en France.
 
@@ -1598,7 +1598,7 @@ Pour répondre à ce défi organisationnel, le lycée doit selon nous bénéfici
 <!-- p. 30 -->
 <!-- pied-page: 29 -->
 
-####  Une autonomie régulée
+#### • Une autonomie régulée
 
 Nous ne croyons pas que le nouveau lycée puisse être construit à partir d'un cadre national détaillé duquel il serait difficile de s'échapper. Un système piloté depuis le centre ne se diversifie jamais, il se hiérarchise à l'infini. À rebours de ce que beaucoup d'observateurs extérieurs pensent, le lycée, selon les modalités et l'ambition de son pilotage interne, peut devenir encore plus autonome, notamment dans l'utilisation de la dotation horaire globale. Il nous semble opportun de prolonger cette orientation vers plus d'autonomie des établissements. Il y a en effet du sens à laisser les lycées avancer à leur rythme et selon leurs idées - bien sûr dans un cadre national tenant notamment compte de l'équité territoriale en matière d'offre de formation - et à permettre que les bonnes pratiques soient connues des autres afin d'enclencher des dynamiques de cercles vertueux. Mais il est nécessaire, si on veut encourager ce chemin d'autonomie et le rendre effectivement opérationnel, qu'il existe dans les établissements des dispositifs institutionnels qui rassurent les enseignants en les associant pleinement aux décisions qui les concernent directement. Par-delà les conseils d'administration qui jouent bien sûr ce rôle, quoique selon des modalités très diverses sur le territoire, nous pensons que l'actuel conseil pédagogique tel que défini par le Code de l’éducation (R. 421-41) serait de nature à créer les conditions d'une sorte d'équilibre des pouvoirs propice à instaurer un lycée de la confiance. Le conseil pédagogique veillera à accompagner, par exemple, l'organisation des épreuves ponctuelles comptant pour le baccalauréat en servant le cas échéant, d'instance d'arbitrage. Il pourrait aussi être une force de proposition s'agissant de l'organisation des Unités 2 et 3. Il conviendrait que les lycées privés sous contrat créent des structures semblables aux conseils pédagogiques qui remplissent les missions présentées ci-dessus. On trouverait également judicieux qu'il soit fait plein usage des possibilités prévues par le Code de l’éducation selon lesquelles l'association au conseil pédagogique de « toute personne dont la consultation est jugée utile en fonction des sujets traités et des caractéristiques de l'établissement » et en particulier des parents d'élèves et des élèves élus, mais aussi les partenaires extérieurs du lycée, à commencer par les représentants de l'enseignement supérieur, est possible. Bien sûr, les professeurs devraient avoir été désignés par leurs pairs. Le conseil pédagogique existe mais ne semble pas fonctionner aujourd'hui de façon satisfaisante. L'évolution que nous proposons doit lui permettre de trouver sa place dans tous les lycées. Ces principes organisationnels étant posés, il ne nous semble ni légitime ni approprié de faire des propositions précises s'agissant aussi bien des volumes horaires discipline par discipline, semestre après semestre, que de l'organisation des semestres ou des choix précis en matière d'offre de formation. Nous préférons faire quelques recommandations et donner quelques indications relevant d'un cadrage minimal dont nous pensons qu'il est nécessaire et légitime.
 
@@ -1619,11 +1619,11 @@ Il nous semble réaliste de considérer que la classe de seconde doit assumer, e
 
 #### Proposition d'architecture pour la classe de seconde générale et technologique
 
- Pour le 1er semestre
+• Pour le 1er semestre
 
 Unité  1 Français, histoire-géographie, enjeux du monde contemporain, anglais, langue vivante, SES, mathématiques-informatique, sciences (physique-chimie et sciences de la vie et de la Terre), EPS Pour une volume horaire global hebdomadaire situé autour de 25 heures Unité  2 Un enseignement optionnel à choisir parmi LCA, langue vivante, enseignements artistiques et culturels, EPS, section européenne, arts du cirque, création et culture du design Pour un volume horaire comparable à la situation actuelle Unité  3 Un volume horaire de 2 heures par semaine renforcé d'un volume horaire annuel est consacré à l'accompagnement des élèves. Il pourrait être intéressant de prévoir que les 2 heures/semaine soient prévues au même moment dans tous les emplois du temps pour permettre des activités communes par-delà les groupes classe.
 
- Pour le 2e semestre
+• Pour le 2e semestre
 
 Unité  1 Français, histoire-géographie, enjeux du monde contemporain, mathématiques-informatique, anglais, langue vivante, EPS Pour un volume horaire global hebdomadaire situé autour de 19 heures Unité  2 - Deux enseignements "majeurs" à choisir parmi: SES, physique-chimie, SVT, sciences de l'ingénieur et technologie, littérature - Un enseignement "mineur" à choisir parmi: les enseignements "majeurs" non choisis, PFEG, sciences de laboratoire, MPS, CIT, ISN, arts appliqués.... (voir selon l'offre des établissements actuellement en place) - Un enseignement "mineur" optionnel parmi LCA, langue vivante, enseignements artistiques et culturels, EPS, section européenne, arts du cirque, création et culture du design Pour un volume horaire global hebdomadaire (hors enseignement optionnel) situé autour de 7 heures) Unité  3 Un volume horaire de 2 heures par semaine renforcé d'un volume horaire annuel est consacré à l'accompagnement des élèves. Il pourrait être intéressant de prévoir que les 2 heures/semaine soient placées au même moment dans tous les emplois du temps pour permettre des activités communes par-delà les groupes classe. Au 2e semestre, l'accent est mis encore plus fortement sur l'accompagnement dans le choix du cursus de première.
 
@@ -1641,7 +1641,7 @@ Les quatre semestres suivants voient l'Unité d'Approfondissement et de Complém
 <!-- p. 35 -->
 <!-- pied-page: 34 -->
 
-####  L'Unité Générale ou Unité 1
+#### • L'Unité Générale ou Unité 1
 
 Le but visé par les enseignements communs du cycle terminal est que l'ensemble des élèves soient acculturés et formés à un ensemble de compétences dont la maîtrise minimale apparaît comme un élément de base d'une culture commune en même temps qu'une ressource de culture générale pouvant correspondre aux attendus de l'enseignement supérieur. Les élèves pourront, par ailleurs, via les enseignements d'approfondissement et de compléments (Majeure, Mineure et Mineure optionnelle), aller plus loin dans les apprentissages disciplinaires (approfondissement) des disciplines qui les intéressent plus particulièrement, notamment dans la perspective de leur orientation dans l'enseignement supérieur. Il apparaît que cinq domaines de compétences sont plus particulièrement nécessaires au bagage de l'élève au sortir du lycée:
 
@@ -1673,7 +1673,7 @@ Pour assurer une continuité nécessaire des apprentissages, il est proposé que
 
 Un des principaux enjeux posés par l'Unité Générale réside dans le fait que, pour certains cours, le niveau de compétences et d'appétence des élèves sera fortement différencié. La question se posera en premier lieu, mais pas seulement, avec l'enseignement de mathématiques de la classe de première. Plutôt que de privilégier la constitution de classes "ouvertes", non attentives à ce que les élèves font par ailleurs, il nous paraît opportun de recommander que les élèves soient regroupés dans au moins deux catégories différentes de classes : d'un côté des classes pour ceux qui suivent des Majeures Scientifiques ; d'un autre côté des classes pour ceux qui ont choisi des Majeures non scientifiques ou dont la portée scientifique - entendu comme les sciences dites dures - n'est pas dominante. Cela signifie que le groupe classe est préservé et organisé sur la base de l'unité  générale et de la Majeure suivie par l'élève. Cette proposition n'a de sens que si les programmes prévus sont à « entrées multiples » et que leur structuration permette aux enseignants d'adapter la transmission de connaissance aux niveaux des élèves. Si l'on s'en tient à l'exemple des mathématiques, il est parfaitement envisageable, et sans doute cohérent, d'imaginer que le cours général soit dispensé en lien direct avec l'enseignement de mathématiques de Majeure (voire de Mineure) et permette de la sorte d'aller très loin dans le niveau de formation à cette discipline. Il serait opportun de réfléchir à une architecture comparable, voire identique, pour les élèves inscrits dans des cursus technologiques, en s'appuyant sur des programmes et des modalités d'apprentissages adaptés à leurs profils comme cela est déjà largement le cas dans l'organisation actuelle des séries technologiques.
 
-####  L'Unité 2 d'Approfondissement et de Complément
+#### • L'Unité 2 d'Approfondissement et de Complément
 
 Il est proposé que le volume horaire global dédié à cette Unité  s'accroisse progressivement entre la classe de seconde et la classe de terminale pour proposer environ 15 heures/semaine en terminale, non comptées les heures de la Mineure optionnelle. L'Unité est organisée en une Majeure composée de deux disciplines, deux Mineures obligatoires correspondant chacune à une discipline et une Mineure optionnelle correspondant aux options actuellement proposées au lycée. Le volume horaire de la Majeure et des Mineures obligatoires augmente entre première et terminale, en même temps que le volume horaire de l'Unité Générale se réduit. Le choix qui consiste à limiter à deux disciplines les Majeures s'explique par le souci d'attribuer un volume horaire qui permette un réel approfondissement et, dans ce cadre, aller au-delà de deux disciplines réduirait sans doute cet objectif.
 
@@ -1722,7 +1722,7 @@ Il s'agit aussi de réfléchir à la possibilité d'associer des disciplines cla
 
 - l'enseignement de droit et grands enjeux du monde contemporain (DGEMC) actuellement proposé en terminale L sera logiquement proposé à l'ensemble des élèves. Cela peut constituer un élément plus partagé de préparation aux études de droit dont on sait l'attractivité chez les lycéens même si un problème de ressources humaines se posera dans les premier temps.
 
-####  L'Unité 3 d'Accompagnement (orientation, projets, méthodes)
+#### • L'Unité 3 d'Accompagnement (orientation, projets, méthodes)
 
 Il est proposé que son volume horaire soit de 2 heures par semaine en seconde et de 3 heures par semaine et première et en terminale et qu'il soit également prévu un volant annuel d'heures dédiées aux actions spécifiques (déplacement dans des établissements de l'enseignement supérieur, réalisation de projets collectifs, etc). L'accompagnement des élèves dans leur parcours au lycée, dans la préparation de la suite de leur cursus, dans l'acquisition de méthodes, dans la découverte de nouvelles manières de travailler et de mener des projets est à la fois une nécessité impérative pour le lycée du XXIe siècle et une condition essentielle de possibilité d'un lycée plus démocratique et plus à même de répondre à des besoins et des attentes différents de ses élèves.
 
@@ -1866,11 +1866,11 @@ Académie d’Aix-Marseille (18 décembre 2017) Académie de Lille (21 décembre
 
 Source : Depp, Dgesco 1 - Le baccalauréat, un « monument français »
 
- 2 900 sujets élaborés en 2017 (principaux et secours)  4 411 centres d’examen  170 000 correcteurs et examinateurs mobilisés  Environ 4 millions de copies à corriger 
+• 2 900 sujets élaborés en 2017 (principaux et secours) • 4 411 centres d’examen • 170 000 correcteurs et examinateurs mobilisés • Environ 4 millions de copies à corriger •
 
 2 - Le baccalauréat, un rayonnement international
 
- 59 langues offertes (langues vivantes étrangères, régionales ou des signes)  Une organisation dans 91 pays, avec 152 centres mobilisés, pour 18 850 candidats aux épreuves terminales  6 sessions différentes à l’étranger, s’étalant chaque année d’avril (Pondichéry) à novembre (Amérique du Sud)  40 000 candidats aux sections européennes ou de langues orientales  7 500 candidats aux baccalauréats à dimension internationale (option internationale du baccalauréat ; abibac ; bachibac ; esabac ; baccalauréat franco-américain ; baccalauréat franco-allemand)
+• 59 langues offertes (langues vivantes étrangères, régionales ou des signes) • Une organisation dans 91 pays, avec 152 centres mobilisés, pour 18 850 candidats aux épreuves terminales • 6 sessions différentes à l’étranger, s’étalant chaque année d’avril (Pondichéry) à novembre (Amérique du Sud) • 40 000 candidats aux sections européennes ou de langues orientales • 7 500 candidats aux baccalauréats à dimension internationale (option internationale du baccalauréat ; abibac ; bachibac ; esabac ; baccalauréat franco-américain ; baccalauréat franco-allemand)
 
 <!-- tableau id=p057-t425 pages=57 -->
 3 - Vers l’examen d’une génération : évolution des taux de réussite au baccalauréat depuis 1995
@@ -1989,7 +1989,7 @@ Chaque établissement décide du poids respectif à donner à ces deux volets. L
 
 En Italie, le contrôle continu représente  aujourd’hui 25 % de la note (des « crédits scolaires » enregistrés sur les trois dernières années de lycée, 8 crédits maximum pour l’ante pénultième année et l’avant-dernière, 9 crédits pour l’année de la maturita). Il devrait être porté à 40 % à la rentrée 2018 si la réforme de l’Esame di stato est effective. 3 En Espagne, Les résultats de l'évaluation sont exprimés au cours de l’enseignement secondaire obligatoire à travers une note numérique, sans décimales, sur une échelle de 1 à 10, qui est accompagnée des termes suivants : insuffisant (IN), suffisant (SU), bon (BI), très bien (NT), exceptionnel (SB), appliquant les correspondances suivantes :
 
- Insuffisant : 1, 2, 3 ou 4  Assez bien : 5  Bien : 6  Très bien : 7 ou 8.  Exceptionnel : 9 ou 10.
+• Insuffisant : 1, 2, 3 ou 4 • Assez bien : 5 • Bien : 6 • Très bien : 7 ou 8. • Exceptionnel : 9 ou 10.
 
 <!-- p. 63 -->
 <!-- pied-page: 62 -->

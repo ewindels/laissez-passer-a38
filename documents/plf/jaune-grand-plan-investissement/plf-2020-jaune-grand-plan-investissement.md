@@ -136,7 +136,7 @@ Les compétences sont la clef de l’emploi et de la compétitivité de demain. 
 
 Ce plan est accompagné d’actions visant à :
 
- accompagner les personnes les plus fragiles avant, pendant et après leur formation, notamment en mettant l’accent sur l’acquisition des postures professionnelles et des compétences relationnelles attendues par les recruteurs ;  assurer la transformation qualitative et la modernisation de l’offre de formation, notamment en développant l’interopérabilité des systèmes d’information de la formation professionnelle et en finançant des expérimentations innovantes à très fort potentiel.
+− accompagner les personnes les plus fragiles avant, pendant et après leur formation, notamment en mettant l’accent sur l’acquisition des postures professionnelles et des compétences relationnelles attendues par les recruteurs ; − assurer la transformation qualitative et la modernisation de l’offre de formation, notamment en développant l’interopérabilité des systèmes d’information de la formation professionnelle et en finançant des expérimentations innovantes à très fort potentiel.
 
 #### Ancrer la compétitivité sur l’innovation (14 Md€)
 
@@ -170,36 +170,36 @@ Conformément aux orientations de la circulaire du 3 janvier 2018 relative à la
 | Champs d’intervention | Ministère porteur des crédits* | Ministère chef de file | Ministères membres du COPIL |
 | --- | --- | --- | --- |
 | 1er axe : Accélérer la transition écologique |  |  |  |
-| ›  Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | MCT | MTES | MCT, MI, MACP, MOM, PM |
-| ››  Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | MACP | MTES |  |
-| ››  Initiative 3 : Accompagner le remplacement d’un million de véhicules polluants | MTES | MTES |  |
-| ››  Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | MTES | MTES | MI, MOM, MEF, MESRI, MACP, PM |
-| ››  Initiative 5 : Moderniser les réseaux routiers et ferroviaires | MTES | MTES |  |
-| ››  Initiative 6 : Augmenter notre production d’énergie renouvelable | MTES | MTES | MCT, MEF, MAA, MESRI, MOM, MACP, PM |
-| ›››  Initiative 7 : Accueillir des chercheurs du monde entier pour lutter contre le changement climatique | PM (PIA) | MESRI | MTES, PM |
-| ›››  Initiative 8 : Développer des modèles de rupture pour la ville de demain | MTES | MTES | Idem I. 6 |
-| ›››  Initiative 9 : Accélérer le développement d’un modèle de transport durable | PM (PIA) | MTES | Idem I. 3, 4 et 5 |
-| ››  Initiative 10 : Convertir 5 000 PME à la lutte contre le gaspillage | MTES | MTES | Idem I. 6 |
+| › − Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | MCT | MTES | MCT, MI, MACP, MOM, PM |
+| ›› − Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | MACP | MTES |  |
+| ›› − Initiative 3 : Accompagner le remplacement d’un million de véhicules polluants | MTES | MTES |  |
+| ›› − Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | MTES | MTES | MI, MOM, MEF, MESRI, MACP, PM |
+| ›› − Initiative 5 : Moderniser les réseaux routiers et ferroviaires | MTES | MTES |  |
+| ›› − Initiative 6 : Augmenter notre production d’énergie renouvelable | MTES | MTES | MCT, MEF, MAA, MESRI, MOM, MACP, PM |
+| ››› − Initiative 7 : Accueillir des chercheurs du monde entier pour lutter contre le changement climatique | PM (PIA) | MESRI | MTES, PM |
+| ››› − Initiative 8 : Développer des modèles de rupture pour la ville de demain | MTES | MTES | Idem I. 6 |
+| ››› − Initiative 9 : Accélérer le développement d’un modèle de transport durable | PM (PIA) | MTES | Idem I. 3, 4 et 5 |
+| ›› − Initiative 10 : Convertir 5 000 PME à la lutte contre le gaspillage | MTES | MTES | Idem I. 6 |
 | 2e axe : Edifier une société de compétences |  |  |  |
-| ›  Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | MT | MT | MACP, PM |
-| ››  Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | MT | MT | MOM, MCT, MEF, MEN, MI en tant que besoin |
-| ›››  Initiative 13 : Promouvoir les expérimentations en faveur de la formation des maîtres et des professeurs | PM (PIA) | MEN | MESRI, PM |
-| ›››  Initiative 14 : Améliorer l’insertion professionnelle des jeunes | PM (PIA) | MEN | MEF, SENUM en tant que besoin |
-| ›››  Initiative 15 : Transformer le premier cycle universitaire | PM (PIA) | MESRI | MEF, MT |
+| › − Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | MT | MT | MACP, PM |
+| ›› − Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | MT | MT | MOM, MCT, MEF, MEN, MI en tant que besoin |
+| ››› − Initiative 13 : Promouvoir les expérimentations en faveur de la formation des maîtres et des professeurs | PM (PIA) | MEN | MESRI, PM |
+| ››› − Initiative 14 : Améliorer l’insertion professionnelle des jeunes | PM (PIA) | MEN | MEF, SENUM en tant que besoin |
+| ››› − Initiative 15 : Transformer le premier cycle universitaire | PM (PIA) | MESRI | MEF, MT |
 | 3e axe : Ancrer la compétitivité sur l’innovation |  |  |  |
-| ›  Initiative 16 : Accélérer la transformation de l’université et de la recherche | PM (PIA) |  | SENUM, MACP, MA, PM |
-| ››  Initiative 17 : Soutenir l’innovation des entreprises | PM (PIA) | MEF / MESRI |  |
-| ››  Initiative 18 : Soutenir les filières stratégiques | PM (PIA) |  | Autres ministères en tant que besoin |
-| ›››  Initiative 19 : Soutenir le déploiement du très haut débit | MEF | MCT | MEF, SENUM, MACP, PM Autres ministères en tant que besoin |
-| ››  Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | MAA | MAA | MEF, MTES, MESRI, MOM, MSS, MCT, MACP, PM |
+| › − Initiative 16 : Accélérer la transformation de l’université et de la recherche | PM (PIA) |  | SENUM, MACP, MA, PM |
+| ›› − Initiative 17 : Soutenir l’innovation des entreprises | PM (PIA) | MEF / MESRI |  |
+| ›› − Initiative 18 : Soutenir les filières stratégiques | PM (PIA) |  | Autres ministères en tant que besoin |
+| ››› − Initiative 19 : Soutenir le déploiement du très haut débit | MEF | MCT | MEF, SENUM, MACP, PM Autres ministères en tant que besoin |
+| ›› − Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | MAA | MAA | MEF, MTES, MESRI, MOM, MSS, MCT, MACP, PM |
 | 4e axe : Construire l’État de l’âge numérique |  |  |  |
-| ›  Initiative 20 : Créer un fonds pour la transformation publique | MACP | MACP | SENUM, PM Autres ministères en tant que besoin |
-| ››  Initiative 21 : Objectif 100 % des services publiques numérisés | Ministères | SENUM | MACP, PM Autres ministères en tant que besoin |
-| ›››  Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | Ministères | MACP | PM Autres ministères en tant que besoin |
-| ››  Initiative 23 : Accélérer la transition numérique du système de santé | MSS | MSS |  |
-| ››  Initiative 24 : Accélérer la transition numérique du système de cohésion sociale | MSS | MSS | MSS, MACP, PM |
-| ››  Initiative 25 : Développer les maisons de santé | MSS | MSS |  |
-| ››  Initiative 27 : Moderniser les équipements techniques et immobiliers hospitaliers | MSS | MSS |  |
+| › − Initiative 20 : Créer un fonds pour la transformation publique | MACP | MACP | SENUM, PM Autres ministères en tant que besoin |
+| ›› − Initiative 21 : Objectif 100 % des services publiques numérisés | Ministères | SENUM | MACP, PM Autres ministères en tant que besoin |
+| ››› − Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | Ministères | MACP | PM Autres ministères en tant que besoin |
+| ›› − Initiative 23 : Accélérer la transition numérique du système de santé | MSS | MSS |  |
+| ›› − Initiative 24 : Accélérer la transition numérique du système de cohésion sociale | MSS | MSS | MSS, MACP, PM |
+| ›› − Initiative 25 : Développer les maisons de santé | MSS | MSS |  |
+| ›› − Initiative 27 : Moderniser les équipements techniques et immobiliers hospitaliers | MSS | MSS |  |
 
 * MCT : ministère de la cohésion des territoires ; MAA : ministère de l’agriculture et de l’alimentation ; MACP : ministère de l’action et des comptes publics ; MEN : ministère de l’éducation nationale ; MESRI : ministère de l’enseignement supérieur, de la recherche et de l’innovation ; MTES : ministère de la transition écologique et solidaire ; PM : Premier ministre ; MT : ministère du travail ; MEF : ministère de l’économie et des finances ; SENUM : sercrétaire d’État en charge du numérique ; MSS : ministère des solidarités et de la santé ; MI : ministère de l’intérieur ; MOM : ministère de l’outre-mer ; MA : ministère des armées.
 <!-- /tableau -->
@@ -222,7 +222,7 @@ Le Fonds pour l’innovation et l’industrie a été créé le 15 janvier 2018 
 
 Conformément aux recommandations de la mission sur les aides à l’innovation confiée à MM. Lewiner, Distinguin, Dubertret et Stéphan, et dont le rapport a été rendu public en juillet 2018, les revenus du fonds seront consacrés chaque année aux priorités suivantes :
 
- 70 M€ d’aides individuelles dans le cadre du plan en faveur des start-ups à forte intensité technologique (« deep tech ») porté par Bpifrance. Cette enveloppe permettra d’offrir à ces start-ups un continuum de financements :
+• 70 M€ d’aides individuelles dans le cadre du plan en faveur des start-ups à forte intensité technologique (« deep tech ») porté par Bpifrance. Cette enveloppe permettra d’offrir à ces start-ups un continuum de financements :
 
 o en revalorisant les Bourses French Tech Emergence, dont le montant pourra aller jusqu’à 90 k€. 9 M€
 
@@ -236,7 +236,7 @@ o en renforçant les aides individuelles à la R&D pour les entreprises fortemen
 
 par Bpifrance à hauteur de 46 M€ par an ;
 
- 120 M€ pour financer des grands défis, qui permettront de créer ou d’orienter les filières vers des secteurs à forts enjeux technologiques et sociétaux (intelligence artificielle, mobilité, santé, cyber-sécurité), dont 100 M€ sur trois ans sur des sujets touchant à l’intelligence artificielle, conformément au plan annoncé par le Président de la République lors du sommet AI For Humanity. Le Conseil de l’innovation, instance interministérielle de concertation et de définition des axes stratégiques de la politique en faveur de l’innovation coprésidée par les ministres de l’économie et de la recherche, est chargé d’arrêter la liste des grands défis, en s’appuyant sur une consultation des administrations et des acteurs des écosystèmes d’innovation (organismes de recherche, entreprises, etc.). Le Conseil de l’innovation a ainsi lancé cinq grands défis :
+• 120 M€ pour financer des grands défis, qui permettront de créer ou d’orienter les filières vers des secteurs à forts enjeux technologiques et sociétaux (intelligence artificielle, mobilité, santé, cyber-sécurité), dont 100 M€ sur trois ans sur des sujets touchant à l’intelligence artificielle, conformément au plan annoncé par le Président de la République lors du sommet AI For Humanity. Le Conseil de l’innovation, instance interministérielle de concertation et de définition des axes stratégiques de la politique en faveur de l’innovation coprésidée par les ministres de l’économie et de la recherche, est chargé d’arrêter la liste des grands défis, en s’appuyant sur une consultation des administrations et des acteurs des écosystèmes d’innovation (organismes de recherche, entreprises, etc.). Le Conseil de l’innovation a ainsi lancé cinq grands défis :
 
 o « Comment améliorer les diagnostics médicaux par l’intelligence artificielle ? »
 
@@ -250,7 +250,7 @@ o « Comment produire biologiquement et à coût réduit des protéines à forte
 
 Des directeurs de programme sont recrutés pour chaque défi, afin d’assurer leur mise en œuvre, en lien avec l’opérateur compétent et sous l’autorité d’un comité de pilotage en charge de la validation des choix techniques et financiers proposés. Les directeurs de programme des 3 premiers grands défis ont été recrutés durant l’année 2019.
 
- 60 M€ pour la politique d’industrialisation (filières nanoélectronique et des batteries électriques pour la mobilité notamment).
+• 60 M€ pour la politique d’industrialisation (filières nanoélectronique et des batteries électriques pour la mobilité notamment).
 
 Les interventions du Fonds sont construites dans une approche globale et interministérielle sous l’égide du Conseil de l’innovation, coprésidé par les ministres en charge de l’enseignement supérieur, de la recherche et de l’innovation, et de l’économie et des finances. Cette instance de pilotage stratégique a vocation, en lien étroit avec tous les ministères en première ligne sur l’innovation et avec les initiatives 16, 17 et 18 du Grand plan d’investissement (GPI), à définir les grandes lignes de cette politique. Ses missions viseront également à améliorer la lisibilité de la politique de soutien à l’innovation et à mieux articuler les aides publiques afin de renforcer le continuum de soutien des entreprises innovantes tout au long de leur vie.
 

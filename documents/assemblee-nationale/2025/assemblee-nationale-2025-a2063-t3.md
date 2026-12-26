@@ -2018,21 +2018,21 @@ En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendement
 
 (par ordre chronologique)
 
- Collectif IAE : M. Xavier Roy, directeur général de Coorace, M. Adrien Rivière, chef de mission plaidoyer de Coorace, M. Alexandre Wolff, directeur général Chantier École, et M. Antoine Laurent, directeur général FEI
+➢ Collectif IAE : M. Xavier Roy, directeur général de Coorace, M. Adrien Rivière, chef de mission plaidoyer de Coorace, M. Alexandre Wolff, directeur général Chantier École, et M. Antoine Laurent, directeur général FEI
 
- Table ronde :
+➢ Table ronde :
 
 - Mouvement des entreprises de France (Medef)* – M. Hubert Mongon, président de la commission dynamique du marché du travail et de l’emploi, M. Pierre-Matthieu Jourdan, directeur des relations sociales, M. Olivier Faron, responsable du pôle Compétences, formation, jeunesse, et M. Antoine Quinette, directeur de mission Affaires publiques
 
 - Confédération des petites et moyennes entreprises (CPME)* – M. Jean-Michel Pottier, administrateur, Mme Gwendoline Delamare-Deboutteville, directrice des affaires sociales, Mme Karine Jan, responsable Formation, et M. Adrien Dufour, responsable des affaires publiques
 
- M. François Fontaine, président du comité scientifique en charge de l’évaluation des réformes mises en œuvre dans le cadre de la mise en place de France Travail
+➢ M. François Fontaine, président du comité scientifique en charge de l’évaluation des réformes mises en œuvre dans le cadre de la mise en place de France Travail
 
- Départements de France - M. Frédéric Bierry, président de la commission Solidarité, santé et travail, président de la collectivité européenne d’Alsace, M. Éric Bellamy, directeur délégué, et Mme Héloïse Guist’hau, chargée de mission
+➢ Départements de France - M. Frédéric Bierry, président de la commission Solidarité, santé et travail, président de la collectivité européenne d’Alsace, M. Éric Bellamy, directeur délégué, et Mme Héloïse Guist’hau, chargée de mission
 
- France Travail – M Thibaut Guilluy, directeur général, et Mme Pauline Calmes, directrice générale adjointe en charge des relations extérieures et de la communication
+➢ France Travail – M Thibaut Guilluy, directeur général, et Mme Pauline Calmes, directrice générale adjointe en charge des relations extérieures et de la communication
 
- Table ronde :
+➢ Table ronde :
 
 - CFDT – M. Olivier Guivarch, secrétaire national, responsable de la politique de l’emploi et de la sécurisation des parcours, et Mme Patricia Ferrand, responsable du service Emploi et sécurisation des parcours professionnels
 
@@ -2043,12 +2043,12 @@ En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendement
 
 - CFTC – M. Fréderic Belouze, chef de file Emploi/chômage
 
- Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Benjamin Maurice, délégué général, M. Stéphane Lhérault, chef du département France Travail, et Mme Chloé Boyaval, conseillère Relations extérieures et élus
+➢ Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Benjamin Maurice, délégué général, M. Stéphane Lhérault, chef du département France Travail, et Mme Chloé Boyaval, conseillère Relations extérieures et élus
 
- Unedic – M. Jean-Eudes Tesson, président, Mme Patricia Ferrand, vice-présidente, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
+➢ Unedic – M. Jean-Eudes Tesson, président, Mme Patricia Ferrand, vice-présidente, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
 
- Association Territoires zéro chômeur de longue durée (TZCLD) – M. Laurent Grandguillaume, président, Mme Florence Bravaccini, directrice générale, Mme Jeanne Bot, responsable du plaidoyer et de la vie associative, et M. Abel Hermel, chargé de mission Plaidoyer
+➢ Association Territoires zéro chômeur de longue durée (TZCLD) – M. Laurent Grandguillaume, président, Mme Florence Bravaccini, directrice générale, Mme Jeanne Bot, responsable du plaidoyer et de la vie associative, et M. Abel Hermel, chargé de mission Plaidoyer
 
- Mme Bernadette Abiven, vice-présidente de Brest Métropole, Mme Hélène Le Bihan, directrice de Défis Emploi, M. Yohan David, président d’Alliance Villes Emploi, et Mme Lucie Becdelièvre, déléguée générale
+➢ Mme Bernadette Abiven, vice-présidente de Brest Métropole, Mme Hélène Le Bihan, directrice de Défis Emploi, M. Yohan David, président d’Alliance Villes Emploi, et Mme Lucie Becdelièvre, déléguée générale
 
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.

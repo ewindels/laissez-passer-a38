@@ -33,7 +33,7 @@ errata: []
 
 ##### Janvier 2022
 
-
+•
 
 <!-- p. 3 -->
 
@@ -81,7 +81,7 @@ Liste des abréviations ........................................................
 
 Annexe ..........................................................................................................73
 
-
+•
 
 <!-- p. 5 -->
 
@@ -119,22 +119,22 @@ L’évaluation menée par les juridictions financières repose en partie sur un
 
 Ces départements ne constituent pas un échantillon représentatif en tant que tel mais leur comparaison permet d’appréhender l’ampleur des disparités territoriales en matière de RSA. Ils peuvent être schématiquement regroupés en quatre ensembles :
 
- les territoires ultramarins dans lesquels la proportion de bénéficiaires du
+• les territoires ultramarins dans lesquels la proportion de bénéficiaires du
 
 RSA est trois fois supérieure à la moyenne nationale (Martinique et Réunion) ;
 
- les départements ruraux et faiblement peuplés présentant un taux
+• les départements ruraux et faiblement peuplés présentant un taux
 
 d’incidence plus élevé que la moyenne nationale (Aude et Allier) ;
 
- les départements urbains peuplés, relativement pauvres et confrontés à
+• les départements urbains peuplés, relativement pauvres et confrontés à
 
 des difficultés financières (Seine-Saint-Denis et Pas-de-Calais) ;
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
- les départements urbains à métropole régionale présentant un taux de
+• les départements urbains à métropole régionale présentant un taux de
 
 RSA moyen ou faible mais aussi de profondes disparités à l’échelle infra-départementale (Gironde, Bas-Rhin, Ille-et-Vilaine).
 
@@ -849,14 +849,14 @@ Le code de l’action sociale et des familles (CASF) prévoit que tout bénéfic
 
 Pour satisfaire à ces obligations, le président du conseil départemental peut orienter les bénéficiaires du RSA vers l’un des trois types de parcours d’insertion prévus à l’article L. 262-29 du CASF :
 
- Un parcours professionnel, destiné aux bénéficiaires disponibles pour occuper un emploi et qui ont vocation à être accompagnés par Pôle emploi (ou un autre acteur du service public de l’emploi le cas échéant).  Un parcours social, pour les personnes qui rencontrent « des difficultés tenant notamment aux conditions de logement, à l'absence de logement ou à son état de santé [qui] font temporairement obstacle à son engagement dans une démarche de recherche d'emploi, vers les institutions compétentes en matière d’insertion sociale et professionnelle ».
+• Un parcours professionnel, destiné aux bénéficiaires disponibles pour occuper un emploi et qui ont vocation à être accompagnés par Pôle emploi (ou un autre acteur du service public de l’emploi le cas échéant). • Un parcours social, pour les personnes qui rencontrent « des difficultés tenant notamment aux conditions de logement, à l'absence de logement ou à son état de santé [qui] font temporairement obstacle à son engagement dans une démarche de recherche d'emploi, vers les institutions compétentes en matière d’insertion sociale et professionnelle ».
 
 [^14]: 14 Les droits et devoirs s’appliquent à tous les bénéficiaires dont le montant des revenus tirés de l'exercice d'une activité professionnelle est, en moyenne mensuelle calculée sur un trimestre de référence, inférieur à 500 euros (article D. 262-65 CASF).
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
- Un parcours destiné aux jeunes de moins de 25 ans, qui consiste en
+• Un parcours destiné aux jeunes de moins de 25 ans, qui consiste en
 
 un accompagnement par une mission locale.
 

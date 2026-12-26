@@ -8055,7 +8055,7 @@ LES RAPPORTEURS
 
 (Par ordre chronologique)
 
- Table ronde avec des représentants des gestionnaires d’établissements médico-
+➢ Table ronde avec des représentants des gestionnaires d’établissements médico-
 
 sociaux :
 
@@ -8071,7 +8071,7 @@ sociaux :
 
 − Fédération nationale avenir et qualité de vie des personnes âgées (Fnaqpa) * − Mme Clémence Lacour, responsable des relations institutionnelles
 
- Table ronde avec des grands groupes privés d’établissements d’hébergement
+➢ Table ronde avec des grands groupes privés d’établissements d’hébergement
 
 pour personnes âgées dépendantes
 
@@ -8079,12 +8079,12 @@ pour personnes âgées dépendantes
 
 − DomusVi * − M. Sylvain Rabuel, président, et M. Ludovic Boursin, directeur des affaires publiques France
 
-#  Syndicat national des infirmières et infirmiers libéraux (SNIIL) * – M. John Pinte, président, et M. Thomas Gonzalez, Marengo Conseil
+# ➢ Syndicat national des infirmières et infirmiers libéraux (SNIIL) * – M. John Pinte, président, et M. Thomas Gonzalez, Marengo Conseil
 
 <!-- p. 344 -->
 <!-- entete-page: — 344 — -->
 
- Table ronde avec les fédérations d’aide à domicile :
+➢ Table ronde avec les fédérations d’aide à domicile :
 
 − Adédom − M. Hugues Vidor, directeur général
 
@@ -8098,7 +8098,7 @@ pour personnes âgées dépendantes
 
 − Fédération du service aux particuliers (Fesp) * − Mme Catherine Lopez, directrice générale
 
- Table ronde avec les associations agissant dans le domaine du handicap :
+➢ Table ronde avec les associations agissant dans le domaine du handicap :
 
 − Accompagner la réalisation des projets d’études de jeunes élèves et étudiants handicapés (Arpejeh) * − Mme Servane Chauvel, déléguée générale, et M. Jérémy Arnault, chargé de mentorat – référent Ingénierie et formation
 
@@ -8110,18 +8110,18 @@ pour personnes âgées dépendantes
 
 − Fédération nationale des associations au service des élèves présentant une situation de handicap (FNASEPH) − Mme Marie-Christine Philbert, secrétaire, et M. Arnaud Vella, chargé de mission
 
- M. Victor Castanet, journaliste indépendant, auteur des livres-enquêtes Les
+➢ M. Victor Castanet, journaliste indépendant, auteur des livres-enquêtes Les
 
 Fossoyeurs et Les Ogres
 
-#  Conseil d’orientation des politiques de la jeunesse – M. Antoine Dulin,
+# ➢ Conseil d’orientation des politiques de la jeunesse – M. Antoine Dulin,
 
 vice-président, président de la commission de l’insertion des jeunes, et Mme Naouel Amar et Mme  Camille Gaume, secrétariat général
 
 <!-- p. 345 -->
 <!-- entete-page: — 345 — -->
 
- Table ronde avec des grandes entreprises de crèches :
+➢ Table ronde avec des grandes entreprises de crèches :
 
 - Babilou * M. Vincent Bulan, directeur général
 
@@ -8129,7 +8129,7 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 - La Maison Bleue – Mme Claire Laot, directrice générale
 
- Table ronde avec les associations familiales :
+➢ Table ronde avec les associations familiales :
 
 - Familles de France – M. Charly Hée, président national, et Mme Jacqueline Delannoy, trésorière
 
@@ -8139,7 +8139,7 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 # – Parents et féministes * – Mme Elsa Foucraut, membre du bureau
 
- Table ronde avec les organisations syndicales :
+➢ Table ronde avec les organisations syndicales :
 
 - Confédération française démocratique du travail (CFDT) – Mme Jocelyne Cabanal, secrétaire nationale, responsable de la politique de financement de la protection sociale, M. Alain Galopin, responsable du service protection sociale, et M. Xavier Becker, secrétaire confédéral
 
@@ -8151,90 +8151,90 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 - Confédération française des travailleurs chrétiens (CFTC) – M. Léonard Guillemot, chef de file Assurance maladie et financement de la protection sociale, et Mme Laura Collay, conseillère technique
 
-#  Institut national de recherche et de sécurité pour la prévention des accidents
+# ➢ Institut national de recherche et de sécurité pour la prévention des accidents
 
 du travail et des maladies professionnelles (INRS) – M. Stéphane Pimbert, directeur général, et Mme Séverine Brunet, directrice des applications
 
 <!-- p. 346 -->
 <!-- entete-page: — 346 — -->
 
-#  Commission des accidents du travail et des maladies professionnelles de la
+# ➢ Commission des accidents du travail et des maladies professionnelles de la
 
 Caisse nationale de l’assurance maladie (Cnam) – Mme Anne Thiebeauld, directrice des risques professionnels à la Cnam, et M. Laurent Bailly, adjoint de la directrice des risques professionnels
 
-#  Fédération nationale de la mutualité française (FNMF) * – M. Éric Chenut,
+# ➢ Fédération nationale de la mutualité française (FNMF) * – M. Éric Chenut,
 
 président, Mme Séverine Salgado, directrice générale, et Mme Mary Plancq, responsable Affaires publiques, direction des relations extérieures et de la communication
 
-#  Les Entreprises du médicament (Leem) * – Mme Laurence Peyraut,
+# ➢ Les Entreprises du médicament (Leem) * – Mme Laurence Peyraut,
 
 directrice générale, M. Laurent Gainza, directeur des affaires publiques, Mme Marianne Bardant, directrice des affaires juridiques et conformité, et M. Matthieu Boudon, responsable Financement & régulation
 
-#  Union nationale des associations familiales (Unaf) – Mme Marie-Andrée
+# ➢ Union nationale des associations familiales (Unaf) – Mme Marie-Andrée
 
 Blanc, présidente, Mme Guillemette Leneveu, directrice générale, M. Jean-Philippe Vallat, directeur des politiques et actions familiales et des études, et Mme Claire Ménard, chargée des relations parlementaires
 
-#  Caisse nationale d’assurance vieillesse (Cnav) – M. Renaud Villard,
+# ➢ Caisse nationale d’assurance vieillesse (Cnav) – M. Renaud Villard,
 
 directeur général, et Mme Valérie Albouy, directrice Statistiques, prospective et recherche
 
-#  Conseil d’orientation des retraites (COR) – M. Gilbert Cette, président, et
+# ➢ Conseil d’orientation des retraites (COR) – M. Gilbert Cette, président, et
 
 M. Emmanuel Bretin, secrétaire général
 
-#  Fonds de solidarité vieillesse (FSV) – M. Frédéric Favié, président
+# ➢ Fonds de solidarité vieillesse (FSV) – M. Frédéric Favié, président
 
-#  Fonds de réserve pour les retraites (FRR) – Mme Sandrine Lémery,
+# ➢ Fonds de réserve pour les retraites (FRR) – Mme Sandrine Lémery,
 
 présidente du conseil de surveillance et M. Adrien Perret et Mme Salwa Boussoukaya-Nasr, membres du directoire
 
-#  Caisse nationale de l’assurance maladie (Cnam) – M. Thomas Fatôme,
+# ➢ Caisse nationale de l’assurance maladie (Cnam) – M. Thomas Fatôme,
 
 directeur général, Mme Marguerite Cazeneuve, directrice déléguée à la gestion et à l’organisation des soins, Mme Veronika Levendof, chargée des relations avec le Parlement, et M. Damien Vergé, directeur de la stratégie, des études et des statistiques
 
- Urssaf Caisse nationale – M. Damien Ientile, directeur général, M. Emmanuel Dellacherie, directeur de la réglementation, du recouvrement et du contrôle, et M. Emmanuel Laurent, directeur de la direction centrale Trésorerie banque financement et investissement
+➢ Urssaf Caisse nationale – M. Damien Ientile, directeur général, M. Emmanuel Dellacherie, directeur de la réglementation, du recouvrement et du contrôle, et M. Emmanuel Laurent, directeur de la direction centrale Trésorerie banque financement et investissement
 
-#  Générique même médicament (Gemme) * – M. Jean-Louis Anspach, président, et M. Sébastien Trinquard, directeur général
+# ➢ Générique même médicament (Gemme) * – M. Jean-Louis Anspach, président, et M. Sébastien Trinquard, directeur général
 
 <!-- p. 347 -->
 <!-- entete-page: — 347 — -->
 
- Syndicat national de l’industrie des technologies médicales (Snitem) * – M. Pierre-Frederic Degon, vice-président du groupe Affaires publiques (société Abbott), Mme Nejma Saidani, vice-présidente du groupe Affaires publiques (société Boston Scientific), M. François-Régis Moulines, directeur des affaires gouvernementales, et M. Ritchcard Bervin, chargé des affaires publiques
+➢ Syndicat national de l’industrie des technologies médicales (Snitem) * – M. Pierre-Frederic Degon, vice-président du groupe Affaires publiques (société Abbott), Mme Nejma Saidani, vice-présidente du groupe Affaires publiques (société Boston Scientific), M. François-Régis Moulines, directeur des affaires gouvernementales, et M. Ritchcard Bervin, chargé des affaires publiques
 
- Audition conjointe :
+➢ Audition conjointe :
 
 − Collectif inter-associatif d’aide aux aidants familiaux (CIAAF) – Mme Alexine Geller, chargée de mission au pôle Protection sociale-santé-vieillesse de l’Union nationale des associations familiales (Unaf), et Mme Claire Ménard, chargée des relations parlementaires à l’Unaf
 
 - Ligue contre le cancer * – Mme Camille Flavigny, directrice Droits et soutien des personnes, spécialiste de la question des aidants
 
- Table ronde sur la réforme des congés parentaux :
+➢ Table ronde sur la réforme des congés parentaux :
 
 - Mme Hélène Périvier et M. Grégory Verdugo, professeur des universités
 
 - Mme Mathilde Guergoat-Larivière, professeur des universités à l’Université de Lille, et M. Mathieu Narcy, maître de conférences au Conservatoire national des arts et métiers
 
-#  Fédération française des entreprises de crèches – Mme Elsa Hervy, déléguée
+# ➢ Fédération française des entreprises de crèches – Mme Elsa Hervy, déléguée
 
 générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradis de Jules et Juliette)
 
- Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
+➢ Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
 
- Agence nationale pour l’amélioration des conditions de travail (Anact) – M. Nicolas Fraix, responsable du département Capitalisation et développement des connaissances
+➢ Agence nationale pour l’amélioration des conditions de travail (Anact) – M. Nicolas Fraix, responsable du département Capitalisation et développement des connaissances
 
- Table ronde :
+➢ Table ronde :
 
 - Conseil national professionnel de la médecine du travail – Dr Christophe Collomb, président, et Pr Jean-François Gehanno, premier vice-président
 
 - Société française de santé au travail – Pr Sophie Fantoni-Quinton, présidente
 
- People and Baby – M. Philippe Tapié, président, Mme Céline Vial, responsable pédagogie et qualité, et M. Cédric Dugardin, directeur général
+➢ People and Baby – M. Philippe Tapié, président, Mme Céline Vial, responsable pédagogie et qualité, et M. Cédric Dugardin, directeur général
 
 <!-- p. 348 -->
 <!-- entete-page: — 348 — -->
 
- Union nationale des centres communaux d’action sociale (Unccas) – M. Yves Calippe, adjoint au maire du Mans, vice-président, et M. Éric Signarbieux, directeur général, et Mme Sandy Paulon, conseillère technique
+➢ Union nationale des centres communaux d’action sociale (Unccas) – M. Yves Calippe, adjoint au maire du Mans, vice-président, et M. Éric Signarbieux, directeur général, et Mme Sandy Paulon, conseillère technique
 
- Table ronde avec les ordres des professions de santé :
+➢ Table ronde avec les ordres des professions de santé :
 
 - Conseil national de l’Ordre des médecins * – Dr François Arnault, président, Dr René-Pierre Labarrière, président de la section Exercice professionnel, et M. Francisco Jornet, directeur des services juridiques
 
@@ -8250,7 +8250,7 @@ générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradi
 
 - Ordre national des pharmaciens – Mme Carine Wolf-Thal, présidente du conseil national, et Mme Hélène Leblanc, directrice des affaires publiques
 
- Table ronde avec les syndicats de médecins et d’étudiants en médecine :
+➢ Table ronde avec les syndicats de médecins et d’étudiants en médecine :
 
 - AvenirSpé * – Dr. Patrick Gasser, président, et Mme Gabrielle Vignaud, cheffe de projets
 
@@ -8275,23 +8275,23 @@ générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradi
 
 - Union française pour une médecine libre syndicat (UFMLS) – Dr Valérie Briole, vice-présidente
 
-#  Départements de France (DF) – M. Olivier Rochefou, président de la
+# ➢ Départements de France (DF) – M. Olivier Rochefou, président de la
 
 Mayenne, vice-président et président du groupe de travail Grand âge
 
-#  Union nationale des entreprises adaptées (Unea) * – Mme Julia Barone,
+# ➢ Union nationale des entreprises adaptées (Unea) * – Mme Julia Barone,
 
 vice-présidente, M. Sébastien Citerne, délégué général, et Mme Hortense de Cacquerey, conseillère en affaires publiques
 
-#  Fédération nationale des accidentés du travail et des handicapés
+# ➢ Fédération nationale des accidentés du travail et des handicapés
 
 (Fnath) – Mme Sophie Crabette, secrétaire générale, M. Alain Prunier, vice-président, et M. Raphaël Lenoir, chargé de plaidoyer
 
-#  Association des maires de France (AMF) – M. Frédéric Chéreau, maire de
+# ➢ Association des maires de France (AMF) – M. Frédéric Chéreau, maire de
 
 Douai, vice-président et co-président de la commission santé
 
- Audition conjointe :
+➢ Audition conjointe :
 
 - Direction générale de l’offre de soins (DGOS) – Mme Marie Daudé, directrice générale, et Mme Julie Pougheon, cheffe de service et adjointe de la directrice générale
 

@@ -134,7 +134,7 @@ dépenses fiscales :
 
 ###### Principaux opérateurs :
 
- Écoles nationale d’administration  Instituts régionaux d’administration
+• Écoles nationale d’administration • Instituts régionaux d’administration
 
 132 202 128 875
 

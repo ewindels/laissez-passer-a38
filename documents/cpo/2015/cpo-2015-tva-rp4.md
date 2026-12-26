@@ -159,11 +159,11 @@ Dans un tel contexte de dévaluation fiscale multilatérale, une mesure de TVA s
 
 De manière plus générale, concernant l’efficacité de la politique de dévaluation fiscale, les travaux de simulation ex ante et d’évaluation ex post13 font état en moyenne d’effets positifs mais limités à court terme – avec, dans certains cas, un effet négatif sur l’activité – et par ailleurs transitoires. On évalue ainsi :
 
- des effets positifs mais réduits à court terme sur le PIB : de -0,1 point de PIB (pour la France) à + 1 point pour les pays du sud de l’Europe. En moyenne, l’effet positif se situerait entre + 0,1 et +0,3  point. L’effet sur le PIB à plus long terme paraît en revanche plus incertain ;
+• des effets positifs mais réduits à court terme sur le PIB : de -0,1 point de PIB (pour la France) à + 1 point pour les pays du sud de l’Europe. En moyenne, l’effet positif se situerait entre + 0,1 et +0,3  point. L’effet sur le PIB à plus long terme paraît en revanche plus incertain ;
 
- concernant l’emploi, un effet limité à court terme pour un groupe de pays composé de l’Allemagne, de l’Autriche, de la France (+ 0,1/ +0,2), et un peu plus élevé pour un second groupe comprenant l’Italie (+ 0,7/+ 0,74), le Portugal (+0,2 /+ 0,9) et l’Espagne (+ 0,94). À long terme, comme pour le PIB, les études aboutissent à des résultats difficiles à interpréter ;
+• concernant l’emploi, un effet limité à court terme pour un groupe de pays composé de l’Allemagne, de l’Autriche, de la France (+ 0,1/ +0,2), et un peu plus élevé pour un second groupe comprenant l’Italie (+ 0,7/+ 0,74), le Portugal (+0,2 /+ 0,9) et l’Espagne (+ 0,94). À long terme, comme pour le PIB, les études aboutissent à des résultats difficiles à interpréter ;
 
- des résultats beaucoup plus variables concernant l’effet sur la balance commerciale à court terme : les simulations fondées sur des modèles économiques théoriques  présentent des résultats modestes, voire négatifs (- 0,54 pour l’Autriche à + 0,4 pour la France), alors que les résultats issus de l’exploitation de données économétriques concluent à une forte amélioration des termes de l’échange, hausse d’ailleurs plus marquée au profit des États de l’OCDE membres de la zone euro (+ 4 points) que des autres (+ 2,8 points). Les études sur l’effet à long terme, qu’elles soient basées sur des modèles théoriques ou sur une approche économétrique, tendent au global vers la même conclusion : baisse, voire disparition de l’effet positif sur les termes de l’échange s’il y en a eu, et, sinon, atténuation de l’effet négatif de court terme. Ces simulations mettent en évidence le caractère transitoire des effets de la politique de dévaluation fiscale sur la balance commerciale.
+• des résultats beaucoup plus variables concernant l’effet sur la balance commerciale à court terme : les simulations fondées sur des modèles économiques théoriques  présentent des résultats modestes, voire négatifs (- 0,54 pour l’Autriche à + 0,4 pour la France), alors que les résultats issus de l’exploitation de données économétriques concluent à une forte amélioration des termes de l’échange, hausse d’ailleurs plus marquée au profit des États de l’OCDE membres de la zone euro (+ 4 points) que des autres (+ 2,8 points). Les études sur l’effet à long terme, qu’elles soient basées sur des modèles théoriques ou sur une approche économétrique, tendent au global vers la même conclusion : baisse, voire disparition de l’effet positif sur les termes de l’échange s’il y en a eu, et, sinon, atténuation de l’effet négatif de court terme. Ces simulations mettent en évidence le caractère transitoire des effets de la politique de dévaluation fiscale sur la balance commerciale.
 
 [^12]: 12 HEYER, TIMBEAU et PLANE (2012) concluent ainsi à ce que, dans l’hypothèse où les entreprises qui exportent en France réagiraient à une mesure de TVA sociale en s’alignant via une diminution de leurs marges, son impact sur l’emploi en serait divisé par 5 (de + 47 000 à + 10 000 dans l’hypothèse d’une baisse des cotisations « famille » de 13 Md€). 13 Travaux basés sur l’hypothèse d’une baisse de cotisations sociales employeur à hauteur d’1 point de PIB compensée par une augmentation de la TVA pour un montant à due concurrence.
 
@@ -181,9 +181,9 @@ En raison de l’avantage économique qu’elle induit, l’instauration d’un 
 
 La TVA apparaît également comme un outil d’intervention sectorielle inadapté et inefficace, puisque ses répercussions sur les prix, les marges des entreprises ou l’emploi sont trop indéterminées, pour atteindre des objectifs aussi bien sociaux qu’économiques :
 
- pour ce qui est des enjeux de redistributivité, Atkinson et Stiglitz (1976)  ont ainsi montré qu’il n’est pas souhaitable de taxer les biens à des taux différenciés si une fiscalité progressive sur les revenus peut être mise en place. En effet, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité ;
+• pour ce qui est des enjeux de redistributivité, Atkinson et Stiglitz (1976)  ont ainsi montré qu’il n’est pas souhaitable de taxer les biens à des taux différenciés si une fiscalité progressive sur les revenus peut être mise en place. En effet, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité ;
 
- en ce qui concerne les objectifs économiques qui peuvent être assignés à certains taux réduits (soutien à l’emploi et aux entreprises de certains secteurs d’activité), il apparaît que le coût d’un emploi créé grâce à une baisse sectorielle de TVA est de loin beaucoup plus élevé, y compris lorsque la baisse de TVA est ciblée sur un secteur intensif en main d’œuvre (bâtiment, restauration), que celui permis par une baisse générale de cotisations.
+• en ce qui concerne les objectifs économiques qui peuvent être assignés à certains taux réduits (soutien à l’emploi et aux entreprises de certains secteurs d’activité), il apparaît que le coût d’un emploi créé grâce à une baisse sectorielle de TVA est de loin beaucoup plus élevé, y compris lorsque la baisse de TVA est ciblée sur un secteur intensif en main d’œuvre (bâtiment, restauration), que celui permis par une baisse générale de cotisations.
 
 <!-- tableau id=p008-t615 pages=8 -->
 Tableau 1 : Taux réduits de TVA dans plusieurs secteurs économiques – coût par emploi créé
@@ -201,13 +201,13 @@ Source : synthèse : Rapporteurs.
 
 L’analyse de l’impact de l’assujettissement au taux réduit de 5,5 % du secteur de la restauration illustre la difficulté éprouvée par la puissance publique à déterminer ex ante le ou les objectifs poursuivis par les acteurs économiques dans l’hypothèse d’une baisse de TVA (baisse des prix et relance de la consommation, stimulation de l’emploi), les entreprises ayant la faculté de « capter »une partie de l’avantage reçu pour augmenter leurs marges. Les engagements pris par les professionnels visaient à répercuter un tiers de la baisse de taux aux consommateurs via des baisses de prix, un tiers aux salariés par des revalorisations salariales et des embauches (40 000 sur deux ans), et le dernier tiers aux entreprises ne semblent pas avoir été respectés :
 
- dans une étude récente, Lafféter et Sillard, 201414 concluent à ce que l’abaissement du taux de TVA a été répercuté à hauteur de 20 % dans les prix15 à long terme (entre juillet 2009 et décembre 2011) ;  le croisement de plusieurs études disponibles permet d’approcher une estimation robuste du nombre d’emplois créés par la baisse du taux de TVA, compte tenu de la tendance naturelle de l’emploi observée antérieurement dans le secteur de la restauration, de l’ordre de +6 000 à + 9 000 emplois supplémentaires par an. L’efficacité économique de taux différenciés, et donc la justification de leur adoption, ne serait envisageable que dans un nombre limité de cas, dès lors que le coût de la distorsion introduite par le taux réduit reste inférieur à l’avantage recherché. Ainsi, l’application de taux réduits pourrait se justifier du point de vue économique :
+• dans une étude récente, Lafféter et Sillard, 201414 concluent à ce que l’abaissement du taux de TVA a été répercuté à hauteur de 20 % dans les prix15 à long terme (entre juillet 2009 et décembre 2011) ; • le croisement de plusieurs études disponibles permet d’approcher une estimation robuste du nombre d’emplois créés par la baisse du taux de TVA, compte tenu de la tendance naturelle de l’emploi observée antérieurement dans le secteur de la restauration, de l’ordre de +6 000 à + 9 000 emplois supplémentaires par an. L’efficacité économique de taux différenciés, et donc la justification de leur adoption, ne serait envisageable que dans un nombre limité de cas, dès lors que le coût de la distorsion introduite par le taux réduit reste inférieur à l’avantage recherché. Ainsi, l’application de taux réduits pourrait se justifier du point de vue économique :
 
- sur les biens qui sont complémentaires au travail (transports, garde d’enfants, services à la personne, restauration collective d’entreprises), dans le but de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
+• sur les biens qui sont complémentaires au travail (transports, garde d’enfants, services à la personne, restauration collective d’entreprises), dans le but de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
 
- lorsque les pouvoirs publics veulent soutenir un secteur d’activité particulier (médias et culture par exemple) : une baisse de TVA sectorielle permet de cibler précisément l’activité en question, ce que ne permet pas la plupart des autres instruments fiscalo-sociaux (par exemple, une baisse de cotisations sociales ne peut être que générale sur le plan juridique) ;
+• lorsque les pouvoirs publics veulent soutenir un secteur d’activité particulier (médias et culture par exemple) : une baisse de TVA sectorielle permet de cibler précisément l’activité en question, ce que ne permet pas la plupart des autres instruments fiscalo-sociaux (par exemple, une baisse de cotisations sociales ne peut être que générale sur le plan juridique) ;
 
- pour réduire le phénomène de travail dissimulé dans les secteurs les plus représentatifs de ce phénomène : la réduction du coin fiscalo-social résultant de l’application d’un taux réduit peut inciter à déclarer des activités qui ne l’étaient pas. La difficulté est qu’il est très difficile d’objectiver l’effet de telles mesures en termes de réduction du travail au noir. Il semblerait néanmoins que cet effet ait pu être documenté concernant les services à la personne, mais l’application du taux réduit de TVA ne représente qu’une des mesures fiscalo-sociales adoptées à cette fin, et, par ailleurs, pas la plus importante financièrement.
+• pour réduire le phénomène de travail dissimulé dans les secteurs les plus représentatifs de ce phénomène : la réduction du coin fiscalo-social résultant de l’application d’un taux réduit peut inciter à déclarer des activités qui ne l’étaient pas. La difficulté est qu’il est très difficile d’objectiver l’effet de telles mesures en termes de réduction du travail au noir. Il semblerait néanmoins que cet effet ait pu être documenté concernant les services à la personne, mais l’application du taux réduit de TVA ne représente qu’une des mesures fiscalo-sociales adoptées à cette fin, et, par ailleurs, pas la plus importante financièrement.
 
 À ce constat, il convient d’ajouter que les effets des mesures de taux réduits de TVA sur les prix, les marges des entreprises l’emploi et les salaires sont mal connus et trop peu documentés en France. L’efficacité socio-économique des taux réduits de TVA n’est évaluée que très rarement. Par ailleurs, le classement des taux réduits de TVA entre dépenses fiscales et dépenses non fiscales présente des incohérences structurantes pour la connaissance des effets
 
@@ -219,17 +219,17 @@ L’analyse de l’impact de l’assujettissement au taux réduit de 5,5 % du se
 
 #### économiques de ces mesures, qui rendent impossible la définition comme le pilotage d’une politique des taux réduits de TVA sur le plan économique :
 
- d’une part, parce que 23 taux réduits ne sont pas considérés comme des dépenses fiscales, et ne font donc l’objet d’aucun chiffrage, et donc d’aucun suivi (comme le taux applicable à l’alimentation, aux œuvres d’art, ou encore sur les livres) ;
+• d’une part, parce que 23 taux réduits ne sont pas considérés comme des dépenses fiscales, et ne font donc l’objet d’aucun chiffrage, et donc d’aucun suivi (comme le taux applicable à l’alimentation, aux œuvres d’art, ou encore sur les livres) ;
 
- d’autre part, parce que les critères qui doivent assurer le départ entre les taux réduits considérés comme des dépenses fiscales et ceux qui ne le sont pas apparaît plus arbitraire que résultant de l’application d’une doctrine clairement définie. Il est ainsi difficilement compréhensible que le taux de TVA réduit applicable aux biens alimentaires ne soit pas assimilé à une dépense fiscale, alors que le taux super-réduit applicable aux médicaments remboursables est considéré comme une dépense fiscale. De même, le taux de 2,10 % applicable aux publications de presse est défini comme une dépense fiscale, et pas le taux réduit sur les livres, les ventes d’œuvres d’art et les entrées dans les salles de cinéma.
+• d’autre part, parce que les critères qui doivent assurer le départ entre les taux réduits considérés comme des dépenses fiscales et ceux qui ne le sont pas apparaît plus arbitraire que résultant de l’application d’une doctrine clairement définie. Il est ainsi difficilement compréhensible que le taux de TVA réduit applicable aux biens alimentaires ne soit pas assimilé à une dépense fiscale, alors que le taux super-réduit applicable aux médicaments remboursables est considéré comme une dépense fiscale. De même, le taux de 2,10 % applicable aux publications de presse est défini comme une dépense fiscale, et pas le taux réduit sur les livres, les ventes d’œuvres d’art et les entrées dans les salles de cinéma.
 
 Le rapport relatif à l’« évaluation des voies et moyens » recense, en 2015, 23 taux réduits qui considérés comme des dépenses fiscale, pour un total de 15,2 Md€ :
 
- la part des taux réduits de TVA répondant à une logique économique de soutien sectoriel a baissé fortement (68 % en 2011, contre 44 % en 2015, correspondant à une baisse de 4,1 Md€ entre ces deux dates), tendance qui est la traduction de l’instauration d’un taux intermédiaire de 7 % à compter du 1er janvier 2012, augmenté à 10 % le 1er  janvier 2014 ;
+• la part des taux réduits de TVA répondant à une logique économique de soutien sectoriel a baissé fortement (68 % en 2011, contre 44 % en 2015, correspondant à une baisse de 4,1 Md€ entre ces deux dates), tendance qui est la traduction de l’instauration d’un taux intermédiaire de 7 % à compter du 1er janvier 2012, augmenté à 10 % le 1er  janvier 2014 ;
 
- une nouvelle catégorie de taux réduits de TVA s’affirme : celles répondant à des objectifs environnementaux, via principalement la création, en 2014, du taux de 5,5% pour les travaux d'amélioration de la qualité énergétique dans les logements (1,8 Md€ en 2015) ;
+• une nouvelle catégorie de taux réduits de TVA s’affirme : celles répondant à des objectifs environnementaux, via principalement la création, en 2014, du taux de 5,5% pour les travaux d'amélioration de la qualité énergétique dans les logements (1,8 Md€ en 2015) ;
 
- la part des dépenses fiscales relevant d’objectifs sociaux augmente à la fois en relatif (39 % en 2008 ; 44 % en 2015) et en absolu (4,6 Md€ en 2008 ; 6,8 Md€ en 2015), dont 2,5 Md€ au titre du taux de TVA super-réduit applicable aux médicaments et 1,8 Md€ concernant le secteur du logement social.
+• la part des dépenses fiscales relevant d’objectifs sociaux augmente à la fois en relatif (39 % en 2008 ; 44 % en 2015) et en absolu (4,6 Md€ en 2008 ; 6,8 Md€ en 2015), dont 2,5 Md€ au titre du taux de TVA super-réduit applicable aux médicaments et 1,8 Md€ concernant le secteur du logement social.
 
 Dans cette perspective, la création du taux intermédiaire, en rapprochant le taux dérogatoire du taux normal, semble également traduire la volonté de moins mobiliser ces dispositifs à des fins économiques : le taux réduit de 5,5 % applicable jusqu’en 2012 représentait en effet 28 % du taux normal16, tandis que le taux intermédiaire équivaut à 50 % du taux normal aujourd’hui17.
 
@@ -267,11 +267,11 @@ En effet, le premier effet de l’instauration ou du relèvement général du ou
 
 La hausse ponctuelle du niveau général des prix générée par la hausse du taux TVA peut être amplifiée par le déclenchement d'une boucle prix-salaires dont l'ampleur dépend de plusieurs facteurs :
 
- le degré d'indexation des salaires sur les prix de consommation. On sait que celui-ci est marqué concernant les salariés rémunérés au Smic qui bénéficie d’une indexation annuelle au moins égale au taux d’inflation ;
+• le degré d'indexation des salaires sur les prix de consommation. On sait que celui-ci est marqué concernant les salariés rémunérés au Smic qui bénéficie d’une indexation annuelle au moins égale au taux d’inflation ;
 
- le comportement de marge des entreprises : face à une hausse du taux de TVA, les entreprises peuvent ainsi choisir de réduire leurs marges et de ne pas répercuter intégralement la hausse de la TVA sur les prix TTC. Inversement, elles peuvent profiter d'une baisse de la TVA pour reconstituer ces mêmes marges. Ce choix dépend lui-même de l’élasticité de la demande par rapport au prix, mais également du degré de concurrence sur le marché considéré : ainsi, plus la demande sera sensible au prix et/ou plus un marché est concurrentiel, plus les entreprises seront incitées à absorber la hausse du prix de vente en réduisant leurs marges, si elles en ont la capacité ;
+• le comportement de marge des entreprises : face à une hausse du taux de TVA, les entreprises peuvent ainsi choisir de réduire leurs marges et de ne pas répercuter intégralement la hausse de la TVA sur les prix TTC. Inversement, elles peuvent profiter d'une baisse de la TVA pour reconstituer ces mêmes marges. Ce choix dépend lui-même de l’élasticité de la demande par rapport au prix, mais également du degré de concurrence sur le marché considéré : ainsi, plus la demande sera sensible au prix et/ou plus un marché est concurrentiel, plus les entreprises seront incitées à absorber la hausse du prix de vente en réduisant leurs marges, si elles en ont la capacité ;
 
- la réaction de la politique monétaire, s’il s’avérait que la hausse générale des prix avait pour effet de s’éloigner de la cible d’inflation. Ce facteur paraît cependant moins prégnant dans le cadre de l’Union économique et monétaire (UEM), la hausse des prix générée par une augmentation de TVA d’un État membre ne pouvant a priori jouer que de manière marginale sur le taux d’inflation global de la zone concernée.
+• la réaction de la politique monétaire, s’il s’avérait que la hausse générale des prix avait pour effet de s’éloigner de la cible d’inflation. Ce facteur paraît cependant moins prégnant dans le cadre de l’Union économique et monétaire (UEM), la hausse des prix générée par une augmentation de TVA d’un État membre ne pouvant a priori jouer que de manière marginale sur le taux d’inflation global de la zone concernée.
 
 [^21]: 21 Les développements présentés ici reprennent, pour l’essentiel, l’analyse théorique développée dans la partie II du rapport particulier de Salim BENSMAÏL joint au XIXème rapport du Conseil des impôts, intitulé « La TVA : enjeux de politique économique » (janvier 2001).
 
@@ -283,9 +283,9 @@ La hausse ponctuelle du niveau général des prix générée par la hausse du ta
 
 La TVA induit des effets sur l’activité économique qui différent quelque peu selon que l’on se place à court terme ou à moyen terme :
 
- à court terme, la progression du prix supporté par les consommateurs réduit le pouvoir d'achat global de ces derniers et les conduit à réduire leur demande des biens concernés, sauf à ce que le niveau de la demande ne soit pas sensible au prix. Cet effet-revenu modère en retour l'augmentation initiale du prix TTC induite par la hausse de la TVA 22 ;
+• à court terme, la progression du prix supporté par les consommateurs réduit le pouvoir d'achat global de ces derniers et les conduit à réduire leur demande des biens concernés, sauf à ce que le niveau de la demande ne soit pas sensible au prix. Cet effet-revenu modère en retour l'augmentation initiale du prix TTC induite par la hausse de la TVA 22 ;
 
- à moyen terme, la hausse des prix est suivie par une hausse, au moins partielle du coût du travail, et donc des prix de production, soit que celle-ci résulte de l’application automatique de taux d’évolution indexé sur l’évolution des prix, soit qu’elle soit la traduction de revendications salariales.
+• à moyen terme, la hausse des prix est suivie par une hausse, au moins partielle du coût du travail, et donc des prix de production, soit que celle-ci résulte de l’application automatique de taux d’évolution indexé sur l’évolution des prix, soit qu’elle soit la traduction de revendications salariales.
 
 Du fait du mode de formation des salaires en France qui induit un bouclage prix-salaires rapide pour les salariés au Smic23, une partie de l’effet à la baisse sur la demande des ménages n'est donc que transitoire. C’est de manière plus générale, un bouclage prix-revenus qui s’étend également en France aux revenus de remplacement24, ainsi qu’aux prestations sociales qui sont généralement indexés sur l’inflation25.  En revanche, on assiste à une sous-indexation des salaires des cadres par rapport à l’inflation, comme indiqué dans le rapport particulier n°2 consacré aux effets redistributifs de la TVA, ce qui s’expliquerait par le fait que l’évolution de leur rémunération est davantage liée aux résultats de l’entreprise que pour les autres catégories professionnelles26.
 
@@ -317,9 +317,9 @@ Répercussion complète sur les prix TTC
 
 prix HT
 
-W  
+W  ↑
 
-W / Prix HT  
+W / Prix HT  ↑
 
 Hausse de la TVA
 
@@ -327,7 +327,7 @@ Effet indexation Effet coût du travail Effet sur les prix
 
 Répercussion
 
-Baisse du prix HT   Stabilité des
+Baisse du prix HT  ↓ Stabilité des
 
 Indexation salaires
 
@@ -341,7 +341,7 @@ du travail
 
 les marges
 
-W / Prix HT  
+W / Prix HT  ↑
 
 prix TTC
 
@@ -373,7 +373,7 @@ Source : Gautier et Lalliard, 2013.
 
 Sur la base du cadre conceptuel présenté supra, il est donc possible d’envisager l’emploi de la TVA comme outil de politique économique sous deux angles :
 
- une baisse des taux de TVA, en vue de bénéficier des avantages économiques espérés résultant d’une baisse des prix, à savoir :
+• une baisse des taux de TVA, en vue de bénéficier des avantages économiques espérés résultant d’une baisse des prix, à savoir :
 
 -un choc de demande favorable à court terme, qui est le résultat d’une augmentation du pouvoir d’achat des ménages, et qui doit se traduire à terme par des créations d’emploi ;
 
@@ -387,7 +387,7 @@ Sur la base du cadre conceptuel présenté supra, il est donc possible d’envis
 <!-- entete-page: 16 -->
 <!-- pied-page: 16 -->
 
- une augmentation des taux, qui peut être décidée pour atteindre deux objectifs distincts :
+• une augmentation des taux, qui peut être décidée pour atteindre deux objectifs distincts :
 
 -assurer la consolidation des finances publiques d’un État qui connaît un niveau de déficit et de dette publique difficilement soutenable. La hausse générale des taux s’inscrivant dans une logique de rendement fiscal ne répond pas strictement et directement à un objectif de politique économique ;
 
@@ -397,9 +397,9 @@ Pour mémoire, une hausse comme une baisse sectorielle du taux de TVA peut égal
 
 Deux utilisations de la TVA à des fins de politiques économiques font l’objet des développements des deux parties qui suivent :
 
- la partie 2 qui est consacrée à la « TVA sociale », en tant que participant à une logique de « dévaluation fiscale » ;
+• la partie 2 qui est consacrée à la « TVA sociale », en tant que participant à une logique de « dévaluation fiscale » ;
 
- la partie 3 aux principaux taux réduits de TVA sectoriels relevant, d’une part, de logiques strictement économiques (soutien sectoriel, création d’emplois), et d’autre part, d’objectifs mixtes intégrant une composante sociale et/ou incitative (soutien du revenu des ménages, facilitation à l’accès à certains produits et services).
+• la partie 3 aux principaux taux réduits de TVA sectoriels relevant, d’une part, de logiques strictement économiques (soutien sectoriel, création d’emplois), et d’autre part, d’objectifs mixtes intégrant une composante sociale et/ou incitative (soutien du revenu des ménages, facilitation à l’accès à certains produits et services).
 
 L’objectif est d’apprécier l’efficacité pratique de ces mesures au regard des bénéfices économiques théoriques attendus. Les effets de ces mesures du point de vue du rendement de l’impôt ne sont pas abordés ici, ce point étant traité dans le rapport particulier n°5 relatif à la TVA et les finances publiques.
 
@@ -511,13 +511,13 @@ Source : Rapporteurs.
 
 Par ailleurs, pour que l’objectif d’amélioration de la compétitivité-prix soit atteint, ou, à tout le moins, pour maximiser l’effet de la mesure, d’autres critères doivent être pris en considération, comme l’indique le rapport particulier n°3 relatif à l’incidence économique de la TVA46 :
 
- le niveau d’ouverture de l’économie du pays initiant la dévaluation fiscale et de ses échanges commerciaux avec le reste du monde : moins une économie sera ouverte, plus l’effet potentiel de la mesure sera cantonné à un périmètre économique limité ;
+• le niveau d’ouverture de l’économie du pays initiant la dévaluation fiscale et de ses échanges commerciaux avec le reste du monde : moins une économie sera ouverte, plus l’effet potentiel de la mesure sera cantonné à un périmètre économique limité ;
 
- les effets des dévaluations fiscales sont sensibles à l’élasticité prix des exportations. À cet égard, si les difficultés rencontrées résident davantage dans un défaut de compétitivité hors prix que dans la compétitivité prix, alors les effets de la dévaluation fiscale seront limités 47 ;
+• les effets des dévaluations fiscales sont sensibles à l’élasticité prix des exportations. À cet égard, si les difficultés rencontrées résident davantage dans un défaut de compétitivité hors prix que dans la compétitivité prix, alors les effets de la dévaluation fiscale seront limités 47 ;
 
- le volume d’emplois pouvant être créé dépend, quant à lui, de l’élasticité de la substitution du travail au capital48 : si celle-ci est faible, on peut s’attendre à un effet réduit de la TVA sociale sur l’emploi ;
+• le volume d’emplois pouvant être créé dépend, quant à lui, de l’élasticité de la substitution du travail au capital48 : si celle-ci est faible, on peut s’attendre à un effet réduit de la TVA sociale sur l’emploi ;
 
- les effets des dévaluations fiscales dépendent également de la réaction des partenaires étrangers. En effet, les producteurs étrangers qui exportent vers les pays ayant effectué une dévaluation fiscale peuvent adopter des mesures qui viennent limiter, voire annuler, les effets économiques attendus de la mesure :
+• les effets des dévaluations fiscales dépendent également de la réaction des partenaires étrangers. En effet, les producteurs étrangers qui exportent vers les pays ayant effectué une dévaluation fiscale peuvent adopter des mesures qui viennent limiter, voire annuler, les effets économiques attendus de la mesure :
 
 [^46]: 46 GEAY, Charlotte, Rapport particulier n°3 relatif à l’incidence économique de la TVA, mai 2015 (partie 2.4). 47 À cet égard, il semblerait que l’augmentation du déficit de compétitivité de la France face à l’Allemagne entre 2000 et 2008 tiendrait à des facteurs « hors prix » (qualité des produits, image de marque, adaptation au marché local, étendue des réseaux de distribution). Voir BERTHOU, Antoine, EMLINGER, Charlotte, « Les mauvaises performances françaises à l’exportation: La compétitivité prix est-elle coupable ? », La Lettre du CEPII, n°313, septembre 2011. 48 CARBONNIER, Clément, « La TVA sociale peut-elle relancer l’économie ? », LIEPP PolicyBrief, n°1, janvier 2012.
 
@@ -529,7 +529,7 @@ Par ailleurs, pour que l’objectif d’amélioration de la compétitivité-prix
 
 -soit en mettant en œuvre des mesures de dévaluation fiscale de manière simultanée ;
 
- le mécanisme est davantage efficace s’il est réalisé au sein d’une union monétaire, comme la zone euro : cela permet d’éviter que les effets de la TVA sociale puissent être annulés par l’évolution des taux d’intérêt et des taux de change (appréciation de la monnaie du pays portant la mesure de TVA sociale).
+• le mécanisme est davantage efficace s’il est réalisé au sein d’une union monétaire, comme la zone euro : cela permet d’éviter que les effets de la TVA sociale puissent être annulés par l’évolution des taux d’intérêt et des taux de change (appréciation de la monnaie du pays portant la mesure de TVA sociale).
 
 Du fait du grand nombre de paramètres à intégrer, les différents modèles économiques mobilisés à ce jour aboutissent à des résultats prévisionnels qui différent fortement. Ainsi, à titre d’illustration, les évaluations relatives à la mise en œuvre de la TVA sociale en France aboutissent à des conclusions qui varient de manière importante selon les hypothèses retenues : celle-ci pourrait être destructrice nette d’emplois50 comme créatrice de 250 000 emplois51 (voir la partie 2.3 ci-après).
 
@@ -645,9 +645,9 @@ La revue de la littérature économique sur le sujet fait état, au global, et d
 
 Les études recensées dans ce domaine par Puglisi (2014) et présentées dans le tableau ci-dessous, qui sont basées sur l’hypothèse d’une baisse de cotisations sociales employeur à hauteur d’1 point de PIB compensée par une augmentation de la TVA pour un montant à due concurrence, font état :
 
- d’effets positifs mais réduits à court terme sur le PIB : de -0,1 point de PIB (pour la France) à + 1 point pour les pays du sud de l’Europe. En moyenne, l’effet positif se situerait entre + 0,1 et +0,3  point. L’effet sur le PIB à plus long terme paraît plus difficile à apprécier, les travaux présentant certes des fourchettes d’évaluations plus resserrés (+0,1 à +0,7 pour le seul Portugal), mais pas nécessairement cohérents (selon les études, pour un même pays ou une même zone géographique, l’augmentation du PIB à long terme peut être plus importante qu’à court terme, et inversement) ;
+• d’effets positifs mais réduits à court terme sur le PIB : de -0,1 point de PIB (pour la France) à + 1 point pour les pays du sud de l’Europe. En moyenne, l’effet positif se situerait entre + 0,1 et +0,3  point. L’effet sur le PIB à plus long terme paraît plus difficile à apprécier, les travaux présentant certes des fourchettes d’évaluations plus resserrés (+0,1 à +0,7 pour le seul Portugal), mais pas nécessairement cohérents (selon les études, pour un même pays ou une même zone géographique, l’augmentation du PIB à long terme peut être plus importante qu’à court terme, et inversement) ;
 
- concernant l’emploi, d’un effet limité à court terme pour un groupe de pays composé de l’Allemagne, l’Autriche, la France (+ 0,1/ +0,2), et un peu plus élevé pour un second groupe comprenant l’Italie (+ 0,7/+ 0,74), le Portugal (+0,2 /+ 0,9) et l’Espagne (+ 0,94). À long terme, comme pour le PIB, les études aboutissent à des résultats divergents (augmentation de l’effet positif par rapport à court terme, ou, à l’inverse, érosion du nombre d’emplois créés).
+• concernant l’emploi, d’un effet limité à court terme pour un groupe de pays composé de l’Allemagne, l’Autriche, la France (+ 0,1/ +0,2), et un peu plus élevé pour un second groupe comprenant l’Italie (+ 0,7/+ 0,74), le Portugal (+0,2 /+ 0,9) et l’Espagne (+ 0,94). À long terme, comme pour le PIB, les études aboutissent à des résultats divergents (augmentation de l’effet positif par rapport à court terme, ou, à l’inverse, érosion du nombre d’emplois créés).
 
 Selon Coupet et Renne (2008)64, l’effet positif à court terme sur l’emploi s’expliquerait par le fait qu’une baisse de cotisations sociales créé davantage d’emplois que n’en détruit une hausse de TVA. En revanche, l’effet à long terme serait quasi nul.
 
@@ -671,7 +671,7 @@ Source : Coupet et Renne (2008).
 <!-- entete-page: 30 -->
 <!-- pied-page: 30 -->
 
- de résultats beaucoup plus variables concernant l’effet sur la balance commerciale à court terme : seuls De Mooij et Keen (2012)65 concluent à une forte hausse des exportations, hausse d’ailleurs plus marquée au profit des États de l’OCDE membres de la zone euro (+ 4 points) que des autres (+ 2,8 points). Franco (2011)66 aboutit également à une hausse de + 4 points pour le Portugal. Les résultats de ces deux études sont issus de l’exploitation de données économétriques.
+• de résultats beaucoup plus variables concernant l’effet sur la balance commerciale à court terme : seuls De Mooij et Keen (2012)65 concluent à une forte hausse des exportations, hausse d’ailleurs plus marquée au profit des États de l’OCDE membres de la zone euro (+ 4 points) que des autres (+ 2,8 points). Franco (2011)66 aboutit également à une hausse de + 4 points pour le Portugal. Les résultats de ces deux études sont issus de l’exploitation de données économétriques.
 
 En revanche, les simulations fondées sur des modèles économiques théoriques présentent des résultats plus modestes, voire négatifs (- 0,54 pour l’Autriche à + 0,4 pour la France). En d’autres termes, l’exploitation des données ex post semblent constater de meilleurs résultats que ceux que donnent les modèles de simulation ex ante.
 
@@ -781,13 +781,13 @@ Hypothèse 1 - les entreprises répercutent l’intégralité de la baisse de co
 
 Dans le cadre des travaux du Haut conseil pour le financement de la protection sociale77 ont été simulées trois hypothèses de baisse du coût du travail compensée par trois mesures de financement :
 
- un allègement de 2 points des cotisations employeurs (soit 10 Md€) qui soit :  uniforme sur l’ensemble de l’échelle des salaires ;  concentré sur les salaires moyens avec un déplacement du point de sortie des allègements de 1,6 à 2,09 Smic en conservant une dégressivité linéaire ;  concentré sur les bas salaires avec un accroissement du taux d’exonération au voisinage du Smic de 7,4 points avec un déplacement du point de sortie de 1,6 à 1,75 Smic ;
+◆ un allègement de 2 points des cotisations employeurs (soit 10 Md€) qui soit : • uniforme sur l’ensemble de l’échelle des salaires ; • concentré sur les salaires moyens avec un déplacement du point de sortie des allègements de 1,6 à 2,09 Smic en conservant une dégressivité linéaire ; • concentré sur les bas salaires avec un accroissement du taux d’exonération au voisinage du Smic de 7,4 points avec un déplacement du point de sortie de 1,6 à 1,75 Smic ;
 
- un financement assuré par :  une hausse généralisée des prélèvements hors cotisations répartie selon la structure actuelle des impôts (prélèvement dit « générique ») ;  un relèvement du taux de CSG sur les revenus d’activité, du patrimoine et de remplacement ;  une hausse de TVA dont les paramètres ne sont pas précisés. Conformément aux données présentées dans le rapport particulier n°3 sur l’incidence économique de la TVA, une hausse de TVA d’un point de PIB exigerait un relèvement de 2 points de l’ensemble des taux applicables ou de 3 points du seul taux normal.
+◆ un financement assuré par : • une hausse généralisée des prélèvements hors cotisations répartie selon la structure actuelle des impôts (prélèvement dit « générique ») ; • un relèvement du taux de CSG sur les revenus d’activité, du patrimoine et de remplacement ; • une hausse de TVA dont les paramètres ne sont pas précisés. Conformément aux données présentées dans le rapport particulier n°3 sur l’incidence économique de la TVA, une hausse de TVA d’un point de PIB exigerait un relèvement de 2 points de l’ensemble des taux applicables ou de 3 points du seul taux normal.
 
 Dans les trois modèles utilisés, il est pris deux hypothèses :
 
- une répercussion dans les prix de la baisse de coût permise par les allègements, selon deux cas de figures : un ajustement spontané des prix non contraint d’une part et d’autre part une répercussion à hauteur de 50 % immédiatement et intégralement à un horizon de cinq ans ;
+• une répercussion dans les prix de la baisse de coût permise par les allègements, selon deux cas de figures : un ajustement spontané des prix non contraint d’une part et d’autre part une répercussion à hauteur de 50 % immédiatement et intégralement à un horizon de cinq ans ;
 
 [^76]: 76 HEYER, Eric, PLANE, Mathieu, TIMBEAU, Xavier, « Impact économique de la quasi TVA sociale », revue de l’OFCE, 2012. 77 Haut conseil du financement de la protection sociale. Point d’étape sur les évolutions du financement de la protection sociale. Éclairages IV et V, mars 2014.
 
@@ -795,7 +795,7 @@ Dans les trois modèles utilisés, il est pris deux hypothèses :
 <!-- entete-page: 36 -->
 <!-- pied-page: 36 -->
 
- un bouclage prix-salaires total à long terme (avec une simulation supplémentaire de l’hypothèse d’un effet de rattrapage de 50 % de la hausse des prix dans les salaires à horizon 5 ans pour un financement par la CSG).
+• un bouclage prix-salaires total à long terme (avec une simulation supplémentaire de l’hypothèse d’un effet de rattrapage de 50 % de la hausse des prix dans les salaires à horizon 5 ans pour un financement par la CSG).
 
 Les travaux du Haut conseil du financement de la protection sociale concluent à ce que le financement des allègements réduit sensiblement les effets de la mesure sur l’activité et l’emploi et cela quel que soit le prélèvement considéré. Tandis qu’une réduction des cotisations employeurs non financée induirait des effets positifs (à horizon 5 ans) sur l’économie et l’emploi s’étageant en fonction des modèles de +0,3 à +0,8 point de PIB et +134 000 à +214 000 emplois, l’incidence du financement de cet allègement divise par près de trois l’impact anticipé (0,1 point de PIB et + 43 000 emplois dans l’hypothèse d’un prélèvement « générique » ; +0,2 points de PIB et + 53 000 emplois dans l’hypothèse d’un financement par une hausse de TVA). Non compensé, l’allègement de cotisations sociales provoquerait une dégradation de -0,1 à -0,3 points de PIB sur le solde des administrations publiques (toujours à horizon 5 ans).
 
@@ -831,11 +831,11 @@ Source : Haut conseil du financement de la protection sociale. Mars 2014. Éclai
 
 L’impact macroéconomique de la mise en œuvre du crédit d’impôt pour la compétitivité et l’emploi79 (CICE) n’a pas fait encore l’objet d’évaluation ex post mais de simulations ex ante. Plane (2012)80 analyse que le CICE diminuerait de 2,6 % le coût du travail en moyenne, avec un effet plus fort sur le secteur de la construction (-3 %), l’industrie (-2,8 %) et un impact plus limité sur les services marchands (-2,4 %). La mesure conduirait à créer 152 000 emplois en 2018 :
 
- essentiellement via un effet de substitution du travail au capital (+ 128 000 emplois) ;
+◆ essentiellement via un effet de substitution du travail au capital (+ 128 000 emplois) ;
 
- l’effet de compétitivité permettrait en outre, à comportement inchangé de l’environnement international et en améliorant les parts de marché des entreprises à l’étranger, de créer 50 000 emplois dans le même horizon de temps (cinq ans) ;
+◆ l’effet de compétitivité permettrait en outre, à comportement inchangé de l’environnement international et en améliorant les parts de marché des entreprises à l’étranger, de créer 50 000 emplois dans le même horizon de temps (cinq ans) ;
 
- le financement de la mesure, qui n’est que partiel (la moitié du coût du dispositif) et intervient avec un décalage de douze mois, détruirait 26 000 emplois à horizon 2018.
+◆ le financement de la mesure, qui n’est que partiel (la moitié du coût du dispositif) et intervient avec un décalage de douze mois, détruirait 26 000 emplois à horizon 2018.
 
 La simulation repose sur l’hypothèse que l’incidence du dispositif serait partiellement captée pour restaurer les marges des entreprises, et donc non intégralement répercutée dans les prix (à hauteur de 40 % en 2013, 25 % en 2014 et 10 % au-delà).
 
@@ -884,13 +884,13 @@ Les simulations macro-économiques présentées concluent à ce que l’impact d
 
 Le financement d’une mesure d’allègement du coût du travail doit, pour donner effectivement lieu à un effet de substitution du travail au capital, reposer sur une assiette distincte de celle des cotisations sociales :
 
- il conviendrait pour cette raison d’écarter la TVA, qui exclut de son assiette les investissements (Artus, Sterdyniak, Villa, 1980) ;
+• il conviendrait pour cette raison d’écarter la TVA, qui exclut de son assiette les investissements (Artus, Sterdyniak, Villa, 1980) ;
 
- une augmentation uniforme des taux de contribution sociale généralisée (CSG) sur les différentes catégories de revenus qu’elle frappe permettrait d’élargir l’assiette du prélèvement aux revenus de remplacement et aux revenus du capital et aurait un impact sur la progressivité du système fiscal (Sterdyniak, 201282). Les simulations du Haut conseil pour le financement de la protection sociale produisent toutefois des résultats convergents dans l’hypothèse d’un financement par la TVA et dans l’hypothèse d’un financement par la CSG ;
+• une augmentation uniforme des taux de contribution sociale généralisée (CSG) sur les différentes catégories de revenus qu’elle frappe permettrait d’élargir l’assiette du prélèvement aux revenus de remplacement et aux revenus du capital et aurait un impact sur la progressivité du système fiscal (Sterdyniak, 201282). Les simulations du Haut conseil pour le financement de la protection sociale produisent toutefois des résultats convergents dans l’hypothèse d’un financement par la TVA et dans l’hypothèse d’un financement par la CSG ;
 
- le financement via de la fiscalité écologique remettrait en cause la pérennité de l’assiette du financement des prestations sociales dans l’hypothèse où, étant réellement dés-incitative, sa base fiscale s’érode progressivement ;
+• le financement via de la fiscalité écologique remettrait en cause la pérennité de l’assiette du financement des prestations sociales dans l’hypothèse où, étant réellement dés-incitative, sa base fiscale s’érode progressivement ;
 
- l’effet de substitution du travail au capital se réaliserait dans l’hypothèse d’un financement par une taxe portant sur le capital (Artus, Sterdyniak, Villa, 198083), soit spécifiquement (taxe sur l’investissement, taxe sur le capital en service, modification des règles d’amortissement), soit incidemment, via par exemple une montée en charge de la cotisation sur la valeur ajoutée des entreprises (CVAE), dont l’assiette repose sur la valeur ajoutée produite par l’entreprise après déduction des charges d’amortissement. Sterdyniak (2012) recommande ainsi de financer la suppression des cotisations patronales des branches famille et maladie par une augmentation de 8 points du taux de la CVAE (de 1,5 % à 9,8 %, pour un produit à terme de 110 Md€), ce qui exigerait toutefois une modification de l’affectation de son produit. Dans la simulation proposée par Artus, Sterdyniak, Villa (1980), une baisse de 5 points des cotisations sociales employeurs financée par une taxe sur l’investissement de 18,5 % conduirait à des gains d’emploi de 317 000 à 406 00084 à horizon six ans.
+• l’effet de substitution du travail au capital se réaliserait dans l’hypothèse d’un financement par une taxe portant sur le capital (Artus, Sterdyniak, Villa, 198083), soit spécifiquement (taxe sur l’investissement, taxe sur le capital en service, modification des règles d’amortissement), soit incidemment, via par exemple une montée en charge de la cotisation sur la valeur ajoutée des entreprises (CVAE), dont l’assiette repose sur la valeur ajoutée produite par l’entreprise après déduction des charges d’amortissement. Sterdyniak (2012) recommande ainsi de financer la suppression des cotisations patronales des branches famille et maladie par une augmentation de 8 points du taux de la CVAE (de 1,5 % à 9,8 %, pour un produit à terme de 110 Md€), ce qui exigerait toutefois une modification de l’affectation de son produit. Dans la simulation proposée par Artus, Sterdyniak, Villa (1980), une baisse de 5 points des cotisations sociales employeurs financée par une taxe sur l’investissement de 18,5 % conduirait à des gains d’emploi de 317 000 à 406 00084 à horizon six ans.
 
 [^82]: 82 Dans l’hypothèse du financement de la suppression de l’ensemble des cotisations patronales famille et maladie, au lieu d’augmenter de 14,3 points sur les seuls salaires, la CSG CRDS pourrait augmenter uniformément de 10,5 points sur l’ensemble des revenus, induisant des gains de pouvoir d’achat sur les salaires (moindre hausse de taux de 4.8 %) et une dégradation du pouvoir d’achat des pensions (hausse de taux de 11.3 %) et des revenus du patrimoine (hausse de taux de 12,4 %). La réforme aurait pour effet de renforcer la progressivité « par le haut » de la CSG (taux de 18,5 % au lieu de 8% sur les salaires, taux de 17,6 % au lieu de 7,1 % sur les pensions et taux de 26 % au lieu de 15,5 % sur les revenus du patrimoine). Henri STERDYNIAK, « Compétitivité, le choc illusoire…faut-il réformer le financement de la protection sociale ? », les notes de l’OFCE, n° 24, octobre 2012. 83 ARTUS, Patrick, STERDYNIAK, Henri, VILLA, Pierre, « Investissement, emploi et fiscalité », Économie et statistique, n°127, novembre 1980. 84 L’écart de l’ordre de 100 000 emplois entre les résultats simulés tient à l’incertitude concernant l’impact de la mesure sur la formation des prix ainsi que la durée de vie des équipements. Si les entreprises se réfèrent dans la fixation de leurs prix au coût de fonctionnement des équipements (soit la somme des coûts salariaux s’y rapportant sur la durée de vie de l’équipement, qui baisse en même temps que le coût du travail), les prix auront tendance à baisser ce qui permettrait des gains de compétitivité mais l’investissement subirait une influence dépressive. Si au contraire les entreprises se réfèrent au coût de développement (soit le prix d’acquisition initial, qui augmente avec la taxe, ainsi que les coûts salariaux s’y rapportant), les niveaux de prix ne devraient pas varier et, compte tenu du renchérissement relatif du capital, la durée de vie des équipements serait allongée de 6 mois environ (scénario le plus favorable).
 
@@ -990,7 +990,7 @@ Source : Rapport économique social et financier annexé à la LFI 2015. Donnée
 
 Au 1er janvier 2015, les cotisations sociales employeurs s’élèvent par exemple pour la catégorie des salariés à domicile à environ 42 points (cf. tableau 11). Au voisinage du Smic, le dispositif d’allègement général de cotisations sociales (dit allègement « Fillon ») permet une réduction maximum de cotisations sociale de 28,35 points (pour les employeurs de 20 salariés et plus). À cette mesure s’ajoutent :
 
- le Pacte de responsabilité et de solidarité qui a prévu que, jusqu’à 1,6 du Smic, le taux des cotisations patronales famille ne serait pas réévalué de 3,45 % à 5,25 % (-1,8 points). Cette « réduction » s’étendrait jusqu’à 3,5 Smic au 1er janvier 2016 ;  le CICE qui est assimilé à une prise en charge de 6 % de la masse salariale inférieure à 2,5 Smic. Le CICE se distingue d’un dispositif plus traditionnel d’exonération de cotisations sociales, eu égard au fait qu’il correspond à un crédit d’impôt, dont la créance est soldée avec un décalage d’un an par rapport à l’exercice de référence. Toutefois, certaines entreprises ont pu bénéficier dès 2013 d’une avance du CICE attendu en 2014. Ainsi, on peut estimer pour les besoins de cette analyse que la baisse du coût du travail qui en résulte est équivalente à 6 points de cotisation104. Au voisinage du Smic, le taux de cotisation s’élèverait ainsi à 11,45 points (voire 5,45 points après CICE) dont 5,25 points de cotisations famille et un reliquat de cotisations maladie, dont on estime traditionnellement qu’eu égard à la nature des prestations financées par ces branches, il n’est pas illégitime d’envisager un mode de financement plus large qu’une cotisation pesant exclusivement sur les revenus du travail.
+• le Pacte de responsabilité et de solidarité qui a prévu que, jusqu’à 1,6 du Smic, le taux des cotisations patronales famille ne serait pas réévalué de 3,45 % à 5,25 % (-1,8 points). Cette « réduction » s’étendrait jusqu’à 3,5 Smic au 1er janvier 2016 ; • le CICE qui est assimilé à une prise en charge de 6 % de la masse salariale inférieure à 2,5 Smic. Le CICE se distingue d’un dispositif plus traditionnel d’exonération de cotisations sociales, eu égard au fait qu’il correspond à un crédit d’impôt, dont la créance est soldée avec un décalage d’un an par rapport à l’exercice de référence. Toutefois, certaines entreprises ont pu bénéficier dès 2013 d’une avance du CICE attendu en 2014. Ainsi, on peut estimer pour les besoins de cette analyse que la baisse du coût du travail qui en résulte est équivalente à 6 points de cotisation104. Au voisinage du Smic, le taux de cotisation s’élèverait ainsi à 11,45 points (voire 5,45 points après CICE) dont 5,25 points de cotisations famille et un reliquat de cotisations maladie, dont on estime traditionnellement qu’eu égard à la nature des prestations financées par ces branches, il n’est pas illégitime d’envisager un mode de financement plus large qu’une cotisation pesant exclusivement sur les revenus du travail.
 
 Tableau 11 : Taux de cotisations sociales patronales – exemple d’un salarié du secteur de la
 
@@ -1045,9 +1045,9 @@ La maximisation des effets sur l’emploi de mesures supplémentaires d’allèg
 
 Comme évoqué dans le rapport particulier n°3 consacré à l’incidence économique de la TVA109, la littérature économique tend à recommander une fiscalité uniforme sur la consommation. Atkinson et Stiglitz (1976)110 ont ainsi montré qu’il n’est pas souhaitable de taxer les biens à des taux différenciés si une fiscalité progressive sur les revenus peut être mise en place sans aucune contrainte. Cette analyse montre que ni les arguments d’efficacité, ni les arguments redistributifs111, ne justifient une fiscalité différenciée selon les biens. Ce résultat repose sur deux arguments :
 
- d’une part, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité progressive (complétée éventuellement par des transferts sociaux ou de la fiscalité négative), qui cible explicitement les ménages modestes112 ;
+• d’une part, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité progressive (complétée éventuellement par des transferts sociaux ou de la fiscalité négative), qui cible explicitement les ménages modestes112 ;
 
- d’autre part, la modification des prix relatifs à la consommation conduit à éloigner l’équilibre de l’optimum de premier rang en modifiant la structure de la consommation des ménages, et donc celle de la production.
+• d’autre part, la modification des prix relatifs à la consommation conduit à éloigner l’équilibre de l’optimum de premier rang en modifiant la structure de la consommation des ménages, et donc celle de la production.
 
 Dans ces conditions, l’application d’un taux uniforme de TVA serait la méthode la plus efficace pour réduire les distorsions engendrées par l’introduction de la taxe, la mise en place de taux différenciés de TVA présentant davantage d’inconvénients que d’atouts, en particulier lorsque le caractère régressif de la TVA peut être compensé par d’autres mécanismes plus efficaces (progressivité des impôts directs ; prestations sociales).
 
@@ -1145,15 +1145,15 @@ Source : Rapporteurs
 
 L’efficacité économique théorique de taux différenciés serait envisageable dans un nombre limité de cas. Ainsi, l’application de taux réduits pourrait se justifier du point de vue économique :
 
- par la volonté de minimiser les pertes de bien-être engendrées par les taxes sur les biens et services. Ce cas de figure correspond simplement au constat de ce que les taxes sur certains biens occasionnent plus de distorsions que d'autres. L’analyse économique standard depuis Ramsey (1927) conduit donc à privilégier des taux de taxation de la consommation inversement proportionnels à l’élasticité-prix de la demande des produits visés ;
+• par la volonté de minimiser les pertes de bien-être engendrées par les taxes sur les biens et services. Ce cas de figure correspond simplement au constat de ce que les taxes sur certains biens occasionnent plus de distorsions que d'autres. L’analyse économique standard depuis Ramsey (1927) conduit donc à privilégier des taux de taxation de la consommation inversement proportionnels à l’élasticité-prix de la demande des produits visés ;
 
- sur les biens qui sont complémentaires au travail (transports, garde d’enfants, services à la personne, restauration collective d’entreprises), dans le but de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
+• sur les biens qui sont complémentaires au travail (transports, garde d’enfants, services à la personne, restauration collective d’entreprises), dans le but de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
 
 <!-- p. 55 -->
 <!-- entete-page: 55 -->
 <!-- pied-page: 55 -->
 
- dans les secteurs intensifs en main-d’œuvre : l’application de taux réduits peut chercher, en premier lieu, à favoriser le développement de l’emploi dans les secteurs concernés, avec, comme effet de second rang, une incitation à limiter la sous-déclaration du chiffre d’affaires, voire le travail au noir. C’est par exemple le cas des secteurs de la restauration ou du bâtiment : le taux de TVA applicable aux produits alimentaires à consommer sur place a en effet été abaissé à 5,5 % en 2009, puis relevé à 7 % (puis 10 % en 2014) lors de la création du taux intermédiaire. La baisse ciblée de la TVA apparaît ainsi très largement comme un substitut aux allégements de charges sectoriels. Telle est la logique qui a présidé à l’adoption d’une directive de l’UE en 1999 ;
+• dans les secteurs intensifs en main-d’œuvre : l’application de taux réduits peut chercher, en premier lieu, à favoriser le développement de l’emploi dans les secteurs concernés, avec, comme effet de second rang, une incitation à limiter la sous-déclaration du chiffre d’affaires, voire le travail au noir. C’est par exemple le cas des secteurs de la restauration ou du bâtiment : le taux de TVA applicable aux produits alimentaires à consommer sur place a en effet été abaissé à 5,5 % en 2009, puis relevé à 7 % (puis 10 % en 2014) lors de la création du taux intermédiaire. La baisse ciblée de la TVA apparaît ainsi très largement comme un substitut aux allégements de charges sectoriels. Telle est la logique qui a présidé à l’adoption d’une directive de l’UE en 1999 ;
 
 #### Encadré 8 : L’UE et la TVA sur les services à forte intensité de main-d’œuvre
 
@@ -1171,7 +1171,7 @@ En 1999, le Conseil a adopté la directive 1999/85/CE concernant la TVA sur les 
 
 Source : Site de la Commission.
 
- selon une logique « pigouvienne »119 qui attribue à la fiscalité le rôle de correcteur d’externalités et d’incitation à la modification des comportements. Comme l’indique le rapport particulier n°3 relatif à l’incidence économique de la TVA, « il peut apparaître justifié a priori de taxer moins les biens qui présentent un impact positif sur l’environnement (en France, par exemple les travaux d’amélioration de la performance énergétique réalisés dans des logements sont soumis au taux de TVA 5,5 % tandis que les autres travaux de rénovation sont taxés à 10 %) ».
+• selon une logique « pigouvienne »119 qui attribue à la fiscalité le rôle de correcteur d’externalités et d’incitation à la modification des comportements. Comme l’indique le rapport particulier n°3 relatif à l’incidence économique de la TVA, « il peut apparaître justifié a priori de taxer moins les biens qui présentent un impact positif sur l’environnement (en France, par exemple les travaux d’amélioration de la performance énergétique réalisés dans des logements sont soumis au taux de TVA 5,5 % tandis que les autres travaux de rénovation sont taxés à 10 %) ».
 
 [^119]: 119 PIGOU A., The Economics of Welfare, 1920.
 
@@ -1185,9 +1185,9 @@ Les taux réduits visent ainsi parfois, non pas l’efficacité économique, mai
 
 Concernant les baisses de TVA ciblées sur les secteurs d’activité intensifs en main d’œuvre, l’efficacité économique de cette mesure doit être appréciée à l’aune de deux questions :
 
- les baisses de TVA permettent-elles d'exploiter un canal de transmission à l'emploi plus efficace que ceux empruntés par les baisses de charges ?
+• les baisses de TVA permettent-elles d'exploiter un canal de transmission à l'emploi plus efficace que ceux empruntés par les baisses de charges ?
 
- le fait de cibler certains secteurs économiques, au motif que le recours aux baisses de charges ciblée sur un domaine d’activité spécifique est impossible pour des raisons juridiques, offre-t-il des avantages particuliers qui justifierait de rechercher une différenciation des taux de TVA ?
+• le fait de cibler certains secteurs économiques, au motif que le recours aux baisses de charges ciblée sur un domaine d’activité spécifique est impossible pour des raisons juridiques, offre-t-il des avantages particuliers qui justifierait de rechercher une différenciation des taux de TVA ?
 
 Les développements qui suivent tentent de répondre à ces question au travers de l’examen des objectifs assignés aux taux réduits de TVA applicables en France, ainsi que via l’étude des effets économiques des dépenses fiscales les plus importantes dans ce domaine121.
 
@@ -1205,9 +1205,9 @@ Les taux réduits et intermédiaires de TVA font l’objet d’une présentation
 
 Concernant plus spécifiquement la TVA, le critère de distinction entre les taux réduits considérés comme des dépenses fiscales et ceux qui ne le sont pas est défini de manière relativement flou par le rapport consacré à l’évaluation des voies et moyens (voir encadré ci-après). En effet, le critère posé est le suivant :
 
- ne sont pas assimilables à une dépense fiscale les taux réduits destinés à favoriser l’accès à un produit de base (logique redistributive et/ou d’équité orientée vers le consommateur) ;
+• ne sont pas assimilables à une dépense fiscale les taux réduits destinés à favoriser l’accès à un produit de base (logique redistributive et/ou d’équité orientée vers le consommateur) ;
 
- sont en revanche classés dans la catégorie des taux réduits les dépenses fiscales visant à soutenir un secteur d’activité (logique de subvention et d’aide des opérateurs économiques) ou à développer un comportement (logique incitative « pigouvienne »).
+• sont en revanche classés dans la catégorie des taux réduits les dépenses fiscales visant à soutenir un secteur d’activité (logique de subvention et d’aide des opérateurs économiques) ou à développer un comportement (logique incitative « pigouvienne »).
 
 #### Encadré 9 : Le critère de distinction entre les taux réduits et intermédiaires de TVA considérés comme des dépenses fiscales et ceux qui ne le sont pas
 
@@ -1292,11 +1292,11 @@ En réalité, l’examen des taux réduits de TVA montre que certains d’entre 
 
 L’application de cette typologie aux 23 dépenses fiscales précitées donne les résultats suivants pour l’année 2015 :
 
- huit d’entre elles obéissent à titre principal à un objectif économique, dont la TVA à taux réduit dans la restauration (2 490 M€ en 2015), sur les travaux de rénovation des logements (2 940 M€ en 2015), sur les services d’aides à la personne (170 M€ en 2015), ou encore ceux applicables à l’hôtellerie et aux « terrains de campings classés » ;
+• huit d’entre elles obéissent à titre principal à un objectif économique, dont la TVA à taux réduit dans la restauration (2 490 M€ en 2015), sur les travaux de rénovation des logements (2 940 M€ en 2015), sur les services d’aides à la personne (170 M€ en 2015), ou encore ceux applicables à l’hôtellerie et aux « terrains de campings classés » ;
 
- treize à un objectif principalement social, dont les taux réduits de TVA applicables aux médicaments remboursables (2 455 M€ en 2015), à certains biens spécifiques aux handicapés (760 M€ en 2015), à la restauration collective et aux cantines scolaires (775 M€ en 2015), ou encore ceux dont bénéficient le secteur du logement social ;
+• treize à un objectif principalement social, dont les taux réduits de TVA applicables aux médicaments remboursables (2 455 M€ en 2015), à certains biens spécifiques aux handicapés (760 M€ en 2015), à la restauration collective et aux cantines scolaires (775 M€ en 2015), ou encore ceux dont bénéficient le secteur du logement social ;
 
- deux à des objectifs environnementaux, dont le « taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans », créé en 2014, qui représente 98 % des dépenses de cette catégorie en 2015 (1 770 M€ sur 1 810 M€).
+• deux à des objectifs environnementaux, dont le « taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans », créé en 2014, qui représente 98 % des dépenses de cette catégorie en 2015 (1 770 M€ sur 1 810 M€).
 
 Tableau 14 : Ventilation par nature de l’objectif et par secteur d’activité des taux réduits de TVA
 
@@ -1331,11 +1331,11 @@ Si l’on regarde l’évolution de la structure des taux réduits de TVA depuis
 <!-- entete-page: 61 -->
 <!-- pied-page: 61 -->
 
- la part des taux réduits de TVA répondant à une logique économique de soutien sectoriel a baissé fortement (68 % en 2011, contre 44 % en 2015, correspondant à une baisse de 4,1 Md€ entre ces deux dates), tendance qui est la traduction de l’instauration d’un taux intermédiaire de 7 % à compter du 1er janvier 2012, augmenté à 10 % le 1er janvier 2014. À titre d’illustration, le coût de dépense fiscale associée à l’application d’un taux réduit puis intermédiaire dans la restauration est passé de 3,3 Md€ en 2011 à 2,5 Md€ en 2015, et de 5,8 Md€ à 2,9 Md€ pour les travaux de rénovation des logements ;
+• la part des taux réduits de TVA répondant à une logique économique de soutien sectoriel a baissé fortement (68 % en 2011, contre 44 % en 2015, correspondant à une baisse de 4,1 Md€ entre ces deux dates), tendance qui est la traduction de l’instauration d’un taux intermédiaire de 7 % à compter du 1er janvier 2012, augmenté à 10 % le 1er janvier 2014. À titre d’illustration, le coût de dépense fiscale associée à l’application d’un taux réduit puis intermédiaire dans la restauration est passé de 3,3 Md€ en 2011 à 2,5 Md€ en 2015, et de 5,8 Md€ à 2,9 Md€ pour les travaux de rénovation des logements ;
 
- une nouvelle catégorie de taux réduits de TVA s’affirme : celles répondant à des objectifs environnementaux, via principalement la création, en 2014, du taux de 5,5% pour les travaux d'amélioration de la qualité énergétique dans les logements (1,8 Md€ en 2015), mesure qui correspond, en réalité, au « verdissement » d’une partie du taux réduit général de TVA applicable, avant cette date, à la rénovation des logements ;
+• une nouvelle catégorie de taux réduits de TVA s’affirme : celles répondant à des objectifs environnementaux, via principalement la création, en 2014, du taux de 5,5% pour les travaux d'amélioration de la qualité énergétique dans les logements (1,8 Md€ en 2015), mesure qui correspond, en réalité, au « verdissement » d’une partie du taux réduit général de TVA applicable, avant cette date, à la rénovation des logements ;
 
- la part des dépenses fiscales relevant d’objectifs sociaux augmente à la fois en relatif (39 % en 2008 ; 44 % en 2015) et en absolu (4,6 Md€ en 2008 ; 6,8 Md€ en 2015), en raison principalement du plus que doublement de l’évaluation du coût du taux de TVA super-réduit applicable aux médicaments remboursables (1,1 Md€ en 2008 ; 2,5 Md€ en 2015) et de l’application de taux réduits au titre de travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur les logements sociaux et locaux (1 Md€ en 2008 ; 1,4 Md€ en 2015).
+• la part des dépenses fiscales relevant d’objectifs sociaux augmente à la fois en relatif (39 % en 2008 ; 44 % en 2015) et en absolu (4,6 Md€ en 2008 ; 6,8 Md€ en 2015), en raison principalement du plus que doublement de l’évaluation du coût du taux de TVA super-réduit applicable aux médicaments remboursables (1,1 Md€ en 2008 ; 2,5 Md€ en 2015) et de l’application de taux réduits au titre de travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur les logements sociaux et locaux (1 Md€ en 2008 ; 1,4 Md€ en 2015).
 
 Graphique 12 : Évolution du montant global des taux réduits de TVA définis comme des dépenses
 
@@ -1419,13 +1419,13 @@ l’essentiel dans le passage d’un taux réduit à 5,5 % avant 2012 à un taux
 
 Ces conclusions rencontrent une limite importante : l’incohérence du partage entre les taux de TVA réduits assimilés à des dépenses fiscales par rapport à ceux qui ne le sont pas. Il est en effet difficilement compréhensible que :
 
- le taux de TVA réduit applicable aux biens alimentaires ne soit pas assimilé à une dépense fiscale, alors que le taux super-réduit applicable aux médicaments remboursables est considéré comme une dépense fiscale, alors qu’il s’agit, comme l’alimentation, d’un bien de première nécessité ;
+• le taux de TVA réduit applicable aux biens alimentaires ne soit pas assimilé à une dépense fiscale, alors que le taux super-réduit applicable aux médicaments remboursables est considéré comme une dépense fiscale, alors qu’il s’agit, comme l’alimentation, d’un bien de première nécessité ;
 
- le taux de TVA réduit sur les transports publics ne soit pas considéré comme une dépense fiscale, alors que le taux de TVA réduit sur la restauration collective est défini comme étant une dépense fiscale, et que ces deux biens répondent en grande part à une même logique : en tant qu’il s’agit de biens qui sont complémentaires au travail, ce mesures doivent permettre de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
+• le taux de TVA réduit sur les transports publics ne soit pas considéré comme une dépense fiscale, alors que le taux de TVA réduit sur la restauration collective est défini comme étant une dépense fiscale, et que ces deux biens répondent en grande part à une même logique : en tant qu’il s’agit de biens qui sont complémentaires au travail, ce mesures doivent permettre de réduire les charges qui pèsent sur le travail, et donc d’augmenter l’offre de travail ;
 
- le taux de 2,10 % applicable aux publications de presse soit défini comme étant une dépense fiscale, et pas le taux réduit sur les livres, les ventes d’œuvres d’art et les entrées dans les salles de cinéma ;
+• le taux de 2,10 % applicable aux publications de presse soit défini comme étant une dépense fiscale, et pas le taux réduit sur les livres, les ventes d’œuvres d’art et les entrées dans les salles de cinéma ;
 
- les taux particuliers applicables à divers produits et services consommés ou utilisés en Corse soient définis comme étant des dépenses fiscales, et pas les taux de TVA applicables en outre-mer (par exemple, dans les départements de la Guadeloupe, de la Martinique et de la Réunion, le taux réduit s’élève à 2,1 % contre 5,5 % en métropole, et le taux normal à 8,5 %, contre 20 % en métropole).
+• les taux particuliers applicables à divers produits et services consommés ou utilisés en Corse soient définis comme étant des dépenses fiscales, et pas les taux de TVA applicables en outre-mer (par exemple, dans les départements de la Guadeloupe, de la Martinique et de la Réunion, le taux réduit s’élève à 2,1 % contre 5,5 % en métropole, et le taux normal à 8,5 %, contre 20 % en métropole).
 
 Si certains arguments de nature juridique permettent de justifier, ou à tout le moins, de comprendre certaines distinctions (par exemple, le fait que la réglementation européenne en matière de TVA ne s’applique pas à l’outre-mer), il n’en reste pas moins qu’il paraît indispensable de clarifier le paysage et la doctrine d’emploi des taux réduits et intermédiaires de TVA en France, notamment concernant la ligne de partage entre ceux qui sont assimilés à des dépenses fiscales et ceux qui ne le sont pas.
 
@@ -1510,11 +1510,11 @@ Source : DG Trésor (Trésor-Eco, mai 2015)
 
 Les trois premières sous-parties qui suivent (3.3, 3.4 et 3.5) visent à présenter des mesures de passage du taux normal au taux réduit répondant à des objectifs essentiellement économiques : la relance de la demande et l’augmentation de l’emploi. Il s’agit :
 
- la TVA réduite sur la restauration instaurée au 1er juillet 2009 ;
+• la TVA réduite sur la restauration instaurée au 1er juillet 2009 ;
 
- la TVA réduite sur les travaux d’entretien, d’aménagement et de rénovation des logements adoptée en 2000 ;
+• la TVA réduite sur les travaux d’entretien, d’aménagement et de rénovation des logements adoptée en 2000 ;
 
- le taux réduit sur les services à la personne également entré en vigueur en 2000.
+• le taux réduit sur les services à la personne également entré en vigueur en 2000.
 
 Les trois dernières sous-parties (3.6, 3.7 et 3.8) s’intéressent, quant à elles, à l’évaluation des effets économiques de taux réduits instaurés dans certains secteurs (santé, culture et logement social) pour d’autres motifs que le seul soutien à l’emploi ou au chiffre d’affaires des entreprises concernées : à savoir, faciliter l’accès à certains produits et services pour des raisons d’équité, de politique sociale ou de soutien aux revenus des ménages.
 
@@ -1578,9 +1578,9 @@ Les éléments théoriques présentés antérieurement (rapports particuliers n�
 
 Sur la base de ces considérations théoriques, plusieurs hypothèses sont susceptibles d’expliquer que la baisse du taux de TVA n’ait été que relativement faiblement répercutée dans les prix :
 
- la fonction d’élasticité de la demande au prix dans le secteur de la restauration, qui conditionne le sens de l’incidence fiscale, n’est pas précisément connue. Afin de maximiser, l’effet de la baisse des prix sur l’activité, le « contrat d’avenir » prévoyait que la répercussion intégrale de la baisse de TVA sur les prix ne concernait qu’une liste limitée de produits, et l’INSEE relève effectivement une assez grande hétérogénéité de la répercussion de la baisse de TVA en fonction des classes de produits (le taux de transmission est par exemple presque deux fois plus faible pour le poste boissons non alcoolisées que pour le poste cafés et autres boissons chaudes). Ces orientations préalables révèlent la difficulté à quantifier l’ampleur de la baisse de prix nécessaire pour créer une réaction de la demande compte tenu d’un effet de seuil (rigidité de la consommation à la variation des prix) qui rend in fine incertaine la réaction des agents à la baisse de prix ;
+• la fonction d’élasticité de la demande au prix dans le secteur de la restauration, qui conditionne le sens de l’incidence fiscale, n’est pas précisément connue. Afin de maximiser, l’effet de la baisse des prix sur l’activité, le « contrat d’avenir » prévoyait que la répercussion intégrale de la baisse de TVA sur les prix ne concernait qu’une liste limitée de produits, et l’INSEE relève effectivement une assez grande hétérogénéité de la répercussion de la baisse de TVA en fonction des classes de produits (le taux de transmission est par exemple presque deux fois plus faible pour le poste boissons non alcoolisées que pour le poste cafés et autres boissons chaudes). Ces orientations préalables révèlent la difficulté à quantifier l’ampleur de la baisse de prix nécessaire pour créer une réaction de la demande compte tenu d’un effet de seuil (rigidité de la consommation à la variation des prix) qui rend in fine incertaine la réaction des agents à la baisse de prix ;
 
- les professionnels du secteur de la restauration, qui disposent d’un pouvoir de marché dans la fixation des prix, évolueraient dans un marché de nature oligopolistique, les rendant moins sensibles à l’exigence d’une baisse de prix. Ainsi, le mark-up, qui mesure la tarification par rapport aux prix marginal de production, serait de 1.37134 dans le secteur de la restauration, contre 1.26 pour l’ensemble de l’économie (rapport de l’Assemblée nationale, Houel, 2010).
+• les professionnels du secteur de la restauration, qui disposent d’un pouvoir de marché dans la fixation des prix, évolueraient dans un marché de nature oligopolistique, les rendant moins sensibles à l’exigence d’une baisse de prix. Ainsi, le mark-up, qui mesure la tarification par rapport aux prix marginal de production, serait de 1.37134 dans le secteur de la restauration, contre 1.26 pour l’ensemble de l’économie (rapport de l’Assemblée nationale, Houel, 2010).
 
 [^134]: 134 Ce qui signifie que l’entreprise tarifie 37% au-dessus de son coût marginal de production.
 
@@ -1739,9 +1739,9 @@ La fourchette basse de cette évaluation initiale est en ligne avec les résulta
 
 Selon le rapport que la France a transmis à la Commission européenne en octobre 2002, la baisse ciblée de TVA aurait eu un effet globalement bénéfique :
 
- le secteur, avec une progression du chiffre d’affaires de près de 14% en valeur entre 1999 et 2001, aurait vu le nombre de ses salariés progresser de 8,6% entre 1998 et 2000. Et, entre 40 000 et 46 000 emplois auraient été créés, selon une estimation sur la base d’un ratio de chiffre d’affaires par emploi induit directement et indirectement. Une étude commanditée par la Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB), réalisée en 2005, a estimé, quant à elle, l’impact de la mesure à 52 800 emplois créés sur l’ensemble de l’économie, dont 39 000 dans le secteur du bâtiment 153 ;
+• le secteur, avec une progression du chiffre d’affaires de près de 14% en valeur entre 1999 et 2001, aurait vu le nombre de ses salariés progresser de 8,6% entre 1998 et 2000. Et, entre 40 000 et 46 000 emplois auraient été créés, selon une estimation sur la base d’un ratio de chiffre d’affaires par emploi induit directement et indirectement. Une étude commanditée par la Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB), réalisée en 2005, a estimé, quant à elle, l’impact de la mesure à 52 800 emplois créés sur l’ensemble de l’économie, dont 39 000 dans le secteur du bâtiment 153 ;
 
- 75 % de la baisse de TVA se serait répercutés dans les prix dans la période immédiatement postérieure à l’introduction de la mesure. À plus long terme néanmoins, certaines entreprises ont cherché à augmenter leurs marges, en relevant leurs prix hors taxe. Ce mouvement semble cependant avoir été relativement limité ;
+• 75 % de la baisse de TVA se serait répercutés dans les prix dans la période immédiatement postérieure à l’introduction de la mesure. À plus long terme néanmoins, certaines entreprises ont cherché à augmenter leurs marges, en relevant leurs prix hors taxe. Ce mouvement semble cependant avoir été relativement limité ;
 
 [^151]: 151 MIGAUD, Didier, Rapport relatif à la possibilité d’appliquer à titre expérimental un taux de TVA réduit sur les services à forte intensité de main d’œuvre, Assemblée nationale, mai 1999. 152 Annexe J – fiche n°309 – DF 730213 du Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, p.8. Il est indiqué dans ce document que la part des rémunérations dans le chiffre d’affaires du secteur de la construction s’élève à 27 % en 2007, contre 17 % sur l’ensemble du secteur marchand non agricole. 153 Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB), Impact sur l’économie française de la révision du taux de TVA applicable aux travaux d’entretien du logement, mai 2005.
 
@@ -1749,7 +1749,7 @@ Selon le rapport que la France a transmis à la Commission européenne en octobr
 <!-- entete-page: 76 -->
 <!-- pied-page: 76 -->
 
- si l’on rapporte le montant de la dépense fiscale à ces créations d’emplois, on parvient à un coût brut par emploi créé compris entre 110 000 € et 125 000 €.
+• si l’on rapporte le montant de la dépense fiscale à ces créations d’emplois, on parvient à un coût brut par emploi créé compris entre 110 000 € et 125 000 €.
 
 Cette méthode de calcul présente néanmoins une certaine fragilité et reste approximative : en effet, la croissance du chiffre d’affaires du secteur a également été favorisée par d’autres éléments conjoncturels favorables à l’accroissement de la demande (les conséquences des tempêtes de décembre 1999, et une conjoncture économique favorable). Par conséquent, l’intégralité de la hausse d’activité constatée dans le secteur du bâtiment ne peut être attribuée à la baisse de TVA.
 
@@ -1771,7 +1771,7 @@ La Commission européenne a établi un rapport de synthèse à partir des évalu
 
 Dans ce document critique, la Commission constatait que ;
 
- Il n’y avait « pas d’effets robustes sur l’emploi » au niveau européen, étant donné que seuls deux pays, la France et l’Italie, notaient un effet substantiel de la mesure dans ce domaine ;  le coût d’un emploi direct créé grâce à la mesure était très élevé ;  il n’avait pas été possible de démontrer que la mesure avait eu un effet de réduction de l’économie souterraine.
+• Il n’y avait « pas d’effets robustes sur l’emploi » au niveau européen, étant donné que seuls deux pays, la France et l’Italie, notaient un effet substantiel de la mesure dans ce domaine ; • le coût d’un emploi direct créé grâce à la mesure était très élevé ; • il n’avait pas été possible de démontrer que la mesure avait eu un effet de réduction de l’économie souterraine.
 
 Sur la base de ce constat, la Commission avait proposé d’utiliser prioritairement des baisses de charges sociales ciblées sur les bas salaires plutôt que de reconduire les expériences de taux réduits de TVA, les premières étant plus efficaces que les dernières en termes de création d’emplois : « calculée au niveau de l’Union européenne, pour un même coût budgétaire, une baisse des charges sur le travail crée 52% d’emplois de plus qu’une baisse du taux de TVA entièrement transmise dans les prix », selon le rapport de la Commission. Cependant, reconnaissant que la réglementation communautaire ne permet pas d’effectuer des baisses de charges sociales ciblées sur certains secteurs économiques, elle a conclu au fait que  la baisse ciblée de TVA dans certains secteurs (travaux immobiliers sur les logements, restauration….), même s’il ne s’agissait pas d’une mesure d’une efficacité optimale, pouvait, à défaut, continuer d’être envisagée.
 
@@ -1822,7 +1822,7 @@ La dépense fiscale associée à la TVA représente une part minoritaire du coû
 
 #### Encadré 12 : Dispositif fiscal au soutien de l’emploi dans le secteur des services à
 
-domicile  exonération de TVA des services rendus aux personnes physiques par les associations agréées en application de l’article L. 7232-1 du code du travail (1991)157 (575 M€, 8 000 bénéficiaires) ;  taux réduit de TVA pour les services d’aide à la personne fournis à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d’une dérogation à la condition d’activité exclusive selon l’article L. 7232-1 du code du travail, par des associations, des entreprises ou des organismes déclarés en application de l’article L. 7232-1-1 du même code et dont la liste est fixée par décret et taux de 5,5 % pour les prestations de service exclusivement liées aux gestes essentiels de la vie quotidienne des personnes âgées dépendantes et des personnes handicapées (2000)158 (170 M€, nombre de bénéficiaires indéterminé) ;  réduction d’impôt sur le revenu au titre de l’emploi, par les particuliers, d’un salarié à domicile pour les contribuables n’exerçant pas une activité professionnelle ou demandeurs d’emploi depuis moins de trois mois (1991)159 (1 670 M€, 2 314 240 ménages concernés) ;  crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois (2006)160 (1 980 M€, 1 556 368 ménages bénéficiaires) ;  exonérations de cotisations patronales pour les employeurs qui sont des particuliers fragiles (1987)161 (882,4 M€, 1 085 000 personnes exonérées) ;  possibilité laissée à l’employeur d’un salarié à domicile de cotiser sur une assiette forfaitaire (1991)162 ; à laquelle s’est substituée au 1er janvier 2014 une déduction forfaitaire de 0,75 € par heure de travail effectué qui s’impute sur la cotisation maladie, maternité, invalidité et décès163 ; (198 M€ ; 736 158 déclarants) ;  extension de l’exonération de cotisations patronales pour les organismes prestataires intervenant auprès de personnes fragiles (1999)164 (861,8 M€, 7 338 établissements déclarants) ;  aide du comité d’entreprise ou de l’entreprise pour le financement d’activités de services
+domicile ▪ exonération de TVA des services rendus aux personnes physiques par les associations agréées en application de l’article L. 7232-1 du code du travail (1991)157 (575 M€, 8 000 bénéficiaires) ; ▪ taux réduit de TVA pour les services d’aide à la personne fournis à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d’une dérogation à la condition d’activité exclusive selon l’article L. 7232-1 du code du travail, par des associations, des entreprises ou des organismes déclarés en application de l’article L. 7232-1-1 du même code et dont la liste est fixée par décret et taux de 5,5 % pour les prestations de service exclusivement liées aux gestes essentiels de la vie quotidienne des personnes âgées dépendantes et des personnes handicapées (2000)158 (170 M€, nombre de bénéficiaires indéterminé) ; ▪ réduction d’impôt sur le revenu au titre de l’emploi, par les particuliers, d’un salarié à domicile pour les contribuables n’exerçant pas une activité professionnelle ou demandeurs d’emploi depuis moins de trois mois (1991)159 (1 670 M€, 2 314 240 ménages concernés) ; ▪ crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois (2006)160 (1 980 M€, 1 556 368 ménages bénéficiaires) ; ▪ exonérations de cotisations patronales pour les employeurs qui sont des particuliers fragiles (1987)161 (882,4 M€, 1 085 000 personnes exonérées) ; ▪ possibilité laissée à l’employeur d’un salarié à domicile de cotiser sur une assiette forfaitaire (1991)162 ; à laquelle s’est substituée au 1er janvier 2014 une déduction forfaitaire de 0,75 € par heure de travail effectué qui s’impute sur la cotisation maladie, maternité, invalidité et décès163 ; (198 M€ ; 736 158 déclarants) ; ▪ extension de l’exonération de cotisations patronales pour les organismes prestataires intervenant auprès de personnes fragiles (1999)164 (861,8 M€, 7 338 établissements déclarants) ; ▪ aide du comité d’entreprise ou de l’entreprise pour le financement d’activités de services
 
 à domicile – CESU préfinancé, exclusion de l’assiette des cotisations et contributions sociales de l’aide versée par le comité d’entreprise ou l’entreprise, dans la limite de 1 830 € par an et par salarié bénéficiaire165 (303 M€ d’assiette exemptée).
 
@@ -2161,19 +2161,19 @@ Peut-être parce qu’elle s’est dissipée en inflation, cette aide n’est ce
 
 #### Encadré 14 : Exceptions à l’application du taux normal de TVA sur les biens et services
 
-culturels  taux super réduit de 2,1% applicable à la presse (170 M€) ;
+culturels ▪ taux super réduit de 2,1% applicable à la presse (170 M€) ;
 
- taux de 2,10% applicable aux droits d’entrée des 140 premières représentations de certains spectacles (60 M€) ;
+▪ taux de 2,10% applicable aux droits d’entrée des 140 premières représentations de certains spectacles (60 M€) ;
 
- taux de 10% sur les services de télévision compris dans une offre unique qui comporte l’accès à un réseau de communication ; taux de 7% (10% à compter du 1er janvier 2014) sur les abonnements souscrits pour recevoir des services de télévision (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
+▪ taux de 10% sur les services de télévision compris dans une offre unique qui comporte l’accès à un réseau de communication ; taux de 7% (10% à compter du 1er janvier 2014) sur les abonnements souscrits pour recevoir des services de télévision (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
 
- taux de 10 % sur les cessions de droits patrimoniaux, à l’exception de celles relatives aux œuvres cinématographiques (taux de 5,5%)(mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015 ) ;
+▪ taux de 10 % sur les cessions de droits patrimoniaux, à l’exception de celles relatives aux œuvres cinématographiques (taux de 5,5%)(mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015 ) ;
 
- taux réduit de 5,5% sur les livres (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
+▪ taux réduit de 5,5% sur les livres (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
 
- taux de 10% (avant 5,5%) sur les droits d’entrée dans les parcs zoologiques, les musées, les monuments, les expositions culturelles ; (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
+▪ taux de 10% (avant 5,5%) sur les droits d’entrée dans les parcs zoologiques, les musées, les monuments, les expositions culturelles ; (mesure non considérée comme une dépense fiscale, non chiffrée au PLF 2015) ;
 
- déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % (200 M€).
+▪ déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % (200 M€).
 
 Source : CPO. PLF2015 (voies et moyens II).
 
@@ -2412,7 +2412,7 @@ Tableau 27 : Dépenses fiscales associées à des taux réduits de TVA classées
 
 # ANNEXE N°2 : Bibliographie
 
- Références générales
+◆ Références générales
 
 ANDRADE, Philippe, CARRÉ, Martine et BÉNASSY-QUÉRÉ Agnès, « TVA et taux de marge: Une analyse empirique sur données d'entreprises », Économie et Prévisions, vol. 200-201 (2/3), 2014
 
@@ -2426,7 +2426,7 @@ GAUTIER, Erwan, LALLIARD, Antoine, « Quels sont les effets de l’inflation des
 
 LAFFÉTER, Quentin, PAK, Mathilde Élasticité des recettes fiscales au cycle économique : étude de trois impôts sur la période 1979-2013 en France, 2015, INSEE, document de travail
 
- Union européenne et comparaisons internationales
+◆ Union européenne et comparaisons internationales
 
 ALDERMAN, Harold, DEL NINNO, Carlo, Poverty Issues for Zero Rating Value-Added Tax in South Africa, Banque mondiale, Informal Discussion Paper Série,  n°19336, février 1999
 
@@ -2438,7 +2438,7 @@ OCDE, The Distributional Effects of Consumption Taxes in OECD Countries, Tax Pol
 
 S. GO, Delphin, KEARNEY, Marna, ROBINSON, Sherman, THIERFELDER, Karen, An analysis of South Africa’s Value Added Tax, Banque mondiale, Working Paper n°3671, août 2005
 
- TVA sociale et dévaluation fiscale
+◆ TVA sociale et dévaluation fiscale
 
 DE MOOIJ, Ruud, KEEN, Michael, Devaluation And Fiscal Consolidation : The VAT In Troubled Time, NBER Working Paper No. 17913, mars 2012
 
@@ -2452,7 +2452,7 @@ LANGOT, François, PATUREAU, Lise, SOPRASEUTH, Thepthida, Optimal Fiscal Devalua
 <!-- entete-page: 103 -->
 <!-- pied-page: 103 -->
 
-####  Les dévaluations fiscales et l’UE
+#### • Les dévaluations fiscales et l’UE
 
 ANNICCHIARICO, Barbara, DI DIO, Fabio, FELICI, Francesco, Fiscal Devaluation Scenarios : a Quantitative Assessment for the Italian Economy, février 2014
 
@@ -2472,7 +2472,7 @@ PEREIRA, Alfredo M., PEREIRA Rui M., RODRIGUES Pedro G., “On the Long-Term Imp
 
 PUGLISI, Laura, Fiscal Devaluations in the Euro Area : What has been done since the crisis ?, Taxation Papers, Working Paper n°47, Commission européenne, septembre 2014
 
-####  La TVA sociale en France
+#### • La TVA sociale en France
 
 ARTUS, Patrick, STERDYNIAK, Henri, VILLA, Pierre, « Investissement, emploi et fiscalité », Économie et statistique, n°127, novembre 1980
 
@@ -2498,13 +2498,13 @@ STERDYNIAK, Henri, « Compétitivité, le choc illusoire…faut-il réformer le 
 <!-- entete-page: 104 -->
 <!-- pied-page: 104 -->
 
-####  Sur le crédit d’impôt compétitivité-emploi (CICE)
+#### • Sur le crédit d’impôt compétitivité-emploi (CICE)
 
 PLANE, Mathieu « Évaluation de l’impact économique du CICE », Revue de l’OFCE, n°126, 2012
 
 PLANE, Mathieu, DUCOUDRÉ, Bruno, MADREC, Pierre, PÉLÉRAUX, Hervé, SAMPOGNARO, Raul, « France : reprise enfin ! Perspectives 2015-2016 pour l’économie française », Revue de l’OFCE, n 138, 2015
 
-####  Sur les exonérations de cotisations sociales
+#### • Sur les exonérations de cotisations sociales
 
 BUNEL, Mathieu, EMOND, Céline, L’HORTY, Yannick, 2012, « Évaluer les réformes des exonérations générales de cotisations sociales », Revue de l’OFCE, n°126, 2012
 
@@ -2512,11 +2512,11 @@ Note Trésor Eco « comment l’évolution des coûts salariaux unitaires en Fra
 
 LE CACHEUX, Jacques, « Pas de ‘TVA sociale’ mais une ‘CSG sociale’ ? » , OFCE, 23 juillet 2012. ASKENAZY, Philippe, »Un choc de compétitivité en baissant le coût du travail ? » ; Document de travail, CEPREMAPI, octobre 2012, commentaires additionnels en février 2013.
 
- Les taux de TVA réduits Conseil des impôts, La fiscalité dérogatoire : pour un réexamen des dépenses fiscales, XXIème rapport, septembre 2003 MIGAUD, Didier, Rapport relatif à la possibilité d’appliquer à titre expérimental un taux de TVA réduit sur les services à forte intensité de main d’œuvre, Assemblée nationale, mai 1999 Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011 (Voir l’annexe J qui compile les études particulières consacrées aux exonérations et taux réduits de TVA)
+◆ Les taux de TVA réduits Conseil des impôts, La fiscalité dérogatoire : pour un réexamen des dépenses fiscales, XXIème rapport, septembre 2003 MIGAUD, Didier, Rapport relatif à la possibilité d’appliquer à titre expérimental un taux de TVA réduit sur les services à forte intensité de main d’œuvre, Assemblée nationale, mai 1999 Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011 (Voir l’annexe J qui compile les études particulières consacrées aux exonérations et taux réduits de TVA)
 
- La TVA réduite et intermédiaire sur les travaux d’entretien et de rénovation des logements Commission européenne, Expérience de l’application d’un taux de TVA réduit sur certains services à forte intensité de main d’œuvre, Rapport  de la Commission au Conseil et au Parlement européen (COM 309), 2003 Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB), Impact sur l’économie française de la révision du taux de TVA applicable aux travaux d’entretien du logement, mai 2005 Conseil des prélèvements obligatoires, Rapport particulier «Entreprises et niches fiscales et sociales : des dispositifs dérogatoires nombreux », octobre 2010
+• La TVA réduite et intermédiaire sur les travaux d’entretien et de rénovation des logements Commission européenne, Expérience de l’application d’un taux de TVA réduit sur certains services à forte intensité de main d’œuvre, Rapport  de la Commission au Conseil et au Parlement européen (COM 309), 2003 Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB), Impact sur l’économie française de la révision du taux de TVA applicable aux travaux d’entretien du logement, mai 2005 Conseil des prélèvements obligatoires, Rapport particulier «Entreprises et niches fiscales et sociales : des dispositifs dérogatoires nombreux », octobre 2010
 
-####  La TVA réduite dans la restauration
+#### • La TVA réduite dans la restauration
 
 BUNEL, Mathieu, L’HORTY, Yannick, Les effets des aides publiques aux hôtels cafés restaurants et leurs interactions : une évaluation sur micro-données d’entreprises, Centre de l’étude de l’emploi, décembre 2011 LAFFÉTER, Quentin, SILLARD, Patrick, « L’addition est-elle moins salée ? La réponse des prix à la baisse de TVA dans la restauration en France », INSEE, Direction des statistiques démographiques et sociales, n°F1404, mai 2014 QUANTIN, Simon, ROBIN, Marina, ACCARDO, Jérôme, « Évaluation de l’impact de la baisse du taux de TVA de juillet 2009 sur le prix de production des unités légales de restauration » ; document de travail E2015/02, INSEE, mars 2015
 

@@ -848,13 +848,13 @@ Le modèle utilisé pour les évaluations s’appuie sur la maquette réalisée 
 
 Les principales hypothèses retenues sont :
 
- Un taux d’actualisation égal à 0,55 % (avec des variantes à 0,00 %, 1,00 % et 1,50 %) ;
+➢ Un taux d’actualisation égal à 0,55 % (avec des variantes à 0,00 %, 1,00 % et 1,50 %) ;
 
- Une mortalité supposée identique à la mortalité générale de la population française
+➢ Une mortalité supposée identique à la mortalité générale de la population française
 
 telle qu’elle ressort des dernières études prospectives de l’Institut national de la statistique et des études économiques (Insee) ;
 
- La fermeture du régime à partir de 2028 (absence de nouveaux recrutements) pour
+➢ La fermeture du régime à partir de 2028 (absence de nouveaux recrutements) pour
 
 l’estimation du besoin de financement actualisé.
 
@@ -1505,7 +1505,7 @@ C’est pourquoi le régime additionnel de la fonction publique a été instaur�
 
 Le RAFP est un régime de retraite en points, géré en répartition intégralement provisionnée41. Son fonctionnement et celui de l’ERAFP sont régis par le décret n° 2004-569 du 18 juin 2004 et par l’arrêté du 26 novembre 2004. Les engagements de retraite de l’ERAFP sont provisionnés à son passif, et sont couverts par des actifs financiers pour un montant équivalent afin de garantir le versement futur des prestations.
 
- L’assiette et les cotisations
+▪ L’assiette et les cotisations
 
 L’assiette de cotisation du RAFP est constituée par les éléments de rémunération de toute nature qui n’entrent pas dans le calcul de la pension principale (indemnités, primes, heures supplémentaires et autres rémunérations accessoires). Elle est toutefois plafonnée à 20 % du traitement indiciaire brut total perçu par le fonctionnaire au cours d’une année civile42.
 
@@ -1513,7 +1513,7 @@ Le taux global de cotisation est fixé à 10 % du montant de l’assiette, répa
 
 Les cotisations acquittées au régime sont converties en points, et ceux-ci sont enregistrés pendant la carrière sur le compte individuel de retraite (CIR) de chacun des 4,5 millions de cotisants.
 
- Les prestations
+▪ Les prestations
 
 La retraite additionnelle est servie sous forme de rente. Cependant, pour les bénéficiaires qui ont acquis un faible nombre de points (inférieur à 5 125 points), cette retraite est servie sous la forme d’un capital unique.
 
@@ -1536,13 +1536,13 @@ Le régime additionnel est un régime entièrement contributif, et qui comporte 
 
 ###### 2) Gestion, gouvernance et pilotage du régime
 
- L'établissement public gestionnaire du régime
+▪ L'établissement public gestionnaire du régime
 
 L’ERAFP, établissement public à caractère administratif, assure la gestion du régime (cf. article 16 du décret du 18 juin 2004) : il pilote l’investissement en placements financiers44 de l’actif du régime, produit les projections actuarielles nécessaires au pilotage technique du régime45, veille au bon versement des prestations aux bénéficiaires dans le respect du cadre juridique du régime, défend celui-ci en justice, assure le fonctionnement de la gouvernance, et tient les comptes du régime en recettes comme en dépenses.
 
 Il est doté d’un agent comptable nommé par les ministres de tutelle et d’un plan comptable adapté. Il est soumis au cadre budgétaire et comptable fixé par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). Il est également soumis au contrôle général économique et financier de l'État (désignation d’un contrôleur budgétaire).
 
- Activité du conseil d'administration de l’établissement
+▪ Activité du conseil d'administration de l’établissement
 
 Le conseil d'administration est composé de 19 membres : huit représentants titulaires des bénéficiaires cotisants, huit représentants titulaires des employeurs des trois fonctions publiques et trois personnalités qualifiées.
 
@@ -1576,7 +1576,7 @@ Ces comités se réunissent avant les séances du conseil d’administration pou
 
 Au cours de l’année 2011, le conseil d’administration a décidé de la création d’un bureau, compétent pour suivre, entre deux séances du conseil, les affaires de l’établissement et se faire rendre compte par le directeur de sa gestion. Ce bureau comprend huit membres : le président, le vice-président, les présidents des comités spécialisés et deux administrateurs désignés par le conseil comme membres du bureau.
 
- La tutelle de l'établissement
+▪ La tutelle de l'établissement
 
 L'établissement est placé sous la tutelle conjointe du ministre chargé de la fonction publique, du ministre chargé du budget, du ministre chargé de l’économie et du ministre chargé de la sécurité sociale. Ces ministres désignent par arrêté conjoint un commissaire du Gouvernement qui représente l'État au conseil d'administration.
 
@@ -1587,7 +1587,7 @@ Les délibérations du conseil d'administration deviennent exécutoires en l'abs
 <!-- p. 56 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 56 -->
 
- La gestion administrative
+▪ La gestion administrative
 
 La gestion administrative du régime est déléguée à la Caisse des Dépôts et Consignations (CDC) ; elle comprend le recouvrement des cotisations auprès des employeurs publics, l’enregistrement des points sur les comptes individuels retraite (CIR) des affiliés, la liquidation des droits acquis auprès du régime au moment du départ en retraite (c’est-à-dire le calcul de leur prestation), et l'information des affiliés. La CDC assure également le versement des prestations du RAFP aux pensionnés de la CNRACL (retraités de la FPT-FPH), tandis que le paiement aux pensionnés du régime des pensions civiles et militaires de retraite est effectué par le Service des retraites de l’État (SRE), qui fait partie de la DGFiP.
 
@@ -1595,7 +1595,7 @@ Une convention d’objectifs et de gestion (COG), conclue entre l’ERAFP et la 
 
 Figure 21 : Le partage des responsabilités à l’ERAFP
 
-Les quatre ministres de tutelle, mobilisant :  Le commissaire du Gouvernement  Les directions ministérielles assurant le rôle de tutelle  Le contrôleur budgétaire
+Les quatre ministres de tutelle, mobilisant : ➢ Le commissaire du Gouvernement ➢ Les directions ministérielles assurant le rôle de tutelle ➢ Le contrôleur budgétaire
 
 ###### ERAFP
 
@@ -1633,7 +1633,7 @@ DGFiP (SRE)
 
 Source : Rapport annuel de l’ERAFP
 
- Les règles prudentielles
+▪ Les règles prudentielles
 
 La règlementation du régime impose que les engagements du régime, définis comme la valeur actuelle probable des droits acquis par les bénéficiaires, soient intégralement couverts par des actifs.
 
@@ -1646,7 +1646,7 @@ La politique de placement de l'établissement est déterminée, par catégorie d
 
 La gestion des actifs autres que les obligations d’État est déléguée à des sociétés de gestion ou à des entreprises d'investissement.
 
- La charte de pilotage des paramètres techniques du régime
+▪ La charte de pilotage des paramètres techniques du régime
 
 En décembre 2013, le conseil d’administration de l’ERAFP a adopté une charte de pilotage des paramètres techniques, qui lui permet de mesurer les conséquences de ses décisions sur l’équilibre de long terme du régime. Le suivi de la couverture des engagements repose désormais sur deux approches complémentaires, une approche comptable et une approche économique.
 
@@ -1725,7 +1725,7 @@ Le régime fonctionnant selon le principe de la répartition provisionnée, obli
 
 Malgré le contexte économique changeant (environnement de taux bas jusqu’en 2021, fortes variations des marchés actions) la politique de gestion prudente du régime et la politique de diversification de ses actifs lui a permis de maintenir un niveau de couverture de ses engagements au-dessus de 100 %.
 
- La projection financière du régime sur le long terme
+▪ La projection financière du régime sur le long terme
 
 Dans le cadre de la production du rapport annuel de l’année 2024, le conseil d’orientation des retraites (COR) a actualisé ses précédentes projections détaillées par régime pour l’ensemble des régimes de retraite, dont le RAFP.
 
@@ -1733,7 +1733,7 @@ L’ERAFP a projeté à horizon 2070 la provision mathématique du régime, qui 
 
 Selon les calculs de l’ERAFP, la provision mathématique du RAFP s’accroîtrait tout au long de la période de projection. Égale à 34 Md€ en 2023, elle atteindrait entre 443 Md€ en 207048.
 
- La gestion du régime
+▪ La gestion du régime
 
 La masse des cotisations encaissées au titre de l’année 2023 s’élève à 2,15 Md€49, en augmentation de +5,7% par rapport à 2022. Environ 43 000 employeurs ont cotisé en 2023 au titre du RAFP. Le nombre d’affiliés cotisants est d’environ 4,5 millions de fonctionnaires, répartis à peu près également entre la fonction publique d’État d’une part et les affiliés de la CNRACL (fonctions publiques territoriale et hospitalière) d’autre part.
 
@@ -1750,7 +1750,7 @@ En termes d’information aux assurés, les fonctionnaires en activité peuvent 
 
 Enfin, les charges de gestion du régime s’élèvent à 32,5 M€. Elles représentent 0,08 % de l’actif net et 1,52 % des cotisations collectées en 2023.
 
- Les placements
+▪ Les placements
 
 La politique de placement de l’ERAFP vise à garantir les droits acquis par les bénéficiaires, en veillant à assurer en permanence la couverture intégrale des engagements du régime et à permettre leur revalorisation dans la durée.
 
@@ -2425,11 +2425,11 @@ Réforme de 1993
 
 Réforme de 2007-2008 Réforme de 2014
 
- Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an  Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an)  Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
+▪ Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an ▪ Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an) ▪ Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
 
- Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensionssur les prix …)  Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
+▪ Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensionssur les prix …) ▪ Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
 
- Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973  Hausse des taux de cotisation et fiscalisationdes majorations de pensionsde 10% pour 3 enfants  Décalage de la date de rev alorisation des pensions d’avrilà octobre  Mise en place du compte pénibilité (secteur privé)  Elargissementdes périodes réputées cotiséespour le bénéficede la retraite anticipéepour longue carrière  Approfondissement du droit à l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
+▪ Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973 ▪ Hausse des taux de cotisation et fiscalisationdes majorations de pensionsde 10% pour 3 enfants ▪ Décalage de la date de rev alorisation des pensions d’avrilà octobre ▪ Mise en place du compte pénibilité (secteur privé) ▪ Elargissementdes périodes réputées cotiséespour le bénéficede la retraite anticipéepour longue carrière ▪ Approfondissement du droit à l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
 
 Plan de réforme
 
@@ -2447,11 +2447,11 @@ Réforme de 2010 Réforme de 2003
 
 Réforme de 2023
 
- Recul progressif de l’âge de départ en retraite : à partir du 1er juillet2011, l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à62 ans (en 2017)  Passage de l’âge du départ au taux plein de 65 ans à 67 ans  Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953  Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physiqueest égale ou supérieure à 10%  Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée  Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinctiondu dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarialde 7,85% à 10,55%).
+▪ Recul progressif de l’âge de départ en retraite : à partir du 1er juillet2011, l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à62 ans (en 2017) ▪ Passage de l’âge du départ au taux plein de 65 ans à 67 ans ▪ Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953 ▪ Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physiqueest égale ou supérieure à 10% ▪ Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée ▪ Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinctiondu dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarialde 7,85% à 10,55%).
 
- Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite.  Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite  Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général  Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études)  Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
+▪ Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite. ▪ Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite ▪ Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général ▪ Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études) ▪ Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
 
- Recul progressif de l’âge de départ en retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes)  Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965  Dispositif « carrières longues » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif  Extension de la retraite progressiv e à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi-retraite
+▪ Recul progressif de l’âge de départ en retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes) ▪ Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965 ▪ Dispositif « carrières longues » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif ▪ Extension de la retraite progressiv e à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi-retraite
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 84 -->
@@ -2460,7 +2460,7 @@ Réforme de 2023
 
 ###### 1) L’alignement de la durée d’assurance exigible pour le versement d’une retraite à taux plein des régimes de la fonction publique sur le régime général d’assurance vieillesse puis l’allongement de cette durée d’assurance de référence
 
- L’alignement entre 2003 et 2008 de la durée d’assurance de référence sur le régime général et la
+▪ L’alignement entre 2003 et 2008 de la durée d’assurance de référence sur le régime général et la
 
 ###### progression jusqu’en 2017 de la durée de référence transversale en lien avec l’espérance de vie
 
@@ -2487,7 +2487,7 @@ Tableau 32 : Durée d’assurance requise pour atteindre le taux plein, pour les
 | e s | trimestre |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
- La poursuite de la progression de la durée de référence
+▪ La poursuite de la progression de la durée de référence
 
 La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de 2017 cette répartition statistique des gains d’espérance de vie, pour inscrire une trajectoire de durée de référence dans le code de la sécurité sociale (article L. 161-17-3). À partir de la génération 1958 et jusqu’à la génération 1973, dans un souci de lisibilité et de prévisibilité pour les assurés et dans une logique de recherche de la viabilité financière du système de retraite français à long terme, la durée d’assurance de référence progresse régulièrement d’un trimestre toutes les trois générations. La loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 accélère cette progression : la durée d’assurance requise progresse d’un trimestre pour les générations nées entre le 1er septembre 1961 et le 31 décembre 1962, puis d’un trimestre supplémentaire par génération jusqu’à la génération 1965, pour laquelle elle atteindra 172 trimestres (soit 43 ans).
 
@@ -2688,7 +2688,7 @@ Si les règles juridiques encadrant le cumul emploi retraite des fonctionnaires 
 
 ###### 1) Les mesures de relèvement des bornes d’âge de la retraite se sont appliquées aux fonctionnaires
 
- Les relèvements successifs de l’âge d’ouverture des droits effectués par la loi du 9 novembre 2010 puis par la loi de financement rectificative de la sécurité sociale du 14 avril 2023.
+▪ Les relèvements successifs de l’âge d’ouverture des droits effectués par la loi du 9 novembre 2010 puis par la loi de financement rectificative de la sécurité sociale du 14 avril 2023.
 
 L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD), a été progressivement relevé de deux ans pour les assurés nés entre le 1er juillet 1951 et le 31 décembre 1954. Dans le cadre de la loi du 9 novembre 2010, le rythme du relèvement s’effectuait à raison de quatre mois par génération pour les fonctionnaires et les ouvriers de l’État appartenant aux catégories sédentaires. L’article 88 de la loi de financement de la sécurité sociale pour 2012 a accéléré le rythme de relèvement à raison de cinq mois par génération pour les assurés nés entre le 1er janvier 1952 et le 31 décembre 1954.
 
@@ -2752,7 +2752,7 @@ Agent de la catégorie active né… Age d’ouverture du droit
 
 avant le 01/07/1961 50 ans entre le 01/07/1961 au 31/12/1961 50 ans et 4 mois en 1962 50 ans et 9 mois en 1963 51 ans et 2 mois en 1964 51 ans et 7 mois entre 1965 et le 31/08/1971 52 ans entre le 1/09/1971 et le 31/12/1971 52 ans et 3 mois en 1972 52 ans et 6 mois en 1973 52 ans et 9 mois en 1974 53 ans en 1975 53 ans et 3 mois en 1976 53 ans et 6 mois en 1977 53 ans et 9 mois en 1978 54 ans
 
- Le relèvement de deux ans de la limite d’âge en 2010
+▪ Le relèvement de deux ans de la limite d’âge en 2010
 
 La réforme de 2010 a procédé à un relèvement de deux ans de la limite d’âge. Quelle que soit leur catégorie, la limite d’âge des fonctionnaires a alors connu la même évolution que l’AOD, à savoir un recul progressif de 2 ans (la limite d’âge est présentée en détail ci-après dans la section III.2.a).
 
@@ -2816,7 +2816,7 @@ La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA
 |  | 1963 ou après |  | 50 ans |  | 2013 et après |  | \+2 ans |  | 59 ans |  | 2022 |
 <!-- /tableau -->
 
- Le relèvement de deux ans de l’âge d’annulation de la décote opéré par la loi de 2010
+▪ Le relèvement de deux ans de l’âge d’annulation de la décote opéré par la loi de 2010
 
 Avant la loi de financement rectificative de la sécurité sociale pour 2023, l’évolution de l’âge d’annulation de la décote des fonctionnaires dépendait de celle de leur AOD et de leur limite d’âge (le principe de l’âge d’annulation de la décote est présenté ci-après dans la section « La décote »). En effet, la réforme de 2003 avait déjà prévu une première phase de relèvement progressif de l’âge d’annulation de la décote des fonctionnaires en fonction de l’année durant laquelle l’AOD était atteint et en fixant un écart dégressif par rapport à la limite d’âge (article 66 de la loi n° 2003-775 du 21 août 2003). Ces derniers paramètres ayant à nouveau évolué dans le cadre de la réforme de 2010, l’âge d’annulation de la décote en a fait de même.
 
@@ -2895,7 +2895,7 @@ La loi de financement de la sécurité sociale pour 2023 n’a pas augmenté l�
 
 En raison du recul progressif de l’âge d’ouverture des droits opérée par la loi du 14 avril 2023, l’écart fixé entre âge d’annulation de la décote et âge d’ouverture des droits va aller en se réduisant. Ainsi pour les sédentaires, cet écart va passer de 5 années pour les générations nées avant le 1er septembre 1961, à 3 années pour les générations nées en 1968. Il en va de même pour les actifs et super-actifs pour les générations concernées par l’augmentation de l’âge d’ouverture des droits. La réduction de cet écart permet ainsi de ne pas augmenter l’âge d’annulation de la décote qui demeure à 67 ans pour les sédentaires, 62 ans pour les actifs et 57 ans pour les super-actifs.
 
- L’augmentation de deux ans des durées de services effectifs exigées pour la catégorie active opérée par la loi de 2010.
+▪ L’augmentation de deux ans des durées de services effectifs exigées pour la catégorie active opérée par la loi de 2010.
 
 Les durées de services actifs effectifs exigées pour le bénéfice du départ anticipé au titre de la catégorie active (auparavant de 10, 15 ou 25 ans) ont été augmentées dans les mêmes conditions que l’âge d’ouverture des droits suite à la loi de novembre 2010 et à la loi de financement de la sécurité sociale pour 2012 (+4 mois pour les fonctionnaires qui atteignent entre le 1er juillet et le 31 décembre 2011 la durée requise antérieurement, puis +5 mois par génération pour les fonctionnaires qui atteignent cette durée à compter de 2012). Ainsi, depuis le 1er janvier 2015, elles sont de 12 ans lorsqu’elles étaient de 10 ans, de 17 ans lorsqu’elles étaient de 15 ans et de 27 ans lorsqu’elles étaient de 25 ans (cf. section III.2).
 
@@ -2910,7 +2910,7 @@ Cette dernière réforme a par ailleurs supprimé la clause d’achèvement, per
 <!-- p. 101 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 101 -->
 
- La décote
+▪ La décote
 
 Prévue à l’article L. 14 (alinéas I et II) du CPCMR, la décote est calculée en fonction du nombre de trimestres manquants pour atteindre soit l’âge d’annulation de la décote défini à l’article L. 14 bis du code susmentionné, soit la durée d’assurance nécessaire permettant d’obtenir le pourcentage maximum de la pension civile ou militaire (172 trimestres pour les sédentaires nés à compter de 1965) selon ce qui est le plus avantageux pour le pensionné. Les services effectués à temps partiel sont par ailleurs décomptés comme des services à temps plein pour le calcul de la durée d’assurance (à la différence du calcul de la durée des services et bonifications).
 
@@ -2953,7 +2953,7 @@ Ce mécanisme de décote est également applicable aux militaires dont la limite
 
 En revanche, pour les militaires dont la limite d’âge est inférieure à 57 ans ou pour les militaires dont la limite d’âge est supérieure ou égale à 57 ans mais qui sont mis à la retraite avant l’âge de 52 ans, un mécanisme particulier est prévu aux alinéas 2 et suivants du II de l’article L. 14 du CPCMR. La décote représente alors 1,25 % par trimestre manquant et est plafonnée à dix trimestres (soit un effet maximal de 12,5 %).
 
- La surcote
+▪ La surcote
 
 Un coefficient de majoration, pour les fonctionnaires civils, accroît le montant de la pension pour tout trimestre supplémentaire travaillé après le 1er janvier 2004 au-delà de l’âge d’ouverture des droits à retraite (64 ans pour les assurés nés à compter du 1er janvier 1968) et du nombre de trimestres nécessaires pour obtenir le pourcentage maximum de la pension (les trois conditions sont cumulatives).
 
@@ -2970,7 +2970,7 @@ Le dispositif de la surcote dans les régimes de la fonction publique est donc a
 
 Il est à noter que ce mécanisme de surcote n’est pas ouvert aux militaires, eu égard à leurs limites d’âge plus basses.
 
- La « surcote famille »
+▪ La « surcote famille »
 
 Le III de l’article 11 de la loi de financement rectificative de la sécurité sociale pour 2023 crée à l’article L. 14 du CPCMR, une surcote ouverte dès l’année précédant l’âge d’ouverture des droits des fonctionnaires sédentaires, lorsque celui-ci est égal ou supérieur à 63 ans, pour l’ensemble des fonctionnaires ayant bénéficié d’une bonification de durée de services ou d’une majoration de durée d’assurance au titre de la naissance, de l’adoption ou de l’éducation d’enfants89 et ayant acquis une durée d’assurance au moins égale à celle requise pour obtenir le taux plein.
 
@@ -3222,7 +3222,7 @@ Ce droit vise à permettre à chaque assuré de disposer d’informations pertin
 
 Le droit à l’information (DAI) constitue également un enjeu de gestion majeur pour les régimes, dans la mesure où sa mise en œuvre, en diminuant le nombre d’erreurs au cours des vagues d’information successives, devrait faciliter à terme la liquidation des pensions.
 
- Le GIP Union Retraite : structure de coordination du droit à l’information et de pilotage
+▪ Le GIP Union Retraite : structure de coordination du droit à l’information et de pilotage
 
 ###### des principaux projets de simplification du système de retraite
 
@@ -3294,7 +3294,7 @@ financement de la sécurité sociale et le Conseil d'orientation des retraites (
 
 L’EIG est adressée aux personnes âgées de 55 ans, puis tous les 5 ans jusqu’à leur départ en retraite.
 
- Le renforcement du droit à l’information
+▪ Le renforcement du droit à l’information
 
 La loi du 9 novembre 2010 portant réforme des retraites - dans son article 6 - complétée par le décret n° 2011-2073 du 30 décembre 2011, a renforcé le droit à l’information individuelle des assurés sur leur retraite.
 
@@ -3332,7 +3332,7 @@ Les régimes de retraite des fonctionnaires conservent des spécificités, en ra
 
 Les réformes engagées depuis 2003 ont progressivement aligné les conditions d’âge d’ouverture des droits sur celles du régime général (cf. partie III.1). Quelques spécificités demeurent pour certaines catégories de fonctionnaires, qui peuvent bénéficier de départs à la retraite anticipés (cf. partie III.3). En outre, à l’inverse des salariés affiliés au régime général, les fonctionnaires sont soumis à des limites d’âge au-delà desquelles ils sont, hors exception, mis à la retraite d’office.
 
- Âges d’ouverture des droits à pension de retraite
+▪ Âges d’ouverture des droits à pension de retraite
 
 Le bénéfice d’une pension du régime de la fonction publique est subordonné à une condition d’âge, fixée à l’article L. 24 du CPCMR.
 
@@ -3361,7 +3361,7 @@ accompli 27 ans de services effectifs pour les officiers ou 17 ans de services e
 <!-- p. 115 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 115 -->
 
- Limite d’âge dans les régimes de la fonction publique
+▪ Limite d’âge dans les régimes de la fonction publique
 
 La limite d’âge des fonctionnaires est régie par la section 1 « Limite d’âge » du chapitre VI du livre 5 du code général de la fonction publique (CGFP). Pour les fonctionnaires sédentaires, son article L. 556-1 la fixe à 67 ans.
 
@@ -3703,7 +3703,7 @@ Les majorations de durée d’assurance sont prévues aux articles L. 12 bis du 
 
 ###### 2) Les effets des bonifications et des majorations de durée d’assurance sur le calcul des pensions
 
-######  Effet des bonifications et des majorations sur le calcul de la durée d’assurance et sur la décote et la surcote
+###### ▪ Effet des bonifications et des majorations sur le calcul de la durée d’assurance et sur la décote et la surcote
 
 La durée d’assurance totalise la durée des services admissibles en liquidation à laquelle s’ajoutent les bonifications de durée de services et les majorations de durée d’assurance. Ainsi, les majorations de durée d’assurance et les bonifications constituent des attributions de périodes de temps non travaillées pour la durée d’assurance.
 
@@ -3714,7 +3714,7 @@ Les majorations de durée d’assurance et les bonifications réduisent l’éve
 <!-- p. 124 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 124 -->
 
-######  Effet sur le calcul du taux de liquidation des fonctionnaires
+###### ▪ Effet sur le calcul du taux de liquidation des fonctionnaires
 
 En application de l’article L. 13 du CPCMR et de l’article 16 du décret n° 2003-1306 du 26 décembre 2003, le calcul du taux de liquidation s’effectue en tenant compte de la durée des services et bonifications admissibles en liquidation (durée liquidable).
 
@@ -3732,7 +3732,7 @@ Elles ont pour objectif général d’augmenter les durées des carrières et d�
 
 Dans les deux cas, les nouveaux dispositifs adoptés visent à compenser les préjudices de carrière induits par les interruptions d’activité professionnelle ou les passages à temps partiel consécutifs à l’arrivée des enfants.
 
- Bonification d’une année pour les enfants nés ou adoptés avant le 1er janvier 2004
+▪ Bonification d’une année pour les enfants nés ou adoptés avant le 1er janvier 2004
 
 La bonification d’un an par enfant (articles L. 12 b du CPCMR et 15-2° du décret n°2003-1306 du 26 décembre 2003) est ouverte au titre des enfants nés ou adoptés avant le 1er janvier 2004, et a été étendue aux hommes dans les mêmes conditions qu’aux femmes. Dans la mesure où la bonification vise à compenser les incidences, préjudiciables à la carrière professionnelle des parents, liées à l’arrivée d’un enfant, elle est soumise à une condition d’interruption de l’activité professionnelle (congé de maternité, congé d’adoption, congé parental, congé de présence parentale ou disponibilité pour élever un enfant de moins de huit ans). L’interruption doit être au minimum de deux mois afin de caractériser l’existence d’un véritable préjudice de carrière. Depuis la loi du 9 novembre 2010 portant réforme des retraites (article 52), la bonification d’un an par enfant est étendue aux parents qui réduisent leur activité dans le cadre d’un temps partiel pour raison familiale.
 
@@ -3743,7 +3743,7 @@ La bonification d’un an par enfant (articles L. 12 b du CPCMR et 15-2° du dé
 
 La bonification est accordée à l’agent qui a réduit son activité dans le cadre d’un temps partiel de droit pour élever un enfant (article R. 13 du CPCMR, modifié par le décret n° 2010-1741 du 30 décembre 2010). Dans ce cas, la réduction d'activité est valable pour la bonification si la durée continue de service à temps partiel est d'au moins 4 mois pour une quotité de temps de travail de 50 %, 5 mois pour une quotité de 60 %, 7 mois pour une quotité de 70 %.
 
- Majoration de durée d’assurance d’un semestre et validation gratuite des périodes
+▪ Majoration de durée d’assurance d’un semestre et validation gratuite des périodes
 
 d’interruption pour les enfants nés à compter du 1er janvier 2004
 
@@ -3755,7 +3755,7 @@ S’agissant des enfants nés ou adoptés après le 1er janvier 2004, la bonific
 
 L’article L. 9 ter du CPCMR prévoit toutefois un mécanisme de coordination entre ces deux dispositifs : la majoration de durée d’assurance ne peut se cumuler avec la durée d’assurance validée à titre gratuit lorsque cette dernière est supérieure ou égale à six mois.
 
- Majoration de durée d’assurance des parents d’un enfant handicapé
+▪ Majoration de durée d’assurance des parents d’un enfant handicapé
 
 Les parents élevant à leur domicile un enfant handicapé de moins de 20 ans, dont l’invalidité est d’au moins 80 %, bénéficient d’une majoration de durée d’assurance d’un trimestre par période d’éducation de 30 mois, dans la limite de 4 trimestres (article L. 12 ter CPCMR ou l’article 21-II du décret n°2003-1306 du 26 décembre 2003).
 
@@ -3836,7 +3836,7 @@ Il convient de préciser que ce dispositif n’est valable que pour le temps de 
 
 ###### e) Les bonifications et majorations de durée d’assurance attribuées en proportion du temps de service accompli
 
- Bonification du cinquième
+▪ Bonification du cinquième
 
 Une bonification du « cinquième » du temps de service accompli est accordée, dans la limite de 5 années, aux militaires ayant réalisé au moins dix-sept ans de services effectifs ou ayant été rayés des cadres pour invalidité (L.12 i et R. 25-1 du CPCMR).
 
@@ -3848,7 +3848,7 @@ L’article 10 de la loi n° 2023-270 du 14 avril 2023 de financement rectificat
 
 Ces mesures sont applicables à l’ensemble des fonctionnaires de catégorie active et super active ; elles s’appliquent donc également à la majoration du dixième des personnels hospitaliers de catégorie active et à la bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut médico-légal (cf. infra).
 
- Majoration du dixième des personnels hospitaliers de catégorie active
+▪ Majoration du dixième des personnels hospitaliers de catégorie active
 
 En application de l’article 21-III du décret n° 2003-1306 du 26 décembre 2003, une majoration de durée d’assurance est attribuée au fonctionnaire hospitalier employé dont la limite d’âge est de 62 ans et qui remplit les conditions d’âge d’ouverture des droits à pension à compter du 1er janvier 2008.
 
@@ -3859,7 +3859,7 @@ En application de l’article 21-III du décret n° 2003-1306 du 26 décembre 20
 
 La majoration est fixée à 4 trimestres par période de 10 années de services effectifs. Le calcul se fait au prorata : la majoration de durée d'assurance est égale à 1/10e des services effectifs. La durée de cette majoration n'est pas limitée à un nombre maximum de trimestres.
 
- Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut
+▪ Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut
 
 médico-légal
 
@@ -5172,7 +5172,7 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 
 - 37,2 millions d’euros pour les pensions cristallisées en 2010 et revalorisées de l’indice et du point depuis le 1er janvier 2011 :
 
- 11,3 millions pour la revalorisation du point,  10,1 millions d’euros pour la revalorisation de l’indice,  15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
+▪ 11,3 millions pour la revalorisation du point, ▪ 10,1 millions d’euros pour la revalorisation de l’indice, ▪ 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 172 -->
@@ -7142,7 +7142,7 @@ Institution de retraite complémentaire des agents non titulaires de l’État e
 
 Vérification des droits acquis et calcul du montant de la retraite d'un assuré, préalable à sa mise en paiement. La liquidation intervient après que l'assuré a formulé sa demande de retraite. La liquidation de la pension intervient, pour les titulaires civils, dans les cas suivants :
 
- En cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ;  En cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires, 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ;  En cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ;  En cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ;  En cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ;  En cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012.
+• En cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ; • En cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires, 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ; • En cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ; • En cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ; • En cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ; • En cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012.
 
 ###### Limite d’âge
 

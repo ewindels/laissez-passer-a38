@@ -1024,15 +1024,15 @@ CSG, dans le cadre du rapport Impôt sur le revenu, CSG, quelles réformes ?, f�
 <!-- p. 33 -->
 <!-- entete-page: — 33 — -->
 
- Le revenu net imposable annuel est égal à 30 962 euros, soit un
+➢ Le revenu net imposable annuel est égal à 30 962 euros, soit un
 
 RFR de 27 866 euros (après déduction forfaitaire de 10 % pour frais professionnels). L’impôt sur le revenu à acquitter s’élève à 2 710 euros (1).
 
- Si la CSG était intégralement déductible, le revenu net imposable
+➢ Si la CSG était intégralement déductible, le revenu net imposable
 
 s’élèverait à 30 056 euros (la CRDS n’étant pas déductible), soit un RFR de 27 050 euros. L’impôt sur le revenu serait égal à 2 465 euros.
 
- Si la CSG n’était pas du tout déductible, le revenu net imposable
+➢ Si la CSG n’était pas du tout déductible, le revenu net imposable
 
 s’élèverait à 32 886 euros, soit un RFR de 29 597 euros. L’impôt sur le revenu serait égal à 3 229 euros.
 
@@ -1417,7 +1417,7 @@ LES REVENUS DU CAPITAL IMPACTÉS PAR LA MISE EN PLACE DU PFU
 | --- | --- | --- |
 | LE RÉGIME GÉNÉRAL |  |  |
 | › 1. Revenus du patrimoine mobilier : revenus de capitaux mobiliers (RCM) a. Dividendes liés à la détention d’une action b. Intérêts liés à la détention d’une obligation | – Imposition au barème de l’IR (depuis 2013) et prélèvements sociaux (PS) de 15,5 %, en année N + 1 – Prélèvement forfaitaire obligatoire (à la source) de 21 % en année N – Abattement de 40 % pour éviter la double imposition (au niveau de l’entreprise et de l’actionnaire) – Imposition au barème de l’IR (depuis 2013) et PS de 15,5 %, en année N + 1 – Prélèvement forfaitaire obligatoire (à la source) de 24 % en année N (sauf quand le revenu fiscal de référence est inférieur à 25 000 euros, ou 50 000 euros pour un couple) – Le prélèvement à la source à 24 % est libératoire du barème lorsque le montant total annuel des intérêts est inférieur à 2 000 euros | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
-| ›› 2. Revenus du patrimoine mobilier : plus-values mobilières | – Imposition au barème de l’IR (depuis le 1er janvier 2013) et PS de 15,5 %, en année N + 1 – Pas de prélèvement à la source – Deux abattements de la plus-value pour durée de détention :  Abattement de droit commun (50 % après deux ans, 65 % après huit ans)  Abattement renforcé pour les start up (50 % après un an, 65 % après quatre ans, 85 % après huit ans) – Un abattement fixe de 500 000 euros pour les dirigeants de PME partant à la retraite | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
+| ›› 2. Revenus du patrimoine mobilier : plus-values mobilières | – Imposition au barème de l’IR (depuis le 1er janvier 2013) et PS de 15,5 %, en année N + 1 – Pas de prélèvement à la source – Deux abattements de la plus-value pour durée de détention : • Abattement de droit commun (50 % après deux ans, 65 % après huit ans) • Abattement renforcé pour les start up (50 % après un an, 65 % après quatre ans, 85 % après huit ans) – Un abattement fixe de 500 000 euros pour les dirigeants de PME partant à la retraite | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
 | LES RÉGIMES PARTICULIERS |  |  |
 | › 1. Assurance-vie | – Prélèvement forfaitaire libératoire de 35 % (si le contrat a moins de quatre ans), de 15 % (entre quatre et huit ans) ou 7,5 % (plus de huit ans) au titre de l’IR – Prélèvement au titre des PS de 15,5 % – Possibilité d’opter pour le barème de l’IR lorsque cette imposition est plus avantageuse pour le redevable – Pour les contrats de plus de huit ans, le montant des gains contenus dans le rachat du contrat fait l’objet d’un abattement annuel de 4 600 euros pour une personne seule et 9 200 euros pour un couple (valable au PFL comme au barème) | Application du PFU aux gains liés à des rachats opérés à compter du 1er janvier 2018, liés à des versements opérés après le 27 septembre 2017, lorsque l’encours de l’ensemble des contrats du redevable est supérieur à 150 000 euros |
 | ›› 2. Épargne logement : comptes épargne logement (CEL) | – Exonération d’IR mais pas des PS de 15,5 % | Application du PFU aux nouveaux CEL ouverts à compter du 1er janvier 2018 |
@@ -4928,27 +4928,27 @@ Cependant, ce « mitage » doit être relativisé dans la mesure où de nombreus
 
 - l’encadrement strict de la déductibilité des charges financières :
 
- encadrement de la déductibilité des intérêts servis aux actionnaires et
+• encadrement de la déductibilité des intérêts servis aux actionnaires et
 
 aux entreprises liées ;
 
- outil de lutte contre les dispositifs hybrides ;
+• outil de lutte contre les dispositifs hybrides ;
 
- encadrement de la déductibilité des charges financières afférentes à
+• encadrement de la déductibilité des charges financières afférentes à
 
 l’acquisition de titres de participation ;
 
- plafonnement général à 3 millions d’euros de la déductibilité intégrale
+• plafonnement général à 3 millions d’euros de la déductibilité intégrale
 
 des charges financières nettes ;
 
 - restrictions des exonérations et quasi-exonérations :
 
- diminution de la quasi-exonération d’IS sur les plus-values de long
+• diminution de la quasi-exonération d’IS sur les plus-values de long
 
 terme réalisées lors de la cession de titres de participation, de 95 % à 88 % ;
 
- suppression de l’exonération totale des dividendes versés au sein d’un
+• suppression de l’exonération totale des dividendes versés au sein d’un
 
 groupe fiscalement intégré (création d’une quote-part de 1 %).
 
@@ -6801,13 +6801,13 @@ Le présent article, qui s’inscrit dans le cadre de la transformation du CICE 
 
 - il supprime, à compter de 2019, le CICE. À cet effet, le 2° de son I abroge :
 
- l’article 244 quater C du CGI, consacrant le CICE ;
+• l’article 244 quater C du CGI, consacrant le CICE ;
 
- les articles 199 ter C et 220 C du CGI, relatifs aux modalités de
+• les articles 199 ter C et 220 C du CGI, relatifs aux modalités de
 
 consommation du CICE pour les entreprises à l’IR et à l’IS ;
 
- le c du 1 de l’article 223 O du CGI, relatif aux modalités de
+• le c du 1 de l’article 223 O du CGI, relatif aux modalités de
 
 consommation du CICE dans le cadre des groupes fiscalement intégrés.
 
@@ -7569,11 +7569,11 @@ Sont concernés :
 
 - les mutuelles régies par le code de la mutualité :
 
- qui emploient moins de trente salariés lorsqu’elles pratiquent des
+• qui emploient moins de trente salariés lorsqu’elles pratiquent des
 
 opérations d’assurance et de capitalisation (régies par le livre II du code de la mutualité) ;
 
- sans condition d’effectif lorsqu’elles relèvent du livre III du code de la
+• sans condition d’effectif lorsqu’elles relèvent du livre III du code de la
 
 mutualité, c’est-à-dire lorsqu’elles pratiquent la prévention, l’action sociale et la gestion de réalisations sanitaires et sociales ;
 

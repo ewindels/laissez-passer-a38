@@ -203,19 +203,19 @@ Le schéma ci-dessus présente les deux sections et les modalités de déverseme
 
 La première section est principalement consacrée aux radars :
 
-Les recettes proviennent exclusivement d’une partie des
+✔Les recettes proviennent exclusivement d’une partie des
 
 amendes forfaitaires issues du contrôle automatisé.
 
-Les dépenses sont celles de l’unique programme de la
+✔Les dépenses sont celles de l’unique programme de la
 
 section, le programme 751 - Structures et dispositifs de sécurité routière, dont l’objet principal est la mise en œuvre de la politique de contrôle automatisé, mais également le traitement du fichier des permis de conduire.
 
 La seconde section a un objet moins bien défini dans ses recettes comme ses dépenses :
 
-Les recettes sont très majoritairement issues des amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, et des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (Pve) et très marginalement désormais par carnet à souche.
+✔Les recettes sont très majoritairement issues des amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, et des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (Pve) et très marginalement désormais par carnet à souche.
 
-Cette section comprend également une partie des recettes
+✔Cette section comprend également une partie des recettes
 
 issues des amendes forfaitaires radars, qui est désormais répartie entre les trois programmes de la section. La complexité de la répartition théorique des recettes au sein de la seconde section, accentuée par la nécessité de compenser les recettes de l’Etat dans la suite de la mise en œuvre de la réforme du stationnement et décrite dans la NEB 2019, est pérennisée en 20207. La diminution des recettes exécutées n’a cependant pas permis de respecter ce dispositif de compensation en 2020, répétant le constat déjà effectué en 2019.
 
@@ -224,7 +224,7 @@ issues des amendes forfaitaires radars, qui est désormais répartie entre les t
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-Les dépenses sont réparties entre trois programmes : le
+✔Les dépenses sont réparties entre trois programmes : le
 
 programme 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers, essentiellement consacré à la gestion du Pve ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’État.
 
@@ -664,9 +664,9 @@ Les sommes affectées au programme 754 sont attribuées aux communes et aux grou
 
 Le programme 754 effectue plusieurs répartitions de crédits au cours d’un même exercice :
 
-au printemps de l’année n pour la part du produit des amendes revenant aux communes et groupements au titre de l’année n-1. Ce calendrier a été modifié en 2020 en raison de la nécessité, imposée par la crise sanitaire, de consulter le comité des finances locales (CFL) sur la répartition : la première répartition a donc eu lieu en juillet 2020, ce qui a pu retarder la réalisation de certains projets ;
+✔au printemps de l’année n pour la part du produit des amendes revenant aux communes et groupements au titre de l’année n-1. Ce calendrier a été modifié en 2020 en raison de la nécessité, imposée par la crise sanitaire, de consulter le comité des finances locales (CFL) sur la répartition : la première répartition a donc eu lieu en juillet 2020, ce qui a pu retarder la réalisation de certains projets ;
 
-en novembre ou décembre de l’année n pour la part des amendes attribuée aux départements au titre de l’année n (64 M€ fixés par l’article 47 de la loi de finances initiale 2013). En 2020, cette répartition a été présentée au comité des finances locales du 1er décembre.
+✔en novembre ou décembre de l’année n pour la part des amendes attribuée aux départements au titre de l’année n (64 M€ fixés par l’article 47 de la loi de finances initiale 2013). En 2020, cette répartition a été présentée au comité des finances locales du 1er décembre.
 
 <!-- p. 43 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE « CONTROLE DE LA CIRCULATION -->
@@ -727,7 +727,7 @@ Placé sous la tutelle de la DSR, il voit cependant son activité se diversifier
 
 Les délégués à la sécurité routière, qui se sont succédé en 2020 ont exercé, comme les années précédentes, une tutelle rigoureuse de l’agence. Quatre réunions du conseil d’administration se sont tenues. Le contrat d’objectifs et de performance (COP) de l’agence établi pour la période 2016-2019 étant arrivé à échéance, un nouveau contrat a été adopté le 18 juin 2020. Il structure la démarche stratégique de l’ANTAI, sur la durée quadriennale 2020-2023, autour de quatre axes stratégiques :
 
- Axe 1 : Poursuivre la modernisation et la sécurisation de la chaine de traitement automatisé.  Axe 2 : Répondre aux nouveaux besoins de l’État et des collectivités publiques.  Axe 3 : Améliorer la relation de service dans un contexte de dématérialisation croissante.  Axe 4 : Garantir l’exemplarité budgétaire et opérationnelle de l’agence.
+✔ Axe 1 : Poursuivre la modernisation et la sécurisation de la chaine de traitement automatisé. ✔ Axe 2 : Répondre aux nouveaux besoins de l’État et des collectivités publiques. ✔ Axe 3 : Améliorer la relation de service dans un contexte de dématérialisation croissante. ✔ Axe 4 : Garantir l’exemplarité budgétaire et opérationnelle de l’agence.
 
 <!-- p. 45 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE « CONTROLE DE LA CIRCULATION -->
@@ -746,7 +746,7 @@ L’ANTAI représente 7,1 % des dépenses du CAS en 2020 (7,4 % en 2019).
 
 L’exécution des dépenses s’élève à 89,7 M€, en baisse par rapport à 2019, dans la continuité des constats effectués les années passées. Elle est surtout très inférieure au budget initial (157 M€) et au budget rectificatif voté en mars 2020 (146,7 M€). Quatre raisons principales expliquent cette situation :
 
-la baisse d’activité sur l’éditique, compte tenu de la crise sanitaire (- 20,6 M€) ; le report en 2021 du décaissement pour l’acquisition du centre national de traitement (CNT) de Rennes (- 24,1 M€), l’engagement ayant été effectué fin 2020 ; le non-engagement de la provision au titre des projets de la LOM (- 5 M€) ; le report en 2021 du renouvellement de la convention
+✔la baisse d’activité sur l’éditique, compte tenu de la crise sanitaire (- 20,6 M€) ; ✔le report en 2021 du décaissement pour l’acquisition du centre national de traitement (CNT) de Rennes (- 24,1 M€), l’engagement ayant été effectué fin 2020 ; ✔le non-engagement de la provision au titre des projets de la LOM (- 5 M€) ; ✔le report en 2021 du renouvellement de la convention
 
 tripartite ANTAI/DGPN/DGGN, relative à la prise en charge des frais de location des 12 772 nouveaux outils de verbalisation (NEO) (- 2,3 M€).
 

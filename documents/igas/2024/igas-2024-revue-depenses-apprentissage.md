@@ -103,9 +103,9 @@ En méthode, la mission s’est fondée sur une analyse des performances des dis
 
 ##### Tant en matière d’apprentissage qu’en matière de formation professionnelle, la mission constate une augmentation des prix unitaires portée principalement par l’État :
 
- le niveau des financements apportés par l’État a conduit à une augmentation du recours à ces dispositifs et, faute de mécanisme de régulation, à une hausse des prix facturés ;
+◆ le niveau des financements apportés par l’État a conduit à une augmentation du recours à ces dispositifs et, faute de mécanisme de régulation, à une hausse des prix facturés ;
 
- en comparaison des autres États ayant fait l’objet d’un parangonnage2, la France se singularise par un surfinancement public en comparaison du financement privé, en particulier venant des entreprises, alors même que les effets d’entrainement souhaités ont été obtenus, et que les entreprises comme les apprentis et salariés tirent un bénéfice direct des dispositifs.
+◆ en comparaison des autres États ayant fait l’objet d’un parangonnage2, la France se singularise par un surfinancement public en comparaison du financement privé, en particulier venant des entreprises, alors même que les effets d’entrainement souhaités ont été obtenus, et que les entreprises comme les apprentis et salariés tirent un bénéfice direct des dispositifs.
 
 S’agissant de l’apprentissage, entre 2018 et 2023, le nombre d’entrées en apprentissage a été multiplié par 2,7 en passant de 321 000 à 852 000, porté à 62 % par le développement de l’apprentissage dans l’enseignement supérieur, en particulier pour les formations supérieures à bac+2. L’observatoire français des conjonctures économiques (OFCE) estime que le coût complet des dispositifs d’apprentissage a été multiplié par 3,4 entre 2018 et 2022.
 
@@ -149,13 +149,13 @@ Enfin, s’agissant de la formation des demandeurs d’emploi, la dépense de fo
 
 Des mesures d’efficience peuvent être envisagées de manière ciblée pour limiter les recouvrements entre dispositifs de formation collective et favoriser les cofinancements : la dépense de formation des demandeurs d’emploi exécutée par France travail pourrait être mise à contribution selon des modalités à affiner avec l’opérateur, à hauteur de 80 à 100 M€. Plusieurs leviers pourraient être activés :
 
- recentrer la dépense sur le financement des formations individuelles et limiter les achats d’actions de formation conventionnées (AFC) et poursuivre la limitation des crédits alloués à la formation ouverte à distance (FOAD) ;
+◆ recentrer la dépense sur le financement des formations individuelles et limiter les achats d’actions de formation conventionnées (AFC) et poursuivre la limitation des crédits alloués à la formation ouverte à distance (FOAD) ;
 
- envisager un cofinancement des Opco aux nouvelles préparations opérationnelles à l’emploi individuelles (POEI), dont le nombre doit être amplifié et que les Opco pourront également activer ;
+◆ envisager un cofinancement des Opco aux nouvelles préparations opérationnelles à l’emploi individuelles (POEI), dont le nombre doit être amplifié et que les Opco pourront également activer ;
 
- réduire les financements de l’État aux Opco pour les préparations opérationnelles à l’emploi collectives (POEC) afin de limiter les coûts de coordination et les redondances entre les dispositifs ;
+◆ réduire les financements de l’État aux Opco pour les préparations opérationnelles à l’emploi collectives (POEC) afin de limiter les coûts de coordination et les redondances entre les dispositifs ;
 
- amplifier la démarche engagée par France travail d’orienter prioritairement les demandeurs d’emploi vers le CPF pour les actions individuelles de formation et déployer davantage d’abondements CPF par France travail.
+◆ amplifier la démarche engagée par France travail d’orienter prioritairement les demandeurs d’emploi vers le CPF pour les actions individuelles de formation et déployer davantage d’abondements CPF par France travail.
 
 <!-- p. 9 -->
 <!-- entete-page: Rapport -->
@@ -238,11 +238,11 @@ LA MISSION PRÉCONISE UN SCÉNARIO DE 1,5 MD€ D’ÉCONOMIES ET DE 421 M€
 
 Par lettre de mission du 9 novembre 2023, la Première ministre a confié à l’inspection générale des finances (IGF) et à l’inspection générale des affaires sociales (Igas) une mission de revue des dépenses de la formation professionnelle et de l’apprentissage, devant notamment examiner :
 
- l’efficience des outils de soutien à l’alternance et les évolutions pertinentes pour en assurer la pleine efficience, notamment les modalités d’un éventuel recentrage des primes à l’embauche des entreprises selon le niveau de diplômes, la taille de l’entreprise ou d’autres paramètres pertinents ;
+◆ l’efficience des outils de soutien à l’alternance et les évolutions pertinentes pour en assurer la pleine efficience, notamment les modalités d’un éventuel recentrage des primes à l’embauche des entreprises selon le niveau de diplômes, la taille de l’entreprise ou d’autres paramètres pertinents ;
 
- la dynamique des coûts unitaires de la formation professionnelle et les moyens de la maîtriser ;
+◆ la dynamique des coûts unitaires de la formation professionnelle et les moyens de la maîtriser ;
 
- la réorientation des financements vers une meilleure adéquation des offres de formation avec les besoins de main d’œuvre.
+◆ la réorientation des financements vers une meilleure adéquation des offres de formation avec les besoins de main d’œuvre.
 
 Un objectif central d’économies de 1,5 Md€ à atteindre dès 2025 a été fixé à la mission, incluant au plus 20 % de mesures de recettes et sans contrevenir aux objectifs quantitatifs d’entrées en apprentissage fixés par le gouvernement.
 
@@ -432,15 +432,15 @@ Enfin, les régimes socio-fiscaux conduisent à ce que les apprentis cotisent et
 
 La mission s’inscrit dans un contexte de fortes ambitions politiques autour de l’apprentissage et de l’emploi. Le Gouvernement s’est, en effet, fixé pour objectif d’atteindre, à horizon 2027 :
 
- le plein-emploi avec un taux de chômage de 5 % de la population active ;
+◆ le plein-emploi avec un taux de chômage de 5 % de la population active ;
 
- un million de nouveaux apprentis par an, objectif confirmé par le président de la République en janvier 2024.
+◆ un million de nouveaux apprentis par an, objectif confirmé par le président de la République en janvier 2024.
 
 Un objectif central d’économies de 1,5 Md€ ayant été fixé, la mission a priorisé l’analyse de l’apprentissage au sein des dispositifs d’alternance et les mesures ayant le moins d’effets sur les perspectives d’insertion professionnelle et d’employabilité des personnes, notamment les plus éloignées de l’emploi, à savoir :
 
- la réduction ou la suppression de surfinancements par rapport aux coûts effectivement constatés ;
+◆ la réduction ou la suppression de surfinancements par rapport aux coûts effectivement constatés ;
 
- le ciblage des dispositifs de soutien vers les publics pour lesquels ils sont les plus probants en matière de poursuite d’études et d’insertion professionnelle, en particulier les apprentis peu qualifiés et les petites et moyennes entreprises.
+◆ le ciblage des dispositifs de soutien vers les publics pour lesquels ils sont les plus probants en matière de poursuite d’études et d’insertion professionnelle, en particulier les apprentis peu qualifiés et les petites et moyennes entreprises.
 
 De nombreuses études9 soulignent, en effet, que si l’apprentissage a des effets positifs sur l’insertion professionnelle de tous les apprentis, la plus-value est plus marquée pour les bas niveaux de qualification et décroit avec le niveau de diplôme. L’enquête Génération 201710 met ainsi en évidence que la part de temps passé en emploi trois ans après la sortie de formation initiale était plus élevée de 17 points pour les diplômes de niveau 3 en apprentissage (CAP/BEP), et sans aucun écart pour les diplômes d’écoles d’ingénieur ou de commerce.
 
@@ -561,9 +561,9 @@ Un recentrage de la dépense pourrait aussi s’opérer en faveur des petites et
 
 Dans cet objectif, la mission a modélisé plusieurs scénarios :
 
- une simulation de l’exclusion du champ des aides à l’embauche des seules entreprises de plus de 1 000 salariés, compte tenu des projections d’évolution des effectifs d’apprentis jusqu’en 202515, permettrait une économie de 532 M€ en 2025. Placer ce seuil à 250 salariés, dans l’esprit de la loi du 5 septembre 2018, permettrait une économie de 851 M€ ;
+◆ une simulation de l’exclusion du champ des aides à l’embauche des seules entreprises de plus de 1 000 salariés, compte tenu des projections d’évolution des effectifs d’apprentis jusqu’en 202515, permettrait une économie de 532 M€ en 2025. Placer ce seuil à 250 salariés, dans l’esprit de la loi du 5 septembre 2018, permettrait une économie de 851 M€ ;
 
- une analyse recoupant les niveaux de qualification et les tailles d’entreprise permet d’évaluer des économies potentielles allant de 209 M€ (exclusion des entrées en apprentissage préparant un diplôme de niveau 7 (master) dans les entreprises de plus de 1 000 salariés), à 722 M€ en réservant les primes à l’embauche aux niveaux 3 (CAP/BEP) et 4 (bac) pour les entreprises de moins de 250 salariés.
+◆ une analyse recoupant les niveaux de qualification et les tailles d’entreprise permet d’évaluer des économies potentielles allant de 209 M€ (exclusion des entrées en apprentissage préparant un diplôme de niveau 7 (master) dans les entreprises de plus de 1 000 salariés), à 722 M€ en réservant les primes à l’embauche aux niveaux 3 (CAP/BEP) et 4 (bac) pour les entreprises de moins de 250 salariés.
 
 [^14]: 14 Rapport Igas-IGF, Modalités de financement des centres de formation des apprentis (CFA), juillet 2023.
 
@@ -640,11 +640,11 @@ Toutes choses égales par ailleurs, le résultat net dégagé par les CFA en 202
 
 Cette extrapolation, détaillée dans l’annexe n°2 relative aux NPEC, est toutefois soumise à plusieurs points d’attention liés à :
 
- la fiabilité de la comptabilité analytique des CFA avec une tendance pouvant aboutir à une sous-estimation par les CFA du résultat des activités de formation en apprentissage23 ;
+◆ la fiabilité de la comptabilité analytique des CFA avec une tendance pouvant aboutir à une sous-estimation par les CFA du résultat des activités de formation en apprentissage23 ;
 
- le délai de mise à disposition des données comptables 2023, ne permettant pas d’évaluer l’impact des baisses de NPEC avant l’été 2024 ;
+◆ le délai de mise à disposition des données comptables 2023, ne permettant pas d’évaluer l’impact des baisses de NPEC avant l’été 2024 ;
 
- certaines charges annexes des CFA ont progressé plus rapidement que le nombre d’apprentis et l’inflation cumulés, ce qui laisse supposer l’existence de gisements d’économies pouvant être exploités.
+◆ certaines charges annexes des CFA ont progressé plus rapidement que le nombre d’apprentis et l’inflation cumulés, ce qui laisse supposer l’existence de gisements d’économies pouvant être exploités.
 
 Dès lors, une nouvelle baisse des NPEC ne semble pas à exclure, sous réserve des travaux de la mission confiée à l’Igas en février 2024 sur la rénovation du mode de fixation des NPEC. En tout état de cause, toute évolution des NPEC devrait prendre en compte les dernières données comptables des CFA, notamment le résultat 2023, pour en assurer la soutenabilité.
 
@@ -683,9 +683,9 @@ Cette refonte fait l’objet d’une nouvelle mission Igas lancée en février 2
 
 L’ordre de grandeur de l’enjeu financier relatif à cette refonte a fait l’objet de premières évaluations à travers une modulation du NPEC pour les niveaux 6 (licence) et 7 (master), eu égard à :
 
- la plus-value plus modeste de l’apprentissage sur l’insertion professionnelle des apprentis sur ces niveaux ;
+◆ la plus-value plus modeste de l’apprentissage sur l’insertion professionnelle des apprentis sur ces niveaux ;
 
- des NPEC, en moyenne, plus élevés en particulier pour les diplômes de niveau 7 que pour les autres niveaux.
+◆ des NPEC, en moyenne, plus élevés en particulier pour les diplômes de niveau 7 que pour les autres niveaux.
 
 Les NPEC des niveaux 6 (licence) et 7 (master) représentent respectivement 40 % et 32 % du nombre total de NPEC mais ne concentrent respectivement que 18 % et 17 % des contrats.
 
@@ -869,11 +869,11 @@ Dans ce cadre, il peut être proposé de repositionner le rendement de la CSA à
 
 En considérant une stabilité du nombre de contrats d’insertion dans les entreprises, trois scénarios d’évolution paramétrique de la CSA peuvent être envisagés, conduisant à des hausses de rendement allant de 25 % à 50 % :
 
- un scénario bas de hausse de 25 % de tous les taux de CSA, soit un rendement supplémentaire estimé de 46 M€ (hausse de 25 % du rendement actuel de 185 M€) ;
+◆ un scénario bas de hausse de 25 % de tous les taux de CSA, soit un rendement supplémentaire estimé de 46 M€ (hausse de 25 % du rendement actuel de 185 M€) ;
 
- un scénario moyen de hausse de 40 % de tous les taux de CSA, soit un rendement supplémentaire estimé de 74 M€ (hausse de 40 % du rendement actuel de 185 M€) ;
+◆ un scénario moyen de hausse de 40 % de tous les taux de CSA, soit un rendement supplémentaire estimé de 74 M€ (hausse de 40 % du rendement actuel de 185 M€) ;
 
- un scénario haut de hausse de 50 % de tous les taux de CSA et donc de son rendement actuel, soit un rendement supplémentaire estimé de 93 M€ (hausse de 50 % du rendement actuel de 185 M€).
+◆ un scénario haut de hausse de 50 % de tous les taux de CSA et donc de son rendement actuel, soit un rendement supplémentaire estimé de 93 M€ (hausse de 50 % du rendement actuel de 185 M€).
 
 À l’échelle des entreprises redevables, l’impact annuel moyen par entreprise de ces scénarios pourrait s’élever entre 11 218 € et 22 435 €.
 
@@ -969,11 +969,11 @@ Les trois formations les plus demandées en 2023 ne sont pas certifiantes et rep
 
 Les actions financées par le CPF présentent un bilan contrasté37 :
 
- 57 % des certifications préparées dans le cadre du CPF ont été validées en 2021 : si le taux d’échec à l’examen est faible (7 %), le taux de non-présentation est élevé (37 %) ;
+◆ 57 % des certifications préparées dans le cadre du CPF ont été validées en 2021 : si le taux d’échec à l’examen est faible (7 %), le taux de non-présentation est élevé (37 %) ;
 
- 17 % des formations CPF sont suivies par des personnes ne déclarant ni objectif ni finalité professionnelle ; or, ces formations sans finalité professionnelle sont surreprésentées dans les taux d’abandon les plus élevés : 31 % des abandons concernent des formations sans finalité professionnelle en langues étrangères (16 % de l’ensemble des formations), 14 % concernent les formations en bureautique (9 % de l’ensemble) ;
+◆ 17 % des formations CPF sont suivies par des personnes ne déclarant ni objectif ni finalité professionnelle ; or, ces formations sans finalité professionnelle sont surreprésentées dans les taux d’abandon les plus élevés : 31 % des abandons concernent des formations sans finalité professionnelle en langues étrangères (16 % de l’ensemble des formations), 14 % concernent les formations en bureautique (9 % de l’ensemble) ;
 
- l’impact sur la trajectoire professionnelle est plus fort pour les demandeurs d’emploi que pour les salariés ; 15 % de l’ensemble des bénéficiaires et 27 % des demandeurs d’emploi au moment de l’inscription estiment que leur formation leur a permis de trouver ou retrouver un emploi.
+◆ l’impact sur la trajectoire professionnelle est plus fort pour les demandeurs d’emploi que pour les salariés ; 15 % de l’ensemble des bénéficiaires et 27 % des demandeurs d’emploi au moment de l’inscription estiment que leur formation leur a permis de trouver ou retrouver un emploi.
 
 Le coût unitaire moyen des actions CPF a augmenté de 16 % entre 2020 et 2022 en raison d’une hausse de 63,5 % du prix horaire, alors même que la durée des formations a diminué de 75 à 53 heures sur la période. Ces coûts sont notamment plus élevés pour les formations inscrites au RNCP et augmentent selon la catégorie socio-professionnelle (CSP) (1 768 € pour un cadre contre 1 558 € en moyenne) ou avec l’âge du bénéficiaire.
 
@@ -1049,9 +1049,9 @@ Source : France compétences.
 
 La mission estime que sans chercher à limiter les formations éligibles au CPF, une meilleure utilisation au bénéfice du parcours professionnel de l’usager39 et une meilleure orientation des usagers vers des formations certifiantes apparaissent pertinentes, tant pour garantir une meilleure efficacité des dispositifs (taux d’abandon, formations professionnalisantes) que pour assurer la viabilité économique du financement du CPF. Cette responsabilisation des usagers peut notamment passer par la mise en place d’un ticket modérateur. Toutefois, celle-ci entrainera deux effets antagonistes en termes de dépense :
 
- un renoncement à la formation (taux de chute sur le nombre de dossiers déposés) ;
+◆ un renoncement à la formation (taux de chute sur le nombre de dossiers déposés) ;
 
- une augmentation des prix de formations, les organismes de formation anticipant la mise en place du ticket modérateur par une hausse identique au montant du ticket.
+◆ une augmentation des prix de formations, les organismes de formation anticipant la mise en place du ticket modérateur par une hausse identique au montant du ticket.
 
 Ainsi, sur la base des montants et du nombre de dossiers de 2023, la mission a réalisé plusieurs simulations afin de tester les potentielles économies engendrées.
 
@@ -1166,9 +1166,9 @@ Enfin, le contrat de sécurisation professionnelle n’est plus cofinancé par l
 
 Tous financeurs confondus, le nombre d’entrées en formation de demandeurs d’emploi (DE) a progressé de 84 % depuis 2018 pour atteindre 1,38 million d’entrées en 2022 sous l’impulsion :
 
- du compte personnel de formation (CPF) : en 2022, 43 % des DE accèdent à la formation via le CPF ;
+◆ du compte personnel de formation (CPF) : en 2022, 43 % des DE accèdent à la formation via le CPF ;
 
- du plan d’investissement dans les compétences (PIC), de ses déclinaisons régionales (PRIC). Depuis 2014, les régions disposent d’une compétente obligatoire en matière de formation des demandeurs d’emploi, mais l’État continue de s’y investir avec le PIC et les PRIC.
+◆ du plan d’investissement dans les compétences (PIC), de ses déclinaisons régionales (PRIC). Depuis 2014, les régions disposent d’une compétente obligatoire en matière de formation des demandeurs d’emploi, mais l’État continue de s’y investir avec le PIC et les PRIC.
 
 En 2022, France travail a exécuté 410 910 entrées en formation, soit 0,8 % de plus qu’en 2018. La part des formations collectives s’est accrue au détriment de la part des actions individuelles de formation, prescrites par l’opérateur lorsqu’il n’existe pas de formation collective correspondant aux besoins du demandeur d’emploi.
 
@@ -1356,9 +1356,9 @@ Alors qu’en moyenne, le taux de retour à l’emploi 6 mois après formation e
 
 Bien que 43 % des DE utilisent leur CPF pour accéder à la formation, les abondements de France travail demeurent trop peu nombreux (moins de 1 % des dossiers CPF de DE validés en 2023), en partie par manque de connaissance des demandeurs d’emploi mais également des conseillers France travail, alors même que l’abondement permet une dépense publique efficiente :
 
- effet de levier pour le DE, qui peut faire financer des formations plus longues et plus coûteuses, mais plus insérantes, si ses droits CPF sont insuffisants ou nuls ;
+◆ effet de levier pour le DE, qui peut faire financer des formations plus longues et plus coûteuses, mais plus insérantes, si ses droits CPF sont insuffisants ou nuls ;
 
- partage du financement entre le DE et France travail : ainsi, en 2023, l’abondement moyen de France travail était de 1 889 €, alors que le coût moyen d’une formation financée via une AIF s’élevait à 2 324 €.
+◆ partage du financement entre le DE et France travail : ainsi, en 2023, l’abondement moyen de France travail était de 1 889 €, alors que le coût moyen d’une formation financée via une AIF s’élevait à 2 324 €.
 
 <!-- p. 43 -->
 <!-- entete-page: Rapport -->
@@ -1376,15 +1376,15 @@ Enfin, France travail indique que la dépense de formation et les volumes d’en
 
 Dans ce contexte et au regard des objectifs fixés à la revue de dépenses, plusieurs leviers pourraient être activés :
 
- recentrer la dépense de formation de France travail sur le financement des formations individuelles et limiter les achats d’actions de formation conventionnées (AFC) ; une baisse de 10 % des AFC représenterait une économie de 50 M€ ;
+◆ recentrer la dépense de formation de France travail sur le financement des formations individuelles et limiter les achats d’actions de formation conventionnées (AFC) ; une baisse de 10 % des AFC représenterait une économie de 50 M€ ;
 
- poursuivre la limitation des crédits alloués à la FOAD (à 74,4 M€ en 2024) selon un quantum restant à définir (-10 M€ en 2025 par exemple) ;
+◆ poursuivre la limitation des crédits alloués à la FOAD (à 74,4 M€ en 2024) selon un quantum restant à définir (-10 M€ en 2025 par exemple) ;
 
- envisager un cofinancement des Opco aux POEI, via des contributions conventionnelles des entreprises utilisatrices, afin d’amplifier le recours aux POEI nouvelles ; cette mesure n’entraine pas d’économies immédiates mais permet, à moyen terme, de cofinancer la montée en puissance des nouvelles POEI ;
+◆ envisager un cofinancement des Opco aux POEI, via des contributions conventionnelles des entreprises utilisatrices, afin d’amplifier le recours aux POEI nouvelles ; cette mesure n’entraine pas d’économies immédiates mais permet, à moyen terme, de cofinancer la montée en puissance des nouvelles POEI ;
 
- réduire les financements de l’État aux Opco pour les POEC afin de limiter les redondances entre les dispositifs ; une baisse de 10 % de la dépense publique en faveur des POEC correspond à environ 22 M€, sur la base des montants engagés en 2023, hors frais de gestion ;
+◆ réduire les financements de l’État aux Opco pour les POEC afin de limiter les redondances entre les dispositifs ; une baisse de 10 % de la dépense publique en faveur des POEC correspond à environ 22 M€, sur la base des montants engagés en 2023, hors frais de gestion ;
 
- amplifier la démarche engagée par France travail d’orienter les demandeurs d’emploi vers le CPF pour les actions individuelles de formation (et sans remettre en question l’orientation prioritaire vers une formation collective lorsqu’elle existe) et déployer davantage les abondements par France travail pour orienter plus systématiquement le projet de formation vers les certifications et habilitations professionnelles, plus longues et plus couteuses, mais avec une meilleure insertion professionnelle à moyen et long terme ; cette mesure ne génère pas d’économies à court terme mais permet, par une réallocation des moyens de France travail, un effet levier pour le demandeur d’emploi et un partage du financement entre France travail et le demandeur.
+◆ amplifier la démarche engagée par France travail d’orienter les demandeurs d’emploi vers le CPF pour les actions individuelles de formation (et sans remettre en question l’orientation prioritaire vers une formation collective lorsqu’elle existe) et déployer davantage les abondements par France travail pour orienter plus systématiquement le projet de formation vers les certifications et habilitations professionnelles, plus longues et plus couteuses, mais avec une meilleure insertion professionnelle à moyen et long terme ; cette mesure ne génère pas d’économies à court terme mais permet, par une réallocation des moyens de France travail, un effet levier pour le demandeur d’emploi et un partage du financement entre France travail et le demandeur.
 
 <!-- p. 44 -->
 <!-- entete-page: Rapport -->
@@ -1396,9 +1396,9 @@ Parmi les 11 propositions présentées en parties 2 et 3, la mission préconise 
 
 En y associant les recettes supplémentaires générées par les propositions retenues, un tel scénario engendrerait (cf. tableau 7) :
 
- 1,5 Md€ d’économies, dont 1,1 Md€ pour l’apprentissage ;
+◆ 1,5 Md€ d’économies, dont 1,1 Md€ pour l’apprentissage ;
 
- 421 M€ de recettes supplémentaires uniquement sur le champ de l’apprentissage.
+◆ 421 M€ de recettes supplémentaires uniquement sur le champ de l’apprentissage.
 
 ##### Soit un total de 1,9 Md€ dont 22 % de recettes supplémentaires.
 
@@ -1421,7 +1421,7 @@ Source : Mission.
 <!-- entete-page: Rapport -->
 
 <!-- tableau id=p045-t071 pages=45 -->
-| Type de mesures › Acteurs concernés | Échéance › Recettes › Économies › Ménages › Entreprises | 2024 semestre 2nd 2024 À partir de 2025 ›    | 2024 semestre 2nd 2024 À partir de 2025 ›    | 2024 semestre 2nd 2024 À partir de 2025 ›    | Soumettre la rémunération des apprentis à l’impôt sur le revenu, et accompagner la suppression de la dépense fiscale d’une modification de la base ressources 2025 4 459   utilisée pour l’éligibilité à l’APL ou à l’AAH (abattement de la base ressources dans la limite d’un SMIC) | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    | 2025  2025  2025  2024 2025 2025 2025 ›         ›    |
+| Type de mesures › Acteurs concernés | Échéance › Recettes › Économies › Ménages › Entreprises | 2024 semestre 2nd 2024 À partir de 2025 › ✓ ✓ ✓ | 2024 semestre 2nd 2024 À partir de 2025 › ✓ ✓ ✓ | 2024 semestre 2nd 2024 À partir de 2025 › ✓ ✓ ✓ | Soumettre la rémunération des apprentis à l’impôt sur le revenu, et accompagner la suppression de la dépense fiscale d’une modification de la base ressources 2025 4 459 ✓ ✓ utilisée pour l’éligibilité à l’APL ou à l’AAH (abattement de la base ressources dans la limite d’un SMIC) | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ | 2025 ✓ 2025 ✓ 2025 ✓ 2024 2025 2025 2025 › ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ › ✓ ✓ ✓ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chiffrage (M€) | Min Moyen Max | 722 | 150 | 620 |  | 278 342 | 310 | 74 93 | 370 | 65 | 13 35 | 51 | 100 | 3 252 |
 | › |  | 554 |  | 400 |  |  |  |  | 190 |  |  |  | 90 | 2 569 |
@@ -1441,13 +1441,13 @@ Moyen Max Entreprises Ménages Économies Recettes
 
 554
 
-722   2024
+722 ✓ ✓ 2024
 
 150
 
-  2nd semestre 2024
+✓ ✓ 2nd semestre 2024
 
-400 620   À partir de
+400 620 ✓ ✓ À partir de
 
 2025
 
@@ -1455,21 +1455,21 @@ Moyen Max Entreprises Ménages Économies Recettes
 
 459
 
-  2025
+✓ ✓ 2025
 
-278 342   2025
+278 342 ✓ ✓ 2025
 
 310
 
-  2025
+✓ ✓ 2025
 
-74 93   2025
+74 93 ✓ ✓ 2025
 
-190 370   2024
+190 370 ✓ ✓ 2024
 
 #### professionnelle
 
-  2025
+✓ ✓ 2025
 
 #### Formation
 
@@ -1479,9 +1479,9 @@ Moyen Max Entreprises Ménages Économies Recettes
 
 51
 
-  2025
+✓ ✓ 2025
 
-90 100   2025
+90 100 ✓ ✓ 2025
 
 2 569 3 252
 
@@ -1709,9 +1709,9 @@ Source : DARES.
 
 ##### Plusieurs travaux ont tenté d’estimer l’élasticité du recrutement d’apprentis en réaction aux montants des primes à l’embauche :
 
- une estimation de l’effet de l’aide exceptionnelle, portant sur 147 700 entreprises de 50 à  1 000 salariés sur la période 2016-2020, a conclu que pour 1 000 € d’aide versée (sur cette période, il s’agissait de l’aide unique), le nombre de recrutements variait de +7,2 %20 ;
+◆ une estimation de l’effet de l’aide exceptionnelle, portant sur 147 700 entreprises de 50 à  1 000 salariés sur la période 2016-2020, a conclu que pour 1 000 € d’aide versée (sur cette période, il s’agissait de l’aide unique), le nombre de recrutements variait de +7,2 %20 ;
 
- la délégation générale à l’emploi et à la formation professionnelle (DGEFP) a également mené des travaux sur l’élasticité, qui ne sont toutefois pas encore aboutis à la date de la mission notamment en raison de l’ancienneté des cohortes utilisées, conduisant à étudier un public d’apprentis d’une composition différente, notamment en termes d’employabilité, de celui qui existe en 2023. Si certains travaux21 ont souligné la contribution de la loi du 5 septembre 2018 à la dynamique d’augmentation du nombre d’entrées en apprentissage, l’extension et l’augmentation conjuguées des aides à l’embauche opérées en juillet 2020 semblent avoir porté la majorité des entrées en apprentissage constatées depuis 2019.
+◆ la délégation générale à l’emploi et à la formation professionnelle (DGEFP) a également mené des travaux sur l’élasticité, qui ne sont toutefois pas encore aboutis à la date de la mission notamment en raison de l’ancienneté des cohortes utilisées, conduisant à étudier un public d’apprentis d’une composition différente, notamment en termes d’employabilité, de celui qui existe en 2023. Si certains travaux21 ont souligné la contribution de la loi du 5 septembre 2018 à la dynamique d’augmentation du nombre d’entrées en apprentissage, l’extension et l’augmentation conjuguées des aides à l’embauche opérées en juillet 2020 semblent avoir porté la majorité des entrées en apprentissage constatées depuis 2019.
 
 [^18]: 18 DARES.
 
@@ -1866,12 +1866,12 @@ Tableau 6 : Comparaison des caractéristiques des contrats d’apprentissage et 
 | Type de formation | Formation initiale (diplôme ou titre professionnel). | Formation continue (qualification professionnelle). |
 | Type de contrat | Contrat à durée limitée ou à durée indéterminée25. | Contrat à durée déterminée ou à durée indéterminée26. |
 | Durée du contrat | En cas de contrat à durée limitée, sa durée varie entre 6 mois et 3 ans (4 ans pour les travailleurs handicapés)27. | En cas de contrat à durée déterminée, sa durée minimale est comprise entre 6 et 12 mois et peut être allongée jusqu’à 36 mois28. |
-| Conditions d’âge | De 16 à 29 ans et par dérogation :  15 ans si le jeune justifie avoir accompli la scolarité du premier cycle de l’enseignement secondaire ;  jusqu’à 35 ans : o si l'apprenti signe un nouveau contrat pour accéder à un niveau de diplôme supérieur à celui déjà obtenu ; o si le précédent contrat a été rompu pour des raisons indépendantes de sa volonté, ou pour inaptitude physique ; o s’il est reconnu travailleur handicapé ; o s’il envisage de créer ou reprendre une entreprise nécessitant l'obtention d'un diplôme ; o s’il est un sportif de haut niveau ou il n'obtient pas le diplôme ou le titre professionnel visé29. |  de 16 à 25 ans révolus pour compléter la formation initiale ;  de 26 ans et plus pour les demandeurs d'emploi ;  sans condition d'âge pour les bénéficiaires du revenu de solidarité active, de l’allocation de solidarité spécifique ou de l’allocation aux adultes handicapés et pour les personnes sortant d'un contrat unique d’insertion30. |
+| Conditions d’âge | De 16 à 29 ans et par dérogation : ▪ 15 ans si le jeune justifie avoir accompli la scolarité du premier cycle de l’enseignement secondaire ; ▪ jusqu’à 35 ans : o si l'apprenti signe un nouveau contrat pour accéder à un niveau de diplôme supérieur à celui déjà obtenu ; o si le précédent contrat a été rompu pour des raisons indépendantes de sa volonté, ou pour inaptitude physique ; o s’il est reconnu travailleur handicapé ; o s’il envisage de créer ou reprendre une entreprise nécessitant l'obtention d'un diplôme ; o s’il est un sportif de haut niveau ou il n'obtient pas le diplôme ou le titre professionnel visé29. | ▪ de 16 à 25 ans révolus pour compléter la formation initiale ; ▪ de 26 ans et plus pour les demandeurs d'emploi ; ▪ sans condition d'âge pour les bénéficiaires du revenu de solidarité active, de l’allocation de solidarité spécifique ou de l’allocation aux adultes handicapés et pour les personnes sortant d'un contrat unique d’insertion30. |
 | Temps de formation | Durée de formation supérieure à 25 % de la durée du contrat31. | Durée de formation de 150 heures minimum et comprise entre 15 % et 25 % de la durée totale du contrat32. |
 | Modalités de prise en charge du contrat | Niveaux de prise en charge comprenant les frais pédagogiques et les charges d’amortissement des équipements dès lors que leur durée n’excède pas trois ans fixés par les branches en fonction du domaine d’activité du titre ou du diplôme, en prenant en compte les recommandations de France compétences33. | Niveaux de prise en charge forfaitaires par contrat fixés par les branches, couvre tout ou partie des frais pédagogiques, des rémunérations et charges sociales légales et conventionnelles des stagiaires, ainsi que des frais de transport et d'hébergement33. |
 | Rémunération | Entre 27 % et 100 % du smic suivant l'âge et le niveau d'études, ou le salaire minimum conventionnel si plus favorable34. | Au moins 55 % du Smic suivant l'âge et le niveau d'études, ou 85 % de la rémunération minimale prévue par la convention collective ou l'accord de branche de l'entreprise si plus favorable. |
-| Exonérations pour l’alternant | Bénéfice de deux exonérations spécifiques :  exonération de cotisations salariales jusqu’à 79 % du smic (exonération totale dans le secteur public non industriel et commercial à l’exclusion des AT-MP) prise en charge par l’État35 ;  exonération de l’impôt sur le revenu dans la limite du smic annuel36. | Pas d’exonération spécifique. |
-| Aides pour l’entreprise | Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat dans les conditions suivantes :  préparation d’un diplôme de niveau 7 ou inférieur ;  conditionné pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou l’atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.37 | Bénéfice d’une aide à l’embauche sur la période 2023-204 dans les conditions suivantes :  2 000 € pour un demandeur d’emploi de 26 ans et plus (aide France Travail pour les demandeurs d’emploi de moins de 45 ans ou aide d’État sinon) ;  5 000 € pour une personne handicapée ;  6 000 € pour la seule première année du contrat pour un jeune salarié de moins de 30 ans conditionnée, pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.38 |
+| Exonérations pour l’alternant | Bénéfice de deux exonérations spécifiques : ▪ exonération de cotisations salariales jusqu’à 79 % du smic (exonération totale dans le secteur public non industriel et commercial à l’exclusion des AT-MP) prise en charge par l’État35 ; ▪ exonération de l’impôt sur le revenu dans la limite du smic annuel36. | Pas d’exonération spécifique. |
+| Aides pour l’entreprise | Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat dans les conditions suivantes : ▪ préparation d’un diplôme de niveau 7 ou inférieur ; ▪ conditionné pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou l’atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.37 | Bénéfice d’une aide à l’embauche sur la période 2023-204 dans les conditions suivantes : ▪ 2 000 € pour un demandeur d’emploi de 26 ans et plus (aide France Travail pour les demandeurs d’emploi de moins de 45 ans ou aide d’État sinon) ; ▪ 5 000 € pour une personne handicapée ; ▪ 6 000 € pour la seule première année du contrat pour un jeune salarié de moins de 30 ans conditionnée, pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.38 |
 | Exonérations pour l’entreprise | Bénéfice de la réduction générale des cotisations et contributions patronales39. | Bénéfice de la réduction générale des cotisations et contributions patronales39. |
 
 Source : Mission d’après le code du travail, le code de la sécurité sociale et le code général des impôts.
@@ -3027,13 +3027,13 @@ Encadré 1 : Processus de fixation des NPEC lors de la révision générale de 2
 
 Le rôle combiné de France compétences et des branches dans cette démarche s’est traduit par un processus décomposable en quatre étapes :
 
- étape 1 : les CPNE ont fait remonter leur proposition de NPEC. Dans cet exercice, les branches ont
+▪ étape 1 : les CPNE ont fait remonter leur proposition de NPEC. Dans cet exercice, les branches ont
 
-eu la possibilité de se positionner sur l’ensemble des certifications – y compris donc celles auxquelles les entreprises adhérentes de leur branche n’ont, par le passé, pas eu recours – et pouvaient bénéficier, si elles le souhaitaient, d’un accompagnement de leur Opco de rattachement ;  étape 2 : sur la base des propositions des branches et des coûts analytiques constatés, France
+eu la possibilité de se positionner sur l’ensemble des certifications – y compris donc celles auxquelles les entreprises adhérentes de leur branche n’ont, par le passé, pas eu recours – et pouvaient bénéficier, si elles le souhaitaient, d’un accompagnement de leur Opco de rattachement ; ▪ étape 2 : sur la base des propositions des branches et des coûts analytiques constatés, France
 
-compétences a fixé pour chaque certification une fourchette de valeurs à l’intérieur de laquelle les différentes branches étaient invitées à fixer le NPEC ;  étape 3 : dans le cas où la proposition initiale d’une branche n’était pas conforme à l’intervalle ainsi
+compétences a fixé pour chaque certification une fourchette de valeurs à l’intérieur de laquelle les différentes branches étaient invitées à fixer le NPEC ; ▪ étape 3 : dans le cas où la proposition initiale d’une branche n’était pas conforme à l’intervalle ainsi
 
-déterminé, elle était appelée à se prononcer une seconde fois ;  étape 4 : si les branches ne faisaient pas de propositions cohérentes avec la fourchette, un arrêté de
+déterminé, elle était appelée à se prononcer une seconde fois ; ▪ étape 4 : si les branches ne faisaient pas de propositions cohérentes avec la fourchette, un arrêté de
 
 carence fixait les NPEC concernés ainsi que les valeurs des NPEC pour les certifications sur lesquelles toutes les CPNE ne s’étaient pas positionnées aux étapes précédentes.
 
@@ -3041,9 +3041,9 @@ Encadré 2 : Processus de fixation des NPEC lors de la révision de 2023
 
 La méthode de révision des NPEC de 2023 s’est appuyée plus fortement sur les données de comptabilité analytique de l’exercice 2021 des CFA dans l’optique d’un renforcement de la régulation et d’une réduction des écarts entre les NPEC et les coûts effectivement supportés par les CFA :
 
- étape 1 : une valeur de référence 2023 a été établie à la valeur observée moyenne 2021 de la
+▪ étape 1 : une valeur de référence 2023 a été établie à la valeur observée moyenne 2021 de la
 
-certification considérée augmentée de 10 % pour prendre en compte l’inflation des années 2022 et 2023 ;  étape 2 : France compétences a émis une recommandation de réduction des NPEC supérieurs à la
+certification considérée augmentée de 10 % pour prendre en compte l’inflation des années 2022 et 2023 ; ▪ étape 2 : France compétences a émis une recommandation de réduction des NPEC supérieurs à la
 
 valeur de référence 2023 dans la limite d’une baisse de 10 % maximum.
 
@@ -3055,19 +3055,19 @@ valeur de référence 2023 dans la limite d’une baisse de 10 % maximum.
 
 En juillet 2023, la mission menée conjointement par l’Inspection générale des affaires sociales (Igas) et l’Inspection générale des finances (IGF) sur le financement des CFA a pointé l’ambivalence des objectifs assignés aux NPEC :
 
- l’émission d’un signal prix par les branches en fonction de leurs priorités ;
+◆ l’émission d’un signal prix par les branches en fonction de leurs priorités ;
 
- et le financement d’un juste coût des formations.
+◆ et le financement d’un juste coût des formations.
 
 Or, ces objectifs sont « mutuellement exclusifs »4, le maintien d’un signal prix efficace n’étant pas compatible avec un objectif de convergence des prix.
 
 Ainsi, si la dynamique de convergence et de régulation s’est intensifiée depuis 2022, les interlocuteurs rencontrés par la mission soulignent différentes pratiques des branches en matière de positionnement par formation. Ont, par exemple, été évoqués :
 
- des politiques volontaristes de signal prix pour des formations cœur de métier ou pour des métiers en tension ;
+◆ des politiques volontaristes de signal prix pour des formations cœur de métier ou pour des métiers en tension ;
 
- une surévaluation de NPEC pour des formations jugées prioritaires par certaines branches pour que leur NPEC ne se trouve pas en-deçà de celui des autres branches ;
+◆ une surévaluation de NPEC pour des formations jugées prioritaires par certaines branches pour que leur NPEC ne se trouve pas en-deçà de celui des autres branches ;
 
- un investissement inégal des branches dans la détermination des NPEC, notamment pour les certifications transverses (comme le management), qui sont hors de leur cœur de métier et qui peuvent faire l’objet d’une moindre valorisation ou d’une carence de positionnement. Pour les NPEC en vigueur depuis fin 2023, 2 495 certifications accueillant un apprenti étaient concernées par au moins une valeur de carence faute de fixation de NPEC par une branche professionnelle. La carence s’est appliquée sur 20 % des contrats, 7 % pour les formations de niveau 3 et près de 30 % pour les formations de niveau 7.
+◆ un investissement inégal des branches dans la détermination des NPEC, notamment pour les certifications transverses (comme le management), qui sont hors de leur cœur de métier et qui peuvent faire l’objet d’une moindre valorisation ou d’une carence de positionnement. Pour les NPEC en vigueur depuis fin 2023, 2 495 certifications accueillant un apprenti étaient concernées par au moins une valeur de carence faute de fixation de NPEC par une branche professionnelle. La carence s’est appliquée sur 20 % des contrats, 7 % pour les formations de niveau 3 et près de 30 % pour les formations de niveau 7.
 
 ##### La variabilité entre branches des NPEC d’une même formation témoigne aussi de ces différences de pratiques de valorisation des formations entre branches et des limites de la régulation opérée depuis 2022.
 
@@ -3111,9 +3111,9 @@ En 2022, les contrats d’apprentissage ont été financés, dans un premier tem
 
 ##### La dépense destinée à financer l’apprentissage s’est élevée à 9,8 Md€ en 2022 versée aux Opco :
 
- 3,6 Md€ au titre de la quote-part Cufpa6 ;
+◆ 3,6 Md€ au titre de la quote-part Cufpa6 ;
 
- 6,1 Md€ au titre de la dotation de péréquation.
+◆ 6,1 Md€ au titre de la dotation de péréquation.
 
 Pour mémoire, la mission Igas-IGF de juillet 2023 a recommandé la suppression de la distinction entre les lignes budgétaires Cufpa et péréquation, cette distinction ayant perdu sa pertinence. En effet, les dépenses liées au financement des contrats d’apprentissage ne sont pas corrélées à la contribution prélevée et quelles que soient les évolutions de la Cufpa et du nombre d’entrées en apprentissage, France compétences alloue aux Opco le montant de dotation de péréquation nécessaire pour couvrir le besoin de financement des contrats d’alternance.
 
@@ -3193,13 +3193,13 @@ Source : DARES.
 
 Le code du travail11 énumère les charges prises en compte dans les NPEC. Celles-ci comprennent :
 
- la conception et la réalisation des enseignements ;
+◆ la conception et la réalisation des enseignements ;
 
- la réalisation de missions d’accompagnement12 énumérées par le code du travail (notamment, accompagnement des apprentis en situation de handicap, aide à la recherche d’employeur, information des apprentis sur leurs droits et devoirs, informations relatives à la santé et la sécurité en milieu professionnel, actions destinées à favoriser l’égalité professionnelle entre les hommes et les femmes) ;
+◆ la réalisation de missions d’accompagnement12 énumérées par le code du travail (notamment, accompagnement des apprentis en situation de handicap, aide à la recherche d’employeur, information des apprentis sur leurs droits et devoirs, informations relatives à la santé et la sécurité en milieu professionnel, actions destinées à favoriser l’égalité professionnelle entre les hommes et les femmes) ;
 
- le déploiement d’une démarche de qualité ;
+◆ le déploiement d’une démarche de qualité ;
 
- les charges d’amortissement annuelles pour les équipements nécessaires à l’enseignement dès lors que leur durée n’excède pas trois ans.
+◆ les charges d’amortissement annuelles pour les équipements nécessaires à l’enseignement dès lors que leur durée n’excède pas trois ans.
 
 Par ailleurs, l’arrêté du 21 juillet 2020 fixant les règles de mise en œuvre de la comptabilité analytique au sein des organismes de formation définit des charges incorporables par les CFA au titre de l’activité d’apprentissage. Celles-ci comprennent notamment les frais d'administration et de gestion, les frais de personnel non affectés à la pédagogie, les frais de réunions de la gouvernance ou encore les frais de communication.
 
@@ -3215,13 +3215,13 @@ Par ailleurs, l’arrêté du 21 juillet 2020 fixant les règles de mise en œuv
 
 À l’inverse, les NPEC en comprennent pas13 :
 
- les frais d’hébergement et de restauration des apprentis ;
+◆ les frais d’hébergement et de restauration des apprentis ;
 
- les frais de premier équipement pédagogique nécessaire à la formation ;
+◆ les frais de premier équipement pédagogique nécessaire à la formation ;
 
- les frais relatifs à la mobilité internationale ou européenne des apprentis ;
+◆ les frais relatifs à la mobilité internationale ou européenne des apprentis ;
 
- les investissements avec une durée d’amortissement supérieure à trois ans.
+◆ les investissements avec une durée d’amortissement supérieure à trois ans.
 
 Ces coûts non pris en charge peuvent toutefois faire l’objet de prises en charges tierces (par les régions, les Opco, l’Education nationale, etc.).
 
@@ -3273,9 +3273,9 @@ Dans un premier temps, France compétences a établi pour chaque certification (
 
 Encadré 3 : Méthode de détermination des recommandations relatives aux NPEC en 2022
 
- plafonnement à hauteur de la valeur observée +50 % quand une valeur observée a pu être
+▪ plafonnement à hauteur de la valeur observée +50 % quand une valeur observée a pu être
 
-rattachée à la certification ;  plafonnement à hauteur de la valeur observée +90 % dans le domaine et le niveau retenus quand
+rattachée à la certification ; ▪ plafonnement à hauteur de la valeur observée +90 % dans le domaine et le niveau retenus quand
 
 une valeur observée n’a pu être rattachée à la certification. Si le plafond ainsi calculé était inférieur à la valeur maximale statistique alors la valeur maximale diminuait à hauteur du plafond et si le plafond calculé était inférieur à la valeur pivot, le plafond devenait la nouvelle valeur pivot.
 
@@ -3283,11 +3283,11 @@ En dépit de cette première baisse, le budget 2023 de France compétences prév
 
 Encadré 4 : Méthode de détermination des recommandations relatives aux NPEC en 2023
 
-Pour chaque certification, la valeur de référence a été établie à la valeur observée moyenne 2021 augmentée de 10 % pour prendre en compte l’inflation des années 2022 et 2023. La nature de l’écart entre le NPEC en vigueur et la valeur de référence conduisait à trois cas de figure :  si le NPEC en vigueur était inférieur ou égal à la valeur de référence, alors aucune recommandation
+Pour chaque certification, la valeur de référence a été établie à la valeur observée moyenne 2021 augmentée de 10 % pour prendre en compte l’inflation des années 2022 et 2023. La nature de l’écart entre le NPEC en vigueur et la valeur de référence conduisait à trois cas de figure : ▪ si le NPEC en vigueur était inférieur ou égal à la valeur de référence, alors aucune recommandation
 
-n’était établie : les NPEC restaient inchangés ;  si le NPEC en vigueur était supérieur ou égal à la valeur de référence +20 % alors une
+n’était établie : les NPEC restaient inchangés ; ▪ si le NPEC en vigueur était supérieur ou égal à la valeur de référence +20 % alors une
 
-recommandation était formulée pour positionner le NPEC au niveau de la valeur de référence (valeur observée 2021+ 10 %) avec une tolérance pour ne baisser le NPEC que dans la limite de 10 % ;  si le NPEC en vigueur sur la certification considérée était supérieur à la valeur de référence et
+recommandation était formulée pour positionner le NPEC au niveau de la valeur de référence (valeur observée 2021+ 10 %) avec une tolérance pour ne baisser le NPEC que dans la limite de 10 % ; ▪ si le NPEC en vigueur sur la certification considérée était supérieur à la valeur de référence et
 
 inférieur à la valeur de référence +20 % alors une recommandation était formulée pour positionner le NPEC au niveau de la valeur de référence avec une tolérance pour ne réduire que de moitié l’écart entre le NPEC en vigueur et la valeur de référence.
 
@@ -3307,11 +3307,11 @@ D’après l’analyse de la comptabilité analytique des CFA réalisée par Fra
 
 Ce coût est composé à plus de 50 % de charges pédagogiques, en hausse de 3,0 %. Les hausses les plus significatives entre 2021 et 2022 concernent des postes de dépenses de moindre ampleur et en dehors du cœur de métier de la formation :
 
- +26,5 % pour les dépenses de communication qui atteignent 267 M€ en 2022 ;
+◆ +26,5 % pour les dépenses de communication qui atteignent 267 M€ en 2022 ;
 
- +20,6 % pour les charges non incorporables (impôts sur les bénéfices en particulier) qui atteignent 217 M€ ;
+◆ +20,6 % pour les charges non incorporables (impôts sur les bénéfices en particulier) qui atteignent 217 M€ ;
 
- +10,1 % pour les charges exceptionnelles et provisions en lien avec les formations qui s’établissent à 109 M€.
+◆ +10,1 % pour les charges exceptionnelles et provisions en lien avec les formations qui s’établissent à 109 M€.
 
 <!-- tableau id=p102-t500 pages=102 -->
 Tableau 2 : Évolution du coût de revient d’un apprenti
@@ -3343,9 +3343,9 @@ Les coûts de revient diffèrent selon la spécialité de formation avec une var
 
 Sans que la corrélation ne se vérifie pour l’ensemble des spécialités, le coût élevé de certaines formations peut provenir de charges importantes liées aux plateaux techniques comme pour les spécialités :
 
- mécanique, structure métallique, électricité et électronique ;
+◆ mécanique, structure métallique, électricité et électronique ;
 
- transformation et industrie (cf. graphique 5).
+◆ transformation et industrie (cf. graphique 5).
 
 Graphique 5 : Coût de revient d’un apprenti et poids des dotations aux amortissements selon la
 
@@ -3456,15 +3456,15 @@ Source : Mission d’après les référentiels 20232024 de France compétences.
 
 En revanche, il convient de rappeler que la marge dégagée par les CFA sur les niveaux supérieurs est moindre que pour les formations de niveau 3 à 5. La mission Igas-IGF de juillet 2023 a, en effet, mesuré les marges moyennes suivantes en 2021 :
 
- 13,7 % pour le niveau 3,
+◆ 13,7 % pour le niveau 3,
 
- 14,2 % pour le niveau 4 ;
+◆ 14,2 % pour le niveau 4 ;
 
- 13,3 % pour le niveau 5 ;
+◆ 13,3 % pour le niveau 5 ;
 
- 8,3 % pour le niveau 6 ;
+◆ 8,3 % pour le niveau 6 ;
 
- 5,0 % pour le niveau 7.
+◆ 5,0 % pour le niveau 7.
 
 <!-- p. 105 -->
 <!-- entete-page: Annexe II 13 -->
@@ -3480,13 +3480,13 @@ En 2022, les CFA ont enregistré un total de charges de 7,1 Md€ et 8,0 Md€ d
 
 La situation globalement excédentaire de l’année 2022, dernière année de comptabilité analytique disponible à la date de la mission, recouvre cependant des disparités importantes puisque 24 % des CFA déclarent un résultat déficitaire avant même l’impact en année pleine de la première baisse des NPEC. Les taux de marge varient, par rapport à la moyenne de 11,5 % en 2022, en fonction de la taille des CFA, du secteur, de la part d’apprentissage dans l’activité des CFA, ainsi que de leur statut juridique. Une analyse des taux de marge moyens des CFA en 2022 permet de constater que :
 
- la rentabilité des CFA, maximale entre 150 et 1 000 apprentis, décroît ensuite avec le nombre d’apprentis accueillis ;
+◆ la rentabilité des CFA, maximale entre 150 et 1 000 apprentis, décroît ensuite avec le nombre d’apprentis accueillis ;
 
- si le taux de marge est globalement plus élevé dans les services que dans la production, les certifications de la production dans l’enseignement supérieur sont les moins rentables ;
+◆ si le taux de marge est globalement plus élevé dans les services que dans la production, les certifications de la production dans l’enseignement supérieur sont les moins rentables ;
 
- alors que le statut associatif19 est le moins rentable, les CFA privés affichent la plus grande rentabilité avec un taux de marge moyenne de 21 % et les CFA publics connaissent un taux de marge supérieur de 1,9 point au taux de marge moyen ;
+◆ alors que le statut associatif19 est le moins rentable, les CFA privés affichent la plus grande rentabilité avec un taux de marge moyenne de 21 % et les CFA publics connaissent un taux de marge supérieur de 1,9 point au taux de marge moyen ;
 
- le taux de marge est plus élevé dans les CFA où l’apprentissage est majoritaire (cf. graphique 7).
+◆ le taux de marge est plus élevé dans les CFA où l’apprentissage est majoritaire (cf. graphique 7).
 
 [^18]: 18 France compétences, Rapport sur l’usage des fonds 2022, 2023.
 
@@ -3572,15 +3572,15 @@ Source : France compétences.
 
 Dans son rapport de juillet 2023, la mission Igas-IGF sur le financement des CFA a formulé plusieurs propositions traitant de l’optimisation des NPEC parmi lesquelles :
 
- dans le cadre de la révision à court terme des NPEC, réduire le surfinancement de l’apprentissage en simplifiant le modèle de France compétences et en respectant une logique de convergence proportionnée à l’écart constaté entre les NPEC et les coûts observés par contrat20 ;
+◆ dans le cadre de la révision à court terme des NPEC, réduire le surfinancement de l’apprentissage en simplifiant le modèle de France compétences et en respectant une logique de convergence proportionnée à l’écart constaté entre les NPEC et les coûts observés par contrat20 ;
 
- poursuivre la fiabilisation des comptabilités analytiques des CFA ;
+◆ poursuivre la fiabilisation des comptabilités analytiques des CFA ;
 
- à moyen terme, assurer la soutenabilité budgétaire de l’apprentissage en responsabilisant financièrement les branches avec un scénario envisagé de fixation d’un NPEC socle déterminé par l’État sur la base de ses priorités et complété par des contributions conventionnelles traduisant les priorités des branches ;
+◆ à moyen terme, assurer la soutenabilité budgétaire de l’apprentissage en responsabilisant financièrement les branches avec un scénario envisagé de fixation d’un NPEC socle déterminé par l’État sur la base de ses priorités et complété par des contributions conventionnelles traduisant les priorités des branches ;
 
- réduire le NPEC des niveaux 6 et 7 tout en redirigeant une partie des économies réalisées sur les dispositifs préparant à l’apprentissage sur les niveaux 3 et 4 ;
+◆ réduire le NPEC des niveaux 6 et 7 tout en redirigeant une partie des économies réalisées sur les dispositifs préparant à l’apprentissage sur les niveaux 3 et 4 ;
 
- supprimer la distinction entre amortissements de plus et de moins de 3 ans dans les NPEC, recalibrer l’enveloppe allouée aux Opco pour le financement de l’investissement des CFA et le soutien aux maîtres d’apprentissage et y intégrer l’enveloppe des régions en faveur de l’investissement.
+◆ supprimer la distinction entre amortissements de plus et de moins de 3 ans dans les NPEC, recalibrer l’enveloppe allouée aux Opco pour le financement de l’investissement des CFA et le soutien aux maîtres d’apprentissage et y intégrer l’enveloppe des régions en faveur de l’investissement.
 
 La présente mission s’inscrit dans la continuité de la mission Igas-IGF de juillet 2023.
 
@@ -3600,11 +3600,11 @@ Les dernières données de comptabilité analytique des CFA disponibles à la da
 
 Cette extrapolation simple est toutefois soumise à de multiples réserves liées à :
 
- la fiabilité de la comptabilité analytique des CFA avec une tendance pouvant aboutir à une sous-estimation par les CFA du résultat des activités de formation en apprentissage21 ;
+◆ la fiabilité de la comptabilité analytique des CFA avec une tendance pouvant aboutir à une sous-estimation par les CFA du résultat des activités de formation en apprentissage21 ;
 
- certaines charges des CFA, telles que les dépenses de communication en hausse de +26,5 % entre 2021 et 2022 soit 56 M€, ont progressé plus rapidement que le nombre d’apprentis et l’inflation cumulés, ce qui laisse supposer l’existence de gisements d’économies pouvant être exploités ;
+◆ certaines charges des CFA, telles que les dépenses de communication en hausse de +26,5 % entre 2021 et 2022 soit 56 M€, ont progressé plus rapidement que le nombre d’apprentis et l’inflation cumulés, ce qui laisse supposer l’existence de gisements d’économies pouvant être exploités ;
 
- la réalisation d’économies d’échelle par les centres avec la poursuite de la progression, certes moindre que les années précédentes, du nombre d’apprentis en 2023.
+◆ la réalisation d’économies d’échelle par les centres avec la poursuite de la progression, certes moindre que les années précédentes, du nombre d’apprentis en 2023.
 
 Dès lors, toute nouvelle baisse des NPEC à court terme doit prendre en compte les données comptables, notamment le résultat 2023 des CFA et ne produira d’effets qu’à partir de la fin d’année 2024 voire le début d’année 2025 au plus tôt.
 
@@ -3646,11 +3646,11 @@ Source : France compétences.
 
 La mission a également évalué le niveau d’enjeu financier que revêtirait la poursuite de la baisse engagée en 2023 en suivant les mêmes principes méthodologiques (cf. encadré 4) :
 
- maintien des NPEC inférieurs à la valeur de référence retenue ;
+◆ maintien des NPEC inférieurs à la valeur de référence retenue ;
 
- baisse de 10 % du NPEC pour les NPEC supérieurs ou égaux à la valeur de référence +20 % avec un plancher au niveau de la valeur de référence ;
+◆ baisse de 10 % du NPEC pour les NPEC supérieurs ou égaux à la valeur de référence +20 % avec un plancher au niveau de la valeur de référence ;
 
- réduction de moitié de l’écart entre le NPEC en vigueur et la valeur de référence retenue si le NPEC en vigueur sur la certification considérée est supérieur à la valeur de référence et inférieur à la valeur de référence +20 %, dans la limite d’une baisse de 10 %.
+◆ réduction de moitié de l’écart entre le NPEC en vigueur et la valeur de référence retenue si le NPEC en vigueur sur la certification considérée est supérieur à la valeur de référence et inférieur à la valeur de référence +20 %, dans la limite d’une baisse de 10 %.
 
 Que ce soit en prenant, comme valeur de référence, la valeur observée 2021 augmentée de 10 % puis de 5 % ou la valeur observée 2022 augmentée de 10 %, le niveau d’économies projeté demeure de l’ordre de 150 M€ avec une baisse du NPEC moyen pondéré par les effectifs de -1,7 % (cf. tableau 6).
 
@@ -3693,17 +3693,17 @@ La précédente mission Igas-IGF a ainsi préconisé d’introduire un niveau de
 
 Dans la continuité de cette recommandation, notre mission a évalué l’ordre de grandeur de l’enjeu financier relatif à cette recommandation à travers une modulation du NPEC pour les niveaux 6 et 7, eu égard à :
 
- la plus-value plus modeste de l’apprentissage sur l’insertion professionnelle des apprentis sur ces niveaux22 (cf. annexe sur les aides à l’embauche d’un apprenti) ;
+◆ la plus-value plus modeste de l’apprentissage sur l’insertion professionnelle des apprentis sur ces niveaux22 (cf. annexe sur les aides à l’embauche d’un apprenti) ;
 
- des NPEC, en moyenne, plus élevés en particulier pour les diplômes de niveau 7 que pour les autres niveaux (cf. 3.2).
+◆ des NPEC, en moyenne, plus élevés en particulier pour les diplômes de niveau 7 que pour les autres niveaux (cf. 3.2).
 
 Pour ce chiffrage, trois scénarios ont fait l’objet d’une évaluation (cf. tableau 8) :
 
- un financement socle à hauteur de 90 % du NPEC actuel pour les diplômes de niveau 7 ;
+◆ un financement socle à hauteur de 90 % du NPEC actuel pour les diplômes de niveau 7 ;
 
- un financement socle à hauteur de 90 % du NPEC actuel pour les diplômes de niveau 6 et 7 ;
+◆ un financement socle à hauteur de 90 % du NPEC actuel pour les diplômes de niveau 6 et 7 ;
 
- un financement socle à hauteur de 80 % du NPEC actuel pour les diplômes de niveau 7 et de 90 % pour les diplômes de niveau 6.
+◆ un financement socle à hauteur de 80 % du NPEC actuel pour les diplômes de niveau 7 et de 90 % pour les diplômes de niveau 6.
 
 Les NPEC des niveaux 6 et 7 représentent respectivement 40 % et 32 % du nombre total de NPEC mais ne concentrent respectivement que 18 % et 17 % des contrats.
 
@@ -3739,9 +3739,9 @@ France compétences a intégré à son rapport sur l’usage des fonds 2023 un m
 
 Ce module aboutit à deux principaux constats :
 
- les résultats des CFA dépendent de leurs caractéristiques propres et la nature des formations préparées ;
+◆ les résultats des CFA dépendent de leurs caractéristiques propres et la nature des formations préparées ;
 
- les CFA aux meilleurs résultats ont des charges légèrement supérieures à la moyenne.
+◆ les CFA aux meilleurs résultats ont des charges légèrement supérieures à la moyenne.
 
 <!-- p. 112 -->
 <!-- entete-page: 20 Annexe II -->
@@ -3749,19 +3749,19 @@ Ce module aboutit à deux principaux constats :
 
 Dans cette analyse, France compétences a catégorisé les CFA en trois groupes selon leurs résultats :
 
- groupe 1 : les CFA aux résultats les plus faibles (8 % des centres, 6 % des apprentis, un taux moyen d’emploi à 6 mois de 38 % et un taux de poursuite d’études moyens de 27 %) sont, le plus souvent, des CFA privés, plutôt de petite taille avec une activité mixte et dont l’apprentissage a débuté après la réforme de 2018. Ces CFA délivrent uniquement des diplômes du secondaire ou du supérieur (BTS) dans le domaine des services. Ils préparent généralement à un seul, deux ou trois niveaux de formation dans une seule ou au maximum deux spécialités de formation ;
+◆ groupe 1 : les CFA aux résultats les plus faibles (8 % des centres, 6 % des apprentis, un taux moyen d’emploi à 6 mois de 38 % et un taux de poursuite d’études moyens de 27 %) sont, le plus souvent, des CFA privés, plutôt de petite taille avec une activité mixte et dont l’apprentissage a débuté après la réforme de 2018. Ces CFA délivrent uniquement des diplômes du secondaire ou du supérieur (BTS) dans le domaine des services. Ils préparent généralement à un seul, deux ou trois niveaux de formation dans une seule ou au maximum deux spécialités de formation ;
 
- groupe 2 : les CFA qui obtiennent des taux de poursuite d’études élevés (49 % des CFA, 51 % des apprentis et un taux moyen de poursuite d’études de 36 %) sont, le plus souvent, des CFA associatifs historiques de grande taille dont l’apprentissage constitue la principale activité (avec une activité exclusivement apprentissage). Ces CFA délivrent des diplômes de niveau et domaine mixtes. Ils préparent au moins à trois ou quatre niveaux de formation dans au moins trois spécialités de formation ;
+◆ groupe 2 : les CFA qui obtiennent des taux de poursuite d’études élevés (49 % des CFA, 51 % des apprentis et un taux moyen de poursuite d’études de 36 %) sont, le plus souvent, des CFA associatifs historiques de grande taille dont l’apprentissage constitue la principale activité (avec une activité exclusivement apprentissage). Ces CFA délivrent des diplômes de niveau et domaine mixtes. Ils préparent au moins à trois ou quatre niveaux de formation dans au moins trois spécialités de formation ;
 
- groupe 3 : les CFA aux taux d’emploi les plus élevés (43 % des CFA, 43 % des apprentis et un taux moyen d’emploi à 6 mois de 72 %) sont, la plupart du temps, des nouveaux CFA de la production qui font de l’apprentissage une activité marginale ou l’unique activité de formation. Ces CFA délivrent des formations pour tous niveaux dans plusieurs spécialités de formation.
+◆ groupe 3 : les CFA aux taux d’emploi les plus élevés (43 % des CFA, 43 % des apprentis et un taux moyen d’emploi à 6 mois de 72 %) sont, la plupart du temps, des nouveaux CFA de la production qui font de l’apprentissage une activité marginale ou l’unique activité de formation. Ces CFA délivrent des formations pour tous niveaux dans plusieurs spécialités de formation.
 
 Les CFA des groupes 2 et 3 présentent des charges plus élevées :
 
- 6 637 € en moyenne pour le groupe 1 ;
+◆ 6 637 € en moyenne pour le groupe 1 ;
 
- 6 813 € en moyenne pour le groupe 2 :
+◆ 6 813 € en moyenne pour le groupe 2 :
 
- 7 607 € en moyenne pour le groupe 3.
+◆ 7 607 € en moyenne pour le groupe 3.
 
 En neutralisant les caractéristiques propres des CFA (taille, part de l’apprentissage dans l’activité, statut juridique, ancienneté) et la nature de leurs formations (spécialités et niveaux), les différences de coûts entre chacune des classes apparaissent cependant d’une ampleur plus limitée.
 
@@ -4134,9 +4134,9 @@ Cependant, il est à noter que seuls les salaires d’apprentis perçus dans l�
 
 ##### Ces estimations présentent deux fragilités sous-jacentes :
 
- l’estimation de la proportion d’apprentis rattachés au foyer fiscal parental : en l’absence de données, c’est la statistique de la moyenne des individus âgés de 18 à 25 ans rattachés au foyer fiscal parental qui est utilisée (33 %) ;
+◆ l’estimation de la proportion d’apprentis rattachés au foyer fiscal parental : en l’absence de données, c’est la statistique de la moyenne des individus âgés de 18 à 25 ans rattachés au foyer fiscal parental qui est utilisée (33 %) ;
 
- l’estimation de la masse salariale totale des apprentis est estimée par la DLF autour de 8 Md€ alors que la mission l’estime à 12,9 Md€.
+◆ l’estimation de la masse salariale totale des apprentis est estimée par la DLF autour de 8 Md€ alors que la mission l’estime à 12,9 Md€.
 
 L’ensemble des hypothèses est présenté en tableau 5.
 
@@ -4400,19 +4400,19 @@ En 2019, l’exonération de cotisations sociales spécifique aux apprentis a é
 
 L’article L. 241-13 du code de la sécurité sociale dispose en effet que toute rémunération inférieure à 1,6 SMIC annuel bénéficie de la réduction générale des cotisations et contributions patronales : cette réduction, maximale au niveau du SMIC, est ensuite dégressive jusqu’à devenir nulle au-delà de 2 827,07 € bruts mensuels20. La réduction de cotisation s’applique sur :
 
- les cotisations d’assurance maladie, maternité, invalidité, décès ;
+◆ les cotisations d’assurance maladie, maternité, invalidité, décès ;
 
- la contribution au fonds nationale d’aide au logement ;
+◆ la contribution au fonds nationale d’aide au logement ;
 
- les cotisations d’allocations familiales ;
+◆ les cotisations d’allocations familiales ;
 
- la contribution solidarité autonomie ;
+◆ la contribution solidarité autonomie ;
 
- les contributions patronales de retraite légalement obligatoires ;
+◆ les contributions patronales de retraite légalement obligatoires ;
 
- la contribution patronale d’assurance chômage ;
+◆ la contribution patronale d’assurance chômage ;
 
- les cotisations accidents de travail et maladies professionnelles21.
+◆ les cotisations accidents de travail et maladies professionnelles21.
 
 Le montant de cotisations sociales exonérées, suivi par l’agence centrale des organismes de sécurité sociale (URSSAF-Caisse nationale) sur le périmètre du régime obligatoire de base de la sécurité sociale (ROBSS), ne comprend donc à partir de 2019 que les cotisations sociales salariales.
 
@@ -4488,9 +4488,9 @@ Comme exposé supra, l’intégration des rémunérations des apprentis au régi
 
 À cette mesure générale s’en ajoutent deux spécifiques venant alléger le coût du travail pour les employeurs d’apprentis :
 
- les employeurs d’apprentis de moins de onze salariés du secteur privé sont exonérés de la contribution relative à la formation professionnelle (CFP) et de la taxe d’apprentissage ;
+◆ les employeurs d’apprentis de moins de onze salariés du secteur privé sont exonérés de la contribution relative à la formation professionnelle (CFP) et de la taxe d’apprentissage ;
 
- les employeurs du secteur public sont exonérés de cotisations patronales pour les apprentis en vertu de l’article L. 6227-8-1 du code du travail, à l’exception de celles dues au titre des accidents du travail et maladies professionnelles.
+◆ les employeurs du secteur public sont exonérés de cotisations patronales pour les apprentis en vertu de l’article L. 6227-8-1 du code du travail, à l’exception de celles dues au titre des accidents du travail et maladies professionnelles.
 
 <!-- p. 133 -->
 <!-- entete-page: Annexe III 15 -->
@@ -5066,9 +5066,9 @@ Sources : Jaune budgétaire du projet de loi de finances 2024 ; guide du déclar
 
 ##### En prenant en compte les principaux transferts de financement entre acteurs, cette reconstitution simplifiée indique que l’État est le premier financier initial en 2022 suivi par les entreprises :
 
- L’État assumant un financement d’environ 14 Md€ ;
+◆ L’État assumant un financement d’environ 14 Md€ ;
 
- Les entreprises un financement à hauteur d’environ 11 Md€.
+◆ Les entreprises un financement à hauteur d’environ 11 Md€.
 
 Les Régions, les ménages et l’Unédic viennent compléter les financements initiaux mais dans une moindre proportion : de l’ordre de 3,4 Md€ pour les Régions et d’environ 2 Md€ à la fois pour les ménages et l’Unédic.
 
@@ -5087,27 +5087,27 @@ Sources : Jaune budgétaire du projet de loi de finances 2024 ; retraitement mis
 
 Les contributions légales3 des entreprises à la formation professionnelle et à l’alternance comprennent :
 
- la contribution unique à la formation professionnelle et à l’alternance (Cufpa) créée par la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, elle-même composée de la part principale de la taxe d’apprentissage et de la contribution de formation professionnelle (CFP)4 ;
+◆ la contribution unique à la formation professionnelle et à l’alternance (Cufpa) créée par la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, elle-même composée de la part principale de la taxe d’apprentissage et de la contribution de formation professionnelle (CFP)4 ;
 
- la contribution au financement du CPF des titulaires de contrats à durée déterminée (CDD) ;
+◆ la contribution au financement du CPF des titulaires de contrats à durée déterminée (CDD) ;
 
- le solde de la taxe d’apprentissage qui finance le développement des formations initiales technologiques et professionnelles hors apprentissage, l’affectation étant laissée aux choix des entreprises ;
+◆ le solde de la taxe d’apprentissage qui finance le développement des formations initiales technologiques et professionnelles hors apprentissage, l’affectation étant laissée aux choix des entreprises ;
 
- la contribution supplémentaire à l’apprentissage (CSA) pour les entreprises de plus de 250 salariés redevables de la taxe d’apprentissage et comptant moins de 5 % de contrats favorisant l’insertion professionnelle5.
+◆ la contribution supplémentaire à l’apprentissage (CSA) pour les entreprises de plus de 250 salariés redevables de la taxe d’apprentissage et comptant moins de 5 % de contrats favorisant l’insertion professionnelle5.
 
 ##### 1.2.1. Le niveau des taux de contributions légales des entreprises sur l’alternance n’a pas été revu depuis 2014
 
 Instituée par la loi de finances du 13 juillet 1925, la taxe d’apprentissage a pour objet de financer les formations initiales technologiques et professionnelles et favoriser l’égal accès à l’apprentissage sur le territoire national. L'apprentissage dans son ensemble, ainsi que son système de financement ont été l'objet de nombreuses réformes depuis sa création, principalement tournées vers un développement de plus en plus accru de cette forme de formation :
 
- la loi n°71-576 du 16 juillet 1971 a posé plusieurs principes fondateurs en matière de fonctionnement, de financement de l'apprentissage et de répartition du produit de la taxe d'apprentissage ;
+◆ la loi n°71-576 du 16 juillet 1971 a posé plusieurs principes fondateurs en matière de fonctionnement, de financement de l'apprentissage et de répartition du produit de la taxe d'apprentissage ;
 
- la loi n°71-578, promulguée le même jour, a précisé le financement des premières formations technologiques et professionnelles avec la possibilité pour tout employeur redevable de la taxe d'apprentissage, sur leur demande, de se voir exonéré de tout ou partie de la taxe d'apprentissage à raison des dépenses réelles exposées par ce dernier en vue de favoriser les premières formations technologiques et professionnelles et un taux réduit dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ;
+◆ la loi n°71-578, promulguée le même jour, a précisé le financement des premières formations technologiques et professionnelles avec la possibilité pour tout employeur redevable de la taxe d'apprentissage, sur leur demande, de se voir exonéré de tout ou partie de la taxe d'apprentissage à raison des dépenses réelles exposées par ce dernier en vue de favoriser les premières formations technologiques et professionnelles et un taux réduit dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ;
 
- la loi n°83-8 du 7 janvier 1983 relative à la répartition des compétences entre les communes, les départements, les régions et l'État a transféré aux régions les compétences en matière de formation professionnelle continue et d'apprentissage ;
+◆ la loi n°83-8 du 7 janvier 1983 relative à la répartition des compétences entre les communes, les départements, les régions et l'État a transféré aux régions les compétences en matière de formation professionnelle continue et d'apprentissage ;
 
- la loi n°87-572 du 23 juillet 1987 a disposé que tous les niveaux de qualification sont désormais accessibles par l'apprentissage ;
+◆ la loi n°87-572 du 23 juillet 1987 a disposé que tous les niveaux de qualification sont désormais accessibles par l'apprentissage ;
 
- la loi n°96-376 du 6 mai 1996 portant réforme du financement de l'apprentissage a mis en place une exonération de charges sociales sur le salaire des apprentis ;
+◆ la loi n°96-376 du 6 mai 1996 portant réforme du financement de l'apprentissage a mis en place une exonération de charges sociales sur le salaire des apprentis ;
 
 - 5 -
 
@@ -5120,25 +5120,25 @@ Instituée par la loi de finances du 13 juillet 1925, la taxe d’apprentissage 
 <!-- p. 152 -->
 <!-- entete-page: 6 Annexe IV -->
 
- en 2005, la loi du 18 janvier 2005 de cohésion sociale a fixé un objectif de 500 000 jeunes en apprentissage en 2009 et la loi de finances pour 2005 institue la contribution au développement de l’apprentissage (CDA) pour les redevables de la taxe d'apprentissage ;
+◆ en 2005, la loi du 18 janvier 2005 de cohésion sociale a fixé un objectif de 500 000 jeunes en apprentissage en 2009 et la loi de finances pour 2005 institue la contribution au développement de l’apprentissage (CDA) pour les redevables de la taxe d'apprentissage ;
 
- la loi n° 2006-396 pour l'égalité des chances du 31 mars 2006 a créé une pénalité consistant à majorer la taxe d'apprentissage pour les entreprises de plus de 250 salariés qui n'atteignent pas un quota de contrats en alternance, à l'origine de la CSA créée par la loi du 24 novembre 2009.
+◆ la loi n° 2006-396 pour l'égalité des chances du 31 mars 2006 a créé une pénalité consistant à majorer la taxe d'apprentissage pour les entreprises de plus de 250 salariés qui n'atteignent pas un quota de contrats en alternance, à l'origine de la CSA créée par la loi du 24 novembre 2009.
 
 Sur la période 2005-2014, il convient ainsi de distinguer trois contributions :
 
- la taxe d'apprentissage elle-même,
+◆ la taxe d'apprentissage elle-même,
 
- la CDA au taux de 0,18 % de la masse salariale,
+◆ la CDA au taux de 0,18 % de la masse salariale,
 
- à partir de 2009, la CSA.
+◆ à partir de 2009, la CSA.
 
 La loi de finances rectificative pour 2011 a prévu une modulation du taux de la CSA en fonction des efforts de l'entreprise en termes d'embauche d'alternants, cette modulation croissante s’établissant de 0,05 % à 0,6 % de la masse salariale à partir de 2014. À cette même date, la CDA est intégrée à la taxe d’apprentissage pour stabiliser le taux de la taxe d’apprentissage à 0,68 %.
 
 Depuis le 1er janvier 2019 et l’entrée en vigueur de la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, le taux de 0,68 % relatif à la taxe d’apprentissage se décompose en :
 
- une part, dite « principale », qui représente 87 % du produit de la taxe d’apprentissage, soit un taux de 0,59 % ;
+◆ une part, dite « principale », qui représente 87 % du produit de la taxe d’apprentissage, soit un taux de 0,59 % ;
 
- une part, dite « solde », à hauteur de 13 % du produit de la taxe d’apprentissage, correspondant à un taux de 0,09 %.
+◆ une part, dite « solde », à hauteur de 13 % du produit de la taxe d’apprentissage, correspondant à un taux de 0,09 %.
 
 ##### Pour l’Alsace-Moselle, l’intégralité relève du régime de la part principale avec un taux réduit de 0,44 % (cf. tableau 1).
 
@@ -5325,11 +5325,11 @@ La loi n° 90-613 du 12 juillet 1990 favorisant la stabilité de l'emploi par l'
 
 Au cours de l’année 2005, la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social qui a instauré un droit à la formation professionnelle tout au long de la vie et l’ordonnance n° 2005-895 du 2 août 2005 relevant certains seuils de prélèvements obligatoires ont apporté plusieurs évolutions quant aux taux de participation des entreprises au financement de la formation professionnelle en portant à :
 
- 0,55 % celui des entreprises de moins de 10 salariés ;
+◆ 0,55 % celui des entreprises de moins de 10 salariés ;
 
- 1,05 % celui des entreprises comptant entre 10 et 19 salariés ;
+◆ 1,05 % celui des entreprises comptant entre 10 et 19 salariés ;
 
- 1,60 % celui des entreprises de 20 salariés et plus.
+◆ 1,60 % celui des entreprises de 20 salariés et plus.
 
 Plus récemment, la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014 a revu à 1,00 % le taux pour les entreprises de dix salariés et plus avant que la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 ne repositionne, pour la détermination du taux à appliquer (0,55 % ou 1,00 %) le seuil de dix à onze salariés (cf. tableau 6).
 
@@ -5419,11 +5419,11 @@ L’exercice 2022 a été marqué par une forte hausse du nombre d’entreprises
 
 Ces entreprises nouvellement contributrices sont particulièrement représentées pour les branches représentées par l’Opco AKTO dont les secteurs de l’hôtellerie-restauration (40 %), l’Opco Santé (38 %) et l’Opco AFDAS des secteurs de la culture, des industries créatives, des médias, de la communication, des télécommunications, du sport, du tourisme, des loisirs et du divertissement (36 %). Inversement, elles sont peu représentées dans les branches relevant des Opco suivants :
 
- OCAPIAT (13 %) ;
+◆ OCAPIAT (13 %) ;
 
- l’Opco 2i (20 %) ;
+◆ l’Opco 2i (20 %) ;
 
- Constructys (22 %).
+◆ Constructys (22 %).
 
 Les caractéristiques11 de ces trois secteurs soulignent en creux l’impact intrinsèque du transfert de la collecte pour les entreprises relevant d’autres Opco, pour lesquelles le transfert a représenté un changement des pratiques de recouvrement plus important.
 
@@ -5446,23 +5446,23 @@ La réglementation relative à la taxe d’apprentissage se caractérise par un 
 
 ##### Un premier type de dérogation à l’assiette de cette taxe repose sur des mécanismes d’exemptions applicables à certains types de structures :
 
- les mutuelles régies par les livres Ier et III du code de la mutualité ;
+◆ les mutuelles régies par les livres Ier et III du code de la mutualité ;
 
- les associations, organismes fondations, fonds de dotation, congrégations, syndicats à activités non lucratives ;
+◆ les associations, organismes fondations, fonds de dotation, congrégations, syndicats à activités non lucratives ;
 
- les coopératives et unions artisanales, maritimes, de transport fluvial et d’entreprises de transport ;
+◆ les coopératives et unions artisanales, maritimes, de transport fluvial et d’entreprises de transport ;
 
- les organismes d’habitations à loyer modéré, les sociétés anonymes de crédit immobilier et les unions d’économie sociale ;
+◆ les organismes d’habitations à loyer modéré, les sociétés anonymes de crédit immobilier et les unions d’économie sociale ;
 
- les sociétés coopératives de construction ;
+◆ les sociétés coopératives de construction ;
 
- certaines structures agricoles :  les groupements d’employeurs agricoles ;  les sociétés coopératives agricoles d’approvisionnement et d’achat et les unions de sociétés coopératives agricoles d’approvisionnement et d’achat ;  les sociétés coopératives de production, de transformation, conservation et vente de produits agricoles ainsi que les unions de sociétés coopératives de production, transformation, conservation et vente de produits agricoles.
+◆ certaines structures agricoles : • les groupements d’employeurs agricoles ; • les sociétés coopératives agricoles d’approvisionnement et d’achat et les unions de sociétés coopératives agricoles d’approvisionnement et d’achat ; • les sociétés coopératives de production, de transformation, conservation et vente de produits agricoles ainsi que les unions de sociétés coopératives de production, transformation, conservation et vente de produits agricoles.
 
 ##### Un deuxième type de dérogation en termes d’assujettissement à taxe d’apprentissage repose sur l’application d’exemptions au bénéfice des très petites entreprises :
 
- les employeurs ayant une masse salariale globale inférieure à 6 SMIC et employant au moins un apprenti bénéficient d’une exemption mensuelle pour l’ensemble de leurs salariés ;
+◆ les employeurs ayant une masse salariale globale inférieure à 6 SMIC et employant au moins un apprenti bénéficient d’une exemption mensuelle pour l’ensemble de leurs salariés ;
 
- les employeurs de moins de 11 salariés sont exemptés au titre des rémunérations dues à leurs apprentis.
+◆ les employeurs de moins de 11 salariés sont exemptés au titre des rémunérations dues à leurs apprentis.
 
 - 13 -
 
@@ -5473,27 +5473,27 @@ La réglementation relative à la taxe d’apprentissage se caractérise par un 
 
 Sur la base de données Urssaf, la mission Igas-IGF a démontré que les catégories d’employeurs bénéficiaires des exemptions de la taxe d’apprentissage avaient recours de manière significative à l’apprentissage, à un niveau proche de la moyenne nationale de 3,0 % en 2022 avec notamment :
 
- si le niveau de recours des catégories juridiques d’employeurs bénéficiaires des exemptions de la taxe d’apprentissage est un peu inférieur à la moyenne nationale, il ne constitue pas une atypie. La part des apprentis dans les effectifs s’élève à 2,2 % pour les associations, 2,0 % pour les mutuelles et 2,8 % pour les organismes HLM ;
+◆ si le niveau de recours des catégories juridiques d’employeurs bénéficiaires des exemptions de la taxe d’apprentissage est un peu inférieur à la moyenne nationale, il ne constitue pas une atypie. La part des apprentis dans les effectifs s’élève à 2,2 % pour les associations, 2,0 % pour les mutuelles et 2,8 % pour les organismes HLM ;
 
- les données de l’Urssaf confirment le fort taux de recours à l’apprentissage dans les très petites entreprises. Ce taux s’élève à 7,3 % pour les employeurs de moins de 11 salariés et est encore légèrement plus marqué pour ceux parmi ces employeurs dont la masse salariale est inférieure à 6 SMIC (7,6 %) ;
+◆ les données de l’Urssaf confirment le fort taux de recours à l’apprentissage dans les très petites entreprises. Ce taux s’élève à 7,3 % pour les employeurs de moins de 11 salariés et est encore légèrement plus marqué pour ceux parmi ces employeurs dont la masse salariale est inférieure à 6 SMIC (7,6 %) ;
 
- la part de l’apprentissage est quasiment équivalente en Alsace-Moselle à celle observée au niveau national. Elle s’élève à 2,9 % de l’emploi salarié global public et privé en 2022 ;
+◆ la part de l’apprentissage est quasiment équivalente en Alsace-Moselle à celle observée au niveau national. Elle s’élève à 2,9 % de l’emploi salarié global public et privé en 2022 ;
 
- enfin, la part de l’apprentissage s’élève à 4,9 %, largement au-dessus de la moyenne nationale, pour les employeurs agricoles bénéficiaires de dispositifs dérogatoires. Ce taux varie de 1,0 % pour les groupements d’employeurs agricoles à 2,3 % pour les coopératives de production.
+◆ enfin, la part de l’apprentissage s’élève à 4,9 %, largement au-dessus de la moyenne nationale, pour les employeurs agricoles bénéficiaires de dispositifs dérogatoires. Ce taux varie de 1,0 % pour les groupements d’employeurs agricoles à 2,3 % pour les coopératives de production.
 
 ##### 2.2.2. La mission Igas-IGF de juillet 2023 a préconisé une rationalisation des exceptions et exonérations de la taxe d’apprentissage toujours d’actualité et qui augmenterait de 310 M€ le financement pour l’apprentissage
 
 ##### Les estimations des dérogations à la taxe d’apprentissage issues des données de l’Urssaf Caisse nationale et de la CCMSA, sur lesquelles s’est fondée la mission Igas-IGF de juillet 2023, aboutissent à des pertes de recettes de l’ordre de 373 M€ en 2022 :
 
- le taux réduit applicable en Alsace-Moselle induirait une perte de recettes de 53 M€ ;
+◆ le taux réduit applicable en Alsace-Moselle induirait une perte de recettes de 53 M€ ;
 
- la perte de recettes liée à l’exemption pour les employeurs d’au moins un apprenti dont la masse salariale globale ne dépasse pas 6 SMIC mensuels serait évaluée à 42 M€ ;
+◆ la perte de recettes liée à l’exemption pour les employeurs d’au moins un apprenti dont la masse salariale globale ne dépasse pas 6 SMIC mensuels serait évaluée à 42 M€ ;
 
- la perte de recettes liée à l’exemption applicable à la rémunération des apprentis pour les employeurs comptant moins de 11 salariés s’élèverait à 24 M€ ;
+◆ la perte de recettes liée à l’exemption applicable à la rémunération des apprentis pour les employeurs comptant moins de 11 salariés s’élèverait à 24 M€ ;
 
- les exemptions d’assiette dont bénéficient certains employeurs en raison de leur statut juridique constituent la perte de recettes la plus importante. Elle représenterait 239 M€ en 2022 et est quasi-exclusivement centrée sur les associations ;
+◆ les exemptions d’assiette dont bénéficient certains employeurs en raison de leur statut juridique constituent la perte de recettes la plus importante. Elle représenterait 239 M€ en 2022 et est quasi-exclusivement centrée sur les associations ;
 
- le montant des exonérations et exemptions applicables spécifiquement ou de manière transversale au secteur agricole s’élève à 15 M€ en 2022 (cf. tableau 7).
+◆ le montant des exonérations et exemptions applicables spécifiquement ou de manière transversale au secteur agricole s’élève à 15 M€ en 2022 (cf. tableau 7).
 
 - 14 -
 
@@ -5543,15 +5543,15 @@ Source : Mission Igas-IGF de juillet 2023 sur le financement des CFA d’après 
 
 Aux termes du titre III du livre III de la sixième partie du code de travail, tout employeur doit concourir au développement de la formation professionnelle en participant au financement des actions de formation. Outre les employeurs du secteur privé, sont redevables de la CFP et de la contribution spécifique aux CDD :
 
- les établissements publics à caractère industriel ou commercial (EPIC) ;
+◆ les établissements publics à caractère industriel ou commercial (EPIC) ;
 
- les entreprises semi-publiques ;
+◆ les entreprises semi-publiques ;
 
- les sociétés d'économie mixte ;
+◆ les sociétés d'économie mixte ;
 
- les régies départementales ou communales dotées de la personnalité morale si elles exercent une activité industrielle ou commerciale ;
+◆ les régies départementales ou communales dotées de la personnalité morale si elles exercent une activité industrielle ou commerciale ;
 
- les établissements d’enseignement privé.
+◆ les établissements d’enseignement privé.
 
 - 15 -
 
@@ -5562,11 +5562,11 @@ Cette contribution s’applique que les employeurs soient ou non passibles de l'
 
 Outre l’État, ses services et les établissements publics administratifs, seuls sont non-redevables de la CFP :
 
- les employeurs dont l’entreprise ne comporte pas d’établissement en France :
+◆ les employeurs dont l’entreprise ne comporte pas d’établissement en France :
 
- les ambassades et consulats étrangers ;
+◆ les ambassades et consulats étrangers ;
 
- les organismes chargés de l’organisation en France d’une compétition sportive internationale.
+◆ les organismes chargés de l’organisation en France d’une compétition sportive internationale.
 
 Cette dernière exemption existant à l’article 1655 septies du code général des impôts (CGI) pour les compétitions pour lesquelles la décision d'attribution à la France est intervenue avant le 31 décembre 2017 a été pérennisée en loi de finances pour l’année 2023 « aux compétitions pour lesquelles la décision d'attribution à la France est intervenue à compter du 1er janvier 2022 ». L’exposé des motifs du projet de loi explicite les motifs associés à cette pérennisation à savoir la promotion de l’attractivité de la France pour l’accueil d’évènements sportifs d’envergure internationale et la prévention des situations de double imposition en lien avec les engagements pris par l’État et la ville de Paris pour l’organisation des Jeux Olympiques et Paralympiques de 2024. Les projets annuels de performances des missions « travail et emploi » et « sport, jeunesse et vie associative » annexés au projet de loi ne font pas explicitement état des dépenses fiscales associées à cette mesure. En tout état de cause, les principales dépenses fiscales identifiées dans le cadre de cette mesure12 représentent un volant de 5 M€ en 2022 et 15 M€ en 2023, permettant d’approcher indirectement le niveau d’enjeu financier à cette exemption.
 
@@ -5576,9 +5576,9 @@ Enfin, conformément aux articles L. 6331-1 et L. 6331-3 du code du travail, l�
 
 Parmi les contributions légales des entreprises en matière de formation professionnelle et d’apprentissage, seules la CFP et la CSA sont soumises à des seuils relatifs au nombre de salariés de l’entreprise (cf. tableau 3 et tableau 6) :
 
- Seuil de 11 salariés pour la CFP ;
+◆ Seuil de 11 salariés pour la CFP ;
 
- Seuils de 250 et 2 000 salariés pour la CSA.
+◆ Seuils de 250 et 2 000 salariés pour la CSA.
 
 - 16 -
 
@@ -5711,11 +5711,11 @@ Dans ce cadre, il peut être proposé de repositionner le rendement de la CSA à
 
 En considérant une stabilité de la part de contrats d’insertion dans les entreprises, trois scénarios d’évolution paramétrique de la CSA peuvent être envisagés, à titre indicatif (cf. tableau 12) :
 
- Un scénario bas de hausse de 25 % de tous les taux de CSA soit un rendement supplémentaire estimé de 46 M€ (hausse de 25 % du rendement actuel de 185 M€) ;
+◆ Un scénario bas de hausse de 25 % de tous les taux de CSA soit un rendement supplémentaire estimé de 46 M€ (hausse de 25 % du rendement actuel de 185 M€) ;
 
- Un scénario moyen de hausse de 40 % de tous les taux de CSA soit un rendement supplémentaire estimé de 74 M€ (hausse de 40 % du rendement actuel de 185 M€) ;
+◆ Un scénario moyen de hausse de 40 % de tous les taux de CSA soit un rendement supplémentaire estimé de 74 M€ (hausse de 40 % du rendement actuel de 185 M€) ;
 
- Un scénario haut de hausse de 50 % de tous les taux de CSA et donc de son rendement actuel soit un rendement supplémentaire estimé de 93 M€ (hausse de 50 % du rendement actuel de 185 M€).
+◆ Un scénario haut de hausse de 50 % de tous les taux de CSA et donc de son rendement actuel soit un rendement supplémentaire estimé de 93 M€ (hausse de 50 % du rendement actuel de 185 M€).
 
 À l’échelle des entreprises redevables, l’impact annuel moyen, par entreprise, de ces scénarios serait de 11 218 € pour le scénario bas et 22 435 € pour le scénario haut.
 
@@ -5832,11 +5832,11 @@ Cette annexe synthétise les réponses qu’ont apportées ces services afin de 
 
 Le système éducatif allemand, placé sous la responsabilité des Länder, s’articule autour d’un tronc commun d’une durée de six ans (quatre ans de primaire et deux ans d’un cycle d’orientation). À l’issue de ce tronc commun, les élèves sont orientés vers trois types d’établissements d’enseignement secondaire, accessibles en fonction des résultats scolaires. Deux ont une vocation professionnelle et le troisième est généraliste (cf. graphique 1) :
 
- la Hauptschule qui fournit un enseignement général de base de trois années, avant d’accéder au système dual (école et entreprise) ou à une école professionnelle à plein temps (Berufsfachschule) ;
+◆ la Hauptschule qui fournit un enseignement général de base de trois années, avant d’accéder au système dual (école et entreprise) ou à une école professionnelle à plein temps (Berufsfachschule) ;
 
- la Realschule qui offre un enseignement général plus étendu dans les mêmes matières que la Hauptschule, d’une durée de quatre années. Elle débouche sur un certificat de fin d’études qui donne accès à certaines professions administratives ou à des écoles d’enseignement technique de second cycle (Fachoberschule). La Realschule donne également accès aux Berufsfachschulen et au système dual ;
+◆ la Realschule qui offre un enseignement général plus étendu dans les mêmes matières que la Hauptschule, d’une durée de quatre années. Elle débouche sur un certificat de fin d’études qui donne accès à certaines professions administratives ou à des écoles d’enseignement technique de second cycle (Fachoberschule). La Realschule donne également accès aux Berufsfachschulen et au système dual ;
 
- La troisième filière, d’une durée de six ou sept ans, est le Gymnasium, un lycée d’enseignement général débouchant sur l’université et qui est sanctionné par un diplôme équivalent au baccalauréat (nommé Abitur ou Hochschulreife).
+◆ La troisième filière, d’une durée de six ou sept ans, est le Gymnasium, un lycée d’enseignement général débouchant sur l’université et qui est sanctionné par un diplôme équivalent au baccalauréat (nommé Abitur ou Hochschulreife).
 
 Par ailleurs, les jeunes sans solution d’apprentissage, en particulier ceux qui sortent de Hauptschule sans diplôme, peuvent bénéficier du « système de transition » (Übergangssystem). Ce système, qui prend souvent la forme d’une année préparatoire à l’apprentissage, a vocation à faciliter l’entrée dans le système dual ou en formation professionnelle qualifiante.
 
@@ -5856,9 +5856,9 @@ En Suisse, l’apprentissage est la voie majoritairement suivie à l’issue de 
 
 L’apprentissage mène :
 
- en deux ans à une attestation fédérale professionnelle (AFP2)
+◆ en deux ans à une attestation fédérale professionnelle (AFP2)
 
- ou en trois ou quatre ans à un certificat fédéral de capacité (CFC3), qui prépare à l’exercice d’une profession spécifique et peut donner accès à une formation professionnelle supérieure.
+◆ ou en trois ou quatre ans à un certificat fédéral de capacité (CFC3), qui prépare à l’exercice d’une profession spécifique et peut donner accès à une formation professionnelle supérieure.
 
 L’apprentissage est plus fortement ancré dans la partie alémanique de la Suisse que dans les cantons romands notamment. Dans le canton de Genève, 20 % des jeunes suivent une formation duale, ce taux pouvant atteindre 70 % en Suisse alémanique, dans certains cantons. À l’issue de l’apprentissage, nombre de jeunes poursuivent leurs études vers une formation professionnelle supérieure.
 
@@ -5870,13 +5870,13 @@ Au Danemark, le système d’enseignement et de formation professionnels repose 
 
 L’apprentissage est divisé en quatre grands domaines :
 
- soins, santé et pédagogie ;
+◆ soins, santé et pédagogie ;
 
- administration, commerce et business ;
+◆ administration, commerce et business ;
 
- alimentation, agriculture et hôtellerie ;
+◆ alimentation, agriculture et hôtellerie ;
 
- technologie, construction et transport.
+◆ technologie, construction et transport.
 
 La centaine de filières existantes en apprentissage concerne principalement des métiers techniques ou manuels (charpentier, coiffeur, électricien, par exemple). L’apprentissage est ouvert aux élèves directement après le collège avec une filière spéciale pour les élèves ayant terminé le collège depuis plus de deux ans et une filière adulte pour les plus de 25 ans.
 
@@ -5892,17 +5892,17 @@ La centaine de filières existantes en apprentissage concerne principalement des
 
 Il existe deux modalités d’enseignement secondaire professionnalisant (middelbaar beroepsonderwijs ou MBO4) :
 
- l’apprentissage professionnel guidé (Beroeps Begleidende Leerweg, ou  « Bbl » ) où les apprentis travaillent trois ou quatre jours par semaine en entreprise et étudient un à deux jours ;
+◆ l’apprentissage professionnel guidé (Beroeps Begleidende Leerweg, ou  « Bbl » ) où les apprentis travaillent trois ou quatre jours par semaine en entreprise et étudient un à deux jours ;
 
- les formations « Bol » (Beroepsopleidende leerweg), voies de préparation professionnelle, qui mettent l’accent sur les cours en centre de formation, l’expérience professionnelle y étant acquise par des stages.
+◆ les formations « Bol » (Beroepsopleidende leerweg), voies de préparation professionnelle, qui mettent l’accent sur les cours en centre de formation, l’expérience professionnelle y étant acquise par des stages.
 
 Les formations en alternance sont aussi possibles dans l’enseignement supérieur professionnel (Hoger beroepsonderwijs ou HBO5) et, seulement de manière exceptionnelle, dans le cadre d’un enseignement universitaire (560 étudiants suivant une telle formation en 2023).
 
 Les formations par apprentissage les plus courantes sont ainsi :
 
- l’apprentissage professionnel guidé, dans le secondaire (Bbl) ;
+◆ l’apprentissage professionnel guidé, dans le secondaire (Bbl) ;
 
- les formations duales de l’enseignement supérieur professionnalisant (HBO).
+◆ les formations duales de l’enseignement supérieur professionnalisant (HBO).
 
 #### 1.2. L’apprentissage connaît des évolutions différenciées dans les quatre pays
 
@@ -5962,23 +5962,23 @@ Au Danemark, 49 721 élèves sont entrés en apprentissage en 2022. Le stock d�
 
 En Allemagne, l’organisation du système d’apprentissage allemand a été définie et stabilisée en 1969 par la loi sur la formation professionnelle qui régit l’ensemble des formations en alternance pour les métiers de l’artisanat, de l’industrie, du commerce, de l’administration, de l’agriculture et de l’économie domestique. Depuis cette loi, la gouvernance du modèle dual et sa mise en œuvre sont assurées par un ensemble d’acteurs :
 
- au niveau fédéral, l’institut fédéral de la formation professionnelle (BIBB) participe à la construction du consensus entre les différentes parties. Son rôle est de produire des analyses et des recherches sur la formation professionnelle en entreprise, de fournir une aide à la décision pour le gouvernement fédéral et les praticiens, de définir et réviser les référentiels de formation. Il assure la coordination des organismes régionaux responsables de la formation professionnelle initiale et continue.  La gouvernance de cet institut associe les partenaires sociaux et les Länder ;
+◆ au niveau fédéral, l’institut fédéral de la formation professionnelle (BIBB) participe à la construction du consensus entre les différentes parties. Son rôle est de produire des analyses et des recherches sur la formation professionnelle en entreprise, de fournir une aide à la décision pour le gouvernement fédéral et les praticiens, de définir et réviser les référentiels de formation. Il assure la coordination des organismes régionaux responsables de la formation professionnelle initiale et continue.  La gouvernance de cet institut associe les partenaires sociaux et les Länder ;
 
- l’État élabore les conditions réglementaires et met à disposition les ressources pour l’enseignement ;
+◆ l’État élabore les conditions réglementaires et met à disposition les ressources pour l’enseignement ;
 
- les Länder ont pour fonction de mettre en œuvre la politique nationale de l’apprentissage. Il leur incombe la détermination du détail du contenu des enseignements, la tutelle et le financement des écoles professionnelles (Berufsschulen). Ils ont la capacité d’adapter le contenu des enseignements de ces établissements dans le respect des normes déterminées au niveau fédéral ;
+◆ les Länder ont pour fonction de mettre en œuvre la politique nationale de l’apprentissage. Il leur incombe la détermination du détail du contenu des enseignements, la tutelle et le financement des écoles professionnelles (Berufsschulen). Ils ont la capacité d’adapter le contenu des enseignements de ces établissements dans le respect des normes déterminées au niveau fédéral ;
 
- les chambres consulaires sont responsables de la supervision du processus de formation professionnelle au niveau local (suivi et contrôle de la qualité des centres de formation et de la formation en entreprise, conseil aux entreprises et aux instructeurs, enregistrement des places disponibles d’apprentissage dans les entreprises et mises en œuvre de l’examen des compétences des apprentis) ;
+◆ les chambres consulaires sont responsables de la supervision du processus de formation professionnelle au niveau local (suivi et contrôle de la qualité des centres de formation et de la formation en entreprise, conseil aux entreprises et aux instructeurs, enregistrement des places disponibles d’apprentissage dans les entreprises et mises en œuvre de l’examen des compétences des apprentis) ;
 
 En Suisse, en lien avec son fonctionnement fédéral, la formation professionnelle est une mission commune tripartite de la Confédération, des 26 cantons et des organisations du monde du travail. Le principe de ce partenariat de la formation professionnelle et les responsabilités des partenaires sont réglés dans la loi fédérale sur la formation professionnelle et dans l’ordonnance afférente.
 
 La Confédération est en charge du pilotage et des développements stratégiques, notamment :
 
- elle assure la qualité et le développement continu de l’ensemble du système ;
+◆ elle assure la qualité et le développement continu de l’ensemble du système ;
 
- elle assure la comparabilité et la transparence des offres dans toute la Suisse ;
+◆ elle assure la comparabilité et la transparence des offres dans toute la Suisse ;
 
- elle a en charge la reconnaissance de filières de formation et diplômes étrangers.
+◆ elle a en charge la reconnaissance de filières de formation et diplômes étrangers.
 
 <!-- p. 179 -->
 <!-- entete-page: Annexe V 7 -->
@@ -6022,13 +6022,13 @@ Dans ce contexte, face aux pénuries croissantes d’emploi, le gouvernement all
 
 ##### Dans le prolongement de cette stratégie, la loi en faveur de l’apprentissage et de la formation continue votée le 23 juin 2023 a introduit plusieurs dispositifs en faveur de l’apprentissage :
 
- une garantie de place en apprentissage pour les jeunes sans formation, au sein d’une structure externe à l’entreprise en dernier recours si un placement dans une entreprise n’a pas été possible ;
+◆ une garantie de place en apprentissage pour les jeunes sans formation, au sein d’une structure externe à l’entreprise en dernier recours si un placement dans une entreprise n’a pas été possible ;
 
- l’amélioration du recours aux dispositifs d’apprentissage assisté, avec un accompagnement social pour les jeunes en difficultés, et de qualification pour les jeunes sans formation ;
+◆ l’amélioration du recours aux dispositifs d’apprentissage assisté, avec un accompagnement social pour les jeunes en difficultés, et de qualification pour les jeunes sans formation ;
 
- des incitations à la mobilité régionale  ;
+◆ des incitations à la mobilité régionale  ;
 
- le renforcement du soutien des jeunes dans leur orientation professionnelle avec la prise en charge des coûts de stages d’orientation.
+◆ le renforcement du soutien des jeunes dans leur orientation professionnelle avec la prise en charge des coûts de stages d’orientation.
 
 Les entreprises développent également des stratégies pour attirer les apprentis. Il s’agit notamment de mieux faire connaître l’entreprise auprès des jeunes à travers les stages en entreprise auquel la majorité des entreprises ont recours ou encore de nouer des coopérations avec des écoles de l’enseignement secondaire et avec des universités.
 
@@ -6044,11 +6044,11 @@ Le gouvernement néerlandais a réaffirmé comme priorité l’adéquation entre
 
 Des initiatives en ce sens ont été mises en place :
 
- le fonds d’investissement régional MBO ;
+◆ le fonds d’investissement régional MBO ;
 
- l’agenda de qualité MBO ;
+◆ l’agenda de qualité MBO ;
 
- l’accord administratif avec l’enseignement tertiaire de 2022.
+◆ l’accord administratif avec l’enseignement tertiaire de 2022.
 
 Le fonds d’investissement régional MBO est un programme de subventions du ministère de l'éducation, de la culture et de la science co-financé par les entreprises, les centres de formation et d’autres autorités publiques. Ce fonds vise à améliorer le lien entre l'éducation et le marché du travail. Sur la période 2014-2023, les subventions ont été attribuées pour des projets dédiés à des thématiques fixées par le règlement du fonds : l’amélioration des compétences professionnelles des éducateurs, le développement de compétences de recherche appliquée, la stimulation de la formation professionnelle tout au long de la vie, l’amélioration de la pertinence de l’enseignement d’initiation (MBO niveau 1) pour le marché du travail.
 
@@ -6182,11 +6182,11 @@ La subvention à l’apprentissage est limitée à 2 700€ par poste d’appren
 
 Les montants disponibles pour l’année scolaire 2022-2023 étaient de :
 
- 246 M€ pour l’enseignement MBO,
+◆ 246 M€ pour l’enseignement MBO,
 
- 4 M€ pour l’enseignement tertiaire professionnel (HBO),
+◆ 4 M€ pour l’enseignement tertiaire professionnel (HBO),
 
- 2 M€ pour l’enseignement tertiaire académique doctoral.
+◆ 2 M€ pour l’enseignement tertiaire académique doctoral.
 
 Les employeurs du secteur de la santé peuvent bénéficier de la subvention dite « stage dans le secteur de la santé », cumulable avec la subvention à l’apprentissage (cf. ci-dessus), qui compense une partie des frais salariaux d’un apprenti (Bbl et HBO duaal) ou les frais d’accompagnement d’un stagiaire (Bol ou HBO plein-temps). Ce dispositif existe depuis 2008 pour accroitre les effectifs dans le secteur de la santé en raison particulièrement affecté par de fortes pénuries de main d’œuvre. Le budget alloué est de 122 M€ par an sur la période 2024-202724.
 
@@ -6317,11 +6317,11 @@ Le public concerné par l’ouverture de droits au CPF est très large et concer
 
 Le compte personnel de formation (CPF) s’adresse à :
 
- toutes les personnes de 16 ans et plus ;
+◆ toutes les personnes de 16 ans et plus ;
 
- par dérogation, les jeunes de 15 ans, ayant signé un contrat d’apprentissage, sont également concernés ;
+◆ par dérogation, les jeunes de 15 ans, ayant signé un contrat d’apprentissage, sont également concernés ;
 
- le compte personnel de formation cesse d’être alimenté et mobilisable, à l’exception des droits issus du compte engagement citoyen (CEC), lorsque les individus ont liquidé leurs droits à la retraite à taux plein ou ont atteint l’âge légal de départ à la retraite sans décote (plus de 67 ans pour la génération née à partir de 1955).
+◆ le compte personnel de formation cesse d’être alimenté et mobilisable, à l’exception des droits issus du compte engagement citoyen (CEC), lorsque les individus ont liquidé leurs droits à la retraite à taux plein ou ont atteint l’âge légal de départ à la retraite sans décote (plus de 67 ans pour la génération née à partir de 1955).
 
 - 1 -
 
@@ -6442,11 +6442,11 @@ Source : Caisse des dépôts et consignations.
 
 ##### Le lancement de Mon Compte Formation (MCF) en novembre 2019 a donc permis de réduire des écarts dans l’accès à la formation continue :
 
- Les salariés non-cadres ont vu leur part augmenter au sein des salariés bénéficiaires : ils représentaient 82 % des entrées en 20235, contre 72 % avant le lancement de Mon Compte Formation (MCF) en novembre 20196 ;
+◆ Les salariés non-cadres ont vu leur part augmenter au sein des salariés bénéficiaires : ils représentaient 82 % des entrées en 20235, contre 72 % avant le lancement de Mon Compte Formation (MCF) en novembre 20196 ;
 
- Les bénéficiaires MCF sont également moins diplômés qu’auparavant : 40 % ont un niveau d’études inférieur ou égal au CAP ou BEP, une part en hausse depuis 2020, tandis que la proportion d’actifs ayant ce niveau d’études décroît légèrement sur la même période (34 % en 2022)7 ;
+◆ Les bénéficiaires MCF sont également moins diplômés qu’auparavant : 40 % ont un niveau d’études inférieur ou égal au CAP ou BEP, une part en hausse depuis 2020, tandis que la proportion d’actifs ayant ce niveau d’études décroît légèrement sur la même période (34 % en 2022)7 ;
 
- Entre 2020 et 2023, les proportions des jeunes et des seniors ont augmenté8, même si ces derniers restent sous-représentés en comparaison de leur part dans la population active : les moins de 25 ans représentaient 13 % des bénéficiaires de formations financées par le CPF en 2023 (contre 11 % de la population active), et les plus de 56 ans 10 % (contre 17 % de la population active).
+◆ Entre 2020 et 2023, les proportions des jeunes et des seniors ont augmenté8, même si ces derniers restent sous-représentés en comparaison de leur part dans la population active : les moins de 25 ans représentaient 13 % des bénéficiaires de formations financées par le CPF en 2023 (contre 11 % de la population active), et les plus de 56 ans 10 % (contre 17 % de la population active).
 
 - 4 -
 
@@ -6475,9 +6475,9 @@ Le titulaire d’un compte peut choisir de le mobiliser pour une action de forma
 
 Les formations éligibles au compte personnel de formation relèvent de trois catégories listées par l’article L.6323-6 du code du travail :
 
- Au I de cet article :  les formations sanctionnées par les certifications professionnelles enregistrées au répertoire national des qualifications professionnelles (permettent une validation des compétences et des connaissances acquises nécessaires à l'exercice d'activités professionnelles) et  les formations sanctionnées par les certifications professionnelles enregistrées au répertoire spécifique (certifications et habilitations correspondant à des compétences professionnelles complémentaires aux certifications professionnelles) ;
+◆ Au I de cet article : • les formations sanctionnées par les certifications professionnelles enregistrées au répertoire national des qualifications professionnelles (permettent une validation des compétences et des connaissances acquises nécessaires à l'exercice d'activités professionnelles) et • les formations sanctionnées par les certifications professionnelles enregistrées au répertoire spécifique (certifications et habilitations correspondant à des compétences professionnelles complémentaires aux certifications professionnelles) ;
 
- Au II de cet article :  1° les actions permettant de faire valider les acquis de l’expérience professionnelle ;  2° Les bilans de compétences ;  3° la préparation aux épreuves théoriques et pratiques de toutes les catégories de permis de conduire d'un véhicule terrestre à moteur ;  4° les actions de formation d'accompagnement et de conseil dispensées aux créateurs ou repreneurs d'entreprises ayant pour objet de réaliser leur projet de création ou de reprise d'entreprise et de pérenniser l'activité de celle-ci ;  5° les actions de formation destinées à permettre aux bénévoles et aux volontaires en service civique d'acquérir les compétences nécessaires à l'exercice de leurs missions. Seuls les droits acquis au titre du compte d'engagement citoyen peuvent financer ces actions ;
+◆ Au II de cet article : • 1° les actions permettant de faire valider les acquis de l’expérience professionnelle ; • 2° Les bilans de compétences ; • 3° la préparation aux épreuves théoriques et pratiques de toutes les catégories de permis de conduire d'un véhicule terrestre à moteur ; • 4° les actions de formation d'accompagnement et de conseil dispensées aux créateurs ou repreneurs d'entreprises ayant pour objet de réaliser leur projet de création ou de reprise d'entreprise et de pérenniser l'activité de celle-ci ; • 5° les actions de formation destinées à permettre aux bénévoles et aux volontaires en service civique d'acquérir les compétences nécessaires à l'exercice de leurs missions. Seuls les droits acquis au titre du compte d'engagement citoyen peuvent financer ces actions ;
 
 - 5 -
 
@@ -6488,7 +6488,7 @@ Les formations éligibles au compte personnel de formation relèvent de trois ca
 <!-- p. 200 -->
 <!-- entete-page: Annexe VI -->
 
- 6° les actions de formations financées par le fonds du droit individuel à la formation des élus locaux.
+• 6° les actions de formations financées par le fonds du droit individuel à la formation des élus locaux.
 
 Parmi les formations certifiantes proposées dans le catalogue CPF, 75 % préparent à des certifications enregistrées au RNCP et 25 % à des formations issues du répertoire spécifique (RS).
 
@@ -6627,11 +6627,11 @@ Depuis 2019, 968 000 dossiers validés ont concerné un permis (net des annulati
 
 Parmi les personnes formées au permis B, la Dares constate une large représentation des jeunes, peu qualifiés et exerçant les professions d’ouvrier ou d’employé :
 
- les moins de 30 ans représentent 51 % des personnes ayant suivi une formation relative au permis B alors qu’ils représentent 24 % de l’ensemble des personnes ayant suivi une formation avec leur CPF ;
+◆ les moins de 30 ans représentent 51 % des personnes ayant suivi une formation relative au permis B alors qu’ils représentent 24 % de l’ensemble des personnes ayant suivi une formation avec leur CPF ;
 
- 51 % des personnes ayant suivi cette formation sont peu qualifiées, c'est à dire qu'elles ont un diplôme inférieur au baccalauréat, contre 37 % de l’ensemble des personnes ayant suivi une formation CPF ;
+◆ 51 % des personnes ayant suivi cette formation sont peu qualifiées, c'est à dire qu'elles ont un diplôme inférieur au baccalauréat, contre 37 % de l’ensemble des personnes ayant suivi une formation CPF ;
 
- 37 % sont ouvriers ou employés contre 30 % pour l’ensemble des formations CPF13.
+◆ 37 % sont ouvriers ou employés contre 30 % pour l’ensemble des formations CPF13.
 
 Ainsi, 20% des permis B seraient financés par le CPF si l’on se réfère au total des inscriptions du même mois de 2022 de la Sécurité routière14.
 
@@ -6734,9 +6734,9 @@ Le taux d’abandon des formations entamées est sensible (taux d’annulation d
 
 ##### Les formations sans finalité professionnelle ont un taux d’abandon plus élevé :
 
- 31 % des abandons concernent des formations sans finalité professionnelle, dans le domaine des langues étrangères, alors qu’elles ne représentent que 16 % de l’ensemble des formations ;
+◆ 31 % des abandons concernent des formations sans finalité professionnelle, dans le domaine des langues étrangères, alors qu’elles ne représentent que 16 % de l’ensemble des formations ;
 
- 14 % des abondons concernent les formations en bureautique, alors qu’elles ne représentent que 9 % de l’ensemble des formations.
+◆ 14 % des abondons concernent les formations en bureautique, alors qu’elles ne représentent que 9 % de l’ensemble des formations.
 
 Les impacts sur la trajectoire professionnelle varient selon le profil des bénéficiaires. Selon France compétences, si l’usage d’un CPF par un salarié n’améliore pas automatiquement son évolution professionnelle (26 % déclarent avoir eu une amélioration professionnelle), son usage dans le cadre d’un parcours de retour à l’emploi semble s’accompagner d’une évolution pour les demandeurs d’emplois puisque 60 % d’entre eux en 2023 se déclarent en emploi ou avec une évolution professionnelle neuf mois après la formation (cf. graphique 5).
 
@@ -6870,15 +6870,15 @@ Source : Caisse des dépôts et consignation. *Y compris dossiers annulés aprè
 
 Les financements des formations proviennent essentiellement de France compétences (92,9 % en 2023 - Tableau 6). Toutefois plusieurs abondements peuvent intervenir :
 
- de la part du titulaire (en moyenne, 3 %) ;
+◆ de la part du titulaire (en moyenne, 3 %) ;
 
- de France travail (2,3 %) ;
+◆ de France travail (2,3 %) ;
 
- de l’État (notamment dans le cadre du plan de relance pour 25 M€ en 2021), des régions et des OPCO (1%) ;
+◆ de l’État (notamment dans le cadre du plan de relance pour 25 M€ en 2021), des régions et des OPCO (1%) ;
 
- des entreprises (1 %) ;
+◆ des entreprises (1 %) ;
 
- ou des comptes engagement citoyen (0,1 %) ou du dispositif « élu engagé » (0,1 %).
+◆ ou des comptes engagement citoyen (0,1 %) ou du dispositif « élu engagé » (0,1 %).
 
 - 13 -
 
@@ -6895,15 +6895,15 @@ En 2023, 25 969 demandeurs d’emploi ont bénéficié d’un abondement de leur
 
 Enfin, seules quelques régions co-financent les formations éligibles au CPF, selon des critères d’abondement qui leur sont propres. Ainsi depuis 2021, 5 régions ont particulièrement contribué :
 
- les Hauts de France pour 20,6 M€ ;
+◆ les Hauts de France pour 20,6 M€ ;
 
- les Pays de la Loire pour 12,2 M€ ;
+◆ les Pays de la Loire pour 12,2 M€ ;
 
- la Nouvelle-Aquitaine pour 2 M€ ;
+◆ la Nouvelle-Aquitaine pour 2 M€ ;
 
- la Bourgogne Franche Comté pour 1,6 M€ ;
+◆ la Bourgogne Franche Comté pour 1,6 M€ ;
 
- et l’Occitanie pour 130 k€.
+◆ et l’Occitanie pour 130 k€.
 
 <!-- tableau id=p208-t517 pages=208 -->
 Tableau 6 : Répartition des financements du CPF entre 2021 et 2023 (nets des annulations) en M€
@@ -7030,11 +7030,11 @@ Source : France compétences.
 
 À l’exception des coûts unitaires du permis B, globalement stables entre 2022 et 2023 (-0,2%), les coûts unitaires de plusieurs domaines de formation ont augmenté :
 
- le coût unitaire du bilan de compétences a progressé de 8,5 % (effet prix) alors que le nombre de dossiers validés a baissé de 13 % ;
+◆ le coût unitaire du bilan de compétences a progressé de 8,5 % (effet prix) alors que le nombre de dossiers validés a baissé de 13 % ;
 
- le test TOEIC : +12,7% sur le coût unitaire, -135 % de dossiers validés :
+◆ le test TOEIC : +12,7% sur le coût unitaire, -135 % de dossiers validés :
 
- les formations Word, tableurs / Excel : augmentation du coût unitaire de 17 à 24 %.
+◆ les formations Word, tableurs / Excel : augmentation du coût unitaire de 17 à 24 %.
 
 Ainsi, s’agissant des principales formations demandées en 2023 (cf. Tableau 8), les coûts unitaires peuvent varier du simple au double.
 
@@ -7198,13 +7198,13 @@ Dans son référé de juillet 2022 sur France compétences, la Cour des comptes 
 
 Cette responsabilisation des usagers peut notamment passer par la mise en place d’un ticket modérateur. Ce dernier peut prendre plusieurs formes selon l’effet recherché :
 
- Universel, avec seul objectif une réduction des dépenses ;
+◆ Universel, avec seul objectif une réduction des dépenses ;
 
- Proportionnel au cout de formation envisagé ;
+◆ Proportionnel au cout de formation envisagé ;
 
- Différencié selon le type d’usager (demandeur d’emploi ou non) ;
+◆ Différencié selon le type d’usager (demandeur d’emploi ou non) ;
 
- Différencié selon le type de formation (RS, RNCP, autres).
+◆ Différencié selon le type de formation (RS, RNCP, autres).
 
 - 20 -
 
@@ -7213,9 +7213,9 @@ Cette responsabilisation des usagers peut notamment passer par la mise en place 
 
 ##### La mise en place d’un ticket modérateur entrainera deux effets antagonistes en termes de dépense :
 
- Un taux de chute sur le nombre de dossiers déposés, certains usagers renonçant à initier une formation ;
+◆ Un taux de chute sur le nombre de dossiers déposés, certains usagers renonçant à initier une formation ;
 
- Une augmentation des prix de formations, les organismes de formation anticipant la mise en place du ticket modérateur par une hausse identique au montant du ticket.
+◆ Une augmentation des prix de formations, les organismes de formation anticipant la mise en place du ticket modérateur par une hausse identique au montant du ticket.
 
 La direction du budget a par ailleurs établi un abaque donnant une première approche des effets d’un ticket modérateur universel (toutes formations confondus et tous types de formations – cf. Tableau 12).
 
@@ -7259,19 +7259,19 @@ De même, l’exonération ou non des demandeurs d’emplois peut modifier les q
 
 Ainsi, sur la base des différentes simulations effectuées par la mission, cinq scénarios, avec exonération des DE, pourraient apporter une économie supérieure à 150 M€ :
 
- scénario 1 : 158 M€, ticket modérateur de 10€ pour un taux de chute de 10 % ;
+◆ scénario 1 : 158 M€, ticket modérateur de 10€ pour un taux de chute de 10 % ;
 
- scénario 2 : 167 M€, ticket modérateur de 20€ pour un taux de chute de 10 % ;
+◆ scénario 2 : 167 M€, ticket modérateur de 20€ pour un taux de chute de 10 % ;
 
- scénario 3 : 192 M€, ticket modérateur de 50€ pour un taux de chute de 10 % ;
+◆ scénario 3 : 192 M€, ticket modérateur de 50€ pour un taux de chute de 10 % ;
 
- scénario 4 : 265 M€, ticket modérateur de 50€ pour un taux de chute de 15 % ;
+◆ scénario 4 : 265 M€, ticket modérateur de 50€ pour un taux de chute de 15 % ;
 
- scénario 5 : 178 M€, ticket modérateur de 20€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 50€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE ;
+◆ scénario 5 : 178 M€, ticket modérateur de 20€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 50€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE ;
 
- scénario 6 : 193 M€, ticket modérateur de 30€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 80€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE ;
+◆ scénario 6 : 193 M€, ticket modérateur de 30€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 80€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE ;
 
- scénario 7 : 224 M€, ticket modérateur de 30€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 100€ sur les autres formations (taux de chute à 15 %), avec exonérations des DE.
+◆ scénario 7 : 224 M€, ticket modérateur de 30€ sur les formations RS et RNCP (taux de chute à 10 %), et TM de 100€ sur les autres formations (taux de chute à 15 %), avec exonérations des DE.
 
 Par ailleurs, les scénarios consistant à mettre des tickets modérateurs élevés uniquement sur certaines formations précises (permis voiture et moto, bilan de compétence) semble pouvoir apporter une économie de l’ordre de 120 M€.
 
@@ -7365,19 +7365,19 @@ Le CIF offrait à chaque employé la possibilité de suivre une formation profes
 
 Pour bénéficier d'un CIF, le candidat devait être dans l'une des deux situations suivantes :
 
- CIF-CDI : être en CDI et avoir travaillé au moins deux ans en tant que salarié dont douze mois dans l'entreprise et être encore dans l'entreprise (CIF-CDI) ;
+◆ CIF-CDI : être en CDI et avoir travaillé au moins deux ans en tant que salarié dont douze mois dans l'entreprise et être encore dans l'entreprise (CIF-CDI) ;
 
- CIF-CDD : avoir travaillé au moins quatre mois en CDD sur les douze derniers mois et avoir travaillé au moins deux ans depuis cinq ans en tant que salarié et entrer en formation dans les douze mois qui suivent la fin du dernier contrat de travail CDD.
+◆ CIF-CDD : avoir travaillé au moins quatre mois en CDD sur les douze derniers mois et avoir travaillé au moins deux ans depuis cinq ans en tant que salarié et entrer en formation dans les douze mois qui suivent la fin du dernier contrat de travail CDD.
 
 La loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a abrogé le congé individuel de formation (CIF). En parallèle, l'article L. 6323-17-1 a introduit une nouvelle modalité de mobilisation du compte personnel de formation (CPF), permettant le financement de projets de transition professionnelle (PTP) à partir du 1er janvier 2019. Il assure ainsi la continuité du financement des formations de reconversion, tout en offrant la possibilité de prendre un congé associé.
 
 Même s’ils sont théoriquement différents, le CIF et le PTP n’en restent pas moins très proches :
 
- s’agissant du PTP, l'ancienneté requise pour bénéficier du dispositif est évaluée au moment du départ en formation, contrairement au CIF où cette ancienneté devait être acquise au moment de la demande de congé ;
+◆ s’agissant du PTP, l'ancienneté requise pour bénéficier du dispositif est évaluée au moment du départ en formation, contrairement au CIF où cette ancienneté devait être acquise au moment de la demande de congé ;
 
- les limitations de durée de formation, telles que celles imposées par le CIF à 12 mois, ne sont plus en vigueur avec le PTP : la formation peut s'étendre sur plus d'un an ou dépasser 1 200 heures si nécessaire. Toutefois, une réduction de la rémunération pendant le congé de transition est toujours applicable ;
+◆ les limitations de durée de formation, telles que celles imposées par le CIF à 12 mois, ne sont plus en vigueur avec le PTP : la formation peut s'étendre sur plus d'un an ou dépasser 1 200 heures si nécessaire. Toutefois, une réduction de la rémunération pendant le congé de transition est toujours applicable ;
 
- en cas de non-réponse de l’employeur à une demande de PTP sous 30 jours, ce dernier est considéré comme une acceptation, une pratique qui n'était pas toujours observée avec le CIF.
+◆ en cas de non-réponse de l’employeur à une demande de PTP sous 30 jours, ce dernier est considéré comme une acceptation, une pratique qui n'était pas toujours observée avec le CIF.
 
 - 1 -
 
@@ -7479,9 +7479,9 @@ Par dérogation, des modalités particulières d’ancienneté sont prévues pou
 
 La condition d’ancienneté n’est pas exigée pour :
 
- les personnes bénéficiaires de l’obligation d’emploi des travailleurs handicapées (OETH) ;
+◆ les personnes bénéficiaires de l’obligation d’emploi des travailleurs handicapées (OETH) ;
 
- les salariés licenciés pour motif économique ou pour inaptitude, n’ayant pas suivi de formation entre leur licenciement et leur nouvel emploi.
+◆ les salariés licenciés pour motif économique ou pour inaptitude, n’ayant pas suivi de formation entre leur licenciement et leur nouvel emploi.
 
 Le temps passé en congé de formation est assimilé à du temps de travail. Les congés payés et les primes sont dus en totalité. Le salarié continue à bénéficier de toutes les prestations de la Sécurité sociale (couverture maladie, accident du travail, notamment).
 
@@ -7491,11 +7491,11 @@ Le temps passé en congé de formation est assimilé à du temps de travail. Les
 
 Une première commission d’instruction vérifie l’éligibilité des dossiers déposés au regard de la complétude des pièces demandées mais aussi du respect de trois critères d’éligibilités :
 
- la cohérence du projet (par rapport au profil, au parcours, à la formation initiale du porteur du projet) ;
+◆ la cohérence du projet (par rapport au profil, au parcours, à la formation initiale du porteur du projet) ;
 
- la pertinence du parcours de formation (choix de la formation, coût, individualisation et personnalisation) ;
+◆ la pertinence du parcours de formation (choix de la formation, coût, individualisation et personnalisation) ;
 
- Les perspectives d'emploi (débouchés au niveau régional, notamment).
+◆ Les perspectives d'emploi (débouchés au niveau régional, notamment).
 
 Un dossier éligible est alors présenté en commission paritaire interprofessionnelles régionale (CPIR). En effet, depuis le 1er janvier 2020, les CPIR – appelées Associations Transitions Pro (AT Pro) – sont chargées de prendre en charge financièrement les projets de transition professionnelle des salariés et, à ce titre, valident les dossiers pouvant être pris en charge.
 
@@ -7512,9 +7512,9 @@ Le maintien de la rémunération est pris en charge à 100 % si le salaire du b�
 
 Si le salaire moyen de référence est supérieur à deux fois le SMIC, les conditions de maintien de la rémunération varient selon la durée du projet :
 
- Si la durée du congé de transition professionnelle n’excède pas un an ou 1 200 heures pour une formation discontinue ou à temps partiel : rémunération sur la base de 90 % du salaire moyen de référence ;
+◆ Si la durée du congé de transition professionnelle n’excède pas un an ou 1 200 heures pour une formation discontinue ou à temps partiel : rémunération sur la base de 90 % du salaire moyen de référence ;
 
- Au-delà de la première année ou à partir de la 1 201ème heure de formation : rémunération sur la base de 60 % du salaire moyen de référence.
+◆ Au-delà de la première année ou à partir de la 1 201ème heure de formation : rémunération sur la base de 60 % du salaire moyen de référence.
 
 Toutefois, la rémunération perçue ne peut être inférieure à un montant égal à deux fois le SMIC.
 
@@ -7535,9 +7535,9 @@ La CPIR peut également prendre en charge les frais de transport, de restauratio
 
 Les frais pédagogiques peuvent être pris en charge en tout ou partie par les AT Pro, selon deux règles cumulatives :
 
- Plafonnement du coût pédagogique total = 18 000 € HT soit 21 600 € TTC ;
+◆ Plafonnement du coût pédagogique total = 18 000 € HT soit 21 600 € TTC ;
 
- Plafonnement du coût horaire = 27,45 € HT soit 32,94 € TTC.
+◆ Plafonnement du coût horaire = 27,45 € HT soit 32,94 € TTC.
 
 Le projet de transition professionnelle peut être utilisé pour financer des formations certifiantes, éligibles au compte personnel de formation1, destinées à permettre au salarié de changer de métier ou de profession.
 
@@ -7562,11 +7562,11 @@ La perte de sens constitue la raison la plus partagée (27%) des actifs en recon
 
 Le dispositif présente de nombreux avantages pour les salariés en CDI :
 
- La sécurité de l’emploi, le salarié continue à faire partie des effectifs de l’entreprise pendant la durée de sa formation ;
+◆ La sécurité de l’emploi, le salarié continue à faire partie des effectifs de l’entreprise pendant la durée de sa formation ;
 
- Le maintien de la rémunération pendant la durée de sa formation ;
+◆ Le maintien de la rémunération pendant la durée de sa formation ;
 
- La prise en charge de tout ou partie du coût de la formation.
+◆ La prise en charge de tout ou partie du coût de la formation.
 
 À la date de leur entrée en formation en 20222, 34 % des salariés étaient depuis plus de neuf ans dans leur entreprise. À l’inverse, 19 % y étaient depuis moins de trois ans.
 
@@ -7815,9 +7815,9 @@ La contribution directe des bénéficiaires au financement de leur projet de tra
 
 L'engagement financier des salariés dans le financement de leur PTP se divise en deux dimensions distinctes :
 
- lorsque le financement d'un PTP est accordé, le salarié consent à utiliser les droits acquis au titre de son CPF, entraînant une diminution de ce dernier, sans incidence financière directe pour l'AT Pro ;
+◆ lorsque le financement d'un PTP est accordé, le salarié consent à utiliser les droits acquis au titre de son CPF, entraînant une diminution de ce dernier, sans incidence financière directe pour l'AT Pro ;
 
- au-delà d'une rémunération équivalente à deux fois le SMIC, un reste à charge est automatiquement appliqué au projet financé, avec une prise en charge partielle du salaire de référence par AT Pro et un plafonnement des coûts pédagogiques de la formation. En dessous de ce seuil, l’AT Pro est tenue de couvrir l'ensemble des frais, y compris le maintien du salaire.
+◆ au-delà d'une rémunération équivalente à deux fois le SMIC, un reste à charge est automatiquement appliqué au projet financé, avec une prise en charge partielle du salaire de référence par AT Pro et un plafonnement des coûts pédagogiques de la formation. En dessous de ce seuil, l’AT Pro est tenue de couvrir l'ensemble des frais, y compris le maintien du salaire.
 
 Le financement des PTP est assuré par une dotation de France Compétences pour un coût moyen de formation en augmentation constante, même si elle est moins forte en 2023.
 
@@ -7869,11 +7869,11 @@ En 2022, l’enquête révèle que six mois après la fin de la formation 61 % d
 
 Ne pas avoir réalisé sa transition 6 mois après la fin de la formation ne signifie pas un abandon du projet. Pour 30 % des bénéficiaires, cette durée n’a pas suffi à mettre en œuvre leur projet de transition : 6 mois après la fin de la formation, ils sont à la recherche d’un poste en lien avec leur formation (66 %), en train de créer leur entreprise (20 %) ou de retour en formation (14 %). Ils peuvent se trouver dans plusieurs situations vis-à-vis du marché du travail :
 
- Ils ont repris leur ancien poste de travail (45 %) ;
+◆ Ils ont repris leur ancien poste de travail (45 %) ;
 
- Ils occupent un poste sans lien avec leur formation (5 %) ;
+◆ Ils occupent un poste sans lien avec leur formation (5 %) ;
 
- Ils n’occupent pas d’emploi (50 %).
+◆ Ils n’occupent pas d’emploi (50 %).
 
 Ainsi en 2022, 15 % des bénéficiaires n’occupent pas d’emploi six mois après la fin de leur formation tandis que 13 % ont repris leur ancien poste de travail.
 
@@ -7887,11 +7887,11 @@ Les reconversions professionnelles permettent d’augmenter le niveau de formati
 
 À l’entrée en formation, 39 % ont un niveau 3 ou sont non diplômés. 30 % avaient un niveau 4 ; ainsi :
 
- 28 % des formations financées sont de niveau 3. Elles sont plus fortement représentées dans le domaine de de la cuisine et du transport ;
+◆ 28 % des formations financées sont de niveau 3. Elles sont plus fortement représentées dans le domaine de de la cuisine et du transport ;
 
- 28 % des formations sont de niveau 4. Mais ce taux monte à 75% pour les formations en santé et à 83 % pour celles dans le domaine du secrétariat, bureautique ;
+◆ 28 % des formations sont de niveau 4. Mais ce taux monte à 75% pour les formations en santé et à 83 % pour celles dans le domaine du secrétariat, bureautique ;
 
- 28 % des formations sont de niveau 5. Le domaine ressources humaines, gestion du personnel, gestion de l’emploi compte 80 % de formation de ce niveau, l’informatique et l’enseignement-formation 73 %.
+◆ 28 % des formations sont de niveau 5. Le domaine ressources humaines, gestion du personnel, gestion de l’emploi compte 80 % de formation de ce niveau, l’informatique et l’enseignement-formation 73 %.
 
 L’engagement dans un PTP est gage d’assiduité puisque 94 % des bénéficiaires obtiennent le titre, la certification ou le diplôme en fin de formation.
 
@@ -7906,11 +7906,11 @@ Si le dispositif de PTP apparait bien adapté dans sa mise en œuvre, reposant s
 
 Dans ce contexte, la mission a cherché à évaluer les effets d’évolutions budgétaires selon les profils de bénéficiaires du dispositif PTP :
 
- Selon la catégorie socio-professionnelle ;
+◆ Selon la catégorie socio-professionnelle ;
 
- Selon l’âge des bénéficiaires ;
+◆ Selon l’âge des bénéficiaires ;
 
- En modulant la prise en charge des rémunérations.
+◆ En modulant la prise en charge des rémunérations.
 
 #### 3.1. Une diminution de 50 M€ du financement des PTP pourrait s’apparenter à un meilleur ciblage du dispositif sur les CSP les moins favorisées
 
@@ -8042,9 +8042,9 @@ Selon l’observatoire de la transition professionnelle, sur une carrière profe
 
 Il pourrait être ainsi raisonnable de considérer qu’il n’y a de raison forte pour la puissance publique d’accompagner une reconversion professionnelle qu’après une période significative d’emploi. D’ailleurs, se réorienter professionnellement semble plus simple avant la trentaine plutôt qu’à 40 ou 50 ans en raison :
 
- de prétentions salariales moins élevées ;
+◆ de prétentions salariales moins élevées ;
 
- d’un engagement social souvent encore limité (enfants à charges, prêts immobiliers…).
+◆ d’un engagement social souvent encore limité (enfants à charges, prêts immobiliers…).
 
 Pour autant, le financement des PTP pour la tranche d’âge inférieure à 30 ans représente 14 % (2020) à 12 % (2023) des dépenses annuelles pour 13 % du nombre total de projets en 2023, soit 64,7 M€.
 
@@ -8062,11 +8062,11 @@ Une telle modulation aurait un effet sur 45 % des bénéficiaires en moyenne, su
 
 En 2023, les dépenses évitées par la modulation des taux auraient été les suivantes :
 
- Une économie de 12,6 M€ (soit 2 % des dépenses) pour un taux à 75 % de maintien de la rémunération supérieure à 2 SMIC ;
+◆ Une économie de 12,6 M€ (soit 2 % des dépenses) pour un taux à 75 % de maintien de la rémunération supérieure à 2 SMIC ;
 
- Une économie de 25 M€ (soit 5 % des dépenses) pour un taux de 50 % ;
+◆ Une économie de 25 M€ (soit 5 % des dépenses) pour un taux de 50 % ;
 
- Une économie de 35 M€ (soit 7 % des dépenses) pour un taux de 30 %.
+◆ Une économie de 35 M€ (soit 7 % des dépenses) pour un taux de 30 %.
 
 - 14 -
 
@@ -8142,9 +8142,9 @@ Depuis 2023, les besoins de formation ne s’inscrivent plus dans une situation 
 
 Jusqu’en 2019, le dispositif générait des volumes modestes (7,2 M€ en 2019), mais pour répondre à la crise, le Gouvernement a consacré 958 M€ au dispositif FNE-Formation en 2021 et 2022 grâce à des crédits du plan de relance, puis à des crédits du plan de réduction des tensions de recrutement, lancé en octobre 2021 :
 
- 388 M€ conventionnés entre l’État et les Opco début 2021 au titre du plan de relance ;
+◆ 388 M€ conventionnés entre l’État et les Opco début 2021 au titre du plan de relance ;
 
- 420 M€ puis 150 M€ d’avenants signés fin 2021 et en juin 2022 avec les Opco au titre du plan de réduction des tensions de recrutement.
+◆ 420 M€ puis 150 M€ d’avenants signés fin 2021 et en juin 2022 avec les Opco au titre du plan de réduction des tensions de recrutement.
 
 Pour le FNE-Formation 2023, un budget de 300 M€ a été voté dans le cadre de la loi de finances initiale pour 2023 dont 256 M€ ont été conventionnés avec les Opco1. Les crédits 2023 peuvent être saturés jusqu’à fin mars 2024, pour tenir compte des signatures de conventions intervenues tardivement en 2023.
 
@@ -8156,11 +8156,11 @@ Entre 2023 et 2024, les crédits conventionnés avec les Opco dans le cadre du F
 
 Depuis 2023, l’État engage des fonds alloués au FNE-Formation par des conventions de dotations auprès des Opco. Les crédits sont répartis entre les Opco selon plusieurs variables :
 
- écrêtement lié aux éventuels non-engagements sur l’année précédente ;
+◆ écrêtement lié aux éventuels non-engagements sur l’année précédente ;
 
- poids relatif des salariés couverts par l’Opco (nombre d’actifs par rapport aux effectifs) ;
+◆ poids relatif des salariés couverts par l’Opco (nombre d’actifs par rapport aux effectifs) ;
 
- engagement dans le dispositif.
+◆ engagement dans le dispositif.
 
 Les frais de gestion des Opco sont limités à 5 % des montants conventionnés. Au 31 décembre 2023, les frais de gestion ont représenté 12,8 M€ sur les 256 M€ globalement conventionnés.
 
@@ -8201,11 +8201,11 @@ Source : Données DGEFP, calculs mission.
 
 ##### L’aide FNE-Formation ne peut excéder 3 millions d’euros par projet de formation. L’aide est calculée selon les taux d’intensité suivants qui varie selon la taille de l’entreprise4 :
 
- 70 % pour les petites entreprises (moins de 50 personnes et dont le chiffre d'affaires annuel ou le total du bilan annuel n'excède pas 10 M€) ;
+◆ 70 % pour les petites entreprises (moins de 50 personnes et dont le chiffre d'affaires annuel ou le total du bilan annuel n'excède pas 10 M€) ;
 
- 60 % pour les moyennes entreprises (moins de 250 personnes et dont le chiffre d'affaires annuel n'excède pas 50 M€ ou dont le total du bilan annuel n'excède pas 43 M€) ;
+◆ 60 % pour les moyennes entreprises (moins de 250 personnes et dont le chiffre d'affaires annuel n'excède pas 50 M€ ou dont le total du bilan annuel n'excède pas 43 M€) ;
 
- 50 % pour les grandes entreprises (entreprises qui n’entrent pas dans les catégories du dessus).
+◆ 50 % pour les grandes entreprises (entreprises qui n’entrent pas dans les catégories du dessus).
 
 Dans tous les cas, le reste à charge (écart entre le coût de la formation et le cofinancement FNE), à défaut d’une couverture par des fonds d’origine conventionnelle possible selon les branches professionnelles, sera obligatoirement couvert par un versement volontaire de l’entreprise à l’Opco.
 
@@ -8395,11 +8395,11 @@ Un accès limité pourrait également être envisagé mais présenterait une éc
 
 Les secteurs qui bénéficient le plus du FNE-Formation en 2023 sont :
 
- l’industrie manufacturière (28,0 % des actions de formation engagées) ;
+◆ l’industrie manufacturière (28,0 % des actions de formation engagées) ;
 
- le commerce : réparation d’automobile (18,5 %) ;
+◆ le commerce : réparation d’automobile (18,5 %) ;
 
- les activités spécialisées scientifiques et techniques (12,1 %).
+◆ les activités spécialisées scientifiques et techniques (12,1 %).
 
 Pour rappel, trois Opco reçoivent plus de la moitié des autorisations d’engagement du FNE-Formation en 2023 : 2i (industrie) avec 29,3 % des AE, AKTO (services) avec 19,1 % et ATLAS (banque et assurance) avec 12,5 %.
 
@@ -8497,13 +8497,13 @@ Alors que le financement initial prévoyait une dotation de 500 M€ dans le cad
 
 Le dispositif peine à trouver son public pour différentes raisons :
 
- une entreprise en difficulté est peu encline à se déclarer comme telle (effet psychologique vis-à-vis de la concurrence et de ses salariés) ;
+◆ une entreprise en difficulté est peu encline à se déclarer comme telle (effet psychologique vis-à-vis de la concurrence et de ses salariés) ;
 
- certains secteurs (OCPO, branches) ne souhaitent pas voir les salariés se reconvertir vers d’autres secteurs et parient sur le caractère passager des difficultés pour garder les compétences ;
+◆ certains secteurs (OCPO, branches) ne souhaitent pas voir les salariés se reconvertir vers d’autres secteurs et parient sur le caractère passager des difficultés pour garder les compétences ;
 
- le dispositif est marqué par une complexité juridique et administrative ;
+◆ le dispositif est marqué par une complexité juridique et administrative ;
 
- il reste mal connu.
+◆ il reste mal connu.
 
 En LFI pour 2024, Transco est doté de 10 M€ en AE. Le dispositif est par ailleurs embarqué dans la négociation interprofessionnelle pour « un nouveau pacte de vie au travail » lancé fin 2023. Dans ce contexte, la mission n’a pas proposé d’économies sur ce dispositif.
 
@@ -8604,11 +8604,11 @@ Source : France travail, mission ; NB : seules figurent dans ce tableau les donn
 
 Comme l’illustre le graphique 1, les entrées en formation sont réalisées via :
 
- le compte personnel de formation (CPF) pour 42,5 % des entrées en formation ;
+◆ le compte personnel de formation (CPF) pour 42,5 % des entrées en formation ;
 
- les Régions qui financent 23 % des entrées en formation (effet de levier des PRIC, +22 % entre 2018 et 2022) ;
+◆ les Régions qui financent 23 % des entrées en formation (effet de levier des PRIC, +22 % entre 2018 et 2022) ;
 
- France travail, qui a prescrit 30 % des entrées en formations.
+◆ France travail, qui a prescrit 30 % des entrées en formations.
 
 <!-- p. 260 -->
 <!-- entete-page: 2 Annexe IX -->
@@ -8700,9 +8700,9 @@ Nota : en raison du périmètre de la mission, hors PRIC, les données présent�
 
 Selon les données consolidées pour 20222, France travail a prescrit environ 410 000 entrées en formation (cf. graphique 2) :
 
- la moitié dans des formations collectives  36,6 % en actions de formation conventionnées (AFC) ;  11,5 % en préparations opérationnelles à l’emploi collectives (POEC) ;
+◆ la moitié dans des formations collectives • 36,6 % en actions de formation conventionnées (AFC) ; • 11,5 % en préparations opérationnelles à l’emploi collectives (POEC) ;
 
- l’autre moitié dans des formations individuelles  21,8 % via des formations en entreprise préalables au recrutement (12,3 % en AFPR, 9,5 % en POEI) ;  30,0 % en aides individuelles à la formation (AIF).
+◆ l’autre moitié dans des formations individuelles • 21,8 % via des formations en entreprise préalables au recrutement (12,3 % en AFPR, 9,5 % en POEI) ; • 30,0 % en aides individuelles à la formation (AIF).
 
 [^1]: 1 Base régionalisée des stagiaires de la formation professionnelle de la Dares.
 
@@ -8991,13 +8991,13 @@ Pour compenser la diminution prévisible des financements issus des pactes régi
 
 En 2022, les charges de formation des demandeurs d’emploi s’élevaient à 1 852,4 M€ (toutes sources de financement incluses, y compris financements régionaux9), composées de :
 
- 55,2 % de coûts pédagogiques (+106 % par rapport à 2018) ;
+◆ 55,2 % de coûts pédagogiques (+106 % par rapport à 2018) ;
 
- 25,8 % d’aides à la mobilité formation et la rémunération de formation France travail, dont les montants sont fixés réglementairement (+139 %) auxquelles s’ajoutent 7,0 % de rémunération de fin de formation10 ;
+◆ 25,8 % d’aides à la mobilité formation et la rémunération de formation France travail, dont les montants sont fixés réglementairement (+139 %) auxquelles s’ajoutent 7,0 % de rémunération de fin de formation10 ;
 
- pour 11,9 % de subventions aux Opco pour les POEC (+105 %) ;
+◆ pour 11,9 % de subventions aux Opco pour les POEC (+105 %) ;
 
- 0,1 % pour la VAE.
+◆ 0,1 % pour la VAE.
 
 Si le montant global des charges de formation a plus que doublé entre 2018 et 2022, les grandes masses de répartition de celles-ci ont peu évolué : en 2018, les coûts pédagogiques représentaient 61,5 % de l’ensemble et les aides à la mobilité formation et RFPE 24,8 %.
 
@@ -9092,9 +9092,9 @@ France travail estime que ce doublement des coûts pédagogiques résulte de l�
 
 ##### Si l’on regarde les dépenses des coûts pédagogiques exprimées en engagement13, le coût unitaire moyen a ainsi augmenté :
 
- de 68 % pour les formations collectives (hors FOAD), de 2 715€ en moyenne en 2018 à 4 561€ en 2022 ;
+◆ de 68 % pour les formations collectives (hors FOAD), de 2 715€ en moyenne en 2018 à 4 561€ en 2022 ;
 
- de 84 % pour les formations individuelles (incluant AIF, POEI et AFPR), de 1 262€ en 2018 à 2 324€ en 2022.
+◆ de 84 % pour les formations individuelles (incluant AIF, POEI et AFPR), de 1 262€ en 2018 à 2 324€ en 2022.
 
 Ces augmentations sont portées à la fois par un allongement de la durée des formations et par un renchérissement du coût horaire des formations (cf. tableau 6).
 
@@ -9254,21 +9254,21 @@ Encadré 2 : L’indicateur « Taux d'accès à l'emploi 6 mois après la sortie
 
 France travail dispose d’un indicateur d’accès à l’emploi des demandeurs d’emploi qui sortent de formation, disponible en open data, et utilisé par la Dares pour analyse. L’indicateur d’accès à l’emploi vise à repérer l’accès à un emploi d’une durée minimale d’un mois au cours des six mois qui suivent la sortie de formation. Plus précisément, sont considérés comme ayant eu accès à un emploi au cours des 6 mois qui suivent la fin de leur formation les demandeurs d’emploi pour lesquels l’une au moins des situations suivantes est observée :
 
- avoir déclaré une activité réduite de plus de 78 h dans le mois (catégorie C) sans être en catégorie A ou B le mois suivant ;
+◆ avoir déclaré une activité réduite de plus de 78 h dans le mois (catégorie C) sans être en catégorie A ou B le mois suivant ;
 
- être sorti des listes de France travail pour motif de reprise d’emploi déclarée ;
+◆ être sorti des listes de France travail pour motif de reprise d’emploi déclarée ;
 
- être en catégorie E en fin de mois au cours des 6 mois ;
+◆ être en catégorie E en fin de mois au cours des 6 mois ;
 
- avoir une Déclaration préalable à l’embauche (DPAE) pour un CDI ou un CDD de plus d’un mois transmise aux Urssaf ou à la MSA par un employeur (hors contrats de travail temporaire, pour lesquels la durée n’est pas connue dans les DPAE).
+◆ avoir une Déclaration préalable à l’embauche (DPAE) pour un CDI ou un CDD de plus d’un mois transmise aux Urssaf ou à la MSA par un employeur (hors contrats de travail temporaire, pour lesquels la durée n’est pas connue dans les DPAE).
 
 ##### Le taux de retour à l’emploi varie selon l’objectif de la formation (cf. graphique 6) :
 
- 82,3 % pour les formations d’adaptation au poste (AFPR, POEI) ;
+◆ 82,3 % pour les formations d’adaptation au poste (AFPR, POEI) ;
 
- au-dessus du taux moyen pour les formations de certifications, de perfectionnement et d’élargissement des compétences ;
+◆ au-dessus du taux moyen pour les formations de certifications, de perfectionnement et d’élargissement des compétences ;
 
- en dessous pour les formations de professionnalisation, de préqualification.
+◆ en dessous pour les formations de professionnalisation, de préqualification.
 
 Graphique 6 : Taux de retour à l’emploi 6 mois après la fin de la formation, par finalité de
 
@@ -9312,11 +9312,11 @@ Source : France travail, données en open data, mission.
 
 L’effet de la formation sur le retour à l’emploi varie également selon le type de formation suivie (cf. graphique 7) :
 
- les formations d’adaptation au poste (AFPR, POEI) favorisent davantage le retour à l’emploi, car elles concernent, par nature, des demandeurs d’emploi qui bénéficient d’une promesse d’embauche à l’issue de la formation (respectivement + 25 et +30 points par rapport à la moyenne) ;
+◆ les formations d’adaptation au poste (AFPR, POEI) favorisent davantage le retour à l’emploi, car elles concernent, par nature, des demandeurs d’emploi qui bénéficient d’une promesse d’embauche à l’issue de la formation (respectivement + 25 et +30 points par rapport à la moyenne) ;
 
- les formations via CPF autonome présentent un meilleur taux de retour à l’emploi 6 mois après la fin de la formation que les aides individuelles à la formation (AIF), +4,5 points ;
+◆ les formations via CPF autonome présentent un meilleur taux de retour à l’emploi 6 mois après la fin de la formation que les aides individuelles à la formation (AIF), +4,5 points ;
 
- au sein des formations à caractère collectif, les POEC présentent de meilleurs résultats que les AFC financées par France travail (+24 points) et les formations des Conseil régionaux (+18 points).
+◆ au sein des formations à caractère collectif, les POEC présentent de meilleurs résultats que les AFC financées par France travail (+24 points) et les formations des Conseil régionaux (+18 points).
 
 Graphique 7 : Taux d'accès à l'emploi dans les six mois suivant la fin d’une formation
 
@@ -9408,9 +9408,9 @@ Source : France travail, données en open data, mission.
 
 ##### L’effet sur le retour à l’emploi varie enfin selon le degré d’éloignement de l’emploi de la personne :
 
- ancienneté au chômage : les demandeurs d’emploi de longue durée37 présentent un taux moyen de retour à l’emploi après formation 18 points inférieur à l’ensemble de la cohorte (37,6 % contre 55,5 % en moyenne au T4-2022) ;
+◆ ancienneté au chômage : les demandeurs d’emploi de longue durée37 présentent un taux moyen de retour à l’emploi après formation 18 points inférieur à l’ensemble de la cohorte (37,6 % contre 55,5 % en moyenne au T4-2022) ;
 
- âge du bénéficiaire : les seniors (50 ans ou plus) se situent en moyenne 8 points en dessous de la moyenne ; au 4 trimestre 2022, 47,1 % des demandeurs d’emploi seniors ayant bénéficié d’une formation sont, 6 mois plus tard, en emploi, contre 55,5 % de l’ensemble des demandeurs d’emploi formés38.
+◆ âge du bénéficiaire : les seniors (50 ans ou plus) se situent en moyenne 8 points en dessous de la moyenne ; au 4 trimestre 2022, 47,1 % des demandeurs d’emploi seniors ayant bénéficié d’une formation sont, 6 mois plus tard, en emploi, contre 55,5 % de l’ensemble des demandeurs d’emploi formés38.
 
 [^37]: 37 Demandeurs d’emploi ayant cumulé au moins 12 mois d’inscription chez France travail.
 
@@ -9756,9 +9756,9 @@ Les demandeurs d’emploi peuvent bénéficier d’autres abondements que ceux d
 
 En pratique cependant, les abondements sont peu nombreux et sont en baisse de 44 % depuis 2021, par manque de connaissance de cette possibilité par des demandeurs d’emploi mais également des conseillers, alors même que l’abondement est avantageux :
 
- effet de levier pour le demandeur d’emploi, qui peut faire financer des formations insérantes mais longues et couteuses, et même accéder à un abondement si ses droits CPF sont nuls ou insuffisants ;
+◆ effet de levier pour le demandeur d’emploi, qui peut faire financer des formations insérantes mais longues et couteuses, et même accéder à un abondement si ses droits CPF sont nuls ou insuffisants ;
 
- cofinancement de la formation entre le demandeur et France travail.
+◆ cofinancement de la formation entre le demandeur et France travail.
 
 Après avoir augmenté très rapidement en 2020 et 2021, le nombre de dossiers validés décroit, parallèlement aux mesures de régulation du CPF introduites depuis 2022 qui ont eu pour effet de resserrer l’offre de formation CPF et de reporter sur France travail les actions individuelles de formation qui s’en étaient initialement déportées.
 
@@ -9911,33 +9911,33 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 #### 1.1. Cabinet du ministre de l’Économie, des finances et de la souveraineté industrielle et numérique
 
- Mme Maud Choquet, conseillère comptes et budgets sociaux ;
+◆ Mme Maud Choquet, conseillère comptes et budgets sociaux ;
 
- Mme Anne Fichen, conseillère macroéconomie ;
+◆ Mme Anne Fichen, conseillère macroéconomie ;
 
- M. Nicolas Gelli, conseiller en charge de la fiscalité.
+◆ M. Nicolas Gelli, conseiller en charge de la fiscalité.
 
 #### 1.2. Cabinet de la ministre du Travail, de la santé et des solidarités
 
- M. Geoffroy de Vitry, directeur de cabinet ;
+◆ M. Geoffroy de Vitry, directeur de cabinet ;
 
- Mme Sophie Baron, directrice de cabinet adjoint ;
+◆ Mme Sophie Baron, directrice de cabinet adjoint ;
 
- M. Axel Cournède, conseiller apprentissage ;
+◆ M. Axel Cournède, conseiller apprentissage ;
 
- Mme Marine Pardessus, conseillère en charge de la formation professionnelle, de l’apprentissage et des PME ;
+◆ Mme Marine Pardessus, conseillère en charge de la formation professionnelle, de l’apprentissage et des PME ;
 
- Mme Alexia Saoudi, conseillère technique.
+◆ Mme Alexia Saoudi, conseillère technique.
 
 #### 1.3. Cabinet de la ministre de l’Enseignement supérieur et de la recherche
 
- Mme Naomi Peres, directrice de cabinet.
+◆ Mme Naomi Peres, directrice de cabinet.
 
 #### 1.4. Cabinet du ministre délégué aux Comptes publics
 
- M. Damien Ientile, directeur de cabinet ;
+◆ M. Damien Ientile, directeur de cabinet ;
 
- Mme Aude Costa de Beauregard, directrice adjointe de cabinet.
+◆ Mme Aude Costa de Beauregard, directrice adjointe de cabinet.
 
 ### 2. Administrations centrales
 
@@ -9945,11 +9945,11 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 ##### 2.1.1. Direction du budget
 
- M. Paul Dejean de La Bâtie, chef du bureau de l’emploi et de la formation professionnelle ;
+◆ M. Paul Dejean de La Bâtie, chef du bureau de l’emploi et de la formation professionnelle ;
 
- M. Olivier Dufreix, bureau de l'emploi et de la formation professionnelle ;
+◆ M. Olivier Dufreix, bureau de l'emploi et de la formation professionnelle ;
 
- Mme Claire de Malliard, adjointe au chef de bureau de l'emploi et de la formation professionnelle.
+◆ Mme Claire de Malliard, adjointe au chef de bureau de l'emploi et de la formation professionnelle.
 
 - 1 -
 
@@ -9958,55 +9958,55 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 ##### 2.1.2. Direction du Trésor
 
- M. Edouard Chrétien, chef du bureau du marché du travail et des politiques de l’emploi ;
+◆ M. Edouard Chrétien, chef du bureau du marché du travail et des politiques de l’emploi ;
 
- Mme Clémence Faivre, adjointe au chef de bureau ;
+◆ Mme Clémence Faivre, adjointe au chef de bureau ;
 
- M. Joceran Gouy-Waz, adjoint au chef de bureau.
+◆ M. Joceran Gouy-Waz, adjoint au chef de bureau.
 
 #### 2.2. Ministère du Travail, de la santé et des solidarités
 
 ##### 2.2.1. Direction de l'animation de la recherche, des études et des statistiques (Dares)
 
- M. Michel Houdebine, directeur ;
+◆ M. Michel Houdebine, directeur ;
 
- Mme Anne Bucher, responsable du pôle Evaluation du Plan d’investissement dans les compétences (PIC) ;
+◆ Mme Anne Bucher, responsable du pôle Evaluation du Plan d’investissement dans les compétences (PIC) ;
 
- Mme Mathilde Gaini, sous-directrice Suivi et évaluation des politiques de l'emploi et de la formation professionnelle ;
+◆ Mme Mathilde Gaini, sous-directrice Suivi et évaluation des politiques de l'emploi et de la formation professionnelle ;
 
- M. Sylvain Grognet, chef du département Synthèse sur les politiques de l’emploi et de la formation.
+◆ M. Sylvain Grognet, chef du département Synthèse sur les politiques de l’emploi et de la formation.
 
 ##### 2.2.2. Délégation générale à l'emploi et à la formation professionnelle
 
- M. Jérôme Marchand-Arvier, délégué général ;
+◆ M. Jérôme Marchand-Arvier, délégué général ;
 
- M. Théophane Babaud de Monvallier, adjoint au sous-directeur du financement et de la modernisation ;
+◆ M. Théophane Babaud de Monvallier, adjoint au sous-directeur du financement et de la modernisation ;
 
- M. Laurent Gaullier, adjoint au sous-directeur des politiques de formation et du contrôle ;
+◆ M. Laurent Gaullier, adjoint au sous-directeur des politiques de formation et du contrôle ;
 
- M. Maxime Ghizzi, chef de la mission des affaires financières, sous-direction du financement et de la modernisation ;
+◆ M. Maxime Ghizzi, chef de la mission des affaires financières, sous-direction du financement et de la modernisation ;
 
- Mme Laetitia Le Roy, adjointe à la cheffe de la mission de l’alternance et de l’accès aux qualifications ;
+◆ Mme Laetitia Le Roy, adjointe à la cheffe de la mission de l’alternance et de l’accès aux qualifications ;
 
- Mme Christine Matraglia, cheffe de la mission de l’alternance et de l’accès aux qualifications ;
+◆ Mme Christine Matraglia, cheffe de la mission de l’alternance et de l’accès aux qualifications ;
 
- M. Stéphane Rémy, sous-directeur des politiques de formation et du contrôle ;
+◆ M. Stéphane Rémy, sous-directeur des politiques de formation et du contrôle ;
 
- M. Benjamin Richard, pôle synthèse ;
+◆ M. Benjamin Richard, pôle synthèse ;
 
- M. Boris Supiot, sous-directeur du financement et de la modernisation ;
+◆ M. Boris Supiot, sous-directeur du financement et de la modernisation ;
 
- M. Philippe Machover, chef du pôle synthèse.
+◆ M. Philippe Machover, chef du pôle synthèse.
 
 ##### 2.2.3. Direction de la sécurité sociale
 
- M. Paul-Antoine Georges, sous-directeur ;
+◆ M. Paul-Antoine Georges, sous-directeur ;
 
- M. Marin Guedo-Guilloteau ;
+◆ M. Marin Guedo-Guilloteau ;
 
- Mme Maéva Lamand, adjointe à la cheffe de bureau de la législation financière ;
+◆ Mme Maéva Lamand, adjointe à la cheffe de bureau de la législation financière ;
 
- M. Thomas Ramiljaona, adjoint au sous-directeur.
+◆ M. Thomas Ramiljaona, adjoint au sous-directeur.
 
 - 2 -
 
@@ -10017,53 +10017,53 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 ##### 2.3.1. Direction de l'évaluation, de la prospective et de la performance (DEPP)
 
- Mme Magda Tomasini, directrice ;
+◆ Mme Magda Tomasini, directrice ;
 
- M. Erwan Coubrun, adjoint à la sous-directrice des statistiques et des synthèses.
+◆ M. Erwan Coubrun, adjoint à la sous-directrice des statistiques et des synthèses.
 
 #### 2.4. Ministère de l’Enseignement supérieur et de la recherche
 
 ##### 2.4.1. Sous-direction des systèmes d’information et des études statistiques (SIES)
 
- Mme Carine Burricand, adjointe au chef de département ;
+◆ Mme Carine Burricand, adjointe au chef de département ;
 
- Mme Pierrette Schuhl, sous-directrice ;
+◆ Mme Pierrette Schuhl, sous-directrice ;
 
- M. Frédéric Tallet, chef du département des études statistiques de l’enseignement supérieur.
+◆ M. Frédéric Tallet, chef du département des études statistiques de l’enseignement supérieur.
 
 #### 2.5. Mission interministérielle pour l’apprentissage
 
- Mme Anne Becquet, directrice de la mission.
+◆ Mme Anne Becquet, directrice de la mission.
 
 ### 3. Opérateurs de l’État et autres organismes
 
 #### 3.1. Agence des services de paiement
 
- Mme Claire Amelin, chargée de mission contrôle interne ;
+◆ Mme Claire Amelin, chargée de mission contrôle interne ;
 
- Mme Sophie Chaize-Pingaud, directrice de l’emploi, de l’environnement et des politiques sociales.
+◆ Mme Sophie Chaize-Pingaud, directrice de l’emploi, de l’environnement et des politiques sociales.
 
 #### 3.2. Association pour la formation professionnelle des adultes (AFPA)
 
- Mme Pascale d’Artois, directrice générale ;
+◆ Mme Pascale d’Artois, directrice générale ;
 
- M. Thomas de Lourmel, directeur général délégué réseau et stratégie territoriale ;
+◆ M. Thomas de Lourmel, directeur général délégué réseau et stratégie territoriale ;
 
- M. Guillaume Rauffet, directeur général délégué à la performance.
+◆ M. Guillaume Rauffet, directeur général délégué à la performance.
 
 #### 3.3. Caisse des dépôts et consignations
 
- Mme Laure de la Bretèche, directrice adjointe des politiques sociales ;
+◆ Mme Laure de la Bretèche, directrice adjointe des politiques sociales ;
 
- Mme Géraldine Boureau, responsable du service régulation et financements ;
+◆ Mme Géraldine Boureau, responsable du service régulation et financements ;
 
- M. Ronan Mahieu, directeur des études et des statistiques ;
+◆ M. Ronan Mahieu, directeur des études et des statistiques ;
 
- Mme Laure Manoukian, directrice adjointe formation professionnelle et compétences ;
+◆ Mme Laure Manoukian, directrice adjointe formation professionnelle et compétences ;
 
- Mme Gwenola Martin, directrice de la formation professionnelles et des compétences ;
+◆ Mme Gwenola Martin, directrice de la formation professionnelles et des compétences ;
 
- M. Philippe Treilhou, responsable gouvernance des données de la formation professionnelle.
+◆ M. Philippe Treilhou, responsable gouvernance des données de la formation professionnelle.
 
 - 3 -
 
@@ -10072,51 +10072,51 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 #### 3.4. France compétences
 
- M. Stéphane Lardy, directeur général ;
+◆ M. Stéphane Lardy, directeur général ;
 
- M. Hugues de Balathier, directeur général adjoint ;
+◆ M. Hugues de Balathier, directeur général adjoint ;
 
- Mme Cécile Bosdonnat, directrice des politiques de financement ;
+◆ Mme Cécile Bosdonnat, directrice des politiques de financement ;
 
- M. Renaud Bricq, directeur de la régulation ;
+◆ M. Renaud Bricq, directeur de la régulation ;
 
- M. Marc-Antoine Estrade, directeur de l’observation et de l’évaluation.
+◆ M. Marc-Antoine Estrade, directeur de l’observation et de l’évaluation.
 
 #### 3.5. France travail
 
- M. Hervé Jouanneau, directeur du développement des compétences dans les territoires ;
+◆ M. Hervé Jouanneau, directeur du développement des compétences dans les territoires ;
 
- Mme Carine Rouillard, directrice générale adjointe en charge de l’administration, des finances et de la gestion.
+◆ Mme Carine Rouillard, directrice générale adjointe en charge de l’administration, des finances et de la gestion.
 
 ### 4. Associations et entreprises
 
 #### 4.1. Conférence des grandes écoles
 
- M. Laurent Champaney, président ;
+◆ M. Laurent Champaney, président ;
 
- M. Thomas Bausardo, chargé de mission ;
+◆ M. Thomas Bausardo, chargé de mission ;
 
- Mme Claire Leroux, pilote du groupe de travail apprentissage.
+◆ Mme Claire Leroux, pilote du groupe de travail apprentissage.
 
 #### 4.2. France universités
 
- M. Guillaume Gellé, président.
+◆ M. Guillaume Gellé, président.
 
 #### 4.3. Fédération nationale des directeurs de centres de formation des apprentis (FNADIR)
 
- M. Jean-Philippe Audrain, président ;
+◆ M. Jean-Philippe Audrain, président ;
 
- M. Alban Margueritat, délégué national.
+◆ M. Alban Margueritat, délégué national.
 
 #### 4.4. Régions de France
 
- M. Emmanuel Georges-Picot, conseiller chargé de l'éducation, de l'orientation, de la formation et de l'emploi.
+◆ M. Emmanuel Georges-Picot, conseiller chargé de l'éducation, de l'orientation, de la formation et de l'emploi.
 
 #### 4.5. Entreprises
 
- M. Fabien Lagriffoul, directeur de la formation et de la professionnalisation d’EDF Groupe ;
+◆ M. Fabien Lagriffoul, directeur de la formation et de la professionnalisation d’EDF Groupe ;
 
- Mme Mathilde Preissig, cheffe du département politiques et performance d’EDF Groupe.
+◆ Mme Mathilde Preissig, cheffe du département politiques et performance d’EDF Groupe.
 
 - 4 -
 
@@ -10127,55 +10127,55 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 #### 5.1. Fédération bancaire française (FBF)/Association française des banques
 
- Mme Béatrice Layan, chargée de l’observatoire des métiers de la banque ;
+◆ Mme Béatrice Layan, chargée de l’observatoire des métiers de la banque ;
 
- Mme Florence Le Texier, chargée de la formation professionnelle et de l’apprentissage ;
+◆ Mme Florence Le Texier, chargée de la formation professionnelle et de l’apprentissage ;
 
- M. André-Guy Turoche, directeur des affaires sociales.
+◆ M. André-Guy Turoche, directeur des affaires sociales.
 
 #### 5.2. Fédération française du bâtiment (FFB)
 
- M. Jean-François Gorre, directeur de la formation ;
+◆ M. Jean-François Gorre, directeur de la formation ;
 
- M. Christophe Posseme, président de la commission formation.
+◆ M. Christophe Posseme, président de la commission formation.
 
 #### 5.3. Union des industries et métiers de la métallurgie (UIMM)
 
- M. Hubert Mongon, délégué général ;
+◆ M. Hubert Mongon, délégué général ;
 
- Mme Florence Buisson, directrice juridique emploi-formation ;
+◆ Mme Florence Buisson, directrice juridique emploi-formation ;
 
- M. David Derret, directeur emploi-formation ;
+◆ M. David Derret, directeur emploi-formation ;
 
- M. Xavier Delpy, chef de service juridique emploi-formation ;
+◆ M. Xavier Delpy, chef de service juridique emploi-formation ;
 
- M. Jean-Pierre Fine, secrétaire général.
+◆ M. Jean-Pierre Fine, secrétaire général.
 
 ### 6. Opérateurs de compétences (OPCO)
 
 #### 6.1. OPCO Atlas
 
- M. Christophe Jouvel, directeur général adjoint ;
+◆ M. Christophe Jouvel, directeur général adjoint ;
 
- M. Yves Portelli, directeur.
+◆ M. Yves Portelli, directeur.
 
 #### 6.2. OPCO Entreprises de proximité
 
- M. Arnaud Muret, directeur général ;
+◆ M. Arnaud Muret, directeur général ;
 
- Mme Emilie Martinez, chargée de mission auprès de la direction générale ;
+◆ Mme Emilie Martinez, chargée de mission auprès de la direction générale ;
 
- Mme Armelle Robert directrice du développement des compétences ;
+◆ Mme Armelle Robert directrice du développement des compétences ;
 
- M. Fabien Roullet, directeur des opérations.
+◆ M. Fabien Roullet, directeur des opérations.
 
 #### 6.3. OPCO 2i
 
- Mme Stéphanie Lagalle-Baranès, directrice générale ;
+◆ Mme Stéphanie Lagalle-Baranès, directrice générale ;
 
- Mme Emilie Marchand, directrice développement et offre de services ;
+◆ Mme Emilie Marchand, directrice développement et offre de services ;
 
- Mme Stéphanie Verhaeghe, direction action vers les branches.
+◆ Mme Stéphanie Verhaeghe, direction action vers les branches.
 
 - 5 -
 
@@ -10186,47 +10186,47 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 #### 7.1. Économistes
 
- M. Bruno Coquet, chercheur associé, département Analyse et prévision, OFCE ;
+◆ M. Bruno Coquet, chercheur associé, département Analyse et prévision, OFCE ;
 
- M. Marc Gurgand, directeur de rechercher CNRS, directeur du département d’économie, ENS-PSL.
+◆ M. Marc Gurgand, directeur de rechercher CNRS, directeur du département d’économie, ENS-PSL.
 
 #### 7.2. Centre d’études et de recherche sur les qualifications (Cereq)
 
- Mme Florence Lefresne, directrice.
+◆ Mme Florence Lefresne, directrice.
 
 ### 8. Déplacement en Nouvelle-Aquitaine
 
 #### 8.1. DREETS Nouvelle Aquitaine
 
- M. Joffrey Barbagallo, chargé de mission apprentissage et PRIC ;
+◆ M. Joffrey Barbagallo, chargé de mission apprentissage et PRIC ;
 
- M. Damien Jourdes, délégué à l’accompagnement aux reconversions professionnelles ;
+◆ M. Damien Jourdes, délégué à l’accompagnement aux reconversions professionnelles ;
 
- M. Eric Labadie, chef de Pôle adjoint 3E / chargé de mission SGAR ;
+◆ M. Eric Labadie, chef de Pôle adjoint 3E / chargé de mission SGAR ;
 
- Mme Laetitia Tamarelle, cheffe du service formation et emploi.
+◆ Mme Laetitia Tamarelle, cheffe du service formation et emploi.
 
 #### 8.2. Entreprises
 
- M. Alexis Durand, directeur des ressources humaines chez EDF centrale nucléaire du Blayais ;
+◆ M. Alexis Durand, directeur des ressources humaines chez EDF centrale nucléaire du Blayais ;
 
- M. Rodolphe Leliard, directeur d’Autonomie Douce heure, délégué départemental FEDESAP ;
+◆ M. Rodolphe Leliard, directeur d’Autonomie Douce heure, délégué départemental FEDESAP ;
 
- Mme Lydie Nocquet, responsable facturation et comptabilité, Autonomie Douce heure ;
+◆ Mme Lydie Nocquet, responsable facturation et comptabilité, Autonomie Douce heure ;
 
- Mme Chloé Piris, chargée de formation chez SARP Assainissement ;
+◆ Mme Chloé Piris, chargée de formation chez SARP Assainissement ;
 
- M. Mathieu Tresseras, architecte, associé gérant de Tresseras architecture.
+◆ M. Mathieu Tresseras, architecte, associé gérant de Tresseras architecture.
 
 #### 8.3. Opérateurs de compétences
 
- Mme Isabelle Amatrian, déléguée interdépartementale, OPCO Entreprises de proximité ;
+◆ Mme Isabelle Amatrian, déléguée interdépartementale, OPCO Entreprises de proximité ;
 
- M. Laurent Maury, OPCO Entreprises de proximité ;
+◆ M. Laurent Maury, OPCO Entreprises de proximité ;
 
- M. David Tondellier, délégué régional OPCO Atlas ;
+◆ M. David Tondellier, délégué régional OPCO Atlas ;
 
- Mme Corine Villaret, déléguée régionale en Nouvelle Aquitaine OPCO Entreprises de proximité.
+◆ Mme Corine Villaret, déléguée régionale en Nouvelle Aquitaine OPCO Entreprises de proximité.
 
 - 6 -
 
@@ -10235,41 +10235,41 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 #### 8.4. Rectorat d’académie
 
- M. Sébastien Fouchard, délégué régional académique information, orientation et lutte contre le décrochage scolaire (DRAIOLS) ;
+◆ M. Sébastien Fouchard, délégué régional académique information, orientation et lutte contre le décrochage scolaire (DRAIOLS) ;
 
- M. Thierry Kessenheimer, délégué régional académique à la formation professionnelle initiale et continue (DRAFPIC) ;
+◆ M. Thierry Kessenheimer, délégué régional académique à la formation professionnelle initiale et continue (DRAFPIC) ;
 
- Mme Annie Conte, adjointe pour la formation continue.
+◆ Mme Annie Conte, adjointe pour la formation continue.
 
 #### 8.5. France Travail, direction régionale Nouvelle-Aquitaine
 
- Mme Isabelle Barsacq, directrice des opérations ;
+◆ Mme Isabelle Barsacq, directrice des opérations ;
 
- Mme Emmanuelle Mahé, responsable du service formation, orientations et prestations ;
+◆ Mme Emmanuelle Mahé, responsable du service formation, orientations et prestations ;
 
- M. Alain Mauny, directeur régional.
+◆ M. Alain Mauny, directeur régional.
 
 #### 8.6. Centres de formation des apprentis
 
- M. Fabien Delage, directeur de la formation du CFA « CCI Charente Formation » ;
+◆ M. Fabien Delage, directeur de la formation du CFA « CCI Charente Formation » ;
 
- M. Jean-Charles Marchand, CFA CMA « CFA des métiers » de Dordogne ;
+◆ M. Jean-Charles Marchand, CFA CMA « CFA des métiers » de Dordogne ;
 
- M. David Reungoat, directeur du CFA Université de Bordeaux ;
+◆ M. David Reungoat, directeur du CFA Université de Bordeaux ;
 
- Mme Stéphanie Moreau, directrice du CFA STADE MONTOIS ;
+◆ Mme Stéphanie Moreau, directrice du CFA STADE MONTOIS ;
 
- M. Didier Guibault, chef d’établissement support du GRETA CFA de Nouvelle Aquitaine.
+◆ M. Didier Guibault, chef d’établissement support du GRETA CFA de Nouvelle Aquitaine.
 
 #### 8.7. Association Transitions professionnelles Nouvelle-Aquitaine
 
- Mme Pénélope Lucas, directrice générale ;
+◆ Mme Pénélope Lucas, directrice générale ;
 
- M. Philippe Berneau, responsable analyse et développement ;
+◆ M. Philippe Berneau, responsable analyse et développement ;
 
- M. Yann Hillaireau, consultant relations entreprises et institutionnels ;
+◆ M. Yann Hillaireau, consultant relations entreprises et institutionnels ;
 
- M. Jacques Metoux, trésorier.
+◆ M. Jacques Metoux, trésorier.
 
 - 7 -
 

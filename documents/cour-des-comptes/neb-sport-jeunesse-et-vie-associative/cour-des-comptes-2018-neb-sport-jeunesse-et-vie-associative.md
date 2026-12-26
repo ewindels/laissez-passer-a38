@@ -1186,14 +1186,14 @@ Sur une période de cinq ans (2014-2018), l’évolution est de + 6,3 % ; elle s
 
 - Une augmentation de 12,8 % au titre du fonctionnement hors masse salariale qui est liée à un ressaut en 2018 consécutif à des versements exceptionnels intervenus en 2018, notamment pour :
 
- l’INSEP, qui dans le cadre des futurs JOP de Paris a été chargé
+• l’INSEP, qui dans le cadre des futurs JOP de Paris a été chargé
 
 d’initier une base de données sur la haute performance (0,4 M€), de développer le portail des sportifs de haut niveau (0,2 M€) mais aussi dans le cadre de la sécurité du site et de son système d’informations (0,6 M€) ;
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
- l’IFCE, pour un montant de 200 000 €, pour le concours hippique
+• l’IFCE, pour un montant de 200 000 €, pour le concours hippique
 
 international officiel (CHIO) qui aura lieu à Aix-la-Chapelle (Allemagne) en juillet prochain et pour lequel la France est le pays invité. A ce titre, l’IFCE est désigné pour assurer la coordination opérationnelle de cette opération.
 

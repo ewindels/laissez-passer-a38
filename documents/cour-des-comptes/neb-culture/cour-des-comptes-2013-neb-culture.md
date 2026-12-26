@@ -577,7 +577,7 @@ Les fonds de concours reçus en 2013 s’élèvent à 8,71 M€ en AE et à 17,6
 
 Les mouvements opérés en cours d’année b)
 
-### 
+### •
 
 Les mouvements de crédits opérés par voie administrative
 
@@ -585,7 +585,7 @@ Les mouvements administratifs en gestion se sont traduits par un solde négatif 
 
 D’un montant de 3,75 M€ en AE=CP, les annulations de crédits opérées par le décret d’avance ont porté exclusivement sur le titre 2 (hors CAS) du programme 224 - Transmission des savoirs et démocratisation de la culture. 61,3  % des crédits annulés (2,3 M€) étaient constitués de crédits mis en réserve (cf. supra). Celles hors crédits mis en réserve (1,45 M€) portaient uniquement sur des crédits devenus sans objet en raison de l’évolution prévisionnelle de la masse salariale d’ici fin décembre 2013. Elles ont donc été sans conséquence sur la gestion 2013.
 
-### 
+### •
 
 Les mouvements de crédits opérés par voie législative
 

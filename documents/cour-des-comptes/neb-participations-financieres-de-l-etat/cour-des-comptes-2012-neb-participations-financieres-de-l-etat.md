@@ -320,25 +320,25 @@ Le montant des recettes s’est élevé au total à 9 729,23 M€ pour une prév
 
 Ces 9 729,2 M€ de recettes provenaient :
 
- Du versement depuis le budget général (programme 336) de 6 523 M€ en faveur du Mécanisme européen de stabilité ;
+− Du versement depuis le budget général (programme 336) de 6 523 M€ en faveur du Mécanisme européen de stabilité ;
 
- Du versement depuis le budget général (programme 339) de 2 585 M€ afin de recapitaliser Dexia ;
+− Du versement depuis le budget général (programme 339) de 2 585 M€ afin de recapitaliser Dexia ;
 
- Du reversement par la CDC de 530 M€ de dotations du Programme d’Investissements d’Avenir : 300 M€ ont été reversés à partir du Fonds pour la Société Numérique, 150 M€ à partir de l’action Ville de demain et 80 M€ à partir de l’action Plates-formes Mutualisées d'Innovation ;
+− Du reversement par la CDC de 530 M€ de dotations du Programme d’Investissements d’Avenir : 300 M€ ont été reversés à partir du Fonds pour la Société Numérique, 150 M€ à partir de l’action Ville de demain et 80 M€ à partir de l’action Plates-formes Mutualisées d'Innovation ;
 
- des produits de liquidation d’EMC pour 39,2 M€ ;
+− des produits de liquidation d’EMC pour 39,2 M€ ;
 
- du reversement de dotation en capital de la Monnaie de Paris : 36,5 M€ ;
+− du reversement de dotation en capital de la Monnaie de Paris : 36,5 M€ ;
 
- du remboursement d’une avance d’actionnaire consentie par au profit de l’Agence française de développement-Siguy pour 0,5 M€ ;
+− du remboursement d’une avance d’actionnaire consentie par au profit de l’Agence française de développement-Siguy pour 0,5 M€ ;
 
- des retours de CDC entreprise au titre de fonds de capital-risque : 14,3 M€. Il s’agit du Fonds de câblage internet (2,8 M€), du fonds de Promotion pour le Capital Risque 2000 (1,0 M€), du Fonds de Fonds Technologique 3 (1,1 M€), du Fonds Public pour le Capital Risque (6,1 M€) et du Fond Commun pour les Jeunes Entreprises (3,4 M€) ;
+− des retours de CDC entreprise au titre de fonds de capital-risque : 14,3 M€. Il s’agit du Fonds de câblage internet (2,8 M€), du fonds de Promotion pour le Capital Risque 2000 (1,0 M€), du Fonds de Fonds Technologique 3 (1,1 M€), du Fonds Public pour le Capital Risque (6,1 M€) et du Fond Commun pour les Jeunes Entreprises (3,4 M€) ;
 
- du reversement des produits de de LOCASIC (21,6 M€)
+− du reversement des produits de de LOCASIC (21,6 M€)
 
 Pour le reste, les cessions ont été anecdotiques au regard du produit des cessions prévu par le PLF 2012 (4 980 M€)
 
- cession de la totalité de la participation de l’Etat soit 5 % dans la Semapa pour 275 000 € et des droits préférentiels de souscription des titres Technicolor pour un montant de 36 centimes.
+− cession de la totalité de la participation de l’Etat soit 5 % dans la Semapa pour 275 000 € et des droits préférentiels de souscription des titres Technicolor pour un montant de 36 centimes.
 
 <!-- p. 17 -->
 <!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 17 -->
@@ -349,36 +349,36 @@ Les dépenses se sont élevées à 10 223,23 M€ sur le programme 731 pour une 
 
 ##### 1 - Des dépenses qui s’inscrivent dans le champ de l’Etat actionnaire
 
- 466,67 M€ pour souscrire à la seconde tranche de libération de l’augmentation de capital de La Poste. Pour rappel, il a été prévu d’augmenter le capital de La Poste de 2,7 Md€, dont 1,2 Md€ sont apportés par l’Etat et 1,5 Md€ par la CDC. La libération des fonds s’effectue de manière progressive sur trois ans à compter de l’année 2011 soit un versement par l’Etat de de 466,7 M€ en 2011 et 2012, le solde (266 M€) étant versé en 2013.
+− 466,67 M€ pour souscrire à la seconde tranche de libération de l’augmentation de capital de La Poste. Pour rappel, il a été prévu d’augmenter le capital de La Poste de 2,7 Md€, dont 1,2 Md€ sont apportés par l’Etat et 1,5 Md€ par la CDC. La libération des fonds s’effectue de manière progressive sur trois ans à compter de l’année 2011 soit un versement par l’Etat de de 466,7 M€ en 2011 et 2012, le solde (266 M€) étant versé en 2013.
 
- 365,3 M€ afin d’augmenter le capital de l’EPIC Oseo12 afin de lui permettre de souscrire à l’augmentation de capital d’Oseo SA destinée à doter en capital sa filiale Oseo Industrie ;
+− 365,3 M€ afin d’augmenter le capital de l’EPIC Oseo12 afin de lui permettre de souscrire à l’augmentation de capital d’Oseo SA destinée à doter en capital sa filiale Oseo Industrie ;
 
- Conformément à l’arrêté en date du 5 décembre 2012 autorisant le Commissariat à l’énergie atomique et aux énergies alternatives (CEAEA) à céder des actions AREVA à l’Etat, il a été décidé d'acquérir auprès du CEAEA 15 910 409 actions de la société anonyme AREVA pour un montant total de 214,10 M€. Cette opération a pour objet de permettre au CEAEA de financer le démantèlement de ses installations nucléaires.
+− Conformément à l’arrêté en date du 5 décembre 2012 autorisant le Commissariat à l’énergie atomique et aux énergies alternatives (CEAEA) à céder des actions AREVA à l’Etat, il a été décidé d'acquérir auprès du CEAEA 15 910 409 actions de la société anonyme AREVA pour un montant total de 214,10 M€. Cette opération a pour objet de permettre au CEAEA de financer le démantèlement de ses installations nucléaires.
 
- 8 M€ pour le versement de la seconde tranche d’un prêt sur trois ans accordé par l’Etat à l’AFP en vue de financer un projet de modernisation du système informatique de l’établissement. Bien que l’Etat ne détienne aucune action de l’AFP, cette dernière est considérée comme une participation financière non contrôlée de l’Etat au regard de la norme 7 du recueil des normes comptables de l'État. Selon les informations fournies par l’APE, le contrat de prêt prévoit un taux de rémunération des fonds investis de 5,28 % par an ;
+− 8 M€ pour le versement de la seconde tranche d’un prêt sur trois ans accordé par l’Etat à l’AFP en vue de financer un projet de modernisation du système informatique de l’établissement. Bien que l’Etat ne détienne aucune action de l’AFP, cette dernière est considérée comme une participation financière non contrôlée de l’Etat au regard de la norme 7 du recueil des normes comptables de l'État. Selon les informations fournies par l’APE, le contrat de prêt prévoit un taux de rémunération des fonds investis de 5,28 % par an ;
 
- 0,97 M€ pour le rachat d’actions à Air France KLM permettant la régularisation de l’opération « échange salaire contre actions ». Le 11 avril 2005, dans le cadre de la mise en œuvre de l’article 51 II de la loi n°98-546 du 2 juillet 1998, l’Etat a transféré à Air France 12 Oseo ne fait pas parti du périmètre de l’APE tel que défini par le décret du 9 septembre 2004, portant création de l’APE, modifié par décret du 31 janvier 2011.
+− 0,97 M€ pour le rachat d’actions à Air France KLM permettant la régularisation de l’opération « échange salaire contre actions ». Le 11 avril 2005, dans le cadre de la mise en œuvre de l’article 51 II de la loi n°98-546 du 2 juillet 1998, l’Etat a transféré à Air France 12 Oseo ne fait pas parti du périmètre de l’APE tel que défini par le décret du 9 septembre 2004, portant création de l’APE, modifié par décret du 31 janvier 2011.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 12 612 671 actions Air France KLM destinés aux salariés ayant consenti à des réductions de leur salaire. Dans ce cadre, Air France KLM a versé le 11 avril 2007 à l’Etat la somme de 114,0 M€. En 2012, Air France a restitué à l’Etat 107 769 actions Air France KLM ;
 
- 3,49 M€ pour répondre à l’appel de fonds de CDC Entreprises : Fonds de Fonds Technologique 3 (3 156 700 €) et Fonds de Promotion pour le Capital Risque 2000 (333 333,34 €) ;
+− 3,49 M€ pour répondre à l’appel de fonds de CDC Entreprises : Fonds de Fonds Technologique 3 (3 156 700 €) et Fonds de Promotion pour le Capital Risque 2000 (333 333,34 €) ;
 
- 0,088 M€ pour l’augmentation de capital des aéroports de la Martinique dans le cadre du changement de statut des aéroports de province
+− 0,088 M€ pour l’augmentation de capital des aéroports de la Martinique dans le cadre du changement de statut des aéroports de province
 
- divers : taxe sur les transactions financières13 suite à l'achat de titres Areva (428 200,02 €) et taxe sur les transactions financières suite au retour de titres AF KLM (30,39 €) et achat d'une action Oseo Industrie (4 €) ;
+− divers : taxe sur les transactions financières13 suite à l'achat de titres Areva (428 200,02 €) et taxe sur les transactions financières suite au retour de titres AF KLM (30,39 €) et achat d'une action Oseo Industrie (4 €) ;
 
- 67 061 euros pour l’achat de 500 actions SNPE auprès de Natixis et de 1 952 titres à la Société Générale.
+− 67 061 euros pour l’achat de 500 actions SNPE auprès de Natixis et de 1 952 titres à la Société Générale.
 
 #### 2 - Des dépenses liées à des engagements internationaux de la France
 
- Conformément à la décision conjointe de la France et la Belgique du 8 novembre 2012, l’Etat a souscrit à l’augmentation de capital de la société Dexia SA intervenue le 31 décembre 2012 pour un montant de 2 585 M€. La nature patrimoniale de l’opération justifie qu’elle ait transité par le CAS PFE.
+− Conformément à la décision conjointe de la France et la Belgique du 8 novembre 2012, l’Etat a souscrit à l’augmentation de capital de la société Dexia SA intervenue le 31 décembre 2012 pour un montant de 2 585 M€. La nature patrimoniale de l’opération justifie qu’elle ait transité par le CAS PFE.
 
- Conformément au Traité signé le 2 février 2012, ratifié en France par la loi n°2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le Mécanisme européen de stabilité, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 euros. Cette souscription doit s’effectuer en cinq versements identiques de 3 261 744 000 € chacun, les deux premiers devant avoir lieu en 2012.  Par conséquent afin d’assurer la dotation en capital des deux premières tranches du Mécanisme européen de stabilité (MES) dont la quote-part de la France dans la capital est de 20,3859 %, 6 523 M€ ont été versés ;
+− Conformément au Traité signé le 2 février 2012, ratifié en France par la loi n°2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le Mécanisme européen de stabilité, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 euros. Cette souscription doit s’effectuer en cinq versements identiques de 3 261 744 000 € chacun, les deux premiers devant avoir lieu en 2012.  Par conséquent afin d’assurer la dotation en capital des deux premières tranches du Mécanisme européen de stabilité (MES) dont la quote-part de la France dans la capital est de 20,3859 %, 6 523 M€ ont été versés ;
 
- Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la part de la France à la recapitalisation du système des 13 Selon la DGFIP, l’Etat serait en effet redevable à la taxe sur les transactions financières.
+− Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la part de la France à la recapitalisation du système des 13 Selon la DGFIP, l’Etat serait en effet redevable à la taxe sur les transactions financières.
 
 <!-- p. 19 -->
 <!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 19 -->
@@ -478,18 +478,18 @@ Le montant des crédits prévus en 2013 au titre du programme 731 s’élève au
 
 Au titre de l'action 1 du programme 731 « Opérations en capital intéressant les participations financières de l'Etat », les crédits demandés pour 2013 s'élèvent à 2 089 M€ en AE et CP.
 
- L'Etat doit libérer la dernière tranche de l'augmentation de capital de La Poste, pour un montant de 266 M€.
+− L'Etat doit libérer la dernière tranche de l'augmentation de capital de La Poste, pour un montant de 266 M€.
 
- Une nouvelle tranche de l'augmentation du capital du Fonds stratégique d'investissement (FSI) demeure toujours appelable.
+− Une nouvelle tranche de l'augmentation du capital du Fonds stratégique d'investissement (FSI) demeure toujours appelable.
 
- En application des décisions prises par le G20, l'Etat français devrait continuer à participer aux augmentations de capital des banques multilatérales de développement pour un montant estimé à environ 56 M€19.
+− En application des décisions prises par le G20, l'Etat français devrait continuer à participer aux augmentations de capital des banques multilatérales de développement pour un montant estimé à environ 56 M€19.
 
 [^18]: 18 Hors dotations déjà affectées pour les augmentations de capital du MES et de la BEI et hors remboursement de la dette de l’EPFR.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
- L’augmentation de capital de la Banque européenne d'investissement (BEI) pour un montant de 1 617 M€ doit intervenir avant le 31 mars 2013. Au titre de l'action 3 « Achats ou souscriptions de titres, parts ou droits de société » du programme 731, l'Etat prévoit d'acquérir, auprès du Commissariat à l'énergie atomique et aux énergies alternatives, des titres Areva, afin de participer au financement du démantèlement d'installations nucléaires, pour un montant de 418 M€. Ce montant a été revu à la baisse à 378 M€.
+− L’augmentation de capital de la Banque européenne d'investissement (BEI) pour un montant de 1 617 M€ doit intervenir avant le 31 mars 2013. Au titre de l'action 3 « Achats ou souscriptions de titres, parts ou droits de société » du programme 731, l'Etat prévoit d'acquérir, auprès du Commissariat à l'énergie atomique et aux énergies alternatives, des titres Areva, afin de participer au financement du démantèlement d'installations nucléaires, pour un montant de 418 M€. Ce montant a été revu à la baisse à 378 M€.
 
 Au titre de l'action 4 « Autres investissements financiers de nature patrimoniale », l'Etat devrait poursuivre sa politique de souscription dans des fonds de capital-risque notamment le Fonds de Promotion pour le Capital Risque 2000 et le Fonds pour les jeunes entreprises, dans lesquels l’Etat a souscrit, pour un montant de 10 M€. Le bleu budgétaire rappelle cependant que « le montant des crédits est donné à titre indicatif, dans la mesure où les appels de fonds dépendent des opportunités d'investissement qui s'offrent à leurs gestionnaires ».
 

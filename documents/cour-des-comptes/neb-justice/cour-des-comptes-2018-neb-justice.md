@@ -314,7 +314,7 @@ Des gels ont été opérés en fin de gestion sur les crédits du CAS pension su
 
 En fin de gestion, près du quart des crédits de la réserve ont été dégelés (31,7 M€ en AE et 37,4 M€ en CP hors titre 2) :
 
- 12 M€ d’AE du programme 107 afin de garantir l’exécution de programme des 15 000 places.  32,4 M€ de CP du programme 166 redéployés sur les frais de justice.  4,9 M€ de CP du programme 101 (sur les 13,14 M€ de réserve) pour abonder les CARPA (aide juridictionnelle).  78% des crédits de personnel hors CAS pension ont été dégelés en fin de gestion (intégralement pour le P 107 (7,9 M€) et à 90% pour le P 166 (6,9 M€)) afin de couvrir les besoins complémentaires de l’administration pénitentiaire.
+• 12 M€ d’AE du programme 107 afin de garantir l’exécution de programme des 15 000 places. • 32,4 M€ de CP du programme 166 redéployés sur les frais de justice. • 4,9 M€ de CP du programme 101 (sur les 13,14 M€ de réserve) pour abonder les CARPA (aide juridictionnelle). • 78% des crédits de personnel hors CAS pension ont été dégelés en fin de gestion (intégralement pour le P 107 (7,9 M€) et à 90% pour le P 166 (6,9 M€)) afin de couvrir les besoins complémentaires de l’administration pénitentiaire.
 
 ###### 1.2.1.2 Les virements
 
@@ -337,7 +337,7 @@ Les reports de CP issus de 2017 s’élèvent à 10,93 M€ dont 60% sur fonds d
 
 Le montant global de ces ressources s’élève à 10,97 M€ et reste très marginal pour la mission Justice (0,1 % des crédits de la mission).
 
- Après un pic de 20,5 M€ en 2017, les fonds de concours de la mission Justice retrouvent leur niveau des années précédentes, baissant de moitié, ils s’élèvent à 9,52 M€ en 2018.  Ils abondent pour les deux tiers les crédits de la justice judiciaire (3 M€ issus de l’AGRASC pour financer des opérations immobilières de sécurisation des juridictions et 2,9 M€ de certificats d’économie d’énergie). Le tiers restant, principalement au bénéfice du programme 310, est issu de l’AGRASC3 (1,5 M€ pour les projets informatiques et immobilier et les relations internationales) et du fonds pour l’insertion de personnes handicapées dans la fonction publique (FIPHFP).  Le montant des attributions de produits est de 1,45 M€, en baisse de 20% par rapport à l’exercice précédent. Il concerne pour 60% la justice judiciaire (valorisation du patrimoine immatériel et cession de biens mobiliers).
+• Après un pic de 20,5 M€ en 2017, les fonds de concours de la mission Justice retrouvent leur niveau des années précédentes, baissant de moitié, ils s’élèvent à 9,52 M€ en 2018.  Ils abondent pour les deux tiers les crédits de la justice judiciaire (3 M€ issus de l’AGRASC pour financer des opérations immobilières de sécurisation des juridictions et 2,9 M€ de certificats d’économie d’énergie). Le tiers restant, principalement au bénéfice du programme 310, est issu de l’AGRASC3 (1,5 M€ pour les projets informatiques et immobilier et les relations internationales) et du fonds pour l’insertion de personnes handicapées dans la fonction publique (FIPHFP). • Le montant des attributions de produits est de 1,45 M€, en baisse de 20% par rapport à l’exercice précédent. Il concerne pour 60% la justice judiciaire (valorisation du patrimoine immatériel et cession de biens mobiliers).
 
 [^3]: 3 Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués
 
@@ -350,14 +350,14 @@ Cinq décrets de transferts sont intervenus en 2018, faisant progresser au total
 
 Ces transferts concernent principalement:
 
- Un transfert négatif de 0,32 M€ de crédits issus du programme 310 - Conduite et pilotage à destination du programme 302 - « Facilitation et sécurisation des échanges » de la direction générale des douanes et des droits indirects correspondant à des prestations d'hébergement dans son centre informatique d'Osny4.  1,11 M€ de crédits supplémentaires issus du programme 148 - Fonction publique de la mission « Gestion des finances publiques et des ressources humaines »5, afin de participer au financement de l'apprentissage dans la fonction publique de l'Etat. Il abonde les programmes 107, 166, 182 et 310.  0,35 M€ de crédits supplémentaires, issus du programme 137 - Egalité entre les femmes et les hommes, en direction du programme 101- Accès au droit et à la justice, afin de financer les restes à payer dus au titre de 2017 du dispositif « téléphone grave danger » dont la gestion est transférée au ministère de la justice6 pour l’exercice 2018.
+• Un transfert négatif de 0,32 M€ de crédits issus du programme 310 - Conduite et pilotage à destination du programme 302 - « Facilitation et sécurisation des échanges » de la direction générale des douanes et des droits indirects correspondant à des prestations d'hébergement dans son centre informatique d'Osny4. • 1,11 M€ de crédits supplémentaires issus du programme 148 - Fonction publique de la mission « Gestion des finances publiques et des ressources humaines »5, afin de participer au financement de l'apprentissage dans la fonction publique de l'Etat. Il abonde les programmes 107, 166, 182 et 310. • 0,35 M€ de crédits supplémentaires, issus du programme 137 - Egalité entre les femmes et les hommes, en direction du programme 101- Accès au droit et à la justice, afin de financer les restes à payer dus au titre de 2017 du dispositif « téléphone grave danger » dont la gestion est transférée au ministère de la justice6 pour l’exercice 2018.
 
 [^4]: 4 Décret n° 2018-641 du 20 juillet 2018 5 Décret n° 2018-663 du 26 juillet 2018 6 Décret n° 2018-973 du 9 novembre 2018
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION JUSTICE 19 -->
 
- 2,36 M€ de crédits supplémentaires, issus du programme 147 - Politique de la ville de la mission « Cohésion des territoires », à destination principalement du programme 182 - Protection judiciaire de la jeunesse,7 afin d’assurer le remboursement des agents mis à disposition pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.  0,82 M€ de crédits issus du programme 216 - Conduite et pilotage des politiques de l'intérieur, vers le programme 107 - Administration pénitentiaire, en vue du financement des centres de prévention et de radicalisation (mesure du plan national de prévention de radicalisation)8.
+• 2,36 M€ de crédits supplémentaires, issus du programme 147 - Politique de la ville de la mission « Cohésion des territoires », à destination principalement du programme 182 - Protection judiciaire de la jeunesse,7 afin d’assurer le remboursement des agents mis à disposition pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet. • 0,82 M€ de crédits issus du programme 216 - Conduite et pilotage des politiques de l'intérieur, vers le programme 107 - Administration pénitentiaire, en vue du financement des centres de prévention et de radicalisation (mesure du plan national de prévention de radicalisation)8.
 
 ###### 1.2.2.4 Des annulations de faible montant opérées par la Loi de finances rectificative
 
@@ -758,14 +758,14 @@ La mise en œuvre du plan de transformation numérique a permis en 2018 de moder
 
 Elle permet également de poursuivre le développement et le déploiement des applications métiers de la mission :
 
- Le SI Portalis :12 M€ en AE et 8,2 M€ en CP, notamment sur le portail du justiciable (mise en service prévue en 2019) et le développement du portail des juridictions (dématérialisation de la gestion des procédures civiles).  La Plate-forme nationale des interceptions judiciaires (PNIJ) : 8,1 M€ de CP de T5 (mais 31,5 M€ en intégrant les dépenses de fonctionnement et de personnel), notamment sur la phase d’étude de la nouvelle version (dont le coût total est estimé à 110,9 M€).  Le SI Cassiopée (gestion de la procédure pénale) : évolutions et déploiement national (2,9 M€ de CP).
+• Le SI Portalis :12 M€ en AE et 8,2 M€ en CP, notamment sur le portail du justiciable (mise en service prévue en 2019) et le développement du portail des juridictions (dématérialisation de la gestion des procédures civiles). • La Plate-forme nationale des interceptions judiciaires (PNIJ) : 8,1 M€ de CP de T5 (mais 31,5 M€ en intégrant les dépenses de fonctionnement et de personnel), notamment sur la phase d’étude de la nouvelle version (dont le coût total est estimé à 110,9 M€). • Le SI Cassiopée (gestion de la procédure pénale) : évolutions et déploiement national (2,9 M€ de CP).
 
 [^23]: 23 Données Chorus 11/02/2019
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION JUSTICE 37 -->
 
- Le SI GENESIS (gestion des personnes écrouées) qui connait également des évolutions (2,1 M€ de CP).
+• Le SI GENESIS (gestion des personnes écrouées) qui connait également des évolutions (2,1 M€ de CP).
 
 #### 1.3.4 Les dépenses d’intervention
 
@@ -1059,7 +1059,7 @@ Aucun indicateur de performance n’est associé aux dépenses fiscales.
 
 Cinq opérateurs relèvent de la mission Justice :
 
- Pour le programme 166 – Justice judiciaire : l’école nationale de la magistrature (ENM) ;  Pour le programme 107 – Administration pénitentiaire : l’école nationale de l’administration pénitentiaire (ENAP) ;  Pour le programme 310 – Conduite et pilotage de la politique de la justice : l’agence publique pour l’immobilier de la justice (APIJ) ; l’établissement public du palais de justice de Paris (EPPJP) et le GIP « mission de recherche droit et justice ».
+• Pour le programme 166 – Justice judiciaire : l’école nationale de la magistrature (ENM) ; • Pour le programme 107 – Administration pénitentiaire : l’école nationale de l’administration pénitentiaire (ENAP) ; • Pour le programme 310 – Conduite et pilotage de la politique de la justice : l’agence publique pour l’immobilier de la justice (APIJ) ; l’établissement public du palais de justice de Paris (EPPJP) et le GIP « mission de recherche droit et justice ».
 
 L’EPPJP a été dissous par le décret n° 2018-1281 du 27 décembre 2018, la prise de possession du TGI ayant eu lieu. Il n’avait pas de personnel sous plafond.
 
@@ -1233,7 +1233,7 @@ Si le ministère de la Justice a développé des indicateurs permettant d’appr
 
 ###### 3.5.2.1 Des indicateurs de suivi de la réponse pénale en juridictions mais pas d’indicateur de récidive
 
- Le délai moyen de traitement des procédures pénales
+• Le délai moyen de traitement des procédures pénales
 
 Le délai de jugement des crimes en première instance s’est dégradé depuis 2016 se stabilisant autour de 40 mois contre 35,8 en 2011. Le ministère de la justice évoque un contexte de complexification des dossiers, en lien avec les crimes organisés, le contentieux économique et financier, les affaires de santé publique…Le nombre de jours de sessions d’assises pour rendre un arrêt affiche également une hausse continue, passant de 2,9 jours en 2010 à 3,3 jours en 2017.
 
@@ -1246,7 +1246,7 @@ Le délai de traitements des délits concernant les mineurs n’est pas systéma
 <!-- p. 59 -->
 <!-- entete-page: MISSION JUSTICE 59 -->
 
- Le taux d’alternative aux poursuites
+• Le taux d’alternative aux poursuites
 
 Cet indicateur répond à l’objectif de rendre plus efficace la réponse pénale, l’exécution et l’aménagement des peines.
 
@@ -1258,7 +1258,7 @@ Le taux de poursuites est de 47%, celui des mesures alternatives de 41% et les c
 
 Concernant les mineurs, le ministère de la justice constate depuis 2015 une augmentation constante des poursuites devant le juge des enfants, le tribunal des enfants et le juge d’instruction, signe d’une évolution vers des actes plus graves qui réduit les possibilités de mesures alternatives. Le taux de recours aux mesures alternatives est estimé à 59 % en 201834, il reste une priorité.
 
- Le taux d’exécution des peines d’emprisonnement ferme ou en partie ferme
+• Le taux d’exécution des peines d’emprisonnement ferme ou en partie ferme
 
 Cet indicateur répond en partie à la recommandation de la Cour. Le taux de mise à exécution des peines prononcées contradictoirement (75% des peines) est relativement stable depuis 2016 : 65% de mise à exécution à six mois estimé pour 2018 (1 point de plus), 83% à un an (un point de plus) et 93% à 24 mois.
 
@@ -1267,11 +1267,11 @@ Cet indicateur répond en partie à la recommandation de la Cour. Le taux de mis
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
- Le délai moyen de transmission des décisions au casier judiciaire national
+• Le délai moyen de transmission des décisions au casier judiciaire national
 
 Le délai moyen de transmission pour les cours d’appel affiche un net progrès depuis 2016 (passant de 5 mois à 4,2 mois), il progresse également pour les tribunaux de grande instance, passant de 5 mois à 4,5 mois selon les dernières prévisions.
 
- La mesure de la récidive
+• La mesure de la récidive
 
 Depuis 2016, la Cour recommande de « disposer d’indicateurs de la performance de la réponse pénale, qui mesurent et rendent compte du taux de récidive ainsi que, par catégorie de peines, de leur taux et de leur délai d’application ».
 
@@ -1292,7 +1292,7 @@ Au vu de ces éléments, la Cour estime que sa recommandation est mise en œuvre
 
 Ces indicateurs sont suivis par l’administration pénitentiaire.
 
- Le taux de personnes condamnées bénéficiant d’un aménagement de peine ou d’une libération conditionnelle
+• Le taux de personnes condamnées bénéficiant d’un aménagement de peine ou d’une libération conditionnelle
 
 Deuxième indicateur prioritaire de la mission, le taux relatif aux aménagements de peine ou à la libération sous contrainte (placement sous surveillance électronique, placement extérieur ou semi-liberté) permet de préparer la sortie et prévenir la récidive.
 
@@ -1313,7 +1313,7 @@ Tableau n° 17 : Pourcentage de personnes placées sous écrou et condamnées b�
 
 Source: RAP
 
- Les activités d’insertion et de formation en faveur des détenus
+• Les activités d’insertion et de formation en faveur des détenus
 
 Le taux de personnes détenues stagiaires de la formation professionnelle est en nette diminution depuis 2013 (8,46 % en 2018 contre 15,3%) du fait du transfert de compétence aux régions (qui a nécessité un temps d’adaptation et parfois entrainé une rupture dans les suivis) mais aussi de régions plus ou moins impliquées.
 
@@ -1330,7 +1330,7 @@ Si le secrétariat général du ministère de la justice ainsi que les grandes d
 
 Ainsi les données statistiques utilisées pour piloter l’activité sont notamment :
 
- Pour le programme 166 - Justice judiciaire (en partie suivis par l’infocentre Pharos) :  nombre d’affaires nouvelles, nombre d’affaires terminées, taux de couverture des affaires, délais moyens, calcul de taux selon plusieurs dimensions (période, type de juridictions, type d’activité ou encore de ressources humaines).  Pour le programme 107 - Administration pénitentiaire : taux d’encellulement individuel, le nombre de violences dans les établissements, le nombre d’heures d’activité des détenus, taux de prévenus...  Pour le programme 182 - Protection judiciaire de la jeunesse : taux d’activité en milieu ouvert, nombre d’incidents signalés, délais de prise en charge, taux d’inscription dans un dispositif d’insertion sociale et professionnelle, absence de récidive ou de non-réitération…  Pour le programme 101 - Accès au droit et médiation : nombre de demandes et d’admission à l’aide juridictionnelle (par grand type de contentieux et par juridiction) ; nombre de victimes d’infractions pénales reçues ; fréquentation des bureaux d’aide aux victimes; ETPT et domaine d’action des salariés et des bénévoles des associations…
+• Pour le programme 166 - Justice judiciaire (en partie suivis par l’infocentre Pharos) :  nombre d’affaires nouvelles, nombre d’affaires terminées, taux de couverture des affaires, délais moyens, calcul de taux selon plusieurs dimensions (période, type de juridictions, type d’activité ou encore de ressources humaines). • Pour le programme 107 - Administration pénitentiaire : taux d’encellulement individuel, le nombre de violences dans les établissements, le nombre d’heures d’activité des détenus, taux de prévenus... • Pour le programme 182 - Protection judiciaire de la jeunesse : taux d’activité en milieu ouvert, nombre d’incidents signalés, délais de prise en charge, taux d’inscription dans un dispositif d’insertion sociale et professionnelle, absence de récidive ou de non-réitération… • Pour le programme 101 - Accès au droit et médiation : nombre de demandes et d’admission à l’aide juridictionnelle (par grand type de contentieux et par juridiction) ; nombre de victimes d’infractions pénales reçues ; fréquentation des bureaux d’aide aux victimes; ETPT et domaine d’action des salariés et des bénévoles des associations…
 
 Les indicateurs de performance sont susceptibles d’évoluer l’année prochaine, une réflexion étant engagée pour adapter la maquette ainsi que les cibles aux objectifs fixés dans la loi de programmation et de réforme pour la justice.
 
@@ -1339,7 +1339,7 @@ Les indicateurs de performance sont susceptibles d’évoluer l’année prochai
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
- « Approche méthodologique des coûts de la justice » Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires (Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, décembre 2018)  « La politique immobilière du ministère de la justice : mettre fin à la fuite en avant » Rapport public thématique (Décembre 2017)  Les interceptions judiciaires et la PNIJ (référé du 18/02/2016)  L’agence de recouvrement des avoirs saisis et confisqués (AGRASC) (référé du 28/06/2016)  Rapport « Les frais de justice depuis 2011 » (communication à la commission des finances du sénat article 58-2° de la loi organique du 1er aout 2001 relative aux lois de finances du 28/10/2014)  La Caisse des dépôts et consignations, banque du service public de la justice (référé du 12/02/2015)  La fonction d'inspection au ministère de la justice (référé du 30/04/2015)  Les écoles de formation du ministère de la justice (référé du 22/12/2014)  Organisation et fonctionnement de la justice commerciale (Référé du 13/05/2013)
+• « Approche méthodologique des coûts de la justice » Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires (Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, décembre 2018) • « La politique immobilière du ministère de la justice : mettre fin à la fuite en avant » Rapport public thématique (Décembre 2017) • Les interceptions judiciaires et la PNIJ (référé du 18/02/2016) • L’agence de recouvrement des avoirs saisis et confisqués (AGRASC) (référé du 28/06/2016) • Rapport « Les frais de justice depuis 2011 » (communication à la commission des finances du sénat article 58-2° de la loi organique du 1er aout 2001 relative aux lois de finances du 28/10/2014) • La Caisse des dépôts et consignations, banque du service public de la justice (référé du 12/02/2015) • La fonction d'inspection au ministère de la justice (référé du 30/04/2015) • Les écoles de formation du ministère de la justice (référé du 22/12/2014) • Organisation et fonctionnement de la justice commerciale (Référé du 13/05/2013)
 
 <!-- p. 65 -->
 

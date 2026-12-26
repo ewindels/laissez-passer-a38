@@ -772,23 +772,23 @@ Tableau n° 13 :  Évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2020 | Montant 2021 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-| P 152 | Transport et déplacements | 21,8 28,6 |  | 31,2% |  |
+| P 152 | Transport et déplacements | 21,8 28,6 |  | 31,2% | ↗ |
 | › | Immobilier* | 698,8 694,4 |  | -0,6% |  |
-| › | dont entretien, maintenance | 72,6 64,7 |  | -10,9 |  |
-| › | Achat petit matériel | 50,3 20,4 |  | -59,4% |  |
-| › | Alimentation Gend. Mobile | 32 44,4 |  | 38,7% |  |
-| › | Transport et déplacements Gend. Mobile | 37,1 45 |  | 21,6% |  |
+| › | dont entretien, maintenance | 72,6 64,7 |  | -10,9 | ↘ |
+| › | Achat petit matériel | 50,3 20,4 |  | -59,4% | ↘ |
+| › | Alimentation Gend. Mobile | 32 44,4 |  | 38,7% | ↗ |
+| › | Transport et déplacements Gend. Mobile | 37,1 45 |  | 21,6% | ↗ |
 |  | Réservations hôtels | 39 | 39,4 | 1% |  |
-|  | Alimentation CRS | 12 | 12,7 | 5,8% |  |
-|  | Carburant | 50 | 52,6 | 5,2% |  |
+|  | Alimentation CRS | 12 | 12,7 | 5,8% | ↗ |
+|  | Carburant | 50 | 52,6 | 5,2% | ↗ |
 | P 176 |  |  |  |  |  |
 | › | Immobilier* | 239,4 | 236,3 | -1,3% |  |
-| › | dont entretien, maintenance | 33,7 | 39,4 | 16,9% |  |
-| › | Moyens de protection | 45,2 | 29,6 | -34,5% |  |
-| › P 161 | MCO Avions | 39,1 47,6 |  | 21,7% |  |
-| › | Retardant | 2,6 4,2 |  | 61,5% |  |
-| ›› | MCO Hélicoptères | 22,4 33,6 |  | 50% |  |
-| › | Carburant aéronefs | 6,6 9,3 |  | 40,9% |  |
+| › | dont entretien, maintenance | 33,7 | 39,4 | 16,9% | ↗ |
+| › | Moyens de protection | 45,2 | 29,6 | -34,5% | ↘ |
+| › P 161 | MCO Avions | 39,1 47,6 |  | 21,7% | ↗ |
+| › | Retardant | 2,6 4,2 |  | 61,5% | ↗ |
+| ›› | MCO Hélicoptères | 22,4 33,6 |  | 50% | ↗ |
+| › | Carburant aéronefs | 6,6 9,3 |  | 40,9% | ↗ |
 <!-- /tableau -->
 
 Source : CHORUS

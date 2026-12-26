@@ -246,18 +246,18 @@ Sur la base de droits de tirage, la mise à disposition des crédits sur le BOP 
 
 ##### 5. Caractéristiques, enjeux et perspectives
 
- Les postes les plus tendus demeurent les contributions internationales – malgré la baisse des barèmes - et les OMP, (qui constituent plus de 63 % des dépenses du programme 105). L’année 2013 a été cependant favorable avec un effet taux de change moins négatif et mieux anticipé.
+• Les postes les plus tendus demeurent les contributions internationales – malgré la baisse des barèmes - et les OMP, (qui constituent plus de 63 % des dépenses du programme 105). L’année 2013 a été cependant favorable avec un effet taux de change moins négatif et mieux anticipé.
 
- Les coûts de fonctionnement du réseau régulièrement en situation déficitaire ont été mieux ajustés, notamment en prévision des dépenses liées à la sécurité des postes. La situation des loyers budgétaires, difficilement budgétisés, reste cependant à termes préoccupante.
+• Les coûts de fonctionnement du réseau régulièrement en situation déficitaire ont été mieux ajustés, notamment en prévision des dépenses liées à la sécurité des postes. La situation des loyers budgétaires, difficilement budgétisés, reste cependant à termes préoccupante.
 
- Comme les années précédentes, le pilotage du titre 2 reste contraint, notamment du fait de la diversité des catégories de personnel, relevant elles-mêmes de différents programmes, et dont les ajustements nécessitent des interventions centralisées, par décret de virement ; la Cour a d’ailleurs noté que le CBCM ne vise plus par programme mais sur la base de la totalité des emplois et des crédits.
+• Comme les années précédentes, le pilotage du titre 2 reste contraint, notamment du fait de la diversité des catégories de personnel, relevant elles-mêmes de différents programmes, et dont les ajustements nécessitent des interventions centralisées, par décret de virement ; la Cour a d’ailleurs noté que le CBCM ne vise plus par programme mais sur la base de la totalité des emplois et des crédits.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
- le pilotage de la gestion reste marqué par la rigidité des dépenses et les mouvements budgétaires affectant les programmes en cours de gestion ;
+• le pilotage de la gestion reste marqué par la rigidité des dépenses et les mouvements budgétaires affectant les programmes en cours de gestion ;
 
- la soutenabilité budgétaire de la mission est fragile en partie du fait des aléas de change qui pèsent sur le T2 et le T3, de la hausse des dépenses de loyers et de celles liées à la sécurité passive des ambassades, enfin de la rigidité des dépenses d’intervention.
+• la soutenabilité budgétaire de la mission est fragile en partie du fait des aléas de change qui pèsent sur le T2 et le T3, de la hausse des dépenses de loyers et de celles liées à la sécurité passive des ambassades, enfin de la rigidité des dépenses d’intervention.
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -334,11 +334,11 @@ En LFI 2013, les crédits de la mission AEE s’élevaient en AE à 2,963 Md€ 
 <!-- p. 15 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 15 -->
 
- 2,8 M€ d’AE et 1,65 M€ de CP annulés sur le programme 105 ;
+• 2,8 M€ d’AE et 1,65 M€ de CP annulés sur le programme 105 ;
 
- 0,24 M€ d’AE et 0,25 M€ de CP annulés sur le programme 1519 ;
+• 0,24 M€ d’AE et 0,25 M€ de CP annulés sur le programme 1519 ;
 
- 15,4 M€ d’AE et de CP sur le programme 18510 ;
+• 15,4 M€ d’AE et de CP sur le programme 18510 ;
 
 -les transferts de crédits, pour un solde de 73 323 € en AE et 61 954 € en CP. Ils concernent majoritairement les programmes 105 et 151.
 
@@ -1032,19 +1032,19 @@ Ainsi que le rappelle le MAEDI, l’allocation des moyens alloués aux postes et
 
 L’exécution 2013 ne fait peser aucune contrainte sur le budget 2014. Selon le ministère, les dettes juridiquement exigibles en fin d’exercices sont les suivantes :
 
- 2 723 103 € pour le programme 105
+• 2 723 103 € pour le programme 105
 
- 49 282 € pour le programme 151
+• 49 282 € pour le programme 151
 
- 809 667 € pour le programme 185.
+• 809 667 € pour le programme 185.
 
 Les crédits disponibles au 31 décembre 2013 s’élèvent au total à 84, 91 M€ en AE et 68, 02 M€ en CP, déclinés en :
 
- 81,31 M€ en AE et 63,69 M€ en CP pour le programme 105 ;
+• 81,31 M€ en AE et 63,69 M€ en CP pour le programme 105 ;
 
- 2,35 M€ en AE et 2,32 M€ en CP pour le programme 151 ;
+• 2,35 M€ en AE et 2,32 M€ en CP pour le programme 151 ;
 
- - 1,25 M€ en AE et 2,01 M€ en CP pour le programme 185.
+• - 1,25 M€ en AE et 2,01 M€ en CP pour le programme 185.
 
 Pour le programme 105, les reports demandés sont de 45,84 M€ en AE et 33,87 M€ de CP (dont 6 M€ au titre des dépenses du sommet de l’Elysée pour la sécurité en Afrique et 8 M€ au titre des dépenses de sécurité engagées tardivement en fin d’année).
 

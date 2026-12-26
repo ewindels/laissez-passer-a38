@@ -84,7 +84,7 @@ errata: []
   - ANNEXES — p. 107
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 5 -->
 <!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -346,7 +346,7 @@ INTRODUCTION
 
 Répondant à ces demandes, l’enquête de la Cour s’est attachée à examiner la politique nutritionnelle mise en place en France dès le début des années 2000 pour faire face au problème majeur de santé publique que représente l’obésité. Aujourd’hui, la prévalence globale de l’obésité est relativement stable, mais cette situation masque des disparités sociales et territoriales qui s’aggravent (I).  Les pouvoirs publics ont mis en place une politique volontariste, cependant mal coordonnée tant au plan national que régional (II). Si la politique de prévention a bénéficié des efforts réalisés en matière de promotion de la santé, les actions visant à réguler l’offre et la demande de produits de mauvaise qualité nutritionnelle sont restées timides et limitées le plus souvent à des mesures non contraignantes (III). Le parcours de soins des patients reste marqué par des difficultés de prise en charge en ville et un recours excessif à la chirurgie bariatrique (IV).
 
-
+•
 
 <!-- p. 21 -->
 <!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

@@ -259,22 +259,22 @@ montant total de 4,9 Md€.
 
 Les mesures antérieures à la LFI 2011 avaient un impact global de +0,4 milliard d’euros sur les recettes de l’État en 2012. Plusieurs mesures avaient un effet positif, notamment :
 
- +0,9 Md€, contrecoup positif du plan de relance : + 0,6 Md€ au titre du contrecoup positif de la mesure du plan de relance de remboursement anticipé du crédit d’impôt recherche ; +0,1 Md€ au titre de la prorogation en 2010 de cette mesure ; +0,3 Md€ au titre de l’augmentation du taux d’amortissement dégressif et -0,1 Md€ au titre de la restitution anticipée des créances de carry back ;
+• +0,9 Md€, contrecoup positif du plan de relance : + 0,6 Md€ au titre du contrecoup positif de la mesure du plan de relance de remboursement anticipé du crédit d’impôt recherche ; +0,1 Md€ au titre de la prorogation en 2010 de cette mesure ; +0,3 Md€ au titre de l’augmentation du taux d’amortissement dégressif et -0,1 Md€ au titre de la restitution anticipée des créances de carry back ;
 
 <!-- p. 13 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 13 -->
 
- +0,5 Md€, la limitation, en loi de finances pour 2009, du bénéfice de la demi-part supplémentaires aux seuls contribuables vivant seuls et ayant eu un enfant à charge pendant au moins 5 ans3 ;
+• +0,5 Md€, la limitation, en loi de finances pour 2009, du bénéfice de la demi-part supplémentaires aux seuls contribuables vivant seuls et ayant eu un enfant à charge pendant au moins 5 ans3 ;
 
- +0,9 Md€, contrecoup positif du paiement en 2011 au titre du contentieux précompte 4 ;
+• +0,9 Md€, contrecoup positif du paiement en 2011 au titre du contentieux précompte 4 ;
 
 Plusieurs mesures avaient un effet négatif sur les recettes, dont notamment les suivantes :
 
- - 1,0 Md€, le renforcement du CIR résultant de la loi de finances pour 20085 ;
+• - 1,0 Md€, le renforcement du CIR résultant de la loi de finances pour 20085 ;
 
- - 0,4 Md€, l’incidence sur l’impôt sur le revenu (au titre des bénéfices industriels et commerciaux) et sur l’impôt sur les sociétés de l’annualisation des allègements généraux de cotisations sociales.
+• - 0,4 Md€, l’incidence sur l’impôt sur le revenu (au titre des bénéfices industriels et commerciaux) et sur l’impôt sur les sociétés de l’annualisation des allègements généraux de cotisations sociales.
 
- - 0,5 Md€, accroissement par rapport à 2011 de la perte de recettes fiscales résultant de la réforme de la taxe professionnelle.
+• - 0,5 Md€, accroissement par rapport à 2011 de la perte de recettes fiscales résultant de la réforme de la taxe professionnelle.
 
 ###### Impact des mesures de la LFI 2011
 
@@ -282,13 +282,13 @@ Les mesures prévues en LFI 2011 devaient avoir un impact de 1,8 Md€ sur l’a
 
 Pour l’impôt sur le revenu, les principales mesures étaient les suivantes :
 
- +0,7 Md€, la réduction des aides à l’investissement dans des équipements photovoltaïques ;
+• +0,7 Md€, la réduction des aides à l’investissement dans des équipements photovoltaïques ;
 
- +0,5 Md€, l’abrogation du crédit d'impôt en faveur des intérêts d'emprunt à raison de l'acquisition ou de la construction de l'habitation principale ;
+• +0,5 Md€, l’abrogation du crédit d'impôt en faveur des intérêts d'emprunt à raison de l'acquisition ou de la construction de l'habitation principale ;
 
- +0,5 Md€, la modification des modalités d’imposition à l’IR des foyers fiscaux changeant de situation matrimoniale en cours d’année ;
+• +0,5 Md€, la modification des modalités d’imposition à l’IR des foyers fiscaux changeant de situation matrimoniale en cours d’année ;
 
- +0,4 Md€, la réduction homothétique de 10 % des réductions et crédits d’impôt ;
+• +0,4 Md€, la réduction homothétique de 10 % des réductions et crédits d’impôt ;
 
 [^3]: 3 Cette disposition a été prorogée d’un an en LFI 2011 et les plafonds augmentés, réduisant le gain de 0,1 Md€ en 2012. 4 Lors de la construction du PLF 2012, la prévision révisée pour 2011 intégrait une dépense de 900 M€ au titre du contentieux précompte (cette dépense est rattachée aux remboursements et dégrèvements, et vient donc en déduction des recettes). Cette dépense ne devant pas se reproduire en 2012, il en résultait une amélioration de 900 M€ des recettes par rapport à 2011 (le « contrecoup »), toutes choses égales par ailleurs. 5 Les aménagements prévus en LFI 2011 réduisent ce coût de 80 M€.
 
@@ -297,27 +297,27 @@ Pour l’impôt sur le revenu, les principales mesures étaient les suivantes :
 
 Les principales autres mesures étaient :
 
- -0,2 Md€ sur l’IS, création d'un prêt à taux zéro renforcé ;
+• -0,2 Md€ sur l’IS, création d'un prêt à taux zéro renforcé ;
 
- -0,2 Md€ sur la TVA, augmentation du transfert à la CNAM ;
+• -0,2 Md€ sur la TVA, augmentation du transfert à la CNAM ;
 
- +0,1 Md€ en raison de modifications du calcul de l’ISF.
+• +0,1 Md€ en raison de modifications du calcul de l’ISF.
 
 ###### Impact de la réforme de la fiscalité du patrimoine prévue par la LFR 1 pour 2011 (29 juillet 2011)
 
 La réforme de la fiscalité du patrimoine avait un impact positif de +0,3 Md€, sous l’effet de plusieurs mesures :
 
- +0,3 Md€ au titre de l’abrogation du bouclier fiscal à compter des revenus 2011 et +0,4 Md€ au titre du contrecoup positif de la généralisation de l’auto-liquidation du bouclier fiscal sur l’impôt sur la fortune dès 2011 6 ;
+• +0,3 Md€ au titre de l’abrogation du bouclier fiscal à compter des revenus 2011 et +0,4 Md€ au titre du contrecoup positif de la généralisation de l’auto-liquidation du bouclier fiscal sur l’impôt sur la fortune dès 2011 6 ;
 
- +0,3 Md€ en raison de l’augmentation du délai de rappel des donations ;
+• +0,3 Md€ en raison de l’augmentation du délai de rappel des donations ;
 
- +0,2 Md€ en raison de l’augmentation des taux du barème des droits de succession et donations ;
+• +0,2 Md€ en raison de l’augmentation des taux du barème des droits de succession et donations ;
 
- +0,3 Md€ en raison de l’augmentation des droits de partage et de licitation ;
+• +0,3 Md€ en raison de l’augmentation des droits de partage et de licitation ;
 
- -1,5 Md€ en raison de la réforme du barème de l’impôt de solidarité sur la fortune ;
+• -1,5 Md€ en raison de la réforme du barème de l’impôt de solidarité sur la fortune ;
 
- +0,1 Md€ au titre de la suppression des réductions des droits de donations liés à l’âge des donateurs, excepté pour les transmissions avant 70 ans de titres d’une entreprise familiale.
+• +0,1 Md€ au titre de la suppression des réductions des droits de donations liés à l’âge des donateurs, excepté pour les transmissions avant 70 ans de titres d’une entreprise familiale.
 
 ###### Impact des mesures de la LFR 2 pour 2011 (19 septembre 2011)
 

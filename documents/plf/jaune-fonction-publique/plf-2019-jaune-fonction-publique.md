@@ -5852,20 +5852,20 @@ Source : Volet AT/MP, Bilan de l'application des dispositions relatives à l'hyg
 | Aide à la famille Allocation aux parents séjournant en maison de repos avec leur enfant | 23,07 | 1,4 | 1,0 |
 | Subventions pour séjours d'enfants |  |  |  |
 | › En colonie de vacances (par jour) |  |  |  |
-| ›  enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
-| ›  enfants de 13 à 18 ans | 11,21 | 1,4 | 1,0 |
+| › • enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
+| › • enfants de 13 à 18 ans | 11,21 | 1,4 | 1,0 |
 | › En centre de loisirs sans hébergement |  |  |  |
-| ›  journée complète | 5,34 | 1,3 | 1,0 |
-| ›  demi-journée | 2,70 | 1,5 | 1,0 |
+| › • journée complète | 5,34 | 1,3 | 1,0 |
+| › • demi-journée | 2,70 | 1,5 | 1,0 |
 | › En maison familiale de vacances et gîte (par jour) |  |  |  |
-| ›  séjours en pension complète | 7,79 | 1,3 | 1,0 |
-| ›  autre formule | 7,41 | 1,0 | 1,0 |
+| › • séjours en pension complète | 7,79 | 1,3 | 1,0 |
+| › • autre formule | 7,41 | 1,0 | 1,0 |
 | › Séjours mis en œuvre dans le cadre éducatif |  |  |  |
-| ›  forfait pour vingt et un jours ou plus | 76,76 | 1,3 | 1,0 |
-| ›  pour les séjours d'une durée inférieure (par jour) | 3,65 | 1,4 | 1,0 |
+| › • forfait pour vingt et un jours ou plus | 76,76 | 1,3 | 1,0 |
+| › • pour les séjours d'une durée inférieure (par jour) | 3,65 | 1,4 | 1,0 |
 | › Séjours linguistiques (par jour) |  |  |  |
-| ›  enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
-| ›  enfants de 13 à 18 ans | 11,22 | 1,4 | 1,0 |
+| › • enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
+| › • enfants de 13 à 18 ans | 11,22 | 1,4 | 1,0 |
 | Enfants handicapés |  |  |  |
 | › Allocation aux parents d'enfant handicapé de moins de 20 ans (montant mensuel) | 161,39 | 1,4 | 1,0 |
 | › Allocation pour enfant infirme poursuivant des études ou un apprentissage entre 20 et 27 ans (montant mensuel) | 122,35 | 0,0 | 0,5 |
@@ -6069,7 +6069,7 @@ S’agissant de la négociation de proximité, le Gouvernement souhaite renforce
 
 Le deuxième des quatre chantiers prioritaires pour la fonction publique présentés lors du Comité interministériel de la transformation publique (CITP) du 1er février 2018 porte sur l’amélioration et le développement du recours aux agents contractuels dans l’emploi public. Cette orientation repose sur les objectifs suivants :
 
- offrir une plus grande souplesse de gestion aux employeurs publics et responsabiliser les managers en permettant un recrutement plus facile et rapide des contractuels sur des emplois permanents, lorsque les besoins du service le nécessitent ou qu’un candidat extérieur présente un profil plus adapté au poste à pourvoir, notamment sur des compétences nouvelles ou rares qui échappent à la filière administrative classique ;  diversifier les profils des agents publics  et fluidifier les passages entre secteur privé et public : en donnant la possibilité à des salariés issus du secteur privé de réaliser une partie de leur carrière dans le secteur public et enrichir de leur expérience la vie des services et, symétriquement, rendre le passage d’agents publics dans le privé également plus aisé ;  faciliter davantage le recours aux contractuels pour toutes les missions temporaires, notamment en appui à la
+− offrir une plus grande souplesse de gestion aux employeurs publics et responsabiliser les managers en permettant un recrutement plus facile et rapide des contractuels sur des emplois permanents, lorsque les besoins du service le nécessitent ou qu’un candidat extérieur présente un profil plus adapté au poste à pourvoir, notamment sur des compétences nouvelles ou rares qui échappent à la filière administrative classique ; − diversifier les profils des agents publics  et fluidifier les passages entre secteur privé et public : en donnant la possibilité à des salariés issus du secteur privé de réaliser une partie de leur carrière dans le secteur public et enrichir de leur expérience la vie des services et, symétriquement, rendre le passage d’agents publics dans le privé également plus aisé ; − faciliter davantage le recours aux contractuels pour toutes les missions temporaires, notamment en appui à la
 
 conduite de projet.
 
@@ -6117,7 +6117,7 @@ Le schéma directeur de la formation professionnelle tout au long de la vie des 
 
 Les agents publics sont au cœur de la transformation de l’action publique, dont ils sont les acteurs et dont ils doivent être les bénéficiaires. C’est pourquoi la formation professionnelle tout au long de la vie constitue donc un levier indispensable pour conduire et réussir la transformation de l’action publique. En 2018, ce sont 250 millions d’euros qui ont été consacrés à la formation des agents publics pour accompagner les transformations des métiers et des organisations. À l'échelle du quinquennat, 1,5 milliard d'euros seront dédiés à la formation des agents de l'État. Par sa logique pluriannuelle, ce premier schéma directeur, qui couvrira la période 2018-2020, s’inscrit dans un temps long tout en impulsant une dynamique partagée autour de cinq orientations stratégiques qui ont été validées le 30 janvier 2018 par le gouvernement :
 
- Structurer l’offre de formation pour accompagner collectivement les agents dans un contexte de transformation de l’action publique ;  Utiliser le numérique comme levier de la transformation des administrations et de l’appareil de formation de l’État ;  Accompagner les encadrants dans la mise en œuvre des politiques publiques et l’exercice de leurs responsabilités managériales ;  Rendre l’agent pleinement acteur de son parcours professionnel, en renforçant l’individualisation dans les formations initiales et l’accompagnement des projets d’évolution professionnelle ;  Renforcer le pilotage de la politique de formation dans un souci de qualité et de performance.
+− Structurer l’offre de formation pour accompagner collectivement les agents dans un contexte de transformation de l’action publique ; − Utiliser le numérique comme levier de la transformation des administrations et de l’appareil de formation de l’État ; − Accompagner les encadrants dans la mise en œuvre des politiques publiques et l’exercice de leurs responsabilités managériales ; − Rendre l’agent pleinement acteur de son parcours professionnel, en renforçant l’individualisation dans les formations initiales et l’accompagnement des projets d’évolution professionnelle ; − Renforcer le pilotage de la politique de formation dans un souci de qualité et de performance.
 
 Ces cinq axes se déclinent en 15 actions prioritaires qui doivent être menées sur la période 2018-2020. Tout comme son élaboration, la mise en œuvre du schéma directeur se veut également collaborative et fédératrice. C’est pourquoi chaque action prioritaire est pilotée par un ou plusieurs chefs de file interministériels et des porteurs, qui peuvent être ministériels, qui en assureront à la fois la mise en œuvre et l’évaluation. Les actions prioritaires feront, dans le cadre de la gouvernance du schéma directeur, l’objet d’une évaluation continue afin d’en mesurer l’état d’avancement, les résultats et d’en déterminer les éventuels ajustements. Chaque employeur public au sein de la fonction publique de l’État est invité à décliner, dans sa politique de formation, les orientations du schéma directeur. Afin de faciliter cette réorientation, les actions organisées par les ministères, leurs opérateurs et les directions interministérielles et qui correspondent aux axes stratégiques du schéma directeur, pourront bénéficier de mécanismes incitatifs visant à orienter leurs investissements au service de ces ambitions communes.
 
@@ -6153,7 +6153,7 @@ Le projet de réforme du recrutement et de la formation des attachés d’admini
 
 La scolarité serait articulée autour de deux périodes. Une première période de six mois au sein des instituts qui débuterait par une phase préalable d’évaluation des compétences permettant l’élaboration du parcours individuel de formation. Durant cette première période de six mois les enseignements sur les compétences transverses fondamentales seraient dispensés par familles professionnelles et complétés en fin de cycle, à l’issue du processus d’affectation, par un approfondissement spécifique visant à préparer l’élève à son futur environnement professionnel. Une deuxième période de six mois décomposée en deux temps :
 
- une pré-affectation dans le futur service de deux mois en conservant le statut d’élève afin de mettre en œuvre un accompagnement renforcé à la prise de poste et prévoir des temps de rassemblement collectif permettant de faire bénéficier les élèves d’un retour d’expérience, en particulier sur les questions managériales, et ainsi compléter les enseignements en fonction des besoins ;  4 mois en qualité de stagiaire sur le poste d’affectation accompagné d’un dispositif de formation continuée adapté aux besoins de l’agent et de l’employeur. A l’issue de cette période la titularisation de l’agent serait prononcée par l’employeur.
+− une pré-affectation dans le futur service de deux mois en conservant le statut d’élève afin de mettre en œuvre un accompagnement renforcé à la prise de poste et prévoir des temps de rassemblement collectif permettant de faire bénéficier les élèves d’un retour d’expérience, en particulier sur les questions managériales, et ainsi compléter les enseignements en fonction des besoins ; − 4 mois en qualité de stagiaire sur le poste d’affectation accompagné d’un dispositif de formation continuée adapté aux besoins de l’agent et de l’employeur. A l’issue de cette période la titularisation de l’agent serait prononcée par l’employeur.
 
 Cette réduction du temps passé en institut à six mois permettrait d’envisager l’organisation de deux concours de recrutement chaque année et donc deux promotions par an, ce qui autorisera une augmentation du nombre d’attachés formés et une meilleure réponse aux besoins quantitatifs des employeurs avec deux vagues d’affectation par an, au 1er septembre et au 1er mars, soit une réactivité accrue par rapport aux besoins des employeurs quant aux postes à pourvoir.
 

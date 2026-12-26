@@ -721,25 +721,25 @@ Tableau n° 12 :  évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2022 | Montant 2023 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Transport et déplacements | 35,1 | 44,5 | 15,02 % |    ≈   |
+|  | Transport et déplacements | 35,1 | 44,5 | 15,02 % | ↗ ↗ ↗ ≈ ↗ ↗ |
 |  | Immobilier | 712 | 791,8 | 11,13 % |  |
 |  | dont énergie, fluides | 101,5 | 135,7 | 33,7 % |  |
 | P 152 |  |  |  |  |  |
 | › | Alimentation GM | 48 | 47,6 | -0,8 % |  |
 | › | Transport et déplacements GM | 50,2 | 57,8 | 15,2 % |  |
 | › | Carburant | 77,2 | 79,2 | 2,6 % |  |
-| › | Réservations hôtels | 41,4 | 81,6 | 97,1 % |       |
+| › | Réservations hôtels | 41,4 | 81,6 | 97,1 % | ↗ ↗ ↗ ↗ ↗ ↘ |
 | › | Alimentation CRS | 12,7 | 13,6 | 7,09 % |  |
 | › | Carburant | 69,7 | 73 | 4,73 % |  |
 | P 176 |  |  |  |  |  |
 | › | Immobilier | 271,7 | 326,9 | 20,32 % |  |
 | › | Dont énergie, fluides | 48,4 | 82,9 | 71,28 % |  |
 | › | Transport et déplacement | 107,3 | 102,6 | - 4,38 |  |
-| ›› P 161 | MCO Avions | 59,8 | 40,6 | - 32,11 % |  |
-| ›› | Retardant | 8,6 | 5,6 | - 34,88 % |  |
-| ›› | MCO Hélicoptères | 28,7 | 32 | 11,5 % |  |
+| ›› P 161 | MCO Avions | 59,8 | 40,6 | - 32,11 % | ↘ |
+| ›› | Retardant | 8,6 | 5,6 | - 34,88 % | ↘ |
+| ›› | MCO Hélicoptères | 28,7 | 32 | 11,5 % | ↗ |
 | ›› | Carburant aéronefs | 17 | 16,9 | - 0,59 % | ≈ |
-| ›› | Location bombardiers d’eau | 12,7 | 29,6 | 133 % |  |
+| ›› | Location bombardiers d’eau | 12,7 | 29,6 | 133 % | ↗ |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après Chorus

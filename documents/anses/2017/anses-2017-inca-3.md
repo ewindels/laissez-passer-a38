@@ -88,13 +88,13 @@ Agence nationale de sécurité sanitaire de l’alimentation, de l’environneme
 
 L’objet de l’autosaisine est de renouveler l’étude individuelle et nationale des consommations alimentaires afin de décrire chez les individus vivant en France métropolitaine en 2014-2015 :
 
- les consommations d’aliments, de boissons, de compléments alimentaires ;
+• les consommations d’aliments, de boissons, de compléments alimentaires ;
 
- le statut pondéral, l’activité physique, la sédentarité ;
+• le statut pondéral, l’activité physique, la sédentarité ;
 
- les habitudes de consommation, les pratiques d’achats, de préparation et de conservation des aliments ;
+• les habitudes de consommation, les pratiques d’achats, de préparation et de conservation des aliments ;
 
- les apports nutritionnels en énergie, en macronutriments (y compris en acides gras détaillés), en vitamines et minéraux, après appariement avec les données de composition nutritionnelle des aliments du Centre d’information sur la qualité des aliments (CIQUAL).
+• les apports nutritionnels en énergie, en macronutriments (y compris en acides gras détaillés), en vitamines et minéraux, après appariement avec les données de composition nutritionnelle des aliments du Centre d’information sur la qualité des aliments (CIQUAL).
 
 ##### 2. ORGANISATION DE L’EXPERTISE
 
@@ -102,7 +102,7 @@ L’expertise a été réalisée dans le respect de la norme NF X 50-110 « Qual
 
 L’autosaisine de l’Anses a été coordonnée par l’unité Méthodologie et études (UME) au sein de la Direction de l’évaluation des risques (DER) de l’Anses. L’UME était en particulier chargée de :
 
- définir le protocole, les questionnaires et les outils de recueil de l’étude INCA3 en respectant les lignes directrices de l’EFSA et en tenant compte des besoins des unités chargées de l’évaluation des risques liés à l’alimentation, en collaboration avec un comité scientifique ;  sélectionner par appel d’offre un prestataire extérieur pour le recueil des données et assurer le suivi de la qualité du recueil tout au long de la phase de collecte ;  préparer et analyser les données recueillies ;  rédiger le rapport descriptif des principaux résultats de l’étude.
+• définir le protocole, les questionnaires et les outils de recueil de l’étude INCA3 en respectant les lignes directrices de l’EFSA et en tenant compte des besoins des unités chargées de l’évaluation des risques liés à l’alimentation, en collaboration avec un comité scientifique ; • sélectionner par appel d’offre un prestataire extérieur pour le recueil des données et assurer le suivi de la qualité du recueil tout au long de la phase de collecte ; • préparer et analyser les données recueillies ; • rédiger le rapport descriptif des principaux résultats de l’étude.
 
 Un appui scientifique de l’unité Observatoire des aliments (UOA) a été sollicité pour la constitution d’une table de composition nutritionnelle correspondant aux données de consommation de l’étude INCA3.
 
@@ -110,7 +110,7 @@ Par ailleurs, la Direction de la Prévention et de la Promotion de la Santé de 
 
 L’expertise collective a été réalisée par le groupe d’expertise collective « INCA3 » (GT INCA3) entre février 2015 et avril 2017. Le GT INCA3 avait pour mission de :
 
- assister l’Anses dans la préparation et l’analyse des données recueillies et la comparaison des résultats aux données de la littérature ;  définir les résultats prioritaires à valoriser dans le rapport descriptif de l’étude ;  discuter les résultats obtenus à partir des données de l’étude et valider le rapport descriptif.
+• assister l’Anses dans la préparation et l’analyse des données recueillies et la comparaison des résultats aux données de la littérature ; • définir les résultats prioritaires à valoriser dans le rapport descriptif de l’étude ; • discuter les résultats obtenus à partir des données de l’étude et valider le rapport descriptif.
 
 Page 2 / 24
 
@@ -156,21 +156,21 @@ Page 3 / 24
 
 Les données recueillies dans l’étude INCA3 portent sur diverses thématiques en lien avec l’évaluation des risques (nutritionnels ou sanitaires) liés à l’alimentation :
 
- les consommations d’aliments, de boissons et de compléments alimentaires ;
+• les consommations d’aliments, de boissons et de compléments alimentaires ;
 
- l’activité physique et la sédentarité ;
+• l’activité physique et la sédentarité ;
 
- les caractéristiques anthropométriques (poids, taille) ;
+• les caractéristiques anthropométriques (poids, taille) ;
 
- les caractéristiques socio-démographiques et le niveau de vie, dont l’insécurité alimentaire ;
+• les caractéristiques socio-démographiques et le niveau de vie, dont l’insécurité alimentaire ;
 
- les habitudes alimentaires : lieux et occasions de consommation, autoconsommation d’aliments produits par le ménage ou par un proche (potager, etc.), consommation d’aliments prélevés dans la nature (chasse, pêche, cueillette), mode de production des aliments (produits transformés, agriculture biologique, etc.), etc. ;
+• les habitudes alimentaires : lieux et occasions de consommation, autoconsommation d’aliments produits par le ménage ou par un proche (potager, etc.), consommation d’aliments prélevés dans la nature (chasse, pêche, cueillette), mode de production des aliments (produits transformés, agriculture biologique, etc.), etc. ;
 
- les pratiques potentiellement à risque au niveau sanitaire : préparation, conservation des aliments, température du réfrigérateur, consommation de denrées animales crues ;
+• les pratiques potentiellement à risque au niveau sanitaire : préparation, conservation des aliments, température du réfrigérateur, consommation de denrées animales crues ;
 
- le traitement à domicile de l’eau destinée à l’alimentation humaine ;
+• le traitement à domicile de l’eau destinée à l’alimentation humaine ;
 
- les connaissances et comportements en matière d’alimentation.
+• les connaissances et comportements en matière d’alimentation.
 
 Les consommations détaillées d’aliments et de boissons ont été recueillies sur 3 jours non-consécutifs (2 jours de semaine et 1 jour de week-end) répartis sur environ 3 semaines, par la méthode des rappels de 24h pour les individus âgés de 15 à 79 ans et par la méthode de l’enregistrement de 24h (via un carnet alimentaire) pour les individus âgés de 0 à 14 ans. Pour les 3 jours sélectionnés, les individus devaient décrire leurs consommations alimentaires en identifiant tous les aliments et boissons consommés dans la journée ou dans la nuit. Ils devaient les décrire de façon aussi détaillée que possible (marque, mode de cuisson, mode de conservation, teneur en sucres/matières grasses/sel, etc.) et les quantifier à l’aide notamment d’un cahier de photographies de portions alimentaires et de mesures ménagères. Les données étaient collectées par téléphone par des enquêteurs spécifiquement formés, à l’aide d’un logiciel standardisé (GloboDiet) développé par le Centre international de recherche contre le cancer (CIRC) (Voss et al. 1998, Slimani et al. 1999). Les individus âgés de 15 à 79 ans n’étaient pas informés à l’avance des jours d’appels, contrairement aux enfants âgés de 0 à 14 ans qui devaient noter au préalable leurs consommations dans le carnet alimentaire.
 
@@ -224,13 +224,13 @@ Page 5 / 24
 
 (14% de l’échantillon chez les enfants et 18% chez les adultes) et sans modélisation des apports usuels sur longue période5 pour les consommations alimentaires ou les apports nutritionnels.
 
- Occasions et lieux de consommation
+▪ Occasions et lieux de consommation
 
 Sur les deux ou trois jours étudiés, environ 80% des enfants et 70% des adultes ont pris leurs petits-déjeuners, déjeuners et dîners chaque jour et 62% des enfants ont pris également un goûter quotidiennement. Par ailleurs, 10% des enfants et environ un tiers des adultes ont consommé quotidiennement des aliments ou des boissons (y compris l’eau) en dehors des quatre repas principaux (dont le goûter). Quelle que soit la population considérée (enfants ou adultes), les repas principaux et les prises alimentaires hors repas ont lieu majoritairement au domicile de l’individu. Néanmoins, environ 40% des déjeuners des enfants et 30% de ceux des adultes sont pris hors domicile, de même que 40 à 50% des collations en journée et 30% des goûters.
 
 Les petits-déjeuners, et dans une moindre mesure les déjeuners, sont plus souvent omis par les adolescents âgés de 15 à 17 ans et les adultes âgés de 18 à 44 ans : respectivement 40% et 28% d’entre eux ne prennent pas de petit-déjeuner tous les jours et 15% et 19% de déjeuner tous les jours. A l’inverse, ces repas sont pris systématiquement par plus de 90% des individus dont le niveau d’étude ou la PCS (ou ceux de leurs représentants) sont élevés. Ces derniers prennent par ailleurs davantage leurs déjeuners, leurs goûters et leurs collations de l’après-midi hors domicile, avec notamment plus de déjeuners pris à la cantine. Chez les adultes, la part des déjeuners pris hors domicile (notamment à la cantine) est plus élevée chez les hommes et diminue avec l’âge. Enfin, les adultes vivant en agglomération parisienne sont caractérisés par des rythmes alimentaires particuliers, avec des déjeuners moins réguliers (23% ne déjeunent pas tous les jours) et plus souvent consommés hors domicile comparativement aux adultes vivant dans les agglomérations de plus petite taille.
 
- Consommations alimentaires
+▪ Consommations alimentaires
 
 En moyenne, les enfants âgés de 0 à 10 ans consomment environ 1,6 kg d’aliments et de boissons par jour. Cette quantité s’élève à 2,2 kg pour les adolescents âgés de 11 à 17 ans et 2,9 kg pour les adultes âgés de 18 à 79 ans. Les boissons représentent plus de la moitié de cette ration journalière.
 
@@ -264,7 +264,7 @@ Page 7 / 24
 
 ##### Saisine n° « 2014-SA-0234 »
 
- Apports nutritionnels
+▪ Apports nutritionnels
 
 L’apport énergétique total (AET) suit globalement les mêmes variations selon l’âge que la ration alimentaire. Il s’élève à 1 504 kcal/j chez les enfants âgés de 0 à 10 ans, 1 974 kcal/j chez les adolescents âgés de 11 à 17 ans et 2 114 kcal/j chez les adultes âgés de 18 à 79 ans.
 
@@ -287,7 +287,7 @@ les enfants et les adolescents et les matières sucrantes chez les adultes const
 
 Concernant les vitamines et minéraux, les produits laitiers sont d’importants vecteurs de calcium, iode, vitamine D et vitamine B12, en particulier chez les enfants de 1 à 10 ans (respectivement 58%, 44%, 63% et 39%). La contribution des produits laitiers pour ces quatre minéraux et vitamines diminue avec l’âge mais reste toutefois élevée chez les adultes (respectivement 38%, 20%, 25% et 16%). Les fruits et légumes contribuent très largement aux apports en vitamine C (entre 65% et 75% selon l’âge), et également en vitamine B9 (entre 27% et 36% selon l’âge).
 
- Consommation de compléments alimentaires
+▪ Consommation de compléments alimentaires
 
 Le taux de consommateurs de compléments alimentaires (CA), au sens réglementaire7, sur les 12 derniers mois, est de 14% chez les enfants de 3 à 17 ans et de 22% chez les adultes de 18 à 79 ans. Le taux de consommateurs de CA augmente avec le niveau d’étude et la PCS de l’individu (ou de son représentant). Il est ainsi multiplié par deux entre un niveau d’étude primaire ou collège et un niveau d’étude supérieur au bac. Chez les adultes, il est également plus élevé chez les femmes (+ 9 points) et chez les individus de 18 à 44 ans (+10 points par rapport à ceux de 65 à 79 ans). Une saisonnalité de consommation est aussi observée, avec une consommation plus élevée en hiver.
 
@@ -335,7 +335,7 @@ Enfin, près des trois quarts des enfants âgés de 3 à 17 ans et des adultes �
 
 L’étude INCA3 a permis de recueillir des informations sur les comportements alimentaires tels que la consommation de denrées animales crues ou d’eau de puits privé, les modes de conservation et le dépassement des dates limites de consommation (DLC), pouvant avoir des impacts en termes de risques microbiologiques. Elle fournit également de nouveaux éléments sur certains comportements pouvant être associés à des risques physico-chimiques, tels que les matériaux au contact des aliments (via les emballages ou les ustensiles de cuisson), les pratiques d’épluchage et de lavage des fruits et légumes ou le traitement de l’eau à domicile.
 
- Consommation de denrées animales crues
+▪ Consommation de denrées animales crues
 
 La consommation de denrées d’origine animale (œuf, viande, poisson, mollusque) crues concerne plus de 80% des individus âgés de 15 à 79 ans. Les denrées les plus souvent consommées crues sont les œufs ou les préparations à base d’œufs crus faites maison telles que la mayonnaise ou la mousse au chocolat (65% des individus de 15 à 79 ans), les poissons notamment sous forme de sushis (31%) et les mollusques (23% des adolescents et 46% des adultes). Parmi les quatre catégories de viande (bœuf, cheval, porc et volaille), la viande de bœuf est la plus fréquemment consommée crue (18% des adolescents et 30% des adultes).
 
@@ -343,7 +343,7 @@ La consommation de denrées d’origine animale crues est plus fréquente parmi 
 
 La consommation de denrées d’origine animale crues a progressé depuis l’étude INCA2 (2006-2007), avec notamment un doublement du taux de consommateurs de poissons crus (de 15% à 31%) et une progression significative de celui de viande de bœuf crue (de 24% à 30%).
 
- Consommation d’eau de puits privé
+▪ Consommation d’eau de puits privé
 
 En 2014-2015, 7,5% des ménages déclarent disposer d’une alimentation en eau à partir d’un puits ou forage privé. Parmi ces ménages, près d’un quart consomme cette eau comme eau de boisson
 
@@ -356,7 +356,7 @@ Page 11 / 24
 
 et plus d’un tiers l’utilise pour la préparation des repas ou le lavage des fruits et légumes. Ces deux utilisations alimentaires se pratiquent le plus souvent sans traitement préalable (64%). La part des ménages alimentés en eau à partir d’un puits privé a, par ailleurs, fortement progressé entre les études INCA2 (2006-2007) et INCA3 (2014-2015), passant de 4,7% à 7,5%.
 
- Pratiques et durée de conservation des denrées alimentaires
+▪ Pratiques et durée de conservation des denrées alimentaires
 
 Lors de l’étude INCA3, la température des réfrigérateurs des ménages a été mesurée au domicile des participants. Les données collectées indiquent que la moitié des ménages ont un réfrigérateur dont la température est comprise entre 2°C et 6°C, la température la plus couramment relevée étant de 5°C (14%). En revanche, bien que trois quarts des ménages estiment que la température de consigne d’un réfrigérateur9 doit se situer entre 2°C et 6°C, 44% ont un réfrigérateur dont la température est supérieure à 6°C.
 
@@ -377,19 +377,19 @@ Page 12 / 24
 
 Depuis l’étude INCA2, il est important de noter que les durées de conservation avant consommation des denrées périssables se sont allongées et que les dépassements de DLC paraissent plus fréquents.
 
- Matériaux au contact des aliments
+▪ Matériaux au contact des aliments
 
 Le matériau d’emballage au contact des denrées a été renseigné pour 45% des aliments consommés par les enfants et pour 36% de ceux consommés par les adultes sur les jours étudiés. Les matériaux les plus fréquemment cités sont le plastique (62% pour les enfants et 60% pour les adultes), les multi-matériaux et papier ou film aluminisés (respectivement 15% et 9,5%) et le verre (respectivement 7,0% et 13%). Certains matériaux sont spécifiques de certaines denrées. Ainsi, la quasi-totalité des eaux conditionnées et des yaourts et fromages blancs consommés sont emballés dans du plastique. Plus de trois quart des soupes et bouillons consommés sont emballés dans des multi-matériaux ou papier/film aluminisé. Les trois quarts environ des boissons alcoolisées et des sucres et matières sucrantes (confitures et gelées de fruits principalement) consommés sont conditionnés dans du verre. Enfin, 52% des compotes et fruits au sirop consommés par les enfants sont conditionnés dans des emballages multi-matériaux (ex : conditionnement en gourde) contre seulement 13% chez les adultes.
 
 Concernant les ustensiles de cuisine pour la cuisson des aliments, les plus utilisés par les ménages sont ceux dotés d’un revêtement antiadhésif (67%) ou en inox (49%). Les matériaux des ustensiles sont davantage en inox ou en fonte lorsque la personne de référence du ménage est âgée de 65 à 79 ans (respectivement 59% et 26%) et dotés d’un revêtement antiadhésif lorsque la personne de référence du ménage est cadre ou de profession intermédiaire (75%). Pour le chauffage des aliments au four à micro-ondes, les ménages utilisent dans des proportions équivalentes de la vaisselle en céramique ou en porcelaine (33%), de la vaisselle en verre (30%) et des récipients en plastique (29%). L’utilisation de vaisselle en verre est plus fréquente chez les ménages dont la personne de référence est âgée de 65 à 79 ans ou a un niveau d’étude supérieur au bac tandis que les récipients en plastique sont plus couramment utilisés par les ménages dont la personne de référence a un niveau d’étude primaire ou collège. Plus spécifiquement pour les enfants de moins de 3 ans, les contenants privilégiés par les parents pour réchauffer les plats faits maison au four à micro-ondes sont les récipients en plastique et la vaisselle en céramique ou en porcelaine.
 
- Pratiques de préparation des fruits et légumes
+▪ Pratiques de préparation des fruits et légumes
 
 Plus de 90% des individus lavent, essuient ou épluchent les fruits et légumes avant de les consommer crus ou cuits. Le mode de préparation majoritaire est le lavage, quel que soit le type de fruits ou de légumes. L’épluchage est plus spécifique aux fruits de grande taille (respectivement 53% et 56% des individus épluchent les pommes et poires consommées crues ou cuites et 31% et 26% épluchent les pêches et nectarines consommées crues ou cuites) et à certains légumes (respectivement 73% et 83% des individus épluchent les carottes et concombres consommés crus ou cuits, 27% et 33% épluchent les champignons consommés crus ou cuits).
 
 L’épluchage des fruits consommés crus ou cuits augmente avec l’âge chez les adultes et diminue chez les enfants de 4 à 17 ans. Par ailleurs, l’épluchage des fruits de grande taille et l’épluchage ou le lavage des légumes apparaît plus fréquent lorsque l’individu (ou son représentant) possède un niveau d’étude élevé.
 
- Pratiques de traitement de l’eau du robinet
+▪ Pratiques de traitement de l’eau du robinet
 
 La quasi-totalité des ménages est raccordée au réseau public de distribution d’eau destinée à la consommation humaine (EDCH) et environ un quart d’entre eux utilise un ou plusieurs systèmes
 
@@ -402,7 +402,7 @@ Page 13 / 24
 
 complémentaires de traitement de l’eau à domicile, le plus courant étant la carafe filtrante qui est exclusivement destinée à être utilisée avec de l’EDCH (Anses 2017). Les consommateurs déclarent utiliser ces différents systèmes principalement pour diminuer l’entartrage des canalisations ou des appareils (55%), améliorer le goût de l’eau (52%) ou éliminer les contaminants chimiques (42%).
 
- Pratiques de préparation des biberons destinés aux enfants de 0 à 35 mois
+▪ Pratiques de préparation des biberons destinés aux enfants de 0 à 35 mois
 
 Parmi les 193 ménages qui ont un enfant entre 0 et 35 mois dans l’étude INCA3, 80% utilisent toujours ou souvent un biberon pour nourrir leur enfant. Ces parents utilisent majoritairement un biberon en plastique (91%) et une tétine en silicone (72%). Environ un quart des ménages ne chauffe pas les biberons avant leur consommation. Parmi les trois quarts des ménages restant, le chauffage s’effectue le plus souvent au four à micro-ondes (73%), alors que l’Anses déconseille fortement cette pratique depuis 2006, au regard du risque de brûlures de la bouche et de la gorge (Afssa 2006).
 
@@ -435,11 +435,11 @@ Enfin, environ un tiers de la population des enfants et des adultes a un comport
 
 ##### 3.2.6. Sources d’information et connaissance en matière d’alimentation
 
- Sources d’information en matière d’alimentation
+▪ Sources d’information en matière d’alimentation
 
 Les principales sources d’information en matière d’alimentation chez les adolescents sont d’abord la famille, puis la publicité, les enseignants et les emballages des produits alors que chez les adultes, ce sont d’abord les médias traditionnels (radio, télévision, presse écrite) puis les proches (famille, amis). En matière d’accès à l’information, Internet est davantage cité dans l’étude INCA3 (28%) que dans l’étude INCA2 (15%) au détriment des médias traditionnels et des livres.
 
- Connaissance des repères alimentaires
+▪ Connaissance des repères alimentaires
 
 Comparés aux adultes, les adolescents de 11 à 17 ans sont plus nombreux à connaître les repères sur les fruits et légumes (74% vs 59%), sur les produits laitiers (38% vs 22%), et sur les féculents (10% vs 7%). A l’inverse, les adultes sont plus nombreux à connaître les repères sur le poisson (36% vs 29%) et sur l’activité physique (71% vs 31%). Enfin, les proportions d’adultes et d’adolescents connaissant le repère sur les viande/poisson/œuf (VPO) sont similaires (respectivement 52% et 51%).
 
@@ -462,7 +462,7 @@ L’étude INCA3 a permis d’actualiser les données de consommations et d’ha
 
 Le GT dégage plusieurs informations importantes de la situation de l’alimentation en France métropolitaine décrite à partir des résultats de l’étude INCA3 détaillés dans le rapport d’étude.
 
- Au travers des nombreuses thématiques abordées dans l’étude, des disparités importantes
+► Au travers des nombreuses thématiques abordées dans l’étude, des disparités importantes
 
 de comportements au sein de la population apparaissent notamment en fonction du sexe, de l’âge et du niveau socio-économique (niveau d’étude ou PCS).
 
@@ -485,13 +485,13 @@ Enfin, quelques disparités régionales sont mises en évidence mais se limitent
 
 Ces premiers résultats soulignent donc la nécessité de tenir compte de l’hétérogénéité des comportements au sein de la population pour évaluer les risques et bénéfices liés à l’alimentation afin de s’assurer de cibler les groupes de population les plus concernés.
 
- Le constat d’une alimentation de plus en plus transformée se dessine au travers de la part
+► Le constat d’une alimentation de plus en plus transformée se dessine au travers de la part
 
 plus élevée des aliments consommés sous une forme préparée plutôt que sous une forme brute par rapport à l’étude INCA2. En outre, les produits agro-alimentaires industriels représentent la majorité de ces aliments transformés consommés en dehors des établissements de restauration (deux tiers chez les enfants et la moitié chez les adultes). Cette transformation et ce recours important aux produits agro-alimentaires contribuent à créer une distance entre les individus et leur alimentation, notamment en termes de connaissance de la composition des aliments. Cette moindre connaissance des aliments consommés pourrait affecter la compréhension et l’application de repères alimentaires communiqués sur la base de groupes d’aliments bruts ou peu transformés tels que les fruits et légumes. Il devient en effet de plus en plus difficile pour les individus de réaffecter correctement à chacun des groupes d’aliments bruts le nombre de portions consommées à partir d’une alimentation plus complexe et transformée.
 
 Cette tendance vers une alimentation de plus en plus transformée s’accompagne d’une augmentation importante (environ 50%) du taux de consommateurs de compléments alimentaires depuis l’étude INCA2. Cette forte hausse renforce l’intérêt du dispositif de nutrivigilance mis en place par l’Anses pour surveiller la sécurité de ces produits consommés par un nombre croissant de personnes en France. Dans ce contexte, il convient de rappeler aux consommateurs l’importance de signaler à un professionnel de santé tout effet indésirable apparaissant après la consommation d’un complément alimentaire. La sensibilisation des professionnels de santé aux risques potentiels liés à ce type de produits doit également être poursuivie.
 
- En parallèle de ces tendances, l’approvisionnement local, via l’autoproduction et les
+► En parallèle de ces tendances, l’approvisionnement local, via l’autoproduction et les
 
 prélèvements dans la nature (chasse, pêche, cueillette) sans mise sur le marché ou, plus anecdotiquement, via la consommation d’eau de puits privé, sont des pratiques courantes qui peuvent concerner jusqu’à 75% de la population, dont deux tiers de façon hebdomadaire. Ces types d’approvisionnement ne sont pas, ou partiellement, soumis aux contrôles officiels de salubrité par les services publics. Certains travaux ont déjà été menés pour mieux prendre en compte les risques spécifiques liés à ces modes d’approvisionnement en métropole (ex : pêcheurs en rivière et contamination des poissons en polychlorobiphényles (Anses et InVS 2011), potagers à proximité des incinérateurs d’ordures ménagères (InVS 2009)) ou dans les DOM (ex : contamination des aliments en
 
@@ -504,7 +504,7 @@ Page 17 / 24
 
 chlordécone dans les Antilles françaises (Afssa 2007)). Compte tenu de la part de la population concernée, il conviendrait de poursuivre ce type de travaux afin de mieux évaluer les potentiels risques associés à ces pratiques d’approvisionnement.
 
- Les résultats de l’étude INCA3 montrent l’apparition de nouveaux enjeux en termes de
+► Les résultats de l’étude INCA3 montrent l’apparition de nouveaux enjeux en termes de
 
 sécurité microbiologique des aliments. En effet, un certain nombre de pratiques potentiellement à risques apparaissent plus fréquentes dans l’étude INCA3 que dans la précédente étude INCA2 : augmentation des taux de consommateurs de denrées animales crues (poisson et viande de bœuf notamment), temps plus longs de conservation avant consommation des denrées périssables, pourcentage plus élevé de dépassement des dates limites de consommation particulièrement problématique pour les produits sensibles (viandes, poissons).
 
@@ -523,23 +523,23 @@ Page 18 / 24
 
 ##### Saisine n° « 2014-SA-0234 »
 
- La connaissance de la diversité des comportements alimentaires au sein de la population
+► La connaissance de la diversité des comportements alimentaires au sein de la population
 
 métropolitaine permettra à l’Anses de cibler les populations les plus exposées ou susceptibles de l’être lors de l’évaluation des risques et bénéfices liés à l’alimentation. Cette diversité doit également être prise en compte au moment de la communication des risques et des messages de prévention pour s’assurer que les populations les plus concernées soient correctement sensibilisées.
 
- Le recours à une alimentation transformée et complexe, notamment chez les enfants et les
+► Le recours à une alimentation transformée et complexe, notamment chez les enfants et les
 
 adultes de 18 à 44 ans, peut rendre difficile la compréhension et l’applicabilité des messages de prévention basés sur des groupes d’aliments bruts ou peu transformés. Afin de favoriser une appropriation correcte des repères alimentaires du Programme national nutrition santé (PNNS) par l’ensemble des individus, la communication sur les nouveaux repères alimentaires établis en 2017 par le Haut conseil de santé publique (HCSP) (HCSP 2017) sur la base de l’avis 2012-SA-0103 de l’Anses (Anses 2016) devra donc prendre en compte d’une part les moyens d’expression les plus compréhensibles pour le consommateur (formats d’expression et base temporelle), et d’autre part la tendance à une alimentation de plus en plus complexe et transformée observée dans l’étude INCA3. Il conviendra également d’adapter les messages selon les catégories de populations et les spécificités de leurs comportements alimentaires.
 
- L’augmentation de moitié du nombre de consommateurs de compléments alimentaires
+► L’augmentation de moitié du nombre de consommateurs de compléments alimentaires
 
 entre 2006-2007 (étude INCA2) et 2014-2015 (étude INCA3) renforce l’intérêt du dispositif de nutrivigilance mis en place en 2009 par l’Anses et visant à améliorer la sécurité du consommateur en identifiant les éventuels effets indésirables liés à la consommation de ces produits. Grâce aux signalements reçus, l’Anses a publié huit avis scientifiques portant sur des compléments alimentaires ou certains de leurs ingrédients. L’Anses rappelle que les professionnels de santé, par la déclaration des effets indésirables identifiés chez leurs patients à la suite de la consommation de ces produits, sont des acteurs indispensables au maintien de l’efficacité du dispositif pour garantir la sécurité des consommateurs de compléments alimentaires, de plus en plus nombreux en France métropolitaine. Parallèlement, l’étude plus approfondie des compléments alimentaires consommés dans l’étude INCA3 permettra éventuellement d’identifier d’autres sujets de préoccupation sanitaire sur ce type de produits.
 
- L’approvisionnement via des circuits non ou partiellement soumis aux contrôles officiels de
+► L’approvisionnement via des circuits non ou partiellement soumis aux contrôles officiels de
 
 sécurité des services publics (auto-production, chasse, pêche, cueillette, eau de puits privé) concerne plus ou moins fréquemment jusqu’à 75% des individus. Or, les aliments issus de ces circuits sont susceptibles de présenter des contaminations physico-chimiques ou biologiques mal documentées à ce jour. Des travaux ponctuels menés par l’Anses ou d’autres agences sanitaires ont montré que des risques étaient possibles pour le consommateur, conduisant à des recommandations de consommations spécifiques pour les aliments issus de ces circuits. Compte tenu de la part de la population concernée, l’Anses recommande que des travaux complémentaires soient réalisés de façon à mieux caractériser et évaluer les risques potentiels associés à ces pratiques d’approvisionnement. Pour cela, il convient d’acquérir des données sur les niveaux de contamination des aliments qui en sont issus ainsi que sur les pratiques des consommateurs vis-à-vis de ces circuits d’approvisionnement. L’étude Pesti’home menée par l’Anses et dont les résultats seront disponibles fin 2017 fournira sur ce dernier point des premiers éléments sur les pratiques des ménages en termes de traitement des jardins potagers par les produits phytosanitaires.
 
- La température trop élevée des réfrigérateurs au domicile, la consommation de denrées
+► La température trop élevée des réfrigérateurs au domicile, la consommation de denrées
 
 animales crues, la conservation plus longue des denrées périssables avant consommation
 
@@ -554,11 +554,11 @@ Page 19 / 24
 
 Au-delà des constats mis en avant par le groupe de travail, l’Anses relève également plusieurs points de vigilance à partir de la situation décrite dans l’étude INCA3.
 
- Le statut pondéral et les niveaux d’activité physique et de sédentarité de la population
+► Le statut pondéral et les niveaux d’activité physique et de sédentarité de la population
 
 vivant en France métropolitaine restent inadaptés malgré les plans nationaux mis en œuvre depuis 2001. En 2014-2015, 13% des enfants de 0 à 17 ans et 34% des adultes de 18 à 79 ans sont en surpoids et respectivement 4% et 17% sont obèses. De plus, un tiers des enfants et des adultes présentent un comportement associant inactivité physique12 et sédentarité13. Le pourcentage d’individus présentant un comportement sédentaire est alarmant puisque la moitié des adolescents de 11 à 14 ans, deux tiers des adolescents de 15 à 17 ans et plus de 80% des adultes de 18 à 79 ans sont concernés. Les efforts mis en œuvre dans le cadre de la politique nationale doivent donc être renforcés, notamment à destination des catégories sociales les moins favorisées. Ces efforts doivent porter à la fois sur l’amélioration de l’alimentation d’un point de vue nutritionnel et sur la promotion de l’activité physique. Compte tenu de la situation préoccupante sur les comportements sédentaires, l’Anses recommande que cette politique soit également déclinée par un repère spécifique sur la réduction des comportements sédentaires, parallèlement à la promotion d’une activité physique régulière. L’avis 2012-SA-0155 de l’Anses (Anses 2015) souligne en effet que c’est la concomitance de l’augmentation de l’activité physique et la réduction des temps cumulés et continus de sédentarité qui produira les effets les plus marqués sur la santé.
 
- Une communication des nouveaux repères du PNNS établis par le HCSP devra être
+► Une communication des nouveaux repères du PNNS établis par le HCSP devra être
 
 envisagée auprès des consommateurs. L’Anses souligne l’importance d’évaluer l’efficacité des campagnes de communication qui seront mises en œuvre. En effet, à l’exception du repère alimentaire sur les fruits et légumes et du repère sur l’activité physique, l’étude
 
@@ -575,7 +575,7 @@ Page 20 / 24
 
 INCA3 révèle qu’en 2014-2015 seule une part minoritaire de la population connaît les précédents repères du PNNS établis en 2001, cette part étant en diminution depuis le Baromètre santé nutrition de 2008. Par ailleurs, l’Anses souligne les fortes variabilités de comportements associées au sexe, à l’âge et au niveau social observées dans l’étude INCA3 et insiste de nouveau sur la nécessité d’adapter les actions de communication à la diversité des situations existantes au sein de la population pour cibler au mieux les messages, en particulier vers les catégories de population montrant les comportements les plus éloignés des recommandations nationales.
 
- Compte tenu de la forte variabilité des comportements alimentaires entre individus et pour
+► Compte tenu de la forte variabilité des comportements alimentaires entre individus et pour
 
 un même individu au cours du temps, il est très difficile de comparer les consommations alimentaires ou les apports nutritionnels observés sur 2 ou 3 jours aux recommandations nationales en vigueur, notamment pour les acides gras, les sucres et les micro-constituants. L’Anses réalisera par la suite les travaux complémentaires nécessaires à l’évaluation des écarts entre les recommandations et les comportements des individus. Néanmoins, concernant les apports en sel, directement évaluables à partir des données d’INCA3, l’Anses constate que les apports moyens observés chez les adultes dans l’étude INCA3 (9,0 g/j chez les hommes et 7,0 g/j chez les femmes) restent supérieurs à l’objectif nutritionnel de santé publique fixé par le PNNS de 8 g/j en moyenne pour les hommes et 6,5 g/j en moyenne pour les femmes. Les principaux aliments contributeurs sont les pains et panification sèche, les sandwichs, pizzas et pâtisseries salées, les condiments et sauces, les soupes et les charcuteries. Il convient donc de poursuivre et d’amplifier l’effort de réduction des teneurs en sel des aliments engagé par les secteurs professionnels concernés.
 
@@ -733,11 +733,11 @@ M. Stéphane WALRAND, Directeur de recherche à l’INRA, physiologie de la nutr
 
 ##### Ministère du travail, de l’emploi et de la santé
 
- Direction générale de la santé (DGS)
+• Direction générale de la santé (DGS)
 
 Mme Isabelle DE GUIDO / M. Michel CHAULIAC
 
- Direction de la Recherche, des études, de l’évaluation et des statistiques (DREES)
+• Direction de la Recherche, des études, de l’évaluation et des statistiques (DREES)
 
 Mme Sandrine DANET / M. Thierry PROST / M. Thibault de SAINT POL / M. Renaud LEGAL
 
@@ -755,11 +755,11 @@ Mme Dominique BAELDE
 
 ##### Santé publique France (anciennement InVS et Inpes)
 
- Département Santé environnement
+• Département Santé environnement
 
 Mme Corinne DELAMAIRE / Mme Clémence FILLOL
 
- Direction de la Prévention et de la Promotion de la santé
+• Direction de la Prévention et de la Promotion de la santé
 
 Mme Hélène ESCALON
 
@@ -795,7 +795,7 @@ Mme Soline CHAUMONT - Technicienne de gestion de données – Anses (sept. 2015 
 
 ##### Contribution scientifique
 
- Equipe projet CIQUAL
+▪ Equipe projet CIQUAL
 
 Mme Céline MENARD – Chef de l’unité Observatoire des aliments – Anses
 
@@ -863,11 +863,11 @@ Mme Karine ROBINI
 
 Nos remerciements vont tout particulièrement :
 
- aux participants à l’étude, y compris de la phase pilote ;
+• aux participants à l’étude, y compris de la phase pilote ;
 
- aux enquêteurs téléphoniques et face-à-face et à leurs encadrants ;
+• aux enquêteurs téléphoniques et face-à-face et à leurs encadrants ;
 
- à toutes les personnes qui ont contribué directement ou indirectement à la réalisation de ce travail.
+• à toutes les personnes qui ont contribué directement ou indirectement à la réalisation de ce travail.
 
 <!-- p. 35 -->
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
@@ -2553,7 +2553,7 @@ Les études INCA sont reconnues par les programmes nationaux en lien avec la nut
 
 Compte tenu de l’évolution de l’offre alimentaire et des comportements des consommateurs, il est nécessaire de répéter les études INCA à intervalles réguliers de façon à s’assurer que l’Anses dispose de données actualisées et représentatives pour ses évaluations de risques liées à l’alimentation. Deux études INCA ont précédemment été réalisées en 1998-1999 (étude INCA1) (Volatier 2000) et en 2006-2007 (étude INCA2) (Afssa 2009, Dubuisson et al. 2010, Lioret et al. 2010). Elles ont permis de produire plusieurs types de résultats :
 
- l’estimation des consommations alimentaires, des apports nutritionnels (y compris via les compléments alimentaires), du statut pondéral, du niveau d’activité physique et de sédentarité ;  la description des habitudes et pratiques alimentaires potentiellement à risque ;  l’estimation de l’exposition de la population aux contaminants de l’alimentation en combinaison avec les études de l’alimentation totale (EAT) ;  l’évaluation des objectifs des politiques nationales (PNNS et PNA) ;  la ré-exploitation pour la production d’avis en réponse à des saisines dans la plupart des domaines d’expertise en alimentation : microbiologie, contaminants et substances chimiques, nutrition, eaux de distribution et embouteillées.
+• l’estimation des consommations alimentaires, des apports nutritionnels (y compris via les compléments alimentaires), du statut pondéral, du niveau d’activité physique et de sédentarité ; • la description des habitudes et pratiques alimentaires potentiellement à risque ; • l’estimation de l’exposition de la population aux contaminants de l’alimentation en combinaison avec les études de l’alimentation totale (EAT) ; • l’évaluation des objectifs des politiques nationales (PNNS et PNA) ; • la ré-exploitation pour la production d’avis en réponse à des saisines dans la plupart des domaines d’expertise en alimentation : microbiologie, contaminants et substances chimiques, nutrition, eaux de distribution et embouteillées.
 
 L’étude INCA3 (2014-2015) a été menée de façon conjointe avec l’Etude de santé sur l’environnement, la biosurveillance, l’activité physique et la nutrition (Esteban) de Santé Publique France (SpF) pour certains aspects de la méthodologie :
 
@@ -2563,7 +2563,7 @@ L’étude INCA3 (2014-2015) a été menée de façon conjointe avec l’Etude d
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 36 / 535 Avril 2017 -->
 
- listes de questions communes, notamment pour la socio-démographie, l’insécurité alimentaire, l’activité physique et la sédentarité ;  questionnaire de fréquence alimentaire commun ;  méthode de recueil des consommations alimentaires similaire ;  période de collecte des données simultanée.
+• listes de questions communes, notamment pour la socio-démographie, l’insécurité alimentaire, l’activité physique et la sédentarité ; • questionnaire de fréquence alimentaire commun ; • méthode de recueil des consommations alimentaires similaire ; • période de collecte des données simultanée.
 
 Ce dispositif avait pour objectif de faciliter les comparaisons entre les deux études.
 
@@ -2581,7 +2581,7 @@ Parallèlement, le projet EU Menu sur les consommations alimentaires a été lan
 
 L’objet de l’autosaisine est de renouveler l’étude individuelle et nationale des consommations alimentaires afin de décrire chez les individus vivant en France métropolitaine en 2014-2015 :
 
- les consommations d’aliments, de boissons, de compléments alimentaires ;  le statut pondéral, l’activité physique, la sédentarité ;  les habitudes de consommation, les pratiques d’achats, de préparation et de conservation des aliments ;  les apports nutritionnels en énergie, en macronutriments (y compris en acides gras détaillés), en vitamines et minéraux de la population française, après appariement avec les données de composition nutritionnelle des aliments du Centre d’information sur la qualité des aliments (CIQUAL).
+• les consommations d’aliments, de boissons, de compléments alimentaires ; • le statut pondéral, l’activité physique, la sédentarité ; • les habitudes de consommation, les pratiques d’achats, de préparation et de conservation des aliments ; • les apports nutritionnels en énergie, en macronutriments (y compris en acides gras détaillés), en vitamines et minéraux de la population française, après appariement avec les données de composition nutritionnelle des aliments du Centre d’information sur la qualité des aliments (CIQUAL).
 
 [^2]: 2 L’Institut de prévention et d’éducation pour la santé (Inpes) et l’Institut national de veille sanitaire (InVS) ont fusionné avec l’Etablissement de préparation et de réponses aux urgences sanitaire (Eprus) en 2016 pour former l’agence Santé publique France (SpF).
 
@@ -2591,7 +2591,7 @@ L’objet de l’autosaisine est de renouveler l’étude individuelle et nation
 
 Dans un second temps, les résultats descriptifs de l’étude INCA3 seront utilisés pour :
 
- situer les consommations alimentaires et les apports nutritionnels observés par rapport aux recommandations en vigueur ;  identifier les questions sanitaires méritant d’être étudiées ultérieurement dans le cadre d’évaluations des risques ad hoc.
+• situer les consommations alimentaires et les apports nutritionnels observés par rapport aux recommandations en vigueur ; • identifier les questions sanitaires méritant d’être étudiées ultérieurement dans le cadre d’évaluations des risques ad hoc.
 
 ## 1.3 Modalités de traitement : moyens mis en œuvre et organisation
 
@@ -2599,7 +2599,7 @@ L’autosaisine de l’Anses a été conduite par l’unité Méthodologie et é
 
 L’UME était en particulier chargée de :
 
- définir le protocole, les questionnaires et les outils de recueil de l’étude INCA3 en respectant les lignes directrices de l’EFSA et en tenant compte des besoins des unités chargées de l’évaluation des risques liés à l’alimentation, en collaboration avec un comité scientifique ;  sélectionner par appel d’offre un prestataire extérieur pour la collecte des données et assurer le suivi de la qualité du recueil tout au long de la phase du terrain ;  valider et analyser les données recueillies, en collaboration avec le groupe de travail (GT) ;  rédiger le rapport descriptif des résultats principaux de l’étude, en collaboration avec le GT.
+• définir le protocole, les questionnaires et les outils de recueil de l’étude INCA3 en respectant les lignes directrices de l’EFSA et en tenant compte des besoins des unités chargées de l’évaluation des risques liés à l’alimentation, en collaboration avec un comité scientifique ; • sélectionner par appel d’offre un prestataire extérieur pour la collecte des données et assurer le suivi de la qualité du recueil tout au long de la phase du terrain ; • valider et analyser les données recueillies, en collaboration avec le groupe de travail (GT) ; • rédiger le rapport descriptif des résultats principaux de l’étude, en collaboration avec le GT.
 
 Les unités d’évaluation des risques nutritionnels (UERN), des risques liés aux aliments (UERALIM) ou à l’eau (UERE) ainsi que les unités d’appui à l’expertise (Observatoire des aliments (UOA), Phytopharmacovigilance et observatoire des résidus de pesticides (UPO)) ont été consultées pour l’élaboration des outils de recueil de l’étude afin d’identifier leurs besoins pour les évaluations de risques et collecter leurs avis critiques sur les parties de questionnaires relatives à leur domaine d’expertise. A l’issue de la phase de collecte, un appui scientifique auprès de l’UOA a été sollicité pour obtenir des données de composition nutritionnelle correspondant aux aliments cités par les participants à l’étude.
 
@@ -2648,7 +2648,7 @@ Tableau 1. Critères d’inclusion et d’exclusion des participants à l’étu
 
 |  | Critères d’inclusion |  | Critères d’exclusion |
 | --- | --- | --- | --- |
-|  Résider en France métropolitaine pendant la période d’étude  Etre âgé de moins de 80 ans au moment de l’inclusion  Résider dans un ménage ordinaire  Etre joignable sur téléphone filaire ou mobile  Résider au moins 4 jours par semaine dans sa résidence habituelle* pour les étudiants  Etre en mesure de comprendre les implications de la participation à l’étude et être en mesure de donner son consentement  Avoir donné son accord oral de participation à la totalité de l’étude  Pour les enfants âgés de 0 à 17 ans : avoir recueilli l’accord oral de participation auprès du représentant légal de l’enfant  Pour les enfants en garde partagée : résider au moins une semaine sur deux dans le ménage sélectionné  Pour les enfants en foyer d’accueil : résider depuis au moins 6 mois dans le ménage sélectionné |  |  Avoir prévu de déménager hors des zones géographiques de l’étude dans les 2 mois suivant l’inclusion  Vivre dans un logement collectif (foyers de travailleurs, maisons de retraite, hôpitaux, maisons de détention, internats, résidences universitaires ou casernes militaires…)  Etre indisponible (déplacement long à l’étranger, etc.) pendant les 2 mois suivant l’inclusion  Ne pas parler et comprendre le français  Etre atteint d’une pathologie rendant impossible la réalisation de l’étude |  |
+| ✔ Résider en France métropolitaine pendant la période d’étude ✔ Etre âgé de moins de 80 ans au moment de l’inclusion ✔ Résider dans un ménage ordinaire ✔ Etre joignable sur téléphone filaire ou mobile ✔ Résider au moins 4 jours par semaine dans sa résidence habituelle* pour les étudiants ✔ Etre en mesure de comprendre les implications de la participation à l’étude et être en mesure de donner son consentement ✔ Avoir donné son accord oral de participation à la totalité de l’étude ✔ Pour les enfants âgés de 0 à 17 ans : avoir recueilli l’accord oral de participation auprès du représentant légal de l’enfant ✔ Pour les enfants en garde partagée : résider au moins une semaine sur deux dans le ménage sélectionné ✔ Pour les enfants en foyer d’accueil : résider depuis au moins 6 mois dans le ménage sélectionné |  | ✔ Avoir prévu de déménager hors des zones géographiques de l’étude dans les 2 mois suivant l’inclusion ✔ Vivre dans un logement collectif (foyers de travailleurs, maisons de retraite, hôpitaux, maisons de détention, internats, résidences universitaires ou casernes militaires…) ✔ Etre indisponible (déplacement long à l’étranger, etc.) pendant les 2 mois suivant l’inclusion ✔ Ne pas parler et comprendre le français ✔ Etre atteint d’une pathologie rendant impossible la réalisation de l’étude |  |
 
 * La résidence habituelle est le logement dans lequel on a l'habitude de vivre.
 <!-- /tableau -->
@@ -2665,27 +2665,27 @@ Tableau 1. Critères d’inclusion et d’exclusion des participants à l’étu
 
 Le plan d’échantillonnage ou plan de sondage de l’étude INCA3 repose sur un tirage aléatoire à trois degrés :
 
- 1er degré : tirage d’unités primaires (UP) géographiques (zones d’action enquêteur (ZAE)) ;  2e degré : tirage d’unités secondaires (logements) ;  3e degré : tirage d’un individu au sein du logement.
+• 1er degré : tirage d’unités primaires (UP) géographiques (zones d’action enquêteur (ZAE)) ; • 2e degré : tirage d’unités secondaires (logements) ; • 3e degré : tirage d’un individu au sein du logement.
 
 Le tirage des deux premiers degrés (ZAE et logements) a été effectué par la Division Sondages du Département des Méthodes Statistiques de l’Insee et le troisième degré de tirage par les enquêteurs au moment de la réalisation du terrain.
 
 #### 2.1.1.1 Premier degré du plan d’échantillonnage
 
- Unité statistique :
+► Unité statistique :
 
 Au premier degré du plan d’échantillonnage, l’unité statistique correspond aux zones d’action enquêteurs créées par l’Insee depuis la mise en place du recensement national en continu pour les enquêtes statistiques auprès des ménages.
 
- Base de sondage :
+► Base de sondage :
 
 Les unités primaires ont été tirées au sort par l’Insee parmi les 3 785 ZAE définies sur le territoire hexagonal. Une distinction est faite entre :
 
- les 892 ZAE « grandes communes » (ZAE-GC) constituées d’une seule commune de plus de 10 000 habitants ou d’un arrondissement de Paris, Lyon ou Marseille. Parmi les ZAE-GC, il existe 37 ZAE-GC dites « exhaustives » contenant plus de 40 000 logements au moment du recensement de la population de 1999 (soit environ plus de 100 000 habitants).  les 2 893 ZAE « petites communes » (ZAE-PC) constituées de plusieurs communes de moins de 10 000 habitants.
+• les 892 ZAE « grandes communes » (ZAE-GC) constituées d’une seule commune de plus de 10 000 habitants ou d’un arrondissement de Paris, Lyon ou Marseille. Parmi les ZAE-GC, il existe 37 ZAE-GC dites « exhaustives » contenant plus de 40 000 logements au moment du recensement de la population de 1999 (soit environ plus de 100 000 habitants). • les 2 893 ZAE « petites communes » (ZAE-PC) constituées de plusieurs communes de moins de 10 000 habitants.
 
- Méthode de tirage au sort :
+► Méthode de tirage au sort :
 
 Le nombre d’UP à tirer a été estimé à 181, en tenant compte de l’effectif cible de l’étude et du nombre d’enquêteurs disponibles pour réaliser les visites à domicile. Pour tirer ces 181 UP, deux méthodes ont été mises en œuvre selon la taille de la ZAE :
 
- Les 37 ZAE dites exhaustives ont toutes été retenues comme UP de façon à couvrir toutes les grandes communes françaises. Elles ont donc une probabilité d’inclusion de 1.  Les 144 UP complémentaires ont été tirées au sort parmi les ZAE-PC et les 855 ZAE-GC restantes, selon une stratification sur la région6 et le type de ZAE (grande ou petite commune). Elles ont été tirées au sort de façon systématique dans une base de sondage triée, au sein de chaque strate, selon la tranche d'unité urbaine (TUU)7 puis la taille totale de la (ou des) commune(s) de la ZAE recensée(s) lors de l'Enquête annuelle de recensement (EAR) de 2011. Le tirage est un tirage à probabilités inégales avec une probabilité d’inclusion proportionnelle au nombre de résidences principales de la ZAE afin de représenter au mieux, dans l'échantillon final, les différentes tranches de taille des communes et d'unités urbaines.
+• Les 37 ZAE dites exhaustives ont toutes été retenues comme UP de façon à couvrir toutes les grandes communes françaises. Elles ont donc une probabilité d’inclusion de 1. • Les 144 UP complémentaires ont été tirées au sort parmi les ZAE-PC et les 855 ZAE-GC restantes, selon une stratification sur la région6 et le type de ZAE (grande ou petite commune). Elles ont été tirées au sort de façon systématique dans une base de sondage triée, au sein de chaque strate, selon la tranche d'unité urbaine (TUU)7 puis la taille totale de la (ou des) commune(s) de la ZAE recensée(s) lors de l'Enquête annuelle de recensement (EAR) de 2011. Le tirage est un tirage à probabilités inégales avec une probabilité d’inclusion proportionnelle au nombre de résidences principales de la ZAE afin de représenter au mieux, dans l'échantillon final, les différentes tranches de taille des communes et d'unités urbaines.
 
 [^6]: 6 Le territoire national métropolitain a été découpé en huit grandes régions définies par les données disponibles sur les disparités régionales des habitudes alimentaires.
 
@@ -2703,17 +2703,17 @@ dans les 8 régions utilisées pour l’étude INCA3.
 
 #### 2.1.1.2 Deuxième degré du plan d’échantillonnage
 
- Unité statistique :
+► Unité statistique :
 
 Au deuxième degré du plan d’échantillonnage, l’unité statistique correspond à des logements, identifiés par leur adresse.
 
- Base de sondage :
+► Base de sondage :
 
 Dans chaque UP sélectionnée au premier degré, les logements ont été sélectionnés par tirage au sort parmi les logements recensés lors de l'EAR de 2011, celle-ci étant la plus récente disponible au moment de la constitution des échantillons.
 
 Deux bases de logements indépendantes ont été constituées : un échantillon de logements Adultes (contenant des ménages avec ou sans enfants) pour le recrutement des adultes et un échantillon de logements Enfants (contenant seulement des ménages avec enfants) pour le recrutement des enfants.
 
- Méthode de tirage au sort :
+► Méthode de tirage au sort :
 
 L’effectif prévu des échantillons de logements Adultes et Enfants est alloué à chaque strate (région et tranche d’unité urbaine) proportionnellement à la taille de chaque strate dans le recensement de la population au 1er janvier 2011. Ensuite, au sein de chacune des strates, l’effectif de logements alloué à la strate est réparti entre les ZAE de la strate, proportionnellement à la taille de chaque ZAE dans la strate. Enfin, au sein de chaque ZAE, un tirage aléatoire simple (tirage systématique) des logements a été effectué parmi les logements recensés lors de l’EAR 2011.
 
@@ -2727,15 +2727,15 @@ Au final, 26 000 logements ont été tirés au sort : 14 800 pour l’échantill
 
 #### 2.1.1.3 Troisième degré du plan d’échantillonnage
 
- Unité statistique :
+► Unité statistique :
 
 Au dernier degré du plan d’échantillonnage, l’unité statistique est l’individu (soit un adulte, soit un enfant selon l’échantillon considéré) présent dans le ménage habitant le logement sélectionné au 2e degré du plan d’échantillonnage.
 
- Base de sondage :
+► Base de sondage :
 
 L’individu sélectionné a été tiré au sort parmi les individus éligibles vivant dans le ménage. Dans le cas de l’échantillon Adultes, il s’agit des adultes âgés de 18 à 79 ans dans l’année civile correspondant à l’année du recrutement. Dans le cas de l’échantillon Enfants, il s’agit des enfants de la naissance à 17 ans dans l’année civile correspondant à l’année du recrutement.
 
- Méthode de tirage au sort :
+► Méthode de tirage au sort :
 
 Le tirage au sort a été effectué directement par les enquêteurs lors du recrutement. Deux modes de recrutement ont été prévus pour l’étude : soit par téléphone, soit directement en face-à-face.
 
@@ -2743,7 +2743,7 @@ Les individus ont été tirés au sort selon la méthode de la date anniversaire
 
 Au final, un seul individu (soit un adulte, soit un enfant selon l’échantillon considéré) a été tiré au sort dans un ménage pour être inclus dans l’échantillon principal de l’étude, de façon à éviter un effet de grappe et une charge de participation trop élevée pour le ménage.
 
- Cas particulier des femmes enceintes :
+• Cas particulier des femmes enceintes :
 
 Les femmes enceintes constituent une population particulièrement vulnérable vis-à-vis des apports nutritionnels et des expositions aux contaminants physiques et aux agents microbiologiques. Dans ses recommandations de 2014, l’EFSA indique qu’elles doivent être incluses dans l’étude et faire l’objet, si cela est possible, d’une étude spécifique (EFSA 2014).
 
@@ -2769,11 +2769,11 @@ L’objectif d’inclusion défini pour l’étude INCA3 était de 4 000 individ
 
 Comme mentionné précédemment, l’étude INCA3 s’inscrit dans un contexte européen qui implique le recueil de données sur différents domaines :
 
- les consommations d’aliments, de boissons et de compléments alimentaires ;  l’activité physique et la sédentarité ;  les caractéristiques anthropométriques ;  les caractéristiques socio-démographiques et de niveau de vie.
+• les consommations d’aliments, de boissons et de compléments alimentaires ; • l’activité physique et la sédentarité ; • les caractéristiques anthropométriques ; • les caractéristiques socio-démographiques et de niveau de vie.
 
 Pour les besoins d’évaluation des risques au niveau national, d’autres thématiques ont également été incluses dans l’étude :
 
- l’insécurité alimentaire ;  les habitudes alimentaires : consommations hors foyer, rythme alimentaire, autoconsommation d’aliments produits par le ménage (potager, etc.), etc. ;  les pratiques potentiellement à risque au niveau sanitaire : préparation, conservation des aliments, température du réfrigérateur ;  le traitement annexe de l’eau destinée à l’alimentation humaine ;  les connaissances, attitudes et opinions en matière d’alimentation, avec notamment des questions issues de l’ancien Baromètre santé nutrition et posées pour Santé publique France (SpF).
+• l’insécurité alimentaire ; • les habitudes alimentaires : consommations hors foyer, rythme alimentaire, autoconsommation d’aliments produits par le ménage (potager, etc.), etc. ; • les pratiques potentiellement à risque au niveau sanitaire : préparation, conservation des aliments, température du réfrigérateur ; • le traitement annexe de l’eau destinée à l’alimentation humaine ; • les connaissances, attitudes et opinions en matière d’alimentation, avec notamment des questions issues de l’ancien Baromètre santé nutrition et posées pour Santé publique France (SpF).
 
 #### 2.2.1 Recueil des consommations alimentaires
 
@@ -2795,7 +2795,7 @@ Chaque participant à l’étude devait décrire ses consommations alimentaires 
 
 Tous les aliments et boissons consommés devaient être identifiés, décrits et quantifiés. La méthode de recueil différait selon l’âge des participants et leur capacité de mémorisation :
 
- le rappel de 24 h pour les individus âgés de 15 à 79 ans : les individus étaient interrogés sur leurs consommations de la veille pour limiter les oublis. Cependant, ils n’étaient pas informés à l’avance des jours où ils allaient être interrogés de façon à ce qu’ils ne modifient pas leur alimentation en vue de l’interview. Dans l’échantillon final, 99,7% des rappels de 24 h ont été réalisés le lendemain du jour étudié et 0,3% le surlendemain.  l’enregistrement de 24 h pour les enfants âgés de 0 à 14 ans : les individus disposaient d’un carnet alimentaire et l’enfant, ou toute autre personne en charge de son alimentation (parents, grands-parents, nourrice, personnel de crèche ou d’école…), devait y noter les consommations alimentaires de la journée. Les individus connaissaient à l’avance les jours de recueil qui étaient déterminés au moment de la visite à domicile par l’enquêteur. Un appel de relance était effectué la veille des jours d’enregistrement et une interview téléphonique était réalisée le lendemain le plus souvent, ou au plus tard 3 jours après, pour recueillir et compléter les consommations enregistrées dans le carnet. Dans l’échantillon final, 71% des interviews téléphoniques ont été réalisés le lendemain de l’enregistrement dans le carnet, 18% le surlendemain, 7% 3 jours après et 4% 4 jours après ou plus.
+• le rappel de 24 h pour les individus âgés de 15 à 79 ans : les individus étaient interrogés sur leurs consommations de la veille pour limiter les oublis. Cependant, ils n’étaient pas informés à l’avance des jours où ils allaient être interrogés de façon à ce qu’ils ne modifient pas leur alimentation en vue de l’interview. Dans l’échantillon final, 99,7% des rappels de 24 h ont été réalisés le lendemain du jour étudié et 0,3% le surlendemain. • l’enregistrement de 24 h pour les enfants âgés de 0 à 14 ans : les individus disposaient d’un carnet alimentaire et l’enfant, ou toute autre personne en charge de son alimentation (parents, grands-parents, nourrice, personnel de crèche ou d’école…), devait y noter les consommations alimentaires de la journée. Les individus connaissaient à l’avance les jours de recueil qui étaient déterminés au moment de la visite à domicile par l’enquêteur. Un appel de relance était effectué la veille des jours d’enregistrement et une interview téléphonique était réalisée le lendemain le plus souvent, ou au plus tard 3 jours après, pour recueillir et compléter les consommations enregistrées dans le carnet. Dans l’échantillon final, 71% des interviews téléphoniques ont été réalisés le lendemain de l’enregistrement dans le carnet, 18% le surlendemain, 7% 3 jours après et 4% 4 jours après ou plus.
 
 Quel que soit l’âge, les interviews étaient conduites par téléphone, à l’aide d’un logiciel standardisé GloboDiet (ex-EPIC-Soft), par des enquêteurs professionnels spécifiquement formés aux méthodes mises en œuvre et à l’utilisation du logiciel.
 
@@ -2805,7 +2805,7 @@ Selon la méthodologie recommandée par l’EFSA en 2009, le recueil des consomm
 
 Dans l’étude INCA3, un fréquentiel alimentaire a été mis en œuvre pour compléter les données des 3 journées de recueil alimentaire de façon à :
 
- contribuer à l’estimation des apports alimentaires et nutritionnels usuels par le recueil : o des grands groupes d’aliments (légumes, fruits, poissons, viandes, etc.) ; o des aliments peu fréquemment consommés, ou saisonniers, qui n’auraient pas été
+• contribuer à l’estimation des apports alimentaires et nutritionnels usuels par le recueil : o des grands groupes d’aliments (légumes, fruits, poissons, viandes, etc.) ; o des aliments peu fréquemment consommés, ou saisonniers, qui n’auraient pas été
 
 relevés au cours des rappels/enregistrements de 24 h pour obtenir une estimation plus représentative des « vrais » taux de consommateurs ; o des aliments présentant une composition nutritionnelle particulière ou contribuant
 
@@ -2817,7 +2817,7 @@ fortement à l’apport d’un nutriment dont la limite de sécurité peut être
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 45 / 535 Avril 2017 -->
 
- évaluer les risques sanitaires liés à des agents microbiologiques ou chimiques par le recueil des aliments présentant un risque accru de contamination ou contribuant fortement à l’exposition à un de ces agents (par ex : thon frais pour le méthylmercure).
+• évaluer les risques sanitaires liés à des agents microbiologiques ou chimiques par le recueil des aliments présentant un risque accru de contamination ou contribuant fortement à l’exposition à un de ces agents (par ex : thon frais pour le méthylmercure).
 
 Ce questionnaire était destiné aux adultes et aux enfants dès lors que ces derniers avaient débuté la diversification alimentaire. Ce questionnaire était auto-administré et les participants pouvaient le remplir soit sous format papier, soit directement en ligne sur Internet.
 
@@ -2825,7 +2825,7 @@ Ce questionnaire était destiné aux adultes et aux enfants dès lors que ces de
 
 ###### 2.2.1.2.1 Logiciel GloboDiet (ex-EPIC-soft)
 
- Présentation
+► Présentation
 
 Le logiciel standardisé utilisé pour le recueil des consommations alimentaires était le logiciel GloboDiet, développé par le Centre international de recherche contre le cancer (CIRC) (Slimani et al. 1999, Voss et al. 1998) et recommandé en 2009 par l’EFSA dans un souci de standardisation et d’harmonisation des données collectées au niveau européen. Ce logiciel permet une caractérisation précise et détaillée des aliments consommés. Sa flexibilité permet de tenir compte des spécificités nationales et des objectifs propres à chaque enquête de consommation alimentaire. Il a fait l’objet d’une validation contre des marqueurs biologiques dans plusieurs pays européens, dont la France, lors de l’étude EFCOVAL (European Food Consumption Validation) en 2007-2008 (Crispim, de Vries, et al. 2011, Crispim, Geelen, et al. 2011, de Boer et al. 2011).
 
@@ -2857,7 +2857,7 @@ l’étape 2
 
 Figure 2. Structure du recueil alimentaire dans le logiciel GloboDiet
 
- Préparation
+► Préparation
 
 La mise à jour du logiciel a été réalisée par l’Anses, en collaboration avec le CIRC, à partir de la version française utilisée pour l’étude EFCOVAL en 2007. Elle a consisté à mettre à jour et à adapter, aux spécificités alimentaires françaises et à la population cible, les listes d’aliments et de recettes, les caractéristiques souhaitées pour décrire les aliments et recettes consommés ainsi que les méthodes de quantification. Cette mise à jour a été effectuée en tenant compte de plusieurs contraintes :
 
@@ -2865,7 +2865,7 @@ La mise à jour du logiciel a été réalisée par l’Anses, en collaboration a
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 46 / 535 Avril 2017 -->
 
- les besoins exprimés par les unités d’évaluation des risques de la DER de l’Anses, notamment en termes de description fine des aliments, boissons et recettes ;  le souci de standardisation du recueil de l’EFSA et du CIRC ;  l’administration du questionnaire par des enquêteurs non diététiciens ;  la capacité des participants à fournir les informations demandées ;  l’acceptabilité pour les participants, notamment en matière de durée d’interview.
+• les besoins exprimés par les unités d’évaluation des risques de la DER de l’Anses, notamment en termes de description fine des aliments, boissons et recettes ; • le souci de standardisation du recueil de l’EFSA et du CIRC ; • l’administration du questionnaire par des enquêteurs non diététiciens ; • la capacité des participants à fournir les informations demandées ; • l’acceptabilité pour les participants, notamment en matière de durée d’interview.
 
 Les enseignements des études pilote de l’EFSA (PANCAKE et PILOT-PANEU) (Ambrus et al. 2013, Ocké et al. 2012), ainsi que de l’étude pilote INCA3 réalisée en 2013, ont également été pris en compte pour optimiser le logiciel et la qualité des réponses.
 
@@ -2898,7 +2898,7 @@ Pour les enfants âgés de 0 à 14 ans, un carnet alimentaire a été développ�
 
 ###### 2.2.1.2.3 Cahier photo
 
- Préparation
+► Préparation
 
 Le logiciel GloboDiet prévoit plusieurs méthodes de quantification des aliments : poids ou volume, photographies de portions d’aliments, forme et épaisseur (ex : formes de tranche de pain, de part de gâteau, etc.), mesures ménagères (ex : verre, cuillère, etc.), unités standards (ex : pot de yaourt, cannette de boisson, fruits ou légumes entiers, etc.) et part de la recette entière.
 
@@ -2906,7 +2906,7 @@ Certaines de ces méthodes s’appuient sur l’utilisation d’un support visue
 
 Pour définir les illustrations nécessaires dans le nouveau cahier photo, les données de l’étude INCA2 ont été utilisées pour obtenir des informations sur :
 
- les aliments les plus fréquemment consommés ;  les photographies d’aliments les plus utilisées dans le cahier photo SU-VI-Max par les enfants et les adultes ;  les méthodes de quantification préférentiellement utilisées selon les groupes d’aliments ;
+• les aliments les plus fréquemment consommés ; • les photographies d’aliments les plus utilisées dans le cahier photo SU-VI-Max par les enfants et les adultes ; • les méthodes de quantification préférentiellement utilisées selon les groupes d’aliments ;
 
 [^11]: 11 Cahier photo développé dans le cadre de l’étude Su-VI-Max (Supplémentation en vitamines et minéraux anti-oxydants) en 1994
 
@@ -2914,15 +2914,15 @@ Pour définir les illustrations nécessaires dans le nouveau cahier photo, les d
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 48 / 535 Avril 2017 -->
 
- la variabilité et la gamme des tailles de portions utilisées chez les adultes et les enfants selon les groupes d’aliments.
+• la variabilité et la gamme des tailles de portions utilisées chez les adultes et les enfants selon les groupes d’aliments.
 
 A partir de ces éléments, la liste des illustrations, avec l’étendue des tailles de portion associée, à prévoir dans le cahier photo a été établie. Les illustrations qui étaient déjà disponibles dans les cahiers photos validés et adaptés au logiciel GloboDiet (cahier photo EPIC (Van Kappel et al. 1995) et cahier photo de l’étude pilote PANCAKE12 (Trolle et al. 2013)) ont été intégrées dans le nouveau cahier photo INCA3. Les illustrations manquantes ont été développées par l’Anses :
 
- en collaboration avec le Danish Technical University (DTU) pour les photographies de portions d’aliments ; les nouvelles photographies ont été réalisées en suivant le protocole établi lors de la réalisation du cahier photo de l’étude pilote PANCAKE ;  en collaboration avec un photographe professionnel pour les photographies de mesures ménagères ;  directement par l’Anses pour les dessins de forme d’aliment.
+• en collaboration avec le Danish Technical University (DTU) pour les photographies de portions d’aliments ; les nouvelles photographies ont été réalisées en suivant le protocole établi lors de la réalisation du cahier photo de l’étude pilote PANCAKE ; • en collaboration avec un photographe professionnel pour les photographies de mesures ménagères ; • directement par l’Anses pour les dessins de forme d’aliment.
 
 Par ailleurs, des photographies de niveau de cuisson ont été intégrées au cahier photo de façon à objectiver les déclarations des participants sur le niveau de cuisson des aliments consommés. Les aliments à illustrer ont été sélectionnés selon des critères microbiologiques ou physico-chimiques (composés néoformés). Les photographies de niveau de cuisson ont ensuite été prises par un photographe professionnel au sein du Laboratoire de Sécurité des Aliments de l’Anses, ce qui a permis parallèlement de mesurer la température à cœur de l’aliment photographié.
 
- Validation
+► Validation
 
 Les illustrations (portions d’aliments, dessins de forme d’aliment, mesures ménagères) créées spécifiquement pour le cahier photo INCA3 ont fait l’objet d’une étude de validation auprès d’un panel de 509 consommateurs, répartis en trois groupes représentant les populations ciblées par l’étude : les parents d’enfants de 6 mois à 10 ans (n=171), les adolescents de 11 ans à 17 ans (n=170) et les adultes de 18 à 79 ans (n=168).
 
@@ -2930,7 +2930,7 @@ Cette étude de validation consistait en une validation du concept de perception
 
 Les résultats de l’étude de validation ont amené à modifier le cahier photo initial en :
 
- ajoutant des photographies de portions d’aliments pour les aliments difficilement quantifiables à l’aide des seuls mesures ménagères ou dessins de formes ;  simplifiant les dessins de forme les plus complexes pour faciliter leur utilisation par les participants ;  supprimant sur quelques planches de photographies des tailles de portions, sources de confusions ou d’erreurs dans l’estimation.
+• ajoutant des photographies de portions d’aliments pour les aliments difficilement quantifiables à l’aide des seuls mesures ménagères ou dessins de formes ; • simplifiant les dessins de forme les plus complexes pour faciliter leur utilisation par les participants ; • supprimant sur quelques planches de photographies des tailles de portions, sources de confusions ou d’erreurs dans l’estimation.
 
 [^12]: 12 http://www.kostvaner.dk/pancake/
 
@@ -2942,11 +2942,11 @@ Les résultats de l’étude de validation ont amené à modifier le cahier phot
 
 Le fréquentiel alimentaire se structurait en deux parties :
 
- la première visait à recueillir la consommation ou non-consommation de chaque item sur une durée rétrospective de recueil, adaptée à l’âge des individus : 1 mois pour les moins de 15 mois, 3 mois pour les 16 à 24 mois, 6 mois pour les 25 à 35 mois et 12 mois pour les 3 à 79 ans ;  la seconde visait à collecter, le cas échéant, sa fréquence de consommation : moins d’1 fois / mois, 1 fois/mois, 2-3 fois/mois, 1 fois/semaine, 2-4 fois/semaine, 5-6 fois/semaine ou tous les jours.
+• la première visait à recueillir la consommation ou non-consommation de chaque item sur une durée rétrospective de recueil, adaptée à l’âge des individus : 1 mois pour les moins de 15 mois, 3 mois pour les 16 à 24 mois, 6 mois pour les 25 à 35 mois et 12 mois pour les 3 à 79 ans ; • la seconde visait à collecter, le cas échéant, sa fréquence de consommation : moins d’1 fois / mois, 1 fois/mois, 2-3 fois/mois, 1 fois/semaine, 2-4 fois/semaine, 5-6 fois/semaine ou tous les jours.
 
 La liste des groupes d’aliments inclus dans le fréquentiel alimentaire a été définie conjointement avec SpF pour les individus de 3 à 79 ans (Dubuisson, Sirot, et Volatier 2012), en considérant les critères suivants :
 
- augmentation du taux de consommateurs entre 3 et 7 jours de recueil ;  contribution aux apports moyens en nutriments ou en contaminants ;  contribution à la variabilité inter-individuelle des apports en nutriments ou contaminants.
+• augmentation du taux de consommateurs entre 3 et 7 jours de recueil ; • contribution aux apports moyens en nutriments ou en contaminants ; • contribution à la variabilité inter-individuelle des apports en nutriments ou contaminants.
 
 Ces critères ont été estimés à partir des données de l’étude INCA2 croisées avec les données de composition nutritionnelle de la table CIQUAL 2008 et les données de contamination de l’étude de l’alimentation totale (EAT2). En complément des aliments sélectionnés selon ces critères, 11 grandes catégories d’aliments ont été incluses dans le fréquentiel alimentaire : pain et céréales, féculents, légumes, viandes et charcuteries, poissons et produits de la mer, œufs, produits laitiers et glaces ou desserts glacés, fruits, gâteaux et sucreries, boissons non alcoolisées et boissons alcoolisées. Au final, le fréquentiel alimentaire pour les individus âgés de 3 à 79 ans comprend 76 items alimentaires. Pour certains items, une fréquence par saison a été demandée pour faciliter le remplissage par les participants (Cade et al. 2002).
 
@@ -2962,13 +2962,13 @@ Les questionnaires étaient adaptés à chaque classe d’âge (0 à 35 mois, 3 
 
 Les questionnaires de l’étude INCA3 ont été préparés en considérant 3 contraintes principales :
 
- assurer la comparabilité des résultats avec ceux des études précédentes (étude INCA2 de l’Afssa en 2006-2007, étude nationale nutrition santé (ENNS) de l’InVS en 2006-2007 et Baromètre santé nutrition de l’Inpes en 2008) ou d’études concomitantes comme l’étude Esteban de SpF ;
+• assurer la comparabilité des résultats avec ceux des études précédentes (étude INCA2 de l’Afssa en 2006-2007, étude nationale nutrition santé (ENNS) de l’InVS en 2006-2007 et Baromètre santé nutrition de l’Inpes en 2008) ou d’études concomitantes comme l’étude Esteban de SpF ;
 
 <!-- p. 78 -->
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 50 / 535 Avril 2017 -->
 
- recueillir les informations nécessaires à l’évaluation des risques ;  limiter autant que possible la charge liée au remplissage des questionnaires pour le participant pour ne pas pénaliser la participation à l’étude.
+• recueillir les informations nécessaires à l’évaluation des risques ; • limiter autant que possible la charge liée au remplissage des questionnaires pour le participant pour ne pas pénaliser la participation à l’étude.
 
 Afin de tenir compte de la première contrainte, les questionnaires ont été développés à partir des questionnaires utilisés dans les études précédentes (INCA2, ENNS et le Baromètre santé nutrition). De plus, les volets relatifs aux caractéristiques socio-économiques, au niveau de vie, à l’activité physique et à la sédentarité ont été conçus en concertation avec SpF en vue d’harmoniser les questions avec celles figurant dans l’étude Esteban. Enfin, les modes d’administration (administration en face-à-face, par téléphone ou auto-administration) utilisés dans les études précédentes ont été conservés dans la mesure du possible pour ne pas créer de biais méthodologiques dans les comparaisons avec les résultats de l’étude INCA3.
 
@@ -3006,9 +3006,9 @@ Le questionnaire sur l’activité physique et la sédentarité a été administ
 
 Le questionnaire est spécifique à la classe d’âge considéré :
 
- Pour les enfants de 3 à 10 ans : le questionnaire développé (et testé contre accélérométrie (résultats non publiés)) par SpF chez les enfants de 6 à 10 ans a été utilisé. Ce questionnaire intègre la fréquence de jeux en plein-air, de cours de sport à l’école, d’entraînements sportifs en dehors de l’école et le mode de transport pour se rendre à l’école sur les 7 derniers jours, ainsi que la perception du niveau d’activité physique de l’enfant par son représentant. Il permet également de recueillir les temps passés devant des écrans pour les loisirs (télévision, console, ordinateur) sur les 7 derniers jours.  Pour les adolescents de 11 à 17 ans : le questionnaire adapté de l’étude Youth Risk Behavior Survey (YRBS)
+• Pour les enfants de 3 à 10 ans : le questionnaire développé (et testé contre accélérométrie (résultats non publiés)) par SpF chez les enfants de 6 à 10 ans a été utilisé. Ce questionnaire intègre la fréquence de jeux en plein-air, de cours de sport à l’école, d’entraînements sportifs en dehors de l’école et le mode de transport pour se rendre à l’école sur les 7 derniers jours, ainsi que la perception du niveau d’activité physique de l’enfant par son représentant. Il permet également de recueillir les temps passés devant des écrans pour les loisirs (télévision, console, ordinateur) sur les 7 derniers jours. • Pour les adolescents de 11 à 17 ans : le questionnaire adapté de l’étude Youth Risk Behavior Survey (YRBS)
 
-16 (version de 2009) a été utilisé (Troped et al. 2007). Ce questionnaire permet de recueillir la fréquence des activités physiques modérées et intenses ainsi que les temps passés devant des écrans pour les loisirs (télévision, console, ordinateur) sur les 7 derniers jours.  Pour les adultes de 18 à 79 ans : une version adaptée
+16 (version de 2009) a été utilisé (Troped et al. 2007). Ce questionnaire permet de recueillir la fréquence des activités physiques modérées et intenses ainsi que les temps passés devant des écrans pour les loisirs (télévision, console, ordinateur) sur les 7 derniers jours. • Pour les adultes de 18 à 79 ans : une version adaptée
 
 17 du questionnaire Recent Physical Activity Questionnaire (RPAQ)
 
@@ -3052,7 +3052,7 @@ Afin d’étudier les évolutions depuis le Baromètre santé nutrition 2008, le
 
 Des informations qualitatives ou semi-quantitatives sur certaines habitudes et pratiques des individus en matière d’alimentation ont également été recueillies à l’aide du questionnaire auto-administré (volet individuel ou ménage selon les questions) sur :
 
- les aspects sanitaires physico-chimiques : la consommation d’aliments issus de l’agriculture biologique, la préparation des fruits et légumes (lavage, essuyage…), l’autoconsommation et l’utilisation de produits phytosanitaires au potager, les matériaux des ustensiles utilisés pour la cuisson, le réchauffage des aliments ou boissons et la cuisson au barbecue ;  les aspects microbiologiques : la cueillette/pêche/chasse dans les milieux naturels, le niveau de cuisson habituel des denrées animales, la consommation de denrées animales crues, la consommation des croûtes de fromage, les durées de conservation des aliments non-pré-emballés et des restes alimentaires, le respect des dates limite de consommation (DLC), la préparation des fruits et légumes (lavage, essuyage…) ;  les aspects comportementaux : les consommations hors-foyer (restauration collective, fast-food, distributeurs), les consommations entre les repas principaux, les sources d’informations en alimentation, la lecture des étiquettes et les critères de choix des aliments, les préférences alimentaires (uniquement chez les enfants de 3 à 17 ans) ;  les spécificités de l’alimentation des enfants de 0 à 35 mois : dans le cas particulier du questionnaire des enfants de 0 à 35 mois, en plus des informations précédemment listées, des questions issues du questionnaire de l’étude Bébé 2005 du Secteur français des aliments de l’enfance (SFAE) et présentant un intérêt dans le cadre d’évaluation du risque ont été prises en compte (allaitement (exclusif ou partiel), type de laits consommés, recours aux aliments infantiles, diversification alimentaire, matériaux des biberons et des tétines, préparation, stockage et conservation des biberons de lait, stérilisation des biberons et tétines avant leur utilisation, mode de chauffage des laits et contenants utilisés).  les habitudes en termes d’ajout de matière grasse : en vue de compléter les éventuels oublis de déclaration au moment des interviews alimentaires, les habitudes en termes d’ajout de matière grasse au cours de la préparation (à la cuisson ou au service) ont été intégrées dans le volet ménage du questionnaire AA.
+• les aspects sanitaires physico-chimiques : la consommation d’aliments issus de l’agriculture biologique, la préparation des fruits et légumes (lavage, essuyage…), l’autoconsommation et l’utilisation de produits phytosanitaires au potager, les matériaux des ustensiles utilisés pour la cuisson, le réchauffage des aliments ou boissons et la cuisson au barbecue ; • les aspects microbiologiques : la cueillette/pêche/chasse dans les milieux naturels, le niveau de cuisson habituel des denrées animales, la consommation de denrées animales crues, la consommation des croûtes de fromage, les durées de conservation des aliments non-pré-emballés et des restes alimentaires, le respect des dates limite de consommation (DLC), la préparation des fruits et légumes (lavage, essuyage…) ; • les aspects comportementaux : les consommations hors-foyer (restauration collective, fast-food, distributeurs), les consommations entre les repas principaux, les sources d’informations en alimentation, la lecture des étiquettes et les critères de choix des aliments, les préférences alimentaires (uniquement chez les enfants de 3 à 17 ans) ; • les spécificités de l’alimentation des enfants de 0 à 35 mois : dans le cas particulier du questionnaire des enfants de 0 à 35 mois, en plus des informations précédemment listées, des questions issues du questionnaire de l’étude Bébé 2005 du Secteur français des aliments de l’enfance (SFAE) et présentant un intérêt dans le cadre d’évaluation du risque ont été prises en compte (allaitement (exclusif ou partiel), type de laits consommés, recours aux aliments infantiles, diversification alimentaire, matériaux des biberons et des tétines, préparation, stockage et conservation des biberons de lait, stérilisation des biberons et tétines avant leur utilisation, mode de chauffage des laits et contenants utilisés). • les habitudes en termes d’ajout de matière grasse : en vue de compléter les éventuels oublis de déclaration au moment des interviews alimentaires, les habitudes en termes d’ajout de matière grasse au cours de la préparation (à la cuisson ou au service) ont été intégrées dans le volet ménage du questionnaire AA.
 
 <!-- p. 82 -->
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
@@ -3062,25 +3062,25 @@ Des informations qualitatives ou semi-quantitatives sur certaines habitudes et p
 
 Des informations qualitatives sur les types d’eaux utilisées (eau du robinet, eaux de puits, …), ainsi que sur leurs éventuels traitements au domicile ont été recueillies à l’aide du volet ménage du questionnaire AA. Elles correspondent en grande partie à celles posées dans l’étude INCA2 de façon à pouvoir étudier les évolutions de comportement et portent sur :
 
- l’alimentation en eau de puits privé : utilisation et traitement ;  la mise en place d’un ou plusieurs traitements annexes de l’eau du robinet au domicile : localisation sur le circuit d’eau, type de traitements (carafe filtrante, adoucisseurs, ultra-violet…) et raisons du traitement.
+• l’alimentation en eau de puits privé : utilisation et traitement ; • la mise en place d’un ou plusieurs traitements annexes de l’eau du robinet au domicile : localisation sur le circuit d’eau, type de traitements (carafe filtrante, adoucisseurs, ultra-violet…) et raisons du traitement.
 
 #### 2.2.3 Mesures et relevés
 
 #### 2.2.3.1 Mesures anthropométriques
 
- Données recueillies
+► Données recueillies
 
 Le poids (en kg) et la taille (en cm) des individus ont été mesurés par l’enquêteur lors de la visite à domicile. En cas de refus, le participant était invité à déclarer son poids et/ou sa taille.
 
 Pour les enfants de moins de 3 ans, les données concernant le poids et la taille figurant dans le carnet de santé et datant de moins de 15 jours ont également été recueillies.
 
- Méthode de recueil
+► Méthode de recueil
 
- Mesure du poids
+► Mesure du poids
 
 Le poids des participants a été mesuré à l’aide d’un pèse-personne électronique précis à 0,1 kg près et d’une portée maximale de 180 kg. Le poids des enfants de la naissance à 24 mois a été calculé par la différence entre le poids du représentant portant l’enfant et le poids du représentant seul. Les individus devaient être en tenue légère et sans chaussures.
 
- Mesure de la taille
+► Mesure de la taille
 
 La taille des participants a été mesurée au centimètre près, à l’aide d’un mètre ruban et d’une équerre, en suivant les recommandations de l’Organisation mondiale pour la santé (OMS 1995).
 
@@ -3088,11 +3088,11 @@ Les individus de 25 mois à 79 ans ont été mesurés debout et sans chaussures.
 
 #### 2.2.3.2 Relevés dans le réfrigérateur
 
- Mesure de la température
+► Mesure de la température
 
 La température dans le réfrigérateur a été mesurée par l’enquêteur lors de la visite à domicile, à l’aide d’un thermomètre à sonde. La sonde du thermomètre était placée dans la partie la plus froide20 du réfrigérateur au début de la visite. En fin de visite, la température a été relevée, ainsi que les températures minimale et maximale enregistrées pendant la durée de la visite.
 
- Relevé des dates limite de consommation (DLC) de produits frais
+► Relevé des dates limite de consommation (DLC) de produits frais
 
 Les DLC de produits frais, achetés pré-emballés au rayon frais et conservés dans le réfrigérateur ont été recueillies. Ce recueil était ciblé sur 9 produits de catégories différentes : ultra-frais laitier, fromage frais, lait cru ou pasteurisé, beurre, margarine ou crème fraiche, charcuterie cuite, charcuterie crue, plat traiteur, produit de la mer pré-emballé, fruits ou légumes de 4ème gamme21.
 
@@ -3128,7 +3128,7 @@ Avant le début du recrutement à chaque vague de recueil, des courriers personn
 
 Le recrutement des individus a été réalisé par des enquêteurs selon deux modes de contact :
 
- Par téléphone pour les logements pour lesquels un numéro de téléphone avait été trouvé à partir de l’adresse lors de recherches dans les annuaires inversés.  En face-à-face au domicile du ménage pour les logements pour lesquels aucun numéro de téléphone n’avait été trouvé ou dont le chef de famille était âgé de plus de 65 ans, ainsi que pour les logements restant injoignables dans le cadre du recrutement par téléphone.
+• Par téléphone pour les logements pour lesquels un numéro de téléphone avait été trouvé à partir de l’adresse lors de recherches dans les annuaires inversés. • En face-à-face au domicile du ménage pour les logements pour lesquels aucun numéro de téléphone n’avait été trouvé ou dont le chef de famille était âgé de plus de 65 ans, ainsi que pour les logements restant injoignables dans le cadre du recrutement par téléphone.
 
 Lors du contact de recrutement, l’enquêteur présentait l’étude et ses objectifs et listait les membres du ménage éligibles pour l’échantillon considéré (Adultes ou Enfants) afin de procéder au tirage au sort de la personne à enquêter. Il identifiait également la présence éventuelle d’une femme enceinte dans le ménage. Après une présentation plus détaillée du protocole de l’étude à l’individu sélectionné, et à son représentant dans le cas des enfants, un accord oral de participation était recueilli. Dans le cas de la présence d’une femme enceinte, son accord de participation pouvait également être obtenu.
 
@@ -3138,21 +3138,21 @@ Le cas échéant, les raisons de refus de participation à l’étude étaient r
 
 La première visite au domicile constituait la première étape de la participation de l’individu tiré au sort et se déroulait de la manière suivante :
 
- Obtention de l’accord définitif de participation ;
+► Obtention de l’accord définitif de participation ;
 
- Présentation des documents d’enquête : L’enquêteur expliquait en détail au participant le
+► Présentation des documents d’enquête : L’enquêteur expliquait en détail au participant le
 
 manuel de consignes destiné au participant, le cahier photos de portions alimentaires et les questionnaires AA (individuel et ménage) incluant le fréquentiel alimentaire. Il lui fournissait ses codes d’accès personnalisés (nom d’utilisateur et mot de passe) aux questionnaires AA en ligne. L’enquêteur remettait également deux enveloppes T : l’une pour le renvoi des questionnaires AA remplis sous format papier, et l’autre pour le renvoi du cahier photos et du manuel de consignes à l’issue des 3 interviews alimentaires. Pour les enfants de 0 à 14 ans, l’enquêteur présentait et remettait également le carnet de consommation alimentaire et déterminait les 3 jours au cours des 3 semaines à venir durant lesquels le carnet devait être rempli. Ce carnet devait être renvoyé avec le cahier photo et le manuel de consignes ;
 
- Administration du questionnaire FAF ;
+► Administration du questionnaire FAF ;
 
- Recueil des emballages de compléments alimentaires disponibles dans le ménage ;
+► Recueil des emballages de compléments alimentaires disponibles dans le ménage ;
 
- Réalisation des mesures anthropométriques de l’individu tiré au sort ;
+► Réalisation des mesures anthropométriques de l’individu tiré au sort ;
 
- Mesure de la température du réfrigérateur ;
+► Mesure de la température du réfrigérateur ;
 
- Recueil des DLC des produits frais pré-emballés conservés dans le réfrigérateur.
+► Recueil des DLC des produits frais pré-emballés conservés dans le réfrigérateur.
 
 #### 2.3.4 Appel de relance la veille des enregistrements (pour les enfants de 0 à 14 ans)
 
@@ -3166,7 +3166,7 @@ La veille de chacun des 3 jours déterminés pour le remplissage du carnet, un e
 
 Durant les 3 semaines suivant la visite à domicile, les participants étaient contactés à trois reprises par téléphone par un enquêteur pour recueillir leurs consommations alimentaires de la veille. Ce recueil était réalisé par l’enquêteur à l’aide du logiciel GloboDiet :
 
- soit directement par l’administration de rappels de 24 h pour les individus âgés de 15 à 79 ans ;  soit sous forme d’un enregistrement de 24 h en s’appuyant sur les informations notées dans le carnet de consommation pour les enfants âgés de 0 à 14 ans.
+• soit directement par l’administration de rappels de 24 h pour les individus âgés de 15 à 79 ans ; • soit sous forme d’un enregistrement de 24 h en s’appuyant sur les informations notées dans le carnet de consommation pour les enfants âgés de 0 à 14 ans.
 
 A l’issue de la troisième interview, l’enquêteur vérifiait et complétait, si besoin, avec le participant les questionnaires AA lorsque ceux-ci avaient été préalablement renvoyés. Dans le cas contraire, une deuxième visite à domicile était programmée pour les récupérer.
 
@@ -3204,7 +3204,7 @@ Compte tenu des importants changements méthodologiques intervenus entre l’ét
 
 L’étude pilote s’est déroulée d’avril à août 2013 auprès de 164 individus (78 adultes et 86 enfants) vivant dans les régions de Nantes et Strasbourg en suivant le protocole décrit ci-dessus. Elle a permis de valider :
 
- la qualité et la fiabilité des adresses obtenues par tirage au sort dans le recensement ;  le taux de participation, sous réserve d’améliorations ;  le protocole et les questionnaires (acceptabilité, compréhension, qualité des réponses) de l’étude, sous réserve d’améliorations ;  l’ergonomie des questionnaires en ligne.
+• la qualité et la fiabilité des adresses obtenues par tirage au sort dans le recensement ; • le taux de participation, sous réserve d’améliorations ; • le protocole et les questionnaires (acceptabilité, compréhension, qualité des réponses) de l’étude, sous réserve d’améliorations ; • l’ergonomie des questionnaires en ligne.
 
 Les points d’amélioration identifiés lors de l’étude pilote concernaient l’amélioration du taux de participation en révisant les documents de communication et l’argumentaire, la réduction de la charge de participation en limitant notamment la durée des interviews alimentaires, l’amélioration de la qualité du recueil en adaptant les questionnaires et les outils d’enquête et la prise en compte des contraintes terrain pour faciliter le travail des enquêteurs.
 
@@ -3220,7 +3220,7 @@ La réalisation de l’étude sur le terrain a été sous-traitée à une socié
 
 Deux catégories d’enquêteurs ont été mobilisées pour réaliser le travail de terrain de l’étude :
 
- 148 enquêteurs chargés du recrutement en face à face et des visites à domicile répartis sur l’ensemble du territoire métropolitain (enquêteurs FAF) ;  entre 40 et 50 enquêteurs chargés du recrutement téléphonique et de l’administration des interviews alimentaires, centralisés sur un plateau téléphonique en région parisienne (enquêteurs TEL).
+• 148 enquêteurs chargés du recrutement en face à face et des visites à domicile répartis sur l’ensemble du territoire métropolitain (enquêteurs FAF) ; • entre 40 et 50 enquêteurs chargés du recrutement téléphonique et de l’administration des interviews alimentaires, centralisés sur un plateau téléphonique en région parisienne (enquêteurs TEL).
 
 Les enquêteurs affectés à l’étude ont été sélectionnés par la société de sondage en fonction de leur expérience sur des études avec un protocole ou un sujet d’étude proches de ceux de l’étude INCA3.
 
@@ -3256,7 +3256,7 @@ Pour les enquêteurs TEL, des écoutes d’interviews étaient réalisées par l
 
 #### 2.4.4.2 Par l’Anses
 
- Validation des questionnaires informatisés
+► Validation des questionnaires informatisés
 
 Avant le lancement de la collecte des données sur le terrain, les questionnaires informatisés (questionnaire FAF, TEL, et version en ligne des questionnaires AA) développés par le prestataire ont été testés et validés par l’Anses. L’administration des questionnaires informatisés garantissait la bonne application des filtres et limitait les valeurs manquantes ou les incohérences dans les réponses des individus grâce à l’apparition de messages d’erreur.
 
@@ -3264,17 +3264,17 @@ Avant le lancement de la collecte des données sur le terrain, les questionnaire
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 60 / 535 Avril 2017 -->
 
- Elaboration de consignes pour les participants
+► Elaboration de consignes pour les participants
 
 Afin d’obtenir le niveau de détail et de qualité des données requis, des manuels de consignes destinés aux participants ont été élaborés par l’Anses et déposés lors de la visite à domicile par l’enquêteur FAF. Ces manuels, adaptés à l’âge des participants, regroupaient toutes les informations utiles pour la participation à l’étude : les grandes étapes de l’étude, les coordonnées pour tout contact, les informations sur l’interview alimentaire (déroulé de l’interview, caractéristiques des aliments, estimation des quantités à l’aide du cahier photo) et les informations sur le remplissage des questionnaires auto-administrés.
 
 Pour les questionnaires auto-administrés, des consignes générales pour le remplissage étaient indiquées au début du questionnaire (papier ou en ligne) et des consignes spécifiques à certaines questions étaient détaillées sous le libellé de la question.
 
- Ecoute des interviews téléphoniques
+► Ecoute des interviews téléphoniques
 
 Après chaque session de formation d’enquêteurs TEL, l’Anses a réalisé des écoutes d’interviews pour vérifier la bonne administration du questionnaire du logiciel GloboDiet et la qualité des informations recueillies. Les points d’amélioration ont été recensés dans un document de suivi et transmis au prestataire pour retour auprès des enquêteurs TEL. L’Anses a poursuivi les écoutes jusqu’à l’atteinte d’un niveau satisfaisant dans la qualité du recueil.
 
- Suivi mensuel des performances des enquêteurs TEL sur des critères de qualité
+► Suivi mensuel des performances des enquêteurs TEL sur des critères de qualité
 
 Chaque mois, le prestataire fournissait à l’Anses les données correspondant aux interviews alimentaires réalisées. A partir de ces données, l’Anses contrôlait plusieurs critères de qualité et leur évolution : durée des interviews, nombre moyen d’aliments et de recettes par interview, taux de réponses indéfinies (« ne sait pas ») dans la description des aliments, représentativité des jours de la semaine, etc. Les problèmes constatés étaient signalés au prestataire pour la mise en place d’actions correctives dans l’organisation du travail ou auprès des enquêteurs.
 
@@ -3302,15 +3302,15 @@ Au final, le taux de corrections apportées s’est avéré limité, attestant d
 
 #### 2.5.1.3 Codification des interviews alimentaires et des aliments
 
- Codification des jours de recueil
+► Codification des jours de recueil
 
 Du point de vue des consommations alimentaires, les jours fériés sont à rapprocher des jours de week-end. Durant le terrain de l’étude entre février 2014 et septembre 2015, 17 jours fériés ont été répertoriés en dehors des week-ends. Les jours de recueil correspondant à ces jours fériés, soit un total de 287 journées alimentaires, ont donc été reclassés pour être considérés comme les jours de week-end. Au final, la proportion des jours de week-end ou jours fériés est de 36% dans l’échantillon final.
 
- Listes d’aliments et de recettes
+► Listes d’aliments et de recettes
 
 Pour la phase de recueil des consommations alimentaires, une liste de 3 040 aliments et une autre de 309 recettes ont été prédéfinies dans le logiciel pour faciliter la saisie des informations par les enquêteurs pendant les interviews. Parmi ces items, 589 aliments et 71 recettes n’ont jamais été utilisés. Les enquêteurs avaient également la possibilité de créer de nouveaux aliments ou de nouvelles recettes au cours de l’interview lorsque l’enquêté citait un aliment ou une recette n’existant pas dans les listes. Ces nouveaux aliments ou recettes ont été a posteriori reclassés vers des aliments ou recettes existants ou ajoutés dans les listes prédéfinies, s’ils ou elles s’avéraient pertinents. Au final, les interviews alimentaires de l’étude INCA3 font appel à 2 653 aliments et 307 recettes. Chaque aliment ou recette se caractérise par un code numérique unique qui l’identifie et un libellé qui le décrit.
 
- Classification des aliments
+► Classification des aliments
 
 L’EFSA a développé un système de classification et de description des aliments nommé FoodEx2, format utilisé pour les échanges de données entre les pays membres et l’autorité européenne. Dans une démarche d’échange et de diffusion d’informations tant au niveau national qu’européen, l’Anses a souhaité faciliter la correspondance entre la classification utilisée pour présenter les résultats de l’étude INCA3 et la classification européenne, qui a donc servi de base pour créer la classification de ce rapport. La pertinence des groupes alimentaires ainsi que leur contenu ont été discutés avec le groupe de travail et des adaptations vis-à-vis de la classification de l’EFSA proposées pour permettre le suivi plus spécifique des consommations de groupes d’aliments d’intérêt particulier (par ex. aliments complets, produits à base de soja, etc.).
 
@@ -3326,7 +3326,7 @@ Au final, elle comprend 44 groupes, dans lesquels sont répartis les aliments co
 
 Pour l'estimation des apports nutritionnels, les données de consommations ont été appariées aux à une table de composition nutritionnelle élaborée spécifiquement l’étude INCA3.
 
- Table de composition nutritionnelle pour l’étude INCA3
+► Table de composition nutritionnelle pour l’étude INCA3
 
 La table Ciqual 2016 constitue le socle de la table de composition nutritionnelle utilisée pour l’étude INCA3. Mise à jour en 2016, cette dernière fournit la composition nutritionnelle de 2 642 aliments en 61 constituants, composition issue des données les plus représentatives et les plus récentes parmi celles disponibles dans la base de données du Ciqual. Cependant, pour certains couples aliments-constituants, le taux de censure des données collectées est élevé, c'est-à-dire que la part des données non quantifiées, du type "inférieur à la limite de quantification" ou encore "inférieur à la limite de détection", est importante. Dans ce cas de figure, il n'est pas pertinent de fournir une teneur unique. Aussi, pour l'étude INCA3, le Ciqual a fourni trois valeurs par couple aliment-constituant, selon les hypothèses de prise en compte de ces données censurées, adaptées des recommandations de l'OMS relatives à l'utilisation de données de contamination des aliments 24 (GEMS/Food-EURO 1995) :
 
@@ -3346,13 +3346,13 @@ Enfin, des « aliments moyens » ont été créés permettant d'associer une com
 
 Pour chaque aliment Ciqual, la table de composition nutritionnelle utilisée pour l’étude INCA3 comprend l’énergie totale et 53 constituants25, dont 11 minéraux, 13 vitamines et 14 acides gras. La liste des constituants, et leur définition le cas échéant, est détaillée en Annexe 3.
 
- Appariement des données de consommation alimentaire et de composition nutritionnelle
+► Appariement des données de consommation alimentaire et de composition nutritionnelle
 
 Les appariements ont été réalisés en tenant compte du nom de l’aliment dans l’étude INCA3 et autant que possible, des caractéristiques renseignées pour le décrire (ingrédients, méthode de cuisson, allégé en matière grasse, allégé en sucre, méthode de conservation,…). Dans le cas des boissons rafraichissantes sans alcool, des eaux conditionnées, des produits laitiers, des produits céréaliers et des aliments infantiles, la marque du produit a également été prise en compte. Pour les aliments infantiles, l’attribution de la composition nutritionnelle tient compte en outre de l’âge de l’enfant.
 
 Des outils ad hoc ont été développés afin de mener à bien les appariements :
 
- des tables de correspondance décrivant pour un aliment INCA3, les aliments Ciqual susceptibles de lui être appariés ainsi que leurs caractéristiques. Seules les caractéristiques pertinentes ont été conservées, et hiérarchisées afin que soient prioritairement utilisées pour l'appariement celles ayant le plus fort impact au plan de la composition nutritionnelle ;  des règles d’appariement des données de consommation et de composition nutritionnelle ont également été établies ;  enfin, un programme informatique a ensuite été développé pour affecter les compositions nutritionnelles aux données de consommation en fonction des règles décrites et sur la base des tables de correspondance pré-codifiées. L’application informatisée de règles d’appariement a permis d’assurer le traitement homogène de l’ensemble des données recueillies.
+• des tables de correspondance décrivant pour un aliment INCA3, les aliments Ciqual susceptibles de lui être appariés ainsi que leurs caractéristiques. Seules les caractéristiques pertinentes ont été conservées, et hiérarchisées afin que soient prioritairement utilisées pour l'appariement celles ayant le plus fort impact au plan de la composition nutritionnelle ; • des règles d’appariement des données de consommation et de composition nutritionnelle ont également été établies ; • enfin, un programme informatique a ensuite été développé pour affecter les compositions nutritionnelles aux données de consommation en fonction des règles décrites et sur la base des tables de correspondance pré-codifiées. L’application informatisée de règles d’appariement a permis d’assurer le traitement homogène de l’ensemble des données recueillies.
 
 Tous les aliments consommés n’étant pas présents dans la table de composition nutritionnelle du Ciqual, des hypothèses ont donc été nécessaires, le plus souvent pour des aliments très spécifiques et peu consommés (ex : ortie, farine de châtaigne et d'amande, crème dessert au jus de chanvre, etc.) ou pour des aliments très détaillés lors du recueil (ex : variété de pommes, marque de fromage, etc.). Ces aliments ont été rapprochés au cas par cas d’aliments similaires dans la table Ciqual.
 
@@ -3382,11 +3382,11 @@ La terminologie utilisée et les définitions des taux de participation présent
 
 Est considéré comme « injoignable » tout ménage ou individu qui n’a pas pu être joint après de multiples tentatives de contact. Dans le cas de l’étude INCA3, le nombre de tentatives de contact au niveau des ménages ou des individus, défini avec le prestataire du terrain est :
 
- Pour les logements en recrutement en face-à-face (FAF) : au moins 4 visites à des jours et des
+► Pour les logements en recrutement en face-à-face (FAF) : au moins 4 visites à des jours et des
 
 heures différents, dont au moins une fois le samedi et une fois après 19 h.
 
- Pour les logements en recrutement téléphonique : au moins 15 appels26 sur des jours et des
+► Pour les logements en recrutement téléphonique : au moins 15 appels26 sur des jours et des
 
 heures différents.
 
@@ -3416,17 +3416,17 @@ Les ménages ou les individus « non-participants » sont ceux qui sont éligibl
 
 #### 2.6.1.5 Participant
 
- Ménage participant
+► Ménage participant
 
 Au niveau des ménages, les « participants » à l’étude se définissent comme les ménages ayant accepté de donner la composition de leur ménage et de faire le tirage au sort de l’individu participant.
 
- Individu participant
+► Individu participant
 
 Au niveau des individus, les « participants » à l’étude INCA3 (« participant ETUDE ») se définissent comme les individus ayant accepté de participer à l’étude et réalisé la visite à domicile, incluant la réponse au questionnaire FAF qui comprend le volet socio-démographique et des volets exploitables séparément du recueil des consommations alimentaires (anthropométrie, consommation de compléments alimentaires, relevés de date limite de consommation (DLC) et température dans les réfrigérateurs, activité physique et sédentarité chez les enfants de 3 à 17 ans).
 
 Deux autres niveaux de participation sont considérés selon le nombre et le type de questionnaire réalisés (Tableau 3) :
 
- les participants au questionnaire auto-administré (« participant AA ») correspondent aux individus ayant réalisé au minimum la visite à domicile et complété les deux volets individuel et ménage du questionnaire AA, quel que soit le nombre d’interviews alimentaires réalisées ;  les participants au volet « consommation alimentaire » (« participant CONSO ») correspondent aux individus ayant au minimum réalisé la visite à domicile, complété le volet individuel du questionnaire AA (dont le fréquentiel) et répondu à au moins 2 interviews alimentaires conformément aux exigences de l’EFSA.
+• les participants au questionnaire auto-administré (« participant AA ») correspondent aux individus ayant réalisé au minimum la visite à domicile et complété les deux volets individuel et ménage du questionnaire AA, quel que soit le nombre d’interviews alimentaires réalisées ; • les participants au volet « consommation alimentaire » (« participant CONSO ») correspondent aux individus ayant au minimum réalisé la visite à domicile, complété le volet individuel du questionnaire AA (dont le fréquentiel) et répondu à au moins 2 interviews alimentaires conformément aux exigences de l’EFSA.
 
 <!-- tableau id=p093-t473 pages=93 -->
 Tableau 3. Définition des niveaux de participation dans l’étude INCA3 au niveau individuel
@@ -3484,11 +3484,11 @@ Le redressement et la pondération des données sont nécessaires pour s’assur
 
 Le redressement de l’étude INCA3 a été réalisé en 2 étapes :
 
- La correction de la non-réponse totale (CNR) permet de prendre en compte le fait que tous
+► La correction de la non-réponse totale (CNR) permet de prendre en compte le fait que tous
 
 les ménages ou individus de l’échantillon tirés au sort n’ont pas participé à l’étude. Elle permet de réduire le biais occasionné par les non-participants qui comprennent les injoignables, les inéligibles et ceux qui ont refusé. La CNR consiste en une repondération des ménages ou des individus participants : les poids de sondage bruts initiaux (calculés sur tous les ménages et individus tirés au sort) sont modifiés pour prendre en compte le fait qu’une partie de ceux-ci n’ont pas participé.
 
- Le calage sur marges permet de réduire la variance d’échantillonnage. Il est effectué à partir
+► Le calage sur marges permet de réduire la variance d’échantillonnage. Il est effectué à partir
 
 de données exogènes sur les variables que l’on souhaite contrôler par rapport aux variables d’intérêt de l’étude. Le calage est effectué en partant des poids corrigés pour la non-réponse obtenus à l’étape précédente.
 
@@ -3500,7 +3500,7 @@ Le plan de sondage de l’étude INCA3 étant à trois degrés, le contact se fa
 
 Au final, l’approche adoptée pour procéder au redressement de l’étude INCA3 au niveau individuel est donc séquentielle (Figure 4) :
 
- Correction de la non-réponse au niveau des ménages,  Calage sur marge au niveau des ménages,  Correction de la non-réponse au niveau des individus sachant que le ménage a participé,  Calage sur marge au niveau des individus.
+• Correction de la non-réponse au niveau des ménages, • Calage sur marge au niveau des ménages, • Correction de la non-réponse au niveau des individus sachant que le ménage a participé, • Calage sur marge au niveau des individus.
 
 ##### CNR ménages
 
@@ -3597,19 +3597,19 @@ En outre, pour les consommations alimentaires et les apports nutritionnels, une 
 
 Ce traitement vise à diminuer le biais occasionné par la non-réponse. La correction de la non-réponse totale consiste à modifier les poids de sondage initiaux des ménages ou des individus pour prendre en compte le fait que tous ne répondent pas (Caron 1996). Pour cela, le poids d’échantillonnage des ménages ou individus répondants est augmenté en le divisant par sa propre probabilité de réponse. Dans la pratique, les non-répondants ne se répartissent pas aléatoirement dans l’échantillon (Caron 1996). Il faut donc utiliser des caractéristiques connues dans la base de sondage, à la fois pour les répondants et les non-répondants, afin d’estimer la probabilité de réponse. La modélisation de la probabilité de réponse se fait avec une régression logistique sur la variable « répondant/non-répondant ».
 
- Les variables explicatives testées puis retenues dans le modèle de CNR au niveau des ménages
+► Les variables explicatives testées puis retenues dans le modèle de CNR au niveau des ménages
 
 sont celles disponibles dans les fiches adresses du recensement qui ont été utilisées pour le tirage au sort des logements. Elles concernent :
 
- la localisation du logement : région et taille d’agglomération ;  le type de logement : individuel/collectif, maison/appartement, surface, nombre de pièces, HLM ou non ;  le ménage : statut d’occupation du logement, profession et catégorie socioprofessionnelle (PCS) de la personne de référence du ménage (au moment du recensement), taille du ménage ;
+• la localisation du logement : région et taille d’agglomération ; • le type de logement : individuel/collectif, maison/appartement, surface, nombre de pièces, HLM ou non ; • le ménage : statut d’occupation du logement, profession et catégorie socioprofessionnelle (PCS) de la personne de référence du ménage (au moment du recensement), taille du ménage ;
 
 Par ailleurs, les informations issues du terrain concernant le mode de recrutement (téléphone ou face-à-face) et la vague d’enquête ont également été intégrées dans le modèle de régression logistique comme variables explicatives.
 
- Les variables testées puis retenues dans le modèle de CNR au niveau individuel sont celles
+► Les variables testées puis retenues dans le modèle de CNR au niveau individuel sont celles
 
 disponibles au moment de la composition du ménage :
 
- région et taille d’agglomération,  âge et sexe de l’individu sélectionné,  nombre de personnes éligibles dans le ménage (nombre d’adultes de 18 à 79 ans pour l’échantillon des adultes ou nombre d’enfants de 0 à 17 ans pour l’échantillon des enfants).
+• région et taille d’agglomération, • âge et sexe de l’individu sélectionné, • nombre de personnes éligibles dans le ménage (nombre d’adultes de 18 à 79 ans pour l’échantillon des adultes ou nombre d’enfants de 0 à 17 ans pour l’échantillon des enfants).
 
 Au lieu d’utiliser directement les probabilités de réponse estimées par la régression logistique pour calculer les poids corrigés de la non-réponse, les probabilités de réponse finales ont été estimées par groupes de réponses homogènes (GRH) constitués avec la méthode des scores29. Cette méthode permet d’assurer une certaine robustesse des résultats en limitant les poids très élevés si certaines probabilités de réponses sont très faibles.
 
@@ -3625,11 +3625,11 @@ Enfin, à l’examen de la distribution des poids obtenus après l’application
 
 #### 2.6.3.3 Calage de l’échantillon des répondants sur des données exogènes
 
- Principe
+► Principe
 
 Le calage sur marge permet d’améliorer la précision des résultats statistiques issus d’une enquête par sondage en utilisant d’autres sources de données. Dans le cadre de l’étude INCA3, il permet d’assurer que les résultats obtenus sont cohérents avec des données connues par ailleurs sur la population considérée (marges) pour un certain nombre de variables dites de calage. Le principe du calage sur marge revient à minimiser la somme pondérée des distances entre les poids de sondage initiaux corrigés de la non-réponse totale et les pondérations recherchées sous les contraintes du calage.
 
- Source externe retenue pour le calage et marges
+► Source externe retenue pour le calage et marges
 
 La grande majorité des enquêtes ménages réalisées par l’Insee utilise l’enquête Emploi en Continu (EEC) comme source externe pour réaliser le calage en raison de la taille de l’échantillon de cette enquête. Cette enquête est réalisée en continu tout au long des 52 semaines de l’année, avec des publications de résultats tous les trimestres sur plus de 100 000 personnes répondantes chaque trimestre (soit plus de 400 000 sur une année). En vue d’être utilisée comme source de calage des enquêtes ménages, l’EEC est spécifiquement calée sur la pyramide des âges de la population vivant en ménage ordinaire.
 
@@ -3637,7 +3637,7 @@ Pour effectuer le calage de l’étude INCA3, les EEC réalisées sur les quatre
 
 Les marges « ménages » ont été fournies pour les champs des deux échantillons Adultes et Enfants :
 
- Echantillon Adultes : champ des ménages vivant dans des ménages ordinaires en France métropolitaine hors Corse dans lesquels réside au moins un individu de moins de 80 ans au 31 décembre 2014, soit 25,7 millions de ménages.  Echantillon Enfants : champ des ménages vivant dans des ménages ordinaires en France métropolitaine hors Corse dans lesquels réside au moins un individu de moins de 18 ans au 31 décembre 2014, soit 7,8 millions de ménages.
+• Echantillon Adultes : champ des ménages vivant dans des ménages ordinaires en France métropolitaine hors Corse dans lesquels réside au moins un individu de moins de 80 ans au 31 décembre 2014, soit 25,7 millions de ménages. • Echantillon Enfants : champ des ménages vivant dans des ménages ordinaires en France métropolitaine hors Corse dans lesquels réside au moins un individu de moins de 18 ans au 31 décembre 2014, soit 7,8 millions de ménages.
 
 Les marges « individus Adultes » portent sur l’ensemble des adultes de 18 à 79 ans au 31 décembre 2014, soit 45,4 millions d’individus et les marges « individus Enfants » sur l’ensemble des enfants de 0 à 17 ans au 31 décembre 2014, soit 13,9 millions d’individus.
 
@@ -3647,19 +3647,19 @@ L’Annexe 4 présente les marges ménages et individus fournies par l’Insee.
 
 Par ailleurs, afin de tenir compte du fait que la collecte des données pour l’étude s’est étalée sur 20 mois (de février 2014 à septembre 2015) et que la répartition sur tous les mois de l’année n’est pas uniforme, une variable de saisonnalité a également été introduite dans le calage. La variable de saison affectée peut varier selon le niveau de participation considéré, afin de refléter au mieux la temporalité de l’administration des différents volets de questionnaires traités :
 
- Pour le premier niveau de participation à l’étude (participant ETUDE), la référence pour la saison est celle du mois de réalisation du questionnaire FAF lors de la visite à domicile.  Pour le deuxième niveau de participation (participant AA), la référence retenue est celle du mois de remplissage du questionnaire AA individuel (78% des cas), ou à défaut et par ordre de préférence, celle du FPQ (15%), du questionnaire AA ménage (3%), ou du questionnaire FAF (4%).
+• Pour le premier niveau de participation à l’étude (participant ETUDE), la référence pour la saison est celle du mois de réalisation du questionnaire FAF lors de la visite à domicile. • Pour le deuxième niveau de participation (participant AA), la référence retenue est celle du mois de remplissage du questionnaire AA individuel (78% des cas), ou à défaut et par ordre de préférence, celle du FPQ (15%), du questionnaire AA ménage (3%), ou du questionnaire FAF (4%).
 
 <!-- p. 99 -->
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 71 / 535 Avril 2017 -->
 
- Pour le dernier niveau de participation (participant CONSO), la référence retenue est celle du mois de remplissage du 2e rappel de 24 h.
+• Pour le dernier niveau de participation (participant CONSO), la référence retenue est celle du mois de remplissage du 2e rappel de 24 h.
 
 Une variable de saisonnalité en quatre modalités : hiver (janvier, février, mars), printemps (avril, mai, juin), été (juillet, août, septembre) et automne (octobre, novembre, décembre) a été construite pour chaque niveau de participation et utilisée dans la procédure de calage sur marges afin de représenter chaque saison équitablement.
 
 Sur les données brutes, avant CNR et calage, un net déficit d’enquêtes est observé pour la période automnale (12 à 17% selon l’échantillon et le niveau de participation contre 25% en théorie) en raison de la réalisation d’enquêtes sur ces mois uniquement en 2014. En revanche, la période hivernale est sur-représentée (34 à 37% selon l’échantillon et le niveau de participation contre 25% en théorie) car des enquêtes ont été réalisées pendant ces mois en 2014 et en 2015, avec le lancement de la vague 1 début 2014 et de la vague 5 début 2015.
 
- Mise en œuvre
+► Mise en œuvre
 
 Le calage a été effectué avec la macro SAS CALMAR31 de l’Insee (Sautory 1993). Cette macro propose quatre méthodes différentes renvoyant à quatre fonctions de distance différentes mais équivalentes d’un point de vue théorique sur le critère de précision des estimateurs (Deville et Särndal 1992, Deville, Särndal, et Sautory 1993).
 
@@ -4126,11 +4126,11 @@ Dans l’échantillon des enfants, 79% [76%-81%] des ménages doivent faire face
 
 A partir d’une série de questions concernant la perception de l’alimentation dans le ménage issues du U.S. Household Food Security Survey Module (HFSSM) créé par le United States Department of Agriculture (USDA) en 1995, deux indicateurs ont été élaborés : l’indicateur d’insuffisance alimentaire et l’indicateur d’insécurité alimentaire.
 
- Indicateur d’insuffisance alimentaire (FSI)
+► Indicateur d’insuffisance alimentaire (FSI)
 
 La première question posée dans le volet insécurité alimentaire de l’étude INCA334 correspond à la question préalable à l’outil HFSSM et permet de construire l’indicateur d’insuffisance alimentaire, appelé Food Sufficiency Indicator (FSI), qui a deux composantes, une quantitative et une qualitative :
 
- L’insuffisance alimentaire « quantitative » correspond aux réponses: « j’ai/nous avons eu parfois pas suffisamment à manger» et « j’ai/nous avons eu souvent pas suffisamment à manger» durant les 12 derniers mois
+• L’insuffisance alimentaire « quantitative » correspond aux réponses: « j’ai/nous avons eu parfois pas suffisamment à manger» et « j’ai/nous avons eu souvent pas suffisamment à manger» durant les 12 derniers mois
 
 [^34]: 34 La question précise est : « Laquelle de ces affirmations représente le mieux l’alimentation dans votre foyer durant les 12 derniers mois, » ; 4 modalités de réponse sont proposées.
 
@@ -4138,9 +4138,9 @@ La première question posée dans le volet insécurité alimentaire de l’étud
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 85 / 535 Avril 2017 -->
 
- L’insuffisance alimentaire « qualitative » correspond à la réponse: « j’ai/nous avons eu suffisamment mais pas toujours de tous les aliments que je/nous souhaitais/ions manger » durant les 12 derniers mois
+• L’insuffisance alimentaire « qualitative » correspond à la réponse: « j’ai/nous avons eu suffisamment mais pas toujours de tous les aliments que je/nous souhaitais/ions manger » durant les 12 derniers mois
 
- Indicateur d’insécurité alimentaire (IA)
+► Indicateur d’insécurité alimentaire (IA)
 
 Le HFSSM comporte dans sa version complète 18 questions. Cet outil standardisé permet d’estimer la prévalence de l’insécurité alimentaire. Il existe aussi une version US Adult FSSM avec seulement 10 questions, ainsi qu’une version courte en 6 questions35 validée par les chercheurs du National Center for Health Statistics (Blumberg et al. 1999). C’est cette version courte qui a été utilisée dans l’étude INCA3. L’indicateur d’insécurité alimentaire est donc défini par rapport au nombre de réponses affirmatives à ce module de 6 questions. Les ménages sont considérés en sécurité alimentaire pour un score de 0 ou 1, en insécurité alimentaire modérée pour un score compris entre 2 et 4, et en insécurité alimentaire sévère pour un score de 5 ou 6.
 
@@ -4396,9 +4396,9 @@ Afin d’identifier les participants ayant, pour des raisons volontaires ou invo
 
 39 et chez les adultes de 18 à 79 ans. Cette méthode permet de comparer, pour chaque individu, son apport énergétique moyen (AE), calculé sur la base de ses déclarations, à ses besoins estimés par le métabolisme de base (MB), sous l’hypothèse d’un poids stable, en tenant compte de son niveau d’activité physique (NAP). Pour un individu normo-déclarant, le ratio doit donc se trouver dans les limites suivantes :
 
-) 100 S 96 ,1 ( exp    NAP MB
+) 100 S 96 ,1 ( exp × − × >NAP MB
 
-AE ) 100 S 96 ,1( exp   NAP MB
+AE ) 100 S 96 ,1( exp × × <NAP MB
 
 #### AE
 
@@ -8200,37 +8200,37 @@ Néanmoins, un focus est fait ci-dessous pour quelques nutriments d’intérêt 
 
 Ce focus est fait après avoir effectué quelques regroupements dans la nomenclature des 44 groupes conduisant à l’élaboration de quatre méta-groupes :
 
- Les produits laitiers : laits, yaourts et fromages blancs, fromages, laits et boissons infantiles, ainsi que les boissons chaudes (ce dernier groupe étant inclus pour les enfants et adolescents mais pas pour les adultes)  Les fruits et légumes et aliments à base de fruits et légumes : légumes, fruits frais et secs, compotes et fruits au sirop, jus de fruits et de légumes, plats à base de légumes, soupes et bouillons.  Les Viande-Poissons-Œufs (VPO) et aliments à base de VPO : œufs et plats à base d’œufs, viandes (hors volailles), volailles, charcuterie, poissons, crustacés et mollusques, abats, plats à base de viandes, plats à base de poissons
+• Les produits laitiers : laits, yaourts et fromages blancs, fromages, laits et boissons infantiles, ainsi que les boissons chaudes (ce dernier groupe étant inclus pour les enfants et adolescents mais pas pour les adultes) • Les fruits et légumes et aliments à base de fruits et légumes : légumes, fruits frais et secs, compotes et fruits au sirop, jus de fruits et de légumes, plats à base de légumes, soupes et bouillons. • Les Viande-Poissons-Œufs (VPO) et aliments à base de VPO : œufs et plats à base d’œufs, viandes (hors volailles), volailles, charcuterie, poissons, crustacés et mollusques, abats, plats à base de viandes, plats à base de poissons
 
 <!-- p. 204 -->
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 176 / 535 Avril 2017 -->
 
- Les produits céréaliers : pain et panification sèche raffinés et complets ou semi-complets, pâtes, riz, blé et autres céréales raffinées ou complètes et semi-complètes, céréales pour petit déjeuner et barres céréalières
+• Les produits céréaliers : pain et panification sèche raffinés et complets ou semi-complets, pâtes, riz, blé et autres céréales raffinées ou complètes et semi-complètes, céréales pour petit déjeuner et barres céréalières
 
 En raison des fortes disparités de consommation observées entre les enfants de 0 à 11 mois et les enfants de 1 à 10 ans (en particulier en ce qui concerne les aliments infantiles), les contributions des groupes d’aliments vecteurs aux apports nutritionnels sont présentées pour les enfants de 1 à 10 ans en ayant exclu les enfants de 0 à 11 mois.
 
 #### 5.1.12.1 Contributions des groupes d’aliments aux apports nutritionnels chez les enfants de 1 à 10 ans
 
- Groupes d’aliments vecteurs de l’énergie
+▪ Groupes d’aliments vecteurs de l’énergie
 
 Les principaux groupes d’aliments contribuant aux apports énergétiques totaux chez les enfants sont les produits laitiers (19%), les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (17%), les produits céréaliers (15%, dont 7,8% pour les pains raffinés ou complets). Les VPO et aliments à base de VPO contribuent à 12%, les fruits et légumes à 11% et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés à 5,4%. L’ensemble de ces groupes contribue à environ 80% de l’AET.
 
- Groupes d’aliments vecteurs des protéines
+▪ Groupes d’aliments vecteurs des protéines
 
 Le plus gros contributeur à l’apport protéique est le groupe des VPO et aliments à base de VPO avec 34% (dont 11% pour la viande, 7,0% pour les volailles et 5,9% pour la charcuterie). Le deuxième plus gros vecteur de protéines chez les enfants est le groupe des produits laitiers avec 27% (dont 7,2% pour les yaourts et fromages blancs, 6,1% pour le lait, 6,4% pour les boissons chaudes et 5,6% pour les fromages). En dehors de ces deux groupes, les produits céréaliers, les viennoiseries, pâtisseries, gâteaux et biscuits sucrés et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés contribuent respectivement à 11%, 7,3% et 5,6% des apports. L’ensemble de ces groupes contribue à 85% de l’apport total en protéines des enfants de 1 à 10 ans.
 
- Groupes d’aliments vecteurs des glucides et sucres
+▪ Groupes d’aliments vecteurs des glucides et sucres
 
 Les deux premiers groupes vecteurs de glucides sont les produits céréaliers avec 23% (dont 12% pour les pains), et les viennoiseries, pâtisseries, gâteaux et biscuits sucrés avec 18%. Viennent ensuite les produits laitiers (15%) et les fruits et légumes et aliments à base de fruits et légumes (15%).
 
 Ces deux derniers groupes contribuent davantage aux apports en sucres : 26% pour les produits laitiers (dont 9,4% pour les yaourts et fromages blancs, 7,0% pour les boissons chaudes et 5,4% pour le lait) et 25% pour les fruits et légumes, mais essentiellement les fruits (7,8% pour les compotes et fruits au sirop, 7,5% pour les jus de fruits et 7,4% pour les fruits frais et secs). Les viennoiseries, pâtisseries, gâteaux et biscuits sucrés contribuent à hauteur de 16% et les confiseries et chocolat et les BRSA à environ 7% chacun. Au total, tous ces groupes contribuent à environ 80% des apports en sucres chez les enfants.
 
- Groupes d’aliments vecteurs de fibres
+▪ Groupes d’aliments vecteurs de fibres
 
 Deux types d’aliments sont des vecteurs majeurs de fibres chez les enfants : d’une part les fruits et les légumes et aliments à base de fruits et légumes avec 33% (dont 11% pour les légumes, 9,2% pour les fruits et 6,2% pour les compotes) et d’autre part les produits céréaliers avec 19% (dont 10% pour les pains et 6,2% pour les pâtes, riz, blé et autres céréales). Les viennoiseries, pâtisseries, gâteaux et biscuits sucrés contribuent à hauteur de 12%. Les pommes de terre et les plats à base de pomme de terre contribuent collectivement à 10% des apports (environ 5% chacun).
 
- Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
+▪ Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
 
 Cinq groupes contribuant chacun à au moins 5% des apports totalisent ensemble 72% de l’apport lipidique total. Il s’agit des produits laitiers (21%), des viennoiseries, pâtisseries, gâteaux et biscuits sucrés (20%), des VPO et aliments à base de VPO (19%). Les sandwichs, pizzas, tartes, pâtisseries et biscuits salés, et la confiserie et le chocolat contribuent quant à eux respectivement à 6,7% et 5,6% des apports lipidiques.
 
@@ -8244,7 +8244,7 @@ Dans la classe des AGPI, l’acide linoléique (LA) est apporté en premier lieu
 
 Les apports en acides EPA et DHA proviennent respectivement à 71% et 81% des VPO, mais en particulier des poissons (53% pour EPA et 64% pour DHA). Les produits laitiers apportent 5,1% de l’EPA.
 
- Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
+▪ Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
 
 Les produits laitiers contribuent à 58% de l’apport total en calcium : dans le détail, les laits, les yaourts et fromages blancs et les boissons chaudes contribuent à hauteur de 14%-15% chacun, et les fromages à hauteur de 10%. Les fruits et légumes et aliments à base de fruits et légumes contribuent à 6,6% de l’apport en calcium.
 
@@ -8254,7 +8254,7 @@ Les principaux aliments vecteurs de fer sont : les produits laitiers avec 22% (d
 
 Les produits laitiers sont le principal vecteur d’iode (44%), avec dans le détail 14% pour les laits, 12% pour les boissons chaudes et 10% pour les yaourts et fromages blancs. Viennent ensuite les VPO (14%), les produits céréaliers (8,8%), les fruits et légumes (8,3%), et les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (6,3%).
 
- Groupes d’aliments vecteurs de vitamines C, D, B9, B12
+▪ Groupes d’aliments vecteurs de vitamines C, D, B9, B12
 
 Chez les enfants de 1 à 10 ans, la vitamine C est majoritairement apportée par les fruits et légumes et aliments à base de fruits et de légumes (65%), avec dans le détail 23% pour les jus de fruits et de légumes, 18% pour les fruits frais et secs, 9,0% pour les compotes et fruits au sirop et 9% pour les légumes. Les produits laitiers contribuent à 11% (dont 7,2% pour les laits et boissons infantiles) et les produits céréaliers à 5,6% des apports en vitamine C.
 
@@ -8270,25 +8270,25 @@ Les produits laitiers et les VPO sont les deux principaux vecteurs de vitamine B
 
 #### 5.1.12.2 Contributions des groupes d’aliments aux apports nutritionnels chez les adolescents de 11 à 17 ans
 
- Groupes d’aliments vecteurs de l’énergie
+▪ Groupes d’aliments vecteurs de l’énergie
 
 Les principaux groupes d’aliments vecteur d’énergie sont globalement les mêmes chez les adolescents que chez les enfants mais l’ordre de ces groupes diffère quelque peu. Chez les adolescents, les trois premiers groupes sont les produits céréaliers avec 20% (dont 10 % pour le pain), puis les viennoiseries, pâtisseries, gâteaux et biscuits sucrés avec 14% et les VPO et aliments à base de VPO avec 14%. Par rapport aux enfants, les produits laitiers contribuent un peu moins aux apports énergétiques des adolescents (12% vs 19% chez les enfants) et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés un peu plus (9,3% vs 5,4% chez les enfants). Enfin les fruits et légumes et aliments à base de fruits et légumes contribuent à hauteur de 8%.
 
- Groupes d’aliments vecteurs des protéines
+▪ Groupes d’aliments vecteurs des protéines
 
 Tout comme chez les enfants, les VPO et aliments à base de VPO constituent le premier groupe vecteur de l’apport protéique total avec 38% (dont 13% pour les viandes et 11% pour les volailles). Ensuite, les produits laitiers (2ème plus gros vecteur comme chez les enfants) contribuent à 19% des apports en protéines (dont 10% pour le lait et les boissons chaudes). Les produits céréaliers avec 14% (dont 7,8% pour les pains), les sandwichs, pizzas, tartes, pâtisseries et biscuits salés avec 10% et les viennoiseries, pâtisseries, gâteaux et biscuits sucrés avec 6,0% sont les autres principaux groupes vecteurs de protéines. L’ensemble de ces groupes contribue à 87% de l’apport protéique total des adolescents.
 
- Groupes d’aliments vecteurs des glucides et sucres
+▪ Groupes d’aliments vecteurs des glucides et sucres
 
 Les produits céréaliers avec 32% (dont 17% pour les pains et produits de panification sèche raffinés ou complets et 10% pour les pâtes-riz-blé raffinés ou complets) et les viennoiseries et gâteaux avec 15% sont les deux principaux groupes vecteurs de glucides chez les adolescents comme chez les enfants. Viennent ensuite, les fruits et légumes et aliments à base de fruits et légumes (11%), les produits laitiers (8,3%) et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (8,3%).
 
 L’ordre des principaux aliments vecteurs de sucres diffère de celui observé pour les glucides : les fruits et légumes (et en particulier les fruits frais et secs avec 7,2% et les jus de fruits avec 9,4%) sont le premier vecteur de sucres (22%), suivis par les produits laitiers (19%) puis par les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (16%). Les BRSA avec 11% et les confiseries et chocolat avec 10% ont une contribution aux apports en sucres un peu plus importante chez les adolescents de 11 à 17 ans que chez les enfants de 1 à 10 ans (autour 7% chacun).
 
- Groupes d’aliments vecteurs de fibres
+▪ Groupes d’aliments vecteurs de fibres
 
 Comme chez les enfants, les produits céréaliers avec 27% et les fruits et légumes et aliments à base de fruits et légumes avec 26% sont les 2 premiers contributeurs des apports en fibres (plus de la moitié des apports à eux deux) chez les adolescents. Les pommes de terre et plats à base de pommes de terre contribuent collectivement à 13% des apports. Viennent ensuite les viennoiseries, pâtisseries, gâteaux et biscuits sucrés avec 11% et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés avec 10%.
 
- Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
+▪ Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
 
 Chez les adolescents, les VPO et aliments à base de VPO constituent le premier groupe contribuant à l’apport lipidique avec 21% (dont 5,9% pour la viande et 5,6% pour la charcuterie). Les viennoiseries, pâtisseries, gâteaux et biscuits sucrés arrivent en deuxième position avec 18%. Les autres principaux groupes contribuant aux apports totaux en lipides sont les produits laitiers avec
 
@@ -8304,7 +8304,7 @@ Au sein des AGMI, l’acide linoléique (LA) et l’acide alpha-linolénique (AL
 
 Les apports en acides EPA et DHA proviennent en très grande partie des VPO et aliments à base de VPO (74% pour EPA et 83% pour DHA) et plus particulièrement des poissons (respectivement 59% et 69%).
 
- Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
+▪ Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
 
 Les produits laitiers contribuent à la moitié de l’apport total en calcium des adolescents, soit un peu moins que chez les enfants. Les sandwichs, pizzas, tartes, pâtisseries et biscuits salés contribuent à hauteur de 9,1%, les produits céréaliers à 7,8% et les fruits et légumes à 6,5%.
 
@@ -8314,7 +8314,7 @@ Les principaux aliments vecteurs de fer pour les adolescents sont : les produits
 
 Les produits à base de lait sont comme chez les enfants les principaux vecteurs d’iode chez les adolescents, mais avec une place moins importante (34% vs 44% pour les enfants de 1 à 10 ans), avec dans le détail 14% pour les laits, 10% pour les boissons chaudes et 6,7% pour les yaourts et fromages blancs. Viennent ensuite les VPO (16%, dont 5,3% pour les poissons), les produits céréaliers (14%, dont la moitié pour les pâtes, riz, blé et autres céréales raffinées ou complètes ), les fruits et légumes (7,4%), les condiments, herbes, épices et sauces (6,5%), les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (5,8%).
 
- Groupes d’aliments vecteurs de vitamines C, D, B9, B12
+▪ Groupes d’aliments vecteurs de vitamines C, D, B9, B12
 
 Comme chez les enfants, la vitamine C est apportée chez les adolescents aux deux-tiers par les fruits et légumes et aliments à base de fruits et de légumes : 30% pour les jus de fruits et de légumes pour, 18% pour les fruits frais et secs pour 18% et 11% pour les légumes. Les produits céréaliers contribuent à 9,4% et les pommes de terre et autres tubercules et plats à base de pomme de terre à 8,3%.
 
@@ -9425,11 +9425,11 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 
 Les contributions moyennes des 44 groupes d’aliments aux apports énergétiques et nutritionnels des adultes sont présentées de façon exhaustive pour tous les nutriments dans 4 tableaux distincts (énergie et macronutriments, acides gras, vitamines et minéraux) à l’Annexe 17 (apport absolu et pourcentage de l’apport total du nutriment considéré). Néanmoins, un focus est fait ci-dessous pour quelques nutriments d’intérêt : énergie, protéines, glucides, lipides, fibres, sucres, AGS, certains acides gras individuels (LA, ALA, EPA, DHA), certains minéraux (calcium, fer, sel, iode) et certaines vitamines (B9, B12, C, D) en utilisant quelques regroupements.
 
- Groupes d’aliments vecteurs de l’énergie
+▪ Groupes d’aliments vecteurs de l’énergie
 
 Les principaux groupes d’aliments contribuant aux apports énergétiques totaux des adultes sont dans l’ordre : les produits céréaliers (20%), les viandes-poissons-œufs (VPO) et aliments à base de VPO (15%). Ils sont suivis par les fruits et légumes et aliments à base de fruits et légumes (11%), les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (10%), les produits laitiers (9,5%) et les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (7,3%). Les boissons alcoolisées contribuent à 5,0% de l’AET chez les adultes.
 
- Groupes d’aliments vecteurs des protéines
+▪ Groupes d’aliments vecteurs des protéines
 
 Comme chez les enfants et adolescents, les VPO et aliments à base de VPO sont le premier contributeur de protéines (41% au total, dont 15% pour les viandes, 8,2% pour les volailles, 6,1% pour les charcuteries et 5,8% pour les poissons). Les produits céréaliers et les produits laitiers contribuent chacun à 15% des apports. Les principaux autres groupes vecteurs de protéines sont les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (7,6%) et les fruits et légumes et aliments à base de fruits et légumes. Ces groupes contribuent au total à environ 85% de l’apport protéique.
 
@@ -9437,17 +9437,17 @@ Comme chez les enfants et adolescents, les VPO et aliments à base de VPO sont l
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 203 / 535 Avril 2017 -->
 
- Groupes d’aliments vecteurs des glucides et sucres
+▪ Groupes d’aliments vecteurs des glucides et sucres
 
 Les produits céréaliers contribuent à une grande partie de l’apport glucidique des adultes (36%). Viennent ensuite les aliments à base de fruits et légumes (14%) et les viennoiseries, gâteaux et biscuits sucrés (11%), puis les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (6,7%) et les sucres et matières sucrantes (6,0%).
 
 Chez les adultes, les fruits et légumes et aliments à base de fruits et légumes sont le premier groupe vecteur de sucres avec une contribution de 28% aux apports, suivis par les sucres et matières sucrantes (15%), puis par les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (14%). Les produits laitiers contribuent à 10%.
 
- Groupes d’aliments vecteurs de fibres
+▪ Groupes d’aliments vecteurs de fibres
 
 Les fruits et légumes et aliments à base de fruits et légumes contribuent à 36% des apports totaux en fibres chez les adultes. Les produits céréaliers sont quant à eux vecteurs de fibres à hauteur de 27%. Les viennoiseries, pâtisseries, gâteaux et biscuits sucrés ainsi que les sandwichs, pizzas, tartes, pâtisseries et biscuits salés contribuent collectivement à 14% des apports et les pommes de terre et plats à base de pomme de terre, céréales ou légumineuses y contribuent à 10%.
 
- Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
+▪ Groupes d’aliments vecteurs des lipides, AGS, ALA, LA, EPA, DHA
 
 Les six premiers groupes vecteurs de lipides sont : les VPO et aliments à base de VPO (22%), les produits laitiers (15%), les viennoiseries, pâtisseries, gâteaux et biscuits sucrés (12%), les sandwichs, pizzas, tartes, pâtisseries et biscuits salés (8,9%), les fruits et légumes et aliments à base de fruits et légumes (7,3%) et les matières grasses animales (6,6%). Puis viennent les condiments, herbes, épices et sauces avec 5,4%.
 
@@ -9457,7 +9457,7 @@ Au sein des AGPI, l’acide linoléique (LA) et l’acide alpha-linolénique (AL
 
 Les apports en acides EPA et DHA proviennent pour une très grande majorité des VPO (78% pour EPA et 85% pour DHA) et plus particulièrement des poissons (58% pour EPA et 67% pour DHA), puis dans une moindre mesure des crustacés et mollusques (6,0% pour EPA et 3,0% pour DHA) et des plats à base de poissons (environ 5% pour EPA et DHA).
 
- Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
+▪ Groupes d’aliments vecteurs des minéraux : calcium, sel, fer, iode
 
 Les produits laitiers (hors boissons chaudes) contribuent à 38% de l’apport total en calcium des adultes, les fromages arrivant en tête (18%). Les fruits et légumes et aliments à base de fruits et légumes contribuent à 10% des apports en calcium. Trois autres groupes ont une contribution notable aux apports en calcium : les eaux conditionnées avec 8,4%, les sandwichs, pizzas, tartes, pâtisseries et biscuits salés avec 7,9% et les boissons chaudes (7,2%).
 
@@ -9473,7 +9473,7 @@ Les principaux groupes d’aliments vecteurs de fer pour les adultes sont : les 
 
 Les VPO et produits à base de VPO contribuent à 22% des apports en iode chez les adultes (dont 9,2% pour les poissons) et les produits laitiers (hors boissons chaudes) à 20%. Les autres importants vecteurs d’iode sont les fruits et légumes et produits à base de fruits et légumes (12%, dont 6,9% pour les soupes et bouillons), les produits céréaliers (12%, dont 6,4% pour les pains et produits de panification sèche), les boissons chaudes (7,7%) et les condiments, herbes, épices et sauces (6,8%).
 
- Groupes d’aliments vecteurs des vitamines C, D, B9, B12
+▪ Groupes d’aliments vecteurs des vitamines C, D, B9, B12
 
 Les fruits et légumes et leurs dérivés contribuent à 75% des apports totaux en vitamine C des adultes : 31% pour les fruits, 18% pour les légumes, 18% pour les jus de fruits et de légumes et 5,3% pour les soupes et bouillons et le reste par les produits à base de légumes.
 
@@ -9612,7 +9612,7 @@ Test, ajusté sur l’âge, des différences selon la PCS ou le niveau d’étud
 
 ###### 6.1.1.2.1 Fréquence de consommation des prises alimentaires
 
- Régularité des repas principaux
+► Régularité des repas principaux
 
 D’après les rappels/enregistrements de 24 h, les enfants respectent une très grande régularité dans les principaux repas (Figure 31). Ainsi, respectivement 94% [93%-96%] et 96% [94%-97%] d’entre eux prennent tous les jours un déjeuner et un dîner. Le petit-déjeuner est un peu moins systématique puisqu’ils sont 84% [81%-86%] à en prendre un quotidiennement. Le goûter est pris quotidiennement par 62% [59%-65%] des enfants et occasionnellement par 32% [29%-35%].
 
@@ -9642,7 +9642,7 @@ Source : Etude INCA3 (2014-2015), traitement Anses
 
 Figure 31. Fréquence de prise des principaux repas sur les jours étudiés, chez les enfants de 1 à 17 ans (n=1 934, base : rappels/enregistrements de 24 h)
 
- Régularité des prises entre les repas principaux
+► Régularité des prises entre les repas principaux
 
 La prise systématique de collations74 (hors goûter) à différents moments de la journée sur les jours étudiés concerne moins de 15% des enfants : 10% [8%-12%] pour la matinée, 12% [9%-14%] pour l’après-midi et 10% [8%-13%] pour la soirée ou la nuit (Figure 32). Les collations dans la matinée ou l’après-midi sont principalement prises occasionnellement : 50% [47%-54%] pour les collations matinales et 58% [55%-61%] pour les collations de l’après-midi. Il n’est pas dans les habitudes des enfants de consommer quelque chose avant le petit-déjeuner, ni de prendre l’apéritif au déjeuner ou au dîner : respectivement 89% [87%-91%], 84% [82%-86%] et 68% [65%-71%] d’entre eux ne le font jamais. Cependant, ces consommations plus atypiques sont naturellement peu fréquentes sur un petit nombre de jours d’observation.
 
@@ -10073,7 +10073,7 @@ Test des différences selon la région après exclusion de la modalité "ne sait
 
 #### 6.1.1.4 Comparaison à l’étude INCA2 et à d’autres études
 
- Régularité des repas principaux
+► Régularité des repas principaux
 
 Même si la comparaison n’est pas rigoureusement possible avec l’étude INCA2 du fait de l’évolution méthodologique du recueil des consommations (recueil sur deux ou trois jours non consécutifs dans l’étude INCA3 et sur sept jours consécutifs dans l’étude INCA2), la régularité des rythmes alimentaires chez les enfants semble s’être maintenue depuis 2007. La prise systématique des petits-déjeuners, déjeuners et dîners sur un petit nombre de jours (deux ou trois) est même supérieure d’environ 10 points en 2014-2015 par rapport à celle observée en 2006-2007 sur une semaine : respectivement 84%, 94% et 96% dans l’étude INCA3 contre 75% [72%-78%], 87% [85%-89%] et 85% [83%-88%] dans l’étude INCA2.
 
@@ -10085,7 +10085,7 @@ La régularité des trois repas principaux chez les enfants de 12 à 16 ans se r
 
 Un même rythme alimentaire est observé en Belgique en 2014-2015, où environ 90% des enfants de 3 à 9 ans, 83% des enfants de 10 à 13 ans et 65% des adolescents de 14 à 17 ans prennent leurs trois repas principaux au moins 5 jours par semaine. Comme en France, cette régularité est moins fréquente chez les adolescents, en raison d’une plus grande irrégularité des petits-déjeuners (Bel 2015b).
 
- Lieux des repas
+► Lieux des repas
 
 De la même façon, une très grande proximité est observée entre les deux études INCA2 et INCA3 concernant la part des petits-déjeuners, déjeuners et dîners pris hors domicile : elle est respectivement de 6,6% [5,6%-7,7%], 40% [38%-43%] et 10% [9%-12%] dans l’étude INCA3 et de 5,2%, 38% et 11% dans l’étude INCA2. La part des repas pris à la cantine parmi les déjeuners hors domicile est également proche dans les deux études puisque elle était de 63% dans l’étude INCA2 contre 62% [59%-65%] dans l’étude INCA3.
 
@@ -10156,7 +10156,7 @@ Test des différences selon la PCS ou la région : ns (non significatif), * (p<0
 
 ###### 6.1.2.2.1 Fréquence de consommation des prises alimentaires
 
- Régularité des repas principaux
+► Régularité des repas principaux
 
 D’après les rappels de 24h, le modèle traditionnel des trois repas quotidiens reste ancré dans les habitudes de consommation chez les adultes. Ainsi, la part des adultes prenant systématiquement (sur les deux ou trois jours étudiés) un petit-déjeuner est de 81% [78%-84%]. Elle est de 87% [84%-90%] pour le déjeuner et de 92% [90%-93%] pour le dîner (Figure 44). Environ 6 adultes sur 10 prennent également régulièrement un goûter (14% [11%-16%] systématiquement et 47% [44%-51%] occasionnellement).
 
@@ -10188,7 +10188,7 @@ Figure 44. Fréquence de prise des principaux repas sur les jours étudiés,
 
 chez les adultes de 18 à 79 ans (n=2 121, base : rappels de 24 h)
 
- Régularité des prises entre les repas
+► Régularité des prises entre les repas
 
 En dehors des principaux repas, les autres occasions de consommations de la journée recouvrent les apéritifs avant le déjeuner ou le dîner et les collations du matin (avant ou après le petit-déjeuner), de l’après midi et de la soirée ou durant la nuit. La prise systématique de collations en-dehors des principaux repas sur les jours étudiés concerne plus de 3 adultes sur 10 aux différents moments de la journée : 31% [28%-35%] pour la matinée, 35% [32%-37%] pour l’après-midi et 30% [27%-33%] pour la soirée (Figure 45), ce qui est plus élevé que dans la population des enfants. Environ deux tiers des adultes ne prennent jamais rien avant le petit-déjeuner (68% [66%-71%]). Quant à la prise systématique d’un apéritif, elle concerne moins de 5% des adultes. Toutefois, environ la moitié des adultes ont pris un apéritif avant le dîner sur au moins l’un des jours de consommations étudiés (46% [42%-49%]), ce qui est un peu plus fréquent que les apéritifs avant le déjeuner qui concernent 38% [35%-42%] des adultes.
 
@@ -10303,7 +10303,7 @@ Contrairement aux enfants, la régularité des prises alimentaires chez les adul
 
 ###### 6.1.2.3.1 Lieux des différentes prises alimentaires
 
- Lieux des repas principaux
+► Lieux des repas principaux
 
 D’après les rappels de 24 h, les différentes occasions de consommation de la journée (repas principaux ou entre les repas) sont toutes majoritairement prises à domicile. Cependant, la part des consommations à domicile fluctue au cours de la journée et au rythme des activités. Ainsi, au moins 90% des occasions de début de journée (avant le petit-déjeuner et le petit-déjeuner) et de fin de journée (dîner et dans la soirée) sont très naturellement prises à la maison : par exemple seulement 5,7% [4,8%-6,7%] des petits-déjeuners et 11% [10%-13%] des dîners sont consommés hors domicile (Figure 48).
 
@@ -10401,7 +10401,7 @@ selon l’âge, chez les adultes de 18 à 79 ans suivant des études ou exerçan
 
 Source : Etude INCA3 (2014-2015), traitement Anses
 
- Lieux des prises entre les repas
+► Lieux des prises entre les repas
 
 Concernant les lieux des prises hors repas principaux déclarés dans les rappels de 24 h, plus de la moitié des collations de l’après-midi (58% [54%-62%]) et près de trois-quarts des collations du matin (74% [70%-78%]) non prises à domicile le sont sur le lieu de travail (hors cantine) et c’est aussi le cas pour 42% [35%-50%] des goûters. Comparativement aux repas principaux, ces trois types d’occasions sont plus fréquemment pris dehors ou dans les transports (13% [10%-16%] pour les collations du matin, 22% [17%-28%] pour le goûter et 22% [19%-25%] pour les collations de l’après-midi).
 
@@ -10628,7 +10628,7 @@ Concernant la fréquentation des cantines, des différences selon la taille de l
 
 #### 6.1.2.4 Comparaison à l’étude INCA2 et à d’autres études
 
- Régularité des repas principaux
+► Régularité des repas principaux
 
 Même si la comparaison n’est pas rigoureusement possible avec l’étude INCA2 du fait de l’évolution méthodologique, la régularité des rythmes alimentaires semble s’être maintenue depuis 2007 chez les adultes. La prise systématique des petits-déjeuners, déjeuners et dîners observée sur 2 ou 3 jours en 2014-2015 est du même ordre de grandeur (plus de 80%) que celle observée en 2006-2007 sur une semaine. Il semblerait toutefois que l’habitude de prendre un petit-déjeuner tous les jours fléchisse un peu : dans l’étude INCA2, 85% [83%-87%] des adultes prenaient un petit-déjeuner tous les jours de la semaine, alors que ce taux est de 81% [78%-84%] aujourd’hui sur un nombre de jours plus réduit.
 
@@ -10636,7 +10636,7 @@ La persistance d’un rythme alimentaire traditionnel en 3 repas principaux a é
 
 Ce rythme alimentaire basé sur 3 repas principaux se retrouve en Belgique, où 65% des adultes de 18 à 34 ans, 72% des adultes de 35 à 50 ans et 78% des adultes de 51 à 64 ans les prennent au moins 5 jours par semaine (Bel 2015b). Comme en France, le rythme le plus irrégulier concerne les jeunes adultes et les individus ayant un niveau d’étude inférieur ou égal au bac. Cette irrégularité se manifeste principalement par des petits-déjeuners plus souvent sautés, mais aussi par un déjeuner moins systématique pour les individus avec un niveau d’étude inférieur ou égal au bac.
 
- Lieux des repas
+► Lieux des repas
 
 Les résultats concernant les lieux de consommation du déjeuner sont également similaires entre les études INCA2 et INCA3, même si la part du hors domicile est supérieure dans l’étude INCA3 que dans l’étude INCA2 (31% contre 26% d’après le recueil de consommation ; 38% [35%-41%] contre 31% [28%-33%] en semaine d’après les questionnaires auto-administrés).
 
@@ -12490,7 +12490,7 @@ Depuis quelques années, les consommateurs sont devenus de plus en plus soucieux
 
 Compte tenu de la particularité du régime alimentaire des très jeunes enfants, les résultats présentés ne concernent que les enfants de 4 à 17 ans.
 
- Fruits crus
+► Fruits crus
 
 Peu de fruits consommés crus par les enfants de 4 à 17 ans ne subissent aucune préparation (lavage, essuyage ou épluchage) avant d’être mangés (entre 2,3% et 4,8% selon le fruit considéré) (Tableau 131). Une grande majorité des fruits de petites tailles est a minima lavée (80% pour les raisins et fruits de petites tailles à noyaux, 87% pour les fraises et fruits rouges). Pour les fruits de plus grandes tailles, le lavage est un peu moins fréquent (70% pour les pommes et poires, 66% pour les pêches et nectarines) mais ils sont en revanche plus régulièrement essuyés (respectivement 33% et 29%) et/ou épluchés (respectivement 53% et 26%).
 
@@ -12539,7 +12539,7 @@ Le type de préparation est également lié au niveau d’étude102 du représen
 
 Les pratiques de préparation sont également liées à la taille de l’agglomération et la région de résidence. Les fruits sont plus régulièrement lavés lorsqu’ils sont consommés crus par des enfants habitant dans l’agglomération de Paris (81% [72%-88%] pour les pommes et poires, 79% [72%-84%] pour les pêches et nectarines, 87% [81%-91%] pour les raisins et fruits de petites tailles à noyaux, 91% [87%-94%] pour les fraises et fruits rouges) plutôt qu’en milieu rural (respectivement 67% [63%-72%], 59% [53%-64%], 73% [68%-78%] et 83% [79%-87%]) ou dans une agglomération de 20 000 à 99 999 habitants (59% [48%-70%] pour les pommes et poires ; 61% [53%-69%] pour les pêches et nectarines). Des différences similaires sont également observées en fonction de la région : les pommes et poires ainsi que les pêches et nectarines sont plus fréquemment lavées en Ile-de-France (respectivement 79% [72%-85%] et 77% [71%-83%]) que dans les autres régions (pour les pommes et poires : de 64% [57%-71%] à 73% [65%-80%] selon la région ; pour les pêches et nectarines : 58% [51%-64%] dans le Nord-Ouest, 66% [59%-71%] dans le Nord-Est et 62% [55%-68%] dans le Sud-Ouest). De plus, les fraises et fruits rouges mangés crus par les enfants de 4 à 17 ans sont plus souvent essuyés avant d’être consommés en Ile-de-France (20% [13%-29%]) et dans le Nord-Est de la France (21% [14%-29%]) que dans le Sud-Ouest (8,1% [5,2%-12,6%]). Enfin, les enfants (ou leur représentant selon l’âge) habitant dans le Nord-Est de la France indiquent moins fréquemment éplucher les pêches et nectarines (16% [11%-22%]) que ceux vivant dans une autre région (29% [21%-38%] dans le Sud-Ouest, 29% [23%-36%] en Ile-de-France, 30% [23%-38%] dans le Sud-Est et 31% [26%-37%] dans le Nord-Ouest).
 
- Légumes crus
+► Légumes crus
 
 A l’instar des fruits, peu d’enfants (ou leur représentant selon l’âge) déclarent ne jamais préparer les légumes avant de les manger crus (entre 1,4% et 5,3% selon la catégorie de légumes considérée) (Tableau 132). Les légumes sont très souvent lavés avant d’être consommés crus (83% pour les tomates, 46% pour les champignons, 80% pour les salades et 64% pour les concombres et carottes). De même, les concombres et carottes sont majoritairement épluchés avant d’être consommés sans cuisson (69%).
 
@@ -12594,7 +12594,7 @@ Aucune différence significative n’est mise en évidence selon la taille de l�
 
 #### 7.2.1.2 Préparation des fruits et légumes crus chez les adultes de 18 à 79 ans
 
- Fruits crus
+► Fruits crus
 
 Comme chez les enfants, peu d’adultes déclarent ne jamais préparer les fruits avant de les manger crus (entre 3,1% et 7,4% selon le fruit considéré) (Tableau 133). Une grande majorité des individus lave au minimum les fruits de petites tailles avant de les consommer crus (88% pour chacune des deux catégories de fruits). Pour les autres catégories de fruits, le lavage est un peu moins fréquent (66% pour les pommes et poires, 70% pour les pêches et nectarines) mais ils sont en contrepartie plus régulièrement essuyés (32% pour les pommes et les poires, 31% pour les pêches ou les nectarines) et/ou épluchés (52% pour les pommes et les poires, 27% pour les pêches et les nectarines).
 
@@ -12647,7 +12647,7 @@ Le type de préparation est également lié au niveau d’étude106 et à la PCS
 
 La taille de l’agglomération108 et la région de résidence des ménages sont également associées aux pratiques de préparation utilisées. Les adultes résidant en agglomération parisienne et dans des agglomérations de 20 000 à 99 999 habitants déclarent moins souvent essuyer les pêches et nectarines avant de les consommer crues (respectivement 19% [12%-26%] et 25% [19%-31%]) que ceux vivant en milieu rural (33% [27%-40%]) ou dans des agglomérations de plus de 100 000 habitants (36% [31%-41%]). Par ailleurs, les raisins, cerises, abricots et prunes sont plus fréquemment lavés par les individus de 18 à 75 ans habitant en agglomération parisienne (93% [89%-96%]) que ceux résidant dans une agglomération de 20 000 à 99 999 habitants (82% [76%-87%]). En ce qui concerne la région, la préparation varie pour la plupart des catégories de fruits. En effet, la part d’adultes déclarant éplucher les fruits de grandes tailles est plus faible dans le Nord-Est (46% [40%-51%] pour les pommes et poires, 16% [12%-21%] pour les pêches et nectarines) que dans le Sud de la France (respectivement 60% [53%-66%] et 34% [29%-41%] dans le Sud-Est ; 60% [53%-67%] et 35% [29%-41%] dans le Sud-Ouest) et le Nord-Ouest (33% [28%-38%] pour les pêches et nectarines). De plus, les pêches et nectarines sont moins fréquemment lavées par les individus vivant dans l’Ouest de la France (62% [56%-68%] dans le Nord-Ouest et 60% [53%-67%] dans le Sud-Ouest) que ceux résidant en Ile-de-France (78% [71%-84%]) ou dans l’Est de la France (76% [71%-80%] dans le Nord-Est et 74% [69%-79%] dans le Sud-Est). Pour finir, les pommes et poires sont plus régulièrement lavées dans le Nord-Est (72% [68%-77%]) que dans le Sud-Ouest (58% [52%-63%]) et les raisins et fruits de petites taille à noyaux dans le Nord-Ouest (80% [73%-86%]) qu’en Ile-de-France ou dans le Sud-Est (respectivement 93% [89%-96%] et 94% [91%-96%]).
 
- Légumes crus
+► Légumes crus
 
 Comme pour les fruits, peu d’adultes déclarent ne jamais préparer les légumes avant de les manger crus (entre 1,0% et 3,6% selon la catégorie de légumes considérée) (Tableau 134). Les légumes sont très souvent lavés avant d’être consommés sans cuisson : 90% des individus déclarent laver les tomates, 63% les champignons, 96% les salades et 65% les concombres et carottes. De même, une grande majorité des individus indique éplucher les concombres et carottes avant de les consommer crus (75%).
 
@@ -12706,7 +12706,7 @@ Pour finir, les pratiques de préparation utilisées varient avec la taille de l
 
 #### 7.2.2 Préparation des fruits et légumes cuits
 
- Fruits cuits
+► Fruits cuits
 
 Comme pour les fruits mangés crus, très peu de ménages déclarent ne jamais préparer les fruits avant de les manger cuits (entre 1,3% et 3,4% selon le fruit considéré) (Tableau 135). Le lavage des fruits reste une pratique couramment effectuée (64% pour les fraises et fruits rouges, 63% pour les raisins et petits fruits à noyaux, 46% pour les pêches et nectarines et 56% pour les pommes et poires), de même que l’épluchage pour certaines catégories de fruits (59% pour les pommes et poires et 26% pour les pêches et nectarines).
 
@@ -12763,7 +12763,7 @@ La fréquence d’épluchage des pommes et poires augmente avec le niveau d’é
 
 Par ailleurs, les pratiques de préparation utilisées varient selon la taille de l’agglomération114 et la région de résidence des ménages L’essuyage des pommes est moins fréquent chez les ménages résidant dans l’agglomération parisienne (14% [10%-18%]) que chez ceux vivant dans une agglomération de plus de 100 000 habitants (26% [21%-31%]) ou en milieu rural (24% [19%-28%]). De même, un nombre plus faible de ménages indiquent essuyer les pommes et poires en Ile-de-France que dans l’Est (15% [11%-19%] contre 27% [20%-33%] dans le Sud-Est et 27% [22%-32%] dans le Nord Est). Enfin, le lavage des fruits de grandes tailles est une pratique beaucoup plus répandue chez les ménages vivant dans le Nord-Est (63% [59%-66%] pour les pommes et poires, 52% [47%-56%] pour les pêches et nectarines) que chez ceux vivant en Ile-de-France (51% [44%-58%] pour les pommes et poires) et dans le Sud-Ouest (39% [34%-44%] pour les pêches et nectarines).
 
- Légumes cuits
+► Légumes cuits
 
 Pour les légumes mangés cuits, la part de lavage reste sensiblement la même que lorsqu’ils sont destinés à être mangés cru : 88% des ménages indiquent laver les tomates, aubergines, poivrons et courgettes ; 62% les champignons ; 84% les choux et poireaux ; 72% les concombres, carottes et pommes de terre.
 
@@ -13410,7 +13410,7 @@ Source : Etudes INCA2 (2006-2007) et INCA3 (2014-2015), traitement Anses
 
 Lors de la visite à domicile, l’enquêteur a relevé la DLC des produits frais et pré-emballés présents dans le réfrigérateur. Ces produits appartiennent à 9 catégories différentes :
 
- les yaourts, fromages blancs et desserts lactés ;  le beurre, la margarine et la crème fraiche ;  le fromage frais type tartare, feta ou mozzarella ;  le lait cru ou pasteurisé ; les produits de charcuterie cuite (jambon, pâté, rillettes, etc.) ;  les produits de charcuterie crue (saucisses, bacon, lardons, etc.) ;  les plats préparés prêts à consommer (taboulé, salade piémontaise, salade de pâtes, etc.) ;  les produits de la mer pré-emballés (surimi, tarama, saumon, harengs, etc.) ;  les fruits et légumes de 4ème gamme (salade en sachet, etc.).
+− les yaourts, fromages blancs et desserts lactés ; − le beurre, la margarine et la crème fraiche ; − le fromage frais type tartare, feta ou mozzarella ; − le lait cru ou pasteurisé ; les produits de charcuterie cuite (jambon, pâté, rillettes, etc.) ; − les produits de charcuterie crue (saucisses, bacon, lardons, etc.) ; − les plats préparés prêts à consommer (taboulé, salade piémontaise, salade de pâtes, etc.) ; − les produits de la mer pré-emballés (surimi, tarama, saumon, harengs, etc.) ; − les fruits et légumes de 4ème gamme (salade en sachet, etc.).
 
 Pour chacune des catégories, la DLC d’un seul produit choisi au hasard a été relevée. Afin de regarder les différences entre ce qui a été déclaré dans le questionnaire auto-administré et ce qui a été relevé dans les réfrigérateurs, seuls les résultats concernant le jambon (cuit ou cru), le saumon fumé ou le beurre et la margarine sont présentés par la suite. Compte tenu du fait que les
 
@@ -15829,7 +15829,7 @@ La connaissance du repère sur l’activité physique ne varie ni en fonction du
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 391 / 535 Avril 2017 -->
 
- Comparaison à d’autres études
+► Comparaison à d’autres études
 
 Dans le Baromètre santé nutrition 2008, les 55 à 75 ans étaient également plus nombreux que les générations plus jeunes (les 18 à 54 ans) à citer une durée et une fréquence d’activité physique correspondant aux recommandations du PNNS (Escalon, Beck, et Vuillemin 2012). Toutefois, bien que les analyses aient été conduites sur des tranches d’âge légèrement différentes, dans l’étude INCA3, les proportions d’individus connaissant le repère sur l’activité physique étaient plus élevées, quelle que soit la tranche d’âge. Dans le Baromètre santé nutrition 2008, ils étaient 57% des 18 à 54 ans et 74% des 55 à 75 ans à connaître le repère du PNNS, tandis qu’ils étaient respectivement 64%, 72% et 87% chez les 18 à 44 ans, 45 à 64 ans et 65 à 79 ans dans l’étude INCA3.
 
@@ -16028,7 +16028,7 @@ Les taux de surpoids et d’obésité observés dans l’étude INCA3 chez les e
 
 Les taux de surpoids et d’obésité dans l’étude INCA3 sont du même ordre de grandeur que ceux estimés dans les études menées en milieu scolaire entre 2007 et 2009 :
 
- chez les enfants de 5 à 6 ans, ils sont respectivement de 6,3% [4,0%-9,8%] et 7,3% [3,8%-13,8%] dans l’étude INCA3, contre 8,4% et 3,5% dans l’étude menée en 2012-2013 chez des élèves de grande section de maternelle (Chardon, Guignon, et de Saint Pol 2015);  chez les enfants de 7 à 9 ans, ils sont respectivement de 12% [9%-16%] et 4,1% [2,5%-6,8%] dans l’étude INCA3, contre 13% et 2,8% dans l’étude menée en 2007 chez des élèves de CE1-CE2 (Salanave et al. 2009) ;  chez les enfants de 10 à 11 ans, ils sont respectivement de 15% [11%-22%] et 4,8% [2,3%-9,9%]) dans l’étude INCA3, contre 15% et 4% dans l’étude menée en 2007-2008 chez des élèves de CM2 (Chardon et al. 2013);  chez les enfants de 14 à 15 ans, ils sont de respectivement de 16% [12%-22%] et 3,7% [2,0%-6,8%] dans l’étude INCA3, contre 14% et 3,9% dans l’étude menée en 2008-2009 chez des élèves de troisième (Chardon et al. 2014).
+• chez les enfants de 5 à 6 ans, ils sont respectivement de 6,3% [4,0%-9,8%] et 7,3% [3,8%-13,8%] dans l’étude INCA3, contre 8,4% et 3,5% dans l’étude menée en 2012-2013 chez des élèves de grande section de maternelle (Chardon, Guignon, et de Saint Pol 2015); • chez les enfants de 7 à 9 ans, ils sont respectivement de 12% [9%-16%] et 4,1% [2,5%-6,8%] dans l’étude INCA3, contre 13% et 2,8% dans l’étude menée en 2007 chez des élèves de CE1-CE2 (Salanave et al. 2009) ; • chez les enfants de 10 à 11 ans, ils sont respectivement de 15% [11%-22%] et 4,8% [2,3%-9,9%]) dans l’étude INCA3, contre 15% et 4% dans l’étude menée en 2007-2008 chez des élèves de CM2 (Chardon et al. 2013); • chez les enfants de 14 à 15 ans, ils sont de respectivement de 16% [12%-22%] et 3,7% [2,0%-6,8%] dans l’étude INCA3, contre 14% et 3,9% dans l’étude menée en 2008-2009 chez des élèves de troisième (Chardon et al. 2014).
 
 Par rapport aux Enquêtes Santé et Protection Sociale (ESPS) menées en 2010 et 2012 (Dourgnon, Guillaume, et Rochereau 2012, Célant, Guillaume, et Rochereau 2014), les taux de surpoids et d’obésité sont du même ordre de grandeur dans l’étude INCA3 : 13% [11%-15%] des enfants de 0 à 14 ans dans l’étude INCA3 sont en surpoids contre 12% dans l’ESPS de 2012 ; environ 4% souffrent d’obésité dans les 2 études.
 
@@ -16239,15 +16239,15 @@ Le NAP est défini en 3 classes : faible, modéré et élevé. Les seuils entre 
 
 \153. Le NAP n’a pas été évalué de la même manière selon les questions posées en fonction de l’âge des participants :
 
- Pour les enfants de 3 à 10 ans ayant été à l’école, à la crèche ou chez la nourrice pendant la semaine précédant l’interview :
+• Pour les enfants de 3 à 10 ans ayant été à l’école, à la crèche ou chez la nourrice pendant la semaine précédant l’interview :
 
 o Les questions concernent la fréquence des jeux en plein air, la participation à des cours d’éducation physique et sportive (EPS) à l’école, le nombre de jours de sport en dehors de l’école, et le moyen de transport utilisé pour se rendre à l’école. o Le NAP est défini comme :
 
- faible si le nombre de jours d’activité physique (EPS154, plein air, sport) est inférieur ou égal à 2 et que le moyen de transport utilisé pour se rendre à l’école est passif (voiture ou transport en commun) ;  élevé si le nombre de jours d’activité physique (EPS, plein air, sport) est supérieur ou égal à 5 et que le moyen de transport utilisé pour se rendre à l’école est actif (à pied, en vélo, trottinette, etc.) ;  modéré pour toute autre situation intermédiaire.  Pour les enfants de 3 à 10 ans non scolarisés, en vacances ou malades pendant la semaine précédant l’interview :
+▪ faible si le nombre de jours d’activité physique (EPS154, plein air, sport) est inférieur ou égal à 2 et que le moyen de transport utilisé pour se rendre à l’école est passif (voiture ou transport en commun) ; ▪ élevé si le nombre de jours d’activité physique (EPS, plein air, sport) est supérieur ou égal à 5 et que le moyen de transport utilisé pour se rendre à l’école est actif (à pied, en vélo, trottinette, etc.) ; ▪ modéré pour toute autre situation intermédiaire. • Pour les enfants de 3 à 10 ans non scolarisés, en vacances ou malades pendant la semaine précédant l’interview :
 
 o Les questions concernent le nombre de jours de sport en dehors de l’école et la perception du degré d’activité de l’enfant par son représentant155. o Le NAP est défini comme :
 
- faible si le nombre de jours d’activité physique est inférieur ou égal à 2 ;
+▪ faible si le nombre de jours d’activité physique est inférieur ou égal à 2 ;
 
 [^153]: 153 http://www.who.int/dietphysicalactivity/factsheet_recommendations/fr/ : « Les enfants et jeunes gens âgés de 5 à 17 ans devraient accumuler au moins 60 min par jour d’activité physique d’intensité modérée à soutenue ; les adultes âgés de 18 à 64 ans devraient pratiquer au moins, au cours de la semaine, 150 min d’activité d’endurance d’intensité modérée ou au moins 75 min d’activité d’endurance d’intensité soutenue, ou une combinaison équivalente d’activité d’intensité modérée et soutenue ».
 
@@ -16259,17 +16259,17 @@ o Les questions concernent le nombre de jours de sport en dehors de l’école e
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 408 / 535 Avril 2017 -->
 
- élevé si le nombre de jours d’activité physique est supérieur ou égal à 5 ;  modéré pour toute autre situation intermédiaire.  Pour les adolescents de 11 à 17 ans, le questionnaire YRBS (Youth Risk Behavior Survey) a permis de recueillir la fréquence des activités physiques modérées156 (durant au moins 60 min par jour157) et intenses158 (durant au moins 40 min par jour) pendant la semaine précédente. Le NAP est défini comme :
+▪ élevé si le nombre de jours d’activité physique est supérieur ou égal à 5 ; ▪ modéré pour toute autre situation intermédiaire. • Pour les adolescents de 11 à 17 ans, le questionnaire YRBS (Youth Risk Behavior Survey) a permis de recueillir la fréquence des activités physiques modérées156 (durant au moins 60 min par jour157) et intenses158 (durant au moins 40 min par jour) pendant la semaine précédente. Le NAP est défini comme :
 
 o faible si l’adolescent pratique une activité physique modérée ou intense moins de 5 fois par semaine et pratique une activité physique intense moins de 3 fois par semaine ; o élevé si l’adolescent pratique une activité physique modérée ou intense tous les
 
-jours, ou pratique une activité physique intense au moins 5 fois par semaine ; o modéré pour toute autre une situation intermédiaire.  Pour les adultes de 18 à 79 ans, le questionnaire RPAQ (Recent Physical Activity Questionnaire) a permis de recueillir des informations sur le type d’activité physique réalisée au travail, le mode de transport utilisé pour se rendre au travail, ainsi que les activités domestiques et de loisirs. Selon leur MET159, l’ensemble de ces activités sont classées en « activité physique modérée » (3 à 5,99 METs) ou « activité physique intense » (>=6 METs). Ceci permet d’évaluer la fréquence et la durée des activités modérées et intenses, et ainsi le nombre total de METs dépensés au cours de ces activités.
+jours, ou pratique une activité physique intense au moins 5 fois par semaine ; o modéré pour toute autre une situation intermédiaire. • Pour les adultes de 18 à 79 ans, le questionnaire RPAQ (Recent Physical Activity Questionnaire) a permis de recueillir des informations sur le type d’activité physique réalisée au travail, le mode de transport utilisé pour se rendre au travail, ainsi que les activités domestiques et de loisirs. Selon leur MET159, l’ensemble de ces activités sont classées en « activité physique modérée » (3 à 5,99 METs) ou « activité physique intense » (>=6 METs). Ceci permet d’évaluer la fréquence et la durée des activités modérées et intenses, et ainsi le nombre total de METs dépensés au cours de ces activités.
 
 o Le NAP est défini comme modéré pour :
 
- au moins 3 jours avec une activité physique intense pendant au moins 25 min/jour en moyenne ou,  au moins 5 jours avec une activité physique modérée pendant au moins 30 min/jour en moyenne ou,  au moins 5 jours avec une activité physique modérée ou intense, jusqu’à atteindre un minimum de 600 METs-minute par semaine. o Le NAP est défini comme élevé pour :
+▪ au moins 3 jours avec une activité physique intense pendant au moins 25 min/jour en moyenne ou, ▪ au moins 5 jours avec une activité physique modérée pendant au moins 30 min/jour en moyenne ou, ▪ au moins 5 jours avec une activité physique modérée ou intense, jusqu’à atteindre un minimum de 600 METs-minute par semaine. o Le NAP est défini comme élevé pour :
 
- au moins 3 jours avec une activité physique intense, jusqu’à atteindre un minimum de 1 500 METs-minute par semaine ou,  au moins 1 fois par jour d’activité physique modérée ou intense, jusqu’à atteindre un minimum de 3 000 METs-minute par semaine. o Le NAP faible est défini par toute autre situation.
+▪ au moins 3 jours avec une activité physique intense, jusqu’à atteindre un minimum de 1 500 METs-minute par semaine ou, ▪ au moins 1 fois par jour d’activité physique modérée ou intense, jusqu’à atteindre un minimum de 3 000 METs-minute par semaine. o Le NAP faible est défini par toute autre situation.
 
 Afin d’éviter de sous-estimer le NAP, celui-ci n’a pas été calculé pour les individus pour lesquels les données du questionnaire n’étaient que partiellement renseignées. Celui-ci n’a donc pas été estimé pour 13 enfants de 3 à 17 ans et 108 adultes de 18 à 79 ans.
 
@@ -16365,7 +16365,7 @@ d’agglomération, chez les enfants de 3 à 10 ans (n=1 133)
 
 #### 10.1.2.3 Comparaison à l’étude INCA2 et à d’autres études
 
- Chez les enfants de 3 à 14 ans
+► Chez les enfants de 3 à 14 ans
 
 Le NAP observé dans l’étude INCA3 est similaire à celui observé dans l’étude INCA2 (Tableau 207) : 18% des enfants de 3 à 10 ans et 34% des adolescents de 11 à 14 ans avaient un NAP élevé dans l’étude INCA2, contre 22% et 38% respectivement dans l’étude INCA3.
 
@@ -16393,7 +16393,7 @@ Tableau 207. Niveau d’activité physique (% et IC à 95%) dans l’étude INCA
 
 Chez les enfants de 3 à 10 ans, dans l’étude ENNS (USEN 2007), la seule autre étude nationale disponible, le NAP des enfants n’a pas été évaluée dans sa globalité mais décrite de façon segmentée (activités de plein air, extrascolaires, scolaires, modes de transport pour aller à l’école). Les résultats ont montré que :
 
- 35% des enfants de 3 à 10 ans pratiquent quotidiennement, les jours "entiers" d’école (lundi, mardi, jeudi, vendredi), des jeux de plein air, et 39% n’en pratiquent jamais (contre 36% dans l’étude INCA3, Annexe 25) ;  67% pratiquent une activité sportive en dehors de l’école, contre 49% dans l’étude INCA3 ;  plus de 80% ont suivi un cours d’EPS la semaine précédente, comme dans l’étude INCA3 ;  environ 40 % utilisent un mode de transport actif (marche, vélo, ou trottinette) pour se rendre à l'école (44% dans l’étude INCA3).
+• 35% des enfants de 3 à 10 ans pratiquent quotidiennement, les jours "entiers" d’école (lundi, mardi, jeudi, vendredi), des jeux de plein air, et 39% n’en pratiquent jamais (contre 36% dans l’étude INCA3, Annexe 25) ; • 67% pratiquent une activité sportive en dehors de l’école, contre 49% dans l’étude INCA3 ; • plus de 80% ont suivi un cours d’EPS la semaine précédente, comme dans l’étude INCA3 ; • environ 40 % utilisent un mode de transport actif (marche, vélo, ou trottinette) pour se rendre à l'école (44% dans l’étude INCA3).
 
 Selon l’ENNS, 60 % des adolescents de 11 à 14 ans pratiquaient plus de 150 min d’activité modérée ou intense par semaine. Selon la dernière enquête Health Behaviour in School-aged Children (HBSC), en France, 6 à 9% des garçons et 17 à 21% des filles de 11 à 13 ans pratiquaient quotidiennement une activité d’intensité modérée d’au moins 60 min. Au niveau mondial, toujours d’après l’étude HBSC (Currie et al. 2012), 19% des garçons de 11 ans et 28% des filles du même âge pratiquaient quotidiennement une activité d’intensité modérée d’au moins 60 min avec une variation allant de 7% (Italie) à 31% (Irlande) chez les garçons et de 10% (Italie) à 43% (Irlande) chez les filles. De plus, chez les enfants de 13 ans, 13% des garçons et 24% des filles pratiquaient quotidiennement une activité d’intensité modérée d’au moins 60 min, avec une variation allant de 5% (Italie) à 20% (Irlande) chez les garçons et de 10% (Italie) à 36% (Irlande) chez les filles.
 
@@ -16403,7 +16403,7 @@ Enfin, dans la dernière enquête de consommation alimentaire belge (Bel et al. 
 <!-- entete-page: Anses  rapport d’expertise collective Saisine 2014-SA-0234 « Etude INCA3 » -->
 <!-- pied-page: page 413 / 535 Avril 2017 -->
 
- Chez les adolescents de 15 à 17 ans
+► Chez les adolescents de 15 à 17 ans
 
 Les questionnaires étant différents entre les études INCA2 (IPAQ - International Physical Activity Questionnaire) et INCA3 (YRBS) pour les plus de 14 ans, une comparaison des résultats est donc difficile. Pour rappel, dans l’étude INCA2, la proportion d’adolescents de 15 à 17 ans pratiquant une activité favorable à la santé (score élevé de l’IPAQ) était de 43% (63% pour les garçons et 24% pour les filles).
 
@@ -16766,7 +16766,7 @@ Néanmoins, il convient de noter que le questionnaire a évolué entre les deux 
 <!-- tableau id=p451-t532 pages=451 -->
 Tableau 217. Temps d’écran (min/j) chez les adultes de 18 à 79 ans dans l’étude INCA2 (2006-2007)
 
-|  |  | Temps écran (min/jour) ( ET) › Moy. | Temps écran (min/jour) ( ET) › ET | Temps écran (min/jour) ( ET) › Test INCA2 vs INCA3 |
+|  |  | Temps écran (min/jour) (± ET) › Moy. | Temps écran (min/jour) (± ET) › ET | Temps écran (min/jour) (± ET) › Test INCA2 vs INCA3 |
 | --- | --- | --- | --- | --- |
 | 18 à 44 ans | Hommes | 243,3 | 8,8 | *** |
 | › | Femmes | 203,9 | 6,5 | *** |
@@ -17101,7 +17101,7 @@ Dans l’étude INCA3, avec la méthode d’identification recommandée par l’
 
 #### 11.2.3.2 Estimation des apports nutritionnels
 
- Incertitude liée à la table de composition nutritionnelle
+► Incertitude liée à la table de composition nutritionnelle
 
 Les apports nutritionnels ont été estimés en combinant les données de consommation et les données de composition nutritionnelle issues de la table Ciqual 2016. Selon les aliments et les constituants nutritionnels, les sources de données utilisées pour la composition nutritionnelle peuvent être de nature très variable, de sorte que les teneurs nutritionnelles des aliments peuvent être sur ou sous-estimées, sans qu'un biais systématique dans un sens puisse être privilégié.
 
@@ -17115,7 +17115,7 @@ Pour combler les valeurs de composition manquantes, l'utilisation des teneurs mo
 
 Au final, les teneurs nutritionnelles des aliments génériques peuvent être sur ou sous-estimées, sans qu'un biais systématique dans un sens puisse être privilégié.
 
- Incertitude liée à l'appariement INCA3-Ciqual
+► Incertitude liée à l'appariement INCA3-Ciqual
 
 De manière à réduire autant que possible les incertitudes liées à l’appariement, lorsque les individus ne pouvaient décrire les aliments consommés que de façon très générale, des « aliments moyens » ont été créés (ex : sauce chaude). La composition de ces aliments moyens a été obtenue en pondérant les compositions des aliments de même type précisément décrits dans l’étude par leur consommation observée dans l’étude. Pour ces aliments moyens, se cumulent donc les incertitudes liées à la composition des aliments contributeurs et les incertitudes liées à leurs consommations.
 
@@ -17131,7 +17131,7 @@ A terme, cette incertitude sur le poids peut également conduire à sous-estimer
 
 #### 11.2.3.4 Incertitudes liées aux tests statistiques
 
- Multiplicité des tests statistiques
+► Multiplicité des tests statistiques
 
 Dans plusieurs parties du rapport, des tests statistiques ont été réalisés simultanément au moment du croisement avec les variables de stratification. Par exemple, respectivement 44 et 54 tests simultanés ont été réalisés pour les parties relatives aux consommations alimentaires (44 groupes d’aliments) et aux apports nutritionnels (54 nutriments). La multiplicité des tests statistiques augmente le risque de conclure à une différence significative de la variable d’intérêt entre les sous-populations définies par les modalités de la variable de stratification alors que cette différence n’existe pas. A titre d’exemple, pour 44 tests simultanés indépendants sur les groupes d’aliments et un risque de première espèce fixé à 5% pour chaque test, il est possible d’obtenir deux tests significatifs par erreur (=44*0,05) du simple fait du hasard. Le risque global de première espèce (risque de conclure à tort à un effet de la variable de stratification sur les consommations alimentaires dans leur ensemble) est alors de 90% (=1-(1-0,05)44) au lieu de 5%. Pour maintenir le risque global de première espèce à 5%, il est possible de corriger le risque de première espèce appliqué à chaque test individuel. Avec la méthode de Bonferroni, cette correction s’obtient en divisant le risque de première espèce initial par le nombre de tests réalisés. Pour les consommations alimentaires, cela correspondrait donc à un risque de 0,1% (=0,05/44) pour chaque groupe d’aliments. Néanmoins, cette méthode simple ne s’applique pas si les tests individuels ne sont pas indépendants, ce qui est le cas pour les consommations alimentaires ou les apports nutritionnels.
 
@@ -17141,7 +17141,7 @@ Dans plusieurs parties du rapport, des tests statistiques ont été réalisés s
 
 De plus, l’inflation du risque global n’est gênante dans l’interprétation des résultats que si un seul test significatif est jugé suffisant pour conclure à un effet de la variable de stratification sur la variable d’intérêt. Or, dans le rapport sont décrits uniquement les effets des variables de stratification lorsqu’ils sont observés sur plusieurs modalités différentes de la variable d’intérêt (ex : groupes d’aliments ou nutriments). Pour ces raisons, il a été décidé de ne pas appliquer de correction du risque global de première espèce lors de tests statistiques multiples dans le cadre de ce rapport.
 
- Effet de la correction de la non-réponse sur la variance
+► Effet de la correction de la non-réponse sur la variance
 
 L’incertitude liée aux tests statistiques dépend également de leur puissance, c’est-à-dire de leur capacité (en termes de probabilité) à détecter une différence significative entre des sous-populations de l’échantillon de l’étude, étant donné qu’une différence existe dans la population cible. Cette puissance dépend de plusieurs paramètres, dont la variabilité ou la fréquence de l’effet recherché dans la population cible : la puissance diminue lorsque la variance de l’effet étudié dans la population est élevée ou lorsque sa fréquence d’apparition est faible. Or, cette variance est influencée par le plan d’échantillonnage mis en œuvre dans l’étude utilisant, d’une part plusieurs degrés de sondage (unité géographique, logement, individu) et, d’autre part une stratification (région et taille d’agglomération). Ces deux techniques ont une influence contraire sur la variance des estimateurs : si l’utilisation de plusieurs degrés augmente la variance des estimateurs, la stratification la réduit. Par conséquent, il reste difficile d’évaluer dans quelle mesure le plan de sondage mis en œuvre dans l’étude INCA3 diminue ou augmente la puissance des tests statistiques réalisés à partir des données de l’étude.
 

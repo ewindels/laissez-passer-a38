@@ -4182,13 +4182,13 @@ L’application de cette exonération suppose la réunion des conditions suivant
 
 - la société mère bénéficiaire doit :
 
- être assujettie à un impôt équivalent à l’IS ;
+• être assujettie à un impôt équivalent à l’IS ;
 
- avoir son siège dans un État membre de l’Union européenne ou dans
+• avoir son siège dans un État membre de l’Union européenne ou dans
 
 un État partie à l’accord sur l’EEE ayant conclu avec la France une convention d’assistance administrative contre la fraude et l’évasion fiscales ;
 
- détenir au moins 10 % du capital de la société distributrice depuis au
+• détenir au moins 10 % du capital de la société distributrice depuis au
 
 moins deux ans, taux ramené à 5 % si la société mère est dans l’impossibilité d’imputer la retenue à la source, notamment du fait d’une exonération dans son État.
 
@@ -6981,11 +6981,11 @@ Le suramortissement est réservé aux navires armés au commerce qui remplissent
 
 - avoir une présence minimale dans les eaux françaises :
 
- les escales faites dans les ports français correspondent à plus de
+• les escales faites dans les ports français correspondent à plus de
 
 30 % du nombre d’escales ;
 
- ou la durée de navigation dans la zone économique exclusive
+• ou la durée de navigation dans la zone économique exclusive
 
 française correspond à plus de 30 % du temps de navigation.
 
@@ -7064,11 +7064,11 @@ Ce suramortissement, qui permet de déduire du résultat une fraction du prix de
 
 - de nouveaux véhicules deviennent éligibles ou bénéficient d’un dispositif majoré :
 
- le taux du suramortissement pour les véhicules dont le PTAC est d’au
+• le taux du suramortissement pour les véhicules dont le PTAC est d’au
 
 moins 16 tonnes passe de 40 % à 60 % ;
 
- un suramortissement de 20 % est introduit au bénéfice des véhicules
+• un suramortissement de 20 % est introduit au bénéfice des véhicules
 
 dont le PTAC est égal ou supérieur à 2,6 tonnes et inférieur à 3,5 tonnes, catégorie visant les véhicules utilitaires légers ;
 
@@ -18150,7 +18150,7 @@ En application du 1° du I de l’article L. 621-5-3 du CMF, une contribution es
 
 Aux alinéas 4 à 7, sont explicités les trois types de déclarations concernées : déclaration de franchissement de seuil, déclaration d’intention, déclaration de clause d’une convention d’actionnaires (également dite « pacte d’actionnaires »). Ce droit ne serait plus exigible le jour « du dépôt du document » mais le jour « de la publication de la déclaration » de l’AMF.
 
- La suppression du droit lié à l’introduction en bourse s’accompagne
+• La suppression du droit lié à l’introduction en bourse s’accompagne
 
 d’une révision des droits sur certains produits financiers
 
@@ -18169,7 +18169,7 @@ de 150 euros par tranche, entrent désormais dans les opérations redevables du 
 
 Les alinéas 14 et 15 prévoient des ajustements rédactionnels tirant la conséquence du remplacement de la procédure de garantie de cours par celle de l’offre publique simplifiée.
 
- Les contributions dues au titre des opérations de capital sont
+• Les contributions dues au titre des opérations de capital sont
 
 recentrées sur les plus gros émetteurs
 
@@ -18183,7 +18183,7 @@ Les évolutions décrites ci-dessus devraient rendre l’accès aux marchés des
 
 ## b. La réforme des droits et contributions dues par les acteurs financiers
 
- L’augmentation du plafond des droits dus par les intermédiaires
+• L’augmentation du plafond des droits dus par les intermédiaires
 
 en biens divers
 
@@ -18194,7 +18194,7 @@ Les alinéas 11 et 12 réforment les contributions dues par les intermédiaires 
 <!-- p. 659 -->
 <!-- entete-page: — 659 — -->
 
- La contribution des prestataires de services d’investissements ne
+• La contribution des prestataires de services d’investissements ne
 
 dépendra plus de leur niveau d’activité…
 
@@ -18208,7 +18208,7 @@ Pour les sociétés européennes habilitées à fournir en libre établissement 
 
 Les trois alinéas permettent également de préciser que la contribution n’est pas due pour les sociétés proposant des services connexes autres que la tenue de compte-conservation d’instruments financiers.
 
- … une exception étant maintenue pour la gestion d’actifs pour le
+• … une exception étant maintenue pour la gestion d’actifs pour le
 
 compte de tiers
 
@@ -18218,7 +18218,7 @@ La rédaction issue de l’alinéa 26 permet de restreindre cette contribution a
 
 Cette contribution demandée aux seules sociétés françaises habilitées à la gestion de portefeuille pour le compte de tiers dépend de l’encours des actifs gérés, multiplié par un taux fixé par décret qui ne peut excéder 0,015 pour mille. La contribution ne peut être inférieure à 1 500 euros.
 
- Les contributions des sociétés de gestion sont précisées et
+• Les contributions des sociétés de gestion sont précisées et
 
 étendues
 
@@ -18237,7 +18237,7 @@ Par ailleurs, si ces sociétés de gestion sont habilitées à fournir, en Franc
 
 La réforme des contributions dues par les acteurs financiers permet ainsi d’aligner en partie les contributions dues par les sociétés françaises et les succursales françaises des sociétés européennes au titre du financement du régulateur financier.
 
- Les contributions des autres acteurs sont adaptées
+• Les contributions des autres acteurs sont adaptées
 
 Les alinéas 31 à 35 proposent quant à eux une réforme des contributions pesant sur différents acteurs financiers.
 

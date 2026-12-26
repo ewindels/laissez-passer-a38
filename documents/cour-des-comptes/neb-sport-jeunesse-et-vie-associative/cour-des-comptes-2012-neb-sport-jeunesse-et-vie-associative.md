@@ -331,7 +331,7 @@ Au cours de l’automne, des dialogues de gestion sont également tenus avec les
 
 La circulaire de la direction du budget en date du 2 décembre 2011 fixe à 6 % le taux de mise en réserve des crédits sur les dotations hors titre 2.
 
- Pour le programme 219 -  Sport, en 2012, le montant de la réserve de précaution initiale s’est établi à 10,35 M€ en AE et à 10,54 M€ en CP, soit 4,1 % des crédits de la LFI.
+• Pour le programme 219 -  Sport, en 2012, le montant de la réserve de précaution initiale s’est établi à 10,35 M€ en AE et à 10,54 M€ en CP, soit 4,1 % des crédits de la LFI.
 
 Ce pourcentage, inférieur à la norme de 6 % pour les crédits hors titre 2, s’explique par les raisons suivantes :
 
@@ -341,7 +341,7 @@ Ce pourcentage, inférieur à la norme de 6 % pour les crédits hors titre 2, s�
 
 Il s’est ajouté à la constitution de la réserve un gel de crédits au titre du Fonds Etat exemplaire pour un montant de 0,03 M€ (AE=CP).
 
- Pour le programme 163 - Jeunesse et vie associative, le montant de la réserve de précaution initiale s’est établi à 13,48 M€ sur les 229,97 M€ alloués en LFI 2012 (AE=CP), dont 0,01 M€ (en AE et CP) au titre du Fonds Etat exemplaire, soit un taux de mise en réserve de 5,86 %. L’écart à la norme de 6 % s’explique, comme pour le programme 219, par la prise en compte de la part des subventions pour charges de service public finançant des dépenses de personnel.
+• Pour le programme 163 - Jeunesse et vie associative, le montant de la réserve de précaution initiale s’est établi à 13,48 M€ sur les 229,97 M€ alloués en LFI 2012 (AE=CP), dont 0,01 M€ (en AE et CP) au titre du Fonds Etat exemplaire, soit un taux de mise en réserve de 5,86 %. L’écart à la norme de 6 % s’explique, comme pour le programme 219, par la prise en compte de la part des subventions pour charges de service public finançant des dépenses de personnel.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -392,7 +392,7 @@ La programmation budgétaire initiale (PBI) du programme 163 – Jeunesse et vie
 
 ##### 5 - Budgétisation AE /CP
 
-CP pour tenir compte des opérations d’investissement (dans les CREPS, Ecoles, INSEP et Musée National du Sport), du calendrier des CP associé et des besoins de CP liés au financement du contrat de partenariat pour la rénovation de l’INSEP (les AE couvrant l’investissement ont été engagées en 2006).
+≠CP pour tenir compte des opérations d’investissement (dans les CREPS, Ecoles, INSEP et Musée National du Sport), du calendrier des CP associé et des besoins de CP liés au financement du contrat de partenariat pour la rénovation de l’INSEP (les AE couvrant l’investissement ont été engagées en 2006).
 
 La budgétisation du programme 219 - Sport a été faite en AE
 
@@ -730,14 +730,14 @@ La forte augmentation des plafonds d’emplois sur la période 2010-2012 (802 en
 
 Une fois pris en compte cet élément, l’objectif de réduction du plafond d’emplois des opérateurs a pu être atteint pour les CREPS, l’INSEP et l’INJEP, en grande partie en raison de réformes structurelles :
 
- fermeture de 8 CREPS (Amiens, Chalain, Houlgate, Mâcon, Limoges, Ajaccio, Voiron, Dinard) ;
+• fermeture de 8 CREPS (Amiens, Chalain, Houlgate, Mâcon, Limoges, Ajaccio, Voiron, Dinard) ;
 
- externalisation d’une partie des activités pour l’INSEP (hébergement, restauration, gardiennage, espaces verts) consécutive à la signature du contrat de partenariat pour la rénovation de l’établissement) ;
+• externalisation d’une partie des activités pour l’INSEP (hébergement, restauration, gardiennage, espaces verts) consécutive à la signature du contrat de partenariat pour la rénovation de l’établissement) ;
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 33 -->
 
- abandon de certaines activités (hébergement, formation) pour l’INJEP qui a recentré ses missions sur la recherche et les études en matière de jeunesse.
+• abandon de certaines activités (hébergement, formation) pour l’INJEP qui a recentré ses missions sur la recherche et les études en matière de jeunesse.
 
 Si le plafond d’emplois rémunérés directement par les CREPS augmente de 711 ETP en 2012 dans le cadre de la décision de transfert de la masse salariale, cette hausse correspond à 726 ETP transférés du programme 124 dont sont retranchés 15 ETP au titre d’un effort supplémentaire de gestion demandé aux CREPS. Le plafond d’emplois du musée national du sport progresse également de 6 à 20 ETPT en raison du transfert de masse salariale.
 

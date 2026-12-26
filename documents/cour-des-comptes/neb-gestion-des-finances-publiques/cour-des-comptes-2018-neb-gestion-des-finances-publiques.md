@@ -78,15 +78,15 @@ L’ensemble des gestionnaires rencontrés ont souligné que la réduction de la
 
 La dépense exécutée en 2018 a été inférieure de 97 M€ à la prévision, soir un écart de 1 %. Cet écart s’explique par trois raisons :
 
- des dépenses d’investissement inférieures à la prévision sur le
+• des dépenses d’investissement inférieures à la prévision sur le
 
 programme 302 en raison du report d’investissements informatiques et immobiliers et dans les moyens de surveillance aériens et sur le programme 218 en raison du report d’opérations immobilières initialement programmées en 2018 ;
 
- des dépenses d’intervention moins élevées que prévues en matière
+• des dépenses d’intervention moins élevées que prévues en matière
 
 d’aides aux débitants de tabac ;
 
- des dépenses de personnel inférieures à la prévision en raison de la sur-
+• des dépenses de personnel inférieures à la prévision en raison de la sur-
 
 exécution du schéma d’emploi (cf. infra).
 
@@ -1115,35 +1115,35 @@ Tel est le cas des indicateurs « intensifier la lutte contre la fraude et renfo
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
- La DGFiP dix ans après la fusion, rapport public thématique, juin 2018,
+• La DGFiP dix ans après la fusion, rapport public thématique, juin 2018,
 
 https://www.ccomptes.fr/sites/default/files/2018-06/20180620-rapport-DGFip-10-ans-apres-fusion.pdf
 
- Les missions fiscales de la Douane, rapport public annuel, février 2018,
+• Les missions fiscales de la Douane, rapport public annuel, février 2018,
 
 https://www.ccomptes.fr/sites/default/files/2018-01/11-missions-fiscales-Douane-Tome-2.pdf
 
-######  Les remises et transactions en matière fiscale : une égalité de
+###### • Les remises et transactions en matière fiscale : une égalité de
 
 traitement et une transparence à mieux assurer, rapport public annuel, février 2018. https://www.ccomptes.fr/sites/default/files/2018-01/02-remises-transactions-matiere-fiscale-Tome-1.pdf
 
-######  Les rémunérations de l’encadrement supérieur du ministère de
+###### • Les rémunérations de l’encadrement supérieur du ministère de
 
 l’économie et des finances, référé, décembre 2017 https://www.ccomptes.fr/sites/default/files/2017-12/20171220-refere-S2017-2824-remunerations-Bercy.pdf
 
-######  Les régularisations d’avoirs à l’étranger, communication à la
+###### • Les régularisations d’avoirs à l’étranger, communication à la
 
 commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2017, https://www.ccomptes.fr/fr/documents/40412
 
-######  La gestion de la fiscalité directe locale par la DGFiP, communication
+###### • La gestion de la fiscalité directe locale par la DGFiP, communication
 
 à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, janvier 2017 https://www.ccomptes.fr/sites/default/files/EzPublish/20170201-rapport-gestion-fiscalite-directe-locale-dgfip.pdf
 
-######  Le renouvellement des moyens aériens et navals de la Douane: des
+###### • Le renouvellement des moyens aériens et navals de la Douane: des
 
 échecs répétés et coûteux, une mutualisation à imposer, rapport public annuel, février 2017, https://www.ccomptes.fr/sites/default/files/EzPublish/13-renouvellement-moyens-aeriens-et-navals-douane-Tome-1.pdf
 
-######  La lutte contre la fraude fiscale : des progrès à confirmer, rapport
+###### • La lutte contre la fraude fiscale : des progrès à confirmer, rapport
 
 public annuel, février 2016. https://www.ccomptes.fr/sites/default/files/EzPublish/09-lutte-contre-fraude-fiscale-RPA2016-Tome-2.pdf
 

@@ -279,32 +279,32 @@ Les modifications apportées au projet de loi de finances ont augmenté les cré
 
 - S’agissant du programme 304 - Inclusion sociale et protection des personnes, les crédits sont réévalués de + 476,8 M€ soit + 4 % par rapport à la programmation initiale dont :
 
-+ 450 M€ pour la prime d’activité afin de tenir compte de l’impact
+•+ 450 M€ pour la prime d’activité afin de tenir compte de l’impact
 
 de la contemporanéisation des ressources pour le calcul des aides au logement sur les montants de prime d’activité. Toutefois, cette hausse reste insuffisante (– 243 M€) pour couvrir l’estimation de la dépense prévue par la CNAF dans sa note provisoire du 12 octobre 2019.
 
-+ 30 M€ pour la mise en œuvre de mesures adoptées dans la
+•+ 30 M€ pour la mise en œuvre de mesures adoptées dans la
 
 stratégie de prévention et de protection de l’enfance annoncée par le secrétaire d’État le 14 octobre 2019,
 
-+ 0,7 M€ (et 0,3 M€ sur le programme 137) afin de financer une
+•+ 0,7 M€ (et 0,3 M€ sur le programme 137) afin de financer une
 
 expérimentation de libre distribution de protections périodiques pour les femmes en situation précaire. Cet amendement fait suite au rapport « précarité menstruelle : changeons les règles » remis au gouvernement en octobre 2019,
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 15 -->
 
-– 4,04 M€ de diminution de crédits imputée notamment sur les
+•– 4,04 M€ de diminution de crédits imputée notamment sur les
 
 dépenses discrétionnaires.
 
 -S’agissant du programme 157 - Handicap et dépendance, la majoration de crédits s’élève à + 314 M€, en hausse de 2,6 % par rapport à la prévision initiale :
 
-+ 300 M€ pour l’AAH suite aux prévisions du 18 octobre de la
+•+ 300 M€ pour l’AAH suite aux prévisions du 18 octobre de la
 
 CNAF qui faisaient état d’une dépense de 10 980 M€. L’écart entre les prévisions de la CNAF et les crédits votés (117 M€) correspond à une économie structurelle attendue de la création d’une mission d’audit et de contrôle des maisons départementales des personnes handicapées (MDPH), censée permettre l’harmonisation de leurs modalités de décisions d’octroi de l’allocation.  Comme le rappelait la note d’analyse de l’exécution budgétaire 2019, il « paraît toutefois difficile de réaliser des estimations d’économies sur la base d’une mission non encore installée. Le risque de sous-budgétisation des dépenses d’AAH existe dès lors pour l’exercice 2020. »
 
-+ 14 M€ pour l’allocation supplémentaire d’invalidité afin de tenir
+•+ 14 M€ pour l’allocation supplémentaire d’invalidité afin de tenir
 
 compte de la revalorisation de son plafond et de la modification de ses modalités de calcul.
 
@@ -341,25 +341,25 @@ Hors évolution tendancielle et mesures de transfert et de périmètre, les acti
 
 - + 183,4 M€ de nouvelles dépenses, principalement des dépenses pérennes, dont :
 
-64 M€ pour la stratégie nationale de prévention et de lutte contre la
+•64 M€ pour la stratégie nationale de prévention et de lutte contre la
 
 pauvreté correspondant à la trajectoire pluriannuelle annoncée lors de son lancement en 2018 ;
 
-30 M€ destinés à financer une partie des mesures annoncées à
+•30 M€ destinés à financer une partie des mesures annoncées à
 
 l’automne 2019 dans le cadre de la stratégie nationale de prévention et de protection de l’enfance ;
 
-4 M€ pour la distribution de l’aide alimentaire à Calais ;
+•4 M€ pour la distribution de l’aide alimentaire à Calais ;
 
-16,99 M€ de dotation exceptionnelle à France AgriMer pour couvrir
+•16,99 M€ de dotation exceptionnelle à France AgriMer pour couvrir
 
 le besoin de trésorerie relatif aux refus d’apurement des dépenses inéligibles au FEAD ;
 
-1 M€, partagée entre les programmes 304 et 137 et en provenance
+•1 M€, partagée entre les programmes 304 et 137 et en provenance
 
 des crédits du programme support de la mission, pour financer une expérimentation de libre distribution de protections périodiques dans différents lieux accueillant du public ;
 
-14 M€ pour financer la revalorisation du plafond de l’allocation
+•14 M€ pour financer la revalorisation du plafond de l’allocation
 
 supplémentaire d’invalidité et ses nouvelles modalités de calcul.
 
@@ -481,11 +481,11 @@ S’agissant du programme 157, l’ouverture de crédits en fin de gestion s’e
 
 - Les besoins complémentaires de GRTH ont été estimés à + 225,4 M€ :
 
-+ 160 M€ pour la prise en charge par l’État, du 12 mars au 10
+•+ 160 M€ pour la prise en charge par l’État, du 12 mars au 10
 
 octobre 2020, de la part de la rémunération garantie des travailleurs handicapés financée habituellement par les ESAT,
 
-+ 65 M€ pour couvrir le coût de l’aide au poste considéré, au regard
+•+ 65 M€ pour couvrir le coût de l’aide au poste considéré, au regard
 
 des consommations du premier semestre, comme sous-évalué lors de la prévision budgétaire (+4,7 % par rapport au tendanciel initialement retenu) ;
 

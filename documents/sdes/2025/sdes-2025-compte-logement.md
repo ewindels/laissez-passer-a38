@@ -50,8 +50,8 @@ Le Commissariat général au développement durable (CGDD) est la direction gén
 <!-- sommaire -->
 - AVANT-PROPOS — p. 5
 - SYNTHÈSE — p. 7
--  Synthèse — p. 7
--  Données clés — p. 9
+- — Synthèse — p. 7
+- — Données clés — p. 9
 - LE COMPTE SATELLITE DU LOGEMENT — p. 11
 - 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT — p. 15
 - 2 / LE PARC DE LOGEMENTS — p. 25
@@ -100,21 +100,21 @@ Cette publication est élaborée par la sous-direction des statistiques du logem
 
 Le SDES remercie les participants de la formation pour leurs remarques, ainsi que les partenaires et fournisseurs de données et notamment :
 
- l’Institut national des statistiques et des études économiques (Insee) ;  la direction de l’habitat, de l’urbanisme et des paysages (DHUP) ;  la direction générale des finances publiques
+• l’Institut national des statistiques et des études économiques (Insee) ; • la direction de l’habitat, de l’urbanisme et des paysages (DHUP) ; • la direction générale des finances publiques
 
-(DGFiP) ;  la Banque de France ;
+(DGFiP) ; • la Banque de France ;
 
- l’Agence nationale de contrôle du logement social (Ancols) ;  la Caisse nationale des allocations familiales
+• l’Agence nationale de contrôle du logement social (Ancols) ; • la Caisse nationale des allocations familiales
 
-(Cnaf) ;  le Centre national des œuvres universitaires et scolaires (Cnous) ;  la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ;  la Caisse des dépôts et consignations (CDC) ;  l’Union sociale pour l’habitat (USH) ;  la Société de gestion du fonds de garantie de l’accession sociale à la propriété (SGFGAS) ;  l’Agence nationale pour la rénovation urbaine
+(Cnaf) ; • le Centre national des œuvres universitaires et scolaires (Cnous) ; • la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ; • la Caisse des dépôts et consignations (CDC) ; • l’Union sociale pour l’habitat (USH) ; • la Société de gestion du fonds de garantie de l’accession sociale à la propriété (SGFGAS) ; • l’Agence nationale pour la rénovation urbaine
 
-(Anru) ;  la direction générale de la cohésion sociale
+(Anru) ; • la direction générale de la cohésion sociale
 
-(DGCS) ;  l’Agence nationale de l’habitat (Anah) ;  la direction générale des outre-mer (DGOM).
+(DGCS) ; • l’Agence nationale de l’habitat (Anah) ; • la direction générale des outre-mer (DGOM).
 
 Le rapport, l’ensemble des tableaux et graphiques qui le composent et les séries longues qui le complètent sont consultables sur le site internet du SDES à l’adresse suivante :
 
-www.statistiques.developpement-durable.gouv.fr (rubrique Logement/Bilan et chiffres clés du logement).  Emmanuelle WALRAET Cheffe du service des données et études statistiques (SDES)
+www.statistiques.developpement-durable.gouv.fr (rubrique Logement/Bilan et chiffres clés du logement). — Emmanuelle WALRAET Cheffe du service des données et études statistiques (SDES)
 
 <!-- p. 7 -->
 <!-- pied-page: 7 Rapport du compte du logement 2025 -->
@@ -123,7 +123,7 @@ www.statistiques.developpement-durable.gouv.fr (rubrique Logement/Bilan et chiff
 
 ### et données clés
 
-######  SYNTHÈSE
+###### — SYNTHÈSE
 
 # E
 
@@ -149,7 +149,7 @@ En 2025, les prélèvements relatifs au logement sont estimés à 103 milliards 
 <!-- entete-page: DONNÉES CLÉS -->
 <!-- pied-page: 9 Rapport du compte du logement 2025 -->
 
-######  DONNÉES CLÉS
+###### — DONNÉES CLÉS
 
 <!-- p. 11 -->
 <!-- pied-page: 11 Rapport du compte du logement 2025 -->
@@ -1729,7 +1729,7 @@ La consommation associée au service de logement dans le Compte satellite du log
 
 S’agissant des dépenses courantes des ménages, la consommation associée au service de logement n’inclut, au sens du cadre central de la comptabilité nationale, que les dépenses de consommation finale effective des ménages. Ainsi, ne font notamment pas partie de cet agrégat :
 
- les achats de logements et les gros travaux d’entretien-amélioration, qui sont enregistrés parmi les dépenses d’investissement réalisées par les propriétaires bailleurs ou occupants (producteurs de service de logement) ;  les consommations intermédiaires des producteurs de service de logement, comme les charges dites « non récupérables » ou les intérêts des emprunts immobiliers ;  la taxe d’habitation qui, par convention du CSL, n’est pas associée au service de
+• les achats de logements et les gros travaux d’entretien-amélioration, qui sont enregistrés parmi les dépenses d’investissement réalisées par les propriétaires bailleurs ou occupants (producteurs de service de logement) ; • les consommations intermédiaires des producteurs de service de logement, comme les charges dites « non récupérables » ou les intérêts des emprunts immobiliers ; • la taxe d’habitation qui, par convention du CSL, n’est pas associée au service de
 
 logement en raison de son assiette et de ses taux qui accordent une place prépondérante aux revenus relativement au service de logement fourni.
 
@@ -1763,7 +1763,7 @@ Les charges sont retracées selon une nomenclature détaillée. Ces dépenses n�
 
 En cohérence avec cette notion :
 
- Les travaux de petit entretien-amélioration retenus dans les charges du CSL s’opposent aux travaux de gros entretien-amélioration qui abondent le chiffrage de l’investissement en logement. Les travaux de petit entretien sont renouvelés plus ou moins fréquemment (peinture, plomberie, réfection des sols, etc.) alors que les travaux de gros entretien correspondent à des interventions plus lourdes et plus durables qui contribuent à prolonger la durée de vie du logement.  L’entretien des parties communes est défini comme l'ensemble des prestations
+• Les travaux de petit entretien-amélioration retenus dans les charges du CSL s’opposent aux travaux de gros entretien-amélioration qui abondent le chiffrage de l’investissement en logement. Les travaux de petit entretien sont renouvelés plus ou moins fréquemment (peinture, plomberie, réfection des sols, etc.) alors que les travaux de gros entretien correspondent à des interventions plus lourdes et plus durables qui contribuent à prolonger la durée de vie du logement. • L’entretien des parties communes est défini comme l'ensemble des prestations
 
 réalisées sous le contrôle du syndic qui sont nécessaires au bon fonctionnement de l'immeuble (nettoyage des escaliers et des parties communes, entretien des chaufferies, des ascenseurs, des espaces verts, désinfection des vide-ordures, etc.). Seule la partie dite « récupérable » de ces charges de copropriété est retracée ici, car elle est due par les occupants. Les charges dites « non récupérables », dues par les bailleurs, sont enregistrées dans le compte du producteur de service de logement, en tant que charges de producteur. Il en va de même pour les petits travaux dans les logements réalisés par les bailleurs.
 
@@ -1827,7 +1827,7 @@ Source : CSL 2025
 
 L’activité immobilière comprend trois types d’opérations :
 
- l’investissement en logements neufs (construits à l’initiative de l’acquéreur final ou achetés à un promoteur), pour lequel on distingue la valeur des terrains d’assise, le coût de la construction et les frais et droits liés ;  les transactions sur les logements anciens qui incluent, de fait, la valeur du bâti et du terrain ainsi que celle des frais et droits liés, calculés sur barèmes ;  les travaux d'amélioration et de gros entretien qui, par opposition aux petits travaux d’entretien
+• l’investissement en logements neufs (construits à l’initiative de l’acquéreur final ou achetés à un promoteur), pour lequel on distingue la valeur des terrains d’assise, le coût de la construction et les frais et droits liés ; • les transactions sur les logements anciens qui incluent, de fait, la valeur du bâti et du terrain ainsi que celle des frais et droits liés, calculés sur barèmes ; • les travaux d'amélioration et de gros entretien qui, par opposition aux petits travaux d’entretien
 
 courant, participent à la formation brute de capital fixe en logement.
 
@@ -2429,7 +2429,7 @@ Les prêts sont la composante principale du financement de l’investissement en
 
 Trois types de prêts sont regroupés sous le terme de prêts à la construction de logements locatifs sociaux :
 
- le PLUS (prêt locatif à usage social), mis en place en 1999, produit « standard » du logement social dont le taux est égal à celui du Livret A + 60 points de base ;  le PLA-I (prêt locatif aidé d’intégration) pour des logements réservés aux ménages qui cumulent difficultés financières et sociales (taux égal au Livret A - 20 points de base) ;  le PLS (prêt locatif social), en priorité pour des logements situés dans les zones où le
+• le PLUS (prêt locatif à usage social), mis en place en 1999, produit « standard » du logement social dont le taux est égal à celui du Livret A + 60 points de base ; • le PLA-I (prêt locatif aidé d’intégration) pour des logements réservés aux ménages qui cumulent difficultés financières et sociales (taux égal au Livret A - 20 points de base) ; • le PLS (prêt locatif social), en priorité pour des logements situés dans les zones où le
 
 marché locatif est tendu (taux égal au Livret A + 111 points de base).
 
@@ -2437,7 +2437,7 @@ Chacun de ces types de crédits dispose de conditions particulières associées,
 
 S’ajoutent à ces prêts au logement locatif social :
 
- le PLI (prêt locatif intermédiaire) pour des logements dont les loyers se situent entre ceux des logements locatifs sociaux et ceux du marché libre (taux égal au Livret A + 140 points de base, soit 3,40 % au 1er août 2022) ;  le prêt à l’amélioration (au taux égal à celui du PLUS) qui finance les travaux d’amélioration ou de rénovation des logements sociaux ;  l’éco-PLS (l’éco-prêt logement social) qui finance la rénovation énergétique du parc social à un taux avantageux (taux du Livret A - 75 points de base pour une durée inférieure ou égale à 15 ans) ;  le PHBB (prêt de haut de bilan bonifié), financé par la CDC et Action logement, dont
+• le PLI (prêt locatif intermédiaire) pour des logements dont les loyers se situent entre ceux des logements locatifs sociaux et ceux du marché libre (taux égal au Livret A + 140 points de base, soit 3,40 % au 1er août 2022) ; • le prêt à l’amélioration (au taux égal à celui du PLUS) qui finance les travaux d’amélioration ou de rénovation des logements sociaux ; • l’éco-PLS (l’éco-prêt logement social) qui finance la rénovation énergétique du parc social à un taux avantageux (taux du Livret A - 75 points de base pour une durée inférieure ou égale à 15 ans) ; • le PHBB (prêt de haut de bilan bonifié), financé par la CDC et Action logement, dont
 
 l’objectif est d’accélérer les investissements et de créer un effet de levier sur l’ensemble des territoires, qu’ils soient tendus ou détendus. La première génération de prêt (2016-2018), dotée d’une enveloppe de 2 Md€, est ouverte pour 25 % à la production neuve et de 75 % à la rénovation thermique du patrimoine existant. La seconde génération (2018-2020), un montant identique, est, à l’inverse, destinée à la production neuve. D’une durée de 30 à 40 ans, ces prêts bénéficient d’un différé d’amortissement total sur les 20 premières années à taux zéro, puis sont remboursables annuellement par amortissements constants à un taux adossé au Livret A + 60 points de base pour les années restantes ;
 
@@ -2445,7 +2445,7 @@ l’objectif est d’accélérer les investissements et de créer un effet de le
 <!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 <!-- pied-page: 58 Rapport du compte du logement 2025 -->
 
- une enveloppe pluriannuelle de 8 Md€ de prêts à taux fixes proposés par la CDC à
+• une enveloppe pluriannuelle de 8 Md€ de prêts à taux fixes proposés par la CDC à
 
 partir de 2018 afin de réaménager la dette, de soutenir la réhabilitation thermique et de financer les investissements dans les territoires.
 
@@ -3115,7 +3115,7 @@ La loi de finances pour 2009 a instauré un éco-prêt à taux zéro (éco-PTZ) 
 
 La loi de finances pour 2019 a modifié les conditions d'application de l’éco-PTZ en deux étapes :
 
- au 1er mars 2019 : suppression de la condition de bouquet de travaux ;  au 1er juillet 2019 : extension à tous les logements achevés depuis plus de deux ans et
+• au 1er mars 2019 : suppression de la condition de bouquet de travaux ; • au 1er juillet 2019 : extension à tous les logements achevés depuis plus de deux ans et
 
 aux travaux d’isolation des planchers bas, uniformisation de la durée d’emprunt à 15 ans pour tous les éco-prêts, cumul entre un premier éco-PTZ et un éco-prêt complémentaire dans un délai porté à cinq ans.
 
@@ -3147,7 +3147,7 @@ La loi de finances pour 2015 a aménagé la réduction d’impôt sur le revenu 
 
 La loi de finances pour 2021 a modifié le dispositif à compter du 1er janvier 2023. Ainsi, en 2023 et 2024, le dispositif est accessible sous deux formes, aux conditions fiscales différentes :
 
- le Pinel classique avec des taux de réduction d’impôt dégressifs (par exemple, pour un engagement de 6 ans, le taux passe à 10,5 % en 2023 et à 9 % en 2024) ;  le Pinel + : maintien des taux antérieurs, dans certains quartiers ou sur critères
+• le Pinel classique avec des taux de réduction d’impôt dégressifs (par exemple, pour un engagement de 6 ans, le taux passe à 10,5 % en 2023 et à 9 % en 2024) ; • le Pinel + : maintien des taux antérieurs, dans certains quartiers ou sur critères
 
 énergétiques et de qualité.
 
@@ -3408,7 +3408,7 @@ Depuis l’abrogation du droit de bail, les loyers payés par les locataires ne 
 
 Les taxes pesant sur la production de service de logement sont :
 
- les impositions grevant les revenus tirés de la location immobilière : imposition des revenus fonciers au titre de l’impôt sur le revenu pour les ménages bailleurs, impôt sur les sociétés pour les bailleurs personnes morales, ainsi que la CSG, la CRDS et les prélèvements sociaux (soit un taux global de 15,5 %, puis de 17,2 % à compter du 1er  janvier 2018) ;  la taxe foncière sur les propriétés bâties (TFPB) ;  la taxe sur les logements vacants et la taxe d’habitation sur les logements vacants ;  les taxes pesant sur les consommations intermédiaires nécessaires à la production de
+• les impositions grevant les revenus tirés de la location immobilière : imposition des revenus fonciers au titre de l’impôt sur le revenu pour les ménages bailleurs, impôt sur les sociétés pour les bailleurs personnes morales, ainsi que la CSG, la CRDS et les prélèvements sociaux (soit un taux global de 15,5 %, puis de 17,2 % à compter du 1er  janvier 2018) ; • la taxe foncière sur les propriétés bâties (TFPB) ; • la taxe sur les logements vacants et la taxe d’habitation sur les logements vacants ; • les taxes pesant sur les consommations intermédiaires nécessaires à la production de
 
 ce service telles que la TVA sur les charges des producteurs et les taxes spécifiques sur certains produits (énergie, contrats d’assurance).
 

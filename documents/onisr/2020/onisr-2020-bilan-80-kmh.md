@@ -408,7 +408,7 @@ si on compare avec la moyenne des mêmes mois sur 2013-2017.
 
 - Une baisse des vitesses moyennes à la fois pour les véhicules légers et les poids lourds :
 
--3.8 km/h pour les VL entre juin et septembre -1.8 km/h pour les PL entre juin et septembre
+→-3.8 km/h pour les VL entre juin et septembre →-1.8 km/h pour les PL entre juin et septembre
 
 Evolution des vitesses moyennes journalières des véhicules légers durant les mois de juin et juillet 2018, données recueillies par l’observatoire VMA80 (Source Cerema)
 
@@ -467,7 +467,7 @@ En décembre 2019, 58% des automobilistes conduisent encore au-delà de 80 km/h.
 
 - La proportion de véhicules qui circulent avec des temps inter véhiculaires (TIV) courts et très courts (< 2 sec et < 1 sec) est restée constante avant/après la baisse de la VMA :
 
-25% de VL et 6% de PL avec un TIV < 2 sec  7% de VL et 1% de PL avec un TIV < 1 sec
+→25% de VL et 6% de PL avec un TIV < 2 sec → 7% de VL et 1% de PL avec un TIV < 1 sec
 
 ### En proportion,
 

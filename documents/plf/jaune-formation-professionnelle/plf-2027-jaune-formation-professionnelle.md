@@ -3143,15 +3143,15 @@ L’ANFH met en œuvre depuis janvier 2013 le dispositif du développement profe
 
 L’ensemble des établissements de la FPH versent à l’ANFH :
 
-- de manière obligatoire :  0,2 % de leur masse salariale des personnels non médicaux (PNM) pour le financement du
+- de manière obligatoire : ▸ 0,2 % de leur masse salariale des personnels non médicaux (PNM) pour le financement du
 
-congé de formation professionnelle, du bilan de compétences et de la validation des acquis de l’expérience,  0,6 % de leur masse salariale des personnels non médicaux pour le financement des études
+congé de formation professionnelle, du bilan de compétences et de la validation des acquis de l’expérience, ▸ 0,6 % de leur masse salariale des personnels non médicaux pour le financement des études
 
 promotionnelles.
 
-- de manière volontaire :  2,1 % de leur masse salariale des personnels non médicaux pour le financement de leur
+- de manière volontaire : ▸ 2,1 % de leur masse salariale des personnels non médicaux pour le financement de leur
 
-plan de formation.  0,5% ou 0,75% de la masse salariale des personnels médicaux (PM) pour le développement
+plan de formation. ▸ 0,5% ou 0,75% de la masse salariale des personnels médicaux (PM) pour le développement
 
 professionnel continu des médecins, pharmaciens et odontologistes des établissements publics de santé. Le montant total collecté au titre de 2025 (hors cotisations sur exercices antérieurs, et dont ESAT) s’élève à 1 143 876 K€ en hausse de +1,5 % par rapport à l’exercice précédent.
 

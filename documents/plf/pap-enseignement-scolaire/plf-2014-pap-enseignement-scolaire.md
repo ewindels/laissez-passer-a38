@@ -1327,15 +1327,15 @@ Conformément à la loi d’orientation et de programmation pour la refondation 
 
 ### MESURES DE TRANSFERT
 
-Transferts entre programmes : -162 emplois (-162 ETPT)  les 159 emplois de personnels administratifs, techniques et de service mentionnés dans la colonne « transferts »
+Transferts entre programmes : -162 emplois (-162 ETPT) • les 159 emplois de personnels administratifs, techniques et de service mentionnés dans la colonne « transferts »
 
-correspondent à des transferts vers le programme 230 « Vie de l’élève », visant à permettre la création, sur ce programme, d’emplois de personnels d’accompagnement des élèves. Cette mesure répond aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH) ;  3 emplois (-3 ETPT) d’enseignants du premier degré sont transférés vers le programme 139 « Enseignement privé du premier et du second degrés » au titre du remplacement, par des maîtres agréés de l’enseignement privé, d’enseignants de l’enseignement public exerçant dans des établissements privés d’enseignement spécialisé (instituts médico-éducatifs) ;  1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme 214 « Soutien de la politique de l’éducation nationale » ;  -1 emploi (+1 ETPT) de personnel d’encadrement est transféré en provenance du programme 141 « Enseignement
+correspondent à des transferts vers le programme 230 « Vie de l’élève », visant à permettre la création, sur ce programme, d’emplois de personnels d’accompagnement des élèves. Cette mesure répond aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH) ; • 3 emplois (-3 ETPT) d’enseignants du premier degré sont transférés vers le programme 139 « Enseignement privé du premier et du second degrés » au titre du remplacement, par des maîtres agréés de l’enseignement privé, d’enseignants de l’enseignement public exerçant dans des établissements privés d’enseignement spécialisé (instituts médico-éducatifs) ; • 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme 214 « Soutien de la politique de l’éducation nationale » ; • -1 emploi (+1 ETPT) de personnel d’encadrement est transféré en provenance du programme 141 « Enseignement
 
 scolaire public du 2nd degré ».
 
 ### EXTENSION EN ANNÉE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant de l’extension en année pleine sur 2014 des mesures 2013 s’élève à 2 426 ETPT :   +197 ETPT de personnels enseignants du premier degré, résultant d’un solde positif de flux d’entrées et de sorties de 295 ETP en 2013,  +2 229 ETPT de personnels enseignants stagiaires du premier degré (soit -817 ETPT du fait de la suppression du
+Le nombre des ETPT résultant de l’extension en année pleine sur 2014 des mesures 2013 s’élève à 2 426 ETPT : •  +197 ETPT de personnels enseignants du premier degré, résultant d’un solde positif de flux d’entrées et de sorties de 295 ETP en 2013, • +2 229 ETPT de personnels enseignants stagiaires du premier degré (soit -817 ETPT du fait de la suppression du
 
 dispositif « stagiaires Master 2 » et +3 046 ETPT au titre du recrutement des « admissibles contractuels »).
 
@@ -3638,13 +3638,13 @@ Compte tenu des décharges accordées aux enseignants stagiaires qui partageront
 
 ### MESURES DE TRANSFERT
 
-Transferts entre programmes : -28 emplois (-28 ETPT)  27 emplois (-27 ETPT) de personnels administratifs techniques et de service sont transférés vers le programme
+Transferts entre programmes : -28 emplois (-28 ETPT) • 27 emplois (-27 ETPT) de personnels administratifs techniques et de service sont transférés vers le programme
 
-« Soutien de la politique de l’éducation nationale » et seront principalement consacrés à la fonction support « gestion des ressources humaines ». ;  1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme « Enseignement scolaire public du premier degré ». Ces mesures répondent aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
+« Soutien de la politique de l’éducation nationale » et seront principalement consacrés à la fonction support « gestion des ressources humaines ». ; • 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme « Enseignement scolaire public du premier degré ». Ces mesures répondent aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
 ### EXTENSION EN ANNEE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant des extensions en année pleine sur 2014 des mesures 2013 s’élève à 2 742 ETPT :  +2 453 ETPT de personnels enseignants stagiaires du second degré (soit -1 311 ETPT au titre de la suppression du dispositif « stagiaires Master 2 » et +3 764 ETPT au titre du recrutement des « admissibles contractuels ») ;  +222 ETPT de personnels enseignants du second degré ;  +67 ETPT de personnels administratifs, techniques et de service.
+Le nombre des ETPT résultant des extensions en année pleine sur 2014 des mesures 2013 s’élève à 2 742 ETPT : • +2 453 ETPT de personnels enseignants stagiaires du second degré (soit -1 311 ETPT au titre de la suppression du dispositif « stagiaires Master 2 » et +3 764 ETPT au titre du recrutement des « admissibles contractuels ») ; • +222 ETPT de personnels enseignants du second degré ; • +67 ETPT de personnels administratifs, techniques et de service.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5661,7 +5661,7 @@ Transfert entre programmes : +159 emplois (+159 ETPT). Les +159 emplois de perso
 
 ### EXTENSION EN ANNEE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant d’extensions en année pleine sur 2014 des mesures 2013 s’élève à 299 ETPT, se répartissant entre les catégories d’emplois suivantes :  +233 ETPT d’AVS-i ;  +33 ETPT de médico-sociaux ;  +33 ETPT de contractuels admissibles CPE (soit –55 ETPT au titre de la disparition du dispositif « stagiaires
+Le nombre des ETPT résultant d’extensions en année pleine sur 2014 des mesures 2013 s’élève à 299 ETPT, se répartissant entre les catégories d’emplois suivantes : • +233 ETPT d’AVS-i ; • +33 ETPT de médico-sociaux ; • +33 ETPT de contractuels admissibles CPE (soit –55 ETPT au titre de la disparition du dispositif « stagiaires
 
 Master 2 » et +88 ETPT au titre du recrutement des « admissibles contractuels »).
 
@@ -6281,9 +6281,9 @@ Les crédits de bourses par dispositif se répartissent comme suit :
 
 - aides complémentaires : 198,4 M€, dont :
 
- primes liées à la formation professionnelle (prime de qualification et prime d’équipement) : 52,9 M€ ;  compléments de bourses liés aux conditions de scolarité (prime d’internat, exonération de frais de pension, bourses d’enseignement d’adaptation) : 14,9 M€ ;  autres dispositifs d’aide à l’entrée au lycée (prime d’entrée en 2nde, 1ère et terminale, bourses au mérite) :
+➢ primes liées à la formation professionnelle (prime de qualification et prime d’équipement) : 52,9 M€ ; ➢ compléments de bourses liés aux conditions de scolarité (prime d’internat, exonération de frais de pension, bourses d’enseignement d’adaptation) : 14,9 M€ ; ➢ autres dispositifs d’aide à l’entrée au lycée (prime d’entrée en 2nde, 1ère et terminale, bourses au mérite) :
 
-127,7 M€ ;  compléments de bourses : 2,9 M€.
+127,7 M€ ; ➢ compléments de bourses : 2,9 M€.
 
 Par ailleurs, une ré-orientation du dispositif des remises de principe vers les familles à revenus modestes est prévue à la rentrée 2013. Une réforme visant à mettre sous conditions de ressources le bénéfice des remises de principe doit permettre de cibler cette aide sociale vers les élèves boursiers sur critères sociaux.
 

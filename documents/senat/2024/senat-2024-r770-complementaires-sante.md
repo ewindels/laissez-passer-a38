@@ -6749,7 +6749,7 @@ Sarah Degiovani-Pasquier, présidente, orthophoniste en Île-de-France
 
 ## 100 % santé
 
-##  Audioprothésistes
+## ❖ Audioprothésistes
 
 - Syndicat des audioprothésistes (SDA)
 
@@ -6770,7 +6770,7 @@ Amaury Dutreil, vice-président
 
 Lucie Redonnet, déléguée générale
 
-## Opticiens
+## ❖Opticiens
 
 - Fédération nationale des opticiens français (Fnof)
 
@@ -6792,7 +6792,7 @@ Sandrine Ladoux, administratrice
 
 Lucie Redonnet, déléguée générale
 
-## Chirurgiens-dentistes
+## ❖Chirurgiens-dentistes
 
 - Chirurgiens-dentistes de France (CDF)
 

@@ -2045,11 +2045,11 @@ Déroulement du programme
 
 Pour inciter les entreprises à participer au programme et à progresser dans la mise en œuvre de leur démarche de prévention des TMS, les caisses régionales ont organisé, tout au long de l’année 2016, des actions collectives sous différents formats :
 
- des réunions d’information, souvent en partenariat avec les fédérations professionnelles concernées ou des services
+− des réunions d’information, souvent en partenariat avec les fédérations professionnelles concernées ou des services
 
 de santé au travail ;
 
- des ateliers spécifiques aux étapes 1, 2 et 3 du parcours TMS Pros. Ces ateliers avaient notamment pour objectif de
+− des ateliers spécifiques aux étapes 1, 2 et 3 du parcours TMS Pros. Ces ateliers avaient notamment pour objectif de
 
 présenter ces étapes et d’échanger sur des retours d’expérience d’entreprises.
 
@@ -2057,13 +2057,13 @@ Fin 2016, sur les 8000 établissements ciblés, 7700 étaient encore en activit�
 
 la démarche et progressent de la façon suivante :
 
- 6 240 établissements ont franchi l’étape 1 « En quoi suis-je concerné par les TMS ? »
+− 6 240 établissements ont franchi l’étape 1 « En quoi suis-je concerné par les TMS ? »
 
- 4 220 ont franchi l’étape 2 « Par quoi commencer ? »
+− 4 220 ont franchi l’étape 2 « Par quoi commencer ? »
 
- 1 890 ont franchi l’étape 3 « Comment agir ? »
+− 1 890 ont franchi l’étape 3 « Comment agir ? »
 
- 370 ont atteint l’étape 4 « Quels résultats pour mon entreprise ? ».
+− 370 ont atteint l’étape 4 « Quels résultats pour mon entreprise ? ».
 
 Le programme et l’outil TMS Pros sont également accessibles à des entreprises volontaires ; au 31 décembre 2016, 113 s’étaient inscrites sur le site.
 

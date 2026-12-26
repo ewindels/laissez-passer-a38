@@ -3646,7 +3646,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 #### DÉPENSES DE FONCTIONNEMENT COURANT
 
-0,07 M€ en AE et CP ont été payés dont :  0,03 M€ par le bureau des longitudes au titre des dépenses liées à sa mission de diffusion de l’information scientifique ;  0,04 M€ par les rectorats au titre des crédits de fonctionnement (action sociale, FIPH…).
+0,07 M€ en AE et CP ont été payés dont : • 0,03 M€ par le bureau des longitudes au titre des dépenses liées à sa mission de diffusion de l’information scientifique ; • 0,04 M€ par les rectorats au titre des crédits de fonctionnement (action sociale, FIPH…).
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4001,7 +4001,7 @@ DÉVOLUTION DU PATRIMOINE : 21,94 M€ en AE et en CP
 
 Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de l’année 2011 une convention de dévolution avec l’État leur transférant la propriété du patrimoine immobilier. Elles ont chacune bénéficié à ce titre d’une contribution récurrente pour 2013 versées en subventions pour charges de service public :
 
- 6,14 M€ pour Clermont 1,  10,8 M€ pour Poitiers,  5 M€ pour Toulouse 1. CPER 2000-2006 ET CONTRATS DE PROJETS 2007-2013 : 221,27 M€ en AE et 225,94 M€ en CP
+• 6,14 M€ pour Clermont 1, • 10,8 M€ pour Poitiers, • 5 M€ pour Toulouse 1. CPER 2000-2006 ET CONTRATS DE PROJETS 2007-2013 : 221,27 M€ en AE et 225,94 M€ en CP
 
 L’exécution des contrats État-région est détaillée dans la partie consacrée aux éléments transversaux - « grands projets transversaux et crédits contractualisés ».
 
@@ -4182,12 +4182,12 @@ DÉPENSES D’INVESTISSEMENT
 
 #### Les crédits d’un montant de 0,06 M€ en AE et 0,01 M€ en CP ont été consacrés :
 
- à des produits de sécurité informatique pour le compte du SIEC : 0,03 M€ en AE ;
+• à des produits de sécurité informatique pour le compte du SIEC : 0,03 M€ en AE ;
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
- aux travaux pour le quatrième étage de l’académie nationale de médecine : 0,03 M€ en AE prévus sur tranche
+• aux travaux pour le quatrième étage de l’académie nationale de médecine : 0,03 M€ en AE prévus sur tranche
 
 fonctionnelle et 0,01 M€ en CP.
 
@@ -10152,16 +10152,16 @@ L’écart à la prévision s’explique, d’une part, par la non réalisation 
 
 Le montant total des recettes budgétaires 2013 du réseau des œuvres universitaires et scolaires s’établit à 1 317,5 M€ en ressources (fonctionnement et investissement), il est supérieur de 47,9 M€ à la prévision initiale du PAP 2013. Les « subventions de l’État » avec un montant de 478,3 M€ sont supérieures de 35,9 M€ à la prévision. Cet écart s’explique principalement par une hausse des subventions de fonctionnement par rapport aux prévisions (+45,5 M€) ainsi que par une diminution des subventions d’investissement (-9,6 M€). * En fonctionnement, l’écart est de +45,5 M€. Il résulte notamment des principaux écarts suivants :
 
-- le ministère de l’enseignement supérieur et de la recherche (+22,6 M€) :  subvention pour charges de service public (+22,9 M€) concernant principalement le remboursement de l’avance de trésorerie consentie par le CNOUS (+8 M€) et la réimputation en fonctionnement de crédits initialement prévus en investissement (+11,7 M€) ;
+- le ministère de l’enseignement supérieur et de la recherche (+22,6 M€) : ⬥ subvention pour charges de service public (+22,9 M€) concernant principalement le remboursement de l’avance de trésorerie consentie par le CNOUS (+8 M€) et la réimputation en fonctionnement de crédits initialement prévus en investissement (+11,7 M€) ;
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2013 -->
 
- FNAU (+0,3 M€) ;  autres subventions (-0,6 M€).
+⬥ FNAU (+0,3 M€) ; ⬥ autres subventions (-0,6 M€).
 
-- le ministère de l’éducation nationale (+20,7 M€) :  frais de gestion des aides au concours enseignant et de la dotation complémentaire 2013 principalement
+- le ministère de l’éducation nationale (+20,7 M€) : ⬥ frais de gestion des aides au concours enseignant et de la dotation complémentaire 2013 principalement
 
-(+19,9 M€) ;  frais de gestion des bourses de service public (+0,06 M€) ;  actions spécifiques (+0,09 M€) ;  programme des doctorants de l’Institut universitaire européen de Florence (+0,7 M€).
+(+19,9 M€) ; ⬥ frais de gestion des bourses de service public (+0,06 M€) ; ⬥ actions spécifiques (+0,09 M€) ; ⬥ programme des doctorants de l’Institut universitaire européen de Florence (+0,7 M€).
 
 - le ministère de la culture et de la communication (+2,1 M€) ;
 
@@ -14853,7 +14853,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 282,051 M€ en AE et CP :
 
- INRA           : 132,206 M€  IRD             :   57,412 M€  IRSTEA       :   21,002 M€  CIRAD         :   26,887 M€  IFREMER    :   34,744 M€  BRGM         :     9,800 M€ L’exécution a été conforme à la LFI. ACTION n° 02 : Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés
+• INRA           : 132,206 M€ • IRD             :   57,412 M€ • IRSTEA       :   21,002 M€ • CIRAD         :   26,887 M€ • IFREMER    :   34,744 M€ • BRGM         :     9,800 M€ L’exécution a été conforme à la LFI. ACTION n° 02 : Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés
 
 <!-- tableau id=p354-t639 pages=354 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -14879,7 +14879,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 282,472 M€ en AE et CP :
 
- INRA           : 189,834 M€  IRD             :   18,447 M€  IRSTEA       :   10,058 M€  CIRAD         :   40,265 M€  IFREMER    :   16,321 M€  BRGM         :     7,547 M€ L’exécution a été conforme à la LFI. ACTION n° 03 : Recherches scientifiques et technologiques sur les systèmes socio-économiques associés
+• INRA           : 189,834 M€ • IRD             :   18,447 M€ • IRSTEA       :   10,058 M€ • CIRAD         :   40,265 M€ • IFREMER    :   16,321 M€ • BRGM         :     7,547 M€ L’exécution a été conforme à la LFI. ACTION n° 03 : Recherches scientifiques et technologiques sur les systèmes socio-économiques associés
 
 <!-- tableau id=p355-t446 pages=355 -->
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -14902,7 +14902,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 89,828 M€ en AE et CP :
 
- INRA           :   33,221 M€  IRD             :   18,447 M€  IRSTEA       :    9,466 M€  CIRAD         :    8,656 M€  IFREMER    :   20,038 M€ L’exécution a été conforme à la LFI.
+• INRA           :   33,221 M€ • IRD             :   18,447 M€ • IRSTEA       :    9,466 M€ • CIRAD         :    8,656 M€ • IFREMER    :   20,038 M€ L’exécution a été conforme à la LFI.
 
 <!-- p. 356 -->
 <!-- entete-page: 356 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
@@ -14932,7 +14932,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 73,877 M€ en AE et CP :
 
-#####  INRA : 62,374 M€  IRD : 3,109 M€  CIRAD : 8,394 M€
+##### • INRA : 62,374 M€ • IRD : 3,109 M€ • CIRAD : 8,394 M€
 
 <!-- tableau id=p356-t531 pages=356 -->
 L’exécution a été conforme à la LFI. ACTION n° 05 : Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels
@@ -14960,7 +14960,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 175,149 M€ en AE et CP :
 
- INRA           : 105,765 M€  IRD             :   30,053 M€  IRSTEA       :     8,933 M€  CIRAD         :   17,182 M€  IFREMER    :     2,909 M€  BRGM         :    10,307 M€ L’exécution a été conforme à la LFI. ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
+• INRA           : 105,765 M€ • IRD             :   30,053 M€ • IRSTEA       :     8,933 M€ • CIRAD         :   17,182 M€ • IFREMER    :     2,909 M€ • BRGM         :    10,307 M€ L’exécution a été conforme à la LFI. ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
 
 <!-- tableau id=p357-t303 pages=357 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
@@ -14983,7 +14983,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 75,410 M€ en AE et CP :
 
- INRA           :   14,915 M€  IRD             :   30,468 M€  IRSTEA       :     0,651 M€  CIRAD         :     5,509 M€  IFREMER    :     6,464 M€  BRGM         :    17,404 M€ L’exécution a été conforme à la LFI. ACTION n° 07 : Grandes infrastructures de recherche
+• INRA           :   14,915 M€ • IRD             :   30,468 M€ • IRSTEA       :     0,651 M€ • CIRAD         :     5,509 M€ • IFREMER    :     6,464 M€ • BRGM         :    17,404 M€ L’exécution a été conforme à la LFI. ACTION n° 07 : Grandes infrastructures de recherche
 
 <!-- tableau id=p357-t702 pages=357 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
@@ -15009,7 +15009,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 47,651 M€ en AE et CP :
 
- IRD             :     4,000 M€  IFREMER    :   43,651 M€
+• IRD             :     4,000 M€ • IFREMER    :   43,651 M€
 
 <!-- tableau id=p358-t349 pages=358 -->
 L’exécution a été conforme à la LFI. Le détail des dépenses exécutées par opérateur et opération est le suivant (montants à l’euro) :
@@ -15056,9 +15056,9 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 255,334 M€ en AE et CP :
 
- INRA           : 138,848 M€  IRD             :   44,703 M€  IRSTEA       :     8,981 M€  CIRAD         :   24,264 M€  IFREMER    :   27,273 M€  BRGM         :   11,265 M€ En exécution, le montant des crédits effectivement versés au bénéfice de ces opérateurs s’est finalement élevé à 246,990 M€ :
+• INRA           : 138,848 M€ • IRD             :   44,703 M€ • IRSTEA       :     8,981 M€ • CIRAD         :   24,264 M€ • IFREMER    :   27,273 M€ • BRGM         :   11,265 M€ En exécution, le montant des crédits effectivement versés au bénéfice de ces opérateurs s’est finalement élevé à 246,990 M€ :
 
- INRA           : 134,724 M€  IRD             :   43,117 M€  IRSTEA       :     8,767 M€  CIRAD         :   22,716 M€  IFREMER    :   27,273 M€  BRGM         :   10,393 M€ L’écart (-8,344 M€) correspond à l’annulation de crédits correspondant à la réserve de précaution positionnée sur la subvention pour charges de service public de cinq opérateurs (INRA, IRD, IRSTEA, CIRAD, BRGM) sur les six du programme, décidée par la loi n°2013-1279 de finances rectificative pour 2013 du 29 décembre 2013.
+• INRA           : 134,724 M€ • IRD             :   43,117 M€ • IRSTEA       :     8,767 M€ • CIRAD         :   22,716 M€ • IFREMER    :   27,273 M€ • BRGM         :   10,393 M€ L’écart (-8,344 M€) correspond à l’annulation de crédits correspondant à la réserve de précaution positionnée sur la subvention pour charges de service public de cinq opérateurs (INRA, IRD, IRSTEA, CIRAD, BRGM) sur les six du programme, décidée par la loi n°2013-1279 de finances rectificative pour 2013 du 29 décembre 2013.
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLR 2013 -->

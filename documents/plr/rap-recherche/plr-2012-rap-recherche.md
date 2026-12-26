@@ -11708,9 +11708,9 @@ Le montant total des recettes 2012 du réseau des œuvres universitaires et scol
 
 Les « subventions de l’État » avec un montant de 495,8 M€ sont supérieures de 15,8 M€ à la prévision. Cet écart s’explique principalement par une hausse des subventions de fonctionnement par rapport aux prévisions (+14,1 M€) ainsi que par une augmentation des subventions d’investissement (+1,7 M€). * En fonctionnement, l’écart est de +14,1 M€. Il résulte notamment des principaux écarts suivants :
 
-- le ministère de l’enseignement supérieur et de la recherche :  remboursement de l’avance de trésorerie effectuée par le réseau des œuvres au titre du 10e mois de bourse
+- le ministère de l’enseignement supérieur et de la recherche : ⬥ remboursement de l’avance de trésorerie effectuée par le réseau des œuvres au titre du 10e mois de bourse
 
-(+18 M€),  titres de recettes émis par le réseau concernant le remboursement de l’avance de trésorerie faite par le Cnous pour financer le dixième mois de bourse (+10 M€),  FNAU (-5,8 M€) ;
+(+18 M€), ⬥ titres de recettes émis par le réseau concernant le remboursement de l’avance de trésorerie faite par le Cnous pour financer le dixième mois de bourse (+10 M€), ⬥ FNAU (-5,8 M€) ;
 
 - les aides au concours enseignant (ACE) du ministère de l’éducation nationale (-4,4 M€) ; le montant exécuté est de
 

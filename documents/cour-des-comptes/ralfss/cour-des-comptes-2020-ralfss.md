@@ -29,7 +29,7 @@ errata: []
 
 ##### Octobre 2020
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
@@ -197,7 +197,7 @@ errata: []
 - Réponses des administrations et organismes concernés — p. 395
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
@@ -214,7 +214,7 @@ Il comprend notamment une analyse de l’ensemble des comptes des organismes de 
 
 La préparation du rapport est assurée, au sein de la Cour, par la chambre chargée du contrôle de la sécurité sociale. Les chambres régionales des comptes y contribuent pour certains sujets relatifs à la gestion hospitalière. En tant que de besoin, il est fait appel au concours d’experts extérieurs ; des consultations et des auditions sont organisées pour bénéficier d’éclairages larges et variés.
 
-
+⁂
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour ainsi que des chambres régionales et territoriales des comptes, donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
@@ -232,7 +232,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Morin, président de chambre, et composée de MM. Diricq, Selles, Mme Carrère-Gée, M. Viola, Mme Latare, MM. Rabaté, de la Guéronnière, Brunner, Mmes Casas, MM. Fulachier, Appia, Mme Hamayon, MM. Feltesse, Carcagno, Seiller, Houdebine, conseillers maîtres, M. Briet, président de chambre maintenu, MM. Guégano, Guéné, conseillers maîtres en service extraordinaire.
 
@@ -255,7 +255,7 @@ Les travaux dont ce rapport constitue la synthèse ont été effectués :
 
 Le projet de rapport a été examiné et approuvé, les 9 et 23 juin et les 2, 7 et 22 juillet 2020, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Moati, M. Morin, Mme Pappalardo, rapporteure générale du comité, MM. Andréani et Terrien, Mme Podeur, M. Charpy, présidents de chambre, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
@@ -315,7 +315,7 @@ finances sociales et à tenter d’éclairer les conditions de leur redressement
 
 - et à poursuivre, dans le droit fil des rapports des années précédentes, l’illustration, à travers de nouveaux exemples, des possibilités nombreuses permettant de concilier les exigences de qualité et de maîtrise des dépenses sociales dans les domaines de l’assurance maladie (partie II), de l’assurance vieillesse et des prestations familiales (partie III) et des performances de gestion des organismes de sécurité sociale (partie IV).
 
-
+⁂
 
 ##### Une nouvelle trajectoire de retour à l’équilibre à construire (partie I)
 
@@ -420,7 +420,7 @@ enregistrées par rapport à 2014). Toutefois, elle résulte également de choix
 
 Les réformes successives des retraites intervenues depuis 1993 et, depuis la fin des années 80, l’indexation sur l’inflation, au lieu des salaires, des pensions et des éléments de revenus constitutifs des droits à la retraite, ont quasiment stabilisé les dépenses des régimes obligatoires rapportées au PIB à un niveau évalué, avant la crise économique consécutive à la crise sanitaire du printemps 2020, à environ 14 %. Sans ces réformes et l’indexation sur l’inflation, les dépenses de retraite rapportées au PIB seraient de plus de 19 % à l’horizon 2030. L’indexation sur l’inflation sans les réformes les aurait contenues à un niveau proche de 17 %. Parmi les leviers mis en jeu par les réformes, l’allongement de la durée d’assurance requise pour bénéficier du taux plein a un effet durable mais progressif, alors qu’à l’inverse le relèvement de l’âge légal de départ a un effet important à court terme qui décroît avec le temps. Les générations les plus jeunes et les personnes dont les revenus sont les plus bas semblent avoir contribué le plus aux efforts de maîtrise des dépenses.
 
-
+⁂
 
 Dans le présent rapport, la Cour émet, comme chaque année, de nouvelles recommandations visant à rendre plus efficaces certaines dépenses financées par l’assurance maladie, à augmenter l’impact pour les familles des dépenses d’action sociale des caisses d’allocations familiales et à mieux définir la place attendue des dispositifs des minima de pension versés par les régimes de retraite. Elle souligne également la nécessité pour les branches du régime général de poursuivre leurs efforts pour améliorer la qualité et l’efficience de la gestion.
 
@@ -1730,7 +1730,7 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes76).
 
-
+⁂
 
 [^75]: 75 Cf. Cour des comptes, Rapport sur la certification des comptes du régime général de la sécurité sociale – Exercice 2019, mai 2020, La Documentation française, disponible sur www.ccomptes.fr. 76 Sur cette question, voir C- 4 infra.
 
@@ -1994,7 +1994,7 @@ En outre, l’appréciation de la Cour tient compte des opinions exprimées sur 
 
 Enfin, les éléments communiqués à la Cour par les commissaires aux comptes de la caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants (CNDSSTI)89 fournissent une assurance raisonnable quant à la correcte ventilation des actifs et passifs de la CNDSSTI entre les branches du régime général de sécurité sociale, intégrées au tableau patrimonial, et les régimes (retraites complémentaires et invalidité-décès) qui ne relèvent pas de ce dernier.
 
-
+⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2019 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2021, ainsi que sur les éléments d’information qui sont intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -2066,7 +2066,7 @@ La Cour formule, ainsi, la recommandation suivante :
 
 \1. Mettre fin aux contractions de produits et de charges dans les tableaux d’équilibre, non conformes au cadre normatif fixé par la loi organique relative aux lois de financement de la sécurité sociale pour l’établissement des comptes des régimes obligatoires de base de sécurité sociale (ministère chargé des affaires sociales, ministère chargé des comptes publics) (recommandation réitérée).
 
-
+⁂
 
 Comme les années précédentes, les faiblesses constatées dans les dispositifs de contrôle interne et les difficultés d’ordre comptable, relevées par la Cour dans les branches et l’activité du recouvrement du régime général et par les commissaires aux comptes pour certains des autres régimes entrant dans le champ des tableaux d’équilibre et du tableau patrimonial, continuent d’affecter la fiabilité des données comptables intégrées à ces documents.
 
@@ -2867,7 +2867,7 @@ L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE
 
 Le plan pluriannuel de lutte contre la pauvreté a prévu également une majoration annuelle de 5 % du montant de l’allocation de soutien familial (ASF) entre 2014 et 2018163, conduisant à une revalorisation cumulée de 27,5 % en 2018164, matérialisant l’attention portée par les pouvoirs publics à la situation des foyers monoparentaux. Cette revalorisation de l’ASF, bénéficiant à 750 000 familles, s’est accompagnée de la généralisation de la garantie contre les impayés de pension alimentaire (Gipa) au 1er avril 2016, puis de la mise en place de l’Agence de recouvrement des impayés de pensions alimentaires (Aripa) le 1er janvier 2017165. Cette nouvelle agence, opérée par le réseau des Caf, permet de simplifier les démarches de recouvrement des impayés de pensions alimentaires pour les familles après les séparations et se substitue en pratique aux parents défaillants. Sous l’effet de ces diverses mesures, les dépenses d’ASF ont ainsi augmenté de 1,3 Md€ en 2013 à 1,8 Md€ en 2019, soit +27 %.
 
-
+⁂
 
 Comme l’avait souligné la Cour dans son rapport sur l’application des lois de financement de la sécurité sociale de 2017166, les réformes des soutiens fiscaux et sociaux aux familles se sont traduites par un transfert massif des familles nombreuses aux revenus les plus élevés vers les familles monoparentales et les familles nombreuses avec enfants à faibles revenus. Désormais, comme dans la plupart des pays comparables, le soutien monétaire aux familles167 n’augmente plus avec le revenu pour les ménages avec enfants les plus aisés.
 
@@ -5581,9 +5581,9 @@ Tableau n° 25 : erreurs non prises en compte dans les indicateurs de risque fin
 
 |  | Branche |  | Facteur de risque |
 | --- | --- | --- | --- |
-| Maladie et AT-MP |  |  Pour les facturations directes à l’assurance maladie de frais de santé par les professionnels libéraux et les établissements privés lucratifs :  facturation d’actes, de prestations ou de biens fictifs ou surcotés, sans divergence avec une prescription médicale ou les règles de tarification  activités du service médical (dont vérification du lien entre les dépenses et une affection de longue durée exonérant le ticket modérateur, respect des accords préalables pour les actes et prestations concernés, etc.).  Règlement des séjours facturés par les établissements de santé publics et privés non lucratifs (40,6 Md€)  Allongement injustifié de la durée de versement, inexactitude des salaires déclarés et activité du service médical pour les indemnités journalières maladie, maternité et AT-MP  Cohérence de l’ouverture et du calcul des droits aux indemnités journalières avec l’assiette salariale déclarée au titre des prélèvements sociaux |  |
-| › Vieillesse |  |  Cohérence des salaires pris en compte pour attribuer les retraites avec l’assiette salariale déclarée au titre des prélèvements sociaux  Révision de service466 sans modification du montant de la prestation versée (minimum vieillesse, pensions de réversion) |  |
-| › Famille |  |  Données prises en compte pour attribuer l’allocation de rentrée scolaire (2,0 Md€) |  |
+| Maladie et AT-MP |  | • Pour les facturations directes à l’assurance maladie de frais de santé par les professionnels libéraux et les établissements privés lucratifs : ➢ facturation d’actes, de prestations ou de biens fictifs ou surcotés, sans divergence avec une prescription médicale ou les règles de tarification ➢ activités du service médical (dont vérification du lien entre les dépenses et une affection de longue durée exonérant le ticket modérateur, respect des accords préalables pour les actes et prestations concernés, etc.). • Règlement des séjours facturés par les établissements de santé publics et privés non lucratifs (40,6 Md€) • Allongement injustifié de la durée de versement, inexactitude des salaires déclarés et activité du service médical pour les indemnités journalières maladie, maternité et AT-MP • Cohérence de l’ouverture et du calcul des droits aux indemnités journalières avec l’assiette salariale déclarée au titre des prélèvements sociaux |  |
+| › Vieillesse |  | • Cohérence des salaires pris en compte pour attribuer les retraites avec l’assiette salariale déclarée au titre des prélèvements sociaux • Révision de service466 sans modification du montant de la prestation versée (minimum vieillesse, pensions de réversion) |  |
+| › Famille |  | • Données prises en compte pour attribuer l’allocation de rentrée scolaire (2,0 Md€) |  |
 <!-- /tableau -->
 
 Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
@@ -5636,10 +5636,10 @@ Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les d
 
 |  | Branche |  | Risque d’erreur |
 | --- | --- | --- | --- |
-| Maladie et AT-MP |  |  Non-respect des conditions d’attribution de la protection maladie universelle (constat n° 6)  Exonération à tort du ticket modérateur au titre d’une affection de longue durée (constat n° 7)  Règlement à tort de frais de santé en facturation directe, dont les facturations des professionnels dits « prescrits » et les facturations des actes et prestations soumis à accord préalable (constats n° 8 à 10)  Incohérences entre les facturations des établissements de santé et les dossiers médicaux des patients (constat n° 13)  Erreurs affectant les données prises en compte pour l’attribution et le versement des indemnités journalières et des pensions d’invalidité (constats n° 15 à 18) |  |
-| › AT-MP |  |  Erreurs affectant les données prises en compte pour l’attribution et le versement des indemnités journalières et des rentes pour incapacité permanente (constats n° 1 à 4) |  |
-| › Famille |  |  Identification incorrecte des bénéficiaires des prestations et des tiers, comme les bailleurs et les débiteurs de pensions alimentaires (constat n° 6)  Erreurs affectant les données prises en compte pour l’attribution des prestations (constats n° 7 et 8)  Erreurs affectant la liquidation par les Caf de la prime d’activité, du RSA, de la Paje et de l’AAH (constats n° 9 à 13) |  |
-| › Vieillesse |  |  Erreurs affectant la gestion des comptes des titulaires de prestations et des opérations de paiement (constat n° 4)  Erreurs affectant l’attribution et la révision des retraites (constats n° 6 à 9 et n° 12 et 13)  Erreurs affectant les données de carrière transmises par les employeurs et les organismes partenaires (constat n° 14) |  |
+| Maladie et AT-MP |  | • Non-respect des conditions d’attribution de la protection maladie universelle (constat n° 6) • Exonération à tort du ticket modérateur au titre d’une affection de longue durée (constat n° 7) • Règlement à tort de frais de santé en facturation directe, dont les facturations des professionnels dits « prescrits » et les facturations des actes et prestations soumis à accord préalable (constats n° 8 à 10) • Incohérences entre les facturations des établissements de santé et les dossiers médicaux des patients (constat n° 13) • Erreurs affectant les données prises en compte pour l’attribution et le versement des indemnités journalières et des pensions d’invalidité (constats n° 15 à 18) |  |
+| › AT-MP |  | • Erreurs affectant les données prises en compte pour l’attribution et le versement des indemnités journalières et des rentes pour incapacité permanente (constats n° 1 à 4) |  |
+| › Famille |  | • Identification incorrecte des bénéficiaires des prestations et des tiers, comme les bailleurs et les débiteurs de pensions alimentaires (constat n° 6) • Erreurs affectant les données prises en compte pour l’attribution des prestations (constats n° 7 et 8) • Erreurs affectant la liquidation par les Caf de la prime d’activité, du RSA, de la Paje et de l’AAH (constats n° 9 à 13) |  |
+| › Vieillesse |  | • Erreurs affectant la gestion des comptes des titulaires de prestations et des opérations de paiement (constat n° 4) • Erreurs affectant l’attribution et la révision des retraites (constats n° 6 à 9 et n° 12 et 13) • Erreurs affectant les données de carrière transmises par les employeurs et les organismes partenaires (constat n° 14) |  |
 <!-- /tableau -->
 
 Note : les constats numérotés sont ceux associés aux réserves par branche du rapport de certification des comptes 2019 du régime général. Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
@@ -7406,15 +7406,15 @@ La Cnaf est défavorable à la création de caisses interdépartementales pour p
 <!-- entete-page: 410 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
- La départementalisation des Caf n’a été achevée que fin 2017 avec la
+• La départementalisation des Caf n’a été achevée que fin 2017 avec la
 
 fusion des Caf de Pau et de Bayonne ; la Cnaf veut désormais capitaliser sur un réseau totalement aligné sur la maille départementale.
 
- La stratégie d’organisation du réseau de la branche Famille a été définie
+• La stratégie d’organisation du réseau de la branche Famille a été définie
 
 sur la période de cette Cog et repose sur l’ancrage départemental des Caf pour toutes les raisons développées dans le dossier « coopérations et solidarités ». Il s’agit désormais de mettre en œuvre cette stratégie de manière complète, ainsi que le recommande par ailleurs la Cour, plutôt que de la remettre en cause par un nouveau paradigme organisationnel.
 
- Les benchmarks effectués dans les travaux de la précédente Cog
+• Les benchmarks effectués dans les travaux de la précédente Cog
 
 (rapports internes Cnaf sur la taille critique des organismes et sur les scénarios d’organisation du réseau) ont montré la difficulté pour des organismes interdépartementaux à rester clairement identifiés et donc influents localement lorsque le centre de décision s’éloignait. La qualité du partenariat local dépend, parmi un ensemble de facteurs, de la présence politique et dirigeante affirmée de la Caf au niveau départemental.
 

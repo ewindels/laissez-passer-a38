@@ -1591,13 +1591,13 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### Amendements Assemblée nationale :
 
-1) numéro II-10 −13 150 000 € en AE et CP +10 500 € en AE et CP à titre non reconductible et conformément au souhait de la commission des finances au titre de la réserve parlementaire.
+1) numéro II-10  −13 150 000 € en AE et CP  +10 500 € en AE et CP à titre non reconductible et conformément au souhait de la commission des finances au titre de la réserve parlementaire.
 
-### 2) numéro II-458 – Ajustement du transfert des services de navigation de l’Etat à l’établissement public Voies navigables de France (VNF) à compter du 1er janvier 2013
+### 2) numéro II-458 – Ajustement du transfert des services de navigation de l’Etat à l’établissement public Voies navigables de France (VNF) à compter du 1er janvier 2013 
 
 +15 399 166 € en AE et CP
 
-3) numéro II-286 (2e lecture – Assemblée nationale) +6 000 € en AE et CP de réserve parlementaire non reconductible.
+3) numéro II-286 (2e lecture – Assemblée nationale)  +6 000 € en AE et CP de réserve parlementaire non reconductible.
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 51 -->

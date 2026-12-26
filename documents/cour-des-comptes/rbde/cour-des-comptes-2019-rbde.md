@@ -371,7 +371,7 @@ Le quatrième chapitre examine, au-delà des crédits du budget général, les a
 
 Ces développements conduisent la Cour à formuler au cours du rapport dix recommandations. Un suivi des recommandations formulées au titre des gestions 2017 et 2018, ainsi que des recommandations issues des notes d’exécution budgétaire de l’exercice 2016 mentionnées dans le référé adressé le 19 juillet 2017 par le Premier président au ministre de l’action et des comptes publics3 est enfin présenté.
 
-###### 
+###### ⁂
 
 Le rapport de la Cour sur le budget de l’État est adressé au Parlement conjointement au dépôt par le Gouvernement du projet de loi de règlement. En cohérence avec l’avancement progressif de ce dépôt, la Cour avance depuis 2018 la date de publication de son rapport. En 2020, cette date est fixée au 28 avril, soit deux semaines plus tôt que l’année dernière. Cette anticipation a soulevé plusieurs difficultés lors de l’élaboration du présent rapport, en raison de la disponibilité tardive de certaines informations. Le Gouvernement ayant pour objectif de faire coïncider en 2021 la présentation de la loi de règlement et du programme de stabilité, le 15 avril, cela signifierait que la Cour devrait de nouveau avancer la publication de son rapport de deux semaines l’année prochaine.
 
@@ -3205,19 +3205,19 @@ LE SUIVI DES RECOMMANDATIONS 169
 
 Les recommandations n° 5 à 8 du RBDE pour 2018 (n° 4 à 6 du RBDE pour 2017 reformulées), relatives aux dépenses fiscales, ne sont pas mises en œuvre :
 
-à propos du chiffrage exhaustif du nombre de bénéficiaires et du
+•à propos du chiffrage exhaustif du nombre de bénéficiaires et du
 
 coût des dépenses fiscales (n° 5), l’administration oppose le fait que ce travail se heurte souvent à l’absence de données ; en conséquence, la Cour remplace cette année sa recommandation par une nouvelle.  Elle propose que, pour toute nouvelle dépense fiscale relative à l’IR ou l’IS, et en l’absence d’informations disponibles, les bénéficiaires soient soumis à une obligation déclarative ;
 
-en ce qui concerne l’évaluation de l’efficacité et de l’efficience des
+•en ce qui concerne l’évaluation de l’efficacité et de l’efficience des
 
 dépenses fiscales (n° 6), l’administration estime que ce travail est réalisé dans le cadre des conférences fiscales, mais la Cour constate que le bilan de ces conférences est modeste et que les travaux d’évaluation sont encore très rares ; la Cour observe néanmoins que le Gouvernement a présenté un programme d’évaluation de dépenses fiscales dans son projet de loi de finances pour 2020 ; elle reformule donc sa recommandation pour inviter à la mise en œuvre de ce programme ;
 
-au sujet de la définition du périmètre des dépenses fiscales (n° 7), la
+•au sujet de la définition du périmètre des dépenses fiscales (n° 7), la
 
 direction du budget rejoint la Cour sur l’objectif de mieux documenter le champ des dépenses fiscales soumise au plafond de la LPFP ; la Cour reconduit sa recommandation ;
 
-enfin, sur le lien entre les dépenses fiscales et les objectifs des
+•enfin, sur le lien entre les dépenses fiscales et les objectifs des
 
 programmes auxquels elles sont rattachées (n° 8), la direction du budget partage la préoccupation de la Cour mais mentionne les cas de certaines dépenses fiscales qui répondent à des objectifs plus larges que ceux de leur programme, voire à des objectifs différents (par exemple un objectif très large comme le soutien des revenus des ménages modestes). Néanmoins, la cohérence des politiques publiques suppose que les dépenses fiscales répondent effectivement aux objectifs des programmes budgétaires. La Cour reconduit donc sa recommandation.
 
@@ -3633,9 +3633,9 @@ ANNEXES 185
 
 En 2019, environ 150 impositions de toutes natures sont affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, pour un montant total de 30,2 Md€159 réparti comme suit et compte tenu des arrondis :
 
-12,2 Md€ aux organismes divers d’administrations centrale (ODAC) ;
+•12,2 Md€ aux organismes divers d’administrations centrale (ODAC) ;
 
-3,8 Md€ au secteur local, dont :
+•3,8 Md€ au secteur local, dont :
 
 - 1,2 Md€ aux organismes consulaires ;
 
@@ -3643,7 +3643,7 @@ En 2019, environ 150 impositions de toutes natures sont affectées à des tiers 
 
 - 2,1 Md€ à des opérateurs du secteur de l’environnement (offices et agences de l’eau) ;
 
-14,1 Md€ à diverses personnes morales, dont :
+•14,1 Md€ à diverses personnes morales, dont :
 
 - 10,0 Md€ dans le secteur de l’emploi et de la formation professionnelle (principalement les organismes paritaires collecteurs agréés) ;
 

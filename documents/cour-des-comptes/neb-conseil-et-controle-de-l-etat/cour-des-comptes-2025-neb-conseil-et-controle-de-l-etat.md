@@ -729,18 +729,18 @@ Tableau n° 7 :  évolution de certaines dépenses de fonctionnement (en M€)
 
 | Programme | Nature de dépense | 2024 | 2025 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Immobilier | 11,1 | 10,4 | -6,3 % |  |
-|  | dont loyers | 4,0 | 4,2 | 5 % |  |
-| › Programme 164 | Formation | 1,2 | 1,1 | -6,3 % |  |
-|  | Déplacements/transports | 2,4 | 2,1 | -12,5 % |  |
-|  | Systèmes d’information | 5,8 | 6,3 | 8,6 % |  |
-|  | Immobilier | 39,3 | 36,5 | -7,1 % |  |
-|  | dont loyers | 23,8 | 21,4 | -10,1 % |  |
-| › Programme 165 | Frais de justice | 13 | 12,8 | -1,5 % |  |
-|  | Déplacements/transports | 2,3 | 2,5 | 8,7 % |  |
-|  | Systèmes d’information | 11,1 | 9,9 | -10,8 % |  |
-|  | Déplacements/transports | 1,2 | 1,4 | 16,7 % |  |
-| › Programme 126 | Participation citoyenne | 1,1 | 3,1 | 181,8 % |  |
+|  | Immobilier | 11,1 | 10,4 | -6,3 % | ↘ |
+|  | dont loyers | 4,0 | 4,2 | 5 % | ↗ |
+| › Programme 164 | Formation | 1,2 | 1,1 | -6,3 % | ↘ |
+|  | Déplacements/transports | 2,4 | 2,1 | -12,5 % | ↘ |
+|  | Systèmes d’information | 5,8 | 6,3 | 8,6 % | ↗ |
+|  | Immobilier | 39,3 | 36,5 | -7,1 % | ↘ |
+|  | dont loyers | 23,8 | 21,4 | -10,1 % | ↘ |
+| › Programme 165 | Frais de justice | 13 | 12,8 | -1,5 % | ↘ |
+|  | Déplacements/transports | 2,3 | 2,5 | 8,7 % | ↗ |
+|  | Systèmes d’information | 11,1 | 9,9 | -10,8 % | ↘ |
+|  | Déplacements/transports | 1,2 | 1,4 | 16,7 % | ↗ |
+| › Programme 126 | Participation citoyenne | 1,1 | 3,1 | 181,8 % | ↗ |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après Chorus (pour les programmes 164 et 165) et responsable du programme 126

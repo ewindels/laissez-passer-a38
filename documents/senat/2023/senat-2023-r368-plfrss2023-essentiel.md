@@ -93,11 +93,11 @@ Cela souligne l’étroitesse des marges de manœuvre pour adopter de nouvelles 
 
 ##### Reprenant à l’article 7 les mesures paramétriques votées chaque année par le Sénat depuis 2020 contre son propre avis, le Gouvernement propose :
 
- de reporter de deux ans l’âge d’ouverture des droits de façon à atteindre 64 ans à compter de la génération 1968 ;
+• de reporter de deux ans l’âge d’ouverture des droits de façon à atteindre 64 ans à compter de la génération 1968 ;
 
- de reporter de deux ans l’âge de départ en retraite au titre de la catégorie active de façon à atteindre 59 ans à compter de la génération 1973 ;
+• de reporter de deux ans l’âge de départ en retraite au titre de la catégorie active de façon à atteindre 59 ans à compter de la génération 1973 ;
 
- de reporter de deux ans l’âge de départ en retraite au titre de la catégorie super-active de façon à atteindre 54 ans à compter de la génération 1978.
+• de reporter de deux ans l’âge de départ en retraite au titre de la catégorie super-active de façon à atteindre 54 ans à compter de la génération 1978.
 
 <!-- p. 4 -->
 <!-- pied-page: 4 -->
@@ -162,13 +162,13 @@ En tout état de cause, contrairement à la réforme des retraites de 2010, le P
 
 Plusieurs autres mesures seraient également mises en œuvre dans la fonction publique, à savoir :
 
- la possibilité, pour les fonctionnaires ne relevant pas des catégories actives et auxquels s’applique une limite d’âge d’au moins 67 ans, de demander à être maintenus en fonctions jusqu’à l’âge de 70 ans ;
+• la possibilité, pour les fonctionnaires ne relevant pas des catégories actives et auxquels s’applique une limite d’âge d’au moins 67 ans, de demander à être maintenus en fonctions jusqu’à l’âge de 70 ans ;
 
- l’ouverture des bonifications du temps de service accompli aux agents n’occupant plus les fonctions qui les y rendaient éligibles au moment de leur radiation des cadres ;
+• l’ouverture des bonifications du temps de service accompli aux agents n’occupant plus les fonctions qui les y rendaient éligibles au moment de leur radiation des cadres ;
 
- la prise en compte des services actifs accomplis avant la titularisation du fonctionnaire pour l’ouverture du droit à un départ en retraite au titre des catégories actives ;
+• la prise en compte des services actifs accomplis avant la titularisation du fonctionnaire pour l’ouverture du droit à un départ en retraite au titre des catégories actives ;
 
- la possibilité, pour les enseignants atteignant la limite d’âge qui leur est applicable en cours d’année scolaire, de partir en retraite sans attendre la fin de l’année scolaire.
+• la possibilité, pour les enseignants atteignant la limite d’âge qui leur est applicable en cours d’année scolaire, de partir en retraite sans attendre la fin de l’année scolaire.
 
 <!-- p. 6 -->
 <!-- pied-page: 6 -->
@@ -260,11 +260,11 @@ Après que la commission a alerté l’opinion sur les risques présentés par l
 
 L’article 8 aménage les différents dispositifs de retraite anticipée dans le cadre du report de l’âge d’ouverture des droits. En premier lieu, dans le cadre de la retraite anticipée au titre des carrières longues (RACL), qui représente 23 % des nouveaux départs en retraite au régime général en 2020, trois bornes d’âge seraient instaurées par décret, seule la troisième faisant l’objet d’un relèvement :
 
- pour les assurés justifiant d’une carrière complète cotisée majorée de deux années (le Gouvernement a depuis annoncé renoncer à exiger une durée d’assurance supérieure à la durée requise pour le taux plein, pour un coût de 300 millions d’euros en 2030) et ayant commencé à travailler avant leurs 16 ans seraient éligibles à un départ en retraite dès 58 ans ;
+• pour les assurés justifiant d’une carrière complète cotisée majorée de deux années (le Gouvernement a depuis annoncé renoncer à exiger une durée d’assurance supérieure à la durée requise pour le taux plein, pour un coût de 300 millions d’euros en 2030) et ayant commencé à travailler avant leurs 16 ans seraient éligibles à un départ en retraite dès 58 ans ;
 
- les assurés justifiant d’une carrière complète cotisée et ayant commencé à travailler avant leurs 18 ans seraient éligibles à un départ en retraite dès 60 ans ;
+• les assurés justifiant d’une carrière complète cotisée et ayant commencé à travailler avant leurs 18 ans seraient éligibles à un départ en retraite dès 60 ans ;
 
- les assurés justifiant d’une carrière complète cotisée et ayant commencé à travailler avant leurs 20 ans seraient éligibles à un départ en retraite dès 62 ans, contre 60 ans aujourd’hui. Toutefois l’allongement progressif de la durée d’assurance requise limite déjà de facto la possibilité de partir en retraite dès 60 ans pour ces assurés.
+• les assurés justifiant d’une carrière complète cotisée et ayant commencé à travailler avant leurs 20 ans seraient éligibles à un départ en retraite dès 62 ans, contre 60 ans aujourd’hui. Toutefois l’allongement progressif de la durée d’assurance requise limite déjà de facto la possibilité de partir en retraite dès 60 ans pour ces assurés.
 
 En outre, les trimestres validés au titre de l’AVPF et de l’AVA seraient désormais réputés cotisés pour le bénéfice d’un départ en retraite au titre de la RACL.
 
@@ -333,9 +333,9 @@ Afin de prendre en compte les facteurs de pénibilité auxquels sont exposés le
 
 L’article 12 propose que les aidants actuellement éligibles à l’assurance vieillesse des parents aux foyers (AVPF) soient transférés vers l’assurance vieillesse des aidants (AVA). Outre ce transfert à droits constants pour les assurés, l’AVA sera ouverte à de nouveaux bénéficiaires :
 
- les conditions de cohabitation et de liens de parenté ne seront plus requises pour l’affiliation des aidants d’une personne adulte en situation de handicap ;
+• les conditions de cohabitation et de liens de parenté ne seront plus requises pour l’affiliation des aidants d’une personne adulte en situation de handicap ;
 
- l’éligibilité à un complément d’allocation d’éducation de l’enfant handicapé (AEEH), qui peut être accordé pour compenser la réduction d’activité d’un des parents dont l’enfant a un taux d’incapacité d’au moins 50 %, ouvrira droit à l’AVA.
+• l’éligibilité à un complément d’allocation d’éducation de l’enfant handicapé (AEEH), qui peut être accordé pour compenser la réduction d’activité d’un des parents dont l’enfant a un taux d’incapacité d’au moins 50 %, ouvrira droit à l’AVA.
 
 Ces mesures améliorent la lisibilité de l’affiliation des aidants au régime général de l’assurance vieillesse, en visant l’ensemble des situations d’aide qui ont des conséquences sur l’activité professionnelle. Leur financement est rendu plus cohérent, en prévoyant que la branche autonomie remboursera à la branche famille les cotisations acquittées pour l’affiliation de l’ensemble des personnes éligibles à l’AVA. La commission a donc approuvé ce dispositif.
 

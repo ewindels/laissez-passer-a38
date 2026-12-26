@@ -75,7 +75,7 @@ Le projet de rapport a été examiné et approuvé, le 1er avril 2025, par le co
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil le 9 avril 2025.
 
-
+⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 

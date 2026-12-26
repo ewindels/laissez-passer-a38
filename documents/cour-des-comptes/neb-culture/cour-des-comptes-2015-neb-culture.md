@@ -125,7 +125,7 @@ dépenses fiscales :
 
 Principaux opérateurs (SCSP + dotations en fonds propres, PAP 2015)
 
- Musée du Louvre ( 98,41 M€ en AE ; 102,61 M€ en CP)  Opéra national de Paris ( 99,25 M€ en AE=CP )  Centre national d’art et de culture – Georges Pompidou (82,15 M€ en AE=CP)
+• Musée du Louvre ( 98,41 M€ en AE ; 102,61 M€ en CP) • Opéra national de Paris ( 99,25 M€ en AE=CP ) • Centre national d’art et de culture – Georges Pompidou (82,15 M€ en AE=CP)
 
 Plafonds d'emplois et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -955,14 +955,14 @@ Source : MCC Cette hausse substantielle s’explique par :
 
 − une augmentation de 46 M€ des subventions de fonctionnement en provenance du programme 175 du fait :
 
- du changement d’imputation des subventions exceptionnelles versées à l’INRAP entre 2014 et 2015 (25 M€ en titre 6 en 2014 et 33 M€ en titre 3 en 2015 dont les 5 M€ de subvention inscrites en LFI et 3,4 M€ de remboursement AFT) ;  du retraitement de la subvention versée au FNAP qui transite par les comptes de l’INRAP (7 M€ en titre 6 en 2014 et 14 M€ en titre 3 en 2015). − une hausse de 33 M€ des subventions d’investissement en provenance du programme 175 du fait :
+• du changement d’imputation des subventions exceptionnelles versées à l’INRAP entre 2014 et 2015 (25 M€ en titre 6 en 2014 et 33 M€ en titre 3 en 2015 dont les 5 M€ de subvention inscrites en LFI et 3,4 M€ de remboursement AFT) ; • du retraitement de la subvention versée au FNAP qui transite par les comptes de l’INRAP (7 M€ en titre 6 en 2014 et 14 M€ en titre 3 en 2015). − une hausse de 33 M€ des subventions d’investissement en provenance du programme 175 du fait :
 
- du financement en 2015 de travaux de restauration et d’entretien pour les monuments du CMN (30 M€), avec le report de 2014 vers 2015 de la subvention d’investissement du CMN dans le cadre du schéma de fin de gestion 2014 (0,2 M€ en AE et 2,6 M€ en CP versés en 2014 contre 18,7 M€ en AE et 18,2 M€ en CP prévus en LFI 2014, soit un report de 17,2 M€ en AE et 14,4 M€ en CP) ;  du lancement en 2015 des travaux liés au schéma directeur de restauration et d’aménagement du Grand Palais (3 M€). − une hausse de 9 M€ des subventions d’investissement en provenance du programme 131 du fait :
+• du financement en 2015 de travaux de restauration et d’entretien pour les monuments du CMN (30 M€), avec le report de 2014 vers 2015 de la subvention d’investissement du CMN dans le cadre du schéma de fin de gestion 2014 (0,2 M€ en AE et 2,6 M€ en CP versés en 2014 contre 18,7 M€ en AE et 18,2 M€ en CP prévus en LFI 2014, soit un report de 17,2 M€ en AE et 14,4 M€ en CP) ; • du lancement en 2015 des travaux liés au schéma directeur de restauration et d’aménagement du Grand Palais (3 M€). − une hausse de 9 M€ des subventions d’investissement en provenance du programme 131 du fait :
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION CULTURE 43 -->
 
- d’une dotation complémentaire en faveur de la Cité de la musique au titre du remboursement de l’avance consentie par l’Agence France Trésor pour le rachat de la salle Pleyel par l’établissement (4,35 M€ en AE=CP) ;  du redéploiement de crédits de titre 5 vers les crédits de titre 7 du Théâtre national de l’Opéra-Comique au titre du transfert de la maîtrise d’ouvrage à l’établissement relatif aux travaux de rénovation (5 M€ en CP).
+• d’une dotation complémentaire en faveur de la Cité de la musique au titre du remboursement de l’avance consentie par l’Agence France Trésor pour le rachat de la salle Pleyel par l’établissement (4,35 M€ en AE=CP) ; • du redéploiement de crédits de titre 5 vers les crédits de titre 7 du Théâtre national de l’Opéra-Comique au titre du transfert de la maîtrise d’ouvrage à l’établissement relatif aux travaux de rénovation (5 M€ en CP).
 
 ###### 2.6.1.3 La réduction substantielle du périmètre des taxes affectées à la mission Culture
 

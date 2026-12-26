@@ -5131,9 +5131,9 @@ Les exemptions de fiscalité des carburants dont bénéficient les secteurs du t
 
 \1. Reprendre une trajectoire de hausse de fiscalité carbone, en assortissant cette hausse :
 
- de son inscription dans une trajectoire de moyen et de long termes lisible et cohérente avec les objectifs environnementaux ;
+• de son inscription dans une trajectoire de moyen et de long termes lisible et cohérente avec les objectifs environnementaux ;
 
- de l’élargissement de son assiette, par la suppression ou la réduction des dépenses fiscales (exonérations, remboursements, taux réduits).
+• de l’élargissement de son assiette, par la suppression ou la réduction des dépenses fiscales (exonérations, remboursements, taux réduits).
 
 \2. Faire de la composante carbone un instrument fiscal autonome et visible en la distinguant, voire en la dissociant, de la fiscalité énergétique.
 

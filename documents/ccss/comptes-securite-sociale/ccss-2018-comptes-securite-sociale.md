@@ -4161,33 +4161,33 @@ Par rapport au point haut de 2013 (10,3 Md€) illustré sur le graphique n°1 i
 
 L’évolution des dépenses de gestion au cours des exercices depuis 2013 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
- la maîtrise de l’évolution de la masse salariale qui a permis de fixer, compte tenu de la faible inflation, le
+• la maîtrise de l’évolution de la masse salariale qui a permis de fixer, compte tenu de la faible inflation, le
 
 taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 ;
 
-######  l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 14,3% sur
+###### • l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 14,3% sur
 
 l’ancienne période conventionnelle à l’exception de celles concourant à la réalisation des projets informatiques.
 
 Le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-######  le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
+###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
 
 rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
 ##### 2.7 • La gestion administrative
 
-######  le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
 
 d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
+• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
 
 permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèce de la branche maladie) ou le développement d’échanges de données ;
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
 
 dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
@@ -4195,22 +4195,22 @@ dématérialisés, en mobilisant les partenariats pour assurer l’accessibilit�
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2018 • 97 -->
 
-######  la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
 
 des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles étudiantes puis la suppression, à fin 2020 au plus tard, des délégations de gestion des OC du RSI ;
 
-######  la modernisation de la relation avec les usagers et des processus de production, reposant sur la
+###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
 
 dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
 <!-- tableau id=p097-t212 pages=97 -->
 Tableau 1 ● Evolution 2016-2018 des dépenses de gestion du régime général (hors investissement)
 
- la rationalisation des achats constitue également un vecteur d’économies de gestion.
+• la rationalisation des achats constitue également un vecteur d’économies de gestion.
 
 | en millions d'euros | en millions d'euros › CNAM › 2016 | en millions d'euros › CNAM › 2017 | en millions d'euros › CNAM › 2018 (p) | en millions d'euros › CNAM › évol. 17-18 | en millions d'euros › CNAF › 2016 | en millions d'euros › CNAF › 2017 | en millions d'euros › CNAF › 2018 (p) | en millions d'euros › CNAF › évol. 16-17 | en millions d'euros › CNAV › 2016 | en millions d'euros › CNAV › 2017 | en millions d'euros › CNAV › 2018 (p) | en millions d'euros › CNAV › évol. 17-18 | en millions d'euros › ACOSS › 2016 | en millions d'euros › ACOSS › 2017 | en millions d'euros › ACOSS › 2018 (p) | en millions d'euros › ACOSS › évol. 17-18 | en millions d'euros › 2016 | en millions d'euros › REGIME GENERAL › 2017 | en millions d'euros › REGIME GENERAL › 2018 (p) | en millions d'euros › REGIME GENERAL › évol. 17-18 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

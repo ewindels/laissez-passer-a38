@@ -140,9 +140,9 @@ La mission Administration générale et territoriale de l’État (AGTE) est gé
 
 Les modalités d’exécution budgétaire ont évolué : création d’une unité opérationnelle (UO) et suppression d’une autre sur le programme 307 - AT et création d’une UO sur le programme 232 - VPCA. L’architecture du programme 216 - CPPI a, en revanche, beaucoup évolué :
 
- six budgets opérationnels de programme (BOP), correspondant aux six zones de défense, ont été créés à la suite du regroupement au niveau zonal des fonctions supports ; pour chacun de ces BOP, trois UO zonales ont été créées ;
+− six budgets opérationnels de programme (BOP), correspondant aux six zones de défense, ont été créés à la suite du regroupement au niveau zonal des fonctions supports ; pour chacun de ces BOP, trois UO zonales ont été créées ;
 
- six UO ont été créés dans le cadre de l’intégration des effectifs de la direction générale des étrangers en France (DGEF), qui remplace l’ancien secrétariat général à l’immigration et l’intégration) au programme 216 - CPPI.
+− six UO ont été créés dans le cadre de l’intégration des effectifs de la direction générale des étrangers en France (DGEF), qui remplace l’ancien secrétariat général à l’immigration et l’intégration) au programme 216 - CPPI.
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -240,11 +240,11 @@ En 2013, les crédits ouverts par fonds de concours s’élèvent pour la missio
 
 La part des crédits non consommés sur le programme  232 - VPCA (12,8 M€ en AE et 12,5 M€ en CP) est élevée : 7,8 % des AE et 7,8 % des CP. Ceci s’explique :
 
- pour 5,8 M€ en AE et en CP par des reports de charges et des restes à payer liés principalement aux remboursements des dépenses de campagne pour les élections législatives partielles organisées en 2013 (1 M€) ainsi que la mise en place du référendum d’initiative partagée (4,6 M€). Ce dispositif, introduit par la réforme constitutionnelle du 23 juillet 2008, ne sera mis en œuvre qu’après l’entrée en vigueur de la loi organique du 6 décembre 2013, fixée au 1er février 2015 ;
+− pour 5,8 M€ en AE et en CP par des reports de charges et des restes à payer liés principalement aux remboursements des dépenses de campagne pour les élections législatives partielles organisées en 2013 (1 M€) ainsi que la mise en place du référendum d’initiative partagée (4,6 M€). Ce dispositif, introduit par la réforme constitutionnelle du 23 juillet 2008, ne sera mis en œuvre qu’après l’entrée en vigueur de la loi organique du 6 décembre 2013, fixée au 1er février 2015 ;
 
- par la non-consommation d’une partie des 10,7 M€ de CP rendus sans objet par la décision du Conseil constitutionnel du 4 juillet 2013 excluant l’un des candidats à l’élection présidentielle de 2012 du bénéfice du remboursement forfaitaire de ses dépenses de campagne ;
+− par la non-consommation d’une partie des 10,7 M€ de CP rendus sans objet par la décision du Conseil constitutionnel du 4 juillet 2013 excluant l’un des candidats à l’élection présidentielle de 2012 du bénéfice du remboursement forfaitaire de ses dépenses de campagne ;
 
- par un nombre d’élections partielles inférieur aux prévisions.
+− par un nombre d’élections partielles inférieur aux prévisions.
 
 #### 2 - L’évolution des dépenses par rapport à 2012
 
@@ -252,11 +252,11 @@ L’examen par titre des crédits consommés de la mission fait apparaître de n
 
 Ces variations s’expliquent :
 
- pour le titre 6 du programme 216 - CPPI par l’extinction quasi totale des contentieux avec les collectivités territoriales relatifs aux régies de recettes en 2013 (8,6 M€ leur avaient été transférés en 2012 et 0,4 M€ en 2013) et par la baisse de 30 % des subventions imputées sur le BOP « politiques transversales » à la suite d’une modification de périmètre1 ;
+− pour le titre 6 du programme 216 - CPPI par l’extinction quasi totale des contentieux avec les collectivités territoriales relatifs aux régies de recettes en 2013 (8,6 M€ leur avaient été transférés en 2012 et 0,4 M€ en 2013) et par la baisse de 30 % des subventions imputées sur le BOP « politiques transversales » à la suite d’une modification de périmètre1 ;
 
- pour le programme 232 - VPCA par le faible nombre de scrutins électoraux organisés en 2013 en comparaison de 2012 durant laquelle avaient eu lieu les élections présidentielle et législatives ;
+− pour le programme 232 - VPCA par le faible nombre de scrutins électoraux organisés en 2013 en comparaison de 2012 durant laquelle avaient eu lieu les élections présidentielle et législatives ;
 
- pour le programme 307 - AT par l’inscription en titre 6 des crédits versés à l’ANTS qui étaient auparavant versés, « par erreur » selon le ministère, comme une subvention pour charges de service public ; cette inscription explique plus des trois quarts de la hausse.
+− pour le programme 307 - AT par l’inscription en titre 6 des crédits versés à l’ANTS qui étaient auparavant versés, « par erreur » selon le ministère, comme une subvention pour charges de service public ; cette inscription explique plus des trois quarts de la hausse.
 
 [^1]: 1 Cette modification a consisté en le transfert au programme 138 - Emploi outre-mer des crédits hors titre 2 relevant de l’outre-mer.
 
@@ -284,9 +284,9 @@ Source : contrôle budgétaire et comptable ministériel
 
 Les programmes de la mission ont connu plusieurs changements de périmètre :
 
- la création de la direction générale des étrangers en France (DGEF) a conduit au rattachement des dépenses de rémunération correspondant à ses emplois2 (582 ETPT et 37,1 M€ de crédits de titre 2) au programme 216 – CPPI ;
+− la création de la direction générale des étrangers en France (DGEF) a conduit au rattachement des dépenses de rémunération correspondant à ses emplois2 (582 ETPT et 37,1 M€ de crédits de titre 2) au programme 216 – CPPI ;
 
- le programme 307 - AT a récupéré, en cours de gestion, la rémunération des effectifs de la sous-direction de l’action territoriale et de la sous-direction du corps préfectoral et des administrateurs civils, jusqu’alors supportée par le programme 216 - CPPI, pour 90 emplois ; ce mouvement a été consolidé en LFI 2014 Par ailleurs, la création en 2012 du compte d’affectation spéciale (CAS) Fréquences a entraîné3 la baisse, pour un montant de 10 M€, de la dotation consacrée aux dépenses de systèmes d’information et de communication du programme 216 - CPPI sur la période du triennal 2013-2015. Toutefois, dans la mesure où ni le montant ni le calendrier des recettes attendues au titre du CAS n'étaient certains, le programme a bénéficié d’un abondement à hauteur de 9,3 M€.
+− le programme 307 - AT a récupéré, en cours de gestion, la rémunération des effectifs de la sous-direction de l’action territoriale et de la sous-direction du corps préfectoral et des administrateurs civils, jusqu’alors supportée par le programme 216 - CPPI, pour 90 emplois ; ce mouvement a été consolidé en LFI 2014 Par ailleurs, la création en 2012 du compte d’affectation spéciale (CAS) Fréquences a entraîné3 la baisse, pour un montant de 10 M€, de la dotation consacrée aux dépenses de systèmes d’information et de communication du programme 216 - CPPI sur la période du triennal 2013-2015. Toutefois, dans la mesure où ni le montant ni le calendrier des recettes attendues au titre du CAS n'étaient certains, le programme a bénéficié d’un abondement à hauteur de 9,3 M€.
 
 [^2]: 2 Anciennement portés par le programme 303 - Immigration et asile. 3 Voir lettre plafond pour 2013.
 
@@ -382,16 +382,16 @@ Les dépenses engagées pour la protection fonctionnelle des fonctionnaires, 17,
 
 Le ministère de l’intérieur indique qu’il met en œuvre un schéma d’orientations articulé autour de trois axes :
 
- le renforcement du pilotage des dépenses de contentieux, qui passe par la généralisation de l’application informatique SIAJ (suivi informatisé des affaires juridiques) dans les UO et la construction d’indicateurs d’efficacité et d’efficience par la DLPAJ, la direction de la modernisation de l’action territoriale
+− le renforcement du pilotage des dépenses de contentieux, qui passe par la généralisation de l’application informatique SIAJ (suivi informatisé des affaires juridiques) dans les UO et la construction d’indicateurs d’efficacité et d’efficience par la DLPAJ, la direction de la modernisation de l’action territoriale
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION 15 ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT -->
 
 (DMAT) et la direction de l’évaluation, de la performance et des affaires immobilières (DEPAFI) ;
 
- la construction d’outils d’harmonisation (référentiel des coûts, guides méthodologiques et actions de formation des agents) pour le traitement des principales matières de contentieux (refus de concours de la force publique, contentieux des étrangers, protection juridique des fonctionnaires, accidents de la circulation impliquant des agents publics) ;
+− la construction d’outils d’harmonisation (référentiel des coûts, guides méthodologiques et actions de formation des agents) pour le traitement des principales matières de contentieux (refus de concours de la force publique, contentieux des étrangers, protection juridique des fonctionnaires, accidents de la circulation impliquant des agents publics) ;
 
- à plus long terme, la constitution de pôles spécialisés et territorialisés d’expertise juridique. L’objectif du ministère reste d’obtenir une programmation « sincère des crédits contentieux à terme » en LFI.
+− à plus long terme, la constitution de pôles spécialisés et territorialisés d’expertise juridique. L’objectif du ministère reste d’obtenir une programmation « sincère des crédits contentieux à terme » en LFI.
 
 d) Les mises à disposition auprès du Conseil supérieur de
 
@@ -420,9 +420,9 @@ Seul le programme 216 - CPPI a bénéficié d’un dégel, quasi-total, de sa r�
 
 La quasi intégralité des autres crédits mis en réserve a été annulée :
 
- par décret d’avance du 28 novembre 2013, à hauteur de 51,2 M€ d’AE et de 51,9 M€ de CP dont 6,6 M€ de titre 2 ;
+− par décret d’avance du 28 novembre 2013, à hauteur de 51,2 M€ d’AE et de 51,9 M€ de CP dont 6,6 M€ de titre 2 ;
 
- par décret du 29 décembre 2013 portant répartition des crédits ouverts et annulés par la loi de finances rectificatives du même jour, pour 2,9 M€ de crédits de titre 2. Le solde des crédits résiduels en réserve en fin de gestion s’élève pour la mission à 303 833 € d’AE et 303 836 € de CP dont 17 896 € de titre 2, soit 0,7 % des AE et 0,6 % des CP mis en réserve.
+− par décret du 29 décembre 2013 portant répartition des crédits ouverts et annulés par la loi de finances rectificatives du même jour, pour 2,9 M€ de crédits de titre 2. Le solde des crédits résiduels en réserve en fin de gestion s’élève pour la mission à 303 833 € d’AE et 303 836 € de CP dont 17 896 € de titre 2, soit 0,7 % des AE et 0,6 % des CP mis en réserve.
 
 #### 2 - Un décret d’avance ne répondant pas aux conditions d’urgence
 
@@ -466,9 +466,9 @@ En revanche, plusieurs transferts ne sont pas conformes à la LOLF.
 
 En premier lieu, les moyens nécessaires pour rembourser les mises à disposition d’agents exerçant l’emploi de délégué du préfet ont été de nouveau transférés depuis le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. Or ces moyens continuent d’augmenter (+ 0,5 M€ et 8ETP en 2012, + 0,47 M€ et 8 ETP en 2013) et un mouvement réglementaire en gestion portant atteinte aux dispositions de la LOLF est de moins en moins justifié. Cette modalité de gestion est d’autant plus insatisfaisante que :
 
- le rattachement est tardif (le décret est intervenu le 5 novembre) ;
+− le rattachement est tardif (le décret est intervenu le 5 novembre) ;
 
- les montants transférés sont forfaitaires (60 000 € pour un agent de catégorie A, 45 000 € pour un agent de catégorie B) et ne couvrent pas, dans plusieurs cas, l’ensemble des dépenses que le ministère de l’intérieur assure avoir engagé7. Le ministère précise toutefois que le système va évoluer en 2014 et 2015 à la suite de la création du commissariat général à l’égalité des territoires (CGET). Si aucune modification de fond n’est prévue en 2014, « il serait envisagé », selon les ministères de l’intérieur et du budget, de mettre en place en 2015 un système de conventions de délégation de gestion assurant la neutralité budgétaire de l’opération et ne rendant plus nécessaire l’intervention de décrets de transferts.
+− les montants transférés sont forfaitaires (60 000 € pour un agent de catégorie A, 45 000 € pour un agent de catégorie B) et ne couvrent pas, dans plusieurs cas, l’ensemble des dépenses que le ministère de l’intérieur assure avoir engagé7. Le ministère précise toutefois que le système va évoluer en 2014 et 2015 à la suite de la création du commissariat général à l’égalité des territoires (CGET). Si aucune modification de fond n’est prévue en 2014, « il serait envisagé », selon les ministères de l’intérieur et du budget, de mettre en place en 2015 un système de conventions de délégation de gestion assurant la neutralité budgétaire de l’opération et ne rendant plus nécessaire l’intervention de décrets de transferts.
 
 Ensuite, comme en 2011 et en 2012, l’emploi des crédits transférés ne correspond pas toujours à des actions du programme d’origine, contrairement à ce que prévoit l’article 12 de la LOLF. C’est ainsi le cas du décret du 20 novembre 2013 portant transfert de crédits à destination du programme 167 - Liens entre la nation et son armée, le programme 216 - CPPI (0,2 M€ d’AE et de CP) et quatre autres programmes ont contribué à la participation de la France à l’appel à 7 D’après le ministère, ce serait par exemple le cas lorsque le délégué du préfet exerce outre-mer et qu’il bénéficie à ce titre de primes particulières.
 
@@ -500,19 +500,19 @@ b) Les dépenses payées de façon différée
 
 Des charges ont été payées en 2013 alors que les crédits correspondants auraient dû être décaissés en 2012 :
 
- pour le programme 307 - AT, 195 315 € de remboursement des rémunérations et charges patronales du personnel mis à disposition par le ministère de la défense au ministère de l’intérieur ;
+− pour le programme 307 - AT, 195 315 € de remboursement des rémunérations et charges patronales du personnel mis à disposition par le ministère de la défense au ministère de l’intérieur ;
 
- pour le programme 216 - CPPI, 2,7 M€ correspondant aux remboursements des rémunérations des personnels militaires affectés aux ministères de l’intérieur, de l’outre-mer et au cabinet du ministre des outre-mer ;
+− pour le programme 216 - CPPI, 2,7 M€ correspondant aux remboursements des rémunérations des personnels militaires affectés aux ministères de l’intérieur, de l’outre-mer et au cabinet du ministre des outre-mer ;
 
- pour le programme 232 - VPCA, 49,1 M€ dont 47,9 M€ de remboursements forfaitaires des dépenses de campagne des candidats à l’élection présidentielle n’ayant pu être versés en 2012.
+− pour le programme 232 - VPCA, 49,1 M€ dont 47,9 M€ de remboursements forfaitaires des dépenses de campagne des candidats à l’élection présidentielle n’ayant pu être versés en 2012.
 
 c) Les reports de charges et de dépenses de 2013 sur 2014
 
 Les reports de charges et de dépenses de 2013 en 2014 concernent essentiellement des opérations dont les factures ont été enregistrées en 2013 mais n’ont pu être mises en paiement dans l’année. Ils s’établissent comme suit :
 
- 2,0 M€ pour le programme 307 - AT dont 1,6 M€ dans les BOP déconcentrés, 167 976 € de remboursement des émoluments et charges forfaitaires engagés par l’agence de services et de paiement (ASP) et 227 445 € pour le remboursement des rémunérations et charges patronales versées au personnel du ministère de la défense mis à disposition au ministère de l’intérieur ;
+− 2,0 M€ pour le programme 307 - AT dont 1,6 M€ dans les BOP déconcentrés, 167 976 € de remboursement des émoluments et charges forfaitaires engagés par l’agence de services et de paiement (ASP) et 227 445 € pour le remboursement des rémunérations et charges patronales versées au personnel du ministère de la défense mis à disposition au ministère de l’intérieur ;
 
- 5,6 M€ pour le programme 232 - VPCA dont 1 M€ pour le remboursement forfaitaire des candidats aux élections législatives partielles tenues en 2013 et 4,6 M€ pour la mise en place du référendum d’initiative partagée (plateforme informatique permettant le recueil par voie électronique des signatures et équipement des communes et consulats). Bien que le ministère de l’intérieur n’ait pas fourni de données pour la totalité du programme 216 – CPPI, les reports sont estimés à
+− 5,6 M€ pour le programme 232 - VPCA dont 1 M€ pour le remboursement forfaitaire des candidats aux élections législatives partielles tenues en 2013 et 4,6 M€ pour la mise en place du référendum d’initiative partagée (plateforme informatique permettant le recueil par voie électronique des signatures et équipement des communes et consulats). Bien que le ministère de l’intérieur n’ait pas fourni de données pour la totalité du programme 216 – CPPI, les reports sont estimés à
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION 21 ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT -->
@@ -622,9 +622,9 @@ Sur le programme 307 - AT, comme en 2012, bien qu’aucun crédit n’ait été 
 
 Les dépenses d’intervention portées par le programme 216 - CPPI s’élèvent à 0,6 M€ d’AE et 0,6 M€ de CP. Elles sont mobilisées à 75 % pour des affaires juridiques et contentieuses, notamment le règlement des contentieux avec les collectivités locales liés à la création des régies de recettes d’État pour l’encaissement par des agents de police municipale des amendes forfaitaires et consignations à la suite d’infractions au code de la route. Les autres dépenses du programme concernent :
 
- des subventions (22 % des CP) versées à des associations et des syndicats ainsi que la contribution du ministère de l’intérieur au groupement d’intérêt public Mission du centenaire de la Première Guerre mondiale (1914-2014)10 ;
+− des subventions (22 % des CP) versées à des associations et des syndicats ainsi que la contribution du ministère de l’intérieur au groupement d’intérêt public Mission du centenaire de la Première Guerre mondiale (1914-2014)10 ;
 
- des prestations d’action sociale (3 % des CP).
+− des prestations d’action sociale (3 % des CP).
 
 ##### Dépenses d’intervention 2013
 
@@ -679,9 +679,9 @@ Parmi les principales opérations d’investissement, peuvent être citées la r
 
 La majorité des dépenses d’investissement relevant du programme 216 - CPPI (5,6 M€ d’AE, 8,7 M€ de CP) sont des dépenses liées aux systèmes d’information et de communication (SIC) et aux opérations immobilières :
 
- 5,0 M€ d’AE et 4,9 M€ de CP ont été consacrés aux SIC, notamment pour financer le remplacement du matériel obsolète, optimiser les performances des systèmes (sécurisation de l’exploitation, développement des plateformes d’exploitation centralisées – les datacenters – ainsi que des infrastructures de transport de données) et, pour une part croissante, maintenir en conditions opérationnelles les principales infrastructures informatiques et téléphoniques du ministère ;
+− 5,0 M€ d’AE et 4,9 M€ de CP ont été consacrés aux SIC, notamment pour financer le remplacement du matériel obsolète, optimiser les performances des systèmes (sécurisation de l’exploitation, développement des plateformes d’exploitation centralisées – les datacenters – ainsi que des infrastructures de transport de données) et, pour une part croissante, maintenir en conditions opérationnelles les principales infrastructures informatiques et téléphoniques du ministère ;
 
- 0,1 M€ d’AE et 3,4 M€ de CP ont été consacrés à l’immobilier, les dépenses correspondantes ayant permis de financer l’immeuble du siège de la direction générale de la gendarmerie nationale à Issy-les-Moulineaux (autorisation d’occupation temporaire – location avec option d’achat), des opérations de rationalisation des implantations (dont la création de locaux informatiques à Lognes) et des travaux immobiliers sur le patrimoine social. Les investissements portés par le programme 232 - VPCA (3,8 M€ d’AE et de CP) ont permis la poursuite du développement du répertoire national des associations (RNA) et le financement de travaux d’entretien et de mise en sécurité sur des bâtiments cultuels appartenant à l’État en Alsace et en Moselle. Ils ont aussi financé le renouvellement des serveurs de l’application ELECTIONS ainsi que le développement de la plateforme internet de recueil des soutiens dans le cadre du référendum d’initiative partagée.
+− 0,1 M€ d’AE et 3,4 M€ de CP ont été consacrés à l’immobilier, les dépenses correspondantes ayant permis de financer l’immeuble du siège de la direction générale de la gendarmerie nationale à Issy-les-Moulineaux (autorisation d’occupation temporaire – location avec option d’achat), des opérations de rationalisation des implantations (dont la création de locaux informatiques à Lognes) et des travaux immobiliers sur le patrimoine social. Les investissements portés par le programme 232 - VPCA (3,8 M€ d’AE et de CP) ont permis la poursuite du développement du répertoire national des associations (RNA) et le financement de travaux d’entretien et de mise en sécurité sur des bâtiments cultuels appartenant à l’État en Alsace et en Moselle. Ils ont aussi financé le renouvellement des serveurs de l’application ELECTIONS ainsi que le développement de la plateforme internet de recueil des soutiens dans le cadre du référendum d’initiative partagée.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -867,35 +867,35 @@ L’objectif 3 du programme 232 - VPCA (Réduire les délais de traitement des d
 
 Deux modifications ont par ailleurs été apportées aux indicateurs du programme 307 - AT :
 
- l’indicateur 2.1 a été renommé (Taux de dossiers de fraude documentaire détecté par les préfectures) et mesure désormais non plus un volume mais un taux ; son périmètre a été resserré ; il ne prend désormais en considération que les fraudes avérées et non plus les suspicions de fraude, notion dont la définition était « trop floue » selon le ministère ;
+− l’indicateur 2.1 a été renommé (Taux de dossiers de fraude documentaire détecté par les préfectures) et mesure désormais non plus un volume mais un taux ; son périmètre a été resserré ; il ne prend désormais en considération que les fraudes avérées et non plus les suspicions de fraude, notion dont la définition était « trop floue » selon le ministère ;
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION 35 ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT -->
 
- le sous-indicateur 2.2.2 se concentre désormais sur le Pourcentage de passeports biométriques mis à disposition dans un délai de 15 jours et non plus le seul délai ; le ministère indique que le délai de 15 jours correspond à « un niveau de qualité jugé satisfaisant par les usagers » ; la Cour avait recommandé de modifier l’indicateur 2.2 (Délai moyen de délivrance des titres) dont la valeur ne donnait pas d’information sur l’importance éventuelle des stocks. Enfin, dans le PLF 2014 deux nouveaux sous-indicateurs ont été créés au sein de l’indicateur transversal 1.1 du programme 216 - CPPI (Délai moyen de publication des textes d’application des lois) : les sous-indicateurs 1.1.2 (Taux des lois appliquées six mois après leur publication) et 1.1.3 (Taux des lois appliquées 12 mois après leur publication).
+− le sous-indicateur 2.2.2 se concentre désormais sur le Pourcentage de passeports biométriques mis à disposition dans un délai de 15 jours et non plus le seul délai ; le ministère indique que le délai de 15 jours correspond à « un niveau de qualité jugé satisfaisant par les usagers » ; la Cour avait recommandé de modifier l’indicateur 2.2 (Délai moyen de délivrance des titres) dont la valeur ne donnait pas d’information sur l’importance éventuelle des stocks. Enfin, dans le PLF 2014 deux nouveaux sous-indicateurs ont été créés au sein de l’indicateur transversal 1.1 du programme 216 - CPPI (Délai moyen de publication des textes d’application des lois) : les sous-indicateurs 1.1.2 (Taux des lois appliquées six mois après leur publication) et 1.1.3 (Taux des lois appliquées 12 mois après leur publication).
 
 b) Des observations toujours valables
 
 Les observations critiques de la Cour sur les objectifs et indicateurs de performance faites au titre de 2012 demeurent  pour ce qui est :
 
- du caractère trop formel de la mention de l’efficience à l’objectif 2 du programme 307 - AT (Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance des titres) puisqu’aucun indicateur ne porte sur l’efficience ; les délais mesurés par le sous-indicateur 2.2.1 (Délai de délivrance des cartes grises par l’ANTS) tiennent compte de l’activité de l’ANTS qui n’est pas à proprement parler un service du ministère chargé de la délivrance ;
+− du caractère trop formel de la mention de l’efficience à l’objectif 2 du programme 307 - AT (Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance des titres) puisqu’aucun indicateur ne porte sur l’efficience ; les délais mesurés par le sous-indicateur 2.2.1 (Délai de délivrance des cartes grises par l’ANTS) tiennent compte de l’activité de l’ANTS qui n’est pas à proprement parler un service du ministère chargé de la délivrance ;
 
- de la faible capacité du préfet à peser, seul, sur les résultats mesurés par certains indicateurs tels que le Délai moyen de traitement des dossiers ICPE et loi sur l’eau ;
+− de la faible capacité du préfet à peser, seul, sur les résultats mesurés par certains indicateurs tels que le Délai moyen de traitement des dossiers ICPE et loi sur l’eau ;
 
- des risques de fiabilité de certains indicateurs, calculés sur la base de comptages manuels (Taux de contrôle des actes prioritaires au titre du contrôle de légalité) ;
+− des risques de fiabilité de certains indicateurs, calculés sur la base de comptages manuels (Taux de contrôle des actes prioritaires au titre du contrôle de légalité) ;
 
- du caractère artificiel de l’objectif 2 du programme 232 - VPCA (réduire les délais de publication au Journal officiel des comptes des partis et groupements politiques), qui dépend de l’activité de la CNCCFP, autorité administrative indépendante, et non du ministère ;
+− du caractère artificiel de l’objectif 2 du programme 232 - VPCA (réduire les délais de publication au Journal officiel des comptes des partis et groupements politiques), qui dépend de l’activité de la CNCCFP, autorité administrative indépendante, et non du ministère ;
 
- des doutes quant à l’utilité d’un indicateur portant sur le délai moyen de publication des textes d’application des lois, d’autant que le programme 129 – Coordination du travail gouvernemental comporte un indicateur comparable, qui est aussi un indicateur de mission ; les deux sous-indicateurs ajoutés au PLF 2014 sont à la fois redondant et moins complets que ceux du programme 129 ;
+− des doutes quant à l’utilité d’un indicateur portant sur le délai moyen de publication des textes d’application des lois, d’autant que le programme 129 – Coordination du travail gouvernemental comporte un indicateur comparable, qui est aussi un indicateur de mission ; les deux sous-indicateurs ajoutés au PLF 2014 sont à la fois redondant et moins complets que ceux du programme 129 ;
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
- du caractère peu spécifique des objectifs et des indicateurs du programme 216 – CPPI, qui portent davantage sur les missions du ministère, en général, que sur le résultat de l’emploi de ses crédits – par exemple, aucun indicateur ne porte sur les dépenses de contentieux. En outre, la Cour relève que :
+− du caractère peu spécifique des objectifs et des indicateurs du programme 216 – CPPI, qui portent davantage sur les missions du ministère, en général, que sur le résultat de l’emploi de ses crédits – par exemple, aucun indicateur ne porte sur les dépenses de contentieux. En outre, la Cour relève que :
 
- le sous-indicateur 1.3.2 taux de préfecture ayant activé leur centre opérationnel départemental (COD) au moins 12 jours dans l’année semble peu pertinent, une ouverture d’une heure suffisant à considérer que le centre a été ouvert pour la journée ; l’indicateur ne permet pas de déterminer l’origine de l’activation du COD (exercices d’entrainement, suivi d’une situation météorologique ou des conséquences d’une grève des transports, gestion d’une catastrophe de grande ampleur, etc.) ; l’interprétation de résultats n’est pas aisée (une préfecture actualisant régulièrement l’ensemble de ses plans d’organisation des secours est-elle moins apte à faire face à une crise qu’une autre qui a ouvert son COD 12 jours dans l’année ?) ;
+− le sous-indicateur 1.3.2 taux de préfecture ayant activé leur centre opérationnel départemental (COD) au moins 12 jours dans l’année semble peu pertinent, une ouverture d’une heure suffisant à considérer que le centre a été ouvert pour la journée ; l’indicateur ne permet pas de déterminer l’origine de l’activation du COD (exercices d’entrainement, suivi d’une situation météorologique ou des conséquences d’une grève des transports, gestion d’une catastrophe de grande ampleur, etc.) ; l’interprétation de résultats n’est pas aisée (une préfecture actualisant régulièrement l’ensemble de ses plans d’organisation des secours est-elle moins apte à faire face à une crise qu’une autre qui a ouvert son COD 12 jours dans l’année ?) ;
 
- le choix des indicateurs de mission (niveau de préparation aux crises et délais moyens de délivrance des titres) suscite, outre les remarques formulées ci-dessus, une interrogation quant à leur représentativité, puisqu’ils concernent le seul programme 307 – AT ; ceci pourrait conduire à s’interroger sur la pertinence de la maquette actuelle de la mission.
+− le choix des indicateurs de mission (niveau de préparation aux crises et délais moyens de délivrance des titres) suscite, outre les remarques formulées ci-dessus, une interrogation quant à leur représentativité, puisqu’ils concernent le seul programme 307 – AT ; ceci pourrait conduire à s’interroger sur la pertinence de la maquette actuelle de la mission.
 
 #### 2 - L’articulation entre la budgétisation et la performance
 

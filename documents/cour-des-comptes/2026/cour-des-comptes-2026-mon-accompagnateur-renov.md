@@ -97,7 +97,7 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier, pour exercice de leur droit de réponse, aux ministres, directeurs d’administration centrale ou chefs de service intéressés (selon les cas) et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Leurs réponses sont présentées en annexe du rapport publié par la Cour.
 
-
+⁂
 
 Le présent rapport d’observations définitives est issu d’un contrôle conduit sur le fondement des articles L. 111-2 et L. 111-3 du code des juridictions financières. Il est rendu public en vertu des dispositions de l’article L. 143-6 du même code.
 
@@ -115,13 +115,13 @@ L’instruction a été menée entre juin et octobre 2025, à partir de question
 
 Dans le présent rapport, l’analyse de la Cour se concentre sur le dispositif Mon Accompagnateur Rénov’, qui est le module d’assistance technique préalable obligatoire du dispositif MaPrimeRénov’ pour la rénovation énergétique des logements privés. Elle ne se prononce pas sur l’efficience du dispositif MaPrimeRénov’ en termes de transition énergétique.
 
-
+⁂
 
 Les observations provisoires de la Cour ont été délibérées par la cinquième chambre le 22 octobre 2025 et adressées pour contradiction à l’ensemble des acteurs notifiés le 14 novembre 2025. Après examen des réponses reçues, le projet de rapport d’observations définitives a été préparé, puis délibéré le 16 janvier 2026, par la cinquième chambre, présidée par M. Cabourdin, conseiller maître et président de section, et composée de MM. Chatelain, et Helwaser, conseillers maîtres, ainsi que de MM. Farge et Siri, conseillers référendaires en service extraordinaire, en tant que rapporteurs, et en tant que contre-rapporteur, M. Keïta, conseiller maître en service extraordinaire.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de Mme Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Albertini, M. Vught, Mme Daussin-Charpantier, Mme Renet, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

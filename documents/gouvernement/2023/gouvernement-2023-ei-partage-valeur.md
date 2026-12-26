@@ -319,15 +319,15 @@ Au 5 avril 2023, 35% des 171 branches suivies par la Direction générale du tra
 
 A contrario, il est important de souligner que parmi les branches du secteur général :
 
- 65% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de cinq
+− 65% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de cinq
 
 ans.
 
- 46% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de dix
+− 46% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de dix
 
 ans ;
 
- 13% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de vingt
+− 13% d’entre elles n’ont pas révisé leurs grilles de classification depuis plus de vingt
 
 ans.
 
@@ -3099,19 +3099,19 @@ Les modalités actuelles d’attribution des primes de participation et d’int�
 
 Cette situation a plusieurs incidences qui constituent autant d’inconvénients majeurs pour le développement de l’épargne salariale dans la profession :
 
- Tout d’abord, les sommes en jeu ne permettent pas de fidéliser les salariés et n’incitent
+− Tout d’abord, les sommes en jeu ne permettent pas de fidéliser les salariés et n’incitent
 
 pas les salariés en CTT à accroître leur intensité d’emploi ;
 
- Par ailleurs, un nombre important de sommes sont en déshérence, phénomène accentué
+− Par ailleurs, un nombre important de sommes sont en déshérence, phénomène accentué
 
 par la mobilité professionnelle des intérimaires. En effet, de nombreux salariés ne signalent pas leur changement d’adresse. D’autres n’encaissent pas leur chèque en cas de versement direct ;
 
- En outre, le versement annuel de la participation donne lieu à un traitement
+− En outre, le versement annuel de la participation donne lieu à un traitement
 
 administratif et comptable très fastidieux, coûteux et disproportionné par rapport à la faiblesse de certaines sommes versées individuellement ;
 
- Enfin, très peu d’entreprises de travail temporaire disposent d’un accord
+− Enfin, très peu d’entreprises de travail temporaire disposent d’un accord
 
 d’intéressement ou d’un plan d’épargne salariale compte tenu du trop grand nombre de salariés éligibles qui compromettrait l’efficacité des budgets engagés par sa dilution.
 
@@ -3536,7 +3536,7 @@ A l’épargne salariale est également associée l’actionnariat salarié, un 
 <!-- p. 142 -->
 <!-- pied-page: 142 -->
 
-####  Statistiques 2022 (source : AFG)
+#### • Statistiques 2022 (source : AFG)
 
 Les encours des plans d’épargne salariale et des plans d’épargne retraite, en légère baisse de - 3,2 % sur un an du fait des actions des banques centrales pour limiter l’inflation, s’élèvent à 162,2 Mds€ (- 5,4 Mds€ sur un an). Parmi ceux-ci, les encours dédiés à l’épargne retraite d’entreprise collective (PERCO et PER d’entreprise Collectif) atteignent 25,4 Mds€, en baisse de - 2,3 % sur un an. Selon l’AFG, les dispositifs bénéficient à 3,7 millions de salariés au sein de 207 400 entreprises (+ 9,7 % sur un an). Les encours des fonds d’actionnariat salarié sont de 61,3 Mds€, stables par rapport à 2021.
 

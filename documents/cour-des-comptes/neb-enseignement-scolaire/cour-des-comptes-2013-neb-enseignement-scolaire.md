@@ -496,9 +496,9 @@ Le taux de la contribution employeur au compte d’affectation spéciale Pension
 
 La baisse de ce taux a conduit à une annulation de crédits devenus sans objet pour un montant total de 631,40 M€ :
 
- la loi de finances rectificative n°2013-1279 du 29 décembre 2013 a annulé 458,90 M€ sur l’ensemble des programmes de la mission ;
+− la loi de finances rectificative n°2013-1279 du 29 décembre 2013 a annulé 458,90 M€ sur l’ensemble des programmes de la mission ;
 
- le décret n°2013-1252 du 23 décembre 2013 portant annulation de crédits est venu compléter les annulations de crédits prévues dans le projet de loi de finances rectificative pour 2013 et a annulé 172,5 M€ sur les programmes 139, 140 et 141 (dont 168 M€ sur le programme 141 – Enseignement scolaire public du second degré).
+− le décret n°2013-1252 du 23 décembre 2013 portant annulation de crédits est venu compléter les annulations de crédits prévues dans le projet de loi de finances rectificative pour 2013 et a annulé 172,5 M€ sur les programmes 139, 140 et 141 (dont 168 M€ sur le programme 141 – Enseignement scolaire public du second degré).
 
 c) Mouvements administratifs en gestion
 

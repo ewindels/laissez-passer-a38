@@ -1002,7 +1002,7 @@ Pour les AI, le montant des exonérations de cotisations patronales de sécurit�
 
 Enfin, les dispositions relatives à la taxe sur les salaires entre les AI et les ACI diffèrent fortement en droit mais aboutissent en pratique à une situation souvent similaire : si les AI, à la différence des ACI, ne bénéficient pas d’une exonération pour les salariés en insertion, elles bénéficient en revanche de l’abattement annuel de produit de taxe sur les salaires de 20 507 € au même titre que toute structure associative. Aussi, à l’exception de seuls cas limités d’AI employant plus d’une centaine de salariés en insertion (en tenant compte de la durée moyenne du travail estimée à 500 heures annuelle) et en situation de devoir payer effectivement la taxe sur les salaires au titre des salariés en insertion, ces structures ne s’acquittent de fait pas de taxe sur les salaires1. Leur situation est donc très proche de celle des ACI.
 
- L’impact de la suppression du CICE et du CITS pour les SIAE
+▪ L’impact de la suppression du CICE et du CITS pour les SIAE
 
 Sauf dans des cas a priori théoriques2, les ACI intervenant principalement dans le secteur non-marchand ne sont pas soumises à l’impôt sur les sociétés ou sur le revenu, et ne bénéficient donc pas du crédit d’impôt compétitivité emploi (CICE).
 
@@ -1042,7 +1042,7 @@ Le montant des exonérations de cotisations patronales de sécurité sociale (au
 
 L’évaluation des conséquences de la suppression de l’exonération de la taxe sur les salaires dépend de la redevabilité effective de cette taxe. Tout d’abord, seuls sont redevables de la taxe sur les salaires les employeurs dont l’activité n’est pas principalement soumise à TVA, ce qui correspond sans doute à l’essentiel des activités dans le secteur non marchand. Ensuite, lorsque les employeurs relèvent de l’économie sociale et solidaire (leur forme juridique est celle d’une association, d’une fondation ou mutuelle poursuivant un objectif non lucratif), elles bénéficient en tout état de cause de l’abattement de droit commun introduit en 2015. Cet abattement de 20 507 € implique que la suppression de l’exonération spécifique sur les contrats aidés n’aura d’impact que si la TS due au global par l’employeur est supérieure à ce niveau, qui correspond à 15 emplois à temps plein au SMIC (taux moyen de 7 % environ) ou une vingtaine de contrats aidés à 24 h par semaine (taux moyen de 5,8 %). La taxe sur les salaires étant en outre progressive selon la rémunération globale versée dans l’année, il convient d’évaluer séparément l’impact de sa suppression.
 
- Le CICE dont bénéficient les CUI-CAE
+▪ Le CICE dont bénéficient les CUI-CAE
 
 Les employeurs de CUI-CAE sont principalement des associations, des fondations, des collectivités territoriales (63 %), ainsi que des établissements publics (30 %). Ils peuvent être éligibles au CICE, au titre des rémunérations versées à leurs salariés affectés à des activités lucratives et non exonérées d’impôt sur les sociétés, lorsque ces activités entrent en concurrence avec celles des entreprises du secteur lucratif, en particulier les EI et les ETTI, qui appartiennent au secteur marchand et sont soumises quant à elles aux impôts commerciaux.
 
@@ -1064,7 +1064,7 @@ Enfin, les contrats aidés étant exonérés de taxe sur les salaires, les rému
 
 #### a) Mesures proposées :
 
- Harmoniser les exonérations applicables aux structures d’insertion par l’activité économique en
+➢ Harmoniser les exonérations applicables aux structures d’insertion par l’activité économique en
 
 ###### supprimant les dispositifs spécifiques d’exonération de cotisations sociales applicables aux ACI et aux AI :
 
@@ -1092,7 +1092,7 @@ Les autres employeurs (représentant 14 % des CDDI et de la masse salariale) ét
 
 Pour les AI, les allégements généraux représenteraient en 2019 121 M€, au lieu de 92 M€ actuellement pour les exonérations de cotisations de sécurité sociale et des contributions au FNAL et au VT (soit un gain pour ces structures et un coût pour les finances publiques de 29 M€). Il est à signaler toutefois que certaines autorités organisatrices des transports accordent des exonérations de versement transport locales au titre des activités d’intérêt général, et pourraient en outre maintenir le bénéfice d’une exonération. En prenant en compte la suppression du CITS d’un montant de 1 M€, le surcoût total pour les finances publiques serait de 28 M€.
 
- Supprimer le dispositif spécifique d’exonération de cotisations sociales applicables aux employeurs de
+➢ Supprimer le dispositif spécifique d’exonération de cotisations sociales applicables aux employeurs de
 
 ###### CUI-CAE :
 
@@ -1199,7 +1199,7 @@ En second lieu, les entreprises, qu’elles soient dans le champ de l’exonéra
 #### a) Mesure proposée
 
 <!-- tableau id=p036-t602 pages=36 -->
- Aligner les taux d’exonération et les règles de calcul sur ceux des allègements généraux
+➢ Aligner les taux d’exonération et les règles de calcul sur ceux des allègements généraux
 
 | Cotisations patronales exonérées Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | LODEOM 2018 exonérée exonérée non exonérée | LODEOM 2019 exonérée exonérée en partie exonérée exonérée |
 | --- | --- | --- |
@@ -1219,7 +1219,7 @@ Pour compenser la suppression du CICE et mieux centrer le dispositif d’exonér
 
 Cet alignement sur les allégements généraux permettra en outre d’harmoniser les dispositions applicables à l’ensemble des entreprises ultramarines, certaines d’entre elles ayant déjà opté pour les allégements de droit commun, notamment pour les règles de calcul des effectifs retenus pour l’application des mesures et de prise en compte de la rémunération annuelle. L’évaluation de cet alignement des règles de calcul sur le niveau des exonérations de cotisations a estimé un effet quasiment nul.
 
- Redéfinir les barèmes d’exonération LODEOM
+➢ Redéfinir les barèmes d’exonération LODEOM
 
 Afin de rationaliser les exonérations LODEOM et améliorer leur efficacité, les six barèmes actuels seront remplacés par deux barèmes permettant une modulation des effets des exonérations selon la taille des employeurs (moins de 11 salariés et 11 salariés et plus) et les secteurs économiques, répartis entre trois dispositifs (un dispositif de droit commun correspondant aux allègements généraux, un dispositif de compétitivité et un dispositif de compétitivité renforcée).
 
@@ -1247,15 +1247,15 @@ Le niveau d’exonération des cotisations sociales pour les entreprises de moin
 
 L’inclusion du secteur du bâtiment et des travaux publics dans le barème de compétitivité répond quant à elle à trois préoccupations majeures :
 
- par nature, le coût du travail est la principale charge dans cette activité : l’intensité capitalistique y est plus faible que dans les autres secteurs (47 200 euros par salarié en 2015 en France contre 196 400 euros par salarié dans le secteur non marchand). Le développement de l’emploi dans ce secteur est donc susceptible de réagir fortement à une exonération de cotisations sociales. Or ce secteur concentre 4,8% des effectifs salariés recensés par l’URSSAF en Martinique, 5,3% à la Réunion, 8,3% en Guadeloupe et 11% en Guyane. Il est le deuxième secteur marchand employeur en Guadeloupe et en Guyane après le commerce, et le troisième en Martinique et à la Réunion après le commerce et l’industrie.
+− par nature, le coût du travail est la principale charge dans cette activité : l’intensité capitalistique y est plus faible que dans les autres secteurs (47 200 euros par salarié en 2015 en France contre 196 400 euros par salarié dans le secteur non marchand). Le développement de l’emploi dans ce secteur est donc susceptible de réagir fortement à une exonération de cotisations sociales. Or ce secteur concentre 4,8% des effectifs salariés recensés par l’URSSAF en Martinique, 5,3% à la Réunion, 8,3% en Guadeloupe et 11% en Guyane. Il est le deuxième secteur marchand employeur en Guadeloupe et en Guyane après le commerce, et le troisième en Martinique et à la Réunion après le commerce et l’industrie.
 
 <!-- p. 38 -->
 <!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 <!-- pied-page: 38 • PLFSS 2019 - Annexe 9 -->
 
- d’autre part, le développement de ce secteur, par ses caractéristiques propres comme par son poids dans l’économie ultra-marine (4,6% de la valeur ajoutée en Guadeloupe, 5,3% à la Réunion, 5,5% en Martinique et 8% en Guyane), a un effet d’entraînement sur le reste de l’économie ultra-marine. L’inclusion de ce secteur dans le barème de compétitivité vise cet effet d’entraînement, dans un objectif de développement de la croissance et de l’emploi.
+− d’autre part, le développement de ce secteur, par ses caractéristiques propres comme par son poids dans l’économie ultra-marine (4,6% de la valeur ajoutée en Guadeloupe, 5,3% à la Réunion, 5,5% en Martinique et 8% en Guyane), a un effet d’entraînement sur le reste de l’économie ultra-marine. L’inclusion de ce secteur dans le barème de compétitivité vise cet effet d’entraînement, dans un objectif de développement de la croissance et de l’emploi.
 
- enfin, les départements et collectivités d’Outre-mer concernés présentent un déficit en matière de logement social, d’infrastructures de base (réseaux d’eau et d’assainissement) et d’infrastructures de transport. L’exonération spécifique à ce secteur vise donc à développer l’activité du secteur en vue d’une amélioration des infrastructures.
+− enfin, les départements et collectivités d’Outre-mer concernés présentent un déficit en matière de logement social, d’infrastructures de base (réseaux d’eau et d’assainissement) et d’infrastructures de transport. L’exonération spécifique à ce secteur vise donc à développer l’activité du secteur en vue d’une amélioration des infrastructures.
 
 S’agissant du choix des secteurs dans le secteur du barème de compétitivité renforcée : ceux-ci présentent l’une ou l’autre des caractéristiques suivantes :
 
@@ -3629,9 +3629,9 @@ Cette mesure, qui sera dans son ensemble sans impact financier, permettra de cla
 
 #### b) Autres options possibles
 
- Mise en place d’un droit unique en cas de modifications identiques de type IA (modifications mineures) d'AMM détenues par le même laboratoire. Cette proposition alternative serait toutefois de nature à créer une rupture d’égalité entre les laboratoires pharmaceutiques au détriment de ceux qui ont un nombre limité d’AMM : les laboratoires détenteurs d’un nombre important d’AMM se trouveraient favorisés par ce paiement unique dès lors qu’un laboratoire détenteur d’une seule AMM devrait s’acquitter de la même somme.
+• Mise en place d’un droit unique en cas de modifications identiques de type IA (modifications mineures) d'AMM détenues par le même laboratoire. Cette proposition alternative serait toutefois de nature à créer une rupture d’égalité entre les laboratoires pharmaceutiques au détriment de ceux qui ont un nombre limité d’AMM : les laboratoires détenteurs d’un nombre important d’AMM se trouveraient favorisés par ce paiement unique dès lors qu’un laboratoire détenteur d’une seule AMM devrait s’acquitter de la même somme.
 
- De façon alternative, il pourrait être envisagé de créer, pour chaque spécialité pharmaceutique, un droit annuel unique couvrant l’ensemble des modifications quelles qu’en soient leur nature. Néanmoins, cette proposition supprimerait toute différenciation de traitement entre modifications d’autorisation de mise sur le marché alors même que le principe du paiement d’un droit doit être maintenu pour les modifications susceptibles d’avoir des répercussions sur la qualité, la sécurité ou l’efficacité des médicaments et justifiant un travail d’évaluation important pour les services de l’ANSM. Compte tenu des contraintes juridiques et opérationnelles de cette option, une mesure de suppression des droits d’enregistrement mineurs, telle qu’évoquée ci-dessus, semble devoir être privilégiée.
+• De façon alternative, il pourrait être envisagé de créer, pour chaque spécialité pharmaceutique, un droit annuel unique couvrant l’ensemble des modifications quelles qu’en soient leur nature. Néanmoins, cette proposition supprimerait toute différenciation de traitement entre modifications d’autorisation de mise sur le marché alors même que le principe du paiement d’un droit doit être maintenu pour les modifications susceptibles d’avoir des répercussions sur la qualité, la sécurité ou l’efficacité des médicaments et justifiant un travail d’évaluation important pour les services de l’ANSM. Compte tenu des contraintes juridiques et opérationnelles de cette option, une mesure de suppression des droits d’enregistrement mineurs, telle qu’évoquée ci-dessus, semble devoir être privilégiée.
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
@@ -4103,7 +4103,7 @@ Les cotisations et contributions dues par les travailleurs indépendants non agr
 
 De récentes évolutions des règles relatives au calcul des cotisations et contributions de sécurité sociale dues par les travailleurs indépendants ont permis d’engager une démarche de simplification des obligations leur incombant et de permettre au cotisant d’ajuster le montant des cotisations appelées aux revenus effectivement perçus :
 
- Depuis 2012 il est possible pour un travailleur indépendant de demander, une fois par an, la prise en compte d’un revenu estimé afin de déterminer l’assiette sociale servant à calculer ses cotisations et contributions de sécurité sociale, à la place du revenu de l’avant dernière année. Cette mesure de simplification est utilisée par environ 160 000 cotisants en moyenne tous les ans.  Dans le souci de réduire le décalage entre perception d’un revenu et paiement des cotisations, l’article 29 de la LFSS pour 2014 a généralisé la possibilité pour les travailleurs indépendants non agricoles de procéder à la déclaration anticipée de leurs revenus. Entré en vigueur au 1er janvier 2015, ce dispositif permet d’ajuster les cotisations appelées sur le dernier revenu connu dès sa déclaration, et d’anticiper d’environ six mois la date de régularisation.
+• Depuis 2012 il est possible pour un travailleur indépendant de demander, une fois par an, la prise en compte d’un revenu estimé afin de déterminer l’assiette sociale servant à calculer ses cotisations et contributions de sécurité sociale, à la place du revenu de l’avant dernière année. Cette mesure de simplification est utilisée par environ 160 000 cotisants en moyenne tous les ans. • Dans le souci de réduire le décalage entre perception d’un revenu et paiement des cotisations, l’article 29 de la LFSS pour 2014 a généralisé la possibilité pour les travailleurs indépendants non agricoles de procéder à la déclaration anticipée de leurs revenus. Entré en vigueur au 1er janvier 2015, ce dispositif permet d’ajuster les cotisations appelées sur le dernier revenu connu dès sa déclaration, et d’anticiper d’environ six mois la date de régularisation.
 
 Cette mesure permet à l’ensemble des cotisants travailleurs indépendants de voir le montant de leurs prélèvements sociaux calculés au plus près des revenus effectivement perçus. L’impact en termes de trésorerie pour cette population, dont les revenus d’activité peuvent en outre varier notablement, est particulièrement important. Ce dispositif a occasionné 945,7 M€ de remboursements anticipés aux cotisants en 2017.
 
@@ -7191,13 +7191,13 @@ Seront donc inclus : la contribution sociale généralisé (CSG), la contributio
 
 Ce micro régime reposera sur un mode de gestion simplifié des cotisations sociales, permettant d’alléger les démarches par rapport à celles d’un compte PAMC :
 
- une démarche d’entrée dans le dispositif simple réalisable en lien avec la CPAM ou la CGSS dont dépend le médecin ;
+− une démarche d’entrée dans le dispositif simple réalisable en lien avec la CPAM ou la CGSS dont dépend le médecin ;
 
- une assiette simple et immédiatement appréhendable : les honoraires rétrocédés perçus par le médecin remplaçant – ce qui dispense de tenir une comptabilité des charges ;
+− une assiette simple et immédiatement appréhendable : les honoraires rétrocédés perçus par le médecin remplaçant – ce qui dispense de tenir une comptabilité des charges ;
 
- une logique de déclaration / paiement simultanés, sur un rythme mensuel ou trimestriel, à l’initiative du médecin, simple pour le médecin et évitant tout décalage entre perception des revenus et acquittement des prélèvements, sur un espace dédié géré par la branche du recouvrement ;
+− une logique de déclaration / paiement simultanés, sur un rythme mensuel ou trimestriel, à l’initiative du médecin, simple pour le médecin et évitant tout décalage entre perception des revenus et acquittement des prélèvements, sur un espace dédié géré par la branche du recouvrement ;
 
- une offre entièrement dématérialisée, garantissant l’alimentation des droits sociaux depuis les revenus déclarés par les professionnels, sans démarche supplémentaire.
+− une offre entièrement dématérialisée, garantissant l’alimentation des droits sociaux depuis les revenus déclarés par les professionnels, sans démarche supplémentaire.
 
 #### b) Autres options possibles
 
@@ -7507,11 +7507,11 @@ c)  Application de la mesure envisagée dans les collectivités d’outre-mer
 
 L’impact financier estimé global repose sur l’hypothèse d’un nombre prévisible d’infirmiers en pratique avancée formés suivante :
 
- 2019 : 50
+• 2019 : 50
 
- 2020 : 500
+• 2020 : 500
 
- 2021 : 1 200
+• 2021 : 1 200
 
 Il est considéré que la moitié exercera en établissement de santé. Sur la moitié exerçant en ville, si 25 % devait être salariés d’une SISA à mi-temps, cela représenterait, sur la base minimale des rémunérations versées aux infirmières ASALEE (dispositif proche permettant à des infirmières d’exercer certaines compétences médicales déléguées).
 
@@ -13889,9 +13889,9 @@ Cet enjeu majeur s’inscrit par ailleurs pleinement dans le cadre des objectifs
 
 En l’état du droit, diverses dispositions permettent de recouvrer :
 
- auprès des professionnels de santé, les indus résultant de l’inobservation des règles de tarification ou de facturation (article L. 133-4 du code de la sécurité sociale) ;
+• auprès des professionnels de santé, les indus résultant de l’inobservation des règles de tarification ou de facturation (article L. 133-4 du code de la sécurité sociale) ;
 
- auprès des assurés, les indus constitués au titre :
+• auprès des assurés, les indus constitués au titre :
 
 -de l’assurance maladie et du risque accidents du travail et maladies professionnelles (AT-MP), y compris en cas de dispense d’avance des frais (cf. article L. 133-4-1 du code de la sécurité sociale) ;
 
@@ -14128,9 +14128,9 @@ Cette mesure ne nécessite ni allocation de moyens supplémentaires, ni recrutem
 
 La mise en œuvre de la mesure nécessitera :
 
- de modifier l’article R. 133-9-2 du code de la sécurité sociale pour préciser les modalités de notification au débiteur de la mise en œuvre de la fongibilité des indus ;
+• de modifier l’article R. 133-9-2 du code de la sécurité sociale pour préciser les modalités de notification au débiteur de la mise en œuvre de la fongibilité des indus ;
 
- de fixer, dans un décret simple :
+• de fixer, dans un décret simple :
 
 -le pourcentage de majoration de la retenue pouvant être appliqué par l’organisme débiteur de prestations familiales en cas de récupération de prestations obtenues de manière frauduleuse ;
 
@@ -14908,11 +14908,11 @@ La délivrance de prestations adaptées à la situation économique actuelle des
 
 La modernisation de la délivrance des prestations sociales permettra de répondre à plusieurs finalités :
 
- Adapter le calcul des prestations à la situation réelle des personnes et à leurs changements de situations ;
+• Adapter le calcul des prestations à la situation réelle des personnes et à leurs changements de situations ;
 
- Simplifier les démarches des allocataires ;
+• Simplifier les démarches des allocataires ;
 
- Renforcer l’accès au droit en limitant le non-recours
+• Renforcer l’accès au droit en limitant le non-recours
 
 <!-- p. 458 -->
 <!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->

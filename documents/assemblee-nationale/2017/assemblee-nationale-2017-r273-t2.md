@@ -9467,7 +9467,7 @@ Les autres éléments du PFO actuellement en vigueur ne sont pas modifiés, à l
 
 ## Dans un souci de lisibilité de la fiscalité du capital, le présent article aligne plusieurs prélèvements proportionnels particuliers en vigueur avec la réforme du PFU.
 
-##  Les BSPCE
+## • Les BSPCE
 
 Comme indiqué précédemment, les BSPCE sont actuellement imposés au taux forfaitaire de 19 % – soit 34,5 % en incluant les prélèvements sociaux actuels – en application de l’article 163 bis G du CGI. Par dérogation, ce taux est porté à 30 % (soit un taux global de 45,5 % avec ces mêmes prélèvements sociaux) lorsque le bénéficiaire exerce son activité dans l’entreprise depuis moins de trois ans.
 
@@ -9488,7 +9488,7 @@ Comme indiqué précédemment, les BSPCE sont actuellement imposés au taux forf
 
 ## En outre, la rédaction de l’alinéa 145 conduit à rendre applicable aux BSPCE l’abattement fixe de 500 000 euros spécifiquement prévu pour les dirigeants partant en retraite.
 
-##  Les distributions des sociétés de capital-risque (SCR)
+## • Les distributions des sociétés de capital-risque (SCR)
 
 Actuellement, l’article 163 quinquies C prévoit que les distributions des SCR sont intégrées au revenu net global soumis au barème de l’IR (sans application de l’abattement de 40 % spécifique aux revenus distribués). Toutefois, ces revenus font l’objet d’une retenue à la source de 30 % pour les bénéficiaires non-résidents fiscaux et de 75 % lorsque ces bénéficiaires sont installés dans un État ou territoire non coopératif.
 
@@ -9507,7 +9507,7 @@ Actuellement, l’article 163 quinquies C prévoit que les distributions des SCR
 
 ## – est permise l’application du PFU ou, en cas d’option, du barème de l’IR dans le cas où ces distributions donnent des droits différents en fonction de la personne qui les détient.
 
-##  Les profits nets sur instruments financiers à terme et le compte PME innovation
+## • Les profits nets sur instruments financiers à terme et le compte PME innovation
 
 ## Régis par l’article 150 ter du CGI, les profits issus des instruments financiers à terme sont actuellement intégrés au revenu global soumis au barème de l’IR.
 
@@ -13781,17 +13781,17 @@ L’article 33 de la loi de finances pour 2017 précitée a élargi l’assiette
 
 Ces trois nouvelles variables permettent, par l’ampleur de leur assiette, de limiter le taux de minoration, identique pour l’ensemble des variables. Elles sont toutes les trois issues de la réforme de la fiscalité locale et de la suppression de la taxe professionnelle à partir de 2010.
 
-##  Les FDPTP
+## • Les FDPTP
 
 Depuis 2012, l’article 1648 A du CGI prévoit que les FDPTP perçoivent chaque année une dotation de l’État dont le montant est voté en loi de finances. De 2012 à 2016, ce montant était égal à 423 millions d’euros. Les montants départementaux des FDPTP sont très disparates. Le montant est nul pour cinq départements (Paris, la Seine-Saint-Denis, le Val-de-Marne, le Var et La Réunion). Il dépassait 20 millions d’euros dans trois départements (les Yvelines, la Seine-Maritime et l’Isère).
 
-##  La DTCE-FDL
+## • La DTCE-FDL
 
 ## Prévue par le XVIII et le XIX de l’article 77 de la loi de finances pour 2010 (1), la DTCE-FDL remplace certaines allocations compensatrices régionales et départementales d’exonérations de taxe professionnelle.
 
 En 2015, avant minoration, pour les départements, son montant, nul à Mayotte, variait de 0,2 million d’euros en Guyane à 16 millions d’euros dans le Nord. Le montant moyen par département était de 3,8 millions d’euros. Pour les régions, le montant moyen en 2015 s’élevait à 5,2 millions d’euros. Nul en Guyane, il variait de 0,6 million d’euros en Guadeloupe à 12 millions d’euros dans les Hauts-de-France.
 
-##  La DCRTP des départements et des régions
+## • La DCRTP des départements et des régions
 
 La suppression de la taxe professionnelle a été mise en place avec la garantie que les ressources de chaque collectivité locale seraient préservées. Ce principe de compensation intégrale, instauré par la loi de finances pour 2010 précitée, se traduit par la mise en place à compter de 2011 de deux mécanismes : la DCRTP permettant le maintien d’un plancher de ressources pour chaque catégorie de collectivités et le fonds national de garantie individuelle des ressources (FNGIR) afin d’assurer une compensation intégrale. Avec la DCRTP, l’État compense la perte globale de recettes dans chacun des trois blocs (bloc communal hors Paris, départements Paris inclus, régions). Conformément à l’article 40 de la loi de finances pour 2012 (2), à compter de 2014, les montants de la DCRTP sont gelés depuis 2013. La DCRTP des communes et des EPCI n’est pas concernée par la minoration.
 

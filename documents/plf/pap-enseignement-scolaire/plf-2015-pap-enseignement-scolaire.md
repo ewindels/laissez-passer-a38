@@ -3236,15 +3236,15 @@ Conformément à la loi d’orientation et de programmation pour la refondation 
 
 ### Transferts entre programmes : +479 emplois (+479 ETPT)
 
- 466 emplois (+466 ETPT) de personnels enseignants sur postes adaptés de longue durée sont transférés en provenance du programme 214 « Soutien de la politique de l’éducation nationale », où ils figuraient dans le plafond d’emplois du Centre national d’enseignement à distance (CNED) ;
+• 466 emplois (+466 ETPT) de personnels enseignants sur postes adaptés de longue durée sont transférés en provenance du programme 214 « Soutien de la politique de l’éducation nationale », où ils figuraient dans le plafond d’emplois du Centre national d’enseignement à distance (CNED) ;
 
- 6 emplois (+6 ETPT) de personnels enseignants sont transférés en provenance du programme 140 « Enseignement scolaire public du premier degré » ;
+• 6 emplois (+6 ETPT) de personnels enseignants sont transférés en provenance du programme 140 « Enseignement scolaire public du premier degré » ;
 
- 40 emplois (+40 ETPT) de personnels enseignants sont transférés en provenance du programme 139 « Enseignement privé du premier et du second degrés » ;
+• 40 emplois (+40 ETPT) de personnels enseignants sont transférés en provenance du programme 139 « Enseignement privé du premier et du second degrés » ;
 
- 23 emplois de personnels enseignants, 1 emploi de personnel d’encadrement et 4 emplois de personnels administratifs (-28 ETPT) sont transférés vers le programme 214 « Soutien de la politique de l’éducation nationale » et seront principalement consacrés aux délégués académiques au numérique ;
+• 23 emplois de personnels enseignants, 1 emploi de personnel d’encadrement et 4 emplois de personnels administratifs (-28 ETPT) sont transférés vers le programme 214 « Soutien de la politique de l’éducation nationale » et seront principalement consacrés aux délégués académiques au numérique ;
 
- 5 emplois (-5 ETPT) de personnels enseignants sont transférés vers le programme 230 « Vie de l’élève ».
+• 5 emplois (-5 ETPT) de personnels enseignants sont transférés vers le programme 230 « Vie de l’élève ».
 
 Ces mesures correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
@@ -3254,7 +3254,7 @@ Transferts de 16 emplois sur le programme 217 « Conduite et pilotage des politi
 
 ### EXTENSION EN ANNEE PLEINE
 
-L’extension en année pleine sur 2015 des mesures engagées en 2014 s’élève à 1 681 ETPT :  +3 236 ETPT de personnels enseignants stagiaires du second degré ;  -1 555 ETPT de personnels enseignants du second degré au titre principalement de la suppression du dispositif
+L’extension en année pleine sur 2015 des mesures engagées en 2014 s’élève à 1 681 ETPT : • +3 236 ETPT de personnels enseignants stagiaires du second degré ; • -1 555 ETPT de personnels enseignants du second degré au titre principalement de la suppression du dispositif
 
 transitoire des décharges de service accordées aux enseignants qui ont pris leur fonction en 2014.
 

@@ -292,9 +292,9 @@ L’article 264 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 20
 
 Le tableau ci-dessous présente, pour l’année 2020, la répartition des associations soutenues par secteur :
 
- par département pour le volet fonctionnement-innovation ;
+• par département pour le volet fonctionnement-innovation ;
 
- par région pour le volet fonctionnement-innovation interdépartemental le cas échéant et pour le volet
+• par région pour le volet fonctionnement-innovation interdépartemental le cas échéant et pour le volet
 
 formations.
 

@@ -853,7 +853,7 @@ Tableau n° 14 :  évolution des dépenses immobilières de fonctionnement (en M
 |  | Gardiennage | 3,7 | 3,7 | 4 | 3,7 | 8% | 1% |
 |  | Total BOP Soutien | 12,6 | 37,0 | 4,6 | 45,0 | -64% | 21% |
 | › P. 129 Action 2 (SGDSN) | Total dépenses | 16,1 | 25,1 | 25,6 | 23,1 | 59 % | -8 % |
-|  | Loyer et taxes | 0 | 0,4 | 1,6 | 0,4 |  | - |
+|  | Loyer et taxes | 0 | 0,4 | 1,6 | 0,4 | ↗ | - |
 | › P. 308 | Électricité | 0,04 | 0,03 | 0 | 0,01 | -100 % | -67 % |
 | › Action 5 (CGLPL) | Nettoyage | 0 | 0,02 | 0 | 0,01 | - | -50 % |
 |  | Total GCLPL | 0,04 | 0,45 | 1,6 | 0,01 | 3 900 % | -7 % |

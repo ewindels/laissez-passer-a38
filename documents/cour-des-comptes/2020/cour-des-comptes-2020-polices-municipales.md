@@ -25,7 +25,7 @@ errata: []
 
 ##### Octobre 2020
 
-
+•
 
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
@@ -108,7 +108,7 @@ errata: []
 - Réponses des administrations et organismes concernés à la date du 13 octobre 2020 — p. 173
 <!-- /sommaire -->
 
-
+•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
@@ -143,7 +143,7 @@ Le projet de rapport soumis pour adoption à la chambre du conseil a été prép
 
 Il a été examiné et approuvé, le 8 juillet 2020, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Moati, M. Morin, MM. Andréani et Terrien, Mme Podeur, M. Charpy, présidents de chambre, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis. La rapporteure générale du comité, Mme Pappalardo, empêchée, était remplacée par son adjoint, M. Hauptmann.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -265,7 +265,7 @@ D’une façon générale, la police municipale s’est professionnalisée au co
 
 De véritables dispositifs d’évaluation de la performance des polices municipales restent à construire. Le contrôle externe, aujourd’hui lacunaire car soumis à l’aval de la commission consultative, doit être renforcé.
 
-
+⁂
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -436,11 +436,11 @@ Des échanges ont eu lieu avec les principaux acteurs concernés au niveau terri
 
 L’enquête a été complétée par des comparaisons avec d’autres pays européens qui recourent aux polices locales ou municipales en Europe32 et à la vidéoprotection de la voie publique33. La comparaison a permis notamment de caractériser les singularités de l’organisation française par rapport à d’autres pays.
 
-
+⁂
 
 Vingt ans après la loi du 15 avril 1999 relative aux polices municipales, le présent rapport dresse un état du développement des services de police municipale depuis 2014, continu mais inégal sur le plan territorial (chapitre I). Il examine, ensuite, la diversité de leur action et des doctrines d’emploi (chapitre II). Enfin, il analyse la gestion et le fonctionnement des forces de police municipale (chapitre III).
 
-
+•
 
 [^32]: 32 Annexe n° 4. 33 Annexe n° 5.
 
@@ -2743,7 +2743,7 @@ En Espagne, la loi distingue trois catégories de forces : 1°) les forces de l�
 
 La France appartient, par l’organisation de ses forces de sécurité intérieure, à ce troisième groupe.
 
-
+⁂
 
 En l’absence de données d’activité qui permettraient de déterminer l’action de ces polices, il est difficile d’émettre un avis sur les choix retenus en matière de positionnement des polices municipales au sein des forces de sécurité intérieure. Les choix retenus par les Britanniques, les Néerlandais et les Belges se justifient par un recours à la doctrine du « community policing », qui donne une place prédominante aux missions de police de proximité. En revanche, l’Espagne, l’Italie et la France, qui disposent de polices municipales agissant en complément des autres forces de sécurité intérieure, ne semblent pas mettre en avant un tel choix de doctrine.
 
@@ -3678,9 +3678,9 @@ Les conclusions de l'enquête confirment ce que nous constatons quotidiennement 
 
 Cette lente mais constante substitution entre les deux forces de police attire de ma part deux remarques :
 
- Il serait logique que l’État puisse subventionner les communes dont les polices municipales exercent quotidiennement des missions faisant partie des prérogatives de la police nationale,
+− Il serait logique que l’État puisse subventionner les communes dont les polices municipales exercent quotidiennement des missions faisant partie des prérogatives de la police nationale,
 
- Ma commune voit tripler sa population en période estivale alors que les effectifs de la police municipale sont constants. La possibilité de recruter des policiers municipaux en renfort durant les mois de juillet et août, venant de communes moins impactées par la saisonnalité, permettrait de répondre aux besoins accrus sans embauches supplémentaires.
+− Ma commune voit tripler sa population en période estivale alors que les effectifs de la police municipale sont constants. La possibilité de recruter des policiers municipaux en renfort durant les mois de juillet et août, venant de communes moins impactées par la saisonnalité, permettrait de répondre aux besoins accrus sans embauches supplémentaires.
 
 <!-- p. 199 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
@@ -3835,7 +3835,7 @@ Il paraît aujourd’hui nécessaire de bâtir une véritable doctrine d’emplo
 
 204 COUR DES COMPTES
 
-Dans ses observations définitives, la Cour évoque « l’effet substitution » qu’assument les polices municipales, notamment au sein des plus grandes villes, face au désengagement de l’État tant en termes d’effectifs que de périmètre d’intervention. Elle évoque également un « glissement de l’activité des polices municipales vers les missions traditionnelles de la police et de la gendarmerie » et un « rapprochement avec les forces nationales qui touche aussi désormais les missions de maintien de l’ordre, pourtant exclues du champ de compétence des polices municipales ».
+Dans ses observations définitives, la Cour évoque « l’effet substitution » qu’assument les polices municipales, notamment au sein des plus grandes villes, face au désengagement de l’État tant en termes d’effectifs que de périmètre d’intervention. Elle évoque également un « glissement de l’activité des polices municipales vers les missions traditionnelles de la police et de la gendarmerie » et un « rapprochement avec les forces nationales [qui] touche aussi désormais les missions de maintien de l’ordre, pourtant exclues du champ de compétence des polices municipales ».
 
 Ce constat implique le dépassement des postures fondées sur une vision archaïque de la complémentarité des forces de sécurité et nécessite l’engagement d’un important aggiornamento du cadre d’action et d’intervention des polices municipales.
 
@@ -3969,19 +3969,19 @@ Un renvoi d’images est effectif au sein de la salle de commandement de l’Hô
 
 La police municipale est autorisée à détenir et porter toutes les armes que les lois et règlements autorisent. La ville de Perpignan détient à ce jour :
 
- 154 pistolets semi automatiques de type Glock (PSA),
+• 154 pistolets semi automatiques de type Glock (PSA),
 
- 10 Lanceurs de balles de défense de type Flashball (LBD),
+• 10 Lanceurs de balles de défense de type Flashball (LBD),
 
- 12 pistolets à impulsions électriques de type Taser (PIE),
+• 12 pistolets à impulsions électriques de type Taser (PIE),
 
- 136 bâtons télescopiques de défense (BTD),
+• 136 bâtons télescopiques de défense (BTD),
 
- 155 générateurs d’aérosol incapacitant lacrymogène petite contenance
+• 155 générateurs d’aérosol incapacitant lacrymogène petite contenance
 
 (GAIL),
 
- 46 générateurs d’aérosol incapacitant lacrymogène grande contenance
+• 46 générateurs d’aérosol incapacitant lacrymogène grande contenance
 
 (GAIL+)
 
@@ -3991,17 +3991,17 @@ Les moyens d’armement LBD, PIE et GAIL+ sont des armes de dotations collective
 
 Concernant les habilitations des agents de police municipale :
 
- 151 agents sont habilités au PSA (04 agents en attente de port d’arme)
+• 151 agents sont habilités au PSA (04 agents en attente de port d’arme)
 
- 151 agents habilités au GAIL
+• 151 agents habilités au GAIL
 
- 136 agents habilité au BTD (et/ou Tonfa)
+• 136 agents habilité au BTD (et/ou Tonfa)
 
- 69 agents habilités au LBD
+• 69 agents habilités au LBD
 
- 65 agents habilités au PIE
+• 65 agents habilités au PIE
 
- 107 agents habilités au GAIL+
+• 107 agents habilités au GAIL+
 
 <!-- p. 212 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->

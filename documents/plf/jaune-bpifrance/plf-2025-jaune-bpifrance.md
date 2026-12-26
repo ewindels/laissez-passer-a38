@@ -2008,15 +2008,15 @@ l’essentiel constitués de la rémunération versée par l’État (Aides à l
 
 o La rémunération versée à Bpifrance par l’État pour l’activité de Garantie est constituée par les éléments suivants :
 
- Pour la gestion des prêts garantis par l’État (PGE) : un défraiement par l’État à
+▪ Pour la gestion des prêts garantis par l’État (PGE) : un défraiement par l’État à
 
 partir de crédits du programme 363 « Compétitivité » sur présentation de justificatifs des dépenses engagées ;
 
- Pour la gestion des prêts étudiants garantis par l’État, Bpifrance est rémunéré
+▪ Pour la gestion des prêts étudiants garantis par l’État, Bpifrance est rémunéré
 
 de la façon suivante :
 
- A la mise en place, une dotation forfaitaire lors de la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) ;
+➢ A la mise en place, une dotation forfaitaire lors de la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) ;
 
 [^14]: 14 Composé d’administrateurs indépendants et d’administrateurs représentant l’État (APE, Trésor) et la Caisse des Dépôts.
 
@@ -2024,11 +2024,11 @@ de la façon suivante :
 <!-- entete-page: PLF 2025 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 74 -->
 
- Dans le cadre de la gestion récurrente, Bpifrance conserve la moitié
+➢ Dans le cadre de la gestion récurrente, Bpifrance conserve la moitié
 
 des commissions qui sont acquittées et une marge d’intermédiation du fait de la gestion financière de 10% du résultat financier si ce dernier est positif.
 
- Pour la garantie classique, la rémunération suit les modalités prévues dans les
+▪ Pour la garantie classique, la rémunération suit les modalités prévues dans les
 
 conventions avec l’État, essentiellement par transfert d'une quote-part des commissions perçues par les fonds de garantie.
 

@@ -3990,31 +3990,31 @@ Nous ne disposons pas des données relatives au nombre de magistrats affectés �
 
 #### Nanterre :
 
-###  Au parquet :
+### 🕐 Au parquet :
 
 - 6 magistrats (1 PRA, 1 1er VPR, 2 VPR, 2 S)
 
 - 4 assistants spécialisés
 
-###  A l’instruction :
+### 🕐 A l’instruction :
 
 - 4 magistrats (1 1er VPI et 3 VPI)
 
-###  Au siège correctionnel :
+### 🕐 Au siège correctionnel :
 
 - 3 magistrats (3 VP) et 3 MTT exerçant à temps plein au sein des chambres économique et financières, outre une dizaine d’assesseurs se relayant pour compléter les formations.
 
 #### Bastia :
 
-###  Au parquet :
+### 🕐 Au parquet :
 
 - 2 magistrats (1 PRA et 1 VPR)
 
 - 2 assistants spécialisés éco-fi (un inspecteur DGFIP et un inspecteur des douanes)
 
-  A l’instruction : 1er VPI en charge de tous les dossiers économiques et financiers
+🕐  A l’instruction : 1er VPI en charge de tous les dossiers économiques et financiers
 
-  Au siège correctionnel : la 1ère VP préside toutes les audiences collégiales fléchées économique et financier (1 par mois), étant précisé qu’un MTT assure actuellement l’assessorat de cette audience collégiale dédiée
+🕐  Au siège correctionnel : la 1ère VP préside toutes les audiences collégiales fléchées économique et financier (1 par mois), étant précisé qu’un MTT assure actuellement l’assessorat de cette audience collégiale dédiée
 
 ### 3. Le nombre d’assistants spécialisés dédiés à la lutte contre la délinquance économique et financière dans les parquets territoriaux
 

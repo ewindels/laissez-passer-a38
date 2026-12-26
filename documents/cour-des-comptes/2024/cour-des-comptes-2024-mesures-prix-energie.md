@@ -123,13 +123,13 @@ de l’article L. 143-6 du code des juridictions financières qui permet à la C
 
 La présente enquête a été conduite par la deuxième chambre de la Cour des comptes. L’enquête a été notifiée en février 2023 à une quinzaine de parties prenantes, parmi lesquelles des administrations, des autorités indépendantes, ainsi qu’EDF. Des entretiens et des recueils de documents et de données ont été organisés avec ces entités. Des entretiens ont aussi été tenus avec des représentants professionnels des secteurs pétroliers, du gaz et d’électricité et des associations de consommateurs. Enfin, des comparaisons internationales ont été effectuées au niveau européen sur la base des travaux de l’ACER, des données d’Eurostat et de diverses autres sources, portant en particulier sur l’Allemagne, l’Espagne, l’Italie et le Royaume-Uni.
 
-
+⁂
 
 Le projet de rapport a été préparé, puis délibéré le 20 décembre 2023, par la deuxième chambre, présidée par Mme Podeur, présidente de chambre et composée de M. Albertini, président de section, et de Mme Darragon, conseillère-maître, MM. Guéroult et Dahan, conseillers maîtres, et Mme Roche, conseillère maître, ainsi que, en tant que rapporteurs, M. Richard, conseiller maître et M. de Mombynes, conseiller référendaire, et, en tant que contre-rapporteur, M. Dahan, conseiller maître.
 
 Il a été examiné le 16 janvier 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, Mme Podeur, M. Charpy, Mmes Camby et Démier, M. Bertucci, Mme Hamayon et M. Meddah, présidentes et présidents de chambre de la Cour, Mme Renet, MM. Strassel, Lejeune et Serre, présidente et présidents de chambre régionale des comptes, M. Gautier, procureur général, entendu en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

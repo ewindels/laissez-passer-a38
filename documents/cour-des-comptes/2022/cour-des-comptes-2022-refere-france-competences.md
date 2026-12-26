@@ -152,11 +152,11 @@ Je vous serais obligé de me faire connaître, dans le délai de deux mois prév
 
 Je vous rappelle qu’en application des dispositions du même code :
 
- deux mois après son envoi, le présent référé sera transmis aux commissions des finances et, dans leur domaine de compétence, aux autres commissions permanentes de l’Assemblée nationale et du Sénat. Il sera accompagné de votre réponse si elle est parvenue à la Cour dans ce délai. À défaut, votre réponse leur sera transmise dès sa réception par la Cour (article L. 143-4) ;
+• deux mois après son envoi, le présent référé sera transmis aux commissions des finances et, dans leur domaine de compétence, aux autres commissions permanentes de l’Assemblée nationale et du Sénat. Il sera accompagné de votre réponse si elle est parvenue à la Cour dans ce délai. À défaut, votre réponse leur sera transmise dès sa réception par la Cour (article L. 143-4) ;
 
- dans le respect des secrets protégés par la loi, la Cour pourra mettre en ligne sur son site internet le présent référé, accompagné de votre réponse (article L. 143-1) ;
+• dans le respect des secrets protégés par la loi, la Cour pourra mettre en ligne sur son site internet le présent référé, accompagné de votre réponse (article L. 143-1) ;
 
- l’article L. 143-9 prévoit que, en tant que destinataire du présent référé, vous fournissiez à la Cour un compte rendu des suites données à ses observations, en vue de leur présentation dans son rapport public annuel. Ce compte rendu doit être adressé à la Cour selon les modalités de la procédure de suivi annuel coordonné convenue entre elle et votre administration.
+• l’article L. 143-9 prévoit que, en tant que destinataire du présent référé, vous fournissiez à la Cour un compte rendu des suites données à ses observations, en vue de leur présentation dans son rapport public annuel. Ce compte rendu doit être adressé à la Cour selon les modalités de la procédure de suivi annuel coordonné convenue entre elle et votre administration.
 
 Signé le Premier président
 

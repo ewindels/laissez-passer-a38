@@ -4684,39 +4684,39 @@ Après avoir atteint 10,07 Md€ en 2014, en recul significatif par rapport à 2
 
 L’évolution maîtrisée des dépenses de gestion au cours des exercices 2014 et 2015 reflète la mise en œuvre des paramètres de gestion prévus par les COG, en particulier :
 
- un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+• un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
 
 taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
 
- la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
+• la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
 
 branche ;
 
- l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15% sur
+• l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15% sur
 
 la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
 
 Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité de service et la réponse aux besoins des assurés et des cotisants nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion
+• le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion
 
 des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) ;
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
 
 #### 2.8 • La gestion administrative
 
 dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
- la capitalisation des gains générés par le resserrement des réseaux de caisses, en particulier dans
+• la capitalisation des gains générés par le resserrement des réseaux de caisses, en particulier dans
 
 les URSSAF ;
 
- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
+• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
 
 LMDE à la CNAMTS ;
 
- la modernisation de la relation avec les usagers et des processus de production, reposant sur la
+• la modernisation de la relation avec les usagers et des processus de production, reposant sur la
 
 dématérialisation et l’acquisition à la source des informations.
 

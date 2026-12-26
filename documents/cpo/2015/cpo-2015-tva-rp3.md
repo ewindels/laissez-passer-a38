@@ -120,9 +120,9 @@ Une part importante des dépenses des ménages n’est cependant pas soumise à 
 
 Les administrations publiques, qui acquittent 15 % des recettes de TVA, contribuent aux recettes de TVA à deux titres :
 
- d’une part, elles prennent en charge des dépenses qui bénéficient aux ménages et sont soumises à la TVA, comme par exemple les médicaments remboursables ;
+• d’une part, elles prennent en charge des dépenses qui bénéficient aux ménages et sont soumises à la TVA, comme par exemple les médicaments remboursables ;
 
- d’autre part, n’étant pas assujetties à la TVA, les administrations publiques ne peuvent déduire la TVA portant sur leurs consommations intermédiaires et leur investissement contrairement à la plupart des entreprises, et supportent donc des « rémanences » de TVA, c’est-à-dire de la TVA non récupérable. Le fonds de compensation pour la TVA (FCTVA) réduit ces rémanences mais ne les annule pas totalement puisque seules les dépenses d’investissement y sont éligibles.
+• d’autre part, n’étant pas assujetties à la TVA, les administrations publiques ne peuvent déduire la TVA portant sur leurs consommations intermédiaires et leur investissement contrairement à la plupart des entreprises, et supportent donc des « rémanences » de TVA, c’est-à-dire de la TVA non récupérable. Le fonds de compensation pour la TVA (FCTVA) réduit ces rémanences mais ne les annule pas totalement puisque seules les dépenses d’investissement y sont éligibles.
 
 Enfin, certaines entreprises peuvent aussi avoir à supporter des rémanences, dans le cas où elles sont non-assujetties ou exonérées de TVA. Les principales branches concernées par ce phénomène sont les entreprises du secteur financier (très largement non assujetties à la TVA), du secteur immobilier (car les loyers d’habitation sont exonérés de TVA) et les entreprises privées du secteur de la santé. Par ailleurs, les entreprises dont le chiffre d’affaires est exonéré de TVA à plus de 90% sont redevables de la taxe sur les salaires.
 
@@ -130,9 +130,9 @@ Cette estimation de la charge comptable de la TVA est également désagrégée s
 
 L’incidence économique de la TVA peut différer de son incidence comptable, et son analyse fait l’objet de la seconde partie du rapport :
 
- d’une part, la TVA modifie l’équilibre entre l’offre et la demande, ce qui conduit à modifier les quantités échangées et donc la répartition des gains économiques aux échanges entre les consommateurs et les producteurs ;
+• d’une part, la TVA modifie l’équilibre entre l’offre et la demande, ce qui conduit à modifier les quantités échangées et donc la répartition des gains économiques aux échanges entre les consommateurs et les producteurs ;
 
- d’autre part, la TVA modifie l’équilibre macroéconomique global et a donc des effets sur l’activité, les revenus, l’emploi ou la balance commerciale.
+• d’autre part, la TVA modifie l’équilibre macroéconomique global et a donc des effets sur l’activité, les revenus, l’emploi ou la balance commerciale.
 
 Les études économiques théoriques montrent en effet que l’incidence réelle d’une taxe sur la consommation n’est pas forcément supportée à court terme par le consommateur, mais peut se partager entre les producteurs et les consommateurs, en fonction des caractéristiques du marché. Les évaluations empiriques disponibles montrent ainsi que les modifications des taux de TVA ne sont en général pas répercutées intégralement sur les consommateurs à court terme. Cet effet est par ailleurs asymétrique entre les hausses et les baisses, les hausses tendant à être répercutées plus fortement et plus rapidement sur les consommateurs (par exemple, dans les secteurs intensifs en main-d’œuvre, la hausse du taux normal de TVA en 1995 s’est répercutée à 86% dans les prix, contre 16% seulement lors de la baisse de TVA de 20002). Ces constats se justifient en théorie en analysant les dynamiques d’ajustement qui prévalent à court et moyen terme et dépendent notamment de la structure de concurrence des entreprises ou encore de leur recours relatif aux différents facteurs de production.
 
@@ -239,11 +239,11 @@ Ainsi, les entreprises assujetties doivent collecter de la TVA sur l’ensemble 
 
 Malgré son nom, la TVA n’est pas un impôt sur la valeur ajoutée du point de vue de la comptabilité nationale. En effet, l’équilibre « emplois-ressources », qui traduit simplement que l’ensemble des produits disponibles dans l’économie est « employé », montre que la valeur ajoutée (c’est-à-dire la différence entre la production et les consommations intermédiaires) est égale à la somme de la consommation des ménages, de l’investissement, de la consommation publique et de la balance commerciale8. L’intitulé de la TVA sous-entend donc qu’elle porte sur ces quatre assiettes, ce qui n’est pas le cas en réalité :
 
- premièrement, la TVA payée par les entreprises sur leurs investissements est très largement déductible ;
+• premièrement, la TVA payée par les entreprises sur leurs investissements est très largement déductible ;
 
- deuxièmement, les biens exportés ne supportent pas de TVA (ils en sont exonérés), alors que les biens importés se voient appliquer la TVA au moment de leur entrée sur le territoire ;
+• deuxièmement, les biens exportés ne supportent pas de TVA (ils en sont exonérés), alors que les biens importés se voient appliquer la TVA au moment de leur entrée sur le territoire ;
 
- troisièmement, certaines consommations intermédiaires des entreprises n’ouvrent pas droit à déduction (cf. 1.5.1 et le rapport particulier n°1 sur le cadre juridique de la TVA).
+• troisièmement, certaines consommations intermédiaires des entreprises n’ouvrent pas droit à déduction (cf. 1.5.1 et le rapport particulier n°1 sur le cadre juridique de la TVA).
 
 L’assiette économique réelle de la TVA se compose donc de la consommation des ménages, des dépenses publiques, et d’un reliquat d’achats des entreprises. En d’autres termes, il s’agit de la valeur ajoutée, minorée de la balance commerciale et des dépenses d’investissement déductibles, mais majorée des consommations intermédiaires n’ouvrant pas droit à déduction (cf. encadré 1). En définitive, en économie fermée, l’assiette de la TVA s’approche de la valeur ajoutée nette de la dépréciation du capital si l’investissement est égal à cette dépréciation du capital.
 
@@ -536,11 +536,11 @@ Pour autant, une telle décomposition est possible grâce à la mobilisation des
 
 au « modèle TVA » de la direction générale du Trésor (DG Trésor), qui fonde les résultats présentés dans le présent rapport. Son fonctionnement, détaillé en annexe, peut être succinctement résumé ainsi :
 
- la première étape du modèle consiste, à partir des données des comptes nationaux (transmises par l’Insee), à définir la TVA « super-brute » acquittée lors des achats de biens et services, en répartissant par taux les assiettes concernées, selon la législation en vigueur. À ce stade, seul le produit concerné importe, mais pas le caractère final ou intermédiaire de la consommation, ni la branche consommatrice ;
+• la première étape du modèle consiste, à partir des données des comptes nationaux (transmises par l’Insee), à définir la TVA « super-brute » acquittée lors des achats de biens et services, en répartissant par taux les assiettes concernées, selon la législation en vigueur. À ce stade, seul le produit concerné importe, mais pas le caractère final ou intermédiaire de la consommation, ni la branche consommatrice ;
 
- ensuite, l’étape suivante, reposant partiellement sur la précédente, consiste à déterminer la part de la TVA sur les intrants qui est déductible à partir des tableaux des entrées intermédiaires de l’Insee ;
+• ensuite, l’étape suivante, reposant partiellement sur la précédente, consiste à déterminer la part de la TVA sur les intrants qui est déductible à partir des tableaux des entrées intermédiaires de l’Insee ;
 
- finalement, en combinant ces deux résultats, on aboutit au montant de la TVA restant finalement à la charge de chaque agent.
+• finalement, en combinant ces deux résultats, on aboutit au montant de la TVA restant finalement à la charge de chaque agent.
 
 Le montant des recettes de TVA calculé par cette méthode résulte d’un calcul statistique et correspond donc à un montant théorique de recettes (163 Md€ pour l’année 201425), qui diffère de la TVA réellement collectée. L’écart entre ces deux concepts correspond à « l’écart TVA ». Il se justifie notamment par le fait que les données des comptes nationaux, qui visent à modéliser le plus justement possible l’économie, intègrent des assiettes de fraude ou de travail au noir, sur lesquelles aucune TVA n’est collectée26. La TVA théorique ne tient pas non plus compte des erreurs des contribuables ou de la TVA qui n’est finalement pas recouvrée, notamment lorsqu’une entreprise fait faillite. De plus, le calcul de la TVA théorique est également sujet aux aléas attenants aux calculs statistiques et à l’interprétation de la législation, le niveau relativement agrégé auquel les calculs sont effectués ne permettant pas nécessairement d’appliquer parfaitement la législation. Dans la suite, les montants présentés sont donc des montants de TVA « théorique » qui peuvent différer de la TVA effectivement perçue.
 
@@ -616,14 +616,14 @@ Certaines des assiettes incluses dans la consommation au sens des comptes nation
 
 Par ailleurs, certaines transactions monétaires ne donnent pas lieu à des versements de TVA. Il peut s’agir :
 
- d’opérations au profit des ménages qui n’entrent pas dans le champ de la TVA car elles sont réalisées par des entités non assujetties : il peut s’agir de branches non marchandes28 (services de santé par exemple), ou de ménages eux-mêmes (services à la personne sans intermédiaire de prestataire, comme par exemple les services de garde d’enfants ou de jardinage réalisés par des particuliers) ;
+• d’opérations au profit des ménages qui n’entrent pas dans le champ de la TVA car elles sont réalisées par des entités non assujetties : il peut s’agir de branches non marchandes28 (services de santé par exemple), ou de ménages eux-mêmes (services à la personne sans intermédiaire de prestataire, comme par exemple les services de garde d’enfants ou de jardinage réalisés par des particuliers) ;
 
 [^27]: 27 Source : Insee. 28 Les branches non marchandes regroupent les administrations publiques et les ISBLSM (Institutions Sans But Lucratif au Service des Ménages) qui regroupent l'ensemble des unités privées dotées de la personnalité juridique qui produisent des biens et services non marchands au profit des ménages.
 
 <!-- p. 22 -->
 <!-- pied-page: 22 -->
 
- d’opérations réalisées par des assujettis mais exonérées de TVA. C’est par exemple le cas de la plupart des services bancaires et d’assurance (cf. 1.5.2), des services de fourniture d’eau dans les communes de moins de 3 000 habitants exerçant ce service en régie directe, des prestations de traitement des déchets lorsque le service est financé par la taxe d’enlèvement sur les ordures ménagères (TEOM), ou encore des pourboires donnés aux employés dans le secteur de l’hôtellerie-restauration.
+• d’opérations réalisées par des assujettis mais exonérées de TVA. C’est par exemple le cas de la plupart des services bancaires et d’assurance (cf. 1.5.2), des services de fourniture d’eau dans les communes de moins de 3 000 habitants exerçant ce service en régie directe, des prestations de traitement des déchets lorsque le service est financé par la taxe d’enlèvement sur les ordures ménagères (TEOM), ou encore des pourboires donnés aux employés dans le secteur de l’hôtellerie-restauration.
 
 Au total, près d’un tiers de la consommation et de l’investissement des ménages enregistré dans les comptes nationaux ne fait pas partie de l’assiette de l’impôt (cf. tableau 2). En conséquence, le taux moyen de TVA sur les assiettes correspondant à des transactions monétaires effectives supporté par les ménages avoisine 15% (pour mémoire, il est égal à 10% si on rapporte la TVA à l’ensemble de la consommation des comptes nationaux).
 
@@ -668,11 +668,11 @@ Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, mo
 
 Outre l’existence d’assiettes non taxées dans la consommation et l’investissement des ménages au sens de la comptabilité nationale, l’écart entre le taux effectif de TVA et le taux normal (20% depuis le 1er janvier 2014), émane notamment de l’existence de taux réduits, au nombre de trois depuis l’année 2012 :
 
- le taux « particulier » ou « super-réduit » de 2,1% s’applique notamment aux médicaments remboursables, à la presse et à certaines représentations de spectacles ;
+• le taux « particulier » ou « super-réduit » de 2,1% s’applique notamment aux médicaments remboursables, à la presse et à certaines représentations de spectacles ;
 
- le taux réduit de 5,5% concerne certains produits alimentaires, les dépenses de construction et de rénovation de logements à caractère social, les abonnements de gaz et d’électricité, etc. ;
+• le taux réduit de 5,5% concerne certains produits alimentaires, les dépenses de construction et de rénovation de logements à caractère social, les abonnements de gaz et d’électricité, etc. ;
 
- enfin, depuis le 1er janvier 2014, un taux intermédiaire de 10% (créé à 7% le 1er janvier 2012 et relevé à 10% en 2014) s’applique aux secteurs de l’hôtellerie et de la restauration, du transport et à certains travaux.
+• enfin, depuis le 1er janvier 2014, un taux intermédiaire de 10% (créé à 7% le 1er janvier 2012 et relevé à 10% en 2014) s’applique aux secteurs de l’hôtellerie et de la restauration, du transport et à certains travaux.
 
 Une analyse détaillée des normes juridiques contraignant les taux réduits est présentée dans le rapport particulier n°1. Les motifs ayant conduit à la définition du champ de ces différents taux sont en partie analysés dans le rapport particulier n°2 relatif aux effets redistributifs de la TVA et dans le rapport particulier n°4 relatif à « la TVA et la politique économique »).
 
@@ -752,22 +752,22 @@ Les administrations publiques (APU) n’étant pas assujetties à la TVA, elles 
 
 La comptabilité nationale définit deux types de consommations finales des APU :
 
- la consommation finale individualisable, qui correspond aux dépenses des administrations pour le compte des ménages « dont les bénéficiaires peuvent être précisément définis. C’est le cas par exemple des dépenses pour l’éducation et pour la santé »32. Par exemple, les remboursements de médicaments aux assurés sociaux peuvent être associés à un bénéficiaire : il s’agit donc de consommation finale individualisable des administrations publiques (que l’achat ait fait l’objet du tiers-payant ou non) ;
+• la consommation finale individualisable, qui correspond aux dépenses des administrations pour le compte des ménages « dont les bénéficiaires peuvent être précisément définis. C’est le cas par exemple des dépenses pour l’éducation et pour la santé »32. Par exemple, les remboursements de médicaments aux assurés sociaux peuvent être associés à un bénéficiaire : il s’agit donc de consommation finale individualisable des administrations publiques (que l’achat ait fait l’objet du tiers-payant ou non) ;
 
 [^32]: 32 Source : Insee.
 
 <!-- p. 26 -->
 <!-- pied-page: 26 -->
 
- la consommation finale collective, qui correspond aux « fonctions souveraines des administrations : justice, défense, police. En effet, on ne peut pas attribuer le bénéfice de ces services publics à un ou des ménages en particulier (contrairement au service public de santé par exemple) : ils profitent à la collectivité dans son ensemble »33. Ainsi, on ne peut identifier précisément à quel individu la production d’éclairage public profite. Et même si elle n’est pas valorisée par un prix de marché puisqu’elle est fournie gratuitement, les comptes nationaux estiment toutefois sa valeur à partir des coûts nécessaires à sa production. C’est de la consommation finale collective des administrations publiques.
+• la consommation finale collective, qui correspond aux « fonctions souveraines des administrations : justice, défense, police. En effet, on ne peut pas attribuer le bénéfice de ces services publics à un ou des ménages en particulier (contrairement au service public de santé par exemple) : ils profitent à la collectivité dans son ensemble »33. Ainsi, on ne peut identifier précisément à quel individu la production d’éclairage public profite. Et même si elle n’est pas valorisée par un prix de marché puisqu’elle est fournie gratuitement, les comptes nationaux estiment toutefois sa valeur à partir des coûts nécessaires à sa production. C’est de la consommation finale collective des administrations publiques.
 
 Les dépenses de consommation finale individualisable des APU peuvent ou non être soumises à la TVA, au même titre que les dépenses faites par les ménages présentées précédemment. En d’autres termes, le fait que la dépense incombe in fine aux APU n’a pas d’effet sur la situation du bien au regard de la TVA.
 
 En revanche, les dépenses de consommation finale collective des APU ne peuvent pas, par nature, être soumises à la TVA puisqu’elles ne sont pas valorisées par un prix de marché. Cependant, pour produire ce service public, l’administration doit s’acquitter de dépenses d’investissement (FBCF) ainsi que de consommations intermédiaires (CI), sur lesquelles de la TVA peut s’appliquer. Par exemple :
 
- les achats d’uniformes pour l’armée sont de la consommation intermédiaire des administrations publiques ;
+• les achats d’uniformes pour l’armée sont de la consommation intermédiaire des administrations publiques ;
 
- les dépenses liées à la construction d’une piscine municipale sont comptabilisées en investissement des administrations publiques.
+• les dépenses liées à la construction d’une piscine municipale sont comptabilisées en investissement des administrations publiques.
 
 #### 1.3.1. Les administrations publiques acquittent de la TVA pour les biens et services qu’elles achètent pour le compte des ménages
 
@@ -838,9 +838,9 @@ Il est ainsi basé sur un taux forfaitaire appliqué sur les dépenses hors taxe
 
 Les dépenses réelles d'investissement prises en considération pour la détermination du FCTVA sont :
 
- les dépenses de l’année en cours (N) pour les communautés de communes (CC) et d’agglomération (CA) ainsi que les communes nouvelles (issues de la fusion de deux entités communales) ;
+• les dépenses de l’année en cours (N) pour les communautés de communes (CC) et d’agglomération (CA) ainsi que les communes nouvelles (issues de la fusion de deux entités communales) ;
 
- les dépenses de l’année précédente (N-1) pour :
+• les dépenses de l’année précédente (N-1) pour :
 
 o les collectivités (autres que les CC et CA) qui se sont engagées en 2009 et
 
@@ -850,7 +850,7 @@ o les communes membres d’EPCI qui appliquent la mise en commun de la
 
 dotation globale de fonctionnement) ;
 
- les dépenses de la pénultième année (N-2) pour le reste des collectivités.
+• les dépenses de la pénultième année (N-2) pour le reste des collectivités.
 
 En 2014, le FCTVA s’est élevé à 5,9 Md€.
 
@@ -1093,13 +1093,13 @@ Par ailleurs, au-delà de l’analyse en équilibre partiel, la TVA a des effets
 
 L’objet de cette partie est donc l’étude des effets théoriques induits de la fiscalité sur l’équilibre économique. En particulier, on s’attachera à répondre aux questions suivantes :
 
- une modification du taux de TVA applicable à un produit se répercute-t-elle totalement dans les prix vus par les consommateurs finaux, donc TTC ? Ou à l’inverse, joue-t-elle sur les comportements des entreprises via un ajustement de leurs marges ?
+• une modification du taux de TVA applicable à un produit se répercute-t-elle totalement dans les prix vus par les consommateurs finaux, donc TTC ? Ou à l’inverse, joue-t-elle sur les comportements des entreprises via un ajustement de leurs marges ?
 
- quelles sont les conséquences économiques des exonérations de TVA ? Plus précisément, les entreprises peuvent-elles répercuter les rémanences qui en résultent sur leurs prix de vente ? Comment modifient-elles les choix des secteurs concernés, en particulier les administrations publiques ?
+• quelles sont les conséquences économiques des exonérations de TVA ? Plus précisément, les entreprises peuvent-elles répercuter les rémanences qui en résultent sur leurs prix de vente ? Comment modifient-elles les choix des secteurs concernés, en particulier les administrations publiques ?
 
- que nous enseigne la littérature économique sur la structure optimale des taux de TVA ?
+• que nous enseigne la littérature économique sur la structure optimale des taux de TVA ?
 
- enfin, on s’interrogera sur les effets macroéconomiques des modifications de TVA sur les salaires, l’emploi, etc.
+• enfin, on s’interrogera sur les effets macroéconomiques des modifications de TVA sur les salaires, l’emploi, etc.
 
 ### 2.1. Les taxes sur la consommation ne portent pas nécessairement que sur les consommateurs, surtout à court terme
 
@@ -1110,9 +1110,9 @@ Cette question de l’incidence des taxes sur la consommation est très dépenda
 <!-- p. 38 -->
 <!-- pied-page: 38 -->
 
- à court terme, les analyses théoriques comme les études empiriques tendent à montrer que ce ne sont pas nécessairement les consommateurs qui supportent les variations de taux de TVA ;
+• à court terme, les analyses théoriques comme les études empiriques tendent à montrer que ce ne sont pas nécessairement les consommateurs qui supportent les variations de taux de TVA ;
 
- à long terme, en revanche, les consommateurs acquittent probablement une fraction de la TVA plus importante que ce qui a été présenté dans l’analyse statique, mais ces effets de long terme sont particulièrement difficiles à identifier empiriquement.
+• à long terme, en revanche, les consommateurs acquittent probablement une fraction de la TVA plus importante que ce qui a été présenté dans l’analyse statique, mais ces effets de long terme sont particulièrement difficiles à identifier empiriquement.
 
 #### 2.1.1. Les taxes sur la consommation créent une distorsion par l’écart qu’elles induisent entre prix du producteur et du consommateur
 
@@ -1280,9 +1280,9 @@ Ainsi, pour un rendement-cible en termes de recettes fiscales, il est plus effic
 
 #### Dans ce cadre simple de la concurrence pure et parfaite, la taxe porte sur l’agent le moins à même de s’ajuster aux variations de prix :
 
- si l’offre est beaucoup plus élastique au prix que la demande, autrement dit si les producteurs peuvent fournir n’importe quelle quantité à prix donné (figure 5, graphique de gauche), alors le taux de répercussion, c’est-à-dire la part de la taxe qui incombe effectivement au consommateur, approche un et le consommateur paie réellement l’intégralité de la taxe ;
+• si l’offre est beaucoup plus élastique au prix que la demande, autrement dit si les producteurs peuvent fournir n’importe quelle quantité à prix donné (figure 5, graphique de gauche), alors le taux de répercussion, c’est-à-dire la part de la taxe qui incombe effectivement au consommateur, approche un et le consommateur paie réellement l’intégralité de la taxe ;
 
- en revanche, si la demande s’adapte beaucoup plus vite que l’offre au prix de vente, autrement dit si les consommateurs sont très sensibles au prix (figure 5, graphique de droite), c’est in fine le producteur qui porte le poids de l’impôt.
+• en revanche, si la demande s’adapte beaucoup plus vite que l’offre au prix de vente, autrement dit si les consommateurs sont très sensibles au prix (figure 5, graphique de droite), c’est in fine le producteur qui porte le poids de l’impôt.
 
 #### Figure 5 : Partage du poids de la fiscalité entre producteur et consommateur
 
@@ -1363,14 +1363,14 @@ En général, l’impact sur les prix n’est pas total. Par exemple, dans le ca
 
 L’impact des hausses et des baisses de TVA est asymétrique (les baisses ayant moins d’effets sur les prix que les hausses de TVA) et peut différer fortement d’un secteur à l’autre. Ce constat se justifie à l’aune de l’analyse théorique présentée dans l’encadré 8. Carbonnier (2008) montre que les ajustements à une augmentation ou à une diminution de la TVA sont asymétriques (à court terme), selon le degré de concurrence. Il a pour cela étudié successivement deux modifications du taux normal de TVA en France (le passage de 18,6% à 20,6% en 1995, suivi du passage à 19,6% en 2000) :
 
- pour la hausse de 1995, les secteurs intensifs en capital, dont la structure de marché est proche de l’oligopole du fait de coûts fixes jouant comme barrières à l’entrée, ont vu les prix augmenter de 53%, contre 86% pour les secteurs reposant davantage sur la main-d’œuvre et donc plus proches d’un marché concurrentiel ;
+• pour la hausse de 1995, les secteurs intensifs en capital, dont la structure de marché est proche de l’oligopole du fait de coûts fixes jouant comme barrières à l’entrée, ont vu les prix augmenter de 53%, contre 86% pour les secteurs reposant davantage sur la main-d’œuvre et donc plus proches d’un marché concurrentiel ;
 
 [^56]: 56 Houel M., « Rapport d’information » de la commission de l’économie, du développement durable et de l’aménagement du territoire n°42, 2010. 57 Les divergences d’estimation de la baisse attendue en cas de répercussion intégrale peuvent tenir à l’incertitude entourant la part des boissons alcoolisées dans les recettes du secteur.
 
 <!-- p. 47 -->
 <!-- pied-page: 47 -->
 
- au contraire, en 2000, la baisse de TVA a davantage été répercutée sur les secteurs plus intensifs en capital (-152%) qu’en main-d’œuvre (-16%).
+• au contraire, en 2000, la baisse de TVA a davantage été répercutée sur les secteurs plus intensifs en capital (-152%) qu’en main-d’œuvre (-16%).
 
 Gautier et Lalliard (2013)58 confirment cette asymétrie entre hausse et baisse de TVA : alors que 80 % de la hausse de 1995 s’était répercutée rapidement sur les prix, la baisse du taux normal intervenue en 2000 a eu un effet plus modéré sur les prix. D’autres articles (Harju et Kosonen, 2011 ; Carbonnier, 2006) confirment encore que la taille de l’entreprise ou l’intensité de l’utilisation du travail et du capital modifient la réaction du producteur aux changements de taux de TVA.
 
@@ -1387,28 +1387,28 @@ Enfin, cette littérature économique identifie empiriquement des effets de cour
 
 Selon Carbonnier (2008), la forme de la fonction de production des entreprises pourrait expliquer une certaine asymétrie dans les répercussions des hausses et des baisses de taux. À court terme, en concurrence pure et parfaite, l’offre peut être plus élastique à la baisse qu’à la hausse : en effet, l’accroissement de la production peut par exemple nécessiter l’embauche de salariés supplémentaires, ou de nouveaux investissements, ce qui ne peut se faire de façon immédiate. Ainsi, une baisse de TVA, nécessitant un accroissement de la production, sera moins répercutée dans les prix à court terme qu’une hausse de fiscalité. Du fait des contraintes de crédit, ce phénomène est d’autant plus marqué pour les petites entreprises, qui se situent sur des marchés proches du cadre de la concurrence pure et parfaite (grand nombre d’entreprises, et donc faible pouvoir de marché de chacune d’elles). Cet effet, qui ne concerne que le côté de l’offre, peut se résumer ainsi :
 
- si la TVA augmente, les prix perçus par le producteur diminueront et il sera incité à réduire sa production, ce qui peut se faire facilement : on est donc dans un cas d’offre très élastique et la répercussion sur les prix sera forte (d’autant plus que l’élasticité de la demande est faible) ;
+• si la TVA augmente, les prix perçus par le producteur diminueront et il sera incité à réduire sa production, ce qui peut se faire facilement : on est donc dans un cas d’offre très élastique et la répercussion sur les prix sera forte (d’autant plus que l’élasticité de la demande est faible) ;
 
- au contraire, si la TVA baisse, les producteurs pourront augmenter leurs prix, mais l’augmentation de la production conséquente sera moins aisée, du fait des limitations présentées plus haut (embauches, investissements, etc.). L’offre sera donc peu élastique et la variation des prix sera faible (d’autant moins que la demande est peu élastique).
+• au contraire, si la TVA baisse, les producteurs pourront augmenter leurs prix, mais l’augmentation de la production conséquente sera moins aisée, du fait des limitations présentées plus haut (embauches, investissements, etc.). L’offre sera donc peu élastique et la variation des prix sera faible (d’autant moins que la demande est peu élastique).
 
 Au total, l’asymétrie entre hausse et baisse de TVA liée aux seuls facteurs d’offre semble montrer qu’une hausse de TVA se répercutera davantage sur les prix qu’une baisse.
 
 Cependant, la forme de l’élasticité de la demande peut également conduire à des asymétries entre hausse et baisse. Si l’élasticité-prix de la demande est croissante (fonction de demande concave), alors :
 
- une hausse de TVA entraîne une hausse des prix et donc augmente l’élasticité de la demande qui est donc fortement réduite. Par conséquent, la variation de prix est faible, d’autant moins que l’élasticité de l’offre est forte ;
+• une hausse de TVA entraîne une hausse des prix et donc augmente l’élasticité de la demande qui est donc fortement réduite. Par conséquent, la variation de prix est faible, d’autant moins que l’élasticité de l’offre est forte ;
 
- au contraire, une baisse de TVA entraîne une réduction des prix. La demande y réagit moins et la quantité échangée varie peu. En revanche, les prix varient davantage, d’autant plus lorsque l’élasticité de l’offre est faible.
+• au contraire, une baisse de TVA entraîne une réduction des prix. La demande y réagit moins et la quantité échangée varie peu. En revanche, les prix varient davantage, d’autant plus lorsque l’élasticité de l’offre est faible.
 
 En définitive, l’effet de la forme de la fonction de demande sur les asymétries entre hausses et baisses de TVA s’oppose à celui de la fonction d’offre. Il est donc crucial d’évaluer l’effet dominant, qui dépend notamment de la structure de marché, fixée en grande partie par la fonction de production des entreprises.
 
 Carbonnier (2008) montre empiriquement que :
 
- si le capital est le principal facteur de production des entreprises, comme dans le cas d’une industrie intensive en capital, alors leurs coûts fixes à court terme seront élevés et la structure du marché est plus susceptible de correspondre à un oligopole du fait des rendements croissants et des difficultés d’entrée liées aux coûts fixes. On est donc dans un cas de concurrence imparfaite, ce qui renforce l’effet lié à la forme de la fonction de demande et le fait dominer celui de la forme de la fonction d’offre : dans ce cas, la répercussion des hausses de TVA sur les prix devrait être faible alors que celle des baisses sera élevée. Concrètement, le pouvoir de marché conféré aux entreprises par la structure d’oligopole leur permet d’absorber une partie des hausses d’impôts dans leurs marges et de répercuter fortement les baisses, pour tenter de capter des parts de marché supplémentaires ;
+• si le capital est le principal facteur de production des entreprises, comme dans le cas d’une industrie intensive en capital, alors leurs coûts fixes à court terme seront élevés et la structure du marché est plus susceptible de correspondre à un oligopole du fait des rendements croissants et des difficultés d’entrée liées aux coûts fixes. On est donc dans un cas de concurrence imparfaite, ce qui renforce l’effet lié à la forme de la fonction de demande et le fait dominer celui de la forme de la fonction d’offre : dans ce cas, la répercussion des hausses de TVA sur les prix devrait être faible alors que celle des baisses sera élevée. Concrètement, le pouvoir de marché conféré aux entreprises par la structure d’oligopole leur permet d’absorber une partie des hausses d’impôts dans leurs marges et de répercuter fortement les baisses, pour tenter de capter des parts de marché supplémentaires ;
 
 <!-- p. 49 -->
 <!-- pied-page: 49 -->
 
- la situation est renversée pour les entreprises dont la production repose surtout sur la main-d’œuvre : ici, on se rapproche de la concurrence pure et parfaite évoquée précédemment et la hausse de TVA sera davantage répercutée sur les prix à la consommation que la baisse, puisque c’est la forme de la fonction d’offre (élastique en cas de hausse de TVA, peu élastique en cas de baisse de TVA) qui domine. Au total, les hausses de TVA seront fortement répercutées sur les prix contrairement aux baisses. En effet, la tarification au coût marginal qui prévaut dans un marché concurrentiel laisse peu de marges de manœuvre à la baisse des prix et à l’absorption de la fiscalité dans les marges.
+• la situation est renversée pour les entreprises dont la production repose surtout sur la main-d’œuvre : ici, on se rapproche de la concurrence pure et parfaite évoquée précédemment et la hausse de TVA sera davantage répercutée sur les prix à la consommation que la baisse, puisque c’est la forme de la fonction d’offre (élastique en cas de hausse de TVA, peu élastique en cas de baisse de TVA) qui domine. Au total, les hausses de TVA seront fortement répercutées sur les prix contrairement aux baisses. En effet, la tarification au coût marginal qui prévaut dans un marché concurrentiel laisse peu de marges de manœuvre à la baisse des prix et à l’absorption de la fiscalité dans les marges.
 
 Au total, la littérature théorique et empirique sur l’incidence fiscale des taxes sur la consommation montre que leur coût peut être supporté, au moins en partie, par les producteurs. Cependant, à l’équilibre de long terme, l’offre est plus à même de s’ajuster : des entreprises peuvent entrer sur les marchés, les entreprises présentes peuvent ajuster leur stock de capital et leur main-d’œuvre si bien que la TVA pèse avant tout sur les prix à la consommation.
 
@@ -1588,11 +1588,11 @@ On peut reprendre pour s’en convaincre l’exemple numérique de l’encadré 
 
 Les administrations publiques sont, d’une façon générale, non assujetties ou exonérées de TVA (cf. partie 1.3.2 ci-dessus), pour plusieurs raisons distinctes :
 
- une partie de leurs activités est de facto hors du champ de la TVA car elles sont fournies gratuitement et ne font pas l’objet de transactions monétaires (défense, administration, etc.) ;
+• une partie de leurs activités est de facto hors du champ de la TVA car elles sont fournies gratuitement et ne font pas l’objet de transactions monétaires (défense, administration, etc.) ;
 
- certaines activités d’intérêt général (prestations de soins, éducation, etc.) sont de plus exclues du champ de la TVA par l’article 132 de la « directive TVA » et sont en pratique souvent fournies par les APU ;
+• certaines activités d’intérêt général (prestations de soins, éducation, etc.) sont de plus exclues du champ de la TVA par l’article 132 de la « directive TVA » et sont en pratique souvent fournies par les APU ;
 
- l’article 13 de cette même directive exonère de TVA les activités facturées et donc potentiellement taxables menées par une « autorité publique » (c’est-à-dire en tant qu’organisme régi par le droit public). Des exceptions existent néanmoins, le principe étant que les administrations publiques sont taxées si elles sont en concurrence avec le secteur privé61.
+• l’article 13 de cette même directive exonère de TVA les activités facturées et donc potentiellement taxables menées par une « autorité publique » (c’est-à-dire en tant qu’organisme régi par le droit public). Des exceptions existent néanmoins, le principe étant que les administrations publiques sont taxées si elles sont en concurrence avec le secteur privé61.
 
 Toutefois, certaines activités exercées par l’autorité publique sont expressément taxables62. Cela concerne principalement des biens et services qui sont ou qui peuvent être vendus par le secteur privé : télécommunications, transports de biens et de personnes, services portuaires et aéroportuaires, distribution de gaz, d’énergie thermique, etc. Pour mémoire, en France, le service de distribution d’eau réalisé en régie directe par une commune ou son établissement public est taxé s’il est fourni à plus de 3000 habitants.
 
@@ -1609,9 +1609,9 @@ La TVA acquittée par les administrations publiques décrite dans la première p
 
 Cependant, elle peut peser différemment sur chacun des sous-secteurs car ce n’est pas l’administration publique effectuant la dépense qui collecte la TVA :
 
- l’État et les administrations de sécurité sociale (ASSO) se partagent les recettes de TVA (la fraction reversée aux ASSO est fixée chaque année en loi de financement de la sécurité sociale ; en 2014 elle valait 8,33%) ;
+• l’État et les administrations de sécurité sociale (ASSO) se partagent les recettes de TVA (la fraction reversée aux ASSO est fixée chaque année en loi de financement de la sécurité sociale ; en 2014 elle valait 8,33%) ;
 
- l’ensemble des sous-secteurs (État, administrations publiques locales – APUL, organismes divers d’action centrale – ODAC et ASSO) acquittent de la TVA sur leurs charges, à savoir leurs consommations intermédiaires, leurs investissements et leur consommation finale individualisable (cf. partie 1).
+• l’ensemble des sous-secteurs (État, administrations publiques locales – APUL, organismes divers d’action centrale – ODAC et ASSO) acquittent de la TVA sur leurs charges, à savoir leurs consommations intermédiaires, leurs investissements et leur consommation finale individualisable (cf. partie 1).
 
 À un niveau plus microéconomique, les gestionnaires publics qui acquittent de la TVA n’internalisent probablement pas dans leurs décisions le fait que la TVA qu’ils paient sur les achats dont ils ont la responsabilité est également une recette des administrations publiques.
 
@@ -1628,15 +1628,15 @@ D’une part, l’exonération de TVA des administrations publiques peut distord
 
 du champ des activités publiques exonérées ne permet pas nécessairement d’éviter toute distorsion de concurrence entre le public et le privé. Dans certains cas, il semble pouvoir exister une ambiguïté quant au caractère de non-concurrence entre public et privé. Par exemple :
 
- les musées publics sont exonérés tandis que le taux de TVA de 10% s’applique aux musées privés ;
+• les musées publics sont exonérés tandis que le taux de TVA de 10% s’applique aux musées privés ;
 
- dans les établissements hospitaliers pour personnes âgées dépendantes (EHPAD) :
+• dans les établissements hospitaliers pour personnes âgées dépendantes (EHPAD) :
 
 -les soins médicaux qui sont effectués sont toujours exonérés, que l’EHPAD soit public ou privé ;
 
 -en revanche, les prestations d’hébergement et celles liées à la dépendance sont taxées à 5,5% dans le privé et exonérées dans le public.
 
- dans le cas des installations sportives, la non-concurrence est présumée par
+• dans le cas des installations sportives, la non-concurrence est présumée par
 
 l’article 256B du CGI. Ainsi, une piscine publique est exonérée tandis qu’une piscine privée est assujettie. Selon la jurisprudence66, une piscine municipale exploitée en gestion directe constitue un service public à caractère administratif (SPA) et non à caractère industriel et commercial (SPIC). Or, si les services de natation scolaire sont liés à l’éducation (qui est non assujettie), dans la pratique, une piscine municipale peut exercer des activités de natures différentes dont certaines peuvent s’apparenter à un SPIC (activités ludiques, de remise en forme et de détente de type spa ou hammam).
 
@@ -1692,19 +1692,19 @@ En 2011, la Commission européenne a publié un Livre vert sur l’avenir de la 
 <!-- p. 57 -->
 <!-- pied-page: 57 -->
 
- l’assujettissement « complet » du secteur des administrations publiques, ou ;
+• l’assujettissement « complet » du secteur des administrations publiques, ou ;
 
- de manière moins radicale la redéfinition du périmètre des activités exonérées ;
+• de manière moins radicale la redéfinition du périmètre des activités exonérées ;
 
- la compensation de la TVA sur les achats, via une généralisation du FCTVA.
+• la compensation de la TVA sur les achats, via une généralisation du FCTVA.
 
 Aucune de ces méthodes ne permet de supprimer toutes les distorsions précédemment évoquées :
 
- dans le cas de l’assujettissement « complet » et/ou de la redéfinition du périmètre de l’autorité publique, les biens et services fournis à titre gratuit ne sont pas concernés : il reste donc de la TVA non récupérable sur les intrants de secteurs comme l’administration générale ou la défense ;
+• dans le cas de l’assujettissement « complet » et/ou de la redéfinition du périmètre de l’autorité publique, les biens et services fournis à titre gratuit ne sont pas concernés : il reste donc de la TVA non récupérable sur les intrants de secteurs comme l’administration générale ou la défense ;
 
- la redéfinition du champ des activités publiques pouvant être exonérées, limiterait cependant le champ sur lequel porte les rémanences et les éventuelles distorsions associées ;
+• la redéfinition du champ des activités publiques pouvant être exonérées, limiterait cependant le champ sur lequel porte les rémanences et les éventuelles distorsions associées ;
 
- dans le cas de la compensation de la TVA sur les achats, la distorsion des choix du consommateur est renforcée puisque le prix de consommation n’inclut même plus la TVA non récupérable sur les achats du producteur public concerné.
+• dans le cas de la compensation de la TVA sur les achats, la distorsion des choix du consommateur est renforcée puisque le prix de consommation n’inclut même plus la TVA non récupérable sur les achats du producteur public concerné.
 
 L’étude présente par ailleurs des simulations macroéconomiques de basculements de régimes de TVA mais les résultats chiffrés sont sujets à caution. Ils font état notamment d’un impact important sur le PIB et l’emploi en cas d’assujettissement « complet », mais ce résultat repose sur l’hypothèse que le privé est par nature plus efficace que le public. Pourtant, cette hypothèse n’est ni testée ni justifiée, alors que la littérature économique reste partagée sur ce point.
 
@@ -1714,16 +1714,16 @@ Avant de présenter les effets macroéconomiques de TVA, on présente les effets
 
 Comme l’a indiqué la partie 1, les taux de TVA sont au nombre de quatre en France, et la répartition des biens concernés diffère sensiblement selon les cas (cf. figure 7) :
 
- les médicaments remboursables constituent la majeure partie (82 %) des dépenses concernées par le taux super-réduit de 2,1%. Par ailleurs, la presse représente 14% de l’assiette et la redevance télévisuelle compte pour environ 1 %. Enfin, les 140 premières représentations de certains spectacles représentent 3% de cette assiette ;
+• les médicaments remboursables constituent la majeure partie (82 %) des dépenses concernées par le taux super-réduit de 2,1%. Par ailleurs, la presse représente 14% de l’assiette et la redevance télévisuelle compte pour environ 1 %. Enfin, les 140 premières représentations de certains spectacles représentent 3% de cette assiette ;
 
 [^70]: 70 Rapport final pour la Commission européenne, Copenhagen Economics (2013), « VAT in the public sector and exemptions in the public interest ».
 
 <!-- p. 58 -->
 <!-- pied-page: 58 -->
 
- l’alimentation représente environ 70 % de l’assiette à taux réduit (dont 10 % pour les produits de l’agriculture et de la pêche et 60 % pour les produits de l’industrie agroalimentaire). La construction représente environ 11 % de l’assiette du fait de la construction de logement sociaux et des travaux de rénovation énergétique. Le reste provient notamment des livres, des services à la personne en faveur des publics fragiles ou encore des entrées dans les cinémas ;
+• l’alimentation représente environ 70 % de l’assiette à taux réduit (dont 10 % pour les produits de l’agriculture et de la pêche et 60 % pour les produits de l’industrie agroalimentaire). La construction représente environ 11 % de l’assiette du fait de la construction de logement sociaux et des travaux de rénovation énergétique. Le reste provient notamment des livres, des services à la personne en faveur des publics fragiles ou encore des entrées dans les cinémas ;
 
- plus du tiers de l’assiette à taux intermédiaire (38%) provient des dépenses d’hôtellerie et de restauration. Par ailleurs, la construction représente 29 % et les transports environ 17 %. Le reste concerne notamment les médicaments non remboursables, les aliments pour animaux, les abonnements télévisuels, et certains services à la personne également.
+• plus du tiers de l’assiette à taux intermédiaire (38%) provient des dépenses d’hôtellerie et de restauration. Par ailleurs, la construction représente 29 % et les transports environ 17 %. Le reste concerne notamment les médicaments non remboursables, les aliments pour animaux, les abonnements télévisuels, et certains services à la personne également.
 
 #### Figure 7 : Répartition entre les produits des assiettes de TVA concernées par les différents taux
 
@@ -1785,14 +1785,14 @@ Quoi qu’il en soit, le système actuel de TVA n’a probablement pas été dic
 
 De façon générale, la littérature économique tend désormais à recommander une fiscalité uniforme sur la consommation. En effet, en relâchant l’hypothèse centrale de Ramsey-Boiteux selon laquelle la seule fiscalité disponible était proportionnelle, Atkinson et Stiglitz (1976)76 ont montré, dans un cadre théorique reposant sur des hypothèses fortes, qu’il n’est pas souhaitable de taxer les biens à des taux différenciés si une fiscalité progressive sur les revenus peut être mise en place sans aucune contrainte. Cette analyse montre que ni les arguments d’efficacité de type Ramsey, ni les arguments redistributifs, ne justifient une fiscalité différenciée selon les biens. Ce résultat repose sur deux intuitions :
 
- d’une part, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité progressive (complétée éventuellement par des transferts sociaux ou de la fiscalité négative), qui cible explicitement les ménages modestes77 ;
+• d’une part, les taux réduits de TVA ne peuvent pas être ciblés efficacement sur les ménages les plus modestes, à l’inverse de la fiscalité progressive (complétée éventuellement par des transferts sociaux ou de la fiscalité négative), qui cible explicitement les ménages modestes77 ;
 
 [^72]: 72 Boiteux M., « Sur la gestion des Monopoles Publics astreints à l’équilibre budgétaire », Econometrica, 1956. 73 Belan P., Gauthier S., et Laroque G., « The optimal grouping of commodities for the sales tax », Journal of Public Economics, 2008. 74 À l’inverse, les droits sur le tabac et l’alcool, au-delà de l’objectif de santé publique qu’on peut leur assigner aujourd’hui, trouvent également leur justification historique dans la faible réponse de la demande à leur prix. 75 Pour l’étude détaillée des effets distributifs de la TVA, on pourra se rapporter au rapport particulier n°2 intitulé « Les effets redistributifs de la taxe sur la valeur ajoutée ». 76 Atkinson, A. B.et Stiglitz, J. E., "The Design of Tax Structure: Direct versus Indirect Taxation", Journal of Public Economics, 1976.
 
 <!-- p. 60 -->
 <!-- pied-page: 60 -->
 
- d’autre part, la modification des prix relatifs à la consommation crée une distorsion entre le biens qui conduit à éloigner l’équilibre de l’optimum de premier rang en modifiant la structure de la consommation des ménages, et donc celle de la production.
+• d’autre part, la modification des prix relatifs à la consommation crée une distorsion entre le biens qui conduit à éloigner l’équilibre de l’optimum de premier rang en modifiant la structure de la consommation des ménages, et donc celle de la production.
 
 #### 2.3.3. Il existe toutefois des cas où les taux réduits de TVA répondent à des arguments théoriques
 
@@ -1848,20 +1848,20 @@ p = (1 + t)w + k(π + δ)p
 
 où :
 
- t représente le taux de cotisations sociales ;
+• t représente le taux de cotisations sociales ;
 
- w représente le salaire net ;
+• w représente le salaire net ;
 
 [^83]: 83 On fait abstraction ici du fait que la TVA ne porte en réalité pas uniquement sur la consommation des ménages malgré les conclusions de la première partie. 84 Gauthier S., « Un exercice de TVA sociale », Économie et prévision, 2009. 85 Coupet M. et Renne J.-P., « Réformes fiscales dans un modèle DSGE France en économie ouverte », Économie et prévision, 2008. 86 Carbonnier C., « La TVA sociale peut-elle relancer l’économie ? », LIEPP Policy Brief, 2012. 87 Sterdyniak H., « TVA sociale, deux ou trois choses que je sais d'elle.... », La lettre de l'AFSE, 2007.
 
 <!-- p. 63 -->
 <!-- pied-page: 63 -->
 
- k représente le capital (la quantité de travail utilisée est normalisée à 1);
+• k représente le capital (la quantité de travail utilisée est normalisée à 1);
 
- π représente le taux de profit;
+• π représente le taux de profit;
 
- δ représente la dépréciation du capital.
+• δ représente la dépréciation du capital.
 
 Le prix à la consommation q est donc donné par la formule suivante :
 
@@ -1908,9 +1908,9 @@ La TVA ne distord pas l’arbitrage entre consommation et épargne car elle taxe
 
 Enfin, les variations de TVA peuvent modifier la répartition du patrimoine entre les acteurs, de façon différenciée selon que le patrimoine est immobilier ou financier :
 
- la TVA est relativement neutre pour les détenteurs de patrimoine immobilier : en effet, même si la TVA ne s’applique qu’à la vente de logements neufs, l’équilibre sur le marché du logement conduit à un alignement des prix des logements anciens du fait de leur substituabilité avec les logements neufs. La valeur réelle du patrimoine immobilier n’est donc in fine pas affectée par la TVA ;
+• la TVA est relativement neutre pour les détenteurs de patrimoine immobilier : en effet, même si la TVA ne s’applique qu’à la vente de logements neufs, l’équilibre sur le marché du logement conduit à un alignement des prix des logements anciens du fait de leur substituabilité avec les logements neufs. La valeur réelle du patrimoine immobilier n’est donc in fine pas affectée par la TVA ;
 
- elle est toutefois plus défavorable aux détenteurs de patrimoine financier. Ainsi, à la différence du patrimoine immobilier, la valeur nominale des actions reste inchangée et la valeur réelle du patrimoine financier est donc affectée par la TVA du fait de la hausse des prix.
+• elle est toutefois plus défavorable aux détenteurs de patrimoine financier. Ainsi, à la différence du patrimoine immobilier, la valeur nominale des actions reste inchangée et la valeur réelle du patrimoine financier est donc affectée par la TVA du fait de la hausse des prix.
 
 #### 2.4.2. À plus court terme, les dynamiques d’ajustement hétérogènes peuvent produire des effets transitoires plus importants
 
@@ -1954,7 +1954,7 @@ Les effets des dévaluations fiscales dépendent également de la réaction des 
 
 De plus, ce mécanisme peut être atténué si d’autres pays y recourent en même temps, les effets évoqués ci-dessus étant analysés toutes choses égales par ailleurs. Par conséquent, si plusieurs partenaires économiques ont simultanément recours au même type de dévaluation fiscale, alors l’effet se trouvera mécaniquement atténué, voire annulé. À l’inverse, la question de l’efficacité de la stratégie consistant à maintenir un taux de TVA constant malgré une hausse par la majorité des partenaires économiques peut être posée.
 
- Dans les faits, il semble qu’un certain nombre de pays européens ait eu récemment recours à une dévaluation fiscale, ou à tout le moins à une hausse de TVA. Passet (2013)94 montre en effet que les taux normaux de TVA ont connu une tendance à la hausse en Europe (cf. figure 8). Conjointement, les taux de cotisations patronales ont plutôt connu une tendance à la baisse 91 Ce constat n’est pas spécifique à la TVA, mais valable pour tout impôt fondé sur le principe de destination. 92 Farhi E., Gopinath G. et Itskhoki O., “Fiscal Devaluations”, Review of Economic Studies, 2014. 93 Andrade P., Carré M. et Bénassy-Quéré A., « TVA et taux de marge: Une analyse empirique sur données d'entreprises », Economie et Prévisions, vol. 200-201 (2/3), pp. 1-17, 2014 94 Passet O., « Concurrence fiscale en Europe : la relance des hostilités », Xerfi Synthèse, 2013.
+• Dans les faits, il semble qu’un certain nombre de pays européens ait eu récemment recours à une dévaluation fiscale, ou à tout le moins à une hausse de TVA. Passet (2013)94 montre en effet que les taux normaux de TVA ont connu une tendance à la hausse en Europe (cf. figure 8). Conjointement, les taux de cotisations patronales ont plutôt connu une tendance à la baisse 91 Ce constat n’est pas spécifique à la TVA, mais valable pour tout impôt fondé sur le principe de destination. 92 Farhi E., Gopinath G. et Itskhoki O., “Fiscal Devaluations”, Review of Economic Studies, 2014. 93 Andrade P., Carré M. et Bénassy-Quéré A., « TVA et taux de marge: Une analyse empirique sur données d'entreprises », Economie et Prévisions, vol. 200-201 (2/3), pp. 1-17, 2014 94 Passet O., « Concurrence fiscale en Europe : la relance des hostilités », Xerfi Synthèse, 2013.
 
 <!-- p. 67 -->
 <!-- pied-page: 67 -->
@@ -1997,9 +1997,9 @@ Le modèle d’équilibre général dynamique stochastique (DSGE) de Coupet et R
 <!-- p. 69 -->
 <!-- pied-page: 69 -->
 
- à long terme, une hausse de cotisations sociales se traduit par une réduction du PIB de 0,1% tandis qu’elle atteint 1,1% à la suite d’une hausse de la fiscalité sur le capital : la réaction de l’investissement étant nettement plus marquée (-3,8% contre - 0,1% dans le second cas). Une hausse de TVA correspond en quelque sorte à une situation intermédiaire puisque la hausse de TVA renchérit le coût du travail (via l’indexation automatique des salaires) mais aussi celui du capital (du fait des rémanences de TVA portées par les entreprises, non totalement répercutées sur les consommateurs selon le modèle) : ainsi, l’effet récessif est de -0,3% ;
+• à long terme, une hausse de cotisations sociales se traduit par une réduction du PIB de 0,1% tandis qu’elle atteint 1,1% à la suite d’une hausse de la fiscalité sur le capital : la réaction de l’investissement étant nettement plus marquée (-3,8% contre - 0,1% dans le second cas). Une hausse de TVA correspond en quelque sorte à une situation intermédiaire puisque la hausse de TVA renchérit le coût du travail (via l’indexation automatique des salaires) mais aussi celui du capital (du fait des rémanences de TVA portées par les entreprises, non totalement répercutées sur les consommateurs selon le modèle) : ainsi, l’effet récessif est de -0,3% ;
 
- à court terme, les rigidités, de plusieurs ordres (coût d’ajustement des salaires et de l’investissement porté par les ménages, coût d’ajustement des prix et de l’emploi porté par les entreprises, lissage des taux d’intérêts nominaux par la banque centrale), modulent les effets précédemment cités. Par exemple, un an après la hausse de la fiscalité :
+• à court terme, les rigidités, de plusieurs ordres (coût d’ajustement des salaires et de l’investissement porté par les ménages, coût d’ajustement des prix et de l’emploi porté par les entreprises, lissage des taux d’intérêts nominaux par la banque centrale), modulent les effets précédemment cités. Par exemple, un an après la hausse de la fiscalité :
 
 o le PIB est réduit de 0,5% en cas de hausse des cotisations sociales, de 0,4% si
 
@@ -2013,11 +2013,11 @@ Fève, Matheron et Sahuc (2010) développent deux modèles d’équilibre géné
 
 Les différents modèles développés font donc état de résultats assez divers. Ce sentiment est renforcé par des modèles calibrés sur le Portugal, et dont les résultats sont résumés par le FMI100 (dans tous les cas, la TVA a été augmentée de l’équivalent de 1% du PIB) :
 
- la banque du Portugal (2011)101 trouve un effet positif à court terme sur les exports (+0,5% du PIB) et la balance commerciale (+0,6% du PIB), mais l’effet disparaît à 3 ans. À ce même horizon cependant, le PIB et l’emploi augmenteraient légèrement ;
+• la banque du Portugal (2011)101 trouve un effet positif à court terme sur les exports (+0,5% du PIB) et la balance commerciale (+0,6% du PIB), mais l’effet disparaît à 3 ans. À ce même horizon cependant, le PIB et l’emploi augmenteraient légèrement ;
 
- la Commission européenne (2011)102 montre grâce au modèle QUEST qu’une mesure similaire augmenterait les exports de 0,11% du PIB à court terme seulement, et conclut aussi à une atténuation à long terme. À 5 ans, l’effet sur le PIB et l’emploi serait positif mais dépend cependant sensiblement de la valeur choisie pour l’élasticité de l’offre de travail ;
+• la Commission européenne (2011)102 montre grâce au modèle QUEST qu’une mesure similaire augmenterait les exports de 0,11% du PIB à court terme seulement, et conclut aussi à une atténuation à long terme. À 5 ans, l’effet sur le PIB et l’emploi serait positif mais dépend cependant sensiblement de la valeur choisie pour l’élasticité de l’offre de travail ;
 
- la Banque Centrale Européenne (2011)103 utilise le modèle EAGLE pour simuler le même transfert de fiscalité : la balance commerciale s’améliorerait (+0,2%) à court terme uniquement.
+• la Banque Centrale Européenne (2011)103 utilise le modèle EAGLE pour simuler le même transfert de fiscalité : la balance commerciale s’améliorerait (+0,2%) à court terme uniquement.
 
 [^100]: 100 FMI, Fiscal Monitor, 2011. 101 Bank of Portugal, “The Impact of a Tax Change Aimed at Increasing the External Competitiveness of the Portuguese Economy”, Economic Bulletin, 2011. 102 In’t Veld B.-E., “QUEST Model Simulations of a Budgetary Neutral Tax Shift from Social Security Contributions to Consumption Taxes in Portugal”, 2011. 103 BCE, “Fiscal Devaluation in Portugal : Results from Model-Based Simulations and Institutional Aspects”, 2011.
 
@@ -2034,11 +2034,11 @@ En outre, selon Carbonnier (2012), les consommateurs pourraient également être
 
 La mesure n’est pas non plus équivalente pour les différents secteurs économiques, et ce pour plusieurs raisons :
 
- l’élasticité de substitution entre capital et travail varie sensiblement entre les secteurs : Balisteri et al. (2003) et Raval (2011)105 ont obtenu un champ de valeurs variant d’un facteur 10. En effet, le partage de la valeur ajoutée entre capital et travail n’est pas le même selon les activités. Les secteurs dont la fonction de production ne permet pas facilement de substituer du travail au capital à long terme sont susceptibles d’être négativement touchés par une mesure qui renforce légèrement la fiscalité sur le capital tout en allégeant celle qui porte sur le travail ;
+• l’élasticité de substitution entre capital et travail varie sensiblement entre les secteurs : Balisteri et al. (2003) et Raval (2011)105 ont obtenu un champ de valeurs variant d’un facteur 10. En effet, le partage de la valeur ajoutée entre capital et travail n’est pas le même selon les activités. Les secteurs dont la fonction de production ne permet pas facilement de substituer du travail au capital à long terme sont susceptibles d’être négativement touchés par une mesure qui renforce légèrement la fiscalité sur le capital tout en allégeant celle qui porte sur le travail ;
 
- si l’allégement de cotisations sociales est ciblé sur les plus faibles salaires, alors les entreprises intensives en main-d’œuvre non qualifiée profiteront davantage de la TVA sociale que les autres ;
+• si l’allégement de cotisations sociales est ciblé sur les plus faibles salaires, alors les entreprises intensives en main-d’œuvre non qualifiée profiteront davantage de la TVA sociale que les autres ;
 
- comme pour les consommateurs, la part des exports dans la production des entreprises, très variable selon les secteurs, n’est pas neutre sur les bénéfices que les entreprises peuvent retirer de la TVA sociale.
+• comme pour les consommateurs, la part des exports dans la production des entreprises, très variable selon les secteurs, n’est pas neutre sur les bénéfices que les entreprises peuvent retirer de la TVA sociale.
 
 Les effets peuvent également dépendre du ou des taux de TVA qui sont augmentés. Ainsi, pour un même basculement d’assiette en termes de rendement, une hausse uniforme de tous les taux de TVA n’aura pas les mêmes effets qu’une hausse des taux réduit ou intermédiaire. En effet, ces derniers concernent davantage les secteurs abrités, intensif en main-d’œuvre, tandis que les industries exportatrices sont essentiellement taxées à taux normal. Cependant, les modèles macro économétriques ne sont en général pas capables de modéliser ces différences de réaction par taux et ne précisent pas la nature de la hausse de TVA.
 

@@ -118,7 +118,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par Mme Camby, présidente de chambre, et composée de Mmes Périn, de Coincy, Latournarie-Willems, Lignot-Leloup, Duchêne, MM. Viola, Fulachier, Giannesini, Oseredczuk, Advielle, Boullanger, Richard, conseillères et conseillers maîtres. M. Véronneau, avocat général, représentait la Procureure générale.
 
@@ -132,7 +132,7 @@ PROCÉDURES ET MÉTHODES
 
 Le contre-rapporteur était M. Giannesini, conseiller maître.
 
-
+⁂
 
 Le projet de rapport a été examiné le 31 mars 2026 par le comité du rapport public et des programmes de la Cour des comptes, composé de Mme Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Albertini, M. Vught, Mme Daussin-Charpantier, Mme Renet, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis. Lors de l’examen de cette publication, Mme de Montchalin, Première présidente, a décidé de se déporter et n’a pas présidé la séance.
 
@@ -140,7 +140,7 @@ Le présent rapport repose notamment sur 60 notes d’analyse de l’exécution 
 
 Ces documents contiennent une analyse approfondie de l’exécution budgétaire par grande politique publique. Ils sont assortis de recommandations et complètent le diagnostic global.
 
-
+⁂
 
 Ces 60 notes sont consultables sur le site internet de la Cour des comptes : www.ccomptes.fr.
 

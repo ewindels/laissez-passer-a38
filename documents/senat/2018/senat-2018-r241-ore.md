@@ -90,22 +90,22 @@ Sénat : 193, 233 et 242 (2017-2018)
 
 <!-- sommaire -->
   - EXAMEN DES ARTICLES — p. 31
--  Article 1er (articles L. 612-3, L. 612-3-2 [nouveau], L.621-3 et L. 650-1 du code de l’éducation) Accès au premier cycle de l’enseignement supérieur — p. 31
--  Article 2 (article L. 612-3-1 du code de l’éducation) Extension du dispositif « meilleurs bacheliers » à l’ensemble des filières de l’enseignement supérieur public — p. 45
--  Article 2 bis A (article L. 611-5 du code de l’éducation) Rapports annuel et quinquennal des bureaux d’aide à l’insertion professionnelle des étudiants — p. 49
--  Article 2 bis (article L. 612-2 du code de l’éducation) Finalités du premier cycle de l’enseignement supérieur — p. 51
--  Article 2 ter (article L. 613-5 du code de l’éducation) Enseignement modulaire capitalisable — p. 53
--  Article 3 (articles L. 160-2, L. 160-17, L. 160-18, L. 221-3, L. 262-2, L. 351-14-1, L. 634-2-2, L. 643-2, L. 722-1, L. 723-10-3 du code de la sécurité sociale, article L. 111-1 du code de la mutualité, article L. 732-27-1 du code rural et de la pêche maritime, article L. 832-1 du code de l’éducation, article L. 9 bis du code des pensions civiles et militaires de retraite) Suppression du régime de sécurité sociale applicable aux étudiants — p. 55
--  Article 3 bis Rapport au Parlement sur l’accès aux soins des étudiants — p. 56
--  Article 4 (articles L. 831-3 et L. 841-5 [nouveau] du code de l’éducation) Instauration d’une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des étudiants — p. 57
--  Article 5 (article L. 611-12 [nouveau] du code de l’éducation) Droit de césure — p. 61
--  Article 5 bis (article L. 611-7 du code de l’éducation) Information des étudiants sur les modalités de reconnaissance de l’engagement étudiant — p. 64
--  Article 6 (articles L. 681-1, L. 683-1, L. 683-2, L. 684-1 et L. 684-2 du code de l’éducation) Application outre-mer — p. 65
--  Article 7 Rapport du Gouvernement sur le bilan de la loi — p. 67
+- • Article 1er (articles L. 612-3, L. 612-3-2 [nouveau], L.621-3 et L. 650-1 du code de l’éducation) Accès au premier cycle de l’enseignement supérieur — p. 31
+- • Article 2 (article L. 612-3-1 du code de l’éducation) Extension du dispositif « meilleurs bacheliers » à l’ensemble des filières de l’enseignement supérieur public — p. 45
+- • Article 2 bis A (article L. 611-5 du code de l’éducation) Rapports annuel et quinquennal des bureaux d’aide à l’insertion professionnelle des étudiants — p. 49
+- • Article 2 bis (article L. 612-2 du code de l’éducation) Finalités du premier cycle de l’enseignement supérieur — p. 51
+- • Article 2 ter (article L. 613-5 du code de l’éducation) Enseignement modulaire capitalisable — p. 53
+- • Article 3 (articles L. 160-2, L. 160-17, L. 160-18, L. 221-3, L. 262-2, L. 351-14-1, L. 634-2-2, L. 643-2, L. 722-1, L. 723-10-3 du code de la sécurité sociale, article L. 111-1 du code de la mutualité, article L. 732-27-1 du code rural et de la pêche maritime, article L. 832-1 du code de l’éducation, article L. 9 bis du code des pensions civiles et militaires de retraite) Suppression du régime de sécurité sociale applicable aux étudiants — p. 55
+- • Article 3 bis Rapport au Parlement sur l’accès aux soins des étudiants — p. 56
+- • Article 4 (articles L. 831-3 et L. 841-5 [nouveau] du code de l’éducation) Instauration d’une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des étudiants — p. 57
+- • Article 5 (article L. 611-12 [nouveau] du code de l’éducation) Droit de césure — p. 61
+- • Article 5 bis (article L. 611-7 du code de l’éducation) Information des étudiants sur les modalités de reconnaissance de l’engagement étudiant — p. 64
+- • Article 6 (articles L. 681-1, L. 683-1, L. 683-2, L. 684-1 et L. 684-2 du code de l’éducation) Application outre-mer — p. 65
+- • Article 7 Rapport du Gouvernement sur le bilan de la loi — p. 67
   - EXAMEN EN COMMISSION — p. 69
   - LISTE DES PERSONNES ENTENDUES — p. 117
   - ANNEXE — p. 121
--  Note de synthèse L’entrée en premier cycle universitaire dans neuf autres pays européens — p. 123
+- • Note de synthèse L’entrée en premier cycle universitaire dans neuf autres pays européens — p. 123
   - TABLEAU COMPARATIF — p. 143
 <!-- /sommaire -->
 
@@ -3066,10 +3066,10 @@ ___
 | › |  |  | l’orientation et à la | l’orientation et à | la | l’orientation et à la |  |
 | › |  |  | réussite des étudiants | réussite des étudiants |  | réussite des étudiants |  |
 | › |  |  | Article 1er | Article 1er |  | Article 1er |  |
-| ›› |  |  | I. – L’article L. 612-3 du code de l’éducation est ainsi modifié : 1° Au début du quatrième alinéa, il est ajouté un « VIII. – » ; | I. – (Alinéa modification) 1° (Supprimé) | sans | I. – L’article L. 612-3 du code de l’éducation est ainsi modifié : 1° (Supprimé) |   |
-| ››› Code de | l’éducation |  | 2° Les trois premiers alinéas sont remplacés par huit alinéas | 2° Les trois premiers alinéas sont remplacés par seize alinéas |  | 2° Les trois premiers alinéas sont remplacés par des I à |  |
+| ›› |  |  | I. – L’article L. 612-3 du code de l’éducation est ainsi modifié : 1° Au début du quatrième alinéa, il est ajouté un « VIII. – » ; | I. – (Alinéa modification) 1° (Supprimé) | sans | I. – L’article L. 612-3 du code de l’éducation est ainsi modifié : 1° (Supprimé) | 1 2 |
+| ››› Code de | l’éducation |  | 2° Les trois premiers alinéas sont remplacés par huit alinéas | 2° Les trois premiers alinéas sont remplacés par seize alinéas |  | 2° Les trois premiers alinéas sont remplacés par des I à | 3 |
 | ›››› |  |  | ainsi rédigés : | ainsi rédigés : |  | VII ter ainsi rédigés : |  |
-| ››››› Art. L. 612-3. – Le |  |  | « I. – Le premier | « I. – (Alinéa | sans | « I. – Le premier |  |
+| ››››› Art. L. 612-3. – Le |  |  | « I. – Le premier | « I. – (Alinéa | sans | « I. – Le premier | 4 |
 | ››››› premier cycle est |  | ouvert à | cycle est ouvert à tous les | modification) |  | cycle est ouvert à tous les |  |
 | ››››› tous les | titulaires du |  | titulaires du baccalauréat et |  |  | titulaires du baccalauréat et |  |
 | ››››› baccalauréat | et à | ceux qui | à ceux qui ont obtenu |  |  | à ceux qui ont obtenu |  |
@@ -3105,7 +3105,7 @@ Tout candidat est libre de s’inscrire dans l’établissement de son choix, so
 
 « L’inscription dans une formation du premier cycle dispensée par un établissement public est précédée d’une procédure nationale de préinscription qui permet aux candidats de bénéficier d’un dispositif d’information et d’orientation qui, dans le prolongement de celui proposé au cours de la scolarité du second degré, est mis en place par les établissements d’enseignement supérieur. Au cours de cette procédure, les caractéristiques de chaque formation sont portées à la connaissance des candidats ; elles font l’objet d’un cadrage national fixé par arrêté du ministre chargé de l’enseignement supérieur. L’inscription est prononcée par le président ou le directeur de l’établissement ou, dans le cas prévu au VII du présent article, par l’autorité académique.
 
-# 
+# 5
 
 Amdt COM-33
 
@@ -3115,7 +3115,7 @@ Les dispositions relatives à la répartition entre les établissements et les f
 
 « L’inscription peut, compte tenu, d’une part, des caractéristiques de la formation et, d’autre part, de l’appréciation portée sur les acquis de la formation antérieure du candidat ainsi que sur ses compétences, être subordonnée à l’acceptation, par ce dernier, du bénéfice des dispositifs d’accompagnement pédagogique ou du parcours de formation
 
-# 
+# 6
 
 <!-- p. 145 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 145 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3129,12 +3129,12 @@ personnalisé proposés par l’établissement pour favoriser sa réussite.
 Amdt COM-34
 
 <!-- tableau id=p145-t548 pages=145 -->
-|  |  |  | « Le silence gardé |  |
+|  |  |  | « Le silence gardé | 7 |
 | --- | --- | --- | --- | --- |
 |  |  |  | par un établissement sur une candidature présentée dans le cadre de la procédure nationale de préinscription prévue au deuxième alinéa du présent |  |
 |  |  |  | I ne fait naître aucune décision implicite avant le terme de cette procédure. |  |
 |  |  |  | Amdt COM-35 |  |
-| › | « I bis (nouveau). – |  | « I bis. – La |  |
+| › | « I bis (nouveau). – |  | « I bis. – La | 8 |
 | ›› La communication, |  | en | communication, en |  |
 | ››› application des dispositions |  |  | application des dispositions |  |
 | ››› du code des relations entre |  |  | du code des relations entre |  |
@@ -3156,7 +3156,7 @@ fonctionnement de la plateforme mise en place dans le cadre de la procédure nat
 
 « II. – Les capacités d’accueil des formations du premier cycle de l’enseignement supérieur des établissements relevant des ministres chargés de l’éducation nationale et de l’enseignement supérieur sont arrêtées chaque année par l’autorité académique après dialogue avec chaque établissement. La modification des capacités d’accueil prend en compte les taux de réussite et d’insertion professionnelle observés pour chacune des formations.
 
-# 
+#  
 
 Amdts COM-36, COM-37
 
@@ -3166,7 +3166,7 @@ Amdts COM-36, COM-37
 
 « III. – Pour l’accès aux formations autres que celles prévues au V, lorsque le nombre de candidatures excède les capacités d’accueil d’une formation, les inscriptions sont prononcées par le président ou le directeur de l’établissement dans la limite des capacités d’accueil, au regard de la cohérence entre, d’une part, le projet de formation du candidat, les acquis de sa formation antérieure et ses compétences et, d’autre part, les caractéristiques de la formation.
 
-# 
+# 9
 
 Amdt COM-38
 
@@ -3176,7 +3176,7 @@ Amdt COM-38
 
 « IV. – Pour l’accès aux formations autres que celles mentionnées au V, lorsque le nombre de candidatures excède les
 
-# 
+# 10
 
 <!-- p. 147 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 147 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3193,7 +3193,7 @@ Amdt COM-38
 
 « Pour l’accès à ces mêmes formations et compte tenu du nombre de candidats à ces formations résidant dans l’académie, l’autorité académique fixe également, afin de faciliter l’accès des bacheliers qui le souhaitent aux formations d’enseignement supérieur situées dans l’académie où ils résident, un pourcentage maximal de bacheliers retenus résidant dans une académie autre que celle dans laquelle est situé l’établissement. Pour l’application du présent alinéa, les candidats ressortissants français ou
 
-# 
+# 12
 
 <!-- p. 148 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 148 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3206,13 +3206,13 @@ ressortissants d’un État membre de l’Union européenne qui sont établis ho
 
 « Les pourcentages prévus aux premier et deuxième alinéas du présent IV sont fixés en concertation avec les présidents d’université concernés. Seule l’obligation de respecter le pourcentage minimal de bacheliers boursiers retenus peut conduire à déroger au pourcentage maximal de bacheliers retenus résidant dans une autre académie.
 
-# 
+# 13
 
 « Pour les formations dont le bassin de recrutement diffère de l’académie, le ministre chargé de l’enseignement supérieur détermine par arrêté la zone géographique de résidence des candidats prise en compte en lieu et place de l’académie pour l’établissement du pourcentage maximal prévu au deuxième alinéa du présent IV.
 
 « Pour les formations dont le bassin de recrutement diffère de l’académie, le ministre chargé de l’enseignement supérieur détermine par arrêté la zone géographique de résidence des candidats prise en compte en lieu et place de l’académie pour la mise en œuvre des dispositions du deuxième alinéa du présent IV.
 
-# 
+# 14
 
 Amdt COM-39
 
@@ -3222,7 +3222,7 @@ Amdt COM-39
 
 « V. – Une sélection peut être opérée, selon des modalités fixées par le ministre chargé de l’enseignement supérieur, pour l’accès aux sections de techniciens supérieurs, instituts, écoles et
 
-# 
+# 15
 
 <!-- p. 149 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 149 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3239,7 +3239,7 @@ Amdt COM-40
 
 « Pour l’accès aux formations mentionnées au présent V, l’autorité académique fixe un pourcentage minimal de bacheliers retenus bénéficiaires d’une bourse nationale de lycée.
 
-# 
+# 16
 
 « VI. – En tenant compte de la spécialité du diplôme préparé et des demandes enregistrées dans le cadre de la procédure de préinscription mentionnée au deuxième alinéa, l’autorité académique prévoit, pour l’accès aux sections de techniciens supérieurs et aux instituts universitaires de technologie, respectivement un pourcentage minimal de bacheliers professionnels et un pourcentage minimal de bacheliers technologiques ainsi que des critères appropriés de vérification de leurs aptitudes. Ces pourcentages sont fixés en concertation avec les présidents d’université, les directeurs des instituts universitaires de technologie, les directeurs
 
@@ -3247,7 +3247,7 @@ Amdt COM-40
 
 « VI. – En tenant compte de la spécialité du diplôme préparé et des demandes enregistrées dans le cadre de la procédure de préinscription prévue au deuxième alinéa du I, l’autorité académique prévoit, pour l’accès aux sections de techniciens supérieurs et aux instituts universitaires de technologie, respectivement un pourcentage minimal de bacheliers professionnels retenus et un pourcentage minimal de bacheliers technologiques retenus ainsi que les modalités permettant de garantir la cohérence entre les acquis de la formation antérieure du candidat et les caractéristiques de la formation demandée. Ces pourcentages et ces
 
-# 
+# 17
 
 <!-- p. 150 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 150 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3268,7 +3268,7 @@ rect.
 
 « VII. – L’autorité académique propose aux candidats domiciliés dans la région académique auxquels aucune proposition d’admission n’a été faite dans le cadre de la procédure nationale de préinscription une inscription dans une formation en tenant compte, d’une part, des caractéristiques de cette dernière et, d’autre part, des acquis de leur formation antérieure et de leurs compétences. Cette proposition fait l’objet d’un dialogue préalable avec le candidat et le président ou le directeur de l’établissement concerné. Avec l’accord de ces derniers, l’autorité académique prononce son inscription dans la formation proposée.
 
-# 
+# 18
 
 Amdts COM 29 rect., COM-41,
 
@@ -3278,7 +3278,7 @@ COM-42, COM-43
 
 « VII bis. – Lorsque la situation d’un candidat justifie, eu égard à des circonstances exceptionnelles tenant à son état de santé, à son handicap ou à ses charges de famille, son inscription dans un établissement situé dans une zone géographique déterminée, l’autorité académique,
 
-# 
+# 19
 
 - Lorsque la situation d’un candidat justifie, eu égard à des circonstances exceptionnelles tenant à son état de santé, à son handicap ou à ses charges de famille, son inscription dans un établissement situé dans une zone géographique déterminée, l’autorité académique, saisie par ce candidat, peut procéder au réexamen de sa candidature. En tenant compte de la situation particulière que l’intéressé fait valoir, des acquis de sa formation antérieure et de ses compétences ainsi que des caractéristiques des formations, l’autorité académique prononce, avec son accord, son inscription dans une formation du premier cycle.
 
@@ -3293,7 +3293,7 @@ Amdt COM-44
 
 « VII ter. – Au mois de décembre de chaque année, le ministre chargé de l’enseignement supérieur rend public un bilan détaillé par académie de la procédure nationale de préinscription dans le premier cycle de l’enseignement supérieur. » ;
 
-# 
+# 20
 
 - Au mois de décembre de chaque année, le ministre chargé de l’enseignement supérieur rend public un bilan détaillé par académie de la procédure nationale de préinscription dans le premier cycle de l’enseignement supérieur. » ;
 
@@ -3303,7 +3303,7 @@ Les classes préparatoires des lycées et les établissements publics d’enseig
 
 2° bis Au début du quatrième alinéa, est ajoutée la mention : « VIII. – » ;
 
-# 
+# 21
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3313,7 +3313,7 @@ Conformément à l’objectif de réussite de tous les étudiants, les établiss
 
 3° (Alinéa sans modification)
 
-3° Le dernier alinéa est supprimé.  des conditions fixées par leur arrêté d’accréditation.
+3° Le dernier alinéa est supprimé. 22 des conditions fixées par leur arrêté d’accréditation.
 
 <!-- p. 152 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 152 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3322,25 +3322,25 @@ I bis A (nouveau). – Le I bis de l’article L. 612-3 du code de l’éducatio
 
 I bis A. – (Non modifié) Le I bis de l’article L. 612-3 du code de l’éducation entre en vigueur au plus tard six mois après la promulgation de la présente loi.
 
-# 
+# 23
 
 I bis (nouveau). – Après l’article L. 612-3-1 du code de l’éducation, il est inséré un article L. 612-3-2 ainsi rédigé :
 
 I bis. – (Non modifié) Après l’article L. 612-3-1 du code de l’éducation, il est inséré un article L. 612-3-2 ainsi rédigé :
 
-# 
+# 24
 
 « Art. L. 612-3-2. – L’inscription dans une formation du premier cycle de l’enseignement supérieur dispensée par un établissement privé sous contrat d’association ou par un établissement d’enseignement supérieur privé d’intérêt général ou l’inscription dans toute formation conduisant à la délivrance d’un diplôme national de l’enseignement supérieur ou d’un titre ou diplôme de l’enseignement supérieur délivré au nom de l’État dans les conditions prévues à l’article L. 335-6 est précédée de la procédure nationale de préinscription prévue au deuxième alinéa du I de l’article L. 612-3. L’établissement définit, dans le respect du cadrage national arrêté par le ministre chargé de l’enseignement supérieur, les caractéristiques de chaque formation, qui sont portées à la connaissance des candidats au cours de cette procédure.
 
 « Art. L. 612-3-2. – L’inscription dans une formation du premier cycle de l’enseignement supérieur dispensée par un établissement privé sous contrat d’association ou par un établissement d’enseignement supérieur privé d’intérêt général ou l’inscription dans toute formation conduisant à la délivrance d’un diplôme national de l’enseignement supérieur ou d’un titre ou diplôme de l’enseignement supérieur délivré au nom de l’État dans les conditions prévues à l’article L. 335-6 est précédée de la procédure nationale de préinscription prévue au deuxième alinéa du I de l’article L. 612-3. L’établissement définit, dans le respect du cadrage national arrêté par le ministre chargé de l’enseignement supérieur, les caractéristiques de chaque formation, qui sont portées à la connaissance des candidats au cours de cette procédure.
 
-# 
+# 25
 
 « Lorsqu’un contrat conclu entre l’État et un établissement d’enseignement privé dispensant des formations initiales d’enseignement
 
 « Lorsqu’un contrat conclu entre l’État et un établissement d’enseignement privé dispensant des formations initiales d’enseignement
 
-# 
+# 26
 
 <!-- p. 153 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 153 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3353,7 +3353,7 @@ I ter (nouveau). – Les établissements mentionnés au I de l’article L. 612-
 
 I ter. – Les établissements mentionnés au I de l’article L. 612-3 et à l’article L. 612-3-2 du code de l’éducation dont les formations du premier cycle de l’enseignement supérieur n’étaient pas répertoriées dans la procédure de préinscription en première année d’une formation postbaccalauréat à la date de promulgation de la présente loi inscrivent ces formations dans la procédure nationale de préinscription prévue au deuxième alinéa du I de l’article L. 612-3 du même code au plus tard le 1er janvier 2019.
 
-# 
+# 27
 
 Amdt COM-45
 
@@ -3365,7 +3365,7 @@ II. – À la première phrase de l’article L. 621-3 et du premier alinéa de 
 
 II. – (Non modifié) À la première phrase de l’article L. 621-3 et du premier alinéa de l’article L. 650-1 du code de l’éducation, la référence : « troisième alinéa » est remplacée par la référence : « V ».
 
-# 
+# 28
 
 <!-- p. 154 -->
 
@@ -3383,7 +3383,7 @@ Art. L. 650-1. – Pour les formations sélectives mentionnées au troisième al
 <!-- tableau id=p154-t491 pages=154 -->
 . . . . . . . . . . . . . . . . . . . . . .
 
-|  |  |  | III. – (nouveau) Le |  |
+|  |  |  | III. – (nouveau) Le | 29 |
 | --- | --- | --- | --- | --- |
 |  |  |  | Gouvernement remet au |  |
 |  |  |  | Parlement, au plus tard le |  |
@@ -3391,9 +3391,9 @@ Art. L. 650-1. – Pour les formations sélectives mentionnées au troisième al
 |  |  |  | Amdt COM-46 |  |
 | › | Article 2 | Article 2 | Article 2 |  |
 | › |  |  | (Non modifié) |  |
-| ›› | L’article L. 612-3-1 | L’article L. 612-3-1 | L’article L. 612-3-1 |  |
+| ›› | L’article L. 612-3-1 | L’article L. 612-3-1 | L’article L. 612-3-1 | 1 |
 | ›› | du même code est remplacé par un article ainsi rédigé : | du code de l’éducation est ainsi rédigé : | du code de l’éducation est ainsi rédigé : |  |
-| ›› Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves par filière de chaque lycée bénéficient d’un droit d’accès dans les formations | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre |  |
+| ›› Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves par filière de chaque lycée bénéficient d’un droit d’accès dans les formations | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre | « Art. L. 612-3-1. – Sur la base de leurs résultats au baccalauréat, les meilleurs élèves dans chaque série et spécialité de l’examen de chaque lycée bénéficient, dans le cadre | 2 |
 <!-- /tableau -->
 
 <!-- p. 155 -->
@@ -3419,7 +3419,7 @@ L’article L. 611-5 du code de l’éducation est ainsi modifié :
 
 L’article L. 611-5 du code de l’éducation est ainsi modifié :
 
-# 
+# 1
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3430,7 +3430,7 @@ L’article L. 611-5 du code de l’éducation est ainsi modifié :
 
 1° La première phrase du dernier alinéa est ainsi modifiée :
 
-# 
+# 2
 
 Le bureau d’aide à l’insertion professionnelle des étudiants présente un rapport annuel à la commission de la formation et de la vie universitaire du conseil académique sur le nombre et la qualité des stages effectués par les étudiants, ainsi que sur l’insertion professionnelle de ceux-ci dans leur premier emploi. Les statistiques comportant les taux d’insertion professionnelle des étudiants, un et deux ans après l’obtention de leur diplôme, sont rendues publiques. Chaque élève en est obligatoirement informé en amont de son orientation dans un nouveau cycle ou une formation supérieure.
 
@@ -3438,23 +3438,23 @@ a) Après le mot : « académique », sont insérés les mots : « et au conseil
 
 a) Après le mot : « académique », sont insérés les mots : « et au conseil d’administration » ;
 
-# 
+# 3
 
 b) Après la seconde occurrence du mot : « étudiants, », sont insérés les mots : « sur les actions mises en œuvre par l’établissement pour préparer et favoriser l’insertion professionnelle des étudiants, » ;
 
 b) Après la seconde occurrence du mot : « étudiants, », sont insérés les mots : « sur les actions mises en œuvre par l’établissement pour préparer et favoriser l’insertion professionnelle des étudiants, » ;
 
-# 
+# 4
 
 2° Il est ajouté un alinéa ainsi rédigé :
 
-2° Il est ajouté un alinéa ainsi rédigé : 
+2° Il est ajouté un alinéa ainsi rédigé : 5
 
 « Un rapport quinquennal est élaboré à l’appui de la préparation du contrat pluriannuel mentionné au cinquième alinéa de l’article L. 711-1. »
 
 « Un rapport quinquennal est élaboré à l’appui de la préparation du contrat pluriannuel mentionné au cinquième alinéa de l’article L. 711-1. »
 
-# 
+# 6
 
 Article 2 bis (nouveau)
 
@@ -3489,13 +3489,13 @@ L’article L. 613-5 du code de l’éducation est complété par un alinéa ain
 
 L’article L. 613-5 du code de l’éducation est complété par un alinéa ainsi rédigé :
 
-# 
+# 1
 
 « Les universités mettent en œuvre un enseignement modulaire capitalisable. »
 
 « Les établissements d’enseignement supérieur mettent en œuvre un enseignement modulaire capitalisable. »
 
-# 
+# 2
 
 Amdt COM-48
 
@@ -3514,11 +3514,11 @@ I. – (Alinéa sans modification)
 
 I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 1
 
 1° L’article L. 160-2 est ainsi modifié : 1° (Alinéa sans modification)
 
-1° L’article L. 160-2 est ainsi modifié : 
+1° L’article L. 160-2 est ainsi modifié : 2
 
 Art. L. 160-2. – Par dérogation à l’article L. 160-1, bénéficient de la prise en charge de leurs frais de santé en tant qu’ayants droit d’un assuré social les enfants n’exerçant pas d’activité professionnelle qui sont à sa charge, à condition que la filiation, y compris adoptive, soit légalement établie ou qu’ils soient pupilles de la Nation ou enfants recueillis.
 
@@ -3528,13 +3528,13 @@ a) (Alinéa sans modification)
 
 a) Au premier alinéa, après les mots : « les enfants », il est inséré le mot : « mineurs » ;
 
-# 
+# 3
 
 b) Le deuxième alinéa est remplacé par les dispositions suivantes :
 
 b) Le deuxième alinéa est ainsi rédigé :
 
-b) Le deuxième alinéa est ainsi rédigé : 
+b) Le deuxième alinéa est ainsi rédigé : 4
 
 Le statut d’ayant droit prend fin dans l’année au cours de laquelle l’enfant atteint l’âge de sa majorité, à la date du premier jour de la période mentionnée à l’article L. 381-8, que l’enfant poursuive ou non des études dans les établissements, écoles ou classes mentionnés à l’article L. 381-4.
 
@@ -3544,7 +3544,7 @@ Le statut d’ayant droit prend fin dans l’année au cours de laquelle l’enf
 
 « Le statut d’ayant droit prend fin, à une date fixée par décret, l’année au cours de laquelle l’enfant atteint l’âge de sa majorité. » ;
 
-# 
+# 5
 
 L’enfant qui a atteint l’âge de seize ans peut demander, selon des modalités fixées par décret, à bénéficier, à titre personnel, de la prise en charge de ses frais de santé en cas de maladie ou de maternité.
 
@@ -3554,7 +3554,7 @@ c) Le quatrième alinéa est supprimé ;
 
 c) L’avant-dernier alinéa est supprimé ;
 
-c) L’avant-dernier alinéa est supprimé ;  de la prise en charge de ses frais de santé à titre personnel.
+c) L’avant-dernier alinéa est supprimé ; 6 de la prise en charge de ses frais de santé à titre personnel.
 
 <!-- p. 159 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 159 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3566,7 +3566,7 @@ Art. L. 160-17. – La prise en charge des frais de santé mentionnée à l’ar
 Les mutuelles ou groupements de mutuelles régis par le code de la mutualité sont habilités à réaliser des opérations de gestion pour la prise en charge des frais de santé des assurés mentionnés aux articles L. 381-4, L. 712-1 et L. 712-2. Pour les assurés mentionnés à l’article L. 613-1, les mêmes organismes ainsi que les organismes chargés
 
 <!-- tableau id=p159-t628 pages=159 -->
-| 2° Au troisième | 2° À la première | 2° À la première |  |
+| 2° Au troisième | 2° À la première | 2° À la première | 7 |
 | --- | --- | --- | --- |
 | alinéa de l’article L. 160-17, les | phrase du deuxième alinéa de l’article L. 160-17, la | phrase du deuxième alinéa de l’article L. 160-17, la |  |
 | › mots : « L. 381-4, » sont supprimés ; | référence : « L. 381-4, » est supprimée ; | référence : « L. 381-4, » est supprimée ; |  |
@@ -3593,7 +3593,7 @@ Le changement d’organisme de rattachement est effectué à l’initiative du b
 
 3° À la fin du 3° de l’article L. 160-18, les mots : « ou entreprend des études le conduisant à relever du troisième alinéa de l’article L. 160-17 » sont supprimés ;
 
-# 
+# 8
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3605,14 +3605,14 @@ Le changement d’organisme de rattachement est effectué à l’initiative du b
 | Dispositions en vigueur | Texte initial | Texte adopté par | Texte adopté par la |  |
 | › |  | l’Assemblée nationale | commission du Sénat en |  |
 | ›› |  | en première lecture | première lecture |  |
-| ›› Livre Ier : Généralités – Dispositions communes à | 4° Le chapitre II du titre VI du livre Ier est ainsi | 4° L’intitulé du chapitre II du titre VI du | 4° L’intitulé du chapitre II du titre VI du |  |
+| ›› Livre Ier : Généralités – Dispositions communes à | 4° Le chapitre II du titre VI du livre Ier est ainsi | 4° L’intitulé du chapitre II du titre VI du | 4° L’intitulé du chapitre II du titre VI du | 9 |
 | ›› tout ou partie des régimes | modifié : | livre Ier est complété par les | livre Ier est complété par les |  |
 | ›› de base |  | mots : « et à la | mots : « et à la |  |
 | ›› Titre VI : Dispositions relatives aux prestations et aux soins – Contrôle médical – Tutelle aux prestations sociales Chapitre II : Dispositions générales relatives aux soins Art. L. 221-3. – Le conseil est composé : | a) L’intitulé du chapitre est complété par les mots : « et à la prévention » ; b) Il est inséré, après l’article L. 162-1-12, l’article L. 262-2, qui devient l’article L. 161-1-12-1 et est complété par l’alinéa suivant : | prévention » ; a) (Alinéa supprimé) b) (Alinéa supprimé) | prévention » ; |  |
 | 1° D’un nombre égal de représentants des assurés sociaux désignés par les organisations syndicales nationales de salariés représentatives au sens de l’article L. 133-2 du code du travail et de représentants d’employeurs désignés par les organisations professionnelles nationales d’employeurs représentatives ; |  |  |  |  |
 | 2° De représentants de la Fédération nationale de la mutualité française ; |  |  |  |  |
-| › 3° De représentants d’institutions désignées par l’État intervenant dans le domaine de l’assurance maladie ; |  | 4° bis A (nouveau) L’article L. 221-3 est ainsi | 4° bis A L’article L. 221-3 est ainsi |  |
-| › 4° De personnalités qualifiées dans les |  | modifié : a) Au cinquième alinéa, les mots : « De | modifié : a) Au début du 4°, les mots : « De |  |
+| › 3° De représentants d’institutions désignées par l’État intervenant dans le domaine de l’assurance maladie ; |  | 4° bis A (nouveau) L’article L. 221-3 est ainsi | 4° bis A L’article L. 221-3 est ainsi | 10 |
+| › 4° De personnalités qualifiées dans les |  | modifié : a) Au cinquième alinéa, les mots : « De | modifié : a) Au début du 4°, les mots : « De | 11 |
 | › domaines d’activité des |  | personnalités qualifiées » | personnalités qualifiées » |  |
 <!-- /tableau -->
 
@@ -3629,13 +3629,13 @@ b) Après le même cinquième alinéa, il est inséré un 5° ainsi rédigé :
 
 b) Après le même 4°, il est inséré un 5° ainsi rédigé :
 
-# 
+# 12
 
 « 5° Une personne représentant les associations d’étudiants mentionnées à l’article L. 811-3 du code de l’éducation. » ;
 
 « 5° De deux représentants des associations d’étudiants mentionnées à l’article L. 811-3 du code de l’éducation. » ;
 
-# 
+# 13
 
 Amdt COM-54
 
@@ -3651,7 +3651,7 @@ c) À la première phrase du neuvième alinéa, les références : « deuxième,
 
 c) À la première phrase du neuvième alinéa, les références : « deuxième, troisième et quatrième alinéas » sont remplacées par les références : « 1°, 2°, 3° et 5° ci-dessus » ;
 
-# 
+# 14
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3659,7 +3659,7 @@ c) À la première phrase du neuvième alinéa, les références : « deuxième,
 
 4° bis L’article L. 2 62-2, qui devient l’article L. 162-1-12-1, est ainsi modifié :
 
-# 
+# 15
 
 Art. L. 262-2. – Toute personne âgée de seize ans, lors de sa sortie du statut d’ayant droit à
 
@@ -3667,7 +3667,7 @@ a) (nouveau) À la première phrase, après le mot : « couverture », sont ins�
 
 a) À la première phrase, après le mot : « couverture », sont insérés les mots : « obligatoire et
 
-# 
+# 16
 
 <!-- p. 163 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 163 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3679,9 +3679,9 @@ l’assurance maladie puis à l’âge de vingt-trois ans, bénéficie d’une i
 complémentaire » ;
 
 <!-- tableau id=p163-t479 pages=163 -->
-|  | b) Sont ajoutés trois alinéas ainsi rédigés : | b) Sont ajoutés quatre alinéas ainsi rédigés : |  |
+|  | b) Sont ajoutés trois alinéas ainsi rédigés : | b) Sont ajoutés quatre alinéas ainsi rédigés : | 17 |
 | --- | --- | --- | --- |
-| « Les organismes gestionnaires des régimes | « Les organismes gestionnaires des régimes | « Les organismes gestionnaires des régimes |  |
+| « Les organismes gestionnaires des régimes | « Les organismes gestionnaires des régimes | « Les organismes gestionnaires des régimes | 18 |
 | › obligatoires assurent des actions de prévention visant à améliorer l’état de santé de leurs ressortissants âgés de seize à vingt-trois ans. » ; | obligatoires assurent des actions de prévention et de pédagogie visant à améliorer l’état de santé de leurs ressortissants âgés de seize à vingt-cinq ans. Ces actions de prévention s’inscrivent dans un programme annuel de prévention élaboré après concertation avec les représentants des associations d’étudiants mentionnées à l’article L. 811-3 du code de l’éducation. Un bilan de ces actions sur l’année passée est présenté à l’occasion de ces concertations. | obligatoires assurent des actions de prévention et de pédagogie visant à améliorer l’état de santé de leurs ressortissants âgés de seize à vingt-cinq ans. Amdt COM-55 |  |
 <!-- /tableau -->
 
@@ -3693,7 +3693,7 @@ Dispositions en vigueur
 Texte initial
 
 <!-- tableau id=p164-t050 pages=164 -->
-| Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture « Ces actions, lorsqu’elles sont conduites |  |
+| Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture « Ces actions, lorsqu’elles sont conduites | 19 |
 | --- | --- | --- |
 |  | en direction des étudiants, s’inscrivent dans un programme annuel de prévention élaboré, dans le cadre des orientations de la stratégie nationale de santé mentionnée à l’article L. 1411-1-1 du code de la santé publique, après concertation avec les représentants des associations d’étudiants mentionnées à l’article L. 811-3 du code de l’éducation. |  |
 <!-- /tableau -->
@@ -3704,13 +3704,13 @@ Amdt COM-55
 
 « Il en est de même des actions mentionnées à l’article L. 841-5 du code de l’éducation, lorsqu’elles ont pour but la prévention, l’éducation ou la promotion des comportements favorables à la santé ou le développement de l’accès des étudiants à des actes de soins, de dépistage et de vaccination.
 
-# 
+# 20
 
 Amdt COM-55
 
 « Une conférence de prévention étudiante associe à la programmation ou à l’organisation des actions mentionnées à l’alinéa précédent et de celles coordonnées par les
 
-# 
+# 21
 
 <!-- p. 165 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 165 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3731,7 +3731,7 @@ Art. L. 351-14-1. – I.-Sont également prises en compte par le régime génér
 
 5° Au 1° du I de l’article L. 351-14-1, les mots : « , écoles et classes mentionnés à l’article L. 381-4 » sont remplacés par les mots : « d’enseignement supérieur, les écoles techniques supérieures, les grandes écoles et les classes des établissements du second degré préparatoires à ces écoles ou dans lesquelles est dispensé un enseignement postbaccalauréat, qui relèvent des catégories
 
-# 
+# 22
 
 <!-- p. 166 -->
 
@@ -3752,9 +3752,9 @@ Art. L. 351-14-1. – I.-Sont également prises en compte par le régime génér
 | Livre III : Dispositions relatives aux assurances sociales et à diverses catégories de personnes rattachées au régime général |  |  |  |  |  |  |  |  |  |  |  |
 | Titre VIII : Dispositions relatives à diverses catégories de personnes rattachées au régime général – Dispositions d’application du livre 3 |  |  |  |  |  |  |  |  |  |  |  |
 | Chapitre Ier : Personnes rattachées au régime général pour certains risques ou charges |  |  |  |  |  |  |  |  |  |  |  |
-| › Section 3 : Étudiants | 6° La section 3 du chapitre Ier du titre VIII du |  |  |  | 6° (Alinéa sans modification) |  | 6° La section 3 du chapitre Ier du titre VIII du |  |  |  |  |
-| › | livre III est abrogée ; 7° Le 1° de l’article L. 634-2-2 est remplacé par les dispositions suivantes : « 1° Les périodes d’études mentionnées au 1° de l’article L. 351-14-1, lorsque le régime social des indépendants est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; » |  |  |  | 7° (Supprimé) |  | livre III est abrogée ; 7° (Supprimé) |  |  |  |  |
-| ›› Art. L. 643-2. – I.-Sont prises en compte par le | 8° Le l’article L. 643-2 | 1° | de est |  | 8° Le 1° de l’article L. 643-2 est ainsi |  | 8° Le 1° l’article L. 643-2 |  | du est | I de ainsi |  |
+| › Section 3 : Étudiants | 6° La section 3 du chapitre Ier du titre VIII du |  |  |  | 6° (Alinéa sans modification) |  | 6° La section 3 du chapitre Ier du titre VIII du |  |  |  | 23 |
+| › | livre III est abrogée ; 7° Le 1° de l’article L. 634-2-2 est remplacé par les dispositions suivantes : « 1° Les périodes d’études mentionnées au 1° de l’article L. 351-14-1, lorsque le régime social des indépendants est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; » |  |  |  | 7° (Supprimé) |  | livre III est abrogée ; 7° (Supprimé) |  |  |  | 24 |
+| ›› Art. L. 643-2. – I.-Sont prises en compte par le | 8° Le l’article L. 643-2 | 1° | de est |  | 8° Le 1° de l’article L. 643-2 est ainsi |  | 8° Le 1° l’article L. 643-2 |  | du est | I de ainsi | 25 |
 | ››› régime d’assurance | remplacé par |  | les |  | rédigé : |  | rédigé : |  |  |  |  |
 | ›››› vieillesse de base des professions libérales, pour l’assurance vieillesse, sous réserve du versement de cotisations fixées dans des conditions, définies par décret, garantissant la neutralité actuarielle et dans la limite totale de douze trimestres | dispositions suivantes |  | : |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -3772,7 +3772,7 @@ d’assurance :
 
 « 1° Les périodes d’études mentionnées au 1° de l’article L. 351-14-1, lorsque le régime d’assurance vieillesse de base des professions libérales est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; »
 
-# 
+# 26
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3795,7 +3795,7 @@ Art. L. 722-1. – Le régime d’assurance obligatoire institué par le présen
 
 9° (Supprimé)
 
-# 
+# 27
 
 Amdt COM-56
 
@@ -3807,7 +3807,7 @@ Art. L. 723-10-3. – I.-Sont prises en compte par le régime d’assurance viei
 
 10° Le 1° du I de l’article L. 723-10-3 est ainsi rédigé :
 
-# 
+# 28
 
 1° Les périodes d’études accomplies dans les établissements, écoles et classes mentionnés à l’article L. 381-4 lorsque le régime d’assurance vieillesse de base des avocats est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; ces périodes d’études doivent avoir donné lieu à l’obtention d’un diplôme, l’admission dans les grandes écoles et classes du second degré préparatoires à ces écoles étant assimilée à l’obtention d’un diplôme ; les périodes d’études ayant permis l’obtention d’un
 
@@ -3817,7 +3817,7 @@ Art. L. 723-10-3. – I.-Sont prises en compte par le régime d’assurance viei
 
 « 1° Les périodes d’études mentionnées au 1° de l’article L. 351-14-1, lorsque le régime d’assurance vieillesse de base des avocats est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; ».
 
-# 
+# 29
 
 <!-- p. 169 -->
 
@@ -3848,7 +3848,7 @@ II. – Au 4° du I de l’article L. 111-1 du code de la mutualité, la référ
 
 II. – (Non modifié) Au 4° du I de l’article L. 111-1 du code de la mutualité, la référence : « , L. 381-8 » est supprimée.
 
-# 
+# 30
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3863,7 +3863,7 @@ III. – (Alinéa sans modification)
 
 III. – (Non modifié) Le premier alinéa de l’article L. 732-27-1 du code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 31
 
 maritime
 
@@ -3875,7 +3875,7 @@ Art. L. 732-27-1. – Sont prises en compte par le régime d’assurance vieille
 
 1° À la première phrase, les mots : « accomplies dans les établissements, écoles et classes mentionnés à l’article L. 381-4 » sont remplacés par les mots : « mentionnées au 1° de l’article L. 351-14-1 du code de la sécurité sociale » ;
 
-# 
+# 32
 
 . . . . . . . . . . . . . . . . . . . . . .
 
@@ -3885,7 +3885,7 @@ Art. L. 732-27-1. – Sont prises en compte par le régime d’assurance vieille
 
 2° Les deux dernières phrases sont supprimées.
 
-# 
+# 33
 
 Code de l’éducation
 
@@ -3895,7 +3895,7 @@ IV. – L’article L. 832-1 du code de l’éducation est ainsi rédigé :
 
 IV. – (Non modifié) L’article L. 832-1 du code de l’éducation est ainsi rédigé :
 
-# 
+# 34
 
 <!-- p. 171 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 171 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -3910,7 +3910,7 @@ Art. L. 832-1. – Les étudiants bénéficient de la sécurité sociale, confor
 
 « Art. L. 832-1. – Les étudiants bénéficient de la prise en charge de leurs frais de santé en cas de maladie ou de maternité dans les conditions prévues aux articles L. 160-1 à L. 160-18 du code de la sécurité sociale. »
 
-# 
+# 35
 
 « Art. L. 381-3.-Les dispositions du présent livre relatives à la couverture des risques de maladie et des charges de maternité sont étendues aux étudiants, dans les conditions fixées à la présente section. "
 
@@ -3969,7 +3969,7 @@ Les sections universitaires peuvent se grouper en unions ou fédérations. »
 | Dispositions en vigueur | Texte initial Texte adopté par l’Assemblée nationale | Texte adopté par la commission du Sénat en |  |
 | › général concernant la sécurité sociale des étudiants. Ils peuvent émettre toute suggestion ou vœu utile à son bon fonctionnement, notamment en matière de prévention et d’action sanitaire et sociale » | en première lecture | première lecture |  |
 | Code des pensions civiles et militaires de retraite |  |  |  |
-| › Article L. 9 bis.– Les périodes d’études | V. – Au premier V. – Au premier alinéa de l’article L. 9 bis alinéa de l’article L. 9 bis | V. – Au premier alinéa de l’article L. 9 bis |  |
+| › Article L. 9 bis.– Les périodes d’études | V. – Au premier V. – Au premier alinéa de l’article L. 9 bis alinéa de l’article L. 9 bis | V. – Au premier alinéa de l’article L. 9 bis | 36 |
 | ›› accomplies dans les | du code des pensions du code des pensions | du code des pensions |  |
 | ››› établissements, écoles et | civiles et militaires de civiles et militaires de | civiles et militaires de |  |
 | ››› classes mentionnés à l’article L. 381-4 du code | retraite, les mots : « à retraite, la référence : « à l’article L. 381-4 » sont l’article L. 381-4 » est | retraite, la référence : « à l’article L. 381-4 » est |  |
@@ -3978,11 +3978,11 @@ Les sections universitaires peuvent se grouper en unions ou fédérations. »
 | ››› -soit au titre de l’article L. 13 ; | l’article L. 351-14-1 ». l’article L. 351-14-1 ». | l’article L. 351-14-1 ». |  |
 | -soit au titre du I ou du II de l’article L. 14 ; |  |  |  |
 | -soit pour obtenir un supplément de liquidation au titre de l’article L. 13 sans que ce supplément soit pris en compte dans la durée d’assurance définie à l’article L. 14. |  |  |  |
-| › . . . . . . . . . . . . . . . . . . . . . . | VI. – Les VI. – Les I à V | VI. – Les I à V |  |
+| › . . . . . . . . . . . . . . . . . . . . . . | VI. – Les VI. – Les I à V | VI. – Les I à V | 37 |
 | ›› | dispositions des I à V entrent en vigueur le | entrent en vigueur le |  |
 | ››› | entrent en vigueur le 1er septembre 2018. 1er septembre 2018. | 1er septembre 2018. |  |
-| ››› | Toutefois : (Alinéa sans modification) | Toutefois : |  |
-| ›› | 1° Tant qu’elles ne 1° Tant qu’elles ne viennent pas à remplir à viennent pas à remplir à | 1° Tant qu’elles ne remplissent pas à d’autres |  |
+| ››› | Toutefois : (Alinéa sans modification) | Toutefois : | 38 |
+| ›› | 1° Tant qu’elles ne 1° Tant qu’elles ne viennent pas à remplir à viennent pas à remplir à | 1° Tant qu’elles ne remplissent pas à d’autres | 39 |
 | ›› | d’autres titres les d’autres titres les | titres les conditions les |  |
 | ›› | conditions les conduisant à conditions les conduisant à | conduisant à être rattachées |  |
 | ›› | être rattachées à d’autres être rattachées à d’autres | à d’autres organismes pour |  |
@@ -4013,7 +4013,7 @@ Amdt COM-57
 
 2° Sauf accord des parties sur des dates antérieures, il est mis fin au 31 août 2019 aux conventions et contrats conclus, pour le service des prestations dues aux étudiants, en application du troisième alinéa du même article L. 160-17, dans sa rédaction antérieure à la présente loi.
 
-# 
+# 40
 
 Les droits et obligations des organismes délégataires, pour le service des prestations dues aux étudiants, mentionnés aux troisième et quatrième alinéas du même article L. 160-17, dans sa rédaction antérieure à la présente loi, y compris les contrats de travail, qui sont afférents à la gestion leur ayant été confiée, sont transférés de plein droit aux mêmes dates aux organismes d’assurance maladie du régime général. Ces transferts ne donnent pas lieu à la perception de droits, impôts ou taxes de quelque nature que ce soit.
 
@@ -4021,7 +4021,7 @@ Les droits et obligations des organismes délégataires, pour le service des pre
 
 Les droits et obligations des organismes délégataires pour le service des prestations dues aux étudiants, mentionnés aux deuxième et troisième alinéas dudit article L. 160-17, dans sa rédaction antérieure à la présente loi, y compris les contrats de travail, qui sont afférents à la gestion leur ayant été confiée sont transférés de plein droit aux mêmes dates aux organismes d’assurance maladie du régime général. Ces transferts ne donnent pas lieu à la perception de droits, impôts ou taxes de quelque nature que ce soit.
 
-# 
+# 41
 
 Le préjudice susceptible de résulter, pour les organismes délégataires, de l’application du présent 2° fait l’objet d’une indemnité s’il présente un
 
@@ -4029,7 +4029,7 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 
 Le préjudice susceptible de résulter, pour les organismes délégataires, de l’application du présent 2° fait l’objet d’une indemnité s’il présente un
 
-# 
+# 42
 
 <!-- p. 177 -->
 
@@ -4040,7 +4040,7 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 | › | en première lecture | première lecture |  |
 | ›› | caractère anormal et spécial. Cette indemnité est fixée dans le cadre d’un constat établi à la suite d’une procédure contradictoire. Les conditions et le montant de | caractère anormal et spécial. Cette indemnité est fixée dans le cadre d’un constat établi à la suite d’une procédure contradictoire. Les conditions et le montant de |  |
 | ››› | l’indemnité sont fixés par décret. | l’indemnité sont fixés par décret. |  |
-| ›› | VII (nouveau). – Le | VII. – (Non modifié) |  |
+| ›› | VII (nouveau). – Le | VII. – (Non modifié) | 43 |
 | ›› | Gouvernement remet au | Le Gouvernement remet au |  |
 | › | Parlement, au plus tard le 1er septembre 2021, un | Parlement, au plus tard le 1er septembre 2021, un |  |
 | › | rapport présentant le bilan | rapport présentant le bilan |  |
@@ -4051,9 +4051,9 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 | ›› |  | (Supprimé) |  |
 | ›› | Dans un délai de six mois à compter de la publication de la présente loi, le Gouvernement remet au Parlement un rapport sur l’accès aux soins des étudiants. Ce rapport porte notamment sur la couverture santé complémentaire des étudiants et les moyens à mettre en œuvre pour l’améliorer. | Amdt COM-58 |  |
 | ›› | Article 4 Article 4 | Article 4 |  |
-| ››› Code de l’éducation | I. – I. – (Alinéa sans | I. – (Non modifié) |  |
+| ››› Code de l’éducation | I. – I. – (Alinéa sans | I. – (Non modifié) | 1 |
 | ›› | L’article L. 831-3 du code modification) de l’éducation est ainsi modifié : | L’article L. 831-3 du code de l’éducation est ainsi modifié : |  |
-| ››› Art. L. 831-3. – | 1° Au premier 1° Au début du | 1° Au début du |  |
+| ››› Art. L. 831-3. – | 1° Au premier 1° Au début du | 1° Au début du | 2 |
 | ››› L’avant-dernier alinéa de | alinéa, les mots : « L’avant- premier alinéa, les mots : | premier alinéa, les mots : |  |
 | ››› l’article L. 541-1 est | dernier alinéa » sont « L’avant-dernier » sont | « L’avant-dernier » sont |  |
 | ››› applicable aux étudiants et | remplacés par les mots : remplacés par les mots : | remplacés par les mots : |  |
@@ -4066,14 +4066,14 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 <!-- tableau id=p178-t050 pages=178 -->
 | Dispositions en vigueur | Texte initial | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture |  |
 | --- | --- | --- | --- | --- |
-| Le montant du droit | 2° Le second alinéa | 2° (Alinéa sans | 2° Le second alinéa |  |
+| Le montant du droit | 2° Le second alinéa | 2° (Alinéa sans | 2° Le second alinéa | 3 |
 | › annuel représentant la participation des étudiants aux dépenses de la médecine préventive de l’enseignement supérieur est fixé par arrêté du ministre chargé de | est supprimé. | modification) | est supprimé. |  |
-| ›› l’enseignement supérieur, du ministre chargé de la santé et du ministre chargé du budget. | II. – Après l’article L. 841-4 du même code, il est ajouté un article L. 841-5 ainsi rédigé : | II. – Le chapitre unique du titre IV du livre VIII de la troisième partie du code de l’éducation est complété par un article L. 841-5 ainsi rédigé : | II. – Le chapitre unique du titre IV du livre VIII de la troisième partie du code de l’éducation est complété par un article L. 841-5 ainsi rédigé : |  |
-| ›› | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des élèves et étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des lycées publics ou | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des |  |
+| ›› l’enseignement supérieur, du ministre chargé de la santé et du ministre chargé du budget. | II. – Après l’article L. 841-4 du même code, il est ajouté un article L. 841-5 ainsi rédigé : | II. – Le chapitre unique du titre IV du livre VIII de la troisième partie du code de l’éducation est complété par un article L. 841-5 ainsi rédigé : | II. – Le chapitre unique du titre IV du livre VIII de la troisième partie du code de l’éducation est complété par un article L. 841-5 ainsi rédigé : | 4 |
+| ›› | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des élèves et étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des lycées publics ou | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des | « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des | 5 |
 | ›› | privés sous contrat dispensant des formations d’enseignement supérieur, des établissements publics d’enseignement supérieur, | établissements publics d’enseignement supérieur, des établissements mentionnés aux articles L. 443-1 et L. 753-1 | établissements publics d’enseignement supérieur, des établissements mentionnés aux articles L. 443-1 et L. 753-1 |  |
 | ›› | des établissements d’enseignement supérieur privés d’intérêt général et des centres régionaux des | dispensant des formations initiales d’enseignement supérieur, des établissements | dispensant des formations initiales d’enseignement supérieur, des établissements |  |
 | ›› | œuvres universitaires et scolaires. | d’enseignement supérieur privés d’intérêt général et des centres régionaux des œuvres universitaires et scolaires. | d’enseignement supérieur privés d’intérêt général et des centres régionaux des œuvres universitaires et scolaires. |  |
-| › | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les |  |
+| › | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les | « Les associations d’étudiants mentionnées à l’article L. 811-3 et, dans chaque établissement, les | 6 |
 | › | représentants des élèves et étudiants au conseil d’administration participent à la programmation des actions financées au titre de | représentants des étudiants au conseil d’administration et dans les autres conseils, lorsque les établissements en sont dotés, participent à | représentants des étudiants au conseil d’administration et dans les autres conseils, lorsque les établissements en sont dotés, participent à |  |
 | › | cet accompagnement. | la programmation des actions financées au titre de | la programmation des actions financées au titre de |  |
 <!-- /tableau -->
@@ -4089,13 +4089,13 @@ cet accompagnement. cet accompagnement.
 
 « II. – La contribution est due chaque année par les étudiants lors de leur inscription à une formation initiale dans un établissement d’enseignement supérieur.
 
-# 
+# 7
 
 « Sont exonérés du versement de cette contribution les étudiants bénéficiant, pour l’année universitaire au titre de laquelle la contribution est due, d’une bourse de l’enseignement supérieur en application des articles L. 821-1 à L. 821-3. Sont également exonérés les étudiants bénéficiant du statut de réfugié ou de la protection subsidiaire ou étant enregistrés par l’autorité compétente en qualité de demandeur d’asile et disposant du droit de se maintenir sur le territoire dans les conditions prévues aux articles L. 742-1 et L. 743-1 du code de l’entrée et du séjour des étrangers et du droit d’asile.
 
 « Sont exonérés du versement de cette contribution les étudiants bénéficiant, pour l’année universitaire au titre de laquelle la contribution est due, d’une bourse de l’enseignement supérieur en application des articles L. 821-1 à L. 821-3 ou d’une aide accordée en application de l’article L. 451-3 du code de l’action sociale et des familles. Sont également exonérés les étudiants bénéficiant du statut de réfugié ou de la protection subsidiaire ou étant enregistrés par l’autorité compétente en qualité de demandeur d’asile et disposant du droit de se maintenir sur le territoire dans les conditions prévues aux articles L. 742-1 et L. 743-1 du code de l’entrée et du séjour des étrangers et du droit d’asile.
 
-# 
+# 8
 
 Amdt COM-49
 
@@ -4105,7 +4105,7 @@ Amdt COM-49
 
 « Lorsque l’étudiant s’inscrit au titre d’une même année universitaire à plusieurs formations, la contribution n’est due que lors de la première inscription.
 
-# 
+# 9
 
 « III. – Le montant annuel de cette contribution est fonction du cycle de l’enseignement supérieur mentionné à l’article L. 612-1 correspondant à la formation à laquelle s’inscrivent les élèves et étudiants. Il est fixé comme
 
@@ -4113,7 +4113,7 @@ Amdt COM-49
 
 « III. – Le montant annuel de cette contribution est fixé à 90 €. Ce montant est indexé chaque année universitaire sur l’indice des prix à la consommation hors tabac constaté par l’Institut national de la statistique et des études économiques pour la
 
-# 
+# 10
 
 <!-- p. 180 -->
 <!-- entete-page: - 180 - -->
@@ -4121,14 +4121,14 @@ Amdt COM-49
 <!-- tableau id=p180-t050 pages=180 -->
 | Dispositions en vigueur | Texte initial | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture |  |
 | --- | --- | --- | --- | --- |
-|  | suit : « 1° 60 € pour le premier cycle ; « 2° 120 € pour le deuxième cycle ; « 3° 150 € pour le troisième cycle. « Ces montants sont indexés chaque année universitaire sur l’indice des prix à la consommation hors tabac constaté par l’Institut national de la statistique et des études économiques pour la France et pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « IV. – Sont exonérés du versement de cette contribution les élèves et les étudiants bénéficiaires, pour l’année universitaire au titre de laquelle la contribution est due, d’une bourse de l’enseignement supérieur en application des articles L. 821-1 à L. 821-3. | France pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « 1° (Alinéa supprimé) « 2° (Alinéa supprimé) « 3° (Alinéa supprimé) (Alinéa supprimé) « IV. – (Supprimé) | France pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « IV. – (Supprimé) |  |
-|  | « V. – La | « V. – (Alinéa sans | « V. – La |  |
+|  | suit : « 1° 60 € pour le premier cycle ; « 2° 120 € pour le deuxième cycle ; « 3° 150 € pour le troisième cycle. « Ces montants sont indexés chaque année universitaire sur l’indice des prix à la consommation hors tabac constaté par l’Institut national de la statistique et des études économiques pour la France et pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « IV. – Sont exonérés du versement de cette contribution les élèves et les étudiants bénéficiaires, pour l’année universitaire au titre de laquelle la contribution est due, d’une bourse de l’enseignement supérieur en application des articles L. 821-1 à L. 821-3. | France pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « 1° (Alinéa supprimé) « 2° (Alinéa supprimé) « 3° (Alinéa supprimé) (Alinéa supprimé) « IV. – (Supprimé) | France pour l’année civile précédente. Il est arrondi à l’euro le plus proche ; la fraction d’euro égale à 0,50 est comptée pour 1. « IV. – (Supprimé) | 11 |
+|  | « V. – La | « V. – (Alinéa sans | « V. – La | 12 |
 |  | contribution est acquittée | modification) | contribution est acquittée |  |
 |  | auprès du centre régional |  | auprès du centre régional |  |
 |  | des œuvres universitaires et |  | des œuvres universitaires et |  |
 |  | scolaires dans le ressort territorial duquel |  | scolaires dans le ressort territorial duquel |  |
 |  | l’établissement a son siège. |  | l’établissement a son siège. |  |
-|  | « Elle est recouvrée | « Elle est liquidée et | « Elle est liquidée et |  |
+|  | « Elle est recouvrée | « Elle est liquidée et | « Elle est liquidée et | 13 |
 |  | par l’agent comptable du | recouvrée par l’agent | recouvrée par l’agent |  |
 |  | centre régional des œuvres | comptable du centre | comptable du centre |  |
 |  | universitaires et scolaires | régional des œuvres | régional des œuvres |  |
@@ -4146,7 +4146,7 @@ Amdt COM-49
 
 « VI. – Le produit de la contribution est affecté au centre régional des œuvres universitaires et scolaires auprès duquel elle est acquittée.
 
-# 
+# 14
 
 « Le centre régional des œuvres universitaires et scolaires reverse à chaque établissement d’enseignement mentionné au premier alinéa du I une part de la contribution acquittée par chaque élève ou étudiant qui y est inscrit.
 
@@ -4154,7 +4154,7 @@ Amdt COM-49
 
 « Le centre régional des œuvres universitaires et scolaires reverse à chaque établissement d’enseignement mentionné au premier alinéa du I une part de la contribution en fonction du nombre d’étudiants inscrits.
 
-# 
+# 15
 
 Amdt COM-50
 
@@ -4164,7 +4164,7 @@ Amdt COM-50
 
 « Un décret fixe cette part pour les différentes catégories d’établissements d’enseignement mentionnés au même premier alinéa. »
 
-# 
+# 16
 
 Amdt COM-50
 
@@ -4172,7 +4172,7 @@ III. – Les dispositions du II entrent en vigueur le 1er juillet 2018.
 
 III. – Le II entre en vigueur le 1er juillet 2018.
 
-III. – (Non modifié) Le II entre en vigueur le 1er juillet 2018. 
+III. – (Non modifié) Le II entre en vigueur le 1er juillet 2018. 17
 
 Article 5
 
@@ -4186,7 +4186,7 @@ Le chapitre Ier du titre Ier du livre VI de la troisième partie du code de l’
 
 Après l’article L. 611-11 du même code, il est ajouté un article L. 611-11-1 ainsi rédigé :
 
-# 
+# 1
 
 « Art. L. 611-11-1.
 
@@ -4194,7 +4194,7 @@ Après l’article L. 611-11 du même code, il est ajouté un article L. 611-11-
 
 « Art. L. 611-12. – Tout étudiant peut, sur sa demande et avec l’accord du président ou directeur de l’établissement dans lequel il est inscrit, suspendre temporairement ses études dans des conditions fixées par décret. »
 
-# 
+# 2
 
 - Tout étudiant peut, sur sa demande et avec l’accord du président ou directeur de l’établissement dans lequel il est inscrit, suspendre temporairement, pour une durée maximale d’une année universitaire, sa présence dans l’établissement pour exercer d’autres activités lui permettant d’acquérir des compétences qui seront utiles pour sa formation ou de favoriser un projet
 
@@ -4245,11 +4245,11 @@ I. – Au premier alinéa de l’article L. 681-1 et aux articles L. 683-1 et L.
 
 I. – Au premier alinéa de l’article L. 681-1 et aux articles L. 683-1 et L. 684-1 du code de l’éducation, la référence : « loi n° 2016-1828 du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au système Licence-Master-Doctorat » est remplacée par la référence : « loi n°       du       relative à l’orientation et à la réussite des étudiants » et, après la référence : « L. 611-8 », est insérée la référence : « , L. 611-12 ».
 
-# 
+# 1
 
 . . . . . . . . . . . . . . . . . . . . . .
 
-# 
+# 2
 
 <!-- p. 184 -->
 <!-- entete-page: Dispositions en vigueur Texte initial - 184 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
@@ -4274,7 +4274,7 @@ Art. L. 684-1. – Sont applicables en Nouvelle-Calédonie, dans leur rédaction
 | l’article L. 614-3, les articles L. 622-1, L. 623-1, L. 624-1, L. 625-1, L. 631-1, L. 632-1 à L. 632-5, L. 632-7, L. 632-12, L. 633-2 à L. 633-4, L. 641-1 à L. 641-5, L. 642-1 à L. 642-12 et L. 671-2. | l’Assemblée nationale en première lecture | commission du Sénat en première lecture |  |
 | Art. L. 683-2. – |  |  |  |
 | . . . . . . . . . . . . . . . . . . . . . . |  |  |  |
-| › Pour l’application de l’article L. 612-3 en | III. – Au troisième III. – Au troisième alinéa de l’article L. 683-2, alinéa de l’article L. 683-2 | III. – Au troisième alinéa de l’article L. 683-2 |  |
+| › Pour l’application de l’article L. 612-3 en | III. – Au troisième III. – Au troisième alinéa de l’article L. 683-2, alinéa de l’article L. 683-2 | III. – Au troisième alinéa de l’article L. 683-2 | 3 |
 | ›› Polynésie française, les | les mots : « cinquième et du code de l’éducation, les | du code de l’éducation, les |  |
 | ››› cinquième et sixième | sixième alinéas » sont références : « cinquième et | références : « cinquième et |  |
 | ››› alinéas sont supprimés | remplacés par les mots : sixième alinéas » sont | sixième alinéas » sont |  |
@@ -4283,12 +4283,12 @@ Art. L. 684-1. – Sont applicables en Nouvelle-Calédonie, dans leur rédaction
 | ››› | sixième alinéa du même troisième alinéas du VIII ». | troisième alinéas du VIII ». |  |
 | ››› | article, les mots : « sous réserve des compétences prévues aux articles » sont remplacés par les mots : « sous réserve des compétences dévolues à |  |  |
 | ›› . . . . . . . . . . . . . . . . . . . . . . | l’autorité académique et au recteur chancelier par les articles ». |  |  |
-| ››› Art. L. 684-2. – Pour l’application de l’article L. 611-3 en | IV. – Au cinquième IV. – L’article alinéa de l’article L. 684-2, L. 684-2 du code de les mots : « sous réserve l’éducation est ainsi | IV. – L’article L. 684-2 du code de l’éducation est ainsi |  |
+| ››› Art. L. 684-2. – Pour l’application de l’article L. 611-3 en | IV. – Au cinquième IV. – L’article alinéa de l’article L. 684-2, L. 684-2 du code de les mots : « sous réserve l’éducation est ainsi | IV. – L’article L. 684-2 du code de l’éducation est ainsi | 4 |
 | ››› Nouvelle-Calédonie, les | des compétences prévues modifié : | modifié : |  |
 | ››› mots : " les régions " sont | aux articles » sont |  |  |
 | ››› remplacés par les mots : " la Nouvelle-Calédonie ". | remplacés par les mots : « sous réserve des compétences dévolues à |  |  |
-| ›››› Pour l’application de l’article L. 611-5 en Nouvelle-Calédonie, la deuxième phrase du premier alinéa est | l’autorité académique et au recteur chancelier par les articles ». 1° (nouveau) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé : | 1° Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé : |  |
-| ›› supprimée. | « Pour l’accès aux formations d’enseignement | « Pour l’accès aux formations d’enseignement |  |
+| ›››› Pour l’application de l’article L. 611-5 en Nouvelle-Calédonie, la deuxième phrase du premier alinéa est | l’autorité académique et au recteur chancelier par les articles ». 1° (nouveau) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé : | 1° Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé : | 5 |
+| ›› supprimée. | « Pour l’accès aux formations d’enseignement | « Pour l’accès aux formations d’enseignement | 6 |
 | ›› | supérieur en Nouvelle-Calédonie, la procédure de préinscription prévue au I de l’article L. 612-3 est adaptée afin de respecter le calendrier universitaire | supérieur en Nouvelle-Calédonie, la procédure de préinscription prévue au I de l’article L. 612-3 est adaptée afin de respecter le calendrier universitaire |  |
 <!-- /tableau -->
 
@@ -4301,7 +4301,7 @@ Art. L. 684-1. – Sont applicables en Nouvelle-Calédonie, dans leur rédaction
 | › |  | en première lecture | première lecture |  |
 | ›› |  | propre à la Nouvelle- | propre à la Nouvelle- |  |
 | › |  | Calédonie. » ; | Calédonie. » ; |  |
-| ›› . . . . . . . . . . . . . . . . . . . . . . Le ministre chargé |  | 2° À l’avant-dernier | 2° À l’avant-dernier |  |
+| ›› . . . . . . . . . . . . . . . . . . . . . . Le ministre chargé |  | 2° À l’avant-dernier | 2° À l’avant-dernier | 7 |
 | ›› de l’enseignement supérieur |  | alinéa, les mots : « prévues | alinéa, les mots : « prévues |  |
 | ›› exerce les compétences |  | aux » sont remplacés par | aux » sont remplacés par |  |
 | ›› dévolues par le présent livre |  | les mots : « dévolues à | les mots : « dévolues à |  |

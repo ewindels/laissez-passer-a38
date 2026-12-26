@@ -212,7 +212,7 @@ Regroupant trois dispositifs différents, mais dont les ressorts sont proches, c
 
 -d’autre part, les allocations logement (AL) qui comprennent :
 
- l’allocation de logement familial (ALF), pour les ménages avec personne à charge ;  l’allocation de logement sociale (ALS), pour les locataires non éligibles aux
+• l’allocation de logement familial (ALF), pour les ménages avec personne à charge ; • l’allocation de logement sociale (ALS), pour les locataires non éligibles aux
 
 précédents dispositifs.
 
@@ -371,11 +371,11 @@ En 2016, le PLF avait prévu la stabilisation des dépenses pour 2017, par le bi
 
 ###### Baisse uniforme de cinq euros et réduction du loyer de solidarité (RLS)
 
- À compter du 1er octobre 201722, le montant des aides au logement a été diminué de façon uniforme de cinq euros
+➢ À compter du 1er octobre 201722, le montant des aides au logement a été diminué de façon uniforme de cinq euros
 
 par mois pour tous les allocataires. L’impact budgétaire de cette diminution a été évalué à 392 M€ en année pleine en 201823.
 
- Introduit par la loi de finances pour 2018, le dispositif de la réduction de loyer de solidarité (RLS) impose aux
+➢ Introduit par la loi de finances pour 2018, le dispositif de la réduction de loyer de solidarité (RLS) impose aux
 
 bailleurs l’application aux locataires du parc social – sous condition de ressources – d’une remise sur le loyer acquitté par le locataire. L’aide personnelle au logement des locataires concernés est diminuée de manière à ce que la baisse de l’aide soit comprise entre 90 et 98 % de la RLS24. L’impact budgétaire de cette mesure est ajusté chaque année. Il est ainsi passé de 800 M€ en 2018 à 1,3 Md€ à partir de 2020.
 
@@ -2078,7 +2078,7 @@ La principale mesure, socle de la réforme, a été la modification de la pério
 
 ###### Cette évolution a de fait rendu nécessaires des modifications complémentaires (mesures pérennes) :
 
- plusieurs articles faisant référence à cette période ont ainsi été adaptés en conséquence ;  le recalcul de l’aide, avec mise à jour des revenus, est également passé d’une fréquence annuelle à une fréquence de tous les trois mois, aligné le cas échéant avec les recalculs du RSA, de la prime d’activité, ou de l’allocation aux adultes handicapés (AAH) pour des allocataires bénéficiant de plusieurs prestations (création de l’article R. 823-6-1 du CCH). Ce dernier point a été par la suite précisé (décret n° 2020-1816), afin d’adapter le mécanisme d’alignement des prestations aux développements techniques prévus et d’éviter d’une part des recalculs rétroactifs en cas d’ouverture tardive du droit, et d’autre part de limiter les démarches des ménages allocataires concernés par des entrées/sorties successives de droits ;  le dispositif d’évaluation forfaitaire (globalement applicable pour de nouveaux
+• plusieurs articles faisant référence à cette période ont ainsi été adaptés en conséquence ; • le recalcul de l’aide, avec mise à jour des revenus, est également passé d’une fréquence annuelle à une fréquence de tous les trois mois, aligné le cas échéant avec les recalculs du RSA, de la prime d’activité, ou de l’allocation aux adultes handicapés (AAH) pour des allocataires bénéficiant de plusieurs prestations (création de l’article R. 823-6-1 du CCH). Ce dernier point a été par la suite précisé (décret n° 2020-1816), afin d’adapter le mécanisme d’alignement des prestations aux développements techniques prévus et d’éviter d’une part des recalculs rétroactifs en cas d’ouverture tardive du droit, et d’autre part de limiter les démarches des ménages allocataires concernés par des entrées/sorties successives de droits ; • le dispositif d’évaluation forfaitaire (globalement applicable pour de nouveaux
 
 allocataires actifs présentant peu de revenus en N-2) a été abrogé (article 5 du décret), et ce dès avril 2020. A noter que ce dispositif, rendu inutile avec la prise en compte des revenus contemporains pour les calculs des APL, devait être supprimé conformément à la décision n° 420104 du Conseil d’État, qui l’avait jugé illégal.
 
@@ -2086,7 +2086,7 @@ En parallèle, le texte a intégré une évolution, indépendante des APL, appar
 
 Des mesures d’accompagnement, pérennes ou transitoires, ont également été créées à destination de certains publics, afin notamment de corriger des effets de bord non souhaités de la réforme :
 
- le maintien de la majoration pour vie autonome (MVA) jusqu’à la fin de l’année, en cas de perte de l’APL en cours d’année (article 14 du décret), afin de ne pas impacter doublement les bénéficiaires concernés (personnes en situation de handicap vivant dans un logement indépendant) ;  le maintien de l’aide versée avant réforme pour certains ménages (article 26 I 1°) du
+• le maintien de la majoration pour vie autonome (MVA) jusqu’à la fin de l’année, en cas de perte de l’APL en cours d’année (article 14 du décret), afin de ne pas impacter doublement les bénéficiaires concernés (personnes en situation de handicap vivant dans un logement indépendant) ; • le maintien de l’aide versée avant réforme pour certains ménages (article 26 I 1°) du
 
 décret) : dans certaines situations, notamment si le ménage était concerné par une situation de chômage ou de départ en retraite de l’un de ses membres au moment de la réforme, le montant de l’APL dont bénéficiait le ménage aurait pu être revu à la baisse (cas d’une prise en compte des revenus contemporains moins favorable que les mesures d’abattement sur des revenus moins récents). Une mesure de maintien de l’APL versée avant la mise en œuvre de la réforme a été appliquée au ménage. Le dispositif s’éteint naturellement au bout de 12 mois ou si le ménage concerné change de situation familiale ou professionnelle.
 
@@ -2096,11 +2096,11 @@ décret) : dans certaines situations, notamment si le ménage était concerné p
 
 Plusieurs de ces mesures ont bénéficié directement aux populations « jeunes », étudiantes ou en contrat de professionnalisation :
 
- le plancher de ressources applicable aux allocataires étudiants a été transformé en forfait ressources, afin de ne pas pénaliser les étudiants, dans la limite de 28 ans, devant travailler pour financer leurs études (ces revenus étant pris en compte plus rapidement avec la réforme) (article 7 du décret) ;  le maintien de l’aide concernant les étudiant salariés (article 26 I 2°) du décret) : la mise en œuvre d’un forfait étudiant en lieu et place du plancher actuel aurait pu générer des perdants lors de la mise en œuvre de la réforme, pour les étudiants salariés dont les ressources étaient inférieures au plancher et pour lesquels, de facto, le forfait n’était pas appliqué. Cette mesure a visé à maintenir l’APL versée pour les étudiants salariés pour éviter une baisse des aides consécutive à la transformation du plancher de ressources étudiant en forfait si leurs ressources étaient inférieures au plancher actuel. Ce dispositif devait initialement s’éteindre en cas de perte du statut étudiant, de déménagement ou au plus tard à compter des recalculs du juillet 2020. Il a été prolongé jusqu’à fin juillet 2022.  une mesure pérenne, complétée d’une mesure transitoire, à destination des
+• le plancher de ressources applicable aux allocataires étudiants a été transformé en forfait ressources, afin de ne pas pénaliser les étudiants, dans la limite de 28 ans, devant travailler pour financer leurs études (ces revenus étant pris en compte plus rapidement avec la réforme) (article 7 du décret) ; • le maintien de l’aide concernant les étudiant salariés (article 26 I 2°) du décret) : la mise en œuvre d’un forfait étudiant en lieu et place du plancher actuel aurait pu générer des perdants lors de la mise en œuvre de la réforme, pour les étudiants salariés dont les ressources étaient inférieures au plancher et pour lesquels, de facto, le forfait n’était pas appliqué. Cette mesure a visé à maintenir l’APL versée pour les étudiants salariés pour éviter une baisse des aides consécutive à la transformation du plancher de ressources étudiant en forfait si leurs ressources étaient inférieures au plancher actuel. Ce dispositif devait initialement s’éteindre en cas de perte du statut étudiant, de déménagement ou au plus tard à compter des recalculs du juillet 2020. Il a été prolongé jusqu’à fin juillet 2022. • une mesure pérenne, complétée d’une mesure transitoire, à destination des
 
 allocataires ayant des revenus perçus dans le cadre de contrats de professionnalisation a également été créée post-réforme, à la suite de plusieurs remontées de terrain.
 
--L’article 2 du décret n° 2021-720 a ainsi créé un nouvel abattement social (création de l’article R. 822-18 du CCH) pour le calcul de l’aide au logement, abattement mensuel d’un Smic maximum sur les revenus perçus par les alternants dans le cadre d’un contrat de professionnalisation, afin qu’ils soient traités, pour le calcul de l’aide sur la base de revenus nets catégoriels contemporains, de la même façon que les alternants en contrat d’apprentissage. Ces derniers bénéficient en effet d’un abattement fiscal d’un Smic au maximum, conformément à l’article 81 bis du Code général des impôts. - D’un point du vue opérationnel, la mise en œuvre de cet abattement (devant être appliqué dès le droit de janvier 2021) ne pouvait être effective qu’à partir du versement des droits de septembre 2021. Dans l’attente, une mesure transitoire de maintien du droit perçu en décembre a été mise en place pour les allocataires en contrats de professionnalisation en décembre 2020 et janvier 2021 (en avril et mai 2021 pour les bénéficiaires d’une aide personnalisée à l’accession à la propriété) et ayant connu une baisse de leur aide à l’application de la réforme.  s’agissant du sujet spécifique à l’aide personnalisée à l’accession à la propriété
+-L’article 2 du décret n° 2021-720 a ainsi créé un nouvel abattement social (création de l’article R. 822-18 du CCH) pour le calcul de l’aide au logement, abattement mensuel d’un Smic maximum sur les revenus perçus par les alternants dans le cadre d’un contrat de professionnalisation, afin qu’ils soient traités, pour le calcul de l’aide sur la base de revenus nets catégoriels contemporains, de la même façon que les alternants en contrat d’apprentissage. Ces derniers bénéficient en effet d’un abattement fiscal d’un Smic au maximum, conformément à l’article 81 bis du Code général des impôts. - D’un point du vue opérationnel, la mise en œuvre de cet abattement (devant être appliqué dès le droit de janvier 2021) ne pouvait être effective qu’à partir du versement des droits de septembre 2021. Dans l’attente, une mesure transitoire de maintien du droit perçu en décembre a été mise en place pour les allocataires en contrats de professionnalisation en décembre 2020 et janvier 2021 (en avril et mai 2021 pour les bénéficiaires d’une aide personnalisée à l’accession à la propriété) et ayant connu une baisse de leur aide à l’application de la réforme. • s’agissant du sujet spécifique à l’aide personnalisée à l’accession à la propriété
 
 (90 000 dossiers à l’époque), la bascule de mai 2021 a nécessité la mise en place d’une « prime exceptionnelle », créée pour les allocataires concernés afin de prendre en compte l’impact de la transition vers le nouveau processus de notification et de versement. En effet, l’adaptation du dispositif avait pour conséquence de supprimer tout versement d’APL accession aux banques pendant le mois de mise en place de l’évolution. Pour rappel, l’APL accession est versée le 5, le 10 ou le 25 du mois en cours. Celle-ci prend en compte le montant de prêt et la situation du ménage pour ce même mois.
 
@@ -2112,7 +2112,7 @@ Les modalités, avant bascule, de notification et de versement de l'aide aux org
 
 Enfin, des mesures transitoires, détaillées ci-dessous, ont été nécessaires afin de prendre en compte des décalages dans la mise en œuvre du traitement de certains impacts de la réforme. Du fait des différents reports de la réforme globale, quelques-unes de ces mesures ont évolué ou ont finalement été abrogées, car ayant perdu de leur utilité.
 
-  une mesure reportant la prise en compte des heures supplémentaires défiscalisées (article 26 V), afin de tenir compte des délais nécessaires à la déclaration de ces données par les collecteurs et à leur intégration dans la base ressources mensuelles pour restitution aux caisses. En effet, alors que la prise en compte des heures supplémentaires fiscalement exonérées était déjà prévue dans le CCH depuis 2008, et n’a pas évolué, le dispositif d’exonération de telles ressources (article 81 quater du CGI) avaient été abrogé en 2012, et n’a été réintroduit qu’en 2019 (loi dite MUES), alors que les travaux liés à la contemporanéisation des APL et à la mise en œuvre du DRM avait déjà débuté ;   la prise en compte temporaire d’un abattement forfaitaire pour les assistants maternels et les assistants familiaux (article 26 III du décret) : dans l’attente de la réception des données issues de PAJE Emploi dans le courant du 1er semestre 2020, et sauf dans le cas de déclaration spontanée, les assistants maternels ont bénéficié d’un abattement forfaitaire calculé sur la moyenne des abattements constatés en 2018. Il en fût de même pour les assistants familiaux dans l’attente de la création d’un canal de prise en compte des abattements réels pour cette profession ;   une mesure transitoire concernant la période de référence prise en compte pour
+•  une mesure reportant la prise en compte des heures supplémentaires défiscalisées (article 26 V), afin de tenir compte des délais nécessaires à la déclaration de ces données par les collecteurs et à leur intégration dans la base ressources mensuelles pour restitution aux caisses. En effet, alors que la prise en compte des heures supplémentaires fiscalement exonérées était déjà prévue dans le CCH depuis 2008, et n’a pas évolué, le dispositif d’exonération de telles ressources (article 81 quater du CGI) avaient été abrogé en 2012, et n’a été réintroduit qu’en 2019 (loi dite MUES), alors que les travaux liés à la contemporanéisation des APL et à la mise en œuvre du DRM avait déjà débuté ; •  la prise en compte temporaire d’un abattement forfaitaire pour les assistants maternels et les assistants familiaux (article 26 III du décret) : dans l’attente de la réception des données issues de PAJE Emploi dans le courant du 1er semestre 2020, et sauf dans le cas de déclaration spontanée, les assistants maternels ont bénéficié d’un abattement forfaitaire calculé sur la moyenne des abattements constatés en 2018. Il en fût de même pour les assistants familiaux dans l’attente de la création d’un canal de prise en compte des abattements réels pour cette profession ; •  une mesure transitoire concernant la période de référence prise en compte pour
 
 vérifier l’éventuel assujettissement des parents du demandeur ou de l’allocataire à l’impôt sur la fortune immobilière (article 26 IV du décret) : la période de référence cible, correspondant à l’année N-1, devait être portée à N-2 pour l’année 2020 de façon à prendre en compte les délais d’évolution technique nécessaires à cette adaptation. Du fait du report de la réforme, cette mesure n’a pas eu à s’appliquer ;
 
@@ -2120,7 +2120,7 @@ vérifier l’éventuel assujettissement des parents du demandeur ou de l’allo
 <!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 <!-- pied-page: 86 -->
 
-  la reconstitution de données ressources manquantes à la mise en œuvre de la réforme
+•  la reconstitution de données ressources manquantes à la mise en œuvre de la réforme
 
 (article 26 II du décret) : le DRM ne récupérant que les données de revenus perçus à partir du mois de janvier 2019, il aurait manqué un mois de revenus, à la mise en œuvre de la réforme, pour le calcul du droit de janvier 2020 (se basant sur la période [M-2 ; M-13], soient les mois de décembre 2018 à novembre 2019). L’absence de ressources contemporaines avant le 1er janvier 2019 dans le champ des salaires et des revenus de remplacement nécessitait de reconstituer temporairement les ressources de décembre 2018 à partir des données de salaires constatées sur la période janvier 2019 à novembre 2019. La réforme ayant par la suite fait l’objet de report, cette disposition n’a pas eu à s’appliquer. A noter qu’au début des travaux, alors que la réforme était initialement prévue pour entrer en vigueur courant 2019, il avait été prévu de récupérer les données manquantes en appliquant un prorata sur les déclarations fiscales sur les revenus 2018, nécessitant un échange avec la DGFiP. Cette évolution, devenue sans objet, a été abandonnée, mais avait engendré de nombreux travaux et développements.
 
@@ -2136,15 +2136,15 @@ L’architecture mise en œuvre a consisté à mettre en place une base national
 
 La Cnaf a retenu la technologie Oracle OPA (Oracle Policy Automation) pour être à la base de ses trois moteurs de règles de calcul pour le calcul des droits de la réforme d’aides au logement :
 
- le moteur « Analyse Ressources » dont la mission est d'analyser les différentes ressources
+• le moteur « Analyse Ressources » dont la mission est d'analyser les différentes ressources
 
 (DRM de la CNAV, CNTDF de la DGFIP, déclarations de l'allocataire) et de faire une sélection en termes de pertinence, d’appliquer certaines règles fiscales comme l'abattement de certaines parts des revenus pour des professions spécifiques ;
 
- le moteur intitulé « Calcul Assiette Ressources » permet la définition du montant de
+• le moteur intitulé « Calcul Assiette Ressources » permet la définition du montant de
 
 l'ensemble des ressources d'un foyer et par individu du foyer à partir d'une multitude d'informations fiscales et sociales, avant l’application de la formule de calcul des aides au logement ;
 
- le moteur « Calcul Du Droit AL » qui a pour objet le calcul du droit à aux aides au logement
+• le moteur « Calcul Du Droit AL » qui a pour objet le calcul du droit à aux aides au logement
 
 après la vérification des conditions d'accès.
 

@@ -810,7 +810,7 @@ Agriculture), qui constituent une part importante de la bonne dynamique contract
 
 L’effort de rationalisation sur la présence de l’IRD à l’étranger est évalué à 8 M€ au total par rapport à l’année de référence 2017.
 
- Mesures mises en œuvre entre 2017 et 2019
+• Mesures mises en œuvre entre 2017 et 2019
 
 Dans son BI 2020, l’IRD estimait que 6,8 M€ d’économies auront été réalisées fin 2019 grâce aux mesures suivantes :
 
@@ -828,7 +828,7 @@ Dans son BI 2020, l’IRD estimait que 6,8 M€ d’économies auront été réa
 
 -allocation des économies réalisées au profit du renforcement du volume des expatriations dans les pays les moins avancés et l’outre-mer, de l’augmentation des missions de longue durée et des mobilités Sud-Sud et Sud-Nord, du renforcement des dispositifs de recherche en partenariat et de la mobilisation du fonds d’amorçage pour des projets Sud.
 
- Impact de la révision de l’indemnité de résidence à l’étranger (IRE)
+• Impact de la révision de l’indemnité de résidence à l’étranger (IRE)
 
 Un arrêté modifie à compter du 1er janvier 2021 les groupes d’indemnité de résidence à l’étranger (IRE) applicables à certaines catégories de personnels de l’établissement. Cette évolution permet de réaliser une économie additionnelle de 0,2 M€ d’ici 2020 (soit 7 M€ au total par rapport à 2017) et de 1,1 M€ en année pleine à compter de 2021 (soit environ 8 M€ par rapport à 2017).
 

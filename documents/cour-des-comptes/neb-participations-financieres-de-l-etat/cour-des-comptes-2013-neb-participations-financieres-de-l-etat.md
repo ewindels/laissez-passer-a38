@@ -320,46 +320,46 @@ Ces 11 091 M€ de recettes provenaient de produits de cession pour 2 751 M€ e
 
 L’exercice 2013 a été marqué par 3 opérations de cession significatives menées directement ou indirectement par l’État : la cession en deux étapes de 7,8 % de Safran, la cession également en deux étapes de 3,7 % d’EADS par la SOGEPA, la cession de 3,9 % d’ADP.
 
- Cession de 19,5 millions de titres SAFRAN détenus par l'État pour 902,9 M€.
+− Cession de 19,5 millions de titres SAFRAN détenus par l'État pour 902,9 M€.
 
- Remontée du produit de cession des actions EADS par la SOGEPA. L'État a perçu 853,3 M€ correspondant à la réduction de capital de la SOGEPA10. Cette réduction de capital a été réalisée par voie de diminution de la valeur nominale de chaque action d’un montant de 13€, soit 13€ pour chacune des 65 638 588 actions détenues par l’État ; il convient de noter que si cette remontée avait été effectuée sous forme de dividendes, elle serait venue en recettes du budget général, et non du CAS ;
+− Remontée du produit de cession des actions EADS par la SOGEPA. L'État a perçu 853,3 M€ correspondant à la réduction de capital de la SOGEPA10. Cette réduction de capital a été réalisée par voie de diminution de la valeur nominale de chaque action d’un montant de 13€, soit 13€ pour chacune des 65 638 588 actions détenues par l’État ; il convient de noter que si cette remontée avait été effectuée sous forme de dividendes, elle serait venue en recettes du budget général, et non du CAS ;
 
- Cession de 13 millions de titres SAFRAN détenus par l'État pour 448,5 M€ ;
+− Cession de 13 millions de titres SAFRAN détenus par l'État pour 448,5 M€ ;
 
- Cession de 3 864 271 titres ADP détenus par l'État pour 303,3 M€ ;
+− Cession de 3 864 271 titres ADP détenus par l'État pour 303,3 M€ ;
 
- L'État a perçu 142,8 M€ correspondant à la réduction de capital de la SGGP par voie de diminution de 0,96€ de la valeur nominale de chacune des 148 723 629 actions qui sera ainsi ramenée de 1€ à 0,04€. ;
+− L'État a perçu 142,8 M€ correspondant à la réduction de capital de la SGGP par voie de diminution de 0,96€ de la valeur nominale de chacune des 148 723 629 actions qui sera ainsi ramenée de 1€ à 0,04€. ;
 
- Réduction de capital de la SPPE pour 39,7 M€ ;
+− Réduction de capital de la SPPE pour 39,7 M€ ;
 
- Produit de cession des 502 746 titres EADS à la SOGEPA pour 21,2 M€ ;
+− Produit de cession des 502 746 titres EADS à la SOGEPA pour 21,2 M€ ;
 
- Conformément à l’article 84 de la loi n°2013-672 du 26 juillet 2013 publiée le 27 juillet 2013 au Journal officiel, l’Etablissement Public de Réalisation de Défaisance (EPRD) a été dissous. Ainsi, au titre du boni de liquidation, une somme de 17,7 M€ a été perçue par l’État ;
+− Conformément à l’article 84 de la loi n°2013-672 du 26 juillet 2013 publiée le 27 juillet 2013 au Journal officiel, l’Etablissement Public de Réalisation de Défaisance (EPRD) a été dissous. Ainsi, au titre du boni de liquidation, une somme de 17,7 M€ a été perçue par l’État ;
 
- Retours de la CDC au titre de fonds de capital-risque : 13,2 M€. Il s’agit du Fonds de câblage internet (2,3 M€), du fonds de Promotion pour le Capital Risque 2000 (4,5 M€), du Fonds de Fonds Technologique 3 (1,3 M€) et du Fonds Public pour le Capital Risque (5,1 M€) ;
+− Retours de la CDC au titre de fonds de capital-risque : 13,2 M€. Il s’agit du Fonds de câblage internet (2,3 M€), du fonds de Promotion pour le Capital Risque 2000 (4,5 M€), du Fonds de Fonds Technologique 3 (1,3 M€) et du Fonds Public pour le Capital Risque (5,1 M€) ;
 
- Cession de la totalité des titres SNPE détenue par l'État pour 3 M€ au GIAT ; 10 Un versement de dividende par la SOGEPA aurait alimenté le budget général. L’option de la réduction de capital a permis d’abonder le CAS PFE. La SOGEPA a par ailleurs payé un impôt de 319 M€.
+− Cession de la totalité des titres SNPE détenue par l'État pour 3 M€ au GIAT ; 10 Un versement de dividende par la SOGEPA aurait alimenté le budget général. L’option de la réduction de capital a permis d’abonder le CAS PFE. La SOGEPA a par ailleurs payé un impôt de 319 M€.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
- Produit de cession des 300 000 actions GARDEL détenues par l'AFD pour le compte de l'État pour 2,5 M€
+− Produit de cession des 300 000 actions GARDEL détenues par l'AFD pour le compte de l'État pour 2,5 M€
 
- Remboursement d’une avance d’actionnaire consentie par au profit de l’Agence française de développement-Siguy pour 2 M€ ;
+− Remboursement d’une avance d’actionnaire consentie par au profit de l’Agence française de développement-Siguy pour 2 M€ ;
 
- Réduction de capital de la SOFRESA pour 499 100 €.
+− Réduction de capital de la SOFRESA pour 499 100 €.
 
- Produits divers de cession pour 96 404 €.
+− Produits divers de cession pour 96 404 €.
 
 Les produits de cession ont été nettement plus élevés en 2013 (2 751 M€) qu’en 2012 (91,2 M€) tout en restant cependant à un niveau inférieur au montant des prévisions « notionnelles » de recettes du compte dans la LFI (5 000 M€11). Ces cessions, les plus importantes en valeur depuis 2007, ont représenté 5,7% du portefeuille des participations cotées de l’État12. Elles n’ont cependant pas entamé la valeur du portefeuille cotée de l’APE qui est passé entre le 1er janvier et le 31 décembre 2013 de 53,8 Md€ à 80 Md€, soit une progression annuelle 48,6 %13.
 
 ##### Versements du budget général (8 340 M€) :
 
- Versement depuis le budget général (programme 336) de 6 523 M€ en faveur du Mécanisme européen de stabilité ;
+− Versement depuis le budget général (programme 336) de 6 523 M€ en faveur du Mécanisme européen de stabilité ;
 
- Versement depuis le budget général (programme 338) de 1 617 M€ en faveur de la BEI ;
+− Versement depuis le budget général (programme 338) de 1 617 M€ en faveur de la BEI ;
 
- Versement depuis le budget général (programme 134) de 200 M€ dans le cadre du redéploiement des crédits du Programme d’investissements d’avenir.
+− Versement depuis le budget général (programme 134) de 200 M€ dans le cadre du redéploiement des crédits du Programme d’investissements d’avenir.
 
 ### B - Des dépenses de plus en plus éloignées du périmètre de l’APE
 
@@ -397,63 +397,63 @@ Les dépenses du programme 731 ne répondant pas à des engagements internationa
 
 ##### Dépenses dans le périmètre de l’APE (1 109,6 M€) :
 
- Le solde de l’augmentation de capital de La Poste a été versé en 2013. Conformément à la décision du Ministre du 4 avril 2011 relative à la souscription de l’État à l’augmentation de capital de La Poste, l’intégralité des 155 555 554 bons de souscription d’actions attachés aux actions assorties de bons de souscription d’actions précédemment libérées a été exercée, entraînant la souscription des 44 444 444 actions sous-jacentes d’une valeur unitaire de 6 euros. Un montant de 266 M€ a été versé à La Poste le 15 avril 2013, et les actions ordinaires nouvelles ainsi souscrites et détenues par l’État ont été dès lors entièrement libérées ;
+− Le solde de l’augmentation de capital de La Poste a été versé en 2013. Conformément à la décision du Ministre du 4 avril 2011 relative à la souscription de l’État à l’augmentation de capital de La Poste, l’intégralité des 155 555 554 bons de souscription d’actions attachés aux actions assorties de bons de souscription d’actions précédemment libérées a été exercée, entraînant la souscription des 44 444 444 actions sous-jacentes d’une valeur unitaire de 6 euros. Un montant de 266 M€ a été versé à La Poste le 15 avril 2013, et les actions ordinaires nouvelles ainsi souscrites et détenues par l’État ont été dès lors entièrement libérées ;
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
- Les fonds propres de l’EPIC BPI-Groupe ont été augmentés d’un montant de 383,3 M€ afin de lui permettre de souscrire à l’augmentation de capital de BPI-Groupe SA ;
+− Les fonds propres de l’EPIC BPI-Groupe ont été augmentés d’un montant de 383,3 M€ afin de lui permettre de souscrire à l’augmentation de capital de BPI-Groupe SA ;
 
- Conformément à l’arrêté en date du 18 septembre 2013 autorisant le Commissariat à l’énergie atomique et aux énergies alternatives (CEAEA) à céder des actions AREVA à l’État, 28 179 453 actions de la société anonyme AREVA ont été d'acquises auprès du CEAEA pour un montant total de 357 M €. Cette opération a pour objet de permettre au CEAEA de financer le démantèlement de ses installations nucléaires ;
+− Conformément à l’arrêté en date du 18 septembre 2013 autorisant le Commissariat à l’énergie atomique et aux énergies alternatives (CEAEA) à céder des actions AREVA à l’État, 28 179 453 actions de la société anonyme AREVA ont été d'acquises auprès du CEAEA pour un montant total de 357 M €. Cette opération a pour objet de permettre au CEAEA de financer le démantèlement de ses installations nucléaires ;
 
- 8 477 632 obligations à option de conversion et/ou d'échange en actions nouvelles ou existantes ("Oceane") Air France KLM ont été acquises dans le cadre du délai de priorité de l'État, pour un montant de 87 M€ à l'appui des 47 663 693 actions détenues par l'État ;
+− 8 477 632 obligations à option de conversion et/ou d'échange en actions nouvelles ou existantes ("Oceane") Air France KLM ont été acquises dans le cadre du délai de priorité de l'État, pour un montant de 87 M€ à l'appui des 47 663 693 actions détenues par l'État ;
 
- Une avance d’actionnaire de 12 M€ a été versée à la Compagnie Générale Maritime et Financière (CGMF) dans les conditions stipulées par la Convention relative à l’avance d’actionnaire consentie par l’État à la CGMF ;
+− Une avance d’actionnaire de 12 M€ a été versée à la Compagnie Générale Maritime et Financière (CGMF) dans les conditions stipulées par la Convention relative à l’avance d’actionnaire consentie par l’État à la CGMF ;
 
- Conformément à la décision du Ministre du 19 décembre 2011 relative à la souscription de l’État à l’augmentation de capital de la Compagnie Générale Maritime et Financière (CGMF) à hauteur de 266 668 actions d’une valeur nominale de 15 €, pour un montant total de 4 000 020 €, suite à la libération d’un premier quart d’un montant de 1 000 005 € intervenue le 28 décembre 2011, et compte tenu des prévisions de trésorerie de la CGMF, le solde de la valeur nominale des 266 668 actions détenues par l’État a été libéré, soit 3 M€. Dépenses hors périmètres de l’APE (199,3 M€) :
+− Conformément à la décision du Ministre du 19 décembre 2011 relative à la souscription de l’État à l’augmentation de capital de la Compagnie Générale Maritime et Financière (CGMF) à hauteur de 266 668 actions d’une valeur nominale de 15 €, pour un montant total de 4 000 020 €, suite à la libération d’un premier quart d’un montant de 1 000 005 € intervenue le 28 décembre 2011, et compte tenu des prévisions de trésorerie de la CGMF, le solde de la valeur nominale des 266 668 actions détenues par l’État a été libéré, soit 3 M€. Dépenses hors périmètres de l’APE (199,3 M€) :
 
 Les entités suivantes dans lesquelles l’État a investi ne ressortent pas du champ de l’APE :
 
- Il a été décidé de souscrire à l’émission de titres subordonnés à durée indéterminée de la Société d’Initiatives et de Coopération Agricoles Développement (SICA Développement) Saint-Pol-de-Léon, pour un montant de 75 M€, représentant 750 000 titres subordonnés à durée indéterminée de 100 € de valeur nominale. Les TSDI étant assimilés à des quasi fonds propres dans le bilan de la société, cette dépense paraît répondre aux dispositions de l’article 48 de la loi de finances pour 2006 qui le CAS PFE retrace en dépenses « d) les achats et souscriptions de titres, parts ou droits de sociétés » ;
+− Il a été décidé de souscrire à l’émission de titres subordonnés à durée indéterminée de la Société d’Initiatives et de Coopération Agricoles Développement (SICA Développement) Saint-Pol-de-Léon, pour un montant de 75 M€, représentant 750 000 titres subordonnés à durée indéterminée de 100 € de valeur nominale. Les TSDI étant assimilés à des quasi fonds propres dans le bilan de la société, cette dépense paraît répondre aux dispositions de l’article 48 de la loi de finances pour 2006 qui le CAS PFE retrace en dépenses « d) les achats et souscriptions de titres, parts ou droits de sociétés » ;
 
 <!-- p. 21 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 21 -->
 
- L’État a souscrit à l’émission de titres associatifs de l’Association nationale pour la Formation Professionnelle des Adultes (AFPA) pour un montant de 110 000 000 €, représentant 1 100 obligations de 100 000 euros chacune. Si ces titres obligataires peuvent pour une association être assimilés à des fonds propres, leur souscription par l’État dans le cadre du CAS PFE suscite des interrogations. Si l’article 48 de la loi de finances pour 2006 n’exclut pas la possibilité pour le CAS PFE de souscrire à des titres d’association, il n’en demeure pas moins qu’en application de son alinéa 2 c), l’investissement doit être de nature patrimoniale. Or l’AFPA qui a bénéficié pour son financement de subventions de l’État assimilables à des fonds propres et dont le montant est désormais limité par les règles de la concurrence est dans une situation financière structurellement déficitaire14. Aussi, la souscription de titres associatifs de l’AFPA peut-elle apparaître dans ces conditions comme un substitut au versement d’une subvention d’exploitation par le budget général ;
+− L’État a souscrit à l’émission de titres associatifs de l’Association nationale pour la Formation Professionnelle des Adultes (AFPA) pour un montant de 110 000 000 €, représentant 1 100 obligations de 100 000 euros chacune. Si ces titres obligataires peuvent pour une association être assimilés à des fonds propres, leur souscription par l’État dans le cadre du CAS PFE suscite des interrogations. Si l’article 48 de la loi de finances pour 2006 n’exclut pas la possibilité pour le CAS PFE de souscrire à des titres d’association, il n’en demeure pas moins qu’en application de son alinéa 2 c), l’investissement doit être de nature patrimoniale. Or l’AFPA qui a bénéficié pour son financement de subventions de l’État assimilables à des fonds propres et dont le montant est désormais limité par les règles de la concurrence est dans une situation financière structurellement déficitaire14. Aussi, la souscription de titres associatifs de l’AFPA peut-elle apparaître dans ces conditions comme un substitut au versement d’une subvention d’exploitation par le budget général ;
 
- Conformément au protocole relatif à la mise en place d’une garantie définitive au profit du groupe CIF conclu le 27 novembre 2013, une action de préférence auprès de la société anonyme dénommée « Crédit Immobilier de France Développement » a été souscrite pour un montant de 5 M€ ;
+− Conformément au protocole relatif à la mise en place d’une garantie définitive au profit du groupe CIF conclu le 27 novembre 2013, une action de préférence auprès de la société anonyme dénommée « Crédit Immobilier de France Développement » a été souscrite pour un montant de 5 M€ ;
 
- Souscription par l’État aux appels de fonds par CDC Entreprises (société de gestion) pour un montant de 5,3 M€ (Fonds de Fonds Technologique 3 : 5 000 000 € et Fonds de Promotion pour le Capital Risque 2000 : 333 333,33 €) ;
+− Souscription par l’État aux appels de fonds par CDC Entreprises (société de gestion) pour un montant de 5,3 M€ (Fonds de Fonds Technologique 3 : 5 000 000 € et Fonds de Promotion pour le Capital Risque 2000 : 333 333,33 €) ;
 
- 4 M€ pour le versement de la dernière tranche d’un prêt accordé par l’État à l’AFP en vue de financer un projet de modernisation du système informatique de l’établissement. Bien que l’État ne détienne aucune action de l’AFP, cette dernière est considérée comme une participation financière non contrôlée de l’État au regard de la norme 7 du recueil des normes comptables de l'État. Selon les informations fournies par l’APE, le contrat de prêt prévoit un taux de rémunération des fonds investis de 5,28 % par an ; Programme d’investissements d’avenir (364,7 M€) :
+− 4 M€ pour le versement de la dernière tranche d’un prêt accordé par l’État à l’AFP en vue de financer un projet de modernisation du système informatique de l’établissement. Bien que l’État ne détienne aucune action de l’AFP, cette dernière est considérée comme une participation financière non contrôlée de l’État au regard de la norme 7 du recueil des normes comptables de l'État. Selon les informations fournies par l’APE, le contrat de prêt prévoit un taux de rémunération des fonds investis de 5,28 % par an ; Programme d’investissements d’avenir (364,7 M€) :
 
 Les dépenses du Programme d’investissements d’avenir ressortent du champ du CAS PFE pour autant qu’elles constituent des opérations patrimoniales. 14 Rapport sur l’AFPA de la Cour des comptes en application de l’article 58-2° de la loi organique du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
- Dans le cadre du redéploiement des investissements d’avenir et conformément à deux décisions du Premier ministre en date du 26novembre 2013, 200 M€ ont été redéployés depuis l’action « Développement des réseaux à très haut débit » et 94,7 M€ depuis l’action « Augmentation des fonds propres d’OSEO » vers l’action « Capital risque- Capital développement technologique » soit une dépense totale de 294,7 M€ ;
+− Dans le cadre du redéploiement des investissements d’avenir et conformément à deux décisions du Premier ministre en date du 26novembre 2013, 200 M€ ont été redéployés depuis l’action « Développement des réseaux à très haut débit » et 94,7 M€ depuis l’action « Augmentation des fonds propres d’OSEO » vers l’action « Capital risque- Capital développement technologique » soit une dépense totale de 294,7 M€ ;
 
- Dans le cadre du redéploiement des investissements d’avenir et conformément aux décisions du Premier ministre du 31 juillet 2013, un montant global de 70 M€ a été redéployé depuis l’action « Augmentation des fonds propres d’OSEO » à destination de l’action « Prêts numériques » pour 49 M€, et de l'action « Prêts à l’industrialisation des projets de R&D issus des pôles de compétitivité » pour 21 M€. La dotation en capital de 49 M€ de l’action « Prêts numériques », dont 34,3 M€ pouvait être utilisée en vue d’un abondement du fonds de garantie « prêts numérique », visait à garantir Bpifrance Financement contre les risques de défaillance des prêts numériques15. Le financement par le CAS PFE doit avoir une nature patrimoniale, c'est-à-dire que l’État reçoit un actif financier (titres ou créance) dont il peut raisonnablement espérer un retour futur (augmentation de la valeur de sa participation, dividendes, intérêts…)16. Or, la Convention entre l’État et BPI-Groupe prévoit17 que le retour sur investissement pour l’État prendra la forme du reversement par l’opérateur du solde éventuellement disponible sur le fonds de garantie et le Fonds de Compensation des Prêts numériques après extinction des risques en cours relatifs aux conventions relatives au fonds de garantie « Prêts numériques ». Cette dotation de 49 M€ ne peut donc être qualifiée d’opération patrimoniale, car dans le meilleur des cas elle ne permettra à l’État que de retrouver à terme son capital en euros courants. Elle n’aurait, en conséquence, pas dû être imputée sur le CAS PFE. De même, la dotation de 21 M€ contre les défaillances de prêts, dont 16 M€ destinés à l’abondement d’un fonds de garantie, prévue par la Convention du 11 octobre 2013 entre l’État et BPI-Groupe relative au programme d’investissements d’avenir, ne paraît pas, pour des raisons similaires, devoir ressortir du CAS PFE18. Dépenses diverses (3,1 M€) :
+− Dans le cadre du redéploiement des investissements d’avenir et conformément aux décisions du Premier ministre du 31 juillet 2013, un montant global de 70 M€ a été redéployé depuis l’action « Augmentation des fonds propres d’OSEO » à destination de l’action « Prêts numériques » pour 49 M€, et de l'action « Prêts à l’industrialisation des projets de R&D issus des pôles de compétitivité » pour 21 M€. La dotation en capital de 49 M€ de l’action « Prêts numériques », dont 34,3 M€ pouvait être utilisée en vue d’un abondement du fonds de garantie « prêts numérique », visait à garantir Bpifrance Financement contre les risques de défaillance des prêts numériques15. Le financement par le CAS PFE doit avoir une nature patrimoniale, c'est-à-dire que l’État reçoit un actif financier (titres ou créance) dont il peut raisonnablement espérer un retour futur (augmentation de la valeur de sa participation, dividendes, intérêts…)16. Or, la Convention entre l’État et BPI-Groupe prévoit17 que le retour sur investissement pour l’État prendra la forme du reversement par l’opérateur du solde éventuellement disponible sur le fonds de garantie et le Fonds de Compensation des Prêts numériques après extinction des risques en cours relatifs aux conventions relatives au fonds de garantie « Prêts numériques ». Cette dotation de 49 M€ ne peut donc être qualifiée d’opération patrimoniale, car dans le meilleur des cas elle ne permettra à l’État que de retrouver à terme son capital en euros courants. Elle n’aurait, en conséquence, pas dû être imputée sur le CAS PFE. De même, la dotation de 21 M€ contre les défaillances de prêts, dont 16 M€ destinés à l’abondement d’un fonds de garantie, prévue par la Convention du 11 octobre 2013 entre l’État et BPI-Groupe relative au programme d’investissements d’avenir, ne paraît pas, pour des raisons similaires, devoir ressortir du CAS PFE18. Dépenses diverses (3,1 M€) :
 
 [^15]: 15 Convention du 3 décembre 2013 entre l’Etat et BPI-groupe relative au programme d’investissements d’avenir, JORF du 5 décembre 2013. 16 Note pour les Ministres du DB et du DG de l’APE du 18 juillet 2006. 17 Article 2.6 de la Convention précitée.
 
 <!-- p. 23 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 23 -->
 
- Frais, commissions et taxes liés aux opérations en capital concernant Dexia (95 200 €), Safran (108 390 €), ADP (2 195 760,32 €), Areva (750 €) et Dassault Aviation (1 501,79 €) pour un total de 2,4 M€ ;
+− Frais, commissions et taxes liés aux opérations en capital concernant Dexia (95 200 €), Safran (108 390 €), ADP (2 195 760,32 €), Areva (750 €) et Dassault Aviation (1 501,79 €) pour un total de 2,4 M€ ;
 
- Taxe sur les transactions financières19 suite à l'achat de titres Areva (714 800 €) ;
+− Taxe sur les transactions financières19 suite à l'achat de titres Areva (714 800 €) ;
 
- 1 969,90 € pour des acquisitions diverses (Achat de 18 actions SOGEPA, d'une action Dassault Aviation, d'une action Astrium Holding France et de 6 964 293 titres de la Société de Financement Local).
+− 1 969,90 € pour des acquisitions diverses (Achat de 18 actions SOGEPA, d'une action Dassault Aviation, d'une action Astrium Holding France et de 6 964 293 titres de la Société de Financement Local).
 
 #### 2 - Des dépenses liées à des engagements internationaux de la France
 
- Conformément au traité signé le 2 février 2012, ratifié en France par la loi n°2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité, publiée au Journal Officiel du 8 mars 2012, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 euros. Cette souscription s’effectuera en cinq versements identiques de 3 261 744 000 € chacun, les deux premiers ayant eu lieu en 2012, les troisième et quatrième en 2013. soit 6 523 M€ ;
+− Conformément au traité signé le 2 février 2012, ratifié en France par la loi n°2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité, publiée au Journal Officiel du 8 mars 2012, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 euros. Cette souscription s’effectuera en cinq versements identiques de 3 261 744 000 € chacun, les deux premiers ayant eu lieu en 2012, les troisième et quatrième en 2013. soit 6 523 M€ ;
 
- En application de l’article 107 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013 et conformément au bulletin de vote signé par le Ministre de l’économie et des finances en sa qualité de gouverneur de la Banque européenne d’investissement (BEI) en date du 31 décembre 2012, la France s’est engagée à souscrire à l’augmentation de capital entièrement libérée de la BEI à hauteur de 1 617 003 000 € ;
+− En application de l’article 107 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013 et conformément au bulletin de vote signé par le Ministre de l’économie et des finances en sa qualité de gouverneur de la Banque européenne d’investissement (BEI) en date du 31 décembre 2012, la France s’est engagée à souscrire à l’augmentation de capital entièrement libérée de la BEI à hauteur de 1 617 003 000 € ;
 
- Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la France s’est engagée à participer à la recapitalisation sur 5 ans du système des banques multilatérales de développement. En 2013, 54,1 M€ ont été appelés dans le cadre du versement de la 18 L’article 3.6 de la Convention du 15 octobre 2013 prévoit le retour sur investissement pour l’Etat du solde éventuellement disponible sur le fonds de garantie. 19 L’Etat est redevable à la taxe sur les transactions financières.
+− Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la France s’est engagée à participer à la recapitalisation sur 5 ans du système des banques multilatérales de développement. En 2013, 54,1 M€ ont été appelés dans le cadre du versement de la 18 L’article 3.6 de la Convention du 15 octobre 2013 prévoit le retour sur investissement pour l’Etat du solde éventuellement disponible sur le fonds de garantie. 19 L’Etat est redevable à la taxe sur les transactions financières.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->

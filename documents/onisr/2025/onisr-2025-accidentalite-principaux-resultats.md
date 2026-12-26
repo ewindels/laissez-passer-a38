@@ -1094,7 +1094,7 @@ Sans tiers
 
 Total Autres
 
- Tués
+∅ Tués
 
 10,5
 
@@ -1144,7 +1144,7 @@ Dans une collision avec
 
 tiers
 
- Tués
+∅ Tués
 
 Total Autres
 
@@ -1194,7 +1194,7 @@ Sans tiers
 
 Total Autres
 
- Tués
+∅ Tués
 
 10,5
 

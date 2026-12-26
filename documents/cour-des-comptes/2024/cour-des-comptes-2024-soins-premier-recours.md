@@ -108,7 +108,7 @@ La collégialité intervient pour conclure les principales étapes des
 
 procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 L’enquête a été pilotée par la formation interjuridictions (FIJ) relative à « l’organisation territoriale des soins de premier recours ». Elle a associé la sixième chambre de la Cour des comptes et onze chambres régionales et territoriales des comptes : Bourgogne-Franche-Comté, Bretagne, Corse, Centre-Val de Loire, Grand Est, Île-de-France, Nouvelle-Aquitaine, Nouvelle-Calédonie, Occitanie, Pays de la Loire et Provence-Alpes-Côte d’Azur. Les travaux y ont été séquencés en deux phases : une première phase a été consacrée à des enquêtes de terrain (environ 45) sur les interventions des collectivités territoriales en faveur de l’accès aux soins. Elle s’est conclue par la publication d’une insertion au rapport public annuel de la Cour des comptes de mars 2023, consacré au bilan de quarante ans de décentralisation (chapitre 7). Une deuxième phase s’est fondée également sur les matériaux recueillis par les chambres régionales et territoriales des comptes et a porté en complément sur les politiques nationales consacrées à l’organisation des soins de premier recours.
 
@@ -131,7 +131,7 @@ Enfin trois monographies territoriales, complémentaires des analyses nationales
 
 Il a été examiné le 27 février 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité du rapport public et des programmes, Mme Démier, M. Bertucci, M. Meddah et Mme Mercereau, présidentes et présidents de chambre, M. Soubeyran, M. Glimet et M. Machard, présidents de section représentant les présidentes et président des première, quatrième et sixième chambres, conseillers maîtres, M. Lejeune, M. Serre, Mme Daussin-Charpantier, Mme Renet et Mme Bonnafoux, présidentes et présidents de chambre régionale des comptes et M. Gautier, Procureur général, entendu en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

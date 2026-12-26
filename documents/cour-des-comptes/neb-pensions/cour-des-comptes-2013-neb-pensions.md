@@ -142,7 +142,7 @@ La Cour formule quatre recommandations au titre de l’exercice 2013 :
 <!-- p. 7 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 7 -->
 
- en menant à bien les travaux de définition d’indicateurs
+−  en menant à bien les travaux de définition d’indicateurs
 
 de coûts permettant des comparaisons inter-régimes (rédaction précisée.
 
@@ -966,4 +966,4 @@ La Cour formule quatre recommandations :
 
 4) Améliorer l’estimation des coûts de gestion du programme 741 en :
 
-- intégrant les coûts des ministères employeurs dans le calcul du coût annuel par ressortissant et en joignant à cet indicateur de coût unitaire un sous-indicateur présentant les coûts de gestion globaux ; et en menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (rédaction précisée.
+- intégrant les coûts des ministères employeurs dans le calcul du coût annuel par ressortissant et en joignant à cet indicateur de coût unitaire un sous-indicateur présentant les coûts de gestion globaux ; − et en menant à bien les travaux de définition d’indicateurs de coûts permettant des comparaisons inter-régimes (rédaction précisée.

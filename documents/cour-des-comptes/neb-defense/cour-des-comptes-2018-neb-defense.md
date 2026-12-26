@@ -291,19 +291,19 @@ En intégrant l’ensemble de ces éléments, l’analyse de l’exécution 2018
 
 La couverture des besoins de financements additionnels OPEX-MISSINT a été réalisée en 2018 par :
 
-la LFR de décembre 2018, qui ouvre 404,19 M€ au bénéfice du
+•la LFR de décembre 2018, qui ouvre 404,19 M€ au bénéfice du
 
 programme 178 et compense intégralement ces ouvertures par des annulations du même montant, qui touchent le programme 146 (319,19 M€) mais également le programme 144 (20 M€) et le programme 212 en crédits HT2 (65 M€) ;
 
-un décret de virement25 annulant 111,46 M€ de crédits de titre 2 du
+•un décret de virement25 annulant 111,46 M€ de crédits de titre 2 du
 
 programme 212 et ouvrant le même montant en crédits HT2 pour le programme 178 ;
 
-un redéploiement interne de 37 M€ de crédits de titre 2 du programme
+•un redéploiement interne de 37 M€ de crédits de titre 2 du programme
 
 212 pour couvrir les surcoûts OPEX-MISSINT en matière de dépenses de personnel ;
 
-des redéploiements de crédits HT2 au sein des programmes 178 et 212,
+•des redéploiements de crédits HT2 au sein des programmes 178 et 212,
 
 à hauteur respectivement de 17 M€ et 9 M€, afin de financer les surcoûts OPEX-MISSINT portés par ces programmes.
 
@@ -333,15 +333,15 @@ Source : Cour des comptes d’après données ministère des armées
 
 Les constats relatifs à ce schéma de financement confirment et accentuent les tendances amorcées lors de l’exercice 2017 :
 
-le solde des ouvertures et des annulations de l’exercice, qui était déjà
+•le solde des ouvertures et des annulations de l’exercice, qui était déjà
 
 limité en 2017 (106 M€), est nul en 2018, du fait des annulations d’un montant exactement égal à celui des ouvertures pour la mission Défense ;
 
-outre le programme 146 qui en porte la majeure partie, selon un constat
+•outre le programme 146 qui en porte la majeure partie, selon un constat
 
 pérenne depuis plusieurs décennies, les annulations de crédits en 2018 touchent également de façon significative le programme 144 et les crédits hors titre 2 du programme 212 ;
 
-les redéploiements internes à la mission Défense au bénéfice des besoins
+•les redéploiements internes à la mission Défense au bénéfice des besoins
 
 de financements additionnels OPEX-MISSINT sont en forte croissance (174 M€ contre 53 M€ en 2017).
 
@@ -440,11 +440,11 @@ Selon les instructions de la direction du budget26 et leur déclinaison par le C
 
 La conciliation de ces exigences avec la nature des dépenses des différents programmes a conduit à deux aménagements :
 
-initialement supportée par tous les programmes au même taux, la réserve
+•initialement supportée par tous les programmes au même taux, la réserve
 
 initiale a été modulée en début de gestion entre les programmes selon les priorités opérationnelles du ministère. Le P146 a ainsi absorbé 49,86 M€ de mise en réserve additionnelle, portant son taux de mise en réserve à 3,4 % en AE et 3,5 % en CP, au bénéfice du P178 dont la réserve s’est vue diminuée de 30 M€ et des programmes 144 et 212 HT2 dont la réserve a été diminuée respectivement de 10,39 M€ et de 9,93 M€ ;
 
-afin de prendre en compte le déroulement de la gestion, ses aléas et les
+•afin de prendre en compte le déroulement de la gestion, ses aléas et les
 
 évolutions des priorités en cours d’année, les responsables de programme ont pu faire évoluer le contenu de la réserve au fil du temps en procédant à des substitutions d’opérations, selon une gestion dite « dynamique » de la réserve.
 
@@ -508,11 +508,11 @@ Les modalités de gestion de la réserve en 2018 ont mis en lumière l’effet m
 
 La LFI 2018 comportait 190 M€ de recettes issues de cessions :
 
-140 M€ de ressources issues de cessions immobilières (ce plafond a été
+•140 M€ de ressources issues de cessions immobilières (ce plafond a été
 
 rehaussé en cours de gestion à 160 M€) ;
 
-50 M€ de ressources issues de cessions de matériels militaires.
+•50 M€ de ressources issues de cessions de matériels militaires.
 
 [^28]: 28 Les crédits HT2 mis en réserve ont été annulés respectivement à hauteur de 74 %, 89 % et 100 % pour les programmes 144, 146, et 212. Ces annulations ont porté sur les AE et les CP.
 
@@ -650,11 +650,11 @@ Source : Cour des comptes d’après données du ministère des armées
 
 L’analyse par programme confirme le rôle prépondérant des effets de cycle dans l’évolution des restes à payer :
 
-la hausse entre 2017 et 2018 est exclusivement portée par le P146
+•la hausse entre 2017 et 2018 est exclusivement portée par le P146
 
 (+5 %), en raison de l’engagement de marchés substantiels en 2018 pour certains programmes à effet majeur ;
 
-la baisse des restes à payer du P178 (de 9 575 M€ à 8 934 M€, soit - 7 %)
+•la baisse des restes à payer du P178 (de 9 575 M€ à 8 934 M€, soit - 7 %)
 
 est liée à l’achèvement de contrats de maintien en condition opérationnelle (MCO), préalablement au lancement d’un nouveau cycle associé à la réforme de la politique contractuelle de maintenance.
 
@@ -712,11 +712,11 @@ Il est à noter que cette maîtrise du risque de rigidification suppose que les 
 
 La notion de « report de charges » permet d’apprécier la trajectoire d’endettement de la mission Défense et ainsi de mesurer la soutenabilité de ses dépenses. Elle se compose de la somme des charges à payer et des dettes fournisseurs37, telles que constatées en fin de gestion :
 
-les charges à payer sont constituées de paiements pour lesquels le service
+•les charges à payer sont constituées de paiements pour lesquels le service
 
 fait a été constaté au titre de l’exercice mais dont la facture n’a pas pu être comptabilisée avant la date de fin de mandatement ;
 
-les dettes fournisseurs sont constituées des factures comptabilisées mais
+•les dettes fournisseurs sont constituées des factures comptabilisées mais
 
 non payées au 31 décembre, soit en raison d’une date d’échéance postérieure à cette date, soit en raison d’une insuffisance de crédits de paiement.
 
@@ -895,15 +895,15 @@ L’évolution des crédits d’entretien programmé des matériels (EPM) illust
 
 La gestion 2018 a été marquée par les arbitrages permettant de couvrir les besoins de financements additionnels OPEX-MISSINT, qui ont donné lieu, pour ce qui concerne le P178, à :
 
-un redéploiement de crédits de titre 2 du ministère des armées à hauteur
+•un redéploiement de crédits de titre 2 du ministère des armées à hauteur
 
 de 111 M€, par décret de virement du 30 novembre 2018 ;
 
-une ouverture de crédits de 404 M€ en LFR sur le programme 178
+•une ouverture de crédits de 404 M€ en LFR sur le programme 178
 
 permise par une annulation de crédits d’une réserve de précaution d’un montant équivalent sur les autres programmes ;
 
-et une auto-assurance du programme à hauteur de 17 M€. Ce
+•et une auto-assurance du programme à hauteur de 17 M€. Ce
 
 déploiement a eu un effet d’éviction sur des commandes liées à l’équipement du combattant et au maintien en condition opérationnelle de certains équipements.
 
@@ -930,7 +930,7 @@ Lors de la présentation du PLF 2018, le ministère des armées a souligné l’
 
 La hausse constatée dans l’exécution des crédits de l’opération stratégique INFRA en 2018 est cependant moins élevée que celle affichée en programmation, même si elle reste significative (+225,1 M€, soit 21 % de plus qu’en 2017). Ces crédits ont en effet été touchés par les annulations et redéploiements suivants, dont le total atteint 113,8 M€ :
 
-l’annulation de la totalité de la réserve de précaution des crédits HT2 du
+•l’annulation de la totalité de la réserve de précaution des crédits HT2 du
 
 programme 212 (65 M€) par la LFR de décembre 2018, en conséquence du financement des surcoûts OPEX-MISSINT par la mission Défense ;
 
@@ -939,11 +939,11 @@ programme 212 (65 M€) par la LFR de décembre 2018, en conséquence du finance
 <!-- p. 43 -->
 <!-- entete-page: MISSION DÉFENSE 43 -->
 
-une auto-assurance de 9,2 M€ des surcoûts MISSINT HT2, dont 8,3 M€
+•une auto-assurance de 9,2 M€ des surcoûts MISSINT HT2, dont 8,3 M€
 
 ont été portés par le BOP CPI (comité de politique immobilière) et 0,9 M€ par le BOP Soutien ;
 
-un redéploiement de 40,5 M€ (en AE et CP) pour acquérir des véhicules
+•un redéploiement de 40,5 M€ (en AE et CP) pour acquérir des véhicules
 
 légers de la gamme commerciale, en raison d’un vieillissement avancé du parc du ministère52. Ce renouvellement, non prévu en programmation initiale53, a été identifié mais non financé (placé « en risque ») lors du second compte rendu de gestion. Il a finalement été satisfait en fin de gestion au titre d’opération de calendrier de réalisation resserré (« opération à clé courte »), au vu des disponibilités budgétaires permises par l’état de la consommation des crédits de l’opération stratégique INFRA.
 
@@ -972,19 +972,19 @@ Les crédits budgétaires de masse salariale (T2) du programme 212 ouverts en LF
 
 Le ministère indique que cette augmentation est principalement justifiée par :
 
-la mise en œuvre de mesures générales décidées par le Gouvernement
+•la mise en œuvre de mesures générales décidées par le Gouvernement
 
 pour 109 M€54 ;
 
-la création de 500 emplois supplémentaires (hors SIAé), décidée lors du
+•la création de 500 emplois supplémentaires (hors SIAé), décidée lors du
 
 Conseil de défense d’avril 2016 au profit de domaines prioritaires, dont l’impact budgétaire était estimé en LFI 2018 à 56 M€ ;
 
-la consolidation de la condition du personnel qui s’est traduite par un
+•la consolidation de la condition du personnel qui s’est traduite par un
 
 effort supplémentaire en 2018 de 49 M€ ;
 
-l’augmentation des ressources allouées au hors socle (102,4 M€),
+•l’augmentation des ressources allouées au hors socle (102,4 M€),
 
 principalement en raison de la hausse de la provision consacrée aux dépenses liées aux OPEX, portée de 170 M€ à 245 M€55.
 
@@ -1009,9 +1009,9 @@ Il reste à savoir si l’attractivité des carrières militaires peut expliquer
 
 Outre la difficulté à anticiper l’effet sur la masse salariale des moindres hausses des effectifs, les excédents de T2 constatés en 2018 proviennent du cumul d’autres facteurs de variation ayant minoré les dépenses de personnel, tels que :
 
-des moindres dépenses d’indemnités opérationnelles (54 M€) ;
+•des moindres dépenses d’indemnités opérationnelles (54 M€) ;
 
-l’accélération du rythme des recouvrements d’indus « LOUVOIS »
+•l’accélération du rythme des recouvrements d’indus « LOUVOIS »
 
 (26 M€) ;
 
@@ -1020,15 +1020,15 @@ Outre la difficulté à anticiper l’effet sur la masse salariale des moindres 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-des encaissements en attributions de produits supérieurs de 15 M€ aux
+•des encaissements en attributions de produits supérieurs de 15 M€ aux
 
 prévisions de LFI ;
 
-des moindres dépenses hors-socle (28 M€), notamment pour les
+•des moindres dépenses hors-socle (28 M€), notamment pour les
 
 dépenses de chômage (économies de 14 M€) ;
 
-d’autres moindres dépenses (7 M€), telles que des accessoires de
+•d’autres moindres dépenses (7 M€), telles que des accessoires de
 
 rémunération versés aux agents affectés à l’étranger.
 
@@ -1051,29 +1051,29 @@ La mission Défense est concernée par six mesures de dépenses fiscales. Le min
 
 Le programme 212 est concerné par les quatre mesures fiscales suivantes :
 
-dépense fiscale 090201 : « crédit d'impôt (cotisation foncière des
+•dépense fiscale 090201 : « crédit d'impôt (cotisation foncière des
 
 entreprises) pour les micro-entreprises implantées en zone de restructuration de la défense » ;
 
-dépense fiscale 120140 : « exonération de l’impôt sur le revenu du pécule
+•dépense fiscale 120140 : « exonération de l’impôt sur le revenu du pécule
 
 modulable d'incitation au départ des militaires » ;
 
-dépense fiscale 120141 : « exonération de l’impôt sur le revenu de
+•dépense fiscale 120141 : « exonération de l’impôt sur le revenu de
 
 l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense » ;
 
-dépense fiscale 23060558 : « exonération de l’impôt sur le revenu et de
+•dépense fiscale 23060558 : « exonération de l’impôt sur le revenu et de
 
 l’impôt sur les sociétés du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense ».
 
 Le programme 178 fait l’objet du rattachement de deux mesures :
 
-dépense fiscale 120127 : « exonération de l’impôt sur le revenu des
+•dépense fiscale 120127 : « exonération de l’impôt sur le revenu des
 
 indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat » ;
 
-dépense fiscale 120144 « exonération de l'impôt sur le revenu des
+•dépense fiscale 120144 « exonération de l'impôt sur le revenu des
 
 indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 », créée par l’article 6 de la loi de finances pour 2017.
 
@@ -1325,21 +1325,21 @@ Ces constats illustrent le décalage important entre les priorités ministériel
 
 Le dispositif de performance du programme 178 fait l’objet de l’ajout de deux autres sous-indicateurs :
 
-l’indicateur 5.2 relatif à la « disponibilité des matériels par rapport aux
+•l’indicateur 5.2 relatif à la « disponibilité des matériels par rapport aux
 
 exigences des contrats opérationnels » est complété par le sous-indicateur « armée de l'air - Vecteur ISR » afin de prendre en compte la composante Intelligence Surveillance Reconnaissance (ISR). Celle-ci regroupe les moyens aériens dédiés au recueil du renseignement, que la LPM 2019-2025 prévoit de renforcer ;
 
-l’objectif 6 « renforcer l'efficience du soutien », dont l’intitulé est
+•l’objectif 6 « renforcer l'efficience du soutien », dont l’intitulé est
 
 simplifié69, est doté d’un nouvel indicateur 6.3 « améliorer le soutien du combattant » pour suivre le taux d’équipement individuel du combattant, notamment en matière de gilet de combat de protection balistique (structure modulaire balistique - SMB).
 
 Les changements de la maquette de performance du programme 212 au PAP portent sur :
 
-l’ajout d’un sous-indicateur à l’indicateur 1.1 « Taux de reclassement du
+•l’ajout d’un sous-indicateur à l’indicateur 1.1 « Taux de reclassement du
 
 personnel militaire », dont le périmètre est étendu à l’ensemble des départs de personnels militaires hors période probatoire et hors limite d'âge ou de service ;
 
-la suppression de l’indicateur portant sur les ressources propres des trois
+•la suppression de l’indicateur portant sur les ressources propres des trois
 
 musées70. Le ministère des armées justifie cette suppression par un souci d’allègement du dispositif de performance du programme, en indiquant que ces éléments figurent dans les COP des établissements. La suppression de cet indicateur fait également disparaître l’objectif associé « développer la politique mémorielle et culturelle du ministère afin de favoriser la transmission de l'esprit de défense ».
 
@@ -1392,11 +1392,11 @@ Un autre facteur limitant la portée du dispositif de performance est la faibles
 
 Ce constat peut être nuancé par deux observations :
 
-les indicateurs de performance ne peuvent, à eux seuls, justifier du bon
+•les indicateurs de performance ne peuvent, à eux seuls, justifier du bon
 
 emploi des crédits : il est donc légitime de prendre en compte la complexité des déterminants de la dépense dans les arbitrages budgétaires ;
 
-certains indicateurs, complétés par d’autres données, figurent dans les
+•certains indicateurs, complétés par d’autres données, figurent dans les
 
 tableaux de bords des responsables opérationnels et politiques et peuvent être utilisés pour fonder des décisions ou des réformes, tout particulièrement à des échelles permettant d’établir plus facilement les liens nécessaires entre les allocations de crédits et les résultats attendus.
 
@@ -1603,9 +1603,9 @@ Totalement
 
 mise en œuvre
 
-50 M€ de ressources issues de cessions de matériels militaires ;
+•50 M€ de ressources issues de cessions de matériels militaires ;
 
-140 M€ de ressources issues de cessions immobilières (en gestion, après accord de la DIE, le plafond a été rehaussé à 160 M€). Les recettes issues de cessions (anciennes « recettes exceptionnelles ») du budget 2018 de la mission Défense représentaient seulement 0,6 % des crédits ouverts en loi de finances initiale : au même titre qu’en 2017, ces ressources peuvent être qualifiées de « résiduelles ». Conformément aux recommandations formulées par la Cour, la trajectoire des ressources budgétaires ne prendra plus en compte à partir de 2019 d’éventuelles recettes issues de cessions, qu’elles soient immobilières ou de matériels. Ces
+•140 M€ de ressources issues de cessions immobilières (en gestion, après accord de la DIE, le plafond a été rehaussé à 160 M€). Les recettes issues de cessions (anciennes « recettes exceptionnelles ») du budget 2018 de la mission Défense représentaient seulement 0,6 % des crédits ouverts en loi de finances initiale : au même titre qu’en 2017, ces ressources peuvent être qualifiées de « résiduelles ». Conformément aux recommandations formulées par la Cour, la trajectoire des ressources budgétaires ne prendra plus en compte à partir de 2019 d’éventuelles recettes issues de cessions, qu’elles soient immobilières ou de matériels. Ces
 
 <!-- p. 80 -->
 

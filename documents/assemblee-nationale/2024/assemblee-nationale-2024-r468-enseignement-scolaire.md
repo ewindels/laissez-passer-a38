@@ -114,7 +114,7 @@ C’est pourquoi il s’est abstenu sur le vote des crédits de la mission Ensei
 
 En 2025, les crédits de la mission Enseignement scolaire s’élèveraient à 88,83 milliards d’euros en autorisations d’engagement et à 88,82 milliards d’euros en crédits de paiement. Les autorisations d’engagement et les crédits de paiement augmenteraient de 2 % par rapport à la loi de finances initiale pour 2024. Les dépenses de personnel représenteraient 83,3 milliards d’euros en autorisations d’engagement et en crédits de paiement, soit 94 % de la mission Enseignement scolaire.
 
-##  Évolution des crédits de la mission Enseignement scolaire
+## • Évolution des crédits de la mission Enseignement scolaire
 
 ÉVOLUTION DES CRÉDITS DE LA MISSION ENSEIGNEMENT SCOLAIRE
 
@@ -151,7 +151,7 @@ Les crédits de personnel, figurant au titre 2, représenteraient 83,3 milliards
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
 
-##  Évolution des emplois de la mission Enseignement scolaire
+## • Évolution des emplois de la mission Enseignement scolaire
 
 Le Gouvernement a annoncé que le présent projet conduirait, à la rentrée 2025, à la suppression de 4 000 emplois d’enseignants et à la création de 2 000 postes d’accompagnants d’élèves en situation de handicap (AESH). Ces mesures se traduiraient dans l’évolution des plafonds d’emplois des différents programmes.
 
@@ -161,7 +161,7 @@ En revanche, le plafond d’emplois du programme 230 (qui porte les AESH) serait
 
 Pour le programme 143 Enseignement technique agricole, le plafond d’emplois augmenterait de 282 ETPT (1,8 %). Cette augmentation serait due au passage sur le titre 2 des AED dont le contrat a été transformé en CDI et au basculement sur le titre 2 des AESH.
 
-##  Opérateurs de l’État rattachés à la mission
+## • Opérateurs de l’État rattachés à la mission
 
 Il existe cinq opérateurs relevant de la mission Enseignement scolaire. Ils sont tous rattachés au programme 214 Soutien de la politique de l’éducation nationale. Il s’agit :
 

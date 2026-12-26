@@ -2614,15 +2614,15 @@ Source : ACOSS/DSS
 
 En plus du régime général, l’article 15 du projet de loi  de financement de la sécurité sociale prévoit d’autoriser trois régimes obligatoires de base à recourir à des ressources non permanentes en 2024 :
 
- la Caisse autonome de sécurité sociale dans les mines (CANSSM) ;
+− la Caisse autonome de sécurité sociale dans les mines (CANSSM) ;
 
- la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) qui concerne le régime spécial du personnel de la société nationale ;
+− la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) qui concerne le régime spécial du personnel de la société nationale ;
 
 <!-- p. 70 -->
 <!-- entete-page: Le recours à l’emprunt -->
 <!-- pied-page: PLFSS 2024 - Annexe 3 • 69 -->
 
- la Caisse nationale de retraites des agents des collectivités locales (CNRACL) qui gère le régime spécial de retraite des agents des collectivités locales et des agents de la fonction publique hospitalière.
+− la Caisse nationale de retraites des agents des collectivités locales (CNRACL) qui gère le régime spécial de retraite des agents des collectivités locales et des agents de la fonction publique hospitalière.
 
 Le montant cumulé des autorisations d’emprunt octroyées à ces trois régimes est de 12,4 Md€ contre 8,85 Md€ pour 2023, alors qu’une telle autorisation avait également été accordée à la Caisse centrale de la mutualité agricole (CCMSA). Les plafonds prévus en 2024 sont compris entre 350 M€ et 11 000 M€.
 

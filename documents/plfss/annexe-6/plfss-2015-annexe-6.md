@@ -71,9 +71,9 @@ Pour les besoins de cette analyse, les organismes de sécurité sociale sont con
 
 Ces mesures de périmètre peuvent revêtir différentes formes. Il peut s’agir :
 
- de changements des périmètres d’intervention entre les différents sous-secteurs d’administrations publiques : sous cette dénomination, sont regroupés les transferts ou les modifications des modalités de prise en charge de prestations, de dépenses de prévention ou de lutte contre des risques sanitaires, d’exonérations de cotisations et contributions sociales. De telles mesures ont un impact direct sur les charges ou les produits des régimes et organismes de sécurité sociale. Elles sont décrites au 1. de la présente annexe.
+− de changements des périmètres d’intervention entre les différents sous-secteurs d’administrations publiques : sous cette dénomination, sont regroupés les transferts ou les modifications des modalités de prise en charge de prestations, de dépenses de prévention ou de lutte contre des risques sanitaires, d’exonérations de cotisations et contributions sociales. De telles mesures ont un impact direct sur les charges ou les produits des régimes et organismes de sécurité sociale. Elles sont décrites au 1. de la présente annexe.
 
- de la réaffectation de recettes entre les différents sous-secteurs d’administrations publiques ou au sein même de la sécurité sociale : ces mesures, si elles sont généralement conçues de façon à assurer une neutralité financière entre les différentes parties concernées, peuvent conduire à une modification importante de la structure de leurs recettes. Ces dispositions sont décrites au 2. de la présente annexe.
+− de la réaffectation de recettes entre les différents sous-secteurs d’administrations publiques ou au sein même de la sécurité sociale : ces mesures, si elles sont généralement conçues de façon à assurer une neutralité financière entre les différentes parties concernées, peuvent conduire à une modification importante de la structure de leurs recettes. Ces dispositions sont décrites au 2. de la présente annexe.
 
 Les relations financières entre les organismes de sécurité sociale et les autres administrations publiques peuvent également correspondre à la prise en charge du service de prestations pour compte de tiers, à la compensation par l’Etat de dispositifs d’exonération ou encore au recouvrement par l’Etat de contributions, impôts et taxes pour le compte de la sécurité sociale. En vertu du principe de neutralité en trésorerie posé par l’article L.139-2 du code de la sécurité sociale, ces relations financières font l’objet de conventionnements qui sont précisés au 3 de la présente annexe. Les relations en trésorerie entre l’Etat et la sécurité sociale sont plus particulièrement abordées au point 4.
 
@@ -265,11 +265,11 @@ La LFSS pour 2014 a également prévu enfin d’opérer un prélèvement, au pro
 
 Les mesures du Pacte de responsabilité et de solidarité ont été adoptées dans le cadre du projet de loi de financement rectificative de la sécurité sociale pour 2014. Avec un impact sur les recettes de l’ordre de 6,3 Md€ pour les organismes de sécurité sociale, elles ont consisté en :
 
- un renforcement des allègements généraux ;
+− un renforcement des allègements généraux ;
 
- des exonérations de cotisations d’allocations familiales ;
+− des exonérations de cotisations d’allocations familiales ;
 
- la création d’un abattement sur la contribution sociale de solidarité des sociétés.
+− la création d’un abattement sur la contribution sociale de solidarité des sociétés.
 
 Le projet de loi de finances pour 2015 prévoit les modalités globales de la compensation des pertes occasionnées pour la sécurité sociale ainsi que l’affectation à celle-ci de l’équivalent du produit de la fiscalisation des majorations de pension pour enfants (soit 1,2 Md€) annoncée lors de l’adoption de la loi garantissant l'avenir et la justice du système de retraites. Il porte en outre une mesure de rationalisation des relations entre l’Etat et la sécurité sociale : la réaffectation du prélèvement de solidarité, qui finançait jusqu’ici des fonds de l’Etat intervenant dans le champ de la protection sociale (FNSA, FNAL, fonds de solidarité). Ce transfert trouve sa contrepartie dans la réduction de la fraction de TVA affectée à la CNAM.
 
@@ -339,11 +339,11 @@ Cette partie décrit des dispositifs dont l’origine est plus ancienne même si
 
 Le 17 décembre 2007, une circulaire du ministère du budget, des comptes publics et de la fonction publique a précisé les règles de bonne gestion des crédits de compensation aux organismes de sécurité sociale des exonérations de cotisations sociales et de remboursement de prestations gérées pour le compte de l’Etat par les régimes de sécurité sociale. Cette circulaire encadre les montants ainsi que les modalités de versements effectués par l’Etat dans le cadre des conventions financières :
 
- les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre ;
+− les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre ;
 
- la réserve de précaution ne peut être concentrée, pour un programme, sur les seuls crédits destinés à la sécurité sociale et ne peut, concernant ces derniers excéder le taux de mise en réserve fixé dans l’exposé des motifs du projet de loi de finances initiale ;
+− la réserve de précaution ne peut être concentrée, pour un programme, sur les seuls crédits destinés à la sécurité sociale et ne peut, concernant ces derniers excéder le taux de mise en réserve fixé dans l’exposé des motifs du projet de loi de finances initiale ;
 
- l’engagement comptable de l’intégralité des autorisations d’engagement est effectué dès la signature des échéanciers (à hauteur des montants fixés par ceux-ci).
+− l’engagement comptable de l’intégralité des autorisations d’engagement est effectué dès la signature des échéanciers (à hauteur des montants fixés par ceux-ci).
 
 Les conventions passées entre l’Etat et les organismes pour les exonérations ciblées et les prestations servies par les régimes pour le compte de l’Etat ont été revues afin de respecter, dès 2008, les termes de cette circulaire. Les principales modifications portent sur le mode de calcul des versements (basé sur les dotations en loi de finances initiale minorées au plus du taux de réserve mentionné dans l’exposé des motifs de celle-ci) et sur la périodicité des versements, ramenés de 12 à 3 pour les dispositifs supérieurs à 150 M€, et à un versement unique au 30 juin pour les autres dispositifs.
 
@@ -389,11 +389,11 @@ Avant de les reverser, les services de l’Etat appliquent aux montants recouvr�
 
 Les principales conventions portent sur les contributions sociales prélevées sur les revenus du capital et sur les paniers fiscaux compensant les allègements généraux et les exonérations au titre des heures supplémentaires.
 
- Depuis 2006, les allègements généraux de cotisations sociales n’étant plus financés par une dotation budgétaire de l’Etat mais par des recettes fiscales directement affectées à la sécurité sociale, les modalités de cette compensation faisaient l’objet d’une convention spécifique. En 2011, cette convention a été revue afin de supprimer le lien entre les taxes et impôts collectés par les services fiscaux au nom des organismes de sécurité sociale et la compensation des allègements généraux, ce principe ayant été supprimé par la LFSS pour 2011. Une convention générale prévoit désormais les modalités de reversement au régime général des recettes fiscales collectées par les services de l’Etat. En 2013, cette convention prévoit notamment la centralisation par l’ACOSS du reversement des droits de consommation entre les différents affectataires. Elle permet également de rationaliser les flux en limitant leur nombre sans affecter la trésorerie de l’ACOSS.
+− Depuis 2006, les allègements généraux de cotisations sociales n’étant plus financés par une dotation budgétaire de l’Etat mais par des recettes fiscales directement affectées à la sécurité sociale, les modalités de cette compensation faisaient l’objet d’une convention spécifique. En 2011, cette convention a été revue afin de supprimer le lien entre les taxes et impôts collectés par les services fiscaux au nom des organismes de sécurité sociale et la compensation des allègements généraux, ce principe ayant été supprimé par la LFSS pour 2011. Une convention générale prévoit désormais les modalités de reversement au régime général des recettes fiscales collectées par les services de l’Etat. En 2013, cette convention prévoit notamment la centralisation par l’ACOSS du reversement des droits de consommation entre les différents affectataires. Elle permet également de rationaliser les flux en limitant leur nombre sans affecter la trésorerie de l’ACOSS.
 
- Les conventions financières relatives à la CSG, les prélèvements sociaux sur les revenus du capital et des jeux et la CRDS ont également été renégociées en 2009 entre la DGFiP, d’une part, et les organismes attributaires, d’autre part. Ces conventions ont harmonisé les dates de versement des sommes recouvrées par les services des impôts et les échanges d’informations financières et comptables entre la DGFiP et les différents affectataires. La convention entre l’Etat et l’ACOSS a donné lieu à la signature d’un avenant afin de prendre en compte le reversement à la CNAMTS des nouveaux prélèvements sur les jeux, concours et paris (LFSS pour 2010 – art. 19) et sur les paris hippiques et les paris en ligne (loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne).
+− Les conventions financières relatives à la CSG, les prélèvements sociaux sur les revenus du capital et des jeux et la CRDS ont également été renégociées en 2009 entre la DGFiP, d’une part, et les organismes attributaires, d’autre part. Ces conventions ont harmonisé les dates de versement des sommes recouvrées par les services des impôts et les échanges d’informations financières et comptables entre la DGFiP et les différents affectataires. La convention entre l’Etat et l’ACOSS a donné lieu à la signature d’un avenant afin de prendre en compte le reversement à la CNAMTS des nouveaux prélèvements sur les jeux, concours et paris (LFSS pour 2010 – art. 19) et sur les paris hippiques et les paris en ligne (loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne).
 
- En 2011, une convention spécifique a été signée entre l’Etat et les différents affectataires de la CSG et de la CRDS afin de garantir à la CNAF l’attribution du produit du prélèvement annuel des prélèvements sociaux sur les compartiments en euros des contrats d’assurance-vie multi-supports. Elle fixe, jusqu’en 2019, les échéanciers et les montants qui seront déduits des versements de la DGFiP aux affectataires en faveur de la CNAF. Cette convention devra être remaniée pour intégrer une disposition de la LFSS pour 2014, afin de permettre de déduire le préciput sur l’ensemble des contributions d’un même affectataire et non plus exclusivement sur les prélèvements dont il était affectataire en 2011.
+− En 2011, une convention spécifique a été signée entre l’Etat et les différents affectataires de la CSG et de la CRDS afin de garantir à la CNAF l’attribution du produit du prélèvement annuel des prélèvements sociaux sur les compartiments en euros des contrats d’assurance-vie multi-supports. Elle fixe, jusqu’en 2019, les échéanciers et les montants qui seront déduits des versements de la DGFiP aux affectataires en faveur de la CNAF. Cette convention devra être remaniée pour intégrer une disposition de la LFSS pour 2014, afin de permettre de déduire le préciput sur l’ensemble des contributions d’un même affectataire et non plus exclusivement sur les prélèvements dont il était affectataire en 2011.
 
 <!-- p. 13 -->
 <!-- entete-page: Dispositifs permettant d’assurer la neutralité financière des opérations réalisées pour compte de tiers -->
@@ -447,7 +447,7 @@ Pour rappel, l’état semestriel avait invariablement fait apparaître une cré
 
 La situation nette au 31 décembre 2013 présentée dans l’état semestriel résulte des éléments suivants :
 
- l’Etat détenait au 30 juin 2013 une créance de 244 M€ au titre des exercices 2012 et antérieurs ;
+− l’Etat détenait au 30 juin 2013 une créance de 244 M€ au titre des exercices 2012 et antérieurs ;
 
 [^6]: 6 000
 
@@ -467,13 +467,13 @@ La situation nette au 31 décembre 2013 présentée dans l’état semestriel r�
 <!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 <!-- pied-page: PLFSS 2015 - Annexe 6 • 15 -->
 
- le bilan net des opérations effectuées au cours du deuxième semestre 2013 au titre de 2012 et des périodes antérieures s’est élevé à 34 M€. Il résulte de 62 M€ d’apurements de dette de l’État et de 28 M€ de consommation de créances ;
+− le bilan net des opérations effectuées au cours du deuxième semestre 2013 au titre de 2012 et des périodes antérieures s’est élevé à 34 M€. Il résulte de 62 M€ d’apurements de dette de l’État et de 28 M€ de consommation de créances ;
 
- le coût des dispositifs à compenser ou à rembourser par l’Etat pour l’année 2013 s’est élevé à 27 927 M€ ;
+− le coût des dispositifs à compenser ou à rembourser par l’Etat pour l’année 2013 s’est élevé à 27 927 M€ ;
 
- les versements effectués par l’Etat entre le 1er et le 31 décembre 2013 au titre de 2013 ont représenté 27 400 M€ ;
+− les versements effectués par l’Etat entre le 1er et le 31 décembre 2013 au titre de 2013 ont représenté 27 400 M€ ;
 
- au total, la situation nette atteint 249 M€ fin 2013 (soit une dette de l’Etat envers les régimes obligatoires de base).
+− au total, la situation nette atteint 249 M€ fin 2013 (soit une dette de l’Etat envers les régimes obligatoires de base).
 
 La situation nette au 31 décembre 2013 faisait apparaître une créance de l’Etat de  13 M€ vis-à-vis du régime général et une dette de 236 M€ vis-à-vis des autres régimes.
 
@@ -483,9 +483,9 @@ Les opérations réalisées par l’Etat entre le 1er janvier et le 30 juin 2014
 
 Cette dette recouvre des situations contrastées selon les régimes (cf. tableau 1). On distingue :
 
- un accroissement de la dette de l’Etat vis-à-vis du régime général portée de 18 M€ à 112 M€ ;
+− un accroissement de la dette de l’Etat vis-à-vis du régime général portée de 18 M€ à 112 M€ ;
 
- un allègement de la dette de l’Etat vis-à-vis des autres régimes de base portée de 235 M€ à 91 M€.
+− un allègement de la dette de l’Etat vis-à-vis des autres régimes de base portée de 235 M€ à 91 M€.
 
 La dette de l’Etat vis-à-vis du régime général s’est accrue de 93 M€ alors qu’elle a diminué de 145 M€ vis-à-vis des autres régimes de base.
 
@@ -547,29 +547,29 @@ Note de lecture : L'état semestriel présente une situation en trésorerie. Les
 
 La situation nette au 31 décembre 2013, telle qu’établie au 30 juin 2014, se décompose entre les différentes catégories de dispositifs de la façon suivante (les montants positifs désignent une dette de l’Etat, les montants négatifs une créance) :
 
- prestations : 219 M€ ;
+− prestations : 219 M€ ;
 
- exonérations compensées par crédits budgétaires : 100 M€ ;
+− exonérations compensées par crédits budgétaires : 100 M€ ;
 
- exonérations compensées par recettes fiscales : 19 M€4 ;
+− exonérations compensées par recettes fiscales : 19 M€4 ;
 
- autres dispositifs, subventions, dispositifs résiduels : - 135 M€.
+− autres dispositifs, subventions, dispositifs résiduels : - 135 M€.
 
 Les principaux dispositifs faisant apparaître une créance de l’État sont les suivants :
 
- la déduction forfaitaire pour les particuliers employeurs (49 M€), exonération compensée par des recettes fiscales ;
+− la déduction forfaitaire pour les particuliers employeurs (49 M€), exonération compensée par des recettes fiscales ;
 
- les exonérations compensées par crédits budgétaires rattachées à la mission travail et emploi et notamment celles au titre des zones de restructuration de la défense (ZRD, 42 M€) ou au bénéfice des auto-entrepreneurs (21 M€).
+− les exonérations compensées par crédits budgétaires rattachées à la mission travail et emploi et notamment celles au titre des zones de restructuration de la défense (ZRD, 42 M€) ou au bénéfice des auto-entrepreneurs (21 M€).
 
 Les dispositifs présentant une dette de l’Etat sont principalement les suivants :
 
- exonérations compensées par crédits budgétaires : travailleurs indépendants dans les DOM (156 M€) ; apprentissage (41 M€), zones franches urbaines (ZFU, 24 M€) ;
+− exonérations compensées par crédits budgétaires : travailleurs indépendants dans les DOM (156 M€) ; apprentissage (41 M€), zones franches urbaines (ZFU, 24 M€) ;
 
- prestations : RSA activité (73 M€), RSA contrats aidés (62 M€), aide médicale de l’Etat (52 M€), allocations aux adultes handicapés (AAH, 39 M€) ;
+− prestations : RSA activité (73 M€), RSA contrats aidés (62 M€), aide médicale de l’Etat (52 M€), allocations aux adultes handicapés (AAH, 39 M€) ;
 
- exonérations compensées par recettes fiscales : exonérations sur les heures supplémentaires et complémentaires (67 M€) ;
+− exonérations compensées par recettes fiscales : exonérations sur les heures supplémentaires et complémentaires (67 M€) ;
 
- dispositifs résiduels : prime de retour à l’emploi pour les bénéficiaires de minimas sociaux (22 M€). ,
+− dispositifs résiduels : prime de retour à l’emploi pour les bénéficiaires de minimas sociaux (22 M€). ,
 
 [^4]: 4 Solde exonérations TEPA et déduction forfaitaire pour les particuliers employeurs.
 

@@ -222,7 +222,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la Sixième chambre de la Cour des comptes, présidée par M. Lejeune, président de chambre, et composée de M. Bessette, Mme Caroli, MM. Chailland, Chastenet de Géry, Descrozailles, Mme Duchêne, MM. Fourrier, Fulachier, Guégano, Guérin, Lassus, Machard, Moguérou, Mosimann, Mmes Régis, Soussia, MM. Stussi, Thomas, Urgin et Vallet, conseillers maîtres.
 
@@ -267,7 +267,7 @@ Cour des comptes composé de Mme Camby, doyenne des présidents de chambre, M. H
 
 Cour des comptes, composé de Mme Carine Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, Mme M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé et M. Glimet, présidentes et présidents de chambre de la Cour, M. Albertini, M. Vught, M. Roux, Mme Daussin-Charpantier et Mme Renet, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1117,7 +1117,7 @@ UNE SITUATION FINANCIÈRE DÉGRADÉE, DES MARGES DE MANŒUVRE À RECONSTITUER
 
 comprise entre 12 et 24 mois d’ici la fin 2026. Cette faculté réduit le risque de financement mais elle ne constitue pas une solution durable à la gestion de la dette sociale.
 
-
+⁂
 
 Le redressement des comptes de la LFSS pour 2026 est fragile. Il est d’ores et déjà affecté d’un risque d’exécution de plus d’1 Md€. Par ailleurs, les comptes sociaux présentent une forte vulnérabilité aux chocs macro-économiques, dans un contexte de forte incertitude géopolitique, et la question du financement de la sécurité sociale à moyen terme reste posée.
 

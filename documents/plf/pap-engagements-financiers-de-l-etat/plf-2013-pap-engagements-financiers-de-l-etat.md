@@ -3265,7 +3265,7 @@ S’agissant des primes PEL, la méthode retenue pour la prévision de dépense 
 
 #### Pour les générations de PEL ante 2002 (chaque PEL clôturé donnant lieu au versement d’une prime) :
 
-        
+( )( )( ) [ ] ∑ ⋅ ⋅
 
 Génération la de Moyenne Prime Génération la de PEL de Stock Génération par fermetures de %
 
@@ -3273,7 +3273,7 @@ Génération
 
 #### Pour les générations de PEL post 2002 (seuls les PEL clôturés donnant lieu à un prêt autorisent le versement d’une prime) :
 
-         
+( )( ) ( ) [ ] ∑ ⋅ ⋅
 
 Génération la de Moyenne Prime . ) Génération par prêt en ation transform de (% Génération la de PEL de Stock Génération par fermetures de %
 

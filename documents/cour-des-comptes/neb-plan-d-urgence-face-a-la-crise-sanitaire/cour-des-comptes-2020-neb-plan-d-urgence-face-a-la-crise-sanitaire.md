@@ -1037,7 +1037,7 @@ La création du programme s’est accompagnée, comme le prévoit la LOLF, d’o
 
 Les objectifs et indicateurs retenus lors de la création du programme sont les suivants :
 
- objectif 1 : assurer la mise en œuvre rapide du fonds de solidarité aux entreprises :
+• objectif 1 : assurer la mise en œuvre rapide du fonds de solidarité aux entreprises :
 
 - taux de consommation des AE au 30/06/2020 et au 30/09/2020 ;
 
@@ -1168,18 +1168,18 @@ Comme explicité dans la note d’exécution budgétaire consacrée au CAS PFE36
 
 Le volet de performance de ce programme s’articule autour de deux objectifs ayant chacun deux indicateurs :
 
--Objectif 1 : Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques  Indicateur 1.1 : Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du CAS PFE
+-Objectif 1 : Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques ▪ Indicateur 1.1 : Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du CAS PFE
 
 [^37]: 37 Correspondant à l’augmentation de la valeur nominale de chacune des 10 000 000 actions de 100 euros à 505 euros. 38 Le communiqué de presse d’EDF annonçant l’opération ne mentionne à aucun moment la crise, mais inscrit cette opération comme une étape clé dans la stratégie Cap 2030 d’EDF, dans la suite des émissions de Green bonds réalisées depuis 2013.
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 55 -->
 
- Indicateur 1.2 Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
+▪ Indicateur 1.2 Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
 Les deux indicateurs de cet objectif ont en commun de s’inscrire dans la durée, voire même de survivre à l’éventuelle suppression du programme 358. En effet, par construction, il n’est pas possible d’anticiper quand aura lieu la cession des titres acquis dans le cadre des opérations de crise. S’ils devaient perdurer au-delà de la durée de vie du programme 358, ils pourraient être intégrés à la mesure de la performance du programme 731 du CAS PFE. La direction du budget s’est dite favorable à l’intégration de ces indicateurs au sein de la maquette de performance du CAS PFE, une fois la mission Plan d’urgence éteinte.
 
--Objectif 2 : Contribuer au redressement économique et financier des entreprises stratégiques les plus affectées par la crise sanitaire  Indicateur 2.1 : Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État.  Indicateur 2.2 : Maîtrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres).
+-Objectif 2 : Contribuer au redressement économique et financier des entreprises stratégiques les plus affectées par la crise sanitaire ▪ Indicateur 2.1 : Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État. ▪ Indicateur 2.2 : Maîtrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres).
 
 Ce deuxième indicateur, renseigné dans les RAP 2021, compare le ratio de dette nette sur les capitaux propres avant et après l’intervention de l’État. En revanche, pour des questions de confidentialité, il est global entre toutes les entreprises soutenues et n’a donc pas, en lui-même, de valeur normative et ne reflète pas la diversité des situations ni la diversité des origines de l’aide d’urgence.
 

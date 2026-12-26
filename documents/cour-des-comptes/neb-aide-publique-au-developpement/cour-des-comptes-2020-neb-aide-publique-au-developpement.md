@@ -452,22 +452,22 @@ Source : Ministère de l'économie, des finances et de la relance.
 
 S’agissant du programme 209, les crédits exécutés ont dépassé l’enveloppe des crédits ouverts en LFI en raison des engagements pris par la France lors de la conférence des donateurs du 4 mai 2020 pour lutter contre la pandémie de Covid19, de la reconduction de l’aide humanitaire en Syrie et de la compensation via le programme 209 du manque à gagner sur les recettes de TSBA (-102,2 M€ soit près de 49 % du montant total) et pour honorer les engagements programmés sur le FSD. Le programme a ainsi bénéficié de crédits supplémentaires selon les canaux budgétaires suivants :
 
-Dégel de l’intégralité de la réserve du programme 209: 106,9 M€ en
+•Dégel de l’intégralité de la réserve du programme 209: 106,9 M€ en
 
 AE et 78,8 M€ en CP.
 
-Décret de virement en provenance des programmes 105, 151 et 185
+•Décret de virement en provenance des programmes 105, 151 et 185
 
 : 20,3 M€ en AE et 21,4 M€ en CP.
 
-Décret de transfert en provenance du programme 110 : 11,5 M€ en
+•Décret de transfert en provenance du programme 110 : 11,5 M€ en
 
 AE et 13,4 M€ en CP.
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 27 -->
 
-Ouverture de crédits en LFR 4 afin de compenser la baisse du
+•Ouverture de crédits en LFR 4 afin de compenser la baisse du
 
 produit de la TSBA liée à la crise économique et sanitaire: 41,3 M€ en CP.
 
@@ -479,13 +479,13 @@ Un montant de 410,6 M€ d’AE a été annulé en loi de finances rectificative
 
 Les montants votés en LFI 2020, soit 4 464,3 M€ en autorisations d’engagement (AE) et 1 136,8 M€ en crédits de paiement (CP), ont été complétés par des reports de 2019 à 2020 à hauteur de 109,17 M€ en AE suite à des engagements reportés :
 
-65,26 M€ au titre de la dette de la Somalie en raison de la situation
+•65,26 M€ au titre de la dette de la Somalie en raison de la situation
 
 du pays ;
 
-43,1 M€ concernant le Fonds vert pour le climat ;
+•43,1 M€ concernant le Fonds vert pour le climat ;
 
-0,81 M€ concernant la contribution au Fonds fiduciaire dédié à la
+•0,81 M€ concernant la contribution au Fonds fiduciaire dédié à la
 
 lutte contre le blanchiment de capitaux et le financement du terrorisme (LBC-FT).
 
@@ -504,15 +504,15 @@ Programme 110
 
 Pour répondre à la demande des pays les plus pauvres affectés par la crise sanitaire, dans le cadre de l’initiative « Covid-19 – Santé en commun » de l’AFD, les crédits alloués aux aides budgétaires globales (ABG) ont été augmentés, leur montant passant de 60 à 80,7 M€ en AE=CP. Cette hausse de 20,7 M€ a été financée notamment par redéploiement de crédits de paiement (CP) :
 
-report à 2021/2022 d’une partie des CP de l’initiative DRM
+•report à 2021/2022 d’une partie des CP de l’initiative DRM
 
 bilatérale14 (4,5 M€) ;
 
-décalage du calendrier de paiement de la contribution au fonds
+•décalage du calendrier de paiement de la contribution au fonds
 
 EGPS de la Banque mondiale15 (1 M€ de CP libérés en 2020) ;
 
-report à 2022 du versement correspondant au coût de la
+•report à 2022 du versement correspondant au coût de la
 
 compensation de la contribution française au Fonds africain de développement (4 M€), ainsi que d’une partie des CP prévus pour les initiatives DRM multilatérales (1,5 M€) et bilatérales (3 M€), pour les initiatives G7 pour l’inclusion financière des femmes (1,5 M€) et pour l’initiative AFAWA16 (3 M€) ;
 
@@ -521,7 +521,7 @@ compensation de la contribution française au Fonds africain de développement (
 <!-- p. 29 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 29 -->
 
-Diminution des crédits de paiement des bonifications des prêts aux
+•Diminution des crédits de paiement des bonifications des prêts aux
 
 Etats étrangers.
 
@@ -533,21 +533,21 @@ En gestion, la crise sanitaire a modifié la programmation initialement prévue.
 
 La participation de la France à la mise en œuvre du plan ACT-A en réponse à la crise sanitaire a été décidée en mai 2020 par le président de la République. Il vise à accélérer l’accès aux outils de lutte contre la COVID-19. Il est prévu de verser 560 M€ sur la période 2020-2022 via plusieurs piliers, dont 155 M€ pour la seule année 2020 :
 
-Le pilier OMS (50 M€, dont 25 M€ versés en 2020).
+•Le pilier OMS (50 M€, dont 25 M€ versés en 2020).
 
-Le pilier « santé en commun » de l’AFD (150 M€ financés sur le
+•Le pilier « santé en commun » de l’AFD (150 M€ financés sur le
 
 programme 209 à hauteur de 70 M€) et des projets bilatéraux (50 M€ sur le programme 209).
 
-Le pilier Unitaid (10 M€ versés en 2020).
+•Le pilier Unitaid (10 M€ versés en 2020).
 
 La crise sanitaire a entrainé une autre réponse d’envergure via le versement de cinq contributions :
 
-trois contributions en vue du soutien des peuples autochtones dans
+•trois contributions en vue du soutien des peuples autochtones dans
 
 la lutte contre le COVID-19 en Amazonie ( une contribution d’1,5 M€ au bénéfice de l’organisation Conservation International, une contribution d’1,8 M€ pour la Rainforest Foundation et une contribution de 3,2 M€ en faveur de l’Ambassade de Brasília pour l’acheminement d’assistance technique aux peuples autochtones en Amazonie au titre de la réponse au COVID-19.
 
-un versement complémentaire de 2 M€ à l’Institut Pasteur afin
+•un versement complémentaire de 2 M€ à l’Institut Pasteur afin
 
 d’appuyer ses actions en Afrique en réponse à la crise du COVID-19 ;
 
@@ -604,42 +604,42 @@ Les crédits non consommés au 31/12/2020 s’élèvent à 318,77 M€ en AE et 
 
 Ce reliquat est principalement dû :
 
-au report à 2021 (du fait des retards dans les négociations de
+•au report à 2021 (du fait des retards dans les négociations de
 
 l’accord) de la contribution relative à l’initiative pour favoriser l’accès des femmes au financement en Afrique, baptisé AFAWA (Affirmative Finance Action for Women in Africa) pour 45 M€ en AE et 6 M€ en CP.
 
-à une baisse du besoin de financement des bonifications des prêts de
+•à une baisse du besoin de financement des bonifications des prêts de
 
 l’Agence française de développement (AFD) aux États étrangers liée à un environnement de taux très bas pour 246,4 M€ en AE.
 
-aux économies réalisées lors de la négociation de la nouvelle
+•aux économies réalisées lors de la négociation de la nouvelle
 
 contribution au Fonds asiatique de développement (FAsD) intervenue en fin d’année 2020 pour 5,2 M€ en AE.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-à une consommation moins élevée qu’attendue, en AE et en CP, sur
+•à une consommation moins élevée qu’attendue, en AE et en CP, sur
 
 la rémunération des opérateurs des prêts et dons du Trésor (Natixis notamment), sur les évaluations préalables et appui au montage de projets financés principalement par des prêts du Trésor et sur le Fonds d’étude et d’aide au secteur privé (FASEP) pour environ 1 M€ en AE et 0,9 M€ en CP.
 
-au report à 2021 de la contribution à des fonds fiduciaires dédiés à
+•au report à 2021 de la contribution à des fonds fiduciaires dédiés à
 
 la lutte contre les juridictions non coopératives de type GAFI pour 0,15 M€ en AE et 0,05 M€ en CP.
 
-au report à 2021 de certaines évaluations relevant de l’aide publique
+•au report à 2021 de certaines évaluations relevant de l’aide publique
 
 au développement suite à des retards dans l’exécution des marchés pour 0,3 M€ en AE et 0,3 M€ en CP ;
 
-au décalage à 2022 de notre engagement pour AFRITAC Ouest pour
+•au décalage à 2022 de notre engagement pour AFRITAC Ouest pour
 
 3,7 M€ ;
 
-au report à 2021 de la contribution relative aux initiatives en faveur
+•au report à 2021 de la contribution relative aux initiatives en faveur
 
 des femmes (inclusion financière des femmes) pour 6 M€ en AE ;
 
-Au report à 2021 des contributions relatives aux mobilisations des
+•Au report à 2021 des contributions relatives aux mobilisations des
 
 ressources intérieures pour 2,5 M€ en AE.
 
@@ -672,11 +672,11 @@ S’agissant du programme 110, ces évolutions ont réduit les besoins de :
 
 En ce qui concerne le programme 209, les sur-calibrages de crédits en 2020 se justifient par les conséquences de la crise sanitaire :
 
-le report de plusieurs sommets et conférences internationaux : le
+•le report de plusieurs sommets et conférences internationaux : le
 
 Forum Génération Egalité (6,5 M€), le sommet Afrique-France (0,7 M€ libérés sur une enveloppe de 1,5 M€ car des dépenses avaient déjà été payées avant la suspension du sommet), le congrès mondial de l’UICN (4 M€ uniquement en CP, les AE ayant déjà été versées l’année passée pour passer les marchés).
 
-afin de  limiter les effets économiques de la crise sanitaire dans les
+•afin de  limiter les effets économiques de la crise sanitaire dans les
 
 pays pauvres, un moratoire sur le remboursement de la dette a été décidé, ce qui a réduit une grande partie de l’enveloppe des C2D (42,4 M€ en prenant en compte la rémunération versée à l’AFD au titre des C2D).
 
@@ -693,60 +693,60 @@ Sur les 1 970 M€ ouverts en LFI en CP et 2 673,4 M€ en AE (hors T2) les dép
 
 Dans le détail, les dépenses dépendant de décisions politiques sont les suivantes :
 
-les dépenses résultant de la signature d’accords internationaux
+•les dépenses résultant de la signature d’accords internationaux
 
 (983,9 M€ en AE et 906,2 M€ en CP) : la contribution française versée au FED (842,4 M€) ; les engagements liés aux C2D (40,9 M€) ; la contribution obligatoire versée à l’OIF (15,9 M€) ; le loyer de la Maison de la Francophonie (84,7 M€ en AE – exceptionnellement - et 7 M€ en CP).
 
-Les subventions et rémunérations destinées aux opérateurs (136,2
+•Les subventions et rémunérations destinées aux opérateurs (136,2
 
 M€ en AE=CP) : subvention à Expertise France (36,8 M€), Canal France International (7,6 M€), France Volontaires (10,8 M€) et la rémunération de l’AFD (81 M€).
 
 Les autres dépenses résultent des engagements du CICID (1 553,2 M€ en AE et 927,4 M€ en CP) ou post-CICID et sont donc peu pilotables :
 
-les contributions volontaires aux Nations Unies (133 M€ en
+•les contributions volontaires aux Nations Unies (133 M€ en
 
 AE=CP), notamment la part humanitaire de celles-ci qui contribue à la trajectoire haussière de l’aide humanitaire d’ici à 2022 ;
 
-les autres contributions volontaires pour abonder des fonds
+•les autres contributions volontaires pour abonder des fonds
 
 verticaux tels que le PME, Fonds Mukwege, Initiative Afawa (97,3 M€) ;
 
-le soutien au programme des Jeunes Experts Associés (3,3 M€) ;
+•le soutien au programme des Jeunes Experts Associés (3,3 M€) ;
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 35 -->
 
-les contributions volontaires à la Francophonie, hors part obligatoire
+•les contributions volontaires à la Francophonie, hors part obligatoire
 
 versée à l’OIF (32 M€ en AE=CP) ;
 
-Gestion et sortie de crise, notamment pour atteindre l’objectif de
+•Gestion et sortie de crise, notamment pour atteindre l’objectif de
 
 consacrer un montant de 500 M€ à l’aide humanitaire d’ici à 2022 (150,5 M€) ;
 
-Coopération décentralisée, pour atteindre l’objectif CICID de
+•Coopération décentralisée, pour atteindre l’objectif CICID de
 
 doubler les fonds transitant par la coopération décentralisée (11,5 M€) ;
 
-Volontariat (11,1 M€, soit le reliquat après déduction des crédits
+•Volontariat (11,1 M€, soit le reliquat après déduction des crédits
 
 versés à France Volontaires) ;
 
-Aide-projet (1 010 M€ en AE et 393,5 M€ en CP), pour concrétiser
+•Aide-projet (1 010 M€ en AE et 393,5 M€ en CP), pour concrétiser
 
 l’objectif de privilégier la composante en don de l’APD française ;
 
-FSPI (60 M€) ;
+•FSPI (60 M€) ;
 
-Moyens attribués aux établissements partenaires : CIRAD et Institut
+•Moyens attribués aux établissements partenaires : CIRAD et Institut
 
 Pasteur (3 M€) ;
 
-Partenariat en matière d’objectifs du développement durable (38,5
+•Partenariat en matière d’objectifs du développement durable (38,5
 
 M€ en AE et 29,2 M€ en CP) ;
 
-Fonds Pacifique (3 M€).
+•Fonds Pacifique (3 M€).
 
 En définitive, même si le poids des dépenses obligatoires devrait se réduire à terme avec l’intégration du FED dans le nouveau mécanisme que sera l’Instrument de voisinage, de développement et de coopération internationale (NDICI), les décaissements sur le volet bilatéral, via le don-projet, en augmentation significative depuis 2019, ainsi que les engagements pris sur les contributions multilatérales ont pour effet d’augmenter les engagements portés par le programme de façon significative au-delà de 2022 et de contraindre davantage la gestion du programme.
 
@@ -1100,11 +1100,11 @@ Par ailleurs, pour les années à venir, la mission APD est sur une trajectoire 
 
 Le tendanciel à moyen et long termes des principales dépenses de la mission dépend :
 
-des engagements juridiques nationaux et internationaux de l’État en
+•des engagements juridiques nationaux et internationaux de l’État en
 
 matière d’aide publique au développement. Ceux-ci incluent les engagements de contribution de la France aux organisations multilatérales de développement ou, au plan national, les prêts passés de l’AFD, générateurs de demandes de crédits de bonification
 
-des annonces et des engagements politiques de l’État, comme l’annonce
+•des annonces et des engagements politiques de l’État, comme l’annonce
 
 du Président de la République d’augmenter de 4 Md€ les interventions en prêt de l’Agence française de développement (AFD) entre 2015 et 2020 ; l’objectif, annoncé en 2017 par le président de la République, de porter l’APD française à 0,55% du revenu national brut d’ici 2022 ; et lors du sommet du G7 à Biarritz, de doubler la contribution au Fonds vert pour le climat et d’accroître l’action de la France en faveur de l’entreprenariat des femmes en Afrique et de la mobilisation des ressources intérieures dans les pays en développement.
 
@@ -1117,7 +1117,7 @@ L’estimation actualisée au 31/12/2020 des CP au-delà de 2023 sur AE antérie
 
 Sur le programme 110, le contrôleur budgétaire et comptable ministériel a émis un avis favorable avec quelques points d’attention :
 
-La programmation en AE est très nettement inférieure à la ressource
+•La programmation en AE est très nettement inférieure à la ressource
 
 malgré les nouvelles dépenses portées sur le programme. Elle est expliquée par l’évolution très favorable des marchés. En CP, la programmation est déficitaire.
 
@@ -1224,15 +1224,15 @@ Le montant des charges à payer du programme 110 d’un montant de 11,8 M€ cor
 
 En revanche, les charges à payer au 31 décembre 2020 sont en diminution avec un montant de 7,9 M€. Elles correspondent aux éléments suivants :
 
-Des bonifications des prêts accordés à des états étrangers pour la
+•Des bonifications des prêts accordés à des états étrangers pour la
 
 partie du 4ème trimestre 2020 pour un montant 7,9 M€ n’ayant pu être payées en raison de crédits de paiement insuffisants, suite au transfert de crédit du programme 110 vers le programme 209 pour 13,4 M€ en CP.
 
-Des évaluations préalables et missions d’appui aux projets financés
+•Des évaluations préalables et missions d’appui aux projets financés
 
 par des prêts du Trésor pour 15 064 €.
 
-Une rémunération relative à une commission AFD pour 281 €.
+•Une rémunération relative à une commission AFD pour 281 €.
 
 Les factures à venir et à payer pour ces dossiers devront être financées prioritairement sur les crédits programmés lors du PLF 2021 qui n’en tiennent pas compte.
 
@@ -1337,15 +1337,15 @@ Le renforcement de l'efficacité des politiques d’aide publique au développem
 
 Trois indicateurs ont été retenus pour cet objectif :
 
-le premier vise à apprécier l'effet de levier de l'Agence française de
+•le premier vise à apprécier l'effet de levier de l'Agence française de
 
 développement (AFD) dans son activité de prêt aux pays en développement. Cet indicateur remplace l’ancien indicateur d’effet de levier et mesure l'impact en APD des bonifications apportées à l’AFD pour prêter aux pays en développement. L’OCDE a fait évoluer sa méthodologie de calcul de l’APD générée par des prêts pour mieux prendre en compte les différences de situations financières entre contreparties bénéficiaires et diminuer l’incitation à octroyer d’importants montants à des pays émergents plutôt que des montants plus faibles et plus bonifiés à des contreparties plus fragiles. L’ancien indicateur d’effet de levier correspondait à une comptabilisation de l’APD uniquement basée sur le volume. Ce nouvel indicateur est plus vulnérable à des facteurs exogènes comme les taux d’intérêts.
 
-Le deuxième analyse la capacité des banques multilatérales et de
+•Le deuxième analyse la capacité des banques multilatérales et de
 
 développement et des fonds multilatéraux à mener des projets de qualité.
 
-Le troisième vise à quantifier les frais de gestion de l’aide
+•Le troisième vise à quantifier les frais de gestion de l’aide
 
 multilatérale.
 
@@ -1366,21 +1366,21 @@ Les cibles des indicateurs fixées dans le PAP 2020 sont en lignes avec les cibl
 
 Le Comité interministériel pour la coopération internationale et le développement (CICID) a fixé des cibles de priorités stratégiques, géographiques et sectorielles pour la politique française d’aide au développement. Les objectifs pour l’action de l’État (non-exclusifs au programme 110) sont les suivants :
 
-Réorienter des moyens additionnels vers le bilatéral : deux-tiers des
+•Réorienter des moyens additionnels vers le bilatéral : deux-tiers des
 
 nouveaux engagements en cumulé d’ici 2022 pour le bilatéral.
 
-Concentrer sur les 19 pays les moins avancés (PMA) prioritaires, 50
+•Concentrer sur les 19 pays les moins avancés (PMA) prioritaires, 50
 
 % de l’effort en subvention de l’État et 2/3 des subventions mises en œuvre par l’AFD (hors délégation et assistance technique).
 
-Concentrer sur l’Afrique et la Méditerranée, 75 % de l’effort
+•Concentrer sur l’Afrique et la Méditerranée, 75 % de l’effort
 
 financier de l’État en subventions et prêts (hors annulations de dette) et 85% de l’effort financier de l’État transitant par l’AFD.
 
-50% d’actions à co-bénéfice climat de l’AFD.
+•50% d’actions à co-bénéfice climat de l’AFD.
 
-50% des projets de l’AFD ayant un objectif genre principal ou
+•50% des projets de l’AFD ayant un objectif genre principal ou
 
 significatif.
 
@@ -1425,11 +1425,11 @@ L’envoi d’une lettre annuelle d’objectifs au DG de l’AFD est bien prévu
 
 Les indicateurs du COM 2020 – 2022 permettant de mesurer les résultats des actions de l’Agence sont :
 
-quatre indicateurs de résultats liés à différents secteurs prioritaires
+•quatre indicateurs de résultats liés à différents secteurs prioritaires
 
 de la politique française de développement : amélioration des versements cumulés en année n+1 des projets Minka (crises et fragilité), tonnes de CO2 équivalent évitées (climat) ; superficies bénéficiant de programmes de conservation/restauration (biodiversité) ; nombre de filles scolarisées au primaire et au premier niveau du secondaire (éducation et égalité femmes-hommes).
 
-Plusieurs autres indicateurs améliorant indirectement mais
+•Plusieurs autres indicateurs améliorant indirectement mais
 
 structurellement le pilotage de l’AFD par les résultats : élaboration d’une méthodologie d’analyse « développement durable des projets » élargie à l’ensemble des entités du groupe AFD, présentation annuelle à partir de 2021 d’un bilan climat du groupe AFD (dont la méthodologie finale permettra un bilan carbone « net » du portefeuille de l’AFD en 2022), part (en nombre de projets) des projets de l’AFD évalués.
 

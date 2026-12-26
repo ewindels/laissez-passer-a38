@@ -732,23 +732,23 @@ Tableau n° 12 : évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2023 | Montant 2024 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Transport et déplacements | 44,5 | 65,92 | 48,13 % |  |
-|  | Immobilier | 791,8 | 804,93 | 1,66 % |  |
-|  | dont énergie, fluides | 135,7 | 128,17 | -5,55 % |  |
-| › P 152 | Alimentation Gend. Mobile | 47,6 | 79,12 | 66,21 % |  |
-|  | Transport et déplacements Gend. Mobile | 57,8 | 180,89 | 212,95 % |  |
-|  | Carburant | 79,2 | 70,49 | -10,99 % |  |
-|  | Réservations hôtels | 81,6 | 267,09 | 227,32 % |  |
-|  | Alimentation CRS | 13,6 | 15,53 | 14,19 % |  |
+|  | Transport et déplacements | 44,5 | 65,92 | 48,13 % | ↗ |
+|  | Immobilier | 791,8 | 804,93 | 1,66 % | ↗ |
+|  | dont énergie, fluides | 135,7 | 128,17 | -5,55 % | ↘ |
+| › P 152 | Alimentation Gend. Mobile | 47,6 | 79,12 | 66,21 % | ↗ |
+|  | Transport et déplacements Gend. Mobile | 57,8 | 180,89 | 212,95 % | ↗ |
+|  | Carburant | 79,2 | 70,49 | -10,99 % | ↘ |
+|  | Réservations hôtels | 81,6 | 267,09 | 227,32 % | ↗ |
+|  | Alimentation CRS | 13,6 | 15,53 | 14,19 % | ↗ |
 | › P 176 | Carburant | 73 | 72,02 | -1,34 % | ≈ |
-|  | Immobilier | 326,9 | 303,31 | -7,22 % |  |
-|  | Dont énergie, fluides | 82,9 | 73,85 | -10,92 % |  |
-|  | Transport et déplacement | 102,6 | 122,38 | 19,28 % |  |
-|  | MCO Avions | 40,6 | 46,64 | 14,87 % |  |
-|  | Retardant | 5,6 | 3,80 | -32,16 % |  |
-| › P 161 | MCO Hélicoptères | 32 | 38,46 | 20,20 % |  |
+|  | Immobilier | 326,9 | 303,31 | -7,22 % | ↘ |
+|  | Dont énergie, fluides | 82,9 | 73,85 | -10,92 % | ↘ |
+|  | Transport et déplacement | 102,6 | 122,38 | 19,28 % | ↗ |
+|  | MCO Avions | 40,6 | 46,64 | 14,87 % | ↗ |
+|  | Retardant | 5,6 | 3,80 | -32,16 % | ↘ |
+| › P 161 | MCO Hélicoptères | 32 | 38,46 | 20,20 % | ↗ |
 |  | Carburant aéronefs | 16,9 | 17,35 | 2,64 % | ≈ |
-|  | Location bombarbdiers d'eau | 29,6 | 24,39 | -17,59 % |  |
+|  | Location bombarbdiers d'eau | 29,6 | 24,39 | -17,59 % | ↘ |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après Chorus

@@ -909,26 +909,26 @@ Le Rprog a procédé à des ajustements d’ordre technique afin de requalifier 
 
 Parmi les faits marquants de l’exercice 2020, on relève :
 
- Le financement des « start-up » à forte intensité technologique (deep tech), avec les appels à projets de l’action « Intégration des SATT, incubateurs et accélérateurs » à la suite de la publication de l’appel à projet en 2019 dont la sélection se poursuit ;
+• Le financement des « start-up » à forte intensité technologique (deep tech), avec les appels à projets de l’action « Intégration des SATT, incubateurs et accélérateurs » à la suite de la publication de l’appel à projet en 2019 dont la sélection se poursuit ;
 
- L’abondement du fonds « French tech accélération » pour 30 M€ issus de de l’action 04 « Adaptation et qualification de la main d'œuvre » dotée de 30 M€ en LFI 2020 pour son volet « Ingénierie de formation » opéré par la Caisse des dépôts et consignations. Tous les CP ont d’ores et déjà été versés en 2018 et 2019 sur le volet « French tech Tremplin » géré par Bpifrance pour un total de 15 M€ ;
+• L’abondement du fonds « French tech accélération » pour 30 M€ issus de de l’action 04 « Adaptation et qualification de la main d'œuvre » dotée de 30 M€ en LFI 2020 pour son volet « Ingénierie de formation » opéré par la Caisse des dépôts et consignations. Tous les CP ont d’ores et déjà été versés en 2018 et 2019 sur le volet « French tech Tremplin » géré par Bpifrance pour un total de 15 M€ ;
 
 [^46]: 46 Décision n°2020-R-ASTRID-01.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 -->
 
- Le financement du plan « Nano 2022 » évoqué infra ;
+• Le financement du plan « Nano 2022 » évoqué infra ;
 
- Le financement du réacteur Jules Horowitz47 qui bénéficie de 600 M€ sur le volet « Nucléaire de demain » au sein de l’action 03 – « Démonstrateurs et territoires d'innovation de grande ambition » ;
+• Le financement du réacteur Jules Horowitz47 qui bénéficie de 600 M€ sur le volet « Nucléaire de demain » au sein de l’action 03 – « Démonstrateurs et territoires d'innovation de grande ambition » ;
 
- Dans le cadre de la crise sanitaire, la création au sein de l’action 02 « Fonds national post-maturation – Frontier Venture » dotée de 500 M€, d’un nouveau volet « French Tech bridge » de 160 M€ destiné à soutenir en capital les start-up françaises à fort potentiel n’arrivant pas à lever des fonds en raison de la situation conjoncturelle, conduisant à des difficultés de trésorerie. Ce troisième volet permet ainsi d’organiser un investissement relais pour passer cette période de crise. Il mobilise des instruments de marché (fonds propres et quasi fonds propres) et a vocation à être provisoire.
+• Dans le cadre de la crise sanitaire, la création au sein de l’action 02 « Fonds national post-maturation – Frontier Venture » dotée de 500 M€, d’un nouveau volet « French Tech bridge » de 160 M€ destiné à soutenir en capital les start-up françaises à fort potentiel n’arrivant pas à lever des fonds en raison de la situation conjoncturelle, conduisant à des difficultés de trésorerie. Ce troisième volet permet ainsi d’organiser un investissement relais pour passer cette période de crise. Il mobilise des instruments de marché (fonds propres et quasi fonds propres) et a vocation à être provisoire.
 
 S’agissant des perspectives 2021, on peut signaler :
 
- La mise en place du plan « Nano 2022 » ;
+• La mise en place du plan « Nano 2022 » ;
 
- La mise en place du fond « French Tech Bridge ».
+• La mise en place du fond « French Tech Bridge ».
 
 Des interrogations persistent sur de possibles phénomènes de substitution.
 
@@ -1098,9 +1098,9 @@ Six fonds sans personnalité juridique (FSPJ) sont recensés au titre du PIA 3. 
 
 Au sein du programme 422 :
 
- Le fonds « intégration des SATT, incubateurs et accélérateurs (fonds FT accélération) » : d’un montant cible de 100 M€, vise à poursuivre l’activité du fonds « French Tech accélération » issu du PIA 2 et géré par Bpifrance, destiné à investir dans des « accélérateurs » de start-up ou des fonds associés. Ce programme offre des services à haute valeur ajoutée aux start-up, leur apportant des moyens « industriels » et parfois financiers pour leur permettre de croître plus vite et de réaliser leur ambition de devenir des champions mondiaux.
+• Le fonds « intégration des SATT, incubateurs et accélérateurs (fonds FT accélération) » : d’un montant cible de 100 M€, vise à poursuivre l’activité du fonds « French Tech accélération » issu du PIA 2 et géré par Bpifrance, destiné à investir dans des « accélérateurs » de start-up ou des fonds associés. Ce programme offre des services à haute valeur ajoutée aux start-up, leur apportant des moyens « industriels » et parfois financiers pour leur permettre de croître plus vite et de réaliser leur ambition de devenir des champions mondiaux.
 
- Dans le cadre de l’action 02 du programme 422 du PIA 3 dotée de 500 M€, le « Fonds national post-maturation Frontier venture », porte le fonds « French Tech Seed » constitué sous la forme d’un fonds d’investissement direct créé en juin 2018 et est géré par Bpifrance. Il a vocation à soutenir les start-ups technologiques en phase de post-maturation, notamment des start-ups de la « Deep Tech » de moins de 3 ans. Il repose sur un mécanisme d’apporteurs d’affaires labellisés et un mode de financement industrialisé. Le fonds investit sous forme d’obligations convertibles. Au premier semestre 2020, 82 dossiers d'investissement ont été sélectionnés pour un montant de 21 M€, dont 38 contrats signés à ce stade.
+• Dans le cadre de l’action 02 du programme 422 du PIA 3 dotée de 500 M€, le « Fonds national post-maturation Frontier venture », porte le fonds « French Tech Seed » constitué sous la forme d’un fonds d’investissement direct créé en juin 2018 et est géré par Bpifrance. Il a vocation à soutenir les start-ups technologiques en phase de post-maturation, notamment des start-ups de la « Deep Tech » de moins de 3 ans. Il repose sur un mécanisme d’apporteurs d’affaires labellisés et un mode de financement industrialisé. Le fonds investit sous forme d’obligations convertibles. Au premier semestre 2020, 82 dossiers d'investissement ont été sélectionnés pour un montant de 21 M€, dont 38 contrats signés à ce stade.
 
 [^53]: 53 Les FSPJ sont des véhicules financiers contrôlés par l’État dont la gestion est confiée à des tiers de natures diverses. Ces fonds recouvrent des situations également diverses, mais ont en commun que tout ou partie de leurs recettes ou de leurs dépenses, qui pourraient ou devraient s’exécuter au sein du budget de l’État, ne sont plus retracées entièrement ou fidèlement dans la comptabilité budgétaire.
 
@@ -1109,16 +1109,16 @@ Au sein du programme 422 :
 
 Au sein du programme 423 :
 
- Le fonds MultiCapCroissance n° 2, géré par Bpifrance Investissement, est un fonds de fonds créé en juillet 2018 dans le cadre du PIA 3. Il intervient dans des fonds d’investissement sur le segment du capital innovation notamment ceux visant à investir dans les entreprises du secteur de la santé et des biotechnologies. Il cible des « tickets » moyens importants (supérieurs à 150 M€), afin de consolider l’autonomie de financement du marché et donc de garantir un passage de relais à moyen terme aux acteurs privés. La liquidité apportée doit permettre d’accompagner la croissance d’une entreprise innovante sur plusieurs tours de table, dans les dernières phases préindustrielles de ses produits et dans son expansion commerciale, en France et à l’étranger. A l’instar de son prédécesseur, ce fonds a rencontré un fort succès dès son lancement ce qui a conduit le SGPI à accélérer son rythme de financement pour atteindre dès 2019 une capacité d’investissement totale de 400 M€. Par ailleurs, ce fonds bénéficie d’un renforcement de 200 M€ issus de l’action 09 « Grands défis » du programme 423 pour participer à la mise en œuvre les recommandations du rapport « Financer la quatrième révolution industrielle » remis par Philippe Tibi au Ministre de l’économie et des finances fin juillet 2019 qui préconisait un soutien accru aux sociétés innovantes, à forte composante technologique notamment, à un stade critique de leur développement à savoir dans les dernières levées de fonds privés qui précèdent une éventuelle introduction en bourse. Au 31 décembre 2020, ce fonds a souscrit 275 M€ dans 9 fonds, ces derniers ont investi 742 M€ dans près de 47 sociétés (contre 186 M€ dans 17 sociétés fin 2019). Une nouvelle souscription à hauteur de 100 M€ est intervenue en 2020.
+• Le fonds MultiCapCroissance n° 2, géré par Bpifrance Investissement, est un fonds de fonds créé en juillet 2018 dans le cadre du PIA 3. Il intervient dans des fonds d’investissement sur le segment du capital innovation notamment ceux visant à investir dans les entreprises du secteur de la santé et des biotechnologies. Il cible des « tickets » moyens importants (supérieurs à 150 M€), afin de consolider l’autonomie de financement du marché et donc de garantir un passage de relais à moyen terme aux acteurs privés. La liquidité apportée doit permettre d’accompagner la croissance d’une entreprise innovante sur plusieurs tours de table, dans les dernières phases préindustrielles de ses produits et dans son expansion commerciale, en France et à l’étranger. A l’instar de son prédécesseur, ce fonds a rencontré un fort succès dès son lancement ce qui a conduit le SGPI à accélérer son rythme de financement pour atteindre dès 2019 une capacité d’investissement totale de 400 M€. Par ailleurs, ce fonds bénéficie d’un renforcement de 200 M€ issus de l’action 09 « Grands défis » du programme 423 pour participer à la mise en œuvre les recommandations du rapport « Financer la quatrième révolution industrielle » remis par Philippe Tibi au Ministre de l’économie et des finances fin juillet 2019 qui préconisait un soutien accru aux sociétés innovantes, à forte composante technologique notamment, à un stade critique de leur développement à savoir dans les dernières levées de fonds privés qui précèdent une éventuelle introduction en bourse. Au 31 décembre 2020, ce fonds a souscrit 275 M€ dans 9 fonds, ces derniers ont investi 742 M€ dans près de 47 sociétés (contre 186 M€ dans 17 sociétés fin 2019). Une nouvelle souscription à hauteur de 100 M€ est intervenue en 2020.
 
 Le Fonds « fonds national d'amorçage n° 2 » (FNA2), créé en juin 2018 est géré par Bpifrance Investissement. L’engagement global est de 500 M€. Ce fonds de fonds a pour objet d’investir dans des fonds de capital-amorçage ayant pour objet d'investir dans des entreprises non cotées à fort potentiel de croissance et innovantes, notamment celles qui se créent dans les secteurs de la santé, du numérique et des écotechnologies. Au cours de l’année 2019, le secteur du digital a représenté 44 % des montants investis, celui de la santé 38 % et les technologies propres, 18 %. Au 30 juin 2020, le FNA 2 a souscrit 138 M€ (contre 59 M€ en 2019) dans 7 fonds (Agrinnovation, PSL Innovation Fund, Frst 2, Technocom 3, Pertinence Invest 2, KURMA DIAGNOSTICS 2, ELAIA ALPHA II FUND). Le FNA a fait l’objet d’une nouvelle souscription pour un montant de 100 M€ en 2020.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 -->
 
- Le fonds « accompagnement et transformation des filières – SPI » : ce fonds a vocation à s’inscrire dans la continuité de l’action du PIA « Projets industriels d'avenir - Fonds SPI » destinée à soutenir des projets d’industrialisation de technologies innovantes et visant ainsi à favoriser l’émergence de nouvelles activités industrielles et la valorisation des efforts de R&D portés par les entreprises. Ce fond est doté de 400 M€ après le redéploiement de 100 M€ en AE au sein du programme 423 de l’action 07 « Fonds à l’internationalisation des PME » vers l’action 02 « Accompagnement et transformation des filières – fonds SPI » en LFR 4 afin d’éviter une rupture de financement générée par l’épuisement prochain des capacités du fonds SPI 1.
+• Le fonds « accompagnement et transformation des filières – SPI » : ce fonds a vocation à s’inscrire dans la continuité de l’action du PIA « Projets industriels d'avenir - Fonds SPI » destinée à soutenir des projets d’industrialisation de technologies innovantes et visant ainsi à favoriser l’émergence de nouvelles activités industrielles et la valorisation des efforts de R&D portés par les entreprises. Ce fond est doté de 400 M€ après le redéploiement de 100 M€ en AE au sein du programme 423 de l’action 07 « Fonds à l’internationalisation des PME » vers l’action 02 « Accompagnement et transformation des filières – fonds SPI » en LFR 4 afin d’éviter une rupture de financement générée par l’épuisement prochain des capacités du fonds SPI 1.
 
- Le Fonds « Build up international » (Fonds à l'internationalisation des petites et moyennes entreprises), constitué sous forme de fonds professionnel spécialisé, est géré par Bpifrance Investissements. Ce fonds direct vise à accompagner les prises de position stratégiques des PME et entreprises de taille intermédiaire (ETI) françaises à l'étranger qui souhaitent passer par des acquisitions ciblées ou des projets de création de filiale. L’engagement global visé était de 200 M€, néanmoins, le fonds n’ayant pas trouvé son marché, il sera mis fin de façon anticipée au véhicule d’investissement constitué et doté de 100 M€, les 100 M€ non encore souscrits ont été redéployés en LFR 4 vers le fonds SPI.
+• Le Fonds « Build up international » (Fonds à l'internationalisation des petites et moyennes entreprises), constitué sous forme de fonds professionnel spécialisé, est géré par Bpifrance Investissements. Ce fonds direct vise à accompagner les prises de position stratégiques des PME et entreprises de taille intermédiaire (ETI) françaises à l'étranger qui souhaitent passer par des acquisitions ciblées ou des projets de création de filiale. L’engagement global visé était de 200 M€, néanmoins, le fonds n’ayant pas trouvé son marché, il sera mis fin de façon anticipée au véhicule d’investissement constitué et doté de 100 M€, les 100 M€ non encore souscrits ont été redéployés en LFR 4 vers le fonds SPI.
 
 Dans le cadre de la crise sanitaire, des mesures exceptionnelles de soutien ont été mises en place par le SGPI pour permettre des levées de fonds au sein des programmes 422 et 423.
 
@@ -1129,7 +1129,7 @@ Au sein de l’action 02 « Fonds national post-maturation-Frontier Venture » d
 
 Par ailleurs, une enveloppe d’investissement dédiée à la souveraineté technologique dénommée « French Tech souveraineté » a été lancée au sein de l’action « Grands défis » du programme 423 par l’introduction d’un avenant à la convention du 26 décembre 2019. Elle vise à garantir la souveraineté technologique, en tirant les enseignements de la crise sanitaire liée à la Covid-19 afin de :
 
- - renforcer l’autonomie stratégique sur un nombre donné de technologies d’avenir, en particulier sur la base des marchés clés (hydrogène, santé digitale, cybersécurité, quantique, etc.) ;
+• - renforcer l’autonomie stratégique sur un nombre donné de technologies d’avenir, en particulier sur la base des marchés clés (hydrogène, santé digitale, cybersécurité, quantique, etc.) ;
 
 -sécuriser les futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française.
 
@@ -1412,9 +1412,9 @@ Cour des comptes, Rapport public thématique : Les outils du PIA consacrés à l
 
 Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4 ° de l’article 58 de la LOLF, publié en mai 2018, en particulier :
 
- ses développements relatifs aux PIA (pages 141 à 144) et aux fonds sans personnalité juridique (FSPJ, pages 147 à 156) ;
+• ses développements relatifs aux PIA (pages 141 à 144) et aux fonds sans personnalité juridique (FSPJ, pages 147 à 156) ;
 
- les notes d’exécution budgétaire 2017 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
+• les notes d’exécution budgétaire 2017 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
 
 <!-- p. 81 -->
 <!-- entete-page: 81 -->
@@ -1727,11 +1727,11 @@ Pour la réalisation des opérations visées par la convention, est utilisé le 
 
 Le PIA 4 est doté d’une enveloppe de 20 Md€ sur 5 ans. Ces 20 milliards sont issues de 3 sources de financement :
 
- 16,5 Md€ sont prévus dans la mission « Investissements d’avenir et comme pour le PIA 3, toutes les AE du PIA 4 seront ouvertes dès l’année 2021 et un montant de 2,1 Md€ de CP est proposé dès 2021.
+• 16,5 Md€ sont prévus dans la mission « Investissements d’avenir et comme pour le PIA 3, toutes les AE du PIA 4 seront ouvertes dès l’année 2021 et un montant de 2,1 Md€ de CP est proposé dès 2021.
 
- 3 Md€ seront issus des intérêts générés par les dotations non consommables (DNC) ouvertes dans le cadre des PIA 1&2 et seront mobilisés dans le cadre du volet structurel pour la poursuite du financement structures de l’enseignement supérieur, de la recherche et de sa valorisation (centres d’excellence, IRT, ITE, IHU, RHU…)
+• 3 Md€ seront issus des intérêts générés par les dotations non consommables (DNC) ouvertes dans le cadre des PIA 1&2 et seront mobilisés dans le cadre du volet structurel pour la poursuite du financement structures de l’enseignement supérieur, de la recherche et de sa valorisation (centres d’excellence, IRT, ITE, IHU, RHU…)
 
- 437 M€ seront issus des revenus annuels certains générés par le fonds pour l’innovation et l’industrie (FII). 61
+• 437 M€ seront issus des revenus annuels certains générés par le fonds pour l’innovation et l’industrie (FII). 61
 
 Au sein de cette enveloppe de 20 Md€, toutes sources de financement confondues, le PIA 4 mobilise 11 Md€ dans le cadre du plan de relance, afin d’en accélérer la dynamique d’innovation. A la différence de l’architecture budgétaire qui décline les financements du PIA 4 par outil/action, les crédits des programmes d’investissements, dont les 11 Md€ du PIA 4, intégrés dans la mission Plan de relance, continueront de faire l’objet d’un suivi dans le cadre de la documentation budgétaire spécifique (PAP, RAP et jaunes).
 
@@ -1772,77 +1772,77 @@ S’agissant de ses modalités de budgétisation, le PIA 4 reprend en grande par
 
 En 2020, la liste des conventions mentionnées ci-après s’est accrue de deux convention supplémentaires signées entre l’Etat et BPIfrance
 
- Liste des conventions du PIA 3 entre l’État et les opérateurs
+• Liste des conventions du PIA 3 entre l’État et les opérateurs
 
 Cette annexe retrace les conventions entre l’État et les opérateurs relatives aux actions du PIA 3. Elles sont classées par année d’adoption, et complétées par les éventuels avenants adoptés depuis 2017.
 
-2017  29 décembre 2017, État/CDC, Accélération du développement des écosystèmes d'innovation performants - volet Technologies numériques ; avenant n°1 du 22 mars 2019 (Nano 2022) ; avenant n°2 du 31 décembre 2019
+2017 • 29 décembre 2017, État/CDC, Accélération du développement des écosystèmes d'innovation performants - volet Technologies numériques ; avenant n°1 du 22 mars 2019 (Nano 2022) ; avenant n°2 du 31 décembre 2019
 
- 29 décembre 2017, État/CDC, Territoires d’innovation pédagogique ; avenant n° 1 du 23 avril 2020
+• 29 décembre 2017, État/CDC, Territoires d’innovation pédagogique ; avenant n° 1 du 23 avril 2020
 
- 29 décembre 2017, État/CDC, Sociétés universitaires et de recherche ; avenant n°1 du 6 mars 2019
+• 29 décembre 2017, État/CDC, Sociétés universitaires et de recherche ; avenant n°1 du 6 mars 2019
 
- 29 décembre 2017, État/ANR, Démonstrateurs et territoires d'innovation de grande ambition - volet Nucléaire de demain
+• 29 décembre 2017, État/ANR, Démonstrateurs et territoires d'innovation de grande ambition - volet Nucléaire de demain
 
- 29 décembre 2017, État/ADEME, Démonstrateurs et territoires d'innovation de grande ambition ; avenant n°1 du 11 juillet 2019
+• 29 décembre 2017, État/ADEME, Démonstrateurs et territoires d'innovation de grande ambition ; avenant n°1 du 11 juillet 2019
 
- 29 décembre 2017, État/Bpifrance, Industrie du futur – volet industrie du futur développement de l’offre
+• 29 décembre 2017, État/Bpifrance, Industrie du futur – volet industrie du futur développement de l’offre
 
- 29 décembre, État/CDC, Adaptation et qualification de la main d’œuvre – volet ingénierie de formations professionnelles d’offres d’accompagnement innovantes
+• 29 décembre, État/CDC, Adaptation et qualification de la main d’œuvre – volet ingénierie de formations professionnelles d’offres d’accompagnement innovantes
 
- 28 décembre 2017, État/Bpifrance, Fonds national d'amorçage n° 2 [FNA2]
+• 28 décembre 2017, État/Bpifrance, Fonds national d'amorçage n° 2 [FNA2]
 
- 28 décembre 2017, État/Bpifrance, Fonds national post-maturation Frontier venture, avenant n° 1 du 7 avril 2020, avenant n° 2 du 28 avril 2020, avenant n° 3 du 20 juillet 2020
+• 28 décembre 2017, État/Bpifrance, Fonds national post-maturation Frontier venture, avenant n° 1 du 7 avril 2020, avenant n° 2 du 28 avril 2020, avenant n° 3 du 20 juillet 2020
 
- 28 décembre 2017, État/Bpifrance, Multicap croissance n°2 [MC3]
+• 28 décembre 2017, État/Bpifrance, Multicap croissance n°2 [MC3]
 
 <!-- p. 107 -->
 <!-- entete-page: 107 -->
 
- 22 décembre 2017, État/ANR, Grandes universités de recherche ; avenant n°1 du 4 juillet 2019
+• 22 décembre 2017, État/ANR, Grandes universités de recherche ; avenant n°1 du 4 juillet 2019
 
- 22 décembre 2017, État/ANR, Equipements structurants pour la recherche
+• 22 décembre 2017, État/ANR, Equipements structurants pour la recherche
 
- 15 décembre 2017, État/ADEME, Accélération du développement des écosystèmes d’innovation performants, volet transports et mobilité durable, avenant n° 1 du 27 juillet 2020
+• 15 décembre 2017, État/ADEME, Accélération du développement des écosystèmes d’innovation performants, volet transports et mobilité durable, avenant n° 1 du 27 juillet 2020
 
- 29 novembre 2017, État/CDC, Fonds à l’internationalisation des PME ; avenant n°1 du 18 avril 2019
+• 29 novembre 2017, État/CDC, Fonds à l’internationalisation des PME ; avenant n°1 du 18 avril 2019
 
- 21 septembre 2017, État/ANR, Programmes prioritaires de recherche
+• 21 septembre 2017, État/ANR, Programmes prioritaires de recherche
 
- 10 mai 2017, État/CDC, Territoires d’innovation de grande ambition (TIGA), avenant n° 1 du 4 décembre 2019
+• 10 mai 2017, État/CDC, Territoires d’innovation de grande ambition (TIGA), avenant n° 1 du 4 décembre 2019
 
- 4 mai 2017, État/ADEME, Concours d’innovation
+• 4 mai 2017, État/ADEME, Concours d’innovation
 
- 7 avril 2017, État/Bpifrance, Accompagnement et transformation des filières ; avenant n°1 du 16 janvier 2019, avenant n° 2 du 3 août 2020
+• 7 avril 2017, État/Bpifrance, Accompagnement et transformation des filières ; avenant n°1 du 16 janvier 2019, avenant n° 2 du 3 août 2020
 
- 7 avril 2017, État/Bpifrance, Concours d’innovation
+• 7 avril 2017, État/Bpifrance, Concours d’innovation
 
- 21 mars 2017, État/ANR, Instituts hospitalo-universitaires 2
+• 21 mars 2017, État/ANR, Instituts hospitalo-universitaires 2
 
- 28 février 2017, État/ADEME, convention financière ; convention portant avenant du 13 décembre 2018, avenant n°1 du 11 juillet 2019
+• 28 février 2017, État/ADEME, convention financière ; convention portant avenant du 13 décembre 2018, avenant n°1 du 11 juillet 2019
 
- 14 février 2017, État/ANR, Nouveaux cursus à l’université ; avenant n°1 du 2 avril 2019
+• 14 février 2017, État/ANR, Nouveaux cursus à l’université ; avenant n°1 du 2 avril 2019
 
- 14 février 2017, État/ANR, Ecoles universitaires de recherche
+• 14 février 2017, État/ANR, Ecoles universitaires de recherche
 
-2018  2 juillet 2018, État/Bpifrance, Adaptation et qualification de la main-d'œuvre - volet French Tech ticket et diversité ; Convention du 6 septembre 2019 portant avenant n° 1
+2018 • 2 juillet 2018, État/Bpifrance, Adaptation et qualification de la main-d'œuvre - volet French Tech ticket et diversité ; Convention du 6 septembre 2019 portant avenant n° 1
 
- 20 décembre 2018, l'État/Bpifrance, Intégration des SATT, incubateurs et accélérateurs, avenant n° 1 du 9 décembre 2019
+• 20 décembre 2018, l'État/Bpifrance, Intégration des SATT, incubateurs et accélérateurs, avenant n° 1 du 9 décembre 2019
 
 2019
 
 <!-- p. 108 -->
 <!-- entete-page: 108 -->
 
- 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
+• 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
 
- 26 décembre 2019 entre l'Etat et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action : « Grands défis »), avenant 1 du 11 décembre 2020
+• 26 décembre 2019 entre l'Etat et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action : « Grands défis »), avenant 1 du 11 décembre 2020
 
 2020
 
- 7 août 2020, Etat / Bpifrance, action « Accompagnement et transformation des filières » - volet plan « Batteries »)
+• 7 août 2020, Etat / Bpifrance, action « Accompagnement et transformation des filières » - volet plan « Batteries »)
 
- 11 décembre 2020, Etat/ Bpifrance, action « Grands défis » - volet « French Tech Souveraineté ».
+• 11 décembre 2020, Etat/ Bpifrance, action « Grands défis » - volet « French Tech Souveraineté ».
 
 <!-- p. 109 -->
 <!-- entete-page: 109 -->
@@ -2199,7 +2199,7 @@ Ces conventions financières ont été révisées pour tenir compte des nouvelle
 <!-- p. 138 -->
 <!-- entete-page: 138 -->
 
- La convention du 12 juillet 2016 entre l’État et l’ANR sera révisée dans le cadre global de la mise en œuvre du PIA 4.
+• La convention du 12 juillet 2016 entre l’État et l’ANR sera révisée dans le cadre global de la mise en œuvre du PIA 4.
 
 La CDC bénéficie d’un objectif de plafond de frais de gestion défini dans les conventions pour chaque action. Il s’applique à la masse salariale environnée des personnels dédiés par l’établissement à la gestion du PIA. Bpifrance, l’ASP et l’ONERA facturent également des frais de gestion - plafonnés pour l’ensemble des postes de dépenses (personnels et autres frais) définies dans les conventions pour chaque action.
 

@@ -882,10 +882,10 @@ Tableau n° 15 :  Évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2017 | Montant 2018 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-| P 152 | Transport et déplacements | 30,1 | 27,4 | - 9,0 % |  |
-|  | Loyers | 466 | 508,1 | 9,0% |  |
-|  | Énergie, fluides | 62,2 | 82,1 | 32,0% |  |
-|  | Carburant | 45,7 | 54,3 | 18,8% |  |
+| P 152 | Transport et déplacements | 30,1 | 27,4 | - 9,0 % | ↘ |
+|  | Loyers | 466 | 508,1 | 9,0% | ↗ |
+|  | Énergie, fluides | 62,2 | 82,1 | 32,0% | ↗ |
+|  | Carburant | 45,7 | 54,3 | 18,8% | ↗ |
 <!-- /tableau -->
 
 48Le responsable de programme indique que la dette loyer reportée de 2016 à 2017 s’élevait à 53,5 M€ de crédits de paiement et celle reportée de 2017 à 2018 à 75,7 M€ de crédits de paiement. Selon l’avis au programme, la dette loyer s’établissait fin 2017 à près de 110 M€ en autorisation d’engagement et 90 M€ de crédits de paiement.
@@ -896,17 +896,17 @@ Tableau n° 15 :  Évolution de certaines dépenses de fonctionnement
 <!-- tableau id=p042-t189 pages=42 -->
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Alimentation Gend. Mobile | 32,1 | 37,0 | 15,3% |  |
-|  | Transport et déplacements Gend. Mobile | 32,3 | 35,9 | 11,1% |  |
-| › P 176 | Réservations hôtels | 25,5 | 23,4 | -8,2 % |  |
-|  | Alimentation CRS | 14,9 | 13,9 | -6,7 % |  |
-|  | Carburant | 46,4 | 53,4 | 15,1% |  |
-|  | Transport et déplacements | 37,8 | 48,2 | 27,5% |  |
-|  | Énergie, fluides | 42,9 | 44,0 | 2,6% |  |
-| › P 161 | MCO Avions | 46,9 | 35,1 | -25,2 % |  |
-| › | Retardant | 6,6 | 2,0 | -69,7 % |  |
-| › | MCO Hélicoptères | 20,0 | 25,1 | 25,5% |  |
-| › | Carburant aéronefs | 7,5 | 8,4 | 12,0% |  |
+|  | Alimentation Gend. Mobile | 32,1 | 37,0 | 15,3% | ↗ |
+|  | Transport et déplacements Gend. Mobile | 32,3 | 35,9 | 11,1% | ↗ |
+| › P 176 | Réservations hôtels | 25,5 | 23,4 | -8,2 % | ↘ |
+|  | Alimentation CRS | 14,9 | 13,9 | -6,7 % | ↘ |
+|  | Carburant | 46,4 | 53,4 | 15,1% | ↗ |
+|  | Transport et déplacements | 37,8 | 48,2 | 27,5% | ↗ |
+|  | Énergie, fluides | 42,9 | 44,0 | 2,6% | ↗ |
+| › P 161 | MCO Avions | 46,9 | 35,1 | -25,2 % | ↘ |
+| › | Retardant | 6,6 | 2,0 | -69,7 % | ↘ |
+| › | MCO Hélicoptères | 20,0 | 25,1 | 25,5% | ↗ |
+| › | Carburant aéronefs | 7,5 | 8,4 | 12,0% | ↗ |
 <!-- /tableau -->
 
 Source : CHORUS

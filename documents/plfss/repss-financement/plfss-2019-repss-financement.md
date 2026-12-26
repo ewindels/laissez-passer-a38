@@ -3718,11 +3718,11 @@ En 30 ans, le niveau des prélèvements effectifs dont s’acquittent les employ
 
 Ces dernières années, les taux de cotisation ont été modifiés à plusieurs reprises. Concernant les cotisations finançant les quatre branches du régime général de sécurité sociale :
 
- les récentes réformes des retraites ont programmé l’augmentation des taux de cotisations patronales affectées à la
+− les récentes réformes des retraites ont programmé l’augmentation des taux de cotisations patronales affectées à la
 
 branche vieillesse de la Sécurité sociale. Afin de financer l’élargissement des possibilités de départ en retraite à 60 ans (décret du 2 juillet 2012), le taux plafonné a ainsi été progressivement augmenté de 0,25 point entre 2012 et 2016, tandis que le taux déplafonné a augmenté de 0,3 point entre 2013 et 2017 dans le cadre de la réforme des retraites de 2014. La hausse du taux déplafonné vieillesse intervenue au 1er janvier 2014 a toutefois été compensée par une baisse de même ampleur (0,15 point) du taux de cotisation patronale famille ;
 
- le taux moyen de cotisation AT-MP a été relevé de 0,06 point entre 2012 et 2015. A l’inverse, le taux moyen de
+− le taux moyen de cotisation AT-MP a été relevé de 0,06 point entre 2012 et 2015. A l’inverse, le taux moyen de
 
 cotisation AT-MP a diminué de 0,22 point entre 2015 et 2018 tandis que le taux de cotisation patronale de la branche maladie a augmenté de 0,2 point sur cette période.
 
@@ -3732,29 +3732,29 @@ Concernant les autres cotisations et contributions patronales :
 <!-- entete-page: 2 • Objectifs / Résultats -->
 <!-- pied-page: 100 • Programme "Financement" -->
 
- le taux du versement transport a été relevé de 0,1 point au 1er juillet 2013, de 0,15 point au 1er juillet 2015 et de
+− le taux du versement transport a été relevé de 0,1 point au 1er juillet 2013, de 0,15 point au 1er juillet 2015 et de
 
 0,1 point au 1er avril 2017 ;
 
- le taux de cotisation ARRCO a été relevé de 0,08 point en 2014, puis de 0,07 point en 2015 ;
+− le taux de cotisation ARRCO a été relevé de 0,08 point en 2014, puis de 0,07 point en 2015 ;
 
- une contribution de 0,016 % destinée au financement des organisations professionnelles et syndicales a été mise en
+− une contribution de 0,016 % destinée au financement des organisations professionnelles et syndicales a été mise en
 
 place à compter du 1er janvier 2015 ;
 
- la cotisation pénibilité de base de 0,01 % destinée au financement du compte pénibilité, qui avait été mise en place
+− la cotisation pénibilité de base de 0,01 % destinée au financement du compte pénibilité, qui avait été mise en place
 
 au 1er janvier 2017, a été supprimée au 1er janvier 2018 ;
 
- une baisse de 0,6 % de la contribution à la formation professionnelle a été appliquée au 1er janvier 2015 (pour les
+− une baisse de 0,6 % de la contribution à la formation professionnelle a été appliquée au 1er janvier 2015 (pour les
 
 entreprises de plus de 20 salariés) ;
 
-  le taux de cotisation au régime de garantie des salaires (AGS) a en outre diminué de 0,05 point au 1er janvier 2016,
+−  le taux de cotisation au régime de garantie des salaires (AGS) a en outre diminué de 0,05 point au 1er janvier 2016,
 
 puis de 0,05 point supplémentaire au 1er janvier 2017 et au 1er juillet 2017.
 
- le taux de cotisation d’assurance chomage a été augmenté de 0,05 point au 1er octobre 2017.
+− le taux de cotisation d’assurance chomage a été augmenté de 0,05 point au 1er octobre 2017.
 
 La diminution sur longue durée observée résulte principalement de la mise en place depuis 1993 des mesures d’allégement de cotisations patronales de Sécurité sociale sur les bas salaires. Elle a été nettement renforcée avec la mise en place du CICE en 2013 et du pacte de responsabilité à compter de 2015, dont les effets ont largement compensé les hausses de taux évoquées ci-dessus.
 

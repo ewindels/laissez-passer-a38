@@ -552,7 +552,7 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 
 -au programme 146 « Équipement des forces » :
 
- action 6 « Dissuasion », sous-action 23 : « Assurer la crédibilité techniques de la posture - toutes opérations » : opérations relatives aux transmissions stratégiques (notamment les programmes RAMSES III -évolutions, RAMSES IV, Transaero, Transoum, Syderec et les études pour le renouvellement des systèmes de transmissions stratégiques) ;  action 7 « Commandement et maîtrise de l’information » :
+• action 6 « Dissuasion », sous-action 23 : « Assurer la crédibilité techniques de la posture - toutes opérations » : opérations relatives aux transmissions stratégiques (notamment les programmes RAMSES III -évolutions, RAMSES IV, Transaero, Transoum, Syderec et les études pour le renouvellement des systèmes de transmissions stratégiques) ; • action 7 « Commandement et maîtrise de l’information » :
 
 - sous-action 28 « Commander et conduire - Autres opérations » : opérations relatives au positionnement par satellite (notamment le programme OMEGA) ;
 
@@ -572,15 +572,15 @@ IFF NG (identification ami-ennemi air de nouvelle génération contre les action
 
 -au programme 178 « Préparation et emploi des forces » :
 
- action 1 « Planification des moyens et conduite des opérations », sous-action 14 : « Systèmes d’information et de communication » : entretien programmé des matériels hors dissuasion – activité et fonctionnement interarmées (AFAIA)  et direction interarmées des réseaux d’infrastructure et des systèmes d’information de la Défense (DIRISI) ;  action 2 « Préparation des forces terrestres » :
+• action 1 « Planification des moyens et conduite des opérations », sous-action 14 : « Systèmes d’information et de communication » : entretien programmé des matériels hors dissuasion – activité et fonctionnement interarmées (AFAIA)  et direction interarmées des réseaux d’infrastructure et des systèmes d’information de la Défense (DIRISI) ; • action 2 « Préparation des forces terrestres » :
 
 - entretien programmé des matériels hors dissuasion – armée de terre - EPM air ;
 
-- entretien programmé des matériels hors dissuasion – armée de terre - EPM terre ;  action 3 « Préparation des forces navales » :
+- entretien programmé des matériels hors dissuasion – armée de terre - EPM terre ; • action 3 « Préparation des forces navales » :
 
 - entretien programmé des matériels hors dissuasion - marine - EPM air ;
 
-- entretien programmé des matériels hors dissuasion - marine - EPM mer ;  action 4 « Préparation des forces aériennes » :
+- entretien programmé des matériels hors dissuasion - marine - EPM mer ; • action 4 « Préparation des forces aériennes » :
 
 - entretien programmé des matériels hors dissuasion - armée de l’air - EPM air. ACTION n° 02 Interception et traitement des émissions électromagnétiques
 
@@ -630,11 +630,11 @@ Les autorisations d’engagement et crédits de paiement de cette action relève
 
 -au programme 146 « Équipement des forces » :
 
- action 7 « Commandement et maîtrise de l’information » :
+• action 7 « Commandement et maîtrise de l’information » :
 
 - sous-action 24 « Commander et conduire » ; programme « Système de commandement et de conduite des opérations aériennes » (SCCOA), visant à permettre le renouvellement de la composante radar de surveillance au-dessus du territoire métropolitain ;
 
-- sous-action 39 « Renseigner, surveiller, acquérir et reconnaître - Autres opérations » : opérations de renseignement d’origine électromagnétique et de radars de surveillance (notamment CERES, les opérations relevant du ROEM et les programmes C160 Gabriel Rénovation, HAWKEYE Mise à niveau, Rénovation SDCA et MINREM) ;  action 9 « Engagement et combat », sous-action 75 « Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales» : opérations relatives à des matériels de guerre électronique et de détection ;  action 10 « Protection et sauvegarde », sous-action 79 « Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens » : programme d’avions de surveillance maritime (AVSIMAR) et SPATIONAV.
+- sous-action 39 « Renseigner, surveiller, acquérir et reconnaître - Autres opérations » : opérations de renseignement d’origine électromagnétique et de radars de surveillance (notamment CERES, les opérations relevant du ROEM et les programmes C160 Gabriel Rénovation, HAWKEYE Mise à niveau, Rénovation SDCA et MINREM) ; • action 9 « Engagement et combat », sous-action 75 « Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales» : opérations relatives à des matériels de guerre électronique et de détection ; • action 10 « Protection et sauvegarde », sous-action 79 « Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens » : programme d’avions de surveillance maritime (AVSIMAR) et SPATIONAV.
 
 <!-- p. 29 -->
 <!-- entete-page: PROGRAMME 763 -->

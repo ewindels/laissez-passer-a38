@@ -4380,29 +4380,29 @@ Par rapport au point haut de 2013 (10,3 Md€) illustré sur le graphique n°1 i
 
 L’évolution des dépenses de gestion au cours des exercices depuis 2013 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
 
 taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 et en 2019 ;
 
-######  l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
+###### • l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
 
 réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution s’est prolongée sur la première année de la nouvelle période conventionnelle (-4,7% par rapport à 2017).
 
 Le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’État et les caisses nationales mobilisent à cet égard des leviers variés :
 
-######  le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
+###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
 
 #### 2.7 • La gestion administrative
 
 rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
-######  le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
 
 d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
+• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
 
 permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
 
@@ -4410,21 +4410,21 @@ permet des gains de productivité grâce à une automatisation croissante (ex : 
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2019 • 103 -->
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
 
 en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-######  la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
 
 des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression, à fin 2020 au plus tard, des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
-######  la modernisation de la relation avec les usagers et des processus de production, reposant sur la
+###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
 
-dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;  la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
+dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ; • la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
 
 marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres restaurant, la fourniture et acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives est nouvellement mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines du Facility Management et de la flotte automobile à faible émission de CO2.
 
@@ -6105,7 +6105,7 @@ Source : SNIIRAM – EGB. Champ : Régime général hors SLM – France entière
 
 Note de lecture : en 2018, les soins infirmiers le dimanche coûtent à l’assurance maladie obligatoire 135% de ce qu’elle paye en moyenne pour les soins exécutés entre le lundi et le vendredi de la même semaine (hors journée de pont et/ou de réveillon), pour un nombre d’actes égal en moyenne à 75% de ceux exécutés entre le lundi et le vendredi de la même semaine.
 
-Encadré 1  Le lundi de Pentecôte est-il un jour férié comme les autres ? Dans la législation française, le lundi de Pentecôte n’est pas tout à fait un jour férié comme les autres. En effet, celui-ci a fait l’objet de deux mesures modifiant son statut. Dans un premier temps, la loi du 30 juin 2004 instaure une journée de solidarité par an (journée supplémentaire de travail non rémunéré). A défaut d’accord de branche ou d’entreprise, cette journée est positionnée le lundi de Pentecôte. Dans un second temps, la loi du 16 avril 2008 permet à l’employeur de définir unilatéralement les modalités d’accomplissement de la journée de solidarité. Malgré cette latitude laissée aux entreprises, les dépenses d’assurance maladie au titre du lundi de Pentecôte ont atteint un niveau relatif par rapport aux autres jours de la semaine semblable à celui d’un jour férié et chômé classique. En effet, en 2018, l’activité journalière relative du lundi de Pentecôte par rapport à un jour de semaine est supérieure à celui d’un jour férié mais reste dans le même ordre de grandeur quel que soit le poste de dépenses (cf. graphique 2). Graphique 2 ● Activité journalière en 2018 durant le lundi de Pentecôte et les jours fériés, selon le poste de dépense (100% représente l’activité moyenne journalière en semaine)
+Encadré 1 • Le lundi de Pentecôte est-il un jour férié comme les autres ? Dans la législation française, le lundi de Pentecôte n’est pas tout à fait un jour férié comme les autres. En effet, celui-ci a fait l’objet de deux mesures modifiant son statut. Dans un premier temps, la loi du 30 juin 2004 instaure une journée de solidarité par an (journée supplémentaire de travail non rémunéré). A défaut d’accord de branche ou d’entreprise, cette journée est positionnée le lundi de Pentecôte. Dans un second temps, la loi du 16 avril 2008 permet à l’employeur de définir unilatéralement les modalités d’accomplissement de la journée de solidarité. Malgré cette latitude laissée aux entreprises, les dépenses d’assurance maladie au titre du lundi de Pentecôte ont atteint un niveau relatif par rapport aux autres jours de la semaine semblable à celui d’un jour férié et chômé classique. En effet, en 2018, l’activité journalière relative du lundi de Pentecôte par rapport à un jour de semaine est supérieure à celui d’un jour férié mais reste dans le même ordre de grandeur quel que soit le poste de dépenses (cf. graphique 2). Graphique 2 ● Activité journalière en 2018 durant le lundi de Pentecôte et les jours fériés, selon le poste de dépense (100% représente l’activité moyenne journalière en semaine)
 
 #### 3.6 • Les effets calendaires sur les dépenses de soins de ville
 

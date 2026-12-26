@@ -345,21 +345,21 @@ RÉPARTITION EN NOMBRE DE TRAVAUX*
 
 DE CHAUFFAGE
 
-
+•
 
 pompe à chaleur air/eau : 26% poêles à granulés : 19% poêle à bûches : 9% chauffe-eau thermodynamique : 9% chauffage solaire combiné : 4%
 
-
+•
 
 POMPE A CHALEUR AIR/EAU
 
-
+•
 
-
+•
 
 Plus de 58 000
 
-
+•
 
 ###### 0,7% D’AUTRES
 

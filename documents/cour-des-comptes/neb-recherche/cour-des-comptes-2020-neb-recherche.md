@@ -1160,7 +1160,7 @@ La Cour a souhaité apprécier l'engagement des administrations responsables de 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-######  Appréciation des administrations sur la démarche du « budget vert » annexé au PLF 2021
+###### • Appréciation des administrations sur la démarche du « budget vert » annexé au PLF 2021
 
 Le rapport sur l’impact environnemental du budget de l’État précédemment cité estime, que les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 3,4 Md€ de CP en PLF 2021, dont 2 Md€ sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, 0,3 Md€ sur le programme 193 - Recherche spatiale et 1,1 Md€ sur le programme 150 - Formations supérieures et recherche universitaire à rapporter aux 28,47 Md€ de la mission). La synthèse des classifications environnementales du rapport estime ainsi qu'au sein des dépenses « vertes » sont par exemple retenues les études financées par l’ANR sur les milieux et la biodiversité, la dynamique des écosystèmes, la bio économie ou la vie aquatique ; les études réalisées par l’IFREMER sur l’aquaculture, les interactions océan-atmosphère, les milieux ou les énergies marines renouvelables ainsi que les des études et des projets du CNES et de l’ESA portant sur l’observation de la Terre et de l’espace. Le rapport estime par ailleurs que les dépenses liées aux programmes de lanceurs spatiaux ont été comptabilisées comme ayant une incidence négative sur l’environnement. Les dépenses au titre du soutien aux activités nucléaires du CEA sont ainsi considérées comme ayant une incidence à la fois favorable sur l’axe climat et défavorable sur l’axe gestion des déchets.
 
@@ -1857,9 +1857,9 @@ Aussi, les deux dernières lois de finances rectificatives pour 2020 ont partici
 
 Lancé en 2018 pour une durée d'investissement de 5 années, le plan « Nano 2022 » vise à promouvoir la recherche, le développement et l’industrialisation de composants électroniques innovants ainsi qu'à favoriser leur intégration dans le processus d’innovation des filières situées en aval. La direction générale des entreprises est chargée du suivi de ce programme et de la signature des conventions avec les porteurs de projets. Quelques exemples d’application concrète transmis par la DGE permettent de mesurer la portée du plan « Nano 2022 » :
 
- dans le secteur de l’automobile, dont la demande en composants de puissance pour l’électrification du véhicule ainsi qu’en composants intégrant de l’intelligence artificielle est en forte croissance, avec les systèmes d’assistance à la conduite et de sécurité et la perspective à plus long terme du véhicule autonome ;
+• dans le secteur de l’automobile, dont la demande en composants de puissance pour l’électrification du véhicule ainsi qu’en composants intégrant de l’intelligence artificielle est en forte croissance, avec les systèmes d’assistance à la conduite et de sécurité et la perspective à plus long terme du véhicule autonome ;
 
- dans le secteur de l’Internet of Things, et plus généralement des systèmes autonomes et connectés (téléphones, tablettes, ordinateurs portables (laptops), autres objets connectés à usage des particuliers ou des industriels), exigeant des composants de basse
+• dans le secteur de l’Internet of Things, et plus généralement des systèmes autonomes et connectés (téléphones, tablettes, ordinateurs portables (laptops), autres objets connectés à usage des particuliers ou des industriels), exigeant des composants de basse
 
 94 Groupe des écoles nationales d’économie et de statistique.
 
@@ -1868,7 +1868,7 @@ Lancé en 2018 pour une durée d'investissement de 5 années, le plan « Nano 20
 
 ###### consommation, des capteurs et des composants de communication performants pour le développement à venir du réseau 5G ;
 
- dans les secteurs de l’aérospatial et de la défense et le secteur de la sécurité, qui ont des besoins spécifiques sur certains types de composants (composants numériques ASIC et FPGA durcis aux radiations, capteurs infrarouge).
+• dans les secteurs de l’aérospatial et de la défense et le secteur de la sécurité, qui ont des besoins spécifiques sur certains types de composants (composants numériques ASIC et FPGA durcis aux radiations, capteurs infrarouge).
 
 ###### Ces filières avales représentent ainsi le principal levier de croissance pour les commandes en composants électroniques.
 
@@ -2534,9 +2534,9 @@ PIA, que la Cour a déjà critiqués140. Elle avait ainsi estimé que le bilan d
 
 Les grands axes d’intervention du fonds, ont été détaillés dans un rapport gouvernemental relatif FII141, il y apparaît que celui-ci finance 2 ensembles d’actions, également abondées par le programme 192 de la mission MIRES :
 
- Le renforcement de la compétitivité de filières technologiques stratégiques par allocation de 25 M€ par an au Plan « Nano 2022 » formellement mis en place en 2018 pour le développement des nanotechnologies. Le FII y a contribué à hauteur de 50 M€ sur les années 2018 et 2019. Le financement de ce Plan est conjointement assuré avec le PIA 3 et le programme 192 (cf. partie 2.2.6).
+− Le renforcement de la compétitivité de filières technologiques stratégiques par allocation de 25 M€ par an au Plan « Nano 2022 » formellement mis en place en 2018 pour le développement des nanotechnologies. Le FII y a contribué à hauteur de 50 M€ sur les années 2018 et 2019. Le financement de ce Plan est conjointement assuré avec le PIA 3 et le programme 192 (cf. partie 2.2.6).
 
- Le financement du Plan « Batteries » visant à faire émerger en France une filière de production de batteries lithium-ion (cf. partie 2.2.6). Le Plan « Batteries » repose sur le projet porté par la coentreprise entre PSA et SAFT, dénommée « Automotive Cell Company » (ACC). Il doit faire l’objet d’un accompagnement financier de l’État pouvant aller jusqu’à 690 M€ d’ici fin 2022, dont 245 M€ en provenance du FII au titre des années 2018 et 2019.
+− Le financement du Plan « Batteries » visant à faire émerger en France une filière de production de batteries lithium-ion (cf. partie 2.2.6). Le Plan « Batteries » repose sur le projet porté par la coentreprise entre PSA et SAFT, dénommée « Automotive Cell Company » (ACC). Il doit faire l’objet d’un accompagnement financier de l’État pouvant aller jusqu’à 690 M€ d’ici fin 2022, dont 245 M€ en provenance du FII au titre des années 2018 et 2019.
 
 La Cour renouvelle son observation que les actions financées par le FII ne sont pas fondamentalement distinctes des actions soutenues par les crédits budgétaires du programme 192. L’exemple le plus flagrant est donné par le plan « Nano » dont les actions sont cofinancées, sans fléchage particulier des crédits, tant par le programme que par le fonds.
 
@@ -2769,26 +2769,26 @@ Source : Cour des comptes : le PIA 3 est inclus pour deux de ses trois programme
 
 ###### Les publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
- Cour des comptes, Communication à la commission des finances du Sénat, « L’enseignement supérieur en arts plastiques », décembre 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Communication à la commission des finances du Sénat, « L’enseignement supérieur en arts plastiques », décembre 2020, disponible sur www.ccomptes.fr
 
-######  Cour des comptes, Note d’exécution budgétaire 2019 MIRES, disponible sur www.ccomptes.fr
+###### ➢ Cour des comptes, Note d’exécution budgétaire 2019 MIRES, disponible sur www.ccomptes.fr
 
- Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2020, « L’École polytechnique : une stratégie incertaine, une gestion à redresser », février 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2020, « L’École polytechnique : une stratégie incertaine, une gestion à redresser », février 2020, disponible sur www.ccomptes.fr
 
- Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
 
-######  Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
+###### ➢ Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, février 2019, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, février 2019, disponible sur www.ccomptes.fr
 
 <!-- p. 149 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 149 -->
 
- Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
 
 <!-- p. 150 -->
 
@@ -2974,7 +2974,7 @@ L’amendement II-16 prévoit dans un premier temps une majoration de 45 944 €
 
 ###### 3. Les points à relever dans l’évolution de la budgétisation des programmes (mesures tendancielles, mesures nouvelles et économies)
 
-######  Mesures tendancielles :
+###### • Mesures tendancielles :
 
 Programme 150 – Formations supérieures et recherche universitaire : une augmentation  au titre des subventions pour charge de service public (SCSP) des établissements d’enseignement supérieur et de recherche de 72,15 M€ en AE et + 25,43 M€ en AE hors T2, dont 43 M€ afin de financer la poursuite de la mise en œuvre du protocole « parcours professionnels, carrières et rémunération » (PPCR) et + 30 M € en AE et -
 
@@ -2994,7 +2994,7 @@ Concernant le programme 193 – Recherche spatiale, l’évolution tendancielle 
 
 Concernant le programme 142 - Enseignement supérieur et recherche agricole, l’évolution tendancielle de + 2,8M € résulte des coûts supplémentaires engendrés par le glissement-vieillesse-technicité (+ 2,3 M€) et la mise en œuvre du PPCR (+ 0,62 M€).
 
-######  Mesures nouvelles
+###### • Mesures nouvelles
 
 Au titre du programme 150 , les moyens nouveaux (+ 137,4 M€ en AE/CP) sont principalement consacrés à la réforme des études de santé prévue par la loi de santé du 24 juillet 2019, notamment afin d’accompagner les établissements dans la réorganisation de leurs formations, rendue nécessaire par la suppression de la PACES (première année commune des études de santé), à l’augmentation des capacités des filières en tension, à la poursuite de la mise en œuvre du Plan étudiants146 (financement des dispositifs d’accompagnement et de parcours personnalisés en premier cycle, mesures incitatives visant à favoriser l’investissement pédagogique des enseignants chercheurs), ainsi qu’au financement des projets stratégiques présentés dans le cadre du dialogue stratégique et de gestion, conduit à l’automne 2019 avec 80 établissements.
 

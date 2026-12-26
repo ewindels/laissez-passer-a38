@@ -3732,7 +3732,7 @@ montant total de l’enveloppe.
 
 Les principaux projets financés en 2024 sont les suivants :
 
- Pour la Guyane :
+► Pour la Guyane :
 
 - Festival FIFAC volet professionnel 2024 – Porteur du projet : Association du
 
@@ -3759,7 +3759,7 @@ Travessias Amazonicas – Passerelles Amazoniennes – Partenaires engagés :
 
 d’un réseau de coopération à la frontière franco-brésilienne.
 
- Pour La Réunion :
+► Pour La Réunion :
 
 - Le projet de Plateforme chorégraphique Océan Indien / Indian ocean
 
@@ -3808,7 +3808,7 @@ hop à l’instar de ce qui s’est fait pour les Jeux Olympiques 2024) – FCR 
 
 (Maurice et Madagascar). FCR alloué : 6 073 €.
 
- Pour La Martinique :
+► Pour La Martinique :
 
 - Le projet « Signe particuliers… Louve et femme » porté par le groupe de danse contemporaine Christiane Emmanuel. FCR alloué : 35 000 €.
 
@@ -3818,7 +3818,7 @@ hop à l’instar de ce qui s’est fait pour les Jeux Olympiques 2024) – FCR 
 
 recherche. FCR alloué : 30 000 €.
 
- Pour Mayotte :
+► Pour Mayotte :
 
 - Ateliers de formation aux techniques en audiovisuel au sein des centres de
 
@@ -3830,7 +3830,7 @@ de formation dans les métiers de communication (médias et audiovisuels).
 
 FCR alloué : 25 000 €.
 
- Pour Saint-Pierre et Miquelon :
+► Pour Saint-Pierre et Miquelon :
 
 - Fédération des francophones de Terre-Neuve et du Labrador qui a permis
 

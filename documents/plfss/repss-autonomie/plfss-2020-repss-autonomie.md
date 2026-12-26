@@ -1457,9 +1457,9 @@ Qu’il s’agisse des aides techniques, des aménagements du logement ou du vé
 
 Au titre des surcoûts liés aux transports peuvent être pris en compte des surcoûts liés à des transports réguliers, fréquents ou correspondants à un départ annuel en congés. En fonction des types de surcoût (dépense régulière ou dépense ponctuelle), le type de versement de la prestation varie :
 
- des versements ponctuels correspondent majoritairement à des situations où les surcoûts ne sont liés qu’à des départs en congés,
+• des versements ponctuels correspondent majoritairement à des situations où les surcoûts ne sont liés qu’à des départs en congés,
 
- des versements mensuels correspondent aux autres situations (surcoûts liés à des transports fréquents et réguliers avec ou sans surcoûts liés à un départ annuel en congés).
+• des versements mensuels correspondent aux autres situations (surcoûts liés à des transports fréquents et réguliers avec ou sans surcoûts liés à un départ annuel en congés).
 
 Le montant moyen relatif aux aides liées aux surcoûts des frais de transport avec versement mensuels s’élève à 154 € en 2018.
 

@@ -146,7 +146,7 @@ Exécution 2017 LFI 2018 PLF 2019
 AE CP AE CP AE CP
 
 <!-- tableau id=p008-t202 pages=8 -->
-
+
 
 | AGRICULTURE, AGROALIMENTAIRE ET FORÊT |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -184,17 +184,17 @@ Les crédits destinés à l’animation des filières régionales ainsi que les 
 
 Concernant l’action 21, les crédits s’organisent au sein de la sous action 2 « emploi et innovation dans les entreprises agro-alimentaires » et ont 5 destinations principales :
 
-Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC), en remplacement du FRAII. Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations.
+❑Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC), en remplacement du FRAII. Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations.
 
-Animation des pôles de compétitivité (DiNAII-PdC) : La politique des pôles de compétitivité a pour but de faire converger performance économique et dynamique territoriale à travers l'innovation. Le ministère de l’agriculture et de l'alimentation assure le suivi de 12 pôles de compétitivité. La période 2013-2018 constitue la 3ème phase de la politique des pôles de compétitivité. L’accompagnement des PME par les pôles de compétitivité est renforcé dans quatre domaines principaux en lien avec les régions : l’accès au financement privé, l’internationalisation, l’accompagnement stratégique et l’anticipation des besoins en compétences. Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « pôle de compétitivité » (DiNAII-PdC).
+❑Animation des pôles de compétitivité (DiNAII-PdC) : La politique des pôles de compétitivité a pour but de faire converger performance économique et dynamique territoriale à travers l'innovation. Le ministère de l’agriculture et de l'alimentation assure le suivi de 12 pôles de compétitivité. La période 2013-2018 constitue la 3ème phase de la politique des pôles de compétitivité. L’accompagnement des PME par les pôles de compétitivité est renforcé dans quatre domaines principaux en lien avec les régions : l’accès au financement privé, l’internationalisation, l’accompagnement stratégique et l’anticipation des besoins en compétences. Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « pôle de compétitivité » (DiNAII-PdC).
 
-Fonds d'investissement stratégique pour les industries agroalimentaires (FISIAA) : Le ministère de l'agriculture et de l'alimentation MAA a soutenu de 2007 à 2011 la compétitivité des industries alimentaires via le Fonds d’intervention stratégique des industries agroalimentaires (FISIAA). Mises en œuvre sous la forme d'un appel à projets national annuel, les priorités d'intervention concernent la structuration des filières, l'industrialisation d'innovations, et l'amélioration de la qualité. Cette action a trouvé son prolongement dans les appels à projets menés sur 2015-2017 par FranceAgriMer (P3A) dans le cadre, et sur les crédits, du programme d‘investissements d’avenir (PIA). A compter de 2017, la 3e vague du programme d'investissements est lancée.
+❑Fonds d'investissement stratégique pour les industries agroalimentaires (FISIAA) : Le ministère de l'agriculture et de l'alimentation MAA a soutenu de 2007 à 2011 la compétitivité des industries alimentaires via le Fonds d’intervention stratégique des industries agroalimentaires (FISIAA). Mises en œuvre sous la forme d'un appel à projets national annuel, les priorités d'intervention concernent la structuration des filières, l'industrialisation d'innovations, et l'amélioration de la qualité. Cette action a trouvé son prolongement dans les appels à projets menés sur 2015-2017 par FranceAgriMer (P3A) dans le cadre, et sur les crédits, du programme d‘investissements d’avenir (PIA). A compter de 2017, la 3e vague du programme d'investissements est lancée.
 
-Charte nationale de coopération pour le soutien et l’accompagnement des entreprises de la filière alimentaire et leurs salariés : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle a été renouvelée pour une période de deux ans (2017-2018) entre les partenaires sociaux et le Gouvernement (représenté par le Ministre de l’agriculture et de l'alimentation et le ministre du travail). La charte porte en priorité sur les entreprises de moins de 250 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises, car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique.
+❑Charte nationale de coopération pour le soutien et l’accompagnement des entreprises de la filière alimentaire et leurs salariés : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle a été renouvelée pour une période de deux ans (2017-2018) entre les partenaires sociaux et le Gouvernement (représenté par le Ministre de l’agriculture et de l'alimentation et le ministre du travail). La charte porte en priorité sur les entreprises de moins de 250 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises, car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique.
 
-Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 200 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 7 M€. En 2016, ce partenariat, qui relevait antérieurement du programme 142, a été transféré sur le programme 154, désormais programme 149.
+❑Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 200 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 7 M€. En 2016, ce partenariat, qui relevait antérieurement du programme 142, a été transféré sur le programme 154, désormais programme 149.
 
-Création d'un nouveau dispositif Accélérateur PME IAA. BpiFrance dispose aujourd'hui d'un accélérateur transversal pour les PME qui permettent d'accompagner les dirigeants d'entreprises à fort potentiel dans la définition de leur stratégie, l'ouverture du capital, l'internationalisation, le recrutement et la préparation de la transmission. En complément, Bpifrance a mis récemment en place un accélérateur sectoriel aéronautique lancé et financé pour partie par le GIFAS (Groupement des Industries Françaises Aéronautiques et Spatiale). Un accélérateur spécifique pour le secteur agroalimentaire est proposé aux PME de l'agroalimentaire dans le cadre du volet agricole du Grand plan d'investissement (GPI). Une enveloppe budgétaire de 5 M€ sur 5 ans permettrait d’accompagner une cible de 150 PME, à raison de 30 PME par promotion. Concernant l’action 26, les deux transferts en direction des PME se font au sein de la sous action 149-26-12 relative au fonds stratégique de la forêt et du bois. Cette sous action comprend le financement d’investissements forestiers et de la filière bois tournés notamment vers le développement de la desserte forestière, condition essentielle au développement de la filière. Par ailleurs, les crédits sont également destinés aux études et aux recherches visant à favoriser l’adaptation de la production forestière face aux demandes du marché.
+❑Création d'un nouveau dispositif Accélérateur PME IAA. BpiFrance dispose aujourd'hui d'un accélérateur transversal pour les PME qui permettent d'accompagner les dirigeants d'entreprises à fort potentiel dans la définition de leur stratégie, l'ouverture du capital, l'internationalisation, le recrutement et la préparation de la transmission. En complément, Bpifrance a mis récemment en place un accélérateur sectoriel aéronautique lancé et financé pour partie par le GIFAS (Groupement des Industries Françaises Aéronautiques et Spatiale). Un accélérateur spécifique pour le secteur agroalimentaire est proposé aux PME de l'agroalimentaire dans le cadre du volet agricole du Grand plan d'investissement (GPI). Une enveloppe budgétaire de 5 M€ sur 5 ans permettrait d’accompagner une cible de 150 PME, à raison de 30 PME par promotion. Concernant l’action 26, les deux transferts en direction des PME se font au sein de la sous action 149-26-12 relative au fonds stratégique de la forêt et du bois. Cette sous action comprend le financement d’investissements forestiers et de la filière bois tournés notamment vers le développement de la desserte forestière, condition essentielle au développement de la filière. Par ailleurs, les crédits sont également destinés aux études et aux recherches visant à favoriser l’adaptation de la production forestière face aux demandes du marché.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
@@ -243,7 +243,7 @@ Le programme « Impulsion et coordination de la politique d’aménagement du te
 
 Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale et dans une perspective de développement durable, à la réalisation de deux objectifs :
 
-renforcer l’attractivité économique et la compétitivité des territoires ; assurer la cohésion et l’équilibre des territoires et favoriser leur développement. Il est mis en œuvre par les services du Commissariat général à l’égalité des territoires (CGET).
+•renforcer l’attractivité économique et la compétitivité des territoires ; •assurer la cohésion et l’équilibre des territoires et favoriser leur développement. Il est mis en œuvre par les services du Commissariat général à l’égalité des territoires (CGET).
 
 Le CGET participe à l’effort financier de l’État en faveur des PME par le financement de clusters (réseaux innovants spécialisés dans un domaine d’activité économique) à l’aide du fond national d’aménagement et de développement du territoire (FNADT). L’effort consacré aux PME se mesure également par l’attribution de la prime d’aménagement du territoire (PAT). Ces crédits sont portés au sein du programme 112 par l’action 01 « attractivité économique et compétitivité des territoires » et par l’action 02 « développement solidaire et équilibré des territoires ».
 
@@ -253,7 +253,7 @@ La création et la mise en œuvre des politiques de clusters a permis le renforc
 
 Le CGET soutien ainsi les PME, structures très présentes au sein des clusters. Les clusters attirent ces entreprises :
 
- soit par l’intégration à un pôle de grande taille ; dans ce cas, la région a déjà une spécialité sectorielle et les acteurs économiques y adhèrent ;  soit par le regroupement d’une majorité de PME et la création à part entière de pôles de taille moyenne ; dans ce cas,
+• soit par l’intégration à un pôle de grande taille ; dans ce cas, la région a déjà une spécialité sectorielle et les acteurs économiques y adhèrent ; • soit par le regroupement d’une majorité de PME et la création à part entière de pôles de taille moyenne ; dans ce cas,
 
 les PME peuvent impulser une dynamique économique.
 
@@ -414,11 +414,11 @@ Au-delà de son rôle institutionnel en matière de contribution à l'élaborati
 
 Les priorités d’action sont :
 
- l'accompagnement des entreprises. Il se traduit principalement par l’aide financière apportée à l’Institut supérieur
+• l'accompagnement des entreprises. Il se traduit principalement par l’aide financière apportée à l’Institut supérieur
 
 des métiers (ISM) qui assure la formation des élus des chambres de métiers et de l’artisanat et joue un rôle de centre de ressources, de recherche et de développement de l’artisanat. En 2018, par exemple, l’ISM a assuré la mise à jour de ses documents de référence (tableau de bord économique de l’artisanat, tableau de bord de l’apprentissage artisanal) et a réalisé plusieurs études (étude sur la transmission-reprise d’entreprise, tableau de bord économique de l’artisanat, tableau de bord de l’apprentissage) ;
 
- l'information, la sensibilisation et l'orientation des jeunes : il s’agit de valoriser la filière de formation professionnelle
+• l'information, la sensibilisation et l'orientation des jeunes : il s’agit de valoriser la filière de formation professionnelle
 
 en participant au financement d’opérations bénéficiant d’un retentissement national et international : concours « Un des meilleurs ouvriers » et Olympiades des métiers.
 
@@ -526,18 +526,18 @@ Ces travaux s’accompagnent d’activités d’amélioration continue des sites
 
 -après lancement d’un appel à projets par la DGE. La sélection des projets est ensuite effectuée par un comité de pilotage associant les experts de l’administration et des filières industrielles ; - après constatation, en accord avec les professions, de la nécessité de mettre en œuvre une action sectorielle ciblée dans un domaine d’action prioritaire. En 2018, les actions collectives pilotées et mises en œuvre en administration centrale représentent 3,1 M€ en AE et 5 M€ en CP (LFI 2018). Les interventions programmées en 2018 concernent notamment :
 
- l’organisation de la Semaine de l’industrie ;  la transformation numérique des TPE/PME : poursuite de la modernisation du programme « Transition numérique » engagée en 2017. Seront notamment financés le lancement d’une nouvelle marque, la création d’un portail et la mise à jour de contenus, une action partenariale avec les régions et les réseaux partenaires (CCI, etc.) ;  l’appel à projets « Voucher IoT » qui est une expérimentation visant à favoriser la production en France des
+▪ l’organisation de la Semaine de l’industrie ; ▪ la transformation numérique des TPE/PME : poursuite de la modernisation du programme « Transition numérique » engagée en 2017. Seront notamment financés le lancement d’une nouvelle marque, la création d’un portail et la mise à jour de contenus, une action partenariale avec les régions et les réseaux partenaires (CCI, etc.) ; ▪ l’appel à projets « Voucher IoT » qui est une expérimentation visant à favoriser la production en France des
 
-#### objets connectés ;  la participation de PME aux travaux de normalisation européens et internationaux, pour maintenir l’influence de la France dans les différentes instances de normalisation ;  l’accompagnement de sous-traitants de la filière du diesel pour soutenir leur mutation vers d’autres technologies alternatives ;  la mise en place d’une structure d’accompagnement à l’innovation dans le secteur de l’efficacité énergétique dans l’industrie ;  le soutien du programme « Industrie du futur », porté par l’association Alliance pour l’industrie du futur, dont
+#### objets connectés ; ▪ la participation de PME aux travaux de normalisation européens et internationaux, pour maintenir l’influence de la France dans les différentes instances de normalisation ; ▪ l’accompagnement de sous-traitants de la filière du diesel pour soutenir leur mutation vers d’autres technologies alternatives ; ▪ la mise en place d’une structure d’accompagnement à l’innovation dans le secteur de l’efficacité énergétique dans l’industrie ; ▪ le soutien du programme « Industrie du futur », porté par l’association Alliance pour l’industrie du futur, dont
 
 l’objectif est la modernisation de l’outil productif français (3e année) ;
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 23 -->
 
- le projet « Réso », porté par la DIRECCTE Haut-de-France, dont l’objet est de construire un outil
+▪ le projet « Réso », porté par la DIRECCTE Haut-de-France, dont l’objet est de construire un outil
 
-numérique visant à améliorer le partage d’informations sur les entreprises régionales entre les organismes publics concernés - DIRECCTE, maisons de l’Emploi, réseaux consulaires, régions, etc. - déployant sur le terrain des conseillers pour accompagner les entreprises ;  l’organisation de la deuxième édition du Stakeholder Forum lors du salon Global Industrie. Les actions pilotées et mises en œuvre par le réseau déconcentré.
+numérique visant à améliorer le partage d’informations sur les entreprises régionales entre les organismes publics concernés - DIRECCTE, maisons de l’Emploi, réseaux consulaires, régions, etc. - déployant sur le terrain des conseillers pour accompagner les entreprises ; ▪ l’organisation de la deuxième édition du Stakeholder Forum lors du salon Global Industrie. Les actions pilotées et mises en œuvre par le réseau déconcentré.
 
 Ces actions visent à améliorer la compétitivité de l’industrie française et la performance des entreprises et plus particulièrement des PME, en agissant sur l’environnement économique, réglementaire et financier, et en anticipant et accompagnant les mutations économiques des entreprises industrielles et des territoires. L’objectif est de donner aux entreprises les moyens de faire face à la compétition internationale et de soutenir leur développement, depuis leur création jusqu’à la phase de transmission, le cas échéant.
 
@@ -739,7 +739,7 @@ Le FCE héberge, depuis 2006, les contributions apportées par les différents d
 
 Le FCE intervient dans deux domaines principaux :
 
-##### Les projets de recherche et développement cruciaux, relevant du secteur industriel (FCE hors FUI, 15,5 M€ en AE
+##### •Les projets de recherche et développement cruciaux, relevant du secteur industriel (FCE hors FUI, 15,5 M€ en AE
 
 et 41,8 M€ en CP en programmation initiale 2018 hors R&D stratégique et FAJV).
 
@@ -757,7 +757,7 @@ Intervient également le dispositif de soutien à la R&D stratégique qui permet
 
 Le Fonds d’aide au jeu vidéo (FAJV), est quant à lui cofinancé depuis 2003 par le Ministère de la culture et de la communication via le Centre national de la cinématographie (CNC) et le Ministère de l’économie et des finances (DGE). Doté en 2018 de 900 k€ en AE=CP sur le programme 192, il a pour objectif de soutenir la recherche et développement, l’innovation et la création dans le secteur du jeu vidéo.
 
-#####  Les projets de recherche et développement (R&D) des 66 pôles de compétitivité (FUI 50 M€ d’AE et 67 M€ de CP en LFI 2018).
+##### • Les projets de recherche et développement (R&D) des 66 pôles de compétitivité (FUI 50 M€ d’AE et 67 M€ de CP en LFI 2018).
 
 S’agissant du cofinancement de l’État, avec les Régions, des projets labellisés par les pôles, le programme 192 soutenait jusqu’en 2018 les projets collaboratifs des pôles de compétitivité à travers le FUI. Dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements de l’État soutenant les projets collaboratifs de R&D (FUI, fonds « projets de R&D structurants pour la compétitivité » [PSPC])
 
@@ -926,7 +926,7 @@ L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mo
 
 -augmenter le taux d’emploi des jeunes et des seniors ; - agir sur la qualité de l’emploi : privilégier les recrutements en CDI pour les jeunes, qui leur permettent d’accéder à une véritable autonomie, et faciliter le maintien en emploi des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail. Articulé autour de 3 axes (l’insertion durable en emplois des jeunes en CDI ; le maintien en emploi ou le recrutement des seniors ; la transmission des savoirs et des compétences) ce dispositif s'adresse à tous les jeunes et à toutes les entreprises privées. Il comporte deux volets :
 
- un volet « conventionnel » visant à encourager la prise en compte de la gestion des âges dans les entreprises ;  un volet « aides » permettant d’encourager l’embauche de jeunes et l’embauche ou le maintien en emploi de
+• un volet « conventionnel » visant à encourager la prise en compte de la gestion des âges dans les entreprises ; • un volet « aides » permettant d’encourager l’embauche de jeunes et l’embauche ou le maintien en emploi de
 
 salariés seniors. Toutefois, la négociation sur la question des âges apparait désormais bien intégrée dans les entreprises et la progression constante du taux d’emploi des seniors depuis 2013 en témoigne. Dès lors, dans le cadre d’une démarche de simplification des démarches des employeurs notamment de moins de 50 salariés et au regard du recours limité au dispositif depuis sa création (63 972 contrats enregistrés depuis 2013), il est apparu opportun de prévoir, dans le cadre des ordonnances pour le renforcement du dialogue social, une seule négociation portant sur la gestion prévisionnelle des emplois et des compétences (GPEC) qui intègrera également les enjeux intergénérationnels, ce qui a pour conséquence la suppression du volet conventionnel du contrat de génération. Par ailleurs, concernant le volet « aide » du contrat de génération, le dispositif n’a connu qu’un succès relatif avec un total de 63 972 « contrats de génération » enregistrés dans les entreprises de moins de 300 salariés depuis la mise en œuvre du dispositif en 2013. L’aide « contrat de génération », octroyée aux entreprises de moins de 300 salariés connait une baisse continue des demandes depuis le lancement du dispositif (-17 % de demandes entre 2014 et 2015 et -22 % entre 2015 et 2016). Cette baisse se poursuit en 2017 avec une chute de 24 % des demandes entre le premier semestre 2016 et le premier semestre 2017. Prenant acte de l’échec de ce dispositif, le gouvernement a décidé de le supprimer dans le cadre des ordonnances pour le renforcement du dialogue social. Des crédits continueront néanmoins à être mobilisés pour les demandes déposées et validées par l’employeur avant la publication des ordonnances qui verront la poursuite du versement de l’aide jusqu’au terme du « contrat de génération ».
 
@@ -1020,7 +1020,7 @@ TOTAL MINISTERE 60,32 51,49 53,52 50,02 53,50 50,74
 
 #### Le ministère des armées porte la plus grande attention à ses fournisseurs, notamment aux petites et moyennes entreprises (PME) au travers d’une politique de soutien dédiée et d’une organisation ministérielle adaptée :
 
-Au niveau central, la mission ministérielle PME, rattachée directement à la ministre des armées, assure le soutien
+▪Au niveau central, la mission ministérielle PME, rattachée directement à la ministre des armées, assure le soutien
 
 général aux PME.
 
@@ -1035,17 +1035,17 @@ Elle a construit, en liaison avec la direction des affaires financières, un sys
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 43 -->
 
-Enfin, chacune des 123 entités d’achats du ministère comporte un interlocuteur-entreprises, de niveau cadre, qui est à la disposition des entreprises, conformément à l’engagement de service et en vertu duquel une réponse doit être apportée sous un délai de 15 jours ouvrables à toute demande d’une entreprise (engagement d’écoute). Ces interlocuteurs-entreprises ont traité plus de 21 000 saisines en 2017.  À partir des données issues de Chorus sur les flux financiers et des données de l’Institut national de la statistique et des études économiques (INSEE) sur les acteurs du système productif, l’Observatoire Économique de la Défense, service statistique ministériel, rattaché à la direction des affaires financières, produit, analyse et diffuse annuellement, les statistiques de paiements et de délais de paiement, par programme et par service à un niveau fin, pour toutes les unités légales selon leur taille – PME (petites et moyennes entreprises), ETI (établissements de taille intermédiaire), GE (grandes entreprises) – et leurs caractéristiques économiques et financières. Ces travaux alimentent la mission ministérielle PME et les travaux menés dans le cadre du suivi des actions mises en œuvre par le ministère des Armées en faveur des PME et des ETI.  Soutenir les PME et les ETI dans leur développement, dans leurs projets d'innovation et leur accès aux marchés constitue
+Enfin, chacune des 123 entités d’achats du ministère comporte un interlocuteur-entreprises, de niveau cadre, qui est à la disposition des entreprises, conformément à l’engagement de service et en vertu duquel une réponse doit être apportée sous un délai de 15 jours ouvrables à toute demande d’une entreprise (engagement d’écoute). Ces interlocuteurs-entreprises ont traité plus de 21 000 saisines en 2017. ▪ À partir des données issues de Chorus sur les flux financiers et des données de l’Institut national de la statistique et des études économiques (INSEE) sur les acteurs du système productif, l’Observatoire Économique de la Défense, service statistique ministériel, rattaché à la direction des affaires financières, produit, analyse et diffuse annuellement, les statistiques de paiements et de délais de paiement, par programme et par service à un niveau fin, pour toutes les unités légales selon leur taille – PME (petites et moyennes entreprises), ETI (établissements de taille intermédiaire), GE (grandes entreprises) – et leurs caractéristiques économiques et financières. Ces travaux alimentent la mission ministérielle PME et les travaux menés dans le cadre du suivi des actions mises en œuvre par le ministère des Armées en faveur des PME et des ETI. ▪ Soutenir les PME et les ETI dans leur développement, dans leurs projets d'innovation et leur accès aux marchés constitue
 
 l'une des priorités d'action du ministère des armées. La stratégie et les actions concrètes mises en œuvre en ce sens ont permis de mobiliser dans la durée l'ensemble des composantes du ministère pour mieux prendre en compte les spécificités et les atouts des PME et des ETI. Le ministère des armées a divisé son délai global de paiement par deux depuis 2012 (22 jours en moyenne en 2017) et a obtenu le prix des délais de paiement 2017. Il est le premier ministère titulaire du label " Relations Fournisseurs et Achats Responsables " (RFAR) et la première organisation à avoir obtenu son renouvellement au regard de la norme ISO 20400.
 
- Présenté le 30 mai 2018 par la ministre des armées, le plan Action PME traduit concrètement la volonté du ministère
+▪ Présenté le 30 mai 2018 par la ministre des armées, le plan Action PME traduit concrètement la volonté du ministère
 
 d'accompagner les PME et ETI en lien avec la défense pour faire face aux nouveaux enjeux du secteur. Il s’adresse à toutes les startups, PME et ETI innovantes et performantes qui souhaitent contribuer à la réussite des armées dans un environnement stratégique instable et incertain. En renforçant une relation de confiance équilibrée, le ministère des armées entend tirer parti des atouts considérables dont disposent les PME et ETI en matière de réactivité et de créativité pour relever avec elles les nouveaux défis, en particulier en soutenant et en expérimentant plus rapidement leurs innovations. Action PME apporte également des réponses concrètes à leurs attentes en matière d’accès aux marchés du ministère des armées, de simplification des procédures, de délais de paiement, de financement, d’exportation et de coopération européenne :
 
 -Action PME comporte 21 engagements qui couvrent aussi bien le domaine de l’armement (acquisition des équipements, maintien en condition opérationnelle) que celui du hors armement (soutien de l’homme, énergie, infrastructure, santé, numérique…). Il mobilise l’ensemble des directions et services du ministère des armées et ses partenaires autour de 3 axes : un ministère des armées accessible et à l’écoute des PME et ETI, acteur de leur développement et moteur de succès collectifs ; -Il constitue l'engagement renforcé du ministère des armées en faveur des PME et des ETI pour relever ensemble le défi de la réactivité et de l'adaptation aux nouvelles menaces ; -Il prévoit des approches innovantes et des mesures concrètes pour soutenir et expérimenter plus rapidement les innovations des PME et ETI, faciliter leur accès aux marchés du ministère des armées et accompagner leur développement sur le long terme ; -Il traduit la volonté du ministère des armées d'étendre la mobilisation des acteurs du monde de la défense et de
 
-renforcer les liens avec le monde civil pour fédérer les initiatives et favoriser les succès collectifs.  Des actions spécifiques en faveur des PME du secteur de la défense bénéficient également d’un financement destiné à
+renforcer les liens avec le monde civil pour fédérer les initiatives et favoriser les succès collectifs. ▪ Des actions spécifiques en faveur des PME du secteur de la défense bénéficient également d’un financement destiné à
 
 favoriser, d’une part, leur implication dans la conception et la réalisation des systèmes d’armes et, d’autre part, leur capacité d’exportation.
 
@@ -1060,15 +1060,15 @@ Le volet développement industriel concerne les crédits « Actions en faveur de
 
 -Dans le cas des contrats de redynamisation de sites de défense (CRSD) et des plans locaux de redynamisation (PLR), le territoire éligible correspond au périmètre défini dans le cadre des comités de site, présidés par le préfet. Le FRED est alors mobilisé conjointement au fonds national d’aménagement et de développement du territoire (FNADT). -Les subventions FRED interviennent en complément de différents financements mis en œuvre par l’entreprise et peuvent abonder d’autres sources de financement privées ou publiques, dans le respect des règles de cumul. -Les aides du FRED revêtent la forme de subventions en faveur notamment :
 
-d’actions collectives, essentiellement prévues dans le cadre des CRSD et des PLR visant à renforcer le tissu
+•d’actions collectives, essentiellement prévues dans le cadre des CRSD et des PLR visant à renforcer le tissu
 
 économique de la zone d'emploi, à faciliter la reconversion des emprises militaires touchées par les restructurations pour lesquelles le FRED agit en complément des financements apportés par les porteurs de projets (les collectivités territoriales en particulier) et par les autres partenaires intéressés ;
 
-des TPE/PME/PMI qui satisfont aux règles communautaires sur la définition des petites et moyennes entreprises,
+•des TPE/PME/PMI qui satisfont aux règles communautaires sur la définition des petites et moyennes entreprises,
 
 mais n’appartiennent pas à un secteur relevant de règles communautaires spéciales en matière d’aides de l’État, présentant une situation financière saine et créant des emplois pérennes.
 
-Quatre contrats d’accompagnement de restructuration ont été soldés en 2017 (dont deux avec un paiement en
+•Quatre contrats d’accompagnement de restructuration ont été soldés en 2017 (dont deux avec un paiement en
 
 2018 d’une demande instruite en 2017). Sur les 37 autres contrats clos, 10 sont soldés à plus de 85 %.
 
@@ -1151,7 +1151,7 @@ En ce qui concerne le programme 131 « Création », la méthode de calcul consi
 
 Elles forment un réseau très diversifié d’artisans, d’ateliers et de petites et moyennes entreprises souvent hautement spécialisées et soucieuses de placer l’innovation technologique au service de la restauration des monuments historiques. Environ 1800 entreprises interviennent dans des domaines aussi divers que la maçonnerie, la pierre de taille, la restauration d’enduits anciens, la sculpture, la couverture et les ornements de couverture, la charpente, la menuiserie, la plâtrerie, le staff et le stuc, le vitrail, la ferronnerie d’art, la métallerie, la serrurerie, la peinture ou encore les cloches, les parcs et jardins et les différents métiers d’art concourant à la restauration d’œuvres d’art et d’objets mobiliers. La plupart d’entre elles se sont fédérées au sein du groupement français des entreprises de restauration de monuments historiques (GMH). À titre indicatif concernant les crédits consacrés à l’entretien et à la restauration des monuments historiques en services déconcentrés :
 
- 194,61 M€ en AE et 182,66 M€ en CP ont été exécutés en 2017 ;  250,55 M€ en AE et 228,30 M€ en CP ont été ouverts en LFI 2018 ;  251,15 M€ en AE et 233,30 M€ en CP sont prévus en PLF 2019.
+• 194,61 M€ en AE et 182,66 M€ en CP ont été exécutés en 2017 ; • 250,55 M€ en AE et 228,30 M€ en CP ont été ouverts en LFI 2018 ; • 251,15 M€ en AE et 233,30 M€ en CP sont prévus en PLF 2019.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
@@ -1177,7 +1177,7 @@ Les directions régionales des affaires culturelles (DRAC) disposent par ailleur
 
 Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédia, les aides du Centre national du cinéma et de l’image animée (CNC) constituent une source de financement importante dans la mesure où le tissu industriel du secteur est largement constitué de PME. Ces aides empruntent plusieurs formes, à tous les stades de la cha îne de valeur des œuvres cinématographiques, audiovisuelles et multimédia :
 
- Les aides à la production contribuent largement au financement des PME avec :
+• Les aides à la production contribuent largement au financement des PME avec :
 
 - environ 76 M€ de soutien automatique versés à 257 entreprises en 2017, essentiellement des PME, ayant produit des longs métrages cinématographiques ;
 
@@ -1187,7 +1187,7 @@ Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédi
 
 - l’aide aux cinémas du monde, dont les bénéficiaires sont tous des producteurs indépendants coproduisant des longs métrages d’auteur, réalisés par des cinéastes étrangers représente environ 3 M€ en 2017.
 
-- les aides automatiques et sélectives à la production audiovisuelle concernent de nombreuses PME.  Les aides du CNC au court métrage bénéficient aux PME via différents canaux :
+- les aides automatiques et sélectives à la production audiovisuelle concernent de nombreuses PME. • Les aides du CNC au court métrage bénéficient aux PME via différents canaux :
 
 - le soutien au court métrage diffusé en salle (87 aides à l’écriture et à la production pour un montant total de
 
@@ -1197,7 +1197,7 @@ Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédi
 
 - l’aide après réalisation (36 courts métrages soutenus pour un montant total de 0,3 M€ en 2017) ;
 
-- la tenue d’une journée de formation des jeunes producteurs indépendants (sur le thème du développement en 2017).  Les aides à l’exploitation (soutiens automatiques et sélectifs à l’investissement, aide aux salles classées art et essai et aide à la programmation difficile) s’élèvent à 97 M€. A l'exception de 4 entreprises de taille intermédiaire (CA supérieur à 50 M€), les 1 500 entreprises d'exploitation actives en France sont toutes des PME. Les PME représentent ainsi 69 % des aides précitées.  Les aides en faveur des secteurs de l’export, de la distribution et de la promotion s’établissent :
+- la tenue d’une journée de formation des jeunes producteurs indépendants (sur le thème du développement en 2017). • Les aides à l’exploitation (soutiens automatiques et sélectifs à l’investissement, aide aux salles classées art et essai et aide à la programmation difficile) s’élèvent à 97 M€. A l'exception de 4 entreprises de taille intermédiaire (CA supérieur à 50 M€), les 1 500 entreprises d'exploitation actives en France sont toutes des PME. Les PME représentent ainsi 69 % des aides précitées. • Les aides en faveur des secteurs de l’export, de la distribution et de la promotion s’établissent :
 
 - à environ 37 M€ s’agissant du fonds de soutien automatique à la distribution de longs métrages versés à 56 sociétés de distribution, essentiellement des PME ;
 
@@ -1207,9 +1207,9 @@ Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédi
 
 s'adresse aux agents de vente, à majorité constitués en petites sociétés indépendantes, représente en 2017 un budget de 10,3 M€ ;
 
-- l’aide au cinéma du monde dans son volet distribution (ACM-D), dont les bénéficiaires sont également des agents de vente, représente 0,5 M€ en 2017.  Les aides en faveur du patrimoine (aides à la numérisation et à la restauration de films de patrimoine)
+- l’aide au cinéma du monde dans son volet distribution (ACM-D), dont les bénéficiaires sont également des agents de vente, représente 0,5 M€ en 2017. • Les aides en faveur du patrimoine (aides à la numérisation et à la restauration de films de patrimoine)
 
-représentent chaque année en moyenne 9 M€ et s’adressent pour une large part à de petites et moyennes entreprises du secteur.  Les aides en faveur de la diffusion (aides à l’édition en vidéo physique et aide à la diffusion en vidéo à la demande) bénéficient chaque année à une centaine de sociétés, distributeurs, éditeurs vidéo ou plates-formes de vidéo à la demande. La plus grande partie des projets soutenus sont portés par des PME, pour un total de 5,9 M€.  Enfin, le CNC accompagne la filière des entreprises des industries techniques, prestataires de la fabrication
+représentent chaque année en moyenne 9 M€ et s’adressent pour une large part à de petites et moyennes entreprises du secteur. • Les aides en faveur de la diffusion (aides à l’édition en vidéo physique et aide à la diffusion en vidéo à la demande) bénéficient chaque année à une centaine de sociétés, distributeurs, éditeurs vidéo ou plates-formes de vidéo à la demande. La plus grande partie des projets soutenus sont portés par des PME, pour un total de 5,9 M€. • Enfin, le CNC accompagne la filière des entreprises des industries techniques, prestataires de la fabrication
 
 des œuvres, qui se constitue d'environ 700 entreprises, essentiellement des PME (une centaine de projets d'investissement ont été financés en 2017 pour un total de 4 M€). En outre, le CNC mène en parallèle une politique spécifique de soutien à l'innovation, opérant un fonds en partenariat avec Bpifrance. Il soutient les projets de R&D portés par des PME sur l’ensemble des thématiques de l’audiovisuel et du multimédia, en particulier les traitements innovants des images et du son, le jeu vidéo, la distribution numérique, la vidéo à la demande et la télévision interactive (32 projets soutenus en 2017 à hauteur d'environ 3,2 M€, dont 2,1 M€ en subventions du CNC).
 
@@ -1218,11 +1218,11 @@ des œuvres, qui se constitue d'environ 700 entreprises, essentiellement des PME
 
 #### Pour ce qui intéresse les industries musicales, plusieurs dispositifs viennent en aide aux PME du secteur :
 
- Afin de préserver la diversité dans la production de musique enregistrée, le ministère développe des dispositifs de soutien aux PME/TPE, dont l’équilibre financier peut être mis en danger par des phénomènes conjoncturels ou structurels. La DGMIC a ainsi lancé à l’automne 2016 une aide à l’innovation et à la transition numérique du secteur de la musique enregistrée, dotée de 2 M€ en année pleine, au profit des professionnels du secteur de la musique. Cette aide vise uniquement des PME / TPE, qu’elles aient une activité de producteur phonographique indépendant, de plateforme de musique en ligne, de distributeur de musique (physique et/ou numérique) ou d’intermédiaire technique concourant à l’amélioration de l’offre légale de musique, ainsi que, plus globalement, à la diversité culturelle. Le dispositif a permis de soutenir 58 projets pour 1,5 M€ en 2017 ;
+• Afin de préserver la diversité dans la production de musique enregistrée, le ministère développe des dispositifs de soutien aux PME/TPE, dont l’équilibre financier peut être mis en danger par des phénomènes conjoncturels ou structurels. La DGMIC a ainsi lancé à l’automne 2016 une aide à l’innovation et à la transition numérique du secteur de la musique enregistrée, dotée de 2 M€ en année pleine, au profit des professionnels du secteur de la musique. Cette aide vise uniquement des PME / TPE, qu’elles aient une activité de producteur phonographique indépendant, de plateforme de musique en ligne, de distributeur de musique (physique et/ou numérique) ou d’intermédiaire technique concourant à l’amélioration de l’offre légale de musique, ainsi que, plus globalement, à la diversité culturelle. Le dispositif a permis de soutenir 58 projets pour 1,5 M€ en 2017 ;
 
- La DGMIC soutient également indirectement la création musicale, issue notamment de producteurs phonographiques PME, via sa subvention au Fonds pour la création musicale (FCM), l’export de la musique française à l’étranger, via le Bureau export de la musique, et la distribution physique du disque, à travers le Club action des labels indépendants français (CALIF) ;
+• La DGMIC soutient également indirectement la création musicale, issue notamment de producteurs phonographiques PME, via sa subvention au Fonds pour la création musicale (FCM), l’export de la musique française à l’étranger, via le Bureau export de la musique, et la distribution physique du disque, à travers le Club action des labels indépendants français (CALIF) ;
 
- L’Institut pour le financement du cinéma et des industries culturelles (IFCIC) accompagne le développement de toutes les PME œuvrant dans le secteur des industries culturelles et créatives relatives au champ du ministère de la Culture, par un nouveau dispositif de prêt mutualisé, mis en place en novembre 2017, le Fonds de prêts aux industries culturelles et créatives (FPICC).
+• L’Institut pour le financement du cinéma et des industries culturelles (IFCIC) accompagne le développement de toutes les PME œuvrant dans le secteur des industries culturelles et créatives relatives au champ du ministère de la Culture, par un nouveau dispositif de prêt mutualisé, mis en place en novembre 2017, le Fonds de prêts aux industries culturelles et créatives (FPICC).
 
 Le crédit d’impôt en faveur de la production phonographique, entré en vigueur en août 2006 et qui a fait l’objet d’une série d’aménagements dans le cadre du dernier projet de loi de finances rectificative pour 2014, a permis de soutenir en 2017 (comme en 2016) près de 70 entreprises pour environ 9 M€. En 2016, les PME, en particulier, ont bénéficié de 37 % du montant total de cette dépense fiscale, soit environ 3,2 M€. Les TPE (très petites entreprises) ont quant à elles bénéficié d’environ 50 % du montant de la dépense fiscale en 2016.
 
@@ -1413,33 +1413,33 @@ Les CTI ont pour objectif de contribuer à la modernisation des structures produ
 
 Les CTI sont au nombre de 148 :
 
- Le Centre technique des industries mécaniques (CETIM),
+• Le Centre technique des industries mécaniques (CETIM),
 
- Le Centre technique industriel de la construction métallique (CTICM),
+• Le Centre technique industriel de la construction métallique (CTICM),
 
- Le Centre technique de l’industrie du décolletage (CTDEC),
+• Le Centre technique de l’industrie du décolletage (CTDEC),
 
- Le Centre technique des industries aérauliques et thermiques (CETIAT),
+• Le Centre technique des industries aérauliques et thermiques (CETIAT),
 
- Le Centre technique des industries de la fonderie (CTIF),
+• Le Centre technique des industries de la fonderie (CTIF),
 
- L’Institut de soudure (IS),
+• L’Institut de soudure (IS),
 
- L’Institut technique d’études et de recherches des corps gras (ITERG),
+• L’Institut technique d’études et de recherches des corps gras (ITERG),
 
- Le Centre technique de la plasturgie et des composites (CTIPC),
+• Le Centre technique de la plasturgie et des composites (CTIPC),
 
- L’Institut français du textile et de l’habillement (IFTH),
+• L’Institut français du textile et de l’habillement (IFTH),
 
- Le Centre technique de la teinture et du nettoyage (CTTN / IREN),
+• Le Centre technique de la teinture et du nettoyage (CTTN / IREN),
 
- Le Centre Technique du Papier (CTP),
+• Le Centre Technique du Papier (CTP),
 
- L’Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement (FCBA),
+• L’Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement (FCBA),
 
- Le Centre de recherches des industries du béton (CERIB),
+• Le Centre de recherches des industries du béton (CERIB),
 
- Le Centre technique des matériaux naturels de construction (CTMNC).
+• Le Centre technique des matériaux naturels de construction (CTMNC).
 
 Il peut être noté que le Centre technique des industries mécaniques (CETIM) et le Centre technique de l’industrie du décolletage (CTDEC) ont engagé un processus de rapprochement, lequel pourrait conduire à une fusion de ces deux CTI, si leurs conseils d’administration respectifs valident cette décision d’ici la fin de l’année 2018.
 
@@ -1456,13 +1456,13 @@ Les missions des CPDE ont été redéfinies par la loi n° 2004-804 du 9 août 2
 
 Les CPDE sont au nombre de 4 :
 
- le Centre technique du cuir (CTC) ;
+• le Centre technique du cuir (CTC) ;
 
- le Comité Francéclat (horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table) ;
+• le Comité Francéclat (horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table) ;
 
- le Comité de développement et de promotion de l’habillement (DEFI) ;
+• le Comité de développement et de promotion de l’habillement (DEFI) ;
 
- le Comité professionnel de développement des industries françaises de l’ameublement et du bois (CODIFAB).
+• le Comité professionnel de développement des industries françaises de l’ameublement et du bois (CODIFAB).
 
 En 2018, les 4 CPDE perçoivent tous des taxes affectées. Au total, sur ces 18 organismes (CTI et CPDE), 4 (IFTH, CTTN/IREN, CTIF, FCBA) bénéficient de dotations budgétaires en 2018. Le FCBA reçoit à la fois des dotations budgétaires du ministère chargé de l’industrie et du ministère chargé de l’agriculture et une partie de la taxe fiscale affectée collectée par le CODIFAB. Cet ensemble d’organismes au service de la politique industrielle emploient au total près de 2500 salariés (dont 60 % d’ingénieurs et techniciens), consacrent 150 M€ à la R&D appliquée mise à la disposition des professionnels de 128 secteurs d’activités et de 110 000 entreprises (notamment des PME), et occupent 720 sièges dans les instances de normalisation françaises, européennes et internationales. Les taxes fiscales affectées collectées sont plafonnées depuis la loi de finances 2012 (art.46 LFI 2012). Les organismes sous tutelle du ministre chargé de l’industrie ont bénéficié en 2017 d’un total cumulé de taxes affectées de 143,88 M€ (cf. tableau ci-dessous), ce qui correspond à 93 % des aides publiques qui leur ont été attribuées (les dotations budgétaires effectives et les taxes collectées représentent un total cumulé de 154,54 M€).
 
@@ -1508,22 +1508,22 @@ Le plafonnement institué par la loi de finances depuis 2012 (art.46 LFI 2012) e
 
 - Les actions 2018 Les actions collectives, financées par les taxes fiscales affectées, menées par les CTI/CPDE ont pour objectif d’accompagner la montée en gamme des entreprises françaises (notamment les PME), les aider à gagner en compétitivité. Cette mission d’intérêt public est entièrement en ligne avec la politique industrielle conduite par le Gouvernement, ainsi qu’avec la nouvelle impulsion donnée, fin 2017, au Conseil national de l’industrie (CNI) et aux 16 Comités stratégiques de filières (CSF) confirmés au cours du premier semestre 2018. Les CTI/CPDE ont leur place dans les travaux d’actions structurantes de filières des 16 CSF, notamment sur les volets relatifs au transfert technologiques vers les PME, à la transformation numérique des PME industrielles dans le cadre de l’Industrie du futur et à la montée en compétences des salariés ou au développement à l’international.
 
- Acteurs du transfert technologique, les CTI/CPDE disposent d’un patrimoine exceptionnel de moyens
+• Acteurs du transfert technologique, les CTI/CPDE disposent d’un patrimoine exceptionnel de moyens
 
 technologiques, de plateformes et d’équipements dédiés à l’innovation, répartis sur 50 implantations sur tout le territoire, et ouverts aux entreprises et à la formation.
 
- La transformation numérique des entreprises constituent pour les CTI/CPDE un axe prioritaire de déploiement
+• La transformation numérique des entreprises constituent pour les CTI/CPDE un axe prioritaire de déploiement
 
 d’actions collectives : de nombreux travaux autour de la chaine numérique de conception des produits, avec notamment l’intégration des outils de simulation, l’adaptation et la validation des technologies numériques aux besoins et contraintes de la production ; pour le secteur de la construction, les nombreux travaux des CTI pour le Building Information Modeling (BIM), sa diffusion auprès des industriels ; la sensibilisation à la cybersécurité avec la publication d’un guide « PME et cybersécurité ».
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
- La montée en compétences et la formation : aux côtés des fédérations, OPCA et parties prenantes de la
+• La montée en compétences et la formation : aux côtés des fédérations, OPCA et parties prenantes de la
 
 formation professionnelle, les CTI/CPDE contribuent à traduire en formations, les besoins des métiers de demain, à valoriser auprès des jeunes ces métiers.
 
- Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux
+• Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux
 
 faire connaître l'offre française aux acheteurs étrangers et à valoriser l'image et le savoir-faire attaché aux produits fabriqués en France. Bien implantés sur le territoire national, auprès des secteurs industriels, les CTI/CPDE constituent des instituts français de référence dans leur domaine de R&D, y compris à l’international. L’excellence scientifique des CTI est reconnue par le Label Carnot attribué à 14 CTI. Les CTI/CPDE font ainsi partie intégrante de l’écosystème de la R&D appliquée en France : avec plus de 60 participations dans des structures d’innovation, pôles de compétitivité, IRT, Instituts Carnot ou accords-cadres conclus avec des organismes de recherche de premier plan (CNRS, CEA, ADEME, etc.). Ils orientent leurs travaux de R&D selon les besoins des industriels, les analyses prospectives des filières (CSF et fédérations professionnelles) et les sujets défensifs guidés par les évolutions de la réglementation.
 
@@ -1704,9 +1704,9 @@ Mesure spécifique aux PME
 
 L'assiette de ce nouvel impôt est constituée par la valeur nette au 1er janvier de l'année de l'ensemble des biens et droits immobiliers appartenant au redevable et à son foyer fiscal, ainsi que ceux détenus par l’intermédiaire de sociétés ou d’organismes. De fait, sont ainsi imposées les parts ou actions des sociétés et organismes établis en France ou hors de France, mais uniquement à hauteur de la fraction de leur valeur représentative de biens ou droits immobiliers détenus directement ou indirectement par la société ou l'organisme et non affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale de la société ou de l’organisme qui les détient. Par ailleurs, certaines exceptions conduisent à exclure du champ de l’IFI certaines parts ou actions, à hauteur de l eur valeur représentative de biens ou droits immobiliers imposables, en raison notamment du niveau de détention du redevable dans la société ou de la composition de l’actif. Sont ainsi exclues de l’assiette de l’IFI les parts ou actions :
 
- de sociétés ou d’organismes qui ont une activité industrielle, commerciale, artisanale, agricole ou libérale, lorsque le redevable détient moins de 10 % du capital et des droits de vote, sauf si le redevable, seul ou conjointement avec les membres de son foyer fiscal, contrôle la société ou l’organisme, ou qu’il s’en réserve, lui ou les membres du foyer fiscal, la jouissance en fait ou en droit ;  d’organismes de placement collectif (OPC) lorsque le redevable détient moins de 10 % des droits de l’OPC, que son actif est composé, directement ou indirectement, à hauteur de moins de 20 % de biens ou droits immobiliers imposables et qu’il est compris dans la liste prévue à l’article 972 bis du CGI
+• de sociétés ou d’organismes qui ont une activité industrielle, commerciale, artisanale, agricole ou libérale, lorsque le redevable détient moins de 10 % du capital et des droits de vote, sauf si le redevable, seul ou conjointement avec les membres de son foyer fiscal, contrôle la société ou l’organisme, ou qu’il s’en réserve, lui ou les membres du foyer fiscal, la jouissance en fait ou en droit ; • d’organismes de placement collectif (OPC) lorsque le redevable détient moins de 10 % des droits de l’OPC, que son actif est composé, directement ou indirectement, à hauteur de moins de 20 % de biens ou droits immobiliers imposables et qu’il est compris dans la liste prévue à l’article 972 bis du CGI
 
-Sont également exclues les parts ou actions à hauteur de leur valeur représentative de biens et droits immobiliers imposables affectés à l'activité industrielle, commerciale, artisanale, agricole ou libérale de certaines autres sociétés ou organismes appartenant au même groupe.
+❑Sont également exclues les parts ou actions à hauteur de leur valeur représentative de biens et droits immobiliers imposables affectés à l'activité industrielle, commerciale, artisanale, agricole ou libérale de certaines autres sociétés ou organismes appartenant au même groupe.
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 71 -->

@@ -2870,11 +2870,11 @@ Résultats 80 % des créations nettes de places en accueil collectif relevant de
 
 En matière de création de places d’accueil collectif, la définition des zones prioritaires retenues en 2013 s’est fondée sur trois critères :
 
- Le taux de couverture en accueil collectif des jeunes enfants constitue le critère « de base » permettant de caractériser un territoire prioritaire : lorsque ce taux est inférieur à la moyenne nationale 2011, le territoire (commune ou établissement public de coopération intercommunale -Epci) concerné est considéré comme prioritaire.
+• Le taux de couverture en accueil collectif des jeunes enfants constitue le critère « de base » permettant de caractériser un territoire prioritaire : lorsque ce taux est inférieur à la moyenne nationale 2011, le territoire (commune ou établissement public de coopération intercommunale -Epci) concerné est considéré comme prioritaire.
 
- Le potentiel financier de la commune par habitant inférieur au potentiel moyen national : il permet la prise en compte de la richesse du territoire concerné et donc sa capacité financière à développer l’offre d’accueil.
+• Le potentiel financier de la commune par habitant inférieur au potentiel moyen national : il permet la prise en compte de la richesse du territoire concerné et donc sa capacité financière à développer l’offre d’accueil.
 
- Le revenu net moyen déclaré par foyer fiscal inférieur à la moyenne nationale : il permet d’intégrer la typologie des familles résidant sur le territoire et de « rattraper » ainsi des territoires dont le potentiel financier est supérieur à la moyenne nationale mais sur lesquels résident des familles ayant de faibles revenus. Il constitue un indicateur de ciblage plus « englobant » et moins « stigmatisant » que la prise en compte spécifique du taux de chômage ou du taux de bénéficiaires de minima sociaux.
+• Le revenu net moyen déclaré par foyer fiscal inférieur à la moyenne nationale : il permet d’intégrer la typologie des familles résidant sur le territoire et de « rattraper » ainsi des territoires dont le potentiel financier est supérieur à la moyenne nationale mais sur lesquels résident des familles ayant de faibles revenus. Il constitue un indicateur de ciblage plus « englobant » et moins « stigmatisant » que la prise en compte spécifique du taux de chômage ou du taux de bénéficiaires de minima sociaux.
 
 Cette définition a conduit à identifier en 2013 15 805 communes concernées par le rééquilibrage territorial. En 2011, leur capacité d’accueil moyenne par les modes de garde formels pour 100 enfants de moins de trois ans s’établissait à 39,2 places pour 100 enfants de moins de trois ans contre 52,2 % pour la moyenne nationale.
 

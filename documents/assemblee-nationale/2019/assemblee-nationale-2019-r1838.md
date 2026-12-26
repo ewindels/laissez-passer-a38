@@ -1357,7 +1357,7 @@ La latitude dont dispose le législateur français, eu égard aux normes interna
 
 Le dispositif proposé faisant l’objet d’une analyse approfondie et exhaustive dans le commentaire de l’article 1er du présent projet de loi, il est renvoyé à celui-ci pour tout complément jugé utile (cf. infra article 1er, III). Seuls les principaux aspects de la nouvelle taxe seront ici présentés.
 
-#  L’assiette : les services numériques dans lesquels la participation des utilisateurs est déterminante
+# • L’assiette : les services numériques dans lesquels la participation des utilisateurs est déterminante
 
 # ● La TSN française, comme son inspiration européenne, sera assise sur les revenus tirés des services numériques dans lesquels la participation des utilisateurs à la création de valeur revêt un caractère déterminant, à savoir :
 
@@ -1376,7 +1376,7 @@ Le commerce en ligne, en revanche, ne sera pas inclus dans le champ de la TSN : 
 
 Plutôt que d’être assise sur le détail des sommes effectivement encaissées en contrepartie des services, ce qui pourrait dans certaines hypothèses se révéler difficile – voire impossible – à suivre opération par opération, la TSN sera déterminée en appliquant aux recettes mondiales un coefficient représentant la proportion des utilisateurs français.
 
-#  Les redevables : les multinationales à forte empreinte numérique
+# • Les redevables : les multinationales à forte empreinte numérique
 
 Toutes les entreprises fournissant des services inclus dans le champ de la nouvelle taxe n’en seront pas nécessairement redevables : à l’instar de ce que prévoyait le projet de TSN européenne, seules les plus grandes entreprises, déterminées en fonction de l’importance de leurs revenus et de leur empreinte numérique mondiale et française, seront touchées. Pour ce faire, deux seuils de chiffre d’affaires cumulatifs dont le dépassement conditionne l’assujettissement à la TSN sont prévus, le chiffre d’affaires considéré étant celui dégagé par les services numériques imposables :
 
@@ -1393,13 +1393,13 @@ La seule hypothèse dans laquelle l’une de ces sociétés pourrait être redev
 
 # Une trentaine de groupes devraient ainsi être concernés par la taxe.
 
-#  Un taux fixe de 3 % dégageant un produit annuel de plusieurs centaines de millions d’euros
+# • Un taux fixe de 3 % dégageant un produit annuel de plusieurs centaines de millions d’euros
 
 # La TSN reposera sur un taux de 3 % applicable aux revenus tirés des services imposables réalisés en France.
 
 # Il s’agit là aussi d’une reprise du dispositif européen, qui devrait dégager 400 millions d’euros de recettes fiscales dès 2019, le rendement devant croître rapidement en raison de la dynamique de l’assiette.
 
-#  Des formalités administratives adossées sur celles de la de TVA
+# • Des formalités administratives adossées sur celles de la de TVA
 
 # Les modalités de déclaration et de paiement de la TSN seront adossées au régime de TVA dont relèvent ses redevables : elles présentent donc une certaine simplicité malgré leur apparente complexité et ne surprendront pas les entreprises.
 
@@ -1862,11 +1862,11 @@ D’une manière générale, la simplicité de fonctionnement de la TSN (un taux
 
 # – Google a été sanctionné à trois reprises en moins de deux ans par la Commission européenne pour violation des règles concurrentielles, pour un total de plus de 8 milliards d’euros :
 
-#  une première amende de 2,42 milliards d’euros avait été infligée en juin 2017 pour le comparateur de prix Google Shopping (2),
+# • une première amende de 2,42 milliards d’euros avait été infligée en juin 2017 pour le comparateur de prix Google Shopping (2),
 
-#  une deuxième amende de 4,34 milliards d’euros avait été prononcée contre l’entreprise en juillet 2018 concernant le marché de la recherche générale à travers le système d’exploitation Android (3) ;
+# • une deuxième amende de 4,34 milliards d’euros avait été prononcée contre l’entreprise en juillet 2018 concernant le marché de la recherche générale à travers le système d’exploitation Android (3) ;
 
-#  enfin, une troisième amende de 1,49 milliard d’euros a été infligée le 20 mars dernier pour abus de position dominante concernant la régie publicitaire AdSense (4).
+# • enfin, une troisième amende de 1,49 milliard d’euros a été infligée le 20 mars dernier pour abus de position dominante concernant la régie publicitaire AdSense (4).
 
 Ainsi, dans quatre affaires seulement concernant deux des géants américains du numérique, plus de 21 milliards d’euros ont été réclamés par la Commission européenne, soit directement (pour Google), soit indirectement (pour Apple, à travers l’Irlande).
 
@@ -3032,13 +3032,13 @@ La TSN ne concerne pas l’ensemble des activités numériques, mais certains se
 
 Concrètement, la TSN prévue par la proposition de directive s’appliquerait aux revenus tirés de trois types de services numériques détaillés à l’article 3 du texte : vente d’espaces publicitaires (a du 1 de cet article), intermédiation entre utilisateurs (b du 1) et vente de données (c du 1). Les transactions intragroupes relevant des services concernés sont exclues du champ de la TSN, ainsi qu’en dispose le 7 de l’article 3 de la proposition de directive.
 
-#  Les services de placement de publicités ciblées
+# • Les services de placement de publicités ciblées
 
 # Le premier service est le placement de publicités ciblant les utilisateurs.
 
 # Seul le prestataire du service de publicité est redevable de la TSN, y compris lorsqu’il n’est pas propriétaire de l’interface numérique sur laquelle les publicités sont placées.
 
-#  Les services d’intermédiation
+# • Les services d’intermédiation
 
 ● La deuxième catégorie de services couvre les services d’intermédiation, c’est-à-dire les interfaces multifaces permettant aux utilisateurs de trouver d’autres utilisateurs et d’interagir entre eux et les interfaces multifaces
 
@@ -3078,7 +3078,7 @@ La logique est la même s’agissant du financement participatif, puisque les en
 
 # En revanche, la directive précise bien que les services de financement participatif qui ne revêtent pas le caractère d’investissements ou de prêts, tels que ceux prenant la forme de dons, sont dans le champ de la TSN (1).
 
-#  La vente de données
+# • La vente de données
 
 # Le troisième service consiste en la transmission à titre onéreux de données résultant de l’activité des utilisateurs sur une interface numérique.
 
@@ -3128,21 +3128,21 @@ Ces deux seuils sont appréciés au niveau de l’entreprise ou, si elle fait pa
 <!-- p. 119 -->
 <!-- entete-page: — 119 — -->
 
-#  pour les services de publicité, c’est l’apparition de la publicité sur l’appareil de l’utilisateur utilisé dans l’État (a du 2) ;
+# • pour les services de publicité, c’est l’apparition de la publicité sur l’appareil de l’utilisateur utilisé dans l’État (a du 2) ;
 
-#  pour les services d’intermédiation permettant des transactions entre utilisateurs, c’est l’utilisation dans l’État de l’appareil permettant l’accès à l’interface (i du b du 2) ;
+# • pour les services d’intermédiation permettant des transactions entre utilisateurs, c’est l’utilisation dans l’État de l’appareil permettant l’accès à l’interface (i du b du 2) ;
 
-#  pour les autres services d’intermédiation, c’est le fait d’avoir ouvert dans l’État un compte permettant d’accéder à l’interface (ii du b du 2) ;
+# • pour les autres services d’intermédiation, c’est le fait d’avoir ouvert dans l’État un compte permettant d’accéder à l’interface (ii du b du 2) ;
 
-#  enfin, pour la vente de données, c’est l’utilisation dans l’État d’un appareil qui a conduit à la génération de données (c du 2) ;
+# • enfin, pour la vente de données, c’est l’utilisation dans l’État d’un appareil qui a conduit à la génération de données (c du 2) ;
 
 # – le 3 de l’article 5 précise les modalités de répartition des revenus lorsque les utilisateurs du service sont dans plusieurs États membres ou pays tiers à l’Union européenne. Là aussi, les modalités varient selon le service considéré :
 
-#  pour les services de publicité, la répartition est faite à proportion du nombre de fois où une publicité apparaît dans l’État ;
+# • pour les services de publicité, la répartition est faite à proportion du nombre de fois où une publicité apparaît dans l’État ;
 
-#  pour les services d’intermédiation, elle est faite à proportion du nombre d’utilisateurs de l’État ayant réalisé des transactions ou du nombre de comptes ouverts dans l’État ;
+# • pour les services d’intermédiation, elle est faite à proportion du nombre d’utilisateurs de l’État ayant réalisé des transactions ou du nombre de comptes ouverts dans l’État ;
 
-#  enfin, pour la vente de données, la répartition est faite à proportion du nombre d’utilisateurs ayant utilisé dans l’État un appareil.
+# • enfin, pour la vente de données, la répartition est faite à proportion du nombre d’utilisateurs ayant utilisé dans l’État un appareil.
 
 La justification de ces clefs de répartition, selon l’exposé des motifs de la proposition de directive, réside dans le fait que c’est la participation des utilisateurs qui permet de générer un revenu, et qu’il serait donc cohérent que le critère de répartition soit le nombre d’utilisateurs – ou éléments assimilés tels que le nombre d’apparitions publicitaires ou de comptes (1).
 
@@ -4413,9 +4413,9 @@ Le paiement, quant à lui, fait l’objet de deux acomptes versés au cours de l
 <!-- p. 157 -->
 <!-- entete-page: — 157 — -->
 
-#  le deuxième jour ouvré qui suit le 1er mai N + 1 ;
+# • le deuxième jour ouvré qui suit le 1er mai N + 1 ;
 
-#  ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture ;
+# • ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture ;
 
 # – si le redevable de la TSN ne relève pas de ces régimes – pas d’établissement en France et pas redevable de la TVA –, la déclaration de la TSN due au titre d’une année N est déposée au plus tard le 25 avril N + 1 (3° du I).
 
@@ -4452,11 +4452,11 @@ L’obligation de désigner un représentant concerne l’ensemble des redevable
 
 # – le second acompte est versé en octobre N :
 
-#  si le redevable relève du régime normal de TVA et déclare celle-ci mensuellement, le second acompte est versé lors du dépôt de la déclaration de la TVA due au titre du mois de septembre ;
+# • si le redevable relève du régime normal de TVA et déclare celle-ci mensuellement, le second acompte est versé lors du dépôt de la déclaration de la TVA due au titre du mois de septembre ;
 
-#  s’il relève du régime normal de TVA et déclare celle-ci trimestriellement, cet acompte est versé lors du dépôt de la déclaration de la TVA due au titre du troisième semestre ;
+# • s’il relève du régime normal de TVA et déclare celle-ci trimestriellement, cet acompte est versé lors du dépôt de la déclaration de la TVA due au titre du troisième semestre ;
 
-#  s’il ne relève pas du régime normal, le second acompte est versé au plus tard le 25 octobre.
+# • s’il ne relève pas du régime normal, le second acompte est versé au plus tard le 25 octobre.
 
 Le paiement des acomptes supposant d’avoir déjà acquitté la TSN l’année précédente, aucun acompte n’est dû au titre de la première année d’assujettissement à la taxe (sauf en 2019, cf. infra e). Il s’agit ici d’un dispositif comparable à celui prévu en matière d’IS, dans lequel les nouvelles entreprises sont dispensées du versement d’acomptes pour le premier exercice.
 
@@ -4528,7 +4528,7 @@ Source : commission des finances.
 
 # – une modulation à la baisse, plus encadrée.
 
-#  La modulation à la hausse
+# • La modulation à la hausse
 
 Le principe de la modulation à la hausse ne ressort pas de dispositions offrant expressément aux redevables une telle faculté. Il résulte du dispositif de droit commun prévu pour le paiement des acomptes, le I du nouvel article 1693 quater A du CGI précisant que le montant de chaque acompte est au moins égal à la moitié de la TSN de l’année précédente.
 
@@ -4545,7 +4545,7 @@ Le principe de la modulation à la hausse ne ressort pas de dispositions offrant
 
 # – ou encore un acompte de 40 et un de 45, pour un solde de 15.
 
-#  La modulation à la baisse : dispense ou réduction des acomptes
+# • La modulation à la baisse : dispense ou réduction des acomptes
 
 # La possibilité de moduler à la baisse le montant des acomptes est expressément consacrée au II de l’article 1693 quater A.
 
@@ -5104,13 +5104,13 @@ Comme le soulignait l’exposé des motifs de cette proposition, certains servic
 
 # – les services qui assurent la sécurité, la qualité et la transparence de transactions sur des actifs financiers, tels que :
 
-#  les plateformes de négociation mentionnées à l’article L. 420-1 du
+# • les plateformes de négociation mentionnées à l’article L. 420-1 du
 
 CMF (marchés réglementés, systèmes multilatéraux de négociation et systèmes organisés de négociation – il s’agit là aussi de la reprise du contenu de la proposition de directive, en renvoyant au droit national plutôt qu’à la directive sur les instruments financiers de 2014 précitée) ;
 
-#  les internalisateurs systématiques définis à l’article L. 533-32 du CMF, qui négocient pour compte propre de façon fréquente, organisée, systématique et substantielle en exécutant les ordres de clients ;
+# • les internalisateurs systématiques définis à l’article L. 533-32 du CMF, qui négocient pour compte propre de façon fréquente, organisée, systématique et substantielle en exécutant les ordres de clients ;
 
- les services d’intermédiation en financement participatifs (article L. 548-1 du CMF) et de conseil en investissements participatifs (article L. 547-1 du même code).
+• les services d’intermédiation en financement participatifs (article L. 548-1 du CMF) et de conseil en investissements participatifs (article L. 547-1 du même code).
 
 # Il est par ailleurs renvoyé à un arrêté du ministre chargé de l’économie le soin de préciser les services futurs qui répondront aux mêmes caractéristiques que ceux exclus.
 

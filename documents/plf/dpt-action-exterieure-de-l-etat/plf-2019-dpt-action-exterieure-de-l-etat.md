@@ -2557,11 +2557,11 @@ Dans le cadre de la politique de l’enseignement des langues vivantes étrangè
 
 ### 2) Des actions de coopération et le développement de partenariats prometteurs, à travers le monde
 
- avec l’Amérique :
+➢ avec l’Amérique :
 
 Deux initiatives majeures de la DREIC s’inscrivent dans une stratégie élargie qui tend à favoriser l’ouverture internationale de l’enseignement scolaire, à travers des appels à projets annuels (mise en œuvre d’accords de partenariats éducatifs entre académies et 32 États américains à ce jour). Sont également encouragés l’émergence et le développement de coopérations franco-canadiennes d’excellence dans les domaines de la gouvernance et du pilotage des établissements scolaires et des structures administratives, contribuant à la formation continue des cadres éducatifs sur les principaux défis actuels, tels que les pratiques d’évaluation, la lutte contre le décrochage et pour la persévérance scolaires. Enfin, à l’occasion de l’année France-Colombie, un concours scolaire « Objectif Colombie », destiné aux élèves du second degré, a été organisé conjointement par la DREIC, les autorités colombiennes et l’Institut français, permettant aux élèves d’enrichir leurs compétences écrites en espagnol et de susciter des rapprochements entre établissements scolaires.
 
- avec des pays d’Asie dont un pays BRICS (l’Inde) :
+➢ avec des pays d’Asie dont un pays BRICS (l’Inde) :
 
 - poursuite de la coopération entre la France et le Japon, via l’association « Les amis du réseau franco-japonais des lycées-Colibri » (organisation d’échanges de lycéens) et réalisation d’une étude comparative de l’enseignement de l’écologie dans les deux systèmes ;
 
@@ -2573,7 +2573,7 @@ Deux initiatives majeures de la DREIC s’inscrivent dans une stratégie élargi
 
 - plan de formation continue à destination des enseignants chinois de langue française pour soutenir la mise en œuvre des nouveaux programmes de français dans le secondaire.
 
- avec le Maghreb, et plus particulièrement, la Tunisie :
+➢ avec le Maghreb, et plus particulièrement, la Tunisie :
 
 Lors des états généraux de la coopération éducative entre la France et la Tunisie, des conventions de partenariat, pour le renforcement des capacités des enseignants et la promotion de l’école numérique, ont été conclues entre académies françaises et commissariats régionaux de l’éducation tunisienne.
 

@@ -664,7 +664,7 @@ En 2022, les dépenses des régimes obligatoires de base et du FSV ralentiraient
 
 En 2020, une légère révision des données, encore possible à ce stade de l’année, conduit à une estimation des dépenses entrant dans le champ de l’ONDAM de 219,4 Md€, en progression de 9,4% par rapport à 2019 du fait de la gravité de la crise sanitaire. L’écart par rapport à la prévision de la LFSS pour 2021 s’élève désormais à 0,5 Md€, soit une légère réduction de 185 M€ par rapport à la présentation de la commission des comptes de juin dernier. Elle s’explique pour l’essentiel par une révision à la baisse d’environ 200 M€ de l’aide financière mise en place par l’assurance maladie au bénéfice des professionnels de santé destinée à couvrir une partie de leurs charges fixes (DIPA). Le dépassement total de l’ONDAM par rapport à la loi de financement initiale est maintenant estimée à 13,8 Md€. Il se décompose de la façon suivante :
 
- des dépenses supplémentaires brutes liées à la crise sanitaire à hauteur de 18,3 Md€ :
+➢ des dépenses supplémentaires brutes liées à la crise sanitaire à hauteur de 18,3 Md€ :
 
 -6,2 Md€ de dépenses de soins de ville, dont 2,4 Md€ d’indemnités journalières directement lié à la crise sanitaire, 2,2 Md€ de tests diagnostiques et près de 1,3 Md€ d’aide financière aux professionnels de santé (DIPA) ;
 
@@ -674,9 +674,9 @@ En 2020, une légère révision des données, encore possible à ce stade de l�
 
 -0,3 Md€ de dotation au fonds d’intervention régional (FIR) pour la gestion locale de la crise sanitaire.
 
- les premières mesures du Ségur de la santé pour un montant de 1,4 Md€ ;
+➢ les premières mesures du Ségur de la santé pour un montant de 1,4 Md€ ;
 
- en sens inverse, une atténuation des dépenses de 5,9 Md€ :
+➢ en sens inverse, une atténuation des dépenses de 5,9 Md€ :
 
 -4,0 Md€ de sous-exécution de soins de ville, dont 2,2 Md€ au titre des honoraires médicaux et dentaires, 0,7 Md€ environ de diminution des remboursements d’honoraires des auxiliaires médicaux, 0,6 Md€ de moindres dépenses de transport et 0,3 Md€ s’agissant des produits de santé ;
 
@@ -702,7 +702,7 @@ La commission des comptes de septembre 2021 ajoute 2,0 Md€ de risque de dépas
 
 Au total, le dépassement de 11,6 Md€ par rapport à la LFSS se répartirait de la façon suivante :
 
- 10,5 Md€ de dépenses exceptionnelles en lien avec la crise sanitaire, dont :
+➢ 10,5 Md€ de dépenses exceptionnelles en lien avec la crise sanitaire, dont :
 
 -4,2 Md€ de dépenses de dépistage ;
 
@@ -714,11 +714,11 @@ Au total, le dépassement de 11,6 Md€ par rapport à la LFSS se répartirait d
 
 -0,3 Md€ de dotation complémentaire pour le FIR ;
 
- 1,3 Md€ de dépenses supplémentaires hors crise, dont 0,8 Md€ de produits de santé (médicaments
+➢ 1,3 Md€ de dépenses supplémentaires hors crise, dont 0,8 Md€ de produits de santé (médicaments
 
 et dispositifs médicaux) et 0,4 Md€ d’indemnités journalières supplémentaires ;
 
- en sens inverse, 0,2 Md€ de révision en baisse des dépenses au titre du Ségur de la santé, la
+➢ en sens inverse, 0,2 Md€ de révision en baisse des dépenses au titre du Ségur de la santé, la
 
 chronologie de mise en œuvre de certaines mesures étant légèrement modifiée, conduisant à un report d’autant sur l’exercice 2022.
 
@@ -3257,25 +3257,25 @@ Source : Constat de l’ONDAM/DSS/6B
 
 ##### Des surcoûts bruts liés à la crise sanitaire à hauteur de 18,3 Md€
 
- En ville, les surcoûts liés à la crise sanitaire sont de l’ordre de 6,2 Md€ :
+▪ En ville, les surcoûts liés à la crise sanitaire sont de l’ordre de 6,2 Md€ :
 
 #### 2.2 • L’ONDAM en 2020, 2021 et 2022
 
- 2,4 Md€ au titre des arrêts de travail (y compris ceux versés pour les malades), dont 2,2 Md€ au titre des IJ dérogatoires et de droit commun directement lié à la Covid et 0,2 Md€ au titre de la suppression du délai de carence. En effet, le Gouvernement a mis en place des indemnités journalières, dérogatoires au droit commun, pour couvrir les personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement : parents d’enfants sans solution de garde (du fait des fermetures des crèches et des écoles) et personnes considérées particulièrement à risque face à la maladie (ou vivant avec ces personnes vulnérables). Il a également étendu aux professionnels libéraux le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise (avant la crise, parmi les travailleurs indépendants, seuls les artisans, commerçants et exploitants agricoles bénéficiaient d’indemnités journalières en cas d’arrêt de travail pour cause de maladie). Enfin la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée pour tous les arrêts compris entre le 23 mars et 10 juillet. A compter du 1er mai 2020, les salariés parents d’enfants et les personnes vulnérables ne perçoivent plus d’indemnités journalières et relèvent en contrepartie de l’activité partielle (financée par l’Etat et l’assurance chômage). La fiche 2.3 du rapport de la CCSS de juin 2021 présente une analyse plus détaillée des indemnités journalières. Par ailleurs, les IJ de droit commun non directement liés à la Covid dépassent de 0,3 Md€ le niveau tendanciel estimé en LFSS pour 2021 (cf. infra).
+• 2,4 Md€ au titre des arrêts de travail (y compris ceux versés pour les malades), dont 2,2 Md€ au titre des IJ dérogatoires et de droit commun directement lié à la Covid et 0,2 Md€ au titre de la suppression du délai de carence. En effet, le Gouvernement a mis en place des indemnités journalières, dérogatoires au droit commun, pour couvrir les personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement : parents d’enfants sans solution de garde (du fait des fermetures des crèches et des écoles) et personnes considérées particulièrement à risque face à la maladie (ou vivant avec ces personnes vulnérables). Il a également étendu aux professionnels libéraux le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise (avant la crise, parmi les travailleurs indépendants, seuls les artisans, commerçants et exploitants agricoles bénéficiaient d’indemnités journalières en cas d’arrêt de travail pour cause de maladie). Enfin la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée pour tous les arrêts compris entre le 23 mars et 10 juillet. A compter du 1er mai 2020, les salariés parents d’enfants et les personnes vulnérables ne perçoivent plus d’indemnités journalières et relèvent en contrepartie de l’activité partielle (financée par l’Etat et l’assurance chômage). La fiche 2.3 du rapport de la CCSS de juin 2021 présente une analyse plus détaillée des indemnités journalières. Par ailleurs, les IJ de droit commun non directement liés à la Covid dépassent de 0,3 Md€ le niveau tendanciel estimé en LFSS pour 2021 (cf. infra).
 
 <!-- p. 75 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 75 -->
 
- 2,2 Md€ au titre des tests diagnostiques PCR effectués dans les laboratoires de biologie médicale de ville ou par les infirmiers libéraux, et des tests antigéniques principalement en officines. Pour rappel, Le gouvernement avait fixé initialement un objectif de 700 000 tests-PCR par semaine et l’a augmenté à hauteur de 1 million de tests par semaine au courant du mois d’aout (ville + hôpital). Les tests réalisés en ville représentent environ 85% de l’ensemble des tests. Cette objectif a été largement dépassé sur le quatrième trimestre avec en moyenne 1,3 millions de tests PCR par semaine en ville. Ainsi entre mars et fin décembre, environ 30 millions de tests PCR ont été réalisés en laboratoires de ville et un peu plus de 3 millions de tests antigéniques entre octobre et décembre (cf. fiche 2.3 du rapport de la CCSS de juin 2021) ;
+• 2,2 Md€ au titre des tests diagnostiques PCR effectués dans les laboratoires de biologie médicale de ville ou par les infirmiers libéraux, et des tests antigéniques principalement en officines. Pour rappel, Le gouvernement avait fixé initialement un objectif de 700 000 tests-PCR par semaine et l’a augmenté à hauteur de 1 million de tests par semaine au courant du mois d’aout (ville + hôpital). Les tests réalisés en ville représentent environ 85% de l’ensemble des tests. Cette objectif a été largement dépassé sur le quatrième trimestre avec en moyenne 1,3 millions de tests PCR par semaine en ville. Ainsi entre mars et fin décembre, environ 30 millions de tests PCR ont été réalisés en laboratoires de ville et un peu plus de 3 millions de tests antigéniques entre octobre et décembre (cf. fiche 2.3 du rapport de la CCSS de juin 2021) ;
 
- 0,1 Md€ pour les frais de distribution de masque dans les pharmacies ;
+• 0,1 Md€ pour les frais de distribution de masque dans les pharmacies ;
 
- 0,1 Md€ au titre de la prise en charge à 100% des téléconsultations (exonération du ticket modérateur) qui ont largement augmenté pendant le  premier confinement et représenté jusqu’à 25% de l’ensemble des consultations médicales au cours de cette période et la mise en place d’une consultation longue, au tarif majoré (46 €) et prise en charge à 100%, pour les personnes vulnérables (atteintes d’une maladie chronique ou âgées de plus de 65 ans) qui n’ont pas consulté leur médecin pendant la période de confinement ;
+• 0,1 Md€ au titre de la prise en charge à 100% des téléconsultations (exonération du ticket modérateur) qui ont largement augmenté pendant le  premier confinement et représenté jusqu’à 25% de l’ensemble des consultations médicales au cours de cette période et la mise en place d’une consultation longue, au tarif majoré (46 €) et prise en charge à 100%, pour les personnes vulnérables (atteintes d’une maladie chronique ou âgées de plus de 65 ans) qui n’ont pas consulté leur médecin pendant la période de confinement ;
 
- 0,1 Md€ de surcoût du fait de l’annulation ou du report de plusieurs mesures d’économies prévues dans la construction de l’ONDAM 2020 (certaines baisses de prix de produits de santé et la hausse du ticket modérateur sur les nouveaux honoraires de dispensation des pharmaciens) ;
+• 0,1 Md€ de surcoût du fait de l’annulation ou du report de plusieurs mesures d’économies prévues dans la construction de l’ONDAM 2020 (certaines baisses de prix de produits de santé et la hausse du ticket modérateur sur les nouveaux honoraires de dispensation des pharmaciens) ;
 
- près de 1,3 Md€ avec une aide financière mise en place par l’assurance maladie au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes (DIPA, cf. graphique 1). Cette aide est fonction de la perte d’activité déclarée par chaque professionnel par rapport à 2019 et d’un taux moyen de charges fixes estimé par l’assurance maladie pour chaque profession. Cette aide n’est pas cumulable avec les montants versés au titre de l’activité partielle (puisque venant diminuer les charges fixes), ni avec les aides versées par le fonds de solidarité pour les travailleurs indépendants (auxquelles certains professionnels libéraux ont pu être éligibles). Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité aux mesures de distanciation et d’achats de masques notamment. Le montant de l’aide financière a été revu à la baisse d’environ 200M€ par rapport au montant indiqué en CCSS de juin 2021.
+• près de 1,3 Md€ avec une aide financière mise en place par l’assurance maladie au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes (DIPA, cf. graphique 1). Cette aide est fonction de la perte d’activité déclarée par chaque professionnel par rapport à 2019 et d’un taux moyen de charges fixes estimé par l’assurance maladie pour chaque profession. Cette aide n’est pas cumulable avec les montants versés au titre de l’activité partielle (puisque venant diminuer les charges fixes), ni avec les aides versées par le fonds de solidarité pour les travailleurs indépendants (auxquelles certains professionnels libéraux ont pu être éligibles). Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité aux mesures de distanciation et d’achats de masques notamment. Le montant de l’aide financière a été revu à la baisse d’environ 200M€ par rapport au montant indiqué en CCSS de juin 2021.
 
 ###### Graphique 1 ● Répartition du dispositif d’indemnisation de la perte d’activité (DIPA), par profession
 
@@ -3283,25 +3283,25 @@ Source : Constat de l’ONDAM/DSS/6B
 
 Source : Cnam
 
- 7 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux :
+▪ 7 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux :
 
- 4,0 Md€ de dotations complémentaires ont été versées pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements, des frais de transport et de logement des personnels, la prises en charge de tests diagnostiques réalisés dans les établissements de santé ainsi que de recrutements (3,2 Md€ pour les établissements de santé et 0,8 Md€ pour les établissements médico-sociaux) ;
+• 4,0 Md€ de dotations complémentaires ont été versées pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements, des frais de transport et de logement des personnels, la prises en charge de tests diagnostiques réalisés dans les établissements de santé ainsi que de recrutements (3,2 Md€ pour les établissements de santé et 0,8 Md€ pour les établissements médico-sociaux) ;
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 76 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
- 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (en particulier dans les EHPAD). Les dépenses dans le champ de l’ONDAM hospitalier augmenteraient de 1,6 Md€ et de 0,8 Md€ dans l’ONDAM médico-social. Il s’agit essentiellement du versement d’une prime de 1500 € pour l’ensemble des personnels à l’hôpital et en EPHAD dans les 40 départements les plus exposés à l’épidémie. Dans les autres départements, les primes s’élèvent à 1000 € pour les personnels en EPHAD et à 500 € pour les salariés à l’hôpital. Durant toute la durée de l’état de crise sanitaire, les heures supplémentaires des personnels soignants médicaux et non médicaux sont également majorées de 50% ;
+• 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (en particulier dans les EHPAD). Les dépenses dans le champ de l’ONDAM hospitalier augmenteraient de 1,6 Md€ et de 0,8 Md€ dans l’ONDAM médico-social. Il s’agit essentiellement du versement d’une prime de 1500 € pour l’ensemble des personnels à l’hôpital et en EPHAD dans les 40 départements les plus exposés à l’épidémie. Dans les autres départements, les primes s’élèvent à 1000 € pour les personnels en EPHAD et à 500 € pour les salariés à l’hôpital. Durant toute la durée de l’état de crise sanitaire, les heures supplémentaires des personnels soignants médicaux et non médicaux sont également majorées de 50% ;
 
- 0,3 Md€ de dotations de l’assurance maladie à la CNSA pour compenser de moindres recettes des EHPAD sur leur section hébergement. La crise ayant eu pour effet de réduire le taux d’occupation en établissements et donc les recettes s’y rapportant.
+• 0,3 Md€ de dotations de l’assurance maladie à la CNSA pour compenser de moindres recettes des EHPAD sur leur section hébergement. La crise ayant eu pour effet de réduire le taux d’occupation en établissements et donc les recettes s’y rapportant.
 
- Le relèvement pour 0,2 Md€ de l’Ondam médico-social afin de compenser les pertes de recettes propres de la CNSA. En effet, la crise sanitaire et son impact sur l’activité économique a généré une baisse importante de l’assiette des contributions versées à la CNSA (contribution solidarité autonomie et fraction de CSG assises sur les revenus d’activité). Ces pertes de recettes étant susceptibles de générer un déficit de la CNSA supérieur à ses réserves, l’ONDAM médico-social a été relevé de 0,2 Md€ ;
+• Le relèvement pour 0,2 Md€ de l’Ondam médico-social afin de compenser les pertes de recettes propres de la CNSA. En effet, la crise sanitaire et son impact sur l’activité économique a généré une baisse importante de l’assiette des contributions versées à la CNSA (contribution solidarité autonomie et fraction de CSG assises sur les revenus d’activité). Ces pertes de recettes étant susceptibles de générer un déficit de la CNSA supérieur à ses réserves, l’ONDAM médico-social a été relevé de 0,2 Md€ ;
 
- Enfin, une moindre économie de 0,1 Md€ du fait de l’annulation de la hausse prévue dans la LFSS pour 2020 du ticket modérateur pour les actes et consultations externes effectués à l’occasion d’un passage aux urgences.;
+• Enfin, une moindre économie de 0,1 Md€ du fait de l’annulation de la hausse prévue dans la LFSS pour 2020 du ticket modérateur pour les actes et consultations externes effectués à l’occasion d’un passage aux urgences.;
 
- Une dotation au FIR relevée de 0,3 Md€ en 2020 pour couvrir divers coûts d’intervention des ARS face à la crise.
+▪ Une dotation au FIR relevée de 0,3 Md€ en 2020 pour couvrir divers coûts d’intervention des ARS face à la crise.
 
- Une dotation supplémentaire de l’assurance maladie à l’Agence nationale de santé publique (Santé publique France) de 4,8Md€ pour lui permettre de faire face principalement aux achats de masques chirurgicaux et FFP2.
+▪ Une dotation supplémentaire de l’assurance maladie à l’Agence nationale de santé publique (Santé publique France) de 4,8Md€ pour lui permettre de faire face principalement aux achats de masques chirurgicaux et FFP2.
 
 ###### Graphique 2 ● Synthèse des surcoûts Covid 2020 par sous-objectif
 
@@ -3321,39 +3321,39 @@ L’ONDAM 2020 rectifié en LFSS pour 2021 traduit les premiers engagements du �
 
 La crise sanitaire liée à la COVID a rendu difficile l’analyse de la conjoncture des soins de ville. Avec plus de recul, différents effets ont conduit à de moindre dépenses en 2020. Ainsi, si l’activité conventionnelle des professionnels de santé en ville a été très fortement marquée par le premier confinement (-4,9 Md€), certains postes, principalement les produits de santé et les indemnités journalières ont suivi une dynamique plus forte qu’anticipée (+1,4 Md€) conduisant à un effet base défavorable en 2021. Les remises conventionnelles en ville ont également connu un rendement plus fort qu’anticipé à hauteur de 0,6 Md€. Les dépenses en établissements de santé sont inférieures de 0,7 Md€ en raison notamment de moindres dépenses de dispositifs médicaux de la liste en sus. Enfin, en raison notamment de moindres remboursements de soins des français à l’étranger, les dépenses au titre des « autres prises en charges » sont inférieures de 0,2 Md€ à l’objectif en LFSS pour 2020.
 
- Une sous-exécution d’environ 4,0 Md€ des soins de ville par rapport à l’objectif initial (hors surcoûts COVID)
+▪ Une sous-exécution d’environ 4,0 Md€ des soins de ville par rapport à l’objectif initial (hors surcoûts COVID)
 
- 2,2 Md€ environ de moindres remboursements au titre des honoraires médicaux et dentaires. Avec la forte baisse du volume d’activité pendant la période du confinement, les dépenses de médecine générale sont en sous-exécution de 0,5 Md€, celles des spécialistes et des dentistes se sont contractées encore davantage, respectivement -1,2 Md€ et -0,6 Md€. Les honoraires des sages-femmes sont légèrement inférieurs à l’objectif initial. Les rémunérations forfaitaires sont en dépassement de 0,1 Md€ en raison d’une montée en charges plus rapides qu’anticipé des Communautés professionnelles territoriales de santé (CPTS) et assistants médicaux ;
+• 2,2 Md€ environ de moindres remboursements au titre des honoraires médicaux et dentaires. Avec la forte baisse du volume d’activité pendant la période du confinement, les dépenses de médecine générale sont en sous-exécution de 0,5 Md€, celles des spécialistes et des dentistes se sont contractées encore davantage, respectivement -1,2 Md€ et -0,6 Md€. Les honoraires des sages-femmes sont légèrement inférieurs à l’objectif initial. Les rémunérations forfaitaires sont en dépassement de 0,1 Md€ en raison d’une montée en charges plus rapides qu’anticipé des Communautés professionnelles territoriales de santé (CPTS) et assistants médicaux ;
 
- 0,7 Md€ environ de diminution des remboursements d’honoraires des auxiliaires médicaux. Les remboursements de soins infirmiers sont un cas particulier car ils sont supérieurs à la LFSS pour 2020 (+0,1 Md€), les infirmiers ayant été peu affectés par le confinement et ayant bénéficié de revalorisation tarifaires (BSI) dont l’impact a été plus élevé qu’anticipé. A l’inverse, la plupart des cabinets de masseurs-kinésithérapeutes ont fermé de mars à mai entraînant un effondrement des remboursements qui n’a pu être que très partiellement rattrapé dans la seconde partie de l’année (-0,7 Md€ par rapport à la prévision de la LFSS pour 2020). De même, les remboursements de soins des orthophonistes sont en sous-exécution de 0,2 Md€ ;
+• 0,7 Md€ environ de diminution des remboursements d’honoraires des auxiliaires médicaux. Les remboursements de soins infirmiers sont un cas particulier car ils sont supérieurs à la LFSS pour 2020 (+0,1 Md€), les infirmiers ayant été peu affectés par le confinement et ayant bénéficié de revalorisation tarifaires (BSI) dont l’impact a été plus élevé qu’anticipé. A l’inverse, la plupart des cabinets de masseurs-kinésithérapeutes ont fermé de mars à mai entraînant un effondrement des remboursements qui n’a pu être que très partiellement rattrapé dans la seconde partie de l’année (-0,7 Md€ par rapport à la prévision de la LFSS pour 2020). De même, les remboursements de soins des orthophonistes sont en sous-exécution de 0,2 Md€ ;
 
 #### 2.2 • L’ONDAM en 2020, 2021 et 2022
 
- 0,6 Md€ environ de moindres remboursements de transports, affectés par les effets du premier confinement en particulier sur l’activité hospitalière ;
+• 0,6 Md€ environ de moindres remboursements de transports, affectés par les effets du premier confinement en particulier sur l’activité hospitalière ;
 
- 0,3 Md€ de moindres remboursements des produits de santé : globalement, les médicaments dépassent l’objectif de 0,5 Md€ résultant de deux effets inverses. D’une part la poursuite de la montée en charge de certains anticancéreux plus ou moins accentuée par des extensions d’indications (Erleada®, Imbruvica®, Lynparza®, Tafinlar®/Mekinist® et Tagrisso®) a très fortement contribué à la dynamique particulièrement soutenue sur l’ensemble du champ tout au long de l’année, non anticipée à ce niveau en LFSS pour 2020. D’autre part la baisse, principalement pendant le premier confinement, des prescriptions d’antibiotiques ou le report d’initiation des traitements contre la DMLA ou la procréation assistée a conduit limiter le dépassement global. A l’inverse, Les remboursements au titre des dispositifs médicaux (-0,2 Md€) et un rendement de remises conventionnelle de médicaments supérieur de 0,6 Md€ contribuent à 0,3 Md€ de moindres remboursements des produits de santé en 2020.
+• 0,3 Md€ de moindres remboursements des produits de santé : globalement, les médicaments dépassent l’objectif de 0,5 Md€ résultant de deux effets inverses. D’une part la poursuite de la montée en charge de certains anticancéreux plus ou moins accentuée par des extensions d’indications (Erleada®, Imbruvica®, Lynparza®, Tafinlar®/Mekinist® et Tagrisso®) a très fortement contribué à la dynamique particulièrement soutenue sur l’ensemble du champ tout au long de l’année, non anticipée à ce niveau en LFSS pour 2020. D’autre part la baisse, principalement pendant le premier confinement, des prescriptions d’antibiotiques ou le report d’initiation des traitements contre la DMLA ou la procréation assistée a conduit limiter le dépassement global. A l’inverse, Les remboursements au titre des dispositifs médicaux (-0,2 Md€) et un rendement de remises conventionnelle de médicaments supérieur de 0,6 Md€ contribuent à 0,3 Md€ de moindres remboursements des produits de santé en 2020.
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 78 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
- 0,1 Md€ de dépenses de biologie médicale hors tests-PCR : si l’activité hors tests de dépistage des biologistes sous-exécute de 0,2 Md€, la non mise en œuvre de la baisse du « B » en avril 2020 compense partiellement cette sous-exécution à hauteur de 0,1 Md€ ;
+• 0,1 Md€ de dépenses de biologie médicale hors tests-PCR : si l’activité hors tests de dépistage des biologistes sous-exécute de 0,2 Md€, la non mise en œuvre de la baisse du « B » en avril 2020 compense partiellement cette sous-exécution à hauteur de 0,1 Md€ ;
 
- 0,3 Md€ d’autres dépenses comprenant notamment les cures thermales, les pédicures-podologues ou encore les prises en charges des cotisations sociales des professionnels de santé;
+• 0,3 Md€ d’autres dépenses comprenant notamment les cures thermales, les pédicures-podologues ou encore les prises en charges des cotisations sociales des professionnels de santé;
 
- Enfin, une provision prudentielle en ville de 150 M€ avait été intégrée dans la construction de l’ONDAM 2020 en couverture des risques de dépassement.
+• Enfin, une provision prudentielle en ville de 150 M€ avait été intégrée dans la construction de l’ONDAM 2020 en couverture des risques de dépassement.
 
 A l’inverse, les indemnités journalières (hors motif Covid et arrêts dérogatoires) dépassent l’objectif de 0,3 Md€. Les IJ maladie de droit commun sont ainsi en forte augmentation, notamment sur les périodes de mars à mai et de septembre à décembre (respectivement +24,6% et +13,8% par rapport aux mêmes périodes en 2019).
 
- 0,7 Md€ de moindres dépenses en établissements de santé, principalement sur la liste en sus :
+▪ 0,7 Md€ de moindres dépenses en établissements de santé, principalement sur la liste en sus :
 
- Les dépenses de prestations au titre de la liste en sus et des médicaments sous ATU sont inférieures de 0,1 Md€, cette dynamique se décomposant entre une sous-exécution de la liste en sus au titre des dispositif médicaux (-0,4 Md€) due aux déprogrammations d’interventions chirurgicales non prioritaires dans les établissements de santé, compensée par un dépassement de la liste en sus médicaments résultant d’une dynamique plus forte que prévue des anti-cancéreux (+ 0,3 Md€) ;
+• Les dépenses de prestations au titre de la liste en sus et des médicaments sous ATU sont inférieures de 0,1 Md€, cette dynamique se décomposant entre une sous-exécution de la liste en sus au titre des dispositif médicaux (-0,4 Md€) due aux déprogrammations d’interventions chirurgicales non prioritaires dans les établissements de santé, compensée par un dépassement de la liste en sus médicaments résultant d’une dynamique plus forte que prévue des anti-cancéreux (+ 0,3 Md€) ;
 
- Les remises de la liste en sus versées par l’industrie pharmaceutiques (qui viennent en diminution de l’ONDAM) présentent un rendement supérieur de 0,7 M€ par rapport à l’objectif en LFSS 2020.
+• Les remises de la liste en sus versées par l’industrie pharmaceutiques (qui viennent en diminution de l’ONDAM) présentent un rendement supérieur de 0,7 M€ par rapport à l’objectif en LFSS 2020.
 
- Enfin, un reclassement comptable de certains forfaits techniques d’imagerie auparavant comptabilisés en ville joue à la hausse pour 0,1 Md€ sur les dépenses de l’assurance maladie en établissements de santé.
+• Enfin, un reclassement comptable de certains forfaits techniques d’imagerie auparavant comptabilisés en ville joue à la hausse pour 0,1 Md€ sur les dépenses de l’assurance maladie en établissements de santé.
 
- 0,2 Md€ de moindres versements au titre des « autres prises en charges » en raison notamment de moindres remboursements de soins des Français à l’étranger.
+▪ 0,2 Md€ de moindres versements au titre des « autres prises en charges » en raison notamment de moindres remboursements de soins des Français à l’étranger.
 
 ###### Graphique 3 ● Décomposition des moindres remboursements des soins en ville (en M€)
 
@@ -3377,21 +3377,21 @@ Sur la base des dernières données disponibles pour 2021 (mois de mai en date d
 
 Une provision de 4,3 Md€ avait été intégrée dans l’ONDAM 2021 afin de couvrir les dépenses liées à la Covid-19 : 2 Md€ au titre des dépenses de tests de dépistage, 1,5 Md€ pour l’acquisition de vaccins et la campagne de vaccination, et 0,7 Md€ pour couvrir les achats et la dispensation des masques pour cas positifs, cas contacts, personnes vulnérables. Les dernières données disponibles conduisent à prévoir un dépassement de 10,5 Md€ :
 
- 3,5 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 2,5 Md€ pour l’achat de vaccins et l’organisation de la campagne de vaccination, et 1,0 Md€ de dépenses supplémentaires en lien avec la Covid (traitements, tests, autres dépenses) ;
+• 3,5 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 2,5 Md€ pour l’achat de vaccins et l’organisation de la campagne de vaccination, et 1,0 Md€ de dépenses supplémentaires en lien avec la Covid (traitements, tests, autres dépenses) ;
 
- 0,7 Md€ supplémentaires au titre de la campagne de vaccination (rémunération des personnels principalement), afin de tenir compte notamment de la campagne de rappel vaccinal débutée en septembre 2021 ;
+• 0,7 Md€ supplémentaires au titre de la campagne de vaccination (rémunération des personnels principalement), afin de tenir compte notamment de la campagne de rappel vaccinal débutée en septembre 2021 ;
 
 #### 2.2 • L’ONDAM en 2020, 2021 et 2022
 
- 4,2 Md€ de surcoûts au titre des dépenses de dépistage de la Covid-19. En moyenne, entre début janvier et fin août 2021, 2,8 millions de tests ont été réalisés chaque semaine (1,7 million de PCR et 1,1 million d’antigéniques), avec un pic à près de 6 millions mi-août (1,7 million de tests PCR et 4,1 millions de tests antigéniques). Au total, sur les 8 premiers mois de l’année 2021, environ 58 millions de tests PCR et 37 millions de tests antigéniques ont été réalisés en ville et à hôpital, soit environ 4,5 Md€ de dépenses de dépistage déjà engagées par l’assurance maladie ;
+• 4,2 Md€ de surcoûts au titre des dépenses de dépistage de la Covid-19. En moyenne, entre début janvier et fin août 2021, 2,8 millions de tests ont été réalisés chaque semaine (1,7 million de PCR et 1,1 million d’antigéniques), avec un pic à près de 6 millions mi-août (1,7 million de tests PCR et 4,1 millions de tests antigéniques). Au total, sur les 8 premiers mois de l’année 2021, environ 58 millions de tests PCR et 37 millions de tests antigéniques ont été réalisés en ville et à hôpital, soit environ 4,5 Md€ de dépenses de dépistage déjà engagées par l’assurance maladie ;
 
- 1,9 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux ;
+• 1,9 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux ;
 
- 0,6 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie comprenant les arrêts dérogatoires (cas contacts, positif à la Covid, professions libérales) ;
+• 0,6 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie comprenant les arrêts dérogatoires (cas contacts, positif à la Covid, professions libérales) ;
 
- 0,3 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger » ou du contact tracing ;
+• 0,3 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger » ou du contact tracing ;
 
- A l’inverse, les dépenses au titre de la délivrance des masques seraient inférieures de 0,5 Md€ à la provision retenue dans la LFSS pour 2021.
+• A l’inverse, les dépenses au titre de la délivrance des masques seraient inférieures de 0,5 Md€ à la provision retenue dans la LFSS pour 2021.
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Les dépenses -->
@@ -4393,13 +4393,13 @@ L’évolution des dépenses de gestion au cours des exercices depuis 2013 refl�
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 105 -->
 
- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
 
 taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019, 2020 et 2021.
 
-######  l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
+###### • l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
 
 réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution se prolonge sur cette nouvelle période conventionnelle, puisqu’en dépit de l’intégration, en 2020, des coûts liées à la gestion des travailleurs indépendants et à la gestion de l’action sociale de la CNAF, ces dépenses en 2020 sont inférieures de près de 9% par rapport à 2017. A périmètre constant 20201, cette diminution est de 27% entre 2017 et 2020.
 
@@ -4483,35 +4483,35 @@ Note de lecture : les chiffres de la branche maladie intègrent les effectifs du
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 106 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
-######  le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
+###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
 
 rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d’éditique de la CNAM, de l’URSSAF Caisse nationale et de la MSA, à partir de 2021, dans le cadre du projet CEREUS), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
-######  le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
 
 d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
+• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
 
 permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
 
- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
+• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
 
 en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-######  la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
 
 des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression depuis le 1er trimestre 2020 des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
-######  la modernisation de la relation avec les usagers et des processus de production, reposant sur la
+###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
 
 dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
- la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
+• la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
 
 marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l’acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives a été mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines de l’externalisation de certaines activités support et de la flotte automobile à faible émission de CO2. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d’éditique, un marché commun portant sur l’affranchissement porté par la CNAM a été conclu en 2021 de façon à en réduire le coût unitaire.
 

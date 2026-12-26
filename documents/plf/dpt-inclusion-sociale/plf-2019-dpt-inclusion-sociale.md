@@ -5204,12 +5204,12 @@ De même, l’institution de la carte mobilité inclusion (CMI) représente une 
 
 Au final, ces réformes permettent :
 
- l’amélioration du service rendu à l’usager, par la simplification de ses démarches et le raccourcissement des délais de délivrance de la carte ;
+➢ l’amélioration du service rendu à l’usager, par la simplification de ses démarches et le raccourcissement des délais de délivrance de la carte ;
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Inclusion sociale 139 DPT -->
 
- l’amélioration de la lutte contre la fraude par la sécurisation, la simplification et la modernisation des processus de production des cartes et des titres eux-mêmes ;  l’allègement du travail des MDPH leur permettant de se recentrer sur des tâches à plus forte valeur ajoutée pour les usagers. Déchargées de tâches chronophages qui ne sont pas leur cœur de métier, les MDPH bénéficieront ainsi à terme de gains de productivité et d’économies de gestion réels, leur permettant de mobiliser leurs moyens sur le traitement des situations les plus complexes.
+➢ l’amélioration de la lutte contre la fraude par la sécurisation, la simplification et la modernisation des processus de production des cartes et des titres eux-mêmes ; ➢ l’allègement du travail des MDPH leur permettant de se recentrer sur des tâches à plus forte valeur ajoutée pour les usagers. Déchargées de tâches chronophages qui ne sont pas leur cœur de métier, les MDPH bénéficieront ainsi à terme de gains de productivité et d’économies de gestion réels, leur permettant de mobiliser leurs moyens sur le traitement des situations les plus complexes.
 
 Ces dernières années, plusieurs autres mesures de simplification ont été mises en œuvre telles que :
 

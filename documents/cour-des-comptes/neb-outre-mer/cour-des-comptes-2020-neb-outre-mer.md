@@ -236,7 +236,7 @@ Ainsi, en LFI 2020, et à périmètre constant, la mission Outre-mer a vu ses cr
 
 Source : Cour des comptes, d’après les données LFI 2019 et 2020
 
- Une diminution des prévisions de besoin au titre des exonérations de
+• Une diminution des prévisions de besoin au titre des exonérations de
 
 charges sociales établies par l’Acoss.
 
@@ -247,7 +247,7 @@ La baisse des ressources dédiées au programme 1386 résulte principalement de 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
- Une prise en compte des fortes évolutions tendancielles de la
+• Une prise en compte des fortes évolutions tendancielles de la
 
 consommation des crédits et d’économies structurelles sur le programme 123.
 
@@ -598,11 +598,11 @@ La crise a cependant eu des effets sur le rythme de consommation avec un ralenti
 
 Concernant le programme 123, les dépenses supplémentaires s’élèvent à 10,5 M€ en AE et 9,6 M€ en CP. Elles ont notamment permis de prendre en charge :
 
- la distribution d’eau en Guadeloupe, principalement au profit des hôpitaux ;
+− la distribution d’eau en Guadeloupe, principalement au profit des hôpitaux ;
 
- le transport de masques à Saint-Pierre-et-Miquelon ;  la fabrication locale de masques en Guyane ;  les avances faites par le haut-commissariat de Wallis et Futuna à l’agence de santé. Ces avances ont fait l’objet de remboursements par voie de rétablissements de crédits au cours de la gestion 2020 ;
+− le transport de masques à Saint-Pierre-et-Miquelon ; − la fabrication locale de masques en Guyane ; − les avances faites par le haut-commissariat de Wallis et Futuna à l’agence de santé. Ces avances ont fait l’objet de remboursements par voie de rétablissements de crédits au cours de la gestion 2020 ;
 
- les mesures de soutien aux associations de la délégation interministérielle à l’égalité des chances des Français d’outre-mer.
+− les mesures de soutien aux associations de la délégation interministérielle à l’égalité des chances des Français d’outre-mer.
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION OUTRE-MER 33 -->
@@ -1063,12 +1063,12 @@ Source : Cour des comptes d’après LFI 2020 et Chorus
 
 L’action 3 vise à mettre en œuvre une politique de continuité territoriale au profit des résidents ultra-marins par des aides au transport, mais également de soutenir financièrement les collectivités fortement soumises aux contraintes géographiques d’éloignement, en leur accordant les subventions nécessaires au fonctionnement de leur desserte maritime. Elle se compose de trois postes de dépenses principaux :
 
- le fonds de continuité territoriale, représentant 74 % des CP programmés et 54 % des CP exécutés ;  les dessertes aériennes et maritimes de Saint-Pierre-et-Miquelon et Wallis-et-Futuna. Comme en 2018 et 2019, les crédits ont été sous-budgétisés (augmentation de 61 % à Saint-Pierre-et-
+− le fonds de continuité territoriale, représentant 74 % des CP programmés et 54 % des CP exécutés ; − les dessertes aériennes et maritimes de Saint-Pierre-et-Miquelon et Wallis-et-Futuna. Comme en 2018 et 2019, les crédits ont été sous-budgétisés (augmentation de 61 % à Saint-Pierre-et-
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION OUTRE-MER 57 -->
 
-Miquelon et 16 % à Wallis-et-Futuna entre la prévision en LFI et l’exécution 2020) ;  le fonds d’échanges éducatifs, culturels et sportifs (FEBECS) auquel 2,97 M€ de CP ont été consacrés, soit une croissance continue depuis quatre ans. Celle-ci s’explique notamment par l’élargissement du bénéfice du FEBECS aux territoires du Pacifique.
+Miquelon et 16 % à Wallis-et-Futuna entre la prévision en LFI et l’exécution 2020) ; − le fonds d’échanges éducatifs, culturels et sportifs (FEBECS) auquel 2,97 M€ de CP ont été consacrés, soit une croissance continue depuis quatre ans. Celle-ci s’explique notamment par l’élargissement du bénéfice du FEBECS aux territoires du Pacifique.
 
 Les dépenses d’intervention de l’action 3 ont toutefois pâti de la fermeture des espaces aériens au printemps 2020, qui a eu un impact direct sur la mise en œuvre du droit à la continuité territoriale.
 
@@ -1125,7 +1125,7 @@ Source : Cour des comptes d’après LFI 2020 et Chorus
 
 Malgré leur très grande hétérogénéité, il est possible de regrouper les crédits dédiés à l’action 6 selon trois catégories :
 
- les dotations et financements aux collectivités locales (99 % des CP exécutés) : aide à la reconversion de l’économie polynésienne, dotation spéciale d’équipement scolaire en Guyane, à Mayotte, et en Nouvelle-Calédonie, dotations spécifiques de Wallis-et-Futuna et des Terres australes et antarctiques françaises, contribution au fonds intercommunal de péréquation en Polynésie française, dotation de compensation du produit de l’octroi de mer en Guyane, etc. ;  les secours d’urgence et de solidarité nationale suite aux aléas naturels ;  les actions de défense et de sécurité civile (investissement en matière de prévision des risques majeures et de gestion de crise, contribution de ministère des Outre-mer à la présence d’hélicoptères de la Marine nationale stationnés en Polynésie française).
+− les dotations et financements aux collectivités locales (99 % des CP exécutés) : aide à la reconversion de l’économie polynésienne, dotation spéciale d’équipement scolaire en Guyane, à Mayotte, et en Nouvelle-Calédonie, dotations spécifiques de Wallis-et-Futuna et des Terres australes et antarctiques françaises, contribution au fonds intercommunal de péréquation en Polynésie française, dotation de compensation du produit de l’octroi de mer en Guyane, etc. ; − les secours d’urgence et de solidarité nationale suite aux aléas naturels ; − les actions de défense et de sécurité civile (investissement en matière de prévision des risques majeures et de gestion de crise, contribution de ministère des Outre-mer à la présence d’hélicoptères de la Marine nationale stationnés en Polynésie française).
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION OUTRE-MER 59 -->
@@ -1292,9 +1292,9 @@ Pour le SMA, alors qu’en LFI les ressources hors titre 2 étaient de 45,8 M€
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
- + 53,7 M€ en AE, dont 10 M€ de report de tranches fonctionnelles (AENE), 8 M€ de reports de fonds de concours 2019, ainsi que 35 M€ de fonds de concours 2020 et 0,7 M€ d’attribution de produit ;
+− + 53,7 M€ en AE, dont 10 M€ de report de tranches fonctionnelles (AENE), 8 M€ de reports de fonds de concours 2019, ainsi que 35 M€ de fonds de concours 2020 et 0,7 M€ d’attribution de produit ;
 
- + 53 M€ en CP, dont 17 M€ de reports de fonds de concours 2019, 35 M€ de fonds de concours 2020 et 0,7 M€ d’attribution de produit.
+− + 53 M€ en CP, dont 17 M€ de reports de fonds de concours 2019, 35 M€ de fonds de concours 2020 et 0,7 M€ d’attribution de produit.
 
 Ainsi, la ressource a été de 28 M€ en AE et 30,9 M€ en CP supérieure à l’exécution. Or, il s’avère que les niveaux de fonds de concours, notamment celui du FSE-IEJ, sont systématiquement sous-estimés en début de gestion. La ressource disponible en 2020 a donc conduit à un niveau important de reports sur 2021 (13,7 M€ en AE et 27,9 M€ en CP).
 
@@ -1427,7 +1427,7 @@ Ainsi, sur les 28 dépenses fiscales de 2020, 13 sont désormais qualifiées d�
 
 Des écarts significatifs sont toujours constatés entre le chiffrage initial et l’exécution constatée. La non-recette générée par une dépense fiscale en année N est en effet évaluée à trois reprises :
 
- En PLF N en tant que prévision ;  En PLF N+1 en tant que prévision de réalisation ;  En PLF N+2 en tant que réalisation.
+• En PLF N en tant que prévision ; • En PLF N+1 en tant que prévision de réalisation ; • En PLF N+2 en tant que réalisation.
 
 Il s’écoule en conséquence deux ans entre l‘estimation initiale dans le PLF « n » et le chiffrage définitif de ces dépenses fiscales dans le PLF de l’année «  n+2 »..
 
@@ -1507,18 +1507,18 @@ Les effectifs sous plafond de Ladom sont consolidés depuis 2016, en LFI à haut
 
 La masse salariale a connu au cours de la période une augmentation de + 0,39 M€ (soit 9,13 M€ exécutés en 2020 contre 8,73 M€ en 2019), que la DGOM explique par différents les facteurs :
 
- une rotation importante de personnel en 2019 engendrant une moindre consommation de CP, les vacances de postes étant consommées par des contrats à durée déterminée ;
+− une rotation importante de personnel en 2019 engendrant une moindre consommation de CP, les vacances de postes étant consommées par des contrats à durée déterminée ;
 
 45En vertu des articles 4 et 6 de la loi n° 2015-1268 du 14 octobre 2015 d'actualisation du droit des outre-mer. 46 Cour des comptes, Référé relatif à la situation et aux perspectives de l’Agence de l’outre-mer pour la mobilité, 9 janvier 2019, 5 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 75 -->
 <!-- entete-page: MISSION OUTRE-MER 75 -->
 
- un renforcement des équipes du siège et une requalification à la hausse de certains emplois ;
+− un renforcement des équipes du siège et une requalification à la hausse de certains emplois ;
 
- des départs à la retraite de salariés de droit privé, avec indemnité de droit, ainsi que des ruptures conventionnelles qui impactent la masse salariale ;
+− des départs à la retraite de salariés de droit privé, avec indemnité de droit, ainsi que des ruptures conventionnelles qui impactent la masse salariale ;
 
- une augmentation de la masse salariale, dans le cadre réglementaire de revalorisation des rémunérations.
+− une augmentation de la masse salariale, dans le cadre réglementaire de revalorisation des rémunérations.
 
 Comme en 2018 et en 2019, aucune mise à disposition du personnel n’a été effectuée. Ladom a en revanche bénéficié de mises à disposition à titre gratuit par certaines collectivités territoriales pour la gestion des dispositifs de formation professionnelle et de continuité territoriale.
 
@@ -1623,7 +1623,7 @@ La note d’exécution budgétaire 2019 rappelait qu’« au regard des sérieus
 
 En 2020, la baisse de l’activité a conduit à adapter les dotations à hauteur des besoins réels de la dépense et ainsi à réduire l’excédent de trésorerie constaté à la fin de l’exercice précédent, tout en apurant les dettes antérieures. Selon les données transmises par Ladom, les retards pris au titre des années antérieures sont désormais quasiment tous résorbés :
 
- les régularisations comptables des opérations gérées par l’agence du service et des paiements ont été effectuées et seuls 2,5 M€ au titre de l’année 2020 doivent faire l’objet d’une régularisation début 2021 ;  concernant les factures American Express, tout comme celles dues aux agences de voyage et aux compagnies aériennes, la dette due au titre des années antérieures a été soldée, permettant désormais un règlement des factures à un rythme régulier ;  enfin, le retard de paiement des factures de fonctionnement des exercices antérieurs a été rattrapé pour 1,2 M€ en 2020.
+− les régularisations comptables des opérations gérées par l’agence du service et des paiements ont été effectuées et seuls 2,5 M€ au titre de l’année 2020 doivent faire l’objet d’une régularisation début 2021 ; − concernant les factures American Express, tout comme celles dues aux agences de voyage et aux compagnies aériennes, la dette due au titre des années antérieures a été soldée, permettant désormais un règlement des factures à un rythme régulier ; − enfin, le retard de paiement des factures de fonctionnement des exercices antérieurs a été rattrapé pour 1,2 M€ en 2020.
 
 Alors qu’au budget initial le solde prévisionnel de trésorerie en fin d’année s’établissait à 31,2 M€, il s’est finalement élevé au 31 décembre 2020 à 17 M€.
 
@@ -1705,17 +1705,17 @@ La DGOM constate que des efforts ont été réalisés par les différents respon
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-######  La situation et les perspectives de l’agence de l’outre-mer pour la mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
+###### • La situation et les perspectives de l’agence de l’outre-mer pour la mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
 
-######  Le service militaire adapté, de bons résultats d’insertion, des coûts à maîtriser, rapport public annuel,
+###### • Le service militaire adapté, de bons résultats d’insertion, des coûts à maîtriser, rapport public annuel,
 
 février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
 
-######  La gestion des fonds européens structurels et d’investissement (FESI) en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
+###### • La gestion des fonds européens structurels et d’investissement (FESI) en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
 
-######  La mise en œuvre des clauses financières du plan d’urgence Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-des-clauses-financieres-du-plan-durgence-guyane
+###### • La mise en œuvre des clauses financières du plan d’urgence Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-des-clauses-financieres-du-plan-durgence-guyane
 
-######  Le logement dans les départements et régions d’outre-mer, rapport public thématique, septembre 2020, https://www.ccomptes.fr/fr/publications/le-logement-dans-les-departements-et-les-regions-doutre-mer
+###### • Le logement dans les départements et régions d’outre-mer, rapport public thématique, septembre 2020, https://www.ccomptes.fr/fr/publications/le-logement-dans-les-departements-et-les-regions-doutre-mer
 
 <!-- p. 82 -->
 

@@ -297,7 +297,7 @@ Au-delà de son caractère indispensable au regard de l’objectif mondial étab
 
 C’est précisément la raison pour laquelle le Président de la République a missionné une assemblée de citoyens tirés au sort représentative de la diversité de la société française afin qu’elle « définisse des mesures structurantes pour parvenir, dans un esprit de justice sociale, à réduire les émissions de gaz à effet de serre d’au moins 40 % d’ici 2030 par rapport à 1990 ».
 
-Cette innovation de démocratie délibérative vient compléter la gouvernance de la politique climatique qui a été fortement renforcée ces dernières années grâce :  à la création du Haut Conseil pour le climat, qui joue un rôle de vigie de la trajectoire d’émissions et de la cohérence de nos politiques au regard du climat ;  à la tenue de conseils de défense écologique, qui visent à rendre les décisions indispensables
+Cette innovation de démocratie délibérative vient compléter la gouvernance de la politique climatique qui a été fortement renforcée ces dernières années grâce : − à la création du Haut Conseil pour le climat, qui joue un rôle de vigie de la trajectoire d’émissions et de la cohérence de nos politiques au regard du climat ; − à la tenue de conseils de défense écologique, qui visent à rendre les décisions indispensables
 
 pour aligner nos politiques publiques sur notre trajectoire carbone et nos engagements climatiques.
 
@@ -353,7 +353,7 @@ Impacts sur la santé
 
 Plusieurs mesures du projet de loi présenteront d’importants co-bénéfices en matière de santé :
 
- c’est le cas des mesures permettant d’améliorer la qualité de l’air (Santé Publique France estime qu’en 2017, 48 000 décès par an étaient liés à la mauvaise qualité de l’air), notamment celle visant à étendre la mise de place de zones à faibles émissions mobilité aux agglomérations de plus de 150 000 habitants d’ici 2024, et plus généralement de tout le titre « se déplacer » qui contient un ensemble de mesures pour réduire la pollution issue de différents moyens de transport, ou encore la mise en place d’une trajectoire de réduction des engrais azotés qui participent fortement à la pollution de l’air ;  des mesures visant le développement de nouvelles habitudes alimentaires plus durables et saines, en augmentant le nombre de repas végétariens dans la restauration collective publique et en étendant à la restauration collective privée l’objectif de 50% de produits durables et de qualité, dont au moins 20% de produits issus de l’agriculture biologique, ou encore en repensant les plans nationaux encadrant les recommandations alimentaires ;  des mesures portant sur la rénovation énergétique des bâtiments qui présenteront également
+− c’est le cas des mesures permettant d’améliorer la qualité de l’air (Santé Publique France estime qu’en 2017, 48 000 décès par an étaient liés à la mauvaise qualité de l’air), notamment celle visant à étendre la mise de place de zones à faibles émissions mobilité aux agglomérations de plus de 150 000 habitants d’ici 2024, et plus généralement de tout le titre « se déplacer » qui contient un ensemble de mesures pour réduire la pollution issue de différents moyens de transport, ou encore la mise en place d’une trajectoire de réduction des engrais azotés qui participent fortement à la pollution de l’air ; − des mesures visant le développement de nouvelles habitudes alimentaires plus durables et saines, en augmentant le nombre de repas végétariens dans la restauration collective publique et en étendant à la restauration collective privée l’objectif de 50% de produits durables et de qualité, dont au moins 20% de produits issus de l’agriculture biologique, ou encore en repensant les plans nationaux encadrant les recommandations alimentaires ; − des mesures portant sur la rénovation énergétique des bâtiments qui présenteront également
 
 des bénéfices sanitaires, en particulier pour les plus précaires.
 
@@ -463,7 +463,7 @@ Pour suivre l’impact du projet de loi et mesurer l’atteinte des résultats, 
 | Nature de l’indicateur | Définition et modalités d’élaboration de l’indicateur | Objectif cible (en valeur et/ou en tendance) | Horizon temporel (période ou année) | Mesures prévues dans la loi |
 | --- | --- | --- | --- | --- |
 |  | Cet indicateur, exprimé en hectares (ha), permettra de suivre l’évolution des surfaces artificialisées chaque année. L’Observatoire national de l’artificialisation est un outil de mesure déployé depuis juillet 2019, mettant en ligne des données d’artificialisation calculées à partir de l’exploitation des données fiscales foncières ; il sera enrichi d’ici 2023 avec des données plus précises d’occupation du sol. Cet indicateur sera établi par le CEREMA selon une périodicité annuelle à compter de 2023. Valeur de référence : Sur la période 2009-2019, ont été artificialisés en moyenne 28 000 ha par an de sols selon les fichiers fonciers retraités par le CEREMA. |  |  |  |
-| Pourcentage de baisse des émissions de protoxyde d’azote et d‘ammoniac d’origine agricole | La loi prévoit l’activation potentielle d’une taxe sur les engrais azotés en cas de non atteinte d’une trajectoire de réduction des émissions d’ammoniac et de protoxyde d’azote d’origine agricole. Les indicateurs proposés correspondent aux pourcentages de baisse des émissions de protoxyde d’azote et d‘ammoniac d’origine agricole. Ces indicateurs permettront de suivre cette réduction des émissions (en pourcentage de réduction par rapport à 2005 pour l’ammoniac et par rapport à 2015 pour le protoxyde d’azote) et sont calculés annuellement par le CITEPA. Valeurs de référence des émissions d’origine agricole:  566 kt pour l’ammoniac en 2005 ;  36,7 Mt CO2eq en 2015 pour le protoxyde d’azote. | - 13% par rapport à 2005 pour l’ammoniac - 15% par rapport à 2015 pour le protoxyde d’azote | 2030 | Articles 62 et 63– Redevance sur les engrais minéraux pour atteindre l’objectif de réduction de 13% des émissions d’ammoniac en 2030 par rapport à 2005 et l’objectif de réduction de 15% des émissions de protoxyde d’azote en 2030 par rapport à 2015 |
+| Pourcentage de baisse des émissions de protoxyde d’azote et d‘ammoniac d’origine agricole | La loi prévoit l’activation potentielle d’une taxe sur les engrais azotés en cas de non atteinte d’une trajectoire de réduction des émissions d’ammoniac et de protoxyde d’azote d’origine agricole. Les indicateurs proposés correspondent aux pourcentages de baisse des émissions de protoxyde d’azote et d‘ammoniac d’origine agricole. Ces indicateurs permettront de suivre cette réduction des émissions (en pourcentage de réduction par rapport à 2005 pour l’ammoniac et par rapport à 2015 pour le protoxyde d’azote) et sont calculés annuellement par le CITEPA. Valeurs de référence des émissions d’origine agricole: − 566 kt pour l’ammoniac en 2005 ; − 36,7 Mt CO2eq en 2015 pour le protoxyde d’azote. | - 13% par rapport à 2005 pour l’ammoniac - 15% par rapport à 2015 pour le protoxyde d’azote | 2030 | Articles 62 et 63– Redevance sur les engrais minéraux pour atteindre l’objectif de réduction de 13% des émissions d’ammoniac en 2030 par rapport à 2005 et l’objectif de réduction de 15% des émissions de protoxyde d’azote en 2030 par rapport à 2015 |
 <!-- /tableau -->
 
 20
@@ -805,7 +805,7 @@ La mesure envisagée modifie l’article 15 de la loi n°2020-105 du 10 février
 
 Dans le cadre du nouveau plan d’action économie circulaire (publié le 11 mars 2020 dans le contexte du Pacte vert), qui met la durabilité, l’information du consommateur et l'écoconception au cœur de sa stratégie sur les produits durables, la Commission européenne s’est fixé l’ambition :
 
- d’améliorer l’information environnementale sur les produits de manière générale (meilleure qualité et disponibilité de l’information environnementale, protection des consommateurs contre les allégations trompeuses et l’éco-blanchiment),  d’établir un système d’encadrement, faisant référence, des allégations environnementales, en utilisant le système PEF (Product Environmental Footprint) comme méthode pour étayer ces allégations.
+− d’améliorer l’information environnementale sur les produits de manière générale (meilleure qualité et disponibilité de l’information environnementale, protection des consommateurs contre les allégations trompeuses et l’éco-blanchiment), − d’établir un système d’encadrement, faisant référence, des allégations environnementales, en utilisant le système PEF (Product Environmental Footprint) comme méthode pour étayer ces allégations.
 
 Par ailleurs, la Commission se propose d’élargir la directive écoconception (éco design) au-delà du domaine de l’énergie, pour l’appliquer à davantage de catégories de produits tels que les textiles. Cet élargissement du champ d’application de la directive éco conception est soutenu par plusieurs autres Etats membres, dont la France. En outre, l’annexe I de la directive offre la possibilité d’imposer des informations obligatoires sur les produits. Même si cette possibilité n’a jamais été utilisée à ce jour, le potentiel est bien présent. D’ailleurs des discussions ont commencé dans le cadre de la préparation du nouveau plan de travail de la directive pour une meilleure valorisation des possibilités offertes à l’annexe I.
 
@@ -879,7 +879,7 @@ Sur la base de ces bilans, le cas échéant, des décrets, adoptés dans un dél
 
 La disposition s’applique :
 
- en France métropolitaine ;  de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
+− en France métropolitaine ; − de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
 
 Mayotte (collectivités territoriales de l’article 73 de la Constitution).
 
@@ -891,7 +891,7 @@ L’évaluation du caractère excessif de l’impact climat des biens et service
 
 Le présent article nécessite l’adoption de décrets simples :
 
- pour définir la méthodologie et les modalités d’affichage s’appliquant aux catégories de biens et services concernés.  pour rendre obligatoire l’affichage environnemental pour certaines catégories de biens
+− pour définir la méthodologie et les modalités d’affichage s’appliquant aux catégories de biens et services concernés. − pour rendre obligatoire l’affichage environnemental pour certaines catégories de biens
 
 et de produits, si l’évaluation environnementale et socio-économique de la généralisation de l’affichage est jugée positive, dans le respect des exigences du droit de l’Union européenne.
 
@@ -1257,7 +1257,7 @@ Un rapport de la Commission européenne (DG Justice et Consommateurs) de juillet
 
 En 2012, la Commission (DG JUST) a créé un groupe de travail (Multi-Stakeholder Group on Environmental Claims). Plusieurs rapports ont été publiés, en 2013 puis en 2016. Ces documents ont influencé la mise en œuvre de la directive 2005/29/CE relative aux pratiques commerciales déloyales. La nouvelle Directive de 2019 sur ce sujet (directive 2005/29/EC amendée par la directive (EU) 2019/2161) comporte désormais un chapitre spécifique lié à la publicité trompeuse en raison des allégations environnementales.
 
-####  Quelques dispositions figurent dans des directives sectorielles
+#### − Quelques dispositions figurent dans des directives sectorielles
 
 A titre d’exemple, pour les véhicules particuliers légers, une directive européenne (1999/94/CE) sur les rejets de CO2 et la consommation de carburant, indique que, dans les documents de promotion concernant les voitures particulières neuves, ces informations « doivent être facilement lisibles et au moins aussi visibles que la partie principale des informations figurant dans la documentation promotionnelle ». Les modalités d’application de cette Directive font l’objet de contestation par plusieurs associations environnementales au motif que la lisibilité de ces informations dans les publicités n’est pas équivalente à celle des autres informations sur le véhicule.
 
@@ -1277,7 +1277,7 @@ Le Comité Economique et Social Européen lance le 3 mai 2020 un groupe de trava
 
 Le plan « new green deal » de la commission européenne ne comporte pas enfin de chapitre spécifique sur ce sujet mais, selon des responsables à Bruxelles, ses services commencent à prendre conscience de la nécessité d’une approche globale dans le cadre de l’action climatique.
 
-####  L’action dans les différents pays européens
+#### − L’action dans les différents pays européens
 
 Quelques pays en Scandinavie disposent d’une autorité administrative sous forme de médiateurs avec un pouvoir réglementaire (ex : Danemark, Suède). Mais la plupart des pays de l’UE ont des systèmes d’autorégulation, avec quelques différences selon les Etats. La France possède un système plus ouvert avec le Conseil Paritaire de la Publicité accessible aux parties prenantes. L’Allemagne dispose d’un dispositif plus contraignant ayant la possibilité de transmettre la plainte à une cour juridictionnelle et de faire procéder à un achat d’espace dans une publication pour faire connaître une décision.
 
@@ -1693,7 +1693,7 @@ Concernant le transfert du pouvoir de police de la publicité, la mesure s’app
 
 Cette mesure s’appliquera de plein droit aux collectivités de Saint-Martin et Saint-Pierre-et-Miquelon. En effet :
 
- pour Saint Pierre et Miquelon, les pouvoirs du maire en matière de police de la publicité seront applicables de plein droit aux maires des deux communes conformément au principe d'identité législative. En revanche, comme le CGCT ne permet pas de créer des EPCI à fiscalité propre, les dispositions sur les transferts de pouvoirs de police aux présidents d'EPCI ne seront pas applicables.  Pour Saint Martin, le président du conseil territorial exerce les pouvoirs de police du maire, la mesure sera donc applicable de plein droit.  A Saint Barthélemy, la mesure ne sera pas applicable, le droit de l'environnement
+− pour Saint Pierre et Miquelon, les pouvoirs du maire en matière de police de la publicité seront applicables de plein droit aux maires des deux communes conformément au principe d'identité législative. En revanche, comme le CGCT ne permet pas de créer des EPCI à fiscalité propre, les dispositions sur les transferts de pouvoirs de police aux présidents d'EPCI ne seront pas applicables. − Pour Saint Martin, le président du conseil territorial exerce les pouvoirs de police du maire, la mesure sera donc applicable de plein droit. − A Saint Barthélemy, la mesure ne sera pas applicable, le droit de l'environnement
 
 relevant de la compétence locale. Pour la même raison, le législateur ne peut pas étendre la mesure en Nouvelle-Calédonie (compétence des provinces) et en Polynésie Française (compétence du Pays).
 
@@ -1817,9 +1817,9 @@ La disposition envisagée entre en vigueur à compter de la publication du décr
 
 La mesure est applicable
 
- en France métropolitaine ;  de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
+− en France métropolitaine ; − de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
 
-Mayotte (collectivités territoriales de l’article 73 de la Constitution) ;  de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ;  à Clipperton.
+Mayotte (collectivités territoriales de l’article 73 de la Constitution) ; − de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ; − à Clipperton.
 
 Elle n’est en revanche pas applicable à Saint Barthélémy, en Polynésie française (collectivités territoriales de l’article 74 de la Constitution), en Nouvelle-Calédonie et dans les TAAF, hors Clipperton (collectivités à statut propre).
 
@@ -1839,7 +1839,7 @@ Pas de texte d’application nécessaire pour la mesure d’ordre législatif el
 
 En 2004, dans le cadre du premier Plan national de prévention des déchets, le ministère de l’Environnement a créé un dispositif de prévention relatif à la distribution des imprimés publicitaires en boîtes aux lettres, le « STOP PUB ». Ce dispositif lancé il y a plus de 15 ans montre ses limites :
 
- d’une part l’autocollant STOP PUB n’est pas toujours respecté ;  d’une part le taux d’apposition de l’autocollant STOP PUB plafonne à 17-20%.
+− d’une part l’autocollant STOP PUB n’est pas toujours respecté ; − d’une part le taux d’apposition de l’autocollant STOP PUB plafonne à 17-20%.
 
 Sur le premier point, un dispositif de sanction a été introduit par la loi n°2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire dite « loi AGEC » (article L. 541-15-15 du code de l’environnement créé par l’article 46 de la loi AGEC) : à compter du 1er janvier 2021, le fait de ne pas respecter les autocollants « STOP PUB » ou toute autre mention apposée sur les boîtes aux lettres faisant état du refus de recevoir des publicités sera passible de l’amende prévue pour les contraventions de Ve classe (1.500 euros pour les personnes physiques et 7.500 euros pour les personnes morales)9.
 
@@ -1923,9 +1923,9 @@ Le rapport de la convention citoyenne pour le climat (CCC) prévoit dans le bloc
 
 Trois options ont été envisagées :
 
- Option 1 : pas d’évolution du cadre législatif, la loi AGEC prévoyant déjà à l’article L.
+− Option 1 : pas d’évolution du cadre législatif, la loi AGEC prévoyant déjà à l’article L.
 
-541-15-15 du code de l’environnement mais un renforcement du dispositif STOP PUB à compter du 1er janvier 2021, par l’introduction d’un régime de sanction ;  Option 2 : transcription législative de la proposition de la CCC visant à interdire la distribution de publicité dans toutes les boîtes aux lettre à compter du 1er janvier 2021 ;  Option 3 : transcription législative partielle de la proposition de la CCC : dispositif OUI
+541-15-15 du code de l’environnement mais un renforcement du dispositif STOP PUB à compter du 1er janvier 2021, par l’introduction d’un régime de sanction ; − Option 2 : transcription législative de la proposition de la CCC visant à interdire la distribution de publicité dans toutes les boîtes aux lettre à compter du 1er janvier 2021 ; − Option 3 : transcription législative partielle de la proposition de la CCC : dispositif OUI
 
 PUB expérimental.
 
@@ -1951,11 +1951,11 @@ La filière des « papiers graphiques » représente 0,7 % du PIB (16,9 milliard
 
 Une étude du cabinet EY de 2019 commanditée par le syndicat professionnel de la filière des papiers graphiques « Culture Papier » met en évidence les caractéristiques suivantes de la filière des « papiers graphiques » en général et des imprimés publicitaires en particulier :
 
- la filière des « papiers graphiques » représente plus de 311 000 emplois en France ;
+− la filière des « papiers graphiques » représente plus de 311 000 emplois en France ;
 
- les imprimés publicitaires sont l’unique vecteur de croissance de la filière11 ;
+− les imprimés publicitaires sont l’unique vecteur de croissance de la filière11 ;
 
- 90 % du tonnage d’imprimés publicitaires concerne la grande distribution ;
+− 90 % du tonnage d’imprimés publicitaires concerne la grande distribution ;
 
 #### 4.2.2. Impacts sur les entreprises
 
@@ -2185,9 +2185,9 @@ La mesure prévoit une entrée en vigueur au plus tard le 1er juillet 2022
 
 La disposition s’applique :
 
- en France métropolitaine ;  de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
+− en France métropolitaine ; − de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
 
-Mayotte (collectivités territoriales de l’article 73 de la Constitution) ;  de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ;  à Clipperton.
+Mayotte (collectivités territoriales de l’article 73 de la Constitution) ; − de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ; − à Clipperton.
 
 Elle n’est en revanche pas applicable à Saint Barthélémy, en Polynésie française (collectivités territoriales de l’article 74 de la Constitution), en Nouvelle-Calédonie et dans les TAAF, hors Clipperton (collectivités à statut propre).
 
@@ -2257,11 +2257,11 @@ Si la vente en vrac tend à se développer fortement en France (+ 41 % par an se
 
 L’association Réseau vrac note une tendance à la croissance des parts de marché des produits vrac dans le marché des produits de grande consommation (HT, hors frais) :
 
- 2017 : 0,3% ;  2019 : 0,75% ;  2020 : 0,80% ;
+− 2017 : 0,3% ; − 2019 : 0,75% ; − 2020 : 0,80% ;
 
 Celles-ci pourraient s’élever, en cas de soutien des pouvoirs publics (notamment à travers des mesures d’accompagnement et d’incitation), à :
 
- 2022 : 3%  2025 : 5%  2030 : 15% (en cas de soutien public)
+− 2022 : 3% − 2025 : 5% − 2030 : 15% (en cas de soutien public)
 
 Si la dynamique est réelle, le marché du vrac reste minoritaire dans le marché des produits de grande consommation. Un objectif politique dans la loi permettra de soutenir son développement19.
 
@@ -2285,11 +2285,11 @@ A l’issue de ses travaux, la Convention citoyenne pour le climat avait formul�
 
 « L’offre de produits secs et liquides vendus en vrac devra représenter :
 
- En 2023, 25 % de l’offre proposée par les centrales d’achat et de celle mise à la disposition des consommateurs par les commerces de vente au détail d’une superficie de plus de 300 m² ;  En 2025, 35 % des mêmes offres ;  En 2030, 50 % des mêmes offres. »
+− En 2023, 25 % de l’offre proposée par les centrales d’achat et de celle mise à la disposition des consommateurs par les commerces de vente au détail d’une superficie de plus de 300 m² ; − En 2025, 35 % des mêmes offres ; − En 2030, 50 % des mêmes offres. »
 
 Le comité légistique mis en place dans le cadre de la Convention citoyenne pour le climat avait cependant souligné les diverses limites de cette proposition :
 
- Celle-ci s’imposait au producteur, ce qui pose un problème d’équité dans la mesure où ceux-ci ne sont pas tous établis sur le territoire français, ou ne réalisent pas systématiquement le conditionnement ;  Les dates fixées revêtent un caractère irréaliste lorsqu’il est tenu compte du délai d’adoption de la mesure et du délai d’adaptation de l’offre, ce qui constituerait un frein à la mise en œuvre ;  L’utilité juridique de décliner l’obligation aux producteurs et centrales d’achat n’est pas
+− Celle-ci s’imposait au producteur, ce qui pose un problème d’équité dans la mesure où ceux-ci ne sont pas tous établis sur le territoire français, ou ne réalisent pas systématiquement le conditionnement ; − Les dates fixées revêtent un caractère irréaliste lorsqu’il est tenu compte du délai d’adoption de la mesure et du délai d’adaptation de l’offre, ce qui constituerait un frein à la mise en œuvre ; − L’utilité juridique de décliner l’obligation aux producteurs et centrales d’achat n’est pas
 
 démontrée ; la fixation de l’obligation de résultat étant suffisante pour que l’objectif soit atteint.
 
@@ -2331,11 +2331,11 @@ La mesure porte sur les établissements dont la surface de vente est supérieure
 
 Les chiffres d’affaires générés par les commerces de détail alimentaires spécialisés sont de :
 
- 350 000 € pour les commerces dont la surface de vente est inférieure à 400m² ;  contre 2 500 000 € pour ceux dont la surface de vente est supérieure à 400m².
+− 350 000 € pour les commerces dont la surface de vente est inférieure à 400m² ; − contre 2 500 000 € pour ceux dont la surface de vente est supérieure à 400m².
 
 Pour ce qui est des commerces alimentaires non spécialisés, les chiffres d’affaires générés sont de :
 
- 540 000 € pour ceux dont la surface de vente est inférieure à 400 m²,  4 150 000 € pour ceux dont elle se situe entre 400 et 1 000m² et  62 700 000 € pour ceux dont elle est supérieure à 5 000m²24.
+− 540 000 € pour ceux dont la surface de vente est inférieure à 400 m², − 4 150 000 € pour ceux dont elle se situe entre 400 et 1 000m² et − 62 700 000 € pour ceux dont elle est supérieure à 5 000m²24.
 
 Au total, les supermarchés et hypermarchés représentent 64% des parts de marché du commerce de détail des produits alimentaires25.
 
@@ -2407,9 +2407,9 @@ La mesure entrera en vigueur au lendemain de la publication de la loi.
 
 La disposition s’applique :
 
- en France métropolitaine ;  de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
+− en France métropolitaine ; − de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
 
-Mayotte (collectivités territoriales de l’article 73 de la Constitution) ;  de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ;  à Clipperton.
+Mayotte (collectivités territoriales de l’article 73 de la Constitution) ; − de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ; − à Clipperton.
 
 Elle n’est en revanche pas applicable à Saint Barthélémy, en Polynésie française (collectivités territoriales de l’article 74 de la Constitution), en Nouvelle-Calédonie et dans les TAAF, hors Clipperton (collectivités à statut propre).
 
@@ -2545,7 +2545,7 @@ Dans le cadre des travaux de la Convention Citoyenne pour le Climat a été envi
 
 <!-- p. 117 -->
 
- La mise en place d’une consigne suppose une chaîne qui implique tous les acteurs, depuis les producteurs jusqu’aux vendeur final, et pas seulement les grandes surfaces ;  Le verre et les emballages des produits destinés aux ménages relèvent déjà d’un régime de responsabilité élargie des producteurs, qu’ils soient ou non vendu par les grandes surfaces ;  Les producteurs ont déjà une responsabilité sur l’ensemble du cycle de vie des produits, depuis leur conception jusqu’au traitement de leurs déchets, qu’ils soient ou non vendu par les grandes surfaces ;  Il n’est pas pertinent d’imposer la mise en place d’un système de consigne aux seules
+− La mise en place d’une consigne suppose une chaîne qui implique tous les acteurs, depuis les producteurs jusqu’aux vendeur final, et pas seulement les grandes surfaces ; − Le verre et les emballages des produits destinés aux ménages relèvent déjà d’un régime de responsabilité élargie des producteurs, qu’ils soient ou non vendu par les grandes surfaces ; − Les producteurs ont déjà une responsabilité sur l’ensemble du cycle de vie des produits, depuis leur conception jusqu’au traitement de leurs déchets, qu’ils soient ou non vendu par les grandes surfaces ; − Il n’est pas pertinent d’imposer la mise en place d’un système de consigne aux seules
 
 grandes surfaces ni d’en imposer la gestion aux intercommunalités sans possibilité de délégation.
 
@@ -2741,7 +2741,7 @@ La loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillag
 
 1er janvier 2022) :
 
- en améliorant l’information du consommateur sur la disponibilité ou non des pièces détachées,  en réduisant à 15 jours le délai de fourniture de celles-ci par le fabricant,  en prévoyant pour certaines catégories de produits (équipements électroménagers, petits équipements informatiques et de télécommunications, écrans et moniteurs, matériel médical), que les pièces détachées doivent être disponibles pendant une durée qui ne peut être inférieure à cinq ans à compter de la date de mise sur le marché de la dernière unité du modèle concerné,  en élargissant, pour les mêmes catégories de produits, l’offre de pièces de rechange issue
+− en améliorant l’information du consommateur sur la disponibilité ou non des pièces détachées, − en réduisant à 15 jours le délai de fourniture de celles-ci par le fabricant, − en prévoyant pour certaines catégories de produits (équipements électroménagers, petits équipements informatiques et de télécommunications, écrans et moniteurs, matériel médical), que les pièces détachées doivent être disponibles pendant une durée qui ne peut être inférieure à cinq ans à compter de la date de mise sur le marché de la dernière unité du modèle concerné, − en élargissant, pour les mêmes catégories de produits, l’offre de pièces de rechange issue
 
 de l’économie circulaire (au-delà des dispositions qui existaient déjà pour le secteur de l’automobile).
 
@@ -2789,7 +2789,7 @@ La première option envisagée constituait à reprendre, en l’état, la propos
 
 Or, comme l’a souligné le comité légistique de la CCC, cette obligation pour l’ensemble des produits commercialisés en France ne serait pas pertinente, pour les raisons suivantes :
 
- Des obligations relatives à la disponibilité des pièces détachées existent déjà, avec des spécificités selon les secteurs (articles L. 114-1 du code de la consommation pour les « équipements électroménagers, de petits équipements informatiques et de télécommunications, d'écrans et de moniteurs », L. 224-110 du même code pour le « matériel médical », articles issus de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire).  L’indice de réparabilité des équipements électriques et électroniques, instauré par la loi précitée à l’article L. 541-9-2 du code de l’environnement, prend en compte la disponibilité des pièces détachées et leur coût.  Une durée de 15 ans appliquée de façon uniforme pourrait être excessive et inappropriée
+− Des obligations relatives à la disponibilité des pièces détachées existent déjà, avec des spécificités selon les secteurs (articles L. 114-1 du code de la consommation pour les « équipements électroménagers, de petits équipements informatiques et de télécommunications, d'écrans et de moniteurs », L. 224-110 du même code pour le « matériel médical », articles issus de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire). − L’indice de réparabilité des équipements électriques et électroniques, instauré par la loi précitée à l’article L. 541-9-2 du code de l’environnement, prend en compte la disponibilité des pièces détachées et leur coût. − Une durée de 15 ans appliquée de façon uniforme pourrait être excessive et inappropriée
 
 pour certains types de biens.
 
@@ -2801,11 +2801,11 @@ Le Comité légistique de la CCC recommandait également d'étendre à d’autre
 
 Aussi, afin de tenir compte de l’avis du comité légistique, il a été retenu la solution d’étendre l’obligation de disponibilité des pièces détachées aux domaines suivants :
 
- Outils de bricolage et de jardinage motorisés (tondeuses, perceuses…) ;  Bicyclettes, y compris à assistance électrique ;  Engins de déplacement personnel motorisés (trottinettes électriques, mono-roues…)
+− Outils de bricolage et de jardinage motorisés (tondeuses, perceuses…) ; − Bicyclettes, y compris à assistance électrique ; − Engins de déplacement personnel motorisés (trottinettes électriques, mono-roues…)
 
 Ces domaines ont été ciblés spécifiquement pour les raisons suivantes :
 
- Les travaux d’ores et déjà menés sur l’indice de réparabilité des équipements électroniques et électroniques ont ciblé, après échange avec les parties prenantes, parmi les 5 premières catégories d’équipements concernés par cet indice les tondeuses à gazon électrique, qui font partie du domaine des outils de bricolage et de jardinage motorisés.  Le prix de ces produits est potentiellement élevé, ce qui rend la possibilité de réparer ces produits centrale pour les consommateurs, que ce soit d’un point de vue écologique mais aussi économique.  L’obsolescence de ces produits peut manifestement notamment être directement liée à l’absence d’une pièce détachée.  Ces domaines regroupent des produits de nature relativement homogène, permettant
+− Les travaux d’ores et déjà menés sur l’indice de réparabilité des équipements électroniques et électroniques ont ciblé, après échange avec les parties prenantes, parmi les 5 premières catégories d’équipements concernés par cet indice les tondeuses à gazon électrique, qui font partie du domaine des outils de bricolage et de jardinage motorisés. − Le prix de ces produits est potentiellement élevé, ce qui rend la possibilité de réparer ces produits centrale pour les consommateurs, que ce soit d’un point de vue écologique mais aussi économique. − L’obsolescence de ces produits peut manifestement notamment être directement liée à l’absence d’une pièce détachée. − Ces domaines regroupent des produits de nature relativement homogène, permettant
 
 ainsi in fine de définir une liste restreinte de pièces pertinente et suffisamment représentative pour chacune d’entre elles.
 
@@ -2905,9 +2905,9 @@ La disposition entre en vigueur au lendemain de la publication de la loi au Jour
 
 La disposition s’applique :
 
- en France métropolitaine ;  de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
+− en France métropolitaine ; − de plein droit dans les départements de La Réunion, Guadeloupe, Martinique, Guyane,
 
-Mayotte (collectivités territoriales de l’article 73 de la Constitution) ;  de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ;  à Clipperton.
+Mayotte (collectivités territoriales de l’article 73 de la Constitution) ; − de plein droit à Saint Martin et à Saint-Pierre-et-Miquelon (collectivités territoriales de l’article 74 de la Constitution) ; − à Clipperton.
 
 Elle n’est en revanche pas applicable à Saint Barthélémy, en Polynésie française (collectivités territoriales de l’article 74 de la Constitution), en Nouvelle-Calédonie et dans les TAAF, hors Clipperton (collectivités à statut propre).
 
@@ -3107,7 +3107,7 @@ Les recommandations de la CCC font apparaître une application de ces mesures à
 
 Enfin, il importe de comptabiliser au titre des marchés satisfaisant les exigences du dispositif tous les marchés comportant de telles clauses ou de tels critères, y compris dans les situations où ces clauses ou critères ne feraient qu’appliquer les exigences réglementaires et ce pour plusieurs raisons :
 
- Des raisons techniques lors des nouvelles échéances réglementaires : certaines réglementations nouvelles prévoient des échéances d’application dans le temps. Considérer que des marchés comportant des clauses ou critères permettant de respecter ces réglementations nouvelles ne seraient plus considérés comme conformes au jour de l’échéance d’application d’une nouvelle réglementation, produirait des effets d’à-coups difficilement gérables et fragiliserait du jour au lendemain des marchés ;  Des raisons techniques liées à la multiplication des réglementations sectorielles : ces réglementations ont tendance à se multiplier (loi transition énergétique, directive véhicules propres, loi Egalim, loi AGEC…) et à couvrir un champ toujours plus vaste de considérations environnementales concernant les enjeux prioritaires de telle sorte qu’il sera à terme difficile de trouver un objet à ces clauses et critères qui ne serait pas la résultante d’une réglementation ;  Des raisons politiques : certaines réglementations nouvelles imposent des efforts
+− Des raisons techniques lors des nouvelles échéances réglementaires : certaines réglementations nouvelles prévoient des échéances d’application dans le temps. Considérer que des marchés comportant des clauses ou critères permettant de respecter ces réglementations nouvelles ne seraient plus considérés comme conformes au jour de l’échéance d’application d’une nouvelle réglementation, produirait des effets d’à-coups difficilement gérables et fragiliserait du jour au lendemain des marchés ; − Des raisons techniques liées à la multiplication des réglementations sectorielles : ces réglementations ont tendance à se multiplier (loi transition énergétique, directive véhicules propres, loi Egalim, loi AGEC…) et à couvrir un champ toujours plus vaste de considérations environnementales concernant les enjeux prioritaires de telle sorte qu’il sera à terme difficile de trouver un objet à ces clauses et critères qui ne serait pas la résultante d’une réglementation ; − Des raisons politiques : certaines réglementations nouvelles imposent des efforts
 
 d’adaptation importants aux acheteurs. Ces efforts sont constants dans le temps. Grâce à ces réglementations, les marchés publics se verdissent de plus en plus. Aussi, considérer que les marchés appliquant ces réglementations ne seraient pas conformes aux exigences de la loi issue de la convention citoyenne ne tiendrait pas compte de l’effort réel de verdissement des marchés publics et de ses résultats réels. Surtout, cela ne mobiliserait pas les clauses et les critères au bénéfice des principaux objectifs de la réglementation, qui devraient pourtant demeurer la priorité des acheteurs.
 
@@ -3119,13 +3119,13 @@ d’adaptation importants aux acheteurs. Ces efforts sont constants dans le temp
 
 #### 3.2. DISPOSITIF RETENU
 
-#####  S’agissant de la mesure imposant aux acheteurs de prévoir, dans les clauses de leurs
+##### − S’agissant de la mesure imposant aux acheteurs de prévoir, dans les clauses de leurs
 
 marchés publics, « des conditions d’exécution [prenant] en compte des considérations relatives à l’environnement ».
 
 Cette mesure a pour objet de rendre obligatoire, pour les acheteurs, l’insertion dans leurs marchés de clauses tenant compte de l’aspect environnemental de la prestation. Cette obligation peut être remplie par la définition de spécifications techniques ou de conditions d’exécutions prenant en compte les caractéristiques environnementales de l’objet du marché et de ses modalités de mise en œuvre.
 
-#####  S’agissant de la mesure imposant aux acheteurs de prévoir un critère lié aux
+##### − S’agissant de la mesure imposant aux acheteurs de prévoir un critère lié aux
 
 caractéristiques environnementales des offres.
 
@@ -3145,13 +3145,13 @@ Aussi, la mesure envisagée vise à imposer aux acheteurs de recourir au minimum
 
 La partie législative du code de la commande publique doit être modifiée.
 
-#####  S’agissant de la mesure imposant aux acheteurs de prévoir, dans les clauses de leurs
+##### − S’agissant de la mesure imposant aux acheteurs de prévoir, dans les clauses de leurs
 
 marchés publics, « des conditions d’exécution [prenant] en compte des considérations relatives à l’environnement ».
 
 L’obligation de prise en compte des aspects environnementaux de la prestation dans les clauses du marché sera intégrée à l’article L. 2112-2 du code de la commande publique au sein du chapitre consacré au contenu du marché. Compte-tenu de la spécificité des marchés de défense ou de sécurité, la mesure proposée n’est pas étendue à ces contrats.
 
-#####  S’agissant de la mesure imposant aux acheteurs de prévoir un critère lié aux
+##### − S’agissant de la mesure imposant aux acheteurs de prévoir un critère lié aux
 
 caractéristiques environnementales des offres
 
@@ -3279,7 +3279,7 @@ La loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités  (dite «
 
 Selon les pays européens, les prérogatives et les compétences des instances représentatives varient assez largement, du socle commun du droit à l'information et à la consultation, consacré par la directive européenne 2002/14/CE44, jusqu'à des droits d'approbation obligatoire et de veto de certaines mesures ou la capacité de signer des accords contraignants sur des sujets essentiels comme la rémunération et le temps de travail.
 
-Au regard de l’étude de législation comparée n° 281 publiée par le Sénat en septembre 201745, trois groupes de pays peuvent être distingués :  ceux comme le Royaume-Uni et le Suède, dans lesquels les syndicats exercent un monopole de représentation et de négociation des accords ;  ceux qui, avec de fortes nuances, organisent la coexistence de la représentation syndicale et d'instances représentatives du personnel (IRP), mais où de droit ou de fait, les IRP sont faibles et les syndicats prédominent, soit qu'ils contrôlent largement la composition des IRP, soit qu'ils prennent en charge la négociation des accords collectifs d'entreprise ou que les conventions de branche négociées par les représentants syndicaux à ce niveau restreignent la latitude des IRP. On relève quatre exemples aux traits nettement distincts : d’un côté, la Suisse et le Danemark, où la négociation d'accords relève des syndicats tandis que les IRP ont un rôle uniquement consultatif, de l’autre, l'Italie et l'Espagne, où les IRP et les représentants syndicaux peuvent concurremment négocier dans l'entreprise ;  ceux qui ont développé des IRP puissantes aux compétences et aux facultés étendues. Le
+Au regard de l’étude de législation comparée n° 281 publiée par le Sénat en septembre 201745, trois groupes de pays peuvent être distingués : − ceux comme le Royaume-Uni et le Suède, dans lesquels les syndicats exercent un monopole de représentation et de négociation des accords ; − ceux qui, avec de fortes nuances, organisent la coexistence de la représentation syndicale et d'instances représentatives du personnel (IRP), mais où de droit ou de fait, les IRP sont faibles et les syndicats prédominent, soit qu'ils contrôlent largement la composition des IRP, soit qu'ils prennent en charge la négociation des accords collectifs d'entreprise ou que les conventions de branche négociées par les représentants syndicaux à ce niveau restreignent la latitude des IRP. On relève quatre exemples aux traits nettement distincts : d’un côté, la Suisse et le Danemark, où la négociation d'accords relève des syndicats tandis que les IRP ont un rôle uniquement consultatif, de l’autre, l'Italie et l'Espagne, où les IRP et les représentants syndicaux peuvent concurremment négocier dans l'entreprise ; − ceux qui ont développé des IRP puissantes aux compétences et aux facultés étendues. Le
 
 modèle le plus achevé est celui de l'Allemagne. L'Autriche et les Pays-Bas en sont assez proches, tout en préservant en pratique un rôle plus important aux organisations syndicales dans la conclusion d'accords.
 
@@ -3493,11 +3493,11 @@ D’autres pistes ont été également explorées mais s’éloignaient des dema
 
 De même, le fléchage d’une partie des fonds issus de la contribution unique à la formation professionnelle continue et à l’apprentissage aux seules actions de formation de salariés ou d’accompagnement d’entreprise confrontés à des enjeux de transition écologique n’a pas été retenu.  En effet, cela aurait conduit :
 
- soit à diminuer l’enveloppe dédiée aux formation en alternance (contrats de
+− soit à diminuer l’enveloppe dédiée aux formation en alternance (contrats de
 
 professionnalisation, apprentissage), alors que ce type de formations, priorité du gouvernement ayant motivé la réforme du 5 septembre 2018 précité, est en augmentation,
 
-162 en particulier l’alternance, malgré les effets de la crise sanitaire actuelle, ce qui a conduit l’Etat, dans le cadre de la loi de finances pour 2021 à proposer une dotation budgétaire exceptionnelle de 750 millions d’euros, en soutien au système de formation et d’apprentissage jugé plus indispensable que jamais.  soit à diminuer l’enveloppe annuelle de 700 M€ environ à la main des OPCO pour aider à
+162 en particulier l’alternance, malgré les effets de la crise sanitaire actuelle, ce qui a conduit l’Etat, dans le cadre de la loi de finances pour 2021 à proposer une dotation budgétaire exceptionnelle de 750 millions d’euros, en soutien au système de formation et d’apprentissage jugé plus indispensable que jamais. − soit à diminuer l’enveloppe annuelle de 700 M€ environ à la main des OPCO pour aider à
 
 <!-- p. 163 -->
 
@@ -3603,7 +3603,7 @@ Le cadre constitutionnel est le même que celui cadrant la loi sur l’eau en g�
 
 La proposition s’inscrit dans le cadre :
 
- de la directive cadre sur l’eau (Directive 2000/60/CE du Parlement européen et du Conseil du 23 octobre 2000 établissant un cadre pour une politique communautaire dans le domaine de l'eau), qui fixe un objectif de bon état des eaux souterraines et des eaux de surface pour 2015, 2021 ou 2027, bon état qui, selon la directive, dépend très fortement du bon fonctionnement des hydrosystèmes ;  de la directive « inondation » (Directive 2007/60/CE du Parlement européen et du Conseil du 23 octobre 2007 relative à l’évaluation et à la gestion des risques d’inondations) qui vise la mise en place de mesures de prévention des inondations sur des territoires hydrographiquement cohérents, dont des mesures s’appuyant sur le fonctionnement des hydrosystèmes et du bassin versant, ;  et des engagements de la France en matière de lutte contre le changement climatique (très
+− de la directive cadre sur l’eau (Directive 2000/60/CE du Parlement européen et du Conseil du 23 octobre 2000 établissant un cadre pour une politique communautaire dans le domaine de l'eau), qui fixe un objectif de bon état des eaux souterraines et des eaux de surface pour 2015, 2021 ou 2027, bon état qui, selon la directive, dépend très fortement du bon fonctionnement des hydrosystèmes ; − de la directive « inondation » (Directive 2007/60/CE du Parlement européen et du Conseil du 23 octobre 2007 relative à l’évaluation et à la gestion des risques d’inondations) qui vise la mise en place de mesures de prévention des inondations sur des territoires hydrographiquement cohérents, dont des mesures s’appuyant sur le fonctionnement des hydrosystèmes et du bassin versant, ; − et des engagements de la France en matière de lutte contre le changement climatique (très
 
 forte capacité de stockage carbone des tourbières et des mangroves ainsi que des ripisylves ou forêts alluviales humides, etc.). La mesure contribue en effet à l’atteinte de la cible ODD 6.6 qui vise à « préserver d’ici à 2020 les écosystèmes liés à l’eau » et à la cible ODD 13.1 qui vise à « renforcer d’ici à 2030 la résilience des pays face aux catastrophes naturelles liées au dérèglement climatique ».
 
@@ -3643,7 +3643,7 @@ L’article envisagé vise donc à inscrire dans le droit de l’eau un préambu
 
 #### L’objet des présentes dispositions législatives est de :
 
- Préciser ce que sous-tend "le respect des équilibres naturels" inscrit au premier article de la loi sur l’eau (L210-1) comme cadre structurant de la "gestion équilibrée et durable de l'eau" en précisant qu’il s’agit du respect des fonctionnalités des milieux aquatiques (cours d’eau, lacs, milieux humides et eaux souterraines) et des interactions entre eux en mettant en avant certains secteurs où c’est un enjeu particulièrement fort : les têtes de bassins versants.  Renforcer par ces précisions la qualité des évaluations d’impacts en intégrant mieux les
+− Préciser ce que sous-tend "le respect des équilibres naturels" inscrit au premier article de la loi sur l’eau (L210-1) comme cadre structurant de la "gestion équilibrée et durable de l'eau" en précisant qu’il s’agit du respect des fonctionnalités des milieux aquatiques (cours d’eau, lacs, milieux humides et eaux souterraines) et des interactions entre eux en mettant en avant certains secteurs où c’est un enjeu particulièrement fort : les têtes de bassins versants. − Renforcer par ces précisions la qualité des évaluations d’impacts en intégrant mieux les
 
 impacts sur les interactions, les liens entre milieux, leurs circuits d’alimentation en eau, et sur l’infiltration de l’eau dans le sol.
 
@@ -3685,7 +3685,7 @@ Ces dispositions permettront une meilleure appréciation des enjeux liés au cyc
 
 Amélioration de la prise en compte des enjeux de préservation et restauration des milieux aquatiques dans leur ensemble. Si elles sont bien prises en compte dans le cadre des projets mis en œuvre et dans le cadre des décisions de police de l’eau, ces dispositions auront un effet bénéfique pour l’environnement en contribuant au plus grand respect de la valeur des services rendus par les écosystèmes naturels, notamment en matière de résilience face au changement climatique :
 
- atténuation par stockage du carbone dans les tourbières, les mangroves, et tous les milieux humides boisés ou végétalisés,  et adaptation par absorption des effets extrêmes du dérèglement en matière de sécheresse
+− atténuation par stockage du carbone dans les tourbières, les mangroves, et tous les milieux humides boisés ou végétalisés, − et adaptation par absorption des effets extrêmes du dérèglement en matière de sécheresse
 
 (meilleure préservation de l’eau dans les zones humides, meilleures infiltration et maintien de l’eau dans le sol et sous-sol), d’inondation (amortissement des crues, réduction des vitesses de crues par reméandrages de cours d’eau et reconnexion avec les zones naturelles d’expansion des crues, etc.) ou encore de canicule (puits de fraicheurs essentiels générés par la présence d’eau courante, de ripisylves ou bandes boisées le long des berges apportant de l’ombre, ou de milieux végétalisés humides).
 
@@ -3757,7 +3757,7 @@ En Polynésie française, l’Etat est compétente en matière minière que pour
 
 L’inventaire réalisé par l’Etat en 2012 dans le cadre de la directive 2006/21/CE sur la gestion des déchets de l’industrie extractive a permis d’identifier près d’une trentaine d’anciens sites miniers, certains fermés depuis plusieurs dizaines d’années, pouvant présenter des risques pour l’environnement et la santé humaine et sur lesquels l’Etat a engagé depuis des évaluations détaillées des impacts environnementaux et des risques sanitaires. Ces sites ont été fermés dans le respect de la réglementation applicable à l’époque, qui ne visait donc pas, par exemple, la santé publique parmi les intérêts à protéger. De plus, pour plusieurs de ces sites, alors que les exploitants existent toujours, du fait de l’absence d’une police résiduelle, le préfet n’a pas pu, au titre du code minier, rechercher leurs responsabilités et leur prescrire les mesures nécessaires à la protection des intérêts protégés par le code minier. Par ailleurs, la Commission d’enquête du Sénat sur les problèmes sanitaires et écologiques liés aux pollutions des sols qui ont accueilli des activités industrielles ou minières, et sur les politiques publiques et industrielles de réhabilitation de ces sols a recommandé, dans son rapport rendu en septembre 2020 (proposition n°9), de mettre un terme aux asymétries entre le code minier et le code de l'environnement en matière de responsabilités des exploitants et de prévention des risques sanitaires et environnementaux, en particulier par :
 
-####  l’intégration de la protection de la santé publique dans les intérêts protégés par le code minier ;  l'extension aux sites miniers de la possibilité de rechercher la responsabilité de la société mère en cas de défaillance éventuelle de la filiale exploitante ;  l'extension pour une durée de trente ans des conditions d'exercice de la police
+#### − l’intégration de la protection de la santé publique dans les intérêts protégés par le code minier ; − l'extension aux sites miniers de la possibilité de rechercher la responsabilité de la société mère en cas de défaillance éventuelle de la filiale exploitante ; − l'extension pour une durée de trente ans des conditions d'exercice de la police
 
 résiduelle des mines après l'arrêt des travaux, afin de permettre à l'État de rechercher la responsabilité des exploitants en cas d'apparition de nouveaux désordres et dommages. Au regard de l’ambition de transition écologique, le code minier doit évoluer pour permettre à une meilleure maitrise des impacts environnementaux des sites miniers, anciens, actuels et futurs. En anticipation de la réforme plus globale du code minier, prévue par les dispositions d’habilitation prévues à l’article suivant, plusieurs modifications du code minier, en ce qui
 
@@ -3953,7 +3953,7 @@ Le régime est le même que celui applicable en métropole. L’État délivre l
 
 Des dispositions spécifiques existent :
 
- les autorisations d'exploitation qui ne sont délivrées qu'à terre (L. 611-2) ;  les permis d'exploitation ne peuvent pas être délivrés sur le plateau continental ou la zone économique exclusive (L. 611-2) ;  En vertu de l'article L. 611-1, toute substance de mines et de gîtes géothermiques à haute température, à l’exception des hydrocarbures liquides et gazeux, peuvent être exploités dans le cadre de permis d'exploitation et d'autorisation d'exploitation.  la commission départementale des mines, instituée par l’article 68-19 de l’ancien code minier, où sont examinés toutes les demandes de titres à terre et en mer et d'autorisations d'exploitation en Guyane ;  le schéma départemental d’orientation minière, régi par les articles L.621-1 à L. 621-7,
+− les autorisations d'exploitation qui ne sont délivrées qu'à terre (L. 611-2) ; − les permis d'exploitation ne peuvent pas être délivrés sur le plateau continental ou la zone économique exclusive (L. 611-2) ; − En vertu de l'article L. 611-1, toute substance de mines et de gîtes géothermiques à haute température, à l’exception des hydrocarbures liquides et gazeux, peuvent être exploités dans le cadre de permis d'exploitation et d'autorisation d'exploitation. − la commission départementale des mines, instituée par l’article 68-19 de l’ancien code minier, où sont examinés toutes les demandes de titres à terre et en mer et d'autorisations d'exploitation en Guyane ; − le schéma départemental d’orientation minière, régi par les articles L.621-1 à L. 621-7,
 
 délimite les zones interdites à l'activité minière et sous contraintes. Il ne s’applique pas en mer.
 
@@ -4007,7 +4007,7 @@ Le décret n° 56-992 du 28/09/1956, pris en application du code minier de 1956 
 
 La Nouvelle-Calédonie est compétente dans les matières suivantes :
 
- réglementation et exercice des droits d'exploration, d'exploitation et de gestion et de conservation des ressources naturelles non biologiques de la ZEE.  réglementation relative aux hydrocarbures, chrome, nickel et cobalt (article 22 de la loi
+− réglementation et exercice des droits d'exploration, d'exploitation et de gestion et de conservation des ressources naturelles non biologiques de la ZEE. − réglementation relative aux hydrocarbures, chrome, nickel et cobalt (article 22 de la loi
 
 organique n° 99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie) qui a donné lieu à l'élaboration, pour ces trois dernières substances, d'un code minier de Nouvelle-Calédonie.
 
@@ -4065,7 +4065,7 @@ La dernière révision du code minier datant de 1994, il était nécessaire d’
 
 En particulier, la législation actuelle n’est pas satisfaisante sur les points suivants :
 
- L’inexistence d’un cadre intégrateur permettant de définir une politique cohérente pour la gestion des ressources du sous-sol ;  Une première phase, dédiée à l’attribution de droits fonciers, qui se faisait principalement sur la base des capacités techniques et financières des opérateurs miniers, prenant mal en compte les enjeux d’économique, environnementaux et sociaux, ainsi que de participation du public ;  Une seconde phase d’autorisation et d’encadrement des travaux miniers, qui pourrait être
+− L’inexistence d’un cadre intégrateur permettant de définir une politique cohérente pour la gestion des ressources du sous-sol ; − Une première phase, dédiée à l’attribution de droits fonciers, qui se faisait principalement sur la base des capacités techniques et financières des opérateurs miniers, prenant mal en compte les enjeux d’économique, environnementaux et sociaux, ainsi que de participation du public ; − Une seconde phase d’autorisation et d’encadrement des travaux miniers, qui pourrait être
 
 améliorée sur différents points, notamment une meilleure prise en compte des enjeux environnementaux et sanitaires, et mieux assurer l’après-mine et garantir la bonne réalisation de l’arrêt des travaux.
 
@@ -4077,7 +4077,7 @@ L’inventaire réalisé par l’Etat en 2012 dans le cadre de la directive 2006
 
 <!-- p. 193 -->
 
- Des manques dans les dispositifs répressifs dédiés à la lutte contre l’orpaillage illégal ;  La nécessité de mieux concilier les enjeux économiques, sociaux et environnementaux en
+− Des manques dans les dispositifs répressifs dédiés à la lutte contre l’orpaillage illégal ; − La nécessité de mieux concilier les enjeux économiques, sociaux et environnementaux en
 
 Guyane.
 
@@ -4099,7 +4099,7 @@ Le droit minier existant est construit sur la distinction entre le titre minier 
 
 La réforme du code doit donc :
 
- Adapter la terminologie, afin d’afficher le simple droit foncier qui s’attache au titre minier,
+− Adapter la terminologie, afin d’afficher le simple droit foncier qui s’attache au titre minier,
 
 et d’éviter, par ailleurs, une confusion avec les concessions de service public ;
 
@@ -4107,7 +4107,7 @@ et d’éviter, par ailleurs, une confusion avec les concessions de service publ
 
 <!-- p. 194 -->
 
- Prévoir une étape de concertation au moment de l’attribution dudit droit foncier, en fournissant les informations environnementales, économiques et sociales relatives au projet qui pourrait émerger, de manière proportionnée à son ampleur – cette étape associant le public et les collectivités territoriales ;  Pouvoir adjoindre des exigences environnementales au titre, par un cahier des charges spécifique – ces exigences seraient complémentaires aux règles environnementales opposables au titulaire lorsqu’il demandera l’autorisation de réaliser des travaux ;  Permettre, lorsque nécessaire, la création d’instances permettant aux parties prenantes de suivre le devenir du titre ;  Etablir un principe de proportionnalité entre les enjeux de la décision et les démarches administratives ;  Le cas échéant, de pouvoir refuser la demande en cas de doute sérieux concernant la
+− Prévoir une étape de concertation au moment de l’attribution dudit droit foncier, en fournissant les informations environnementales, économiques et sociales relatives au projet qui pourrait émerger, de manière proportionnée à son ampleur – cette étape associant le public et les collectivités territoriales ; − Pouvoir adjoindre des exigences environnementales au titre, par un cahier des charges spécifique – ces exigences seraient complémentaires aux règles environnementales opposables au titulaire lorsqu’il demandera l’autorisation de réaliser des travaux ; − Permettre, lorsque nécessaire, la création d’instances permettant aux parties prenantes de suivre le devenir du titre ; − Etablir un principe de proportionnalité entre les enjeux de la décision et les démarches administratives ; − Le cas échéant, de pouvoir refuser la demande en cas de doute sérieux concernant la
 
 possibilité de procéder à l’exploration ou à l’exploitation du type de gisement visé sans porter une atteinte grave aux intérêts protégés par le code minier.
 
@@ -4115,7 +4115,7 @@ Exploration
 
 Pour l’exploration, la phase d’attribution du droit foncier (titre exclusif de recherche) devra permettre :
 
- de fournir très en amont des informations sur les activités d’exploration qui pourraient ensuite être autorisées une fois le titre attribué,  de fournir des éléments sur l’exploitation future, si un gisement venait à être découvert, notamment le type d’exploitation plausible;  d’aborder les aspects sociaux, économiques et environnementaux de ces points ;  de permettre une concertation, faisant le cas échéant appel à un garant ;
+− de fournir très en amont des informations sur les activités d’exploration qui pourraient ensuite être autorisées une fois le titre attribué, − de fournir des éléments sur l’exploitation future, si un gisement venait à être découvert, notamment le type d’exploitation plausible; − d’aborder les aspects sociaux, économiques et environnementaux de ces points ; − de permettre une concertation, faisant le cas échéant appel à un garant ;
 
 Exploitation
 
@@ -4133,7 +4133,7 @@ Pour l’exploitation, la phase d’attribution du droit foncier (titre exclusif
 
 <!-- p. 195 -->
 
- de statuer sur les possibilités techniques et économiques d’exploiter le gisement dans les conditions de marché prévisibles pendant sa durée de vie,  de mieux motiver la décision, notamment d’adapter la durée du titre selon l’échéance
+− de statuer sur les possibilités techniques et économiques d’exploiter le gisement dans les conditions de marché prévisibles pendant sa durée de vie, − de mieux motiver la décision, notamment d’adapter la durée du titre selon l’échéance
 
 prévisible du gisement par des méthodes d’exploitation économiquement et techniquement optimales, sans excéder 50 ans.
 
@@ -4141,7 +4141,7 @@ Ces évolutions relatives à la phase d’attribution des titres seront sans pr�
 
 En outre, le « droit de suite », c’est-à-dire la priorité ensuite donnée à l’inventeur du gisement pour l’attribution d’un titre d’exploitation, devra être précisé :
 
- le « droit de suite » ne constitue pas une garantie d’obtenir de l’État le titre d’exploitation ou l’autorisation de travaux, qui peuvent être refusés pour l’ensemble des motifs légaux existants ;  dans l’hypothèse où le titre exclusif d’exploitation serait refusé à l’inventeur, et
+− le « droit de suite » ne constitue pas une garantie d’obtenir de l’État le titre d’exploitation ou l’autorisation de travaux, qui peuvent être refusés pour l’ensemble des motifs légaux existants ; − dans l’hypothèse où le titre exclusif d’exploitation serait refusé à l’inventeur, et
 
 ultérieurement attribué à un autre opérateur, l’inventeur est alors bénéficiaire d’une indemnité.
 
@@ -4151,7 +4151,7 @@ ultérieurement attribué à un autre opérateur, l’inventeur est alors béné
 
 Concernant les travaux miniers, c’est-à-dire l’activité physique d’exploration ou d’exploitation, ces derniers sont soumis à l’ensemble des dispositions du droit de l’environnement français et européen, notamment en matière de participation du public. Lorsqu’ils peuvent présenter des dangers et des inconvénients graves, ils doivent être autorisés par une décision spécifique, l’autorisation d’ouverture de travaux miniers. Au-delà des exigences existantes, la réforme du code minier doit prévoir, en sus de celles déjà prévues par l’article 20, des mesures supplémentaires telles que :
 
- l'intégration des travaux miniers dans l'autorisation environnementale, afin d'harmoniser les procédures administratives d'instruction des dossiers de demande d’autorisation, de contrôle, de sanction et d’exercice de la police spéciale entre les sites miniers et les ICPE ;  l'extension des garanties financières, existantes aujourd’hui dans le code minier et
+− l'intégration des travaux miniers dans l'autorisation environnementale, afin d'harmoniser les procédures administratives d'instruction des dossiers de demande d’autorisation, de contrôle, de sanction et d’exercice de la police spéciale entre les sites miniers et les ICPE ; − l'extension des garanties financières, existantes aujourd’hui dans le code minier et
 
 limitées aux installations de stockage de déchets, l’arrêt des travaux de l’ensemble du site après fermeture, à la surveillance du site et aux interventions en cas d’accident.
 
@@ -4167,7 +4167,7 @@ Ainsi, plusieurs dispositions sont ainsi prévues, avec pour objectif principal 
 
 La réforme se donne pour objectif de donner de créer des moyens juridiques plus adaptés au contrôle et à la lutte contre l’orpaillage illégal. Cela demanderait :
 
- D’étendre le champ des agents compétents pour constater les actives minières réalisées sans droit ni titre,  De prendre en compte les temps de trajet en Guyane dans le calcul de la durée d’une garde à vue,  De renforcer les sanctions applicables, notamment dans les espaces naturels protégés.
+− D’étendre le champ des agents compétents pour constater les actives minières réalisées sans droit ni titre, − De prendre en compte les temps de trajet en Guyane dans le calcul de la durée d’une garde à vue, − De renforcer les sanctions applicables, notamment dans les espaces naturels protégés.
 
 #### 2.2.5. REVOIR L’ENCADREMENT DES PROJETS MINIERS DE PETITE TAILLE EN OUTRE-MER, ET
 
@@ -4175,13 +4175,13 @@ La réforme se donne pour objectif de donner de créer des moyens juridiques plu
 
 L’objectif est de faciliter les démarches des artisans mineurs, sans remettre en cause les exigences environnementales, notamment :
 
- En permettant aux autorisations d’exploitation (AEX) d’avoir une autre forme que celle d’un rectangle ou d’un carré ;  En intégrant l’autorisation de travaux dans le permis d’exploitation (PEX) et en révisant les dispositions relatives à la durée du PEX,  En conservant le régime existant pour l’attribution des titres exclusifs de recherche (TER)
+− En permettant aux autorisations d’exploitation (AEX) d’avoir une autre forme que celle d’un rectangle ou d’un carré ; − En intégrant l’autorisation de travaux dans le permis d’exploitation (PEX) et en révisant les dispositions relatives à la durée du PEX, − En conservant le régime existant pour l’attribution des titres exclusifs de recherche (TER)
 
 préalables au PEX.
 
 Concernant la Guyane, l’objectif est de pouvoir prendre en compte l’ensemble des enjeux du territoire pour développer une politique minière équilibrée, notamment par l’outil principal existant, le SDOM :
 
- inclure les questions économiques et sociales dans les aspects pris en compte pour établir le schéma ;  définir des contraintes supplémentaires en matière d'exploitation et d'environnement dans
+− inclure les questions économiques et sociales dans les aspects pris en compte pour établir le schéma ; − définir des contraintes supplémentaires en matière d'exploitation et d'environnement dans
 
 des zones spécifiques, afin de mieux gérer les effets cumulés de ces petites exploitations et de reprendre des zones dégradées par l’activité illégale,
 
@@ -4211,7 +4211,7 @@ Cette option a été mise en œuvre en 2011 donnant lieu à une ordonnance, qui 
 
 Le dispositif retenu est par conséquent la refonte de la partie législative permettant d’amender et clarifier l’état du droit. Il porte sur :
 
- l’énonciation des principes du modèle minier français, inexistants dans le code
+− l’énonciation des principes du modèle minier français, inexistants dans le code
 
 actuellement, notamment le fait que les mines n’appartiennent pas au propriétaire du sol ;
 
@@ -4219,7 +4219,7 @@ actuellement, notamment le fait que les mines n’appartiennent pas au propriét
 
 <!-- p. 198 -->
 
- la refonte de la partie consacrée à la recherche de mines, introduisant un mémoire environnemental, économique et social dès l’instruction du titre minier ;  la refonte de la partie dédiée à l’exploitation soumise également à une étude de faisabilité environnementale, économique et sociale :  la refonte des dispositions s’appliquant à la prolongation, mutation, fusion, extension des titres miniers ;  d’assurer un meilleur encadrement des travaux miniers, de leur arrêt des travaux et de la gestion des risques post-exploitation ;  la modernisation des infractions et des sanctions pénales liées aux activités minières légales et illégales ;  la modernisation des dispositions juridiques applicables aux départements d’Outre-mer, en vue notamment d’intégrer le droit européen ;  réformer les dispositions sur le stockage souterrain calorifique d'une part et d'autre part
+− la refonte de la partie consacrée à la recherche de mines, introduisant un mémoire environnemental, économique et social dès l’instruction du titre minier ; − la refonte de la partie dédiée à l’exploitation soumise également à une étude de faisabilité environnementale, économique et sociale : − la refonte des dispositions s’appliquant à la prolongation, mutation, fusion, extension des titres miniers ; − d’assurer un meilleur encadrement des travaux miniers, de leur arrêt des travaux et de la gestion des risques post-exploitation ; − la modernisation des infractions et des sanctions pénales liées aux activités minières légales et illégales ; − la modernisation des dispositions juridiques applicables aux départements d’Outre-mer, en vue notamment d’intégrer le droit européen ; − réformer les dispositions sur le stockage souterrain calorifique d'une part et d'autre part
 
 #### le régime de stockage souterrain, ainsi que les substances de mines, par rapport au volet hydrogène..
 
@@ -4235,7 +4235,7 @@ Il est donc proposé de réformer le code minier actuel afin de conforter et ref
 
 <!-- p. 199 -->
 
- faire évoluer le régime minier pour que les enjeux environnementaux, économiques et sociaux soient pris en compte dans les décisions minières en imposant que l’octroi, l’extension ou la prolongation de titres miniers, soit précédé d’une analyse environnementale, économique et sociale ;  mieux encadrer les travaux miniers, de leur arrêt des travaux et de la gestion des risques post-exploitation notamment au sein des territoires sensibles et remarquables tels que la Guyane ;  revoir l’encadrement des projets miniers de petite taille en outre-mer et rénover le schéma départemental d’orientation minière en Guyane notamment au regard des enjeux de protection des écosystèmes et de biodiversité.  soumettre les litiges relatifs à la délivrance des titres et autorisations miniers
+− faire évoluer le régime minier pour que les enjeux environnementaux, économiques et sociaux soient pris en compte dans les décisions minières en imposant que l’octroi, l’extension ou la prolongation de titres miniers, soit précédé d’une analyse environnementale, économique et sociale ; − mieux encadrer les travaux miniers, de leur arrêt des travaux et de la gestion des risques post-exploitation notamment au sein des territoires sensibles et remarquables tels que la Guyane ; − revoir l’encadrement des projets miniers de petite taille en outre-mer et rénover le schéma départemental d’orientation minière en Guyane notamment au regard des enjeux de protection des écosystèmes et de biodiversité. − soumettre les litiges relatifs à la délivrance des titres et autorisations miniers
 
 systématiquement au contentieux de pleine juridiction
 
@@ -4443,7 +4443,7 @@ Cette option présente l’inconvénient de créer deux objectifs au niveau rég
 
 La mesure retenue consiste à :
 
- Définir par décret une déclinaison régionale des objectifs PPE, après concertation avec les régions.  Affirmer au niveau de la loi que les SRADDET fixent un objectif de développement des
+− Définir par décret une déclinaison régionale des objectifs PPE, après concertation avec les régions. − Affirmer au niveau de la loi que les SRADDET fixent un objectif de développement des
 
 énergies renouvelables et de récupération et que cet objectif, ainsi que les règles qui en découlent, sont compatibles avec les objectifs correspondants de la PPE et avec leur déclinaison régionale.
 
@@ -4589,7 +4589,7 @@ La mesure envisagée modifie l’article L. 141-2 du code de l’énergie.
 
 La mesure est conforme au droit de l’Union européenne et notamment à la directive RED II, qui prévoit que :
 
- Les États membres procèdent à une évaluation des obstacles auxquels sont confrontées les communautés d'énergie renouvelable et du potentiel de développement de celles-ci sur leur territoire.  Les États membres prévoient un cadre favorable visant à promouvoir et à favoriser le
+− Les États membres procèdent à une évaluation des obstacles auxquels sont confrontées les communautés d'énergie renouvelable et du potentiel de développement de celles-ci sur leur territoire. − Les États membres prévoient un cadre favorable visant à promouvoir et à favoriser le
 
 développement de communautés d'énergie renouvelable.
 
@@ -4775,19 +4775,19 @@ La France a inscrit à l’article 73 de la loi n° 2019-1428 du 24 décembre 20
 
 Cet article prévoit les dispositions suivantes :
 
- Objectif d’atteindre, d’ici à 2050, la décarbonation complète du secteur des transports
+− Objectif d’atteindre, d’ici à 2050, la décarbonation complète du secteur des transports
 
 terrestres, entendue sur le cycle carbone de l’énergie utilisée ;
 
- Objectif d’une hausse progressive de la part des véhicules à faibles et très faibles
+− Objectif d’une hausse progressive de la part des véhicules à faibles et très faibles
 
 émissions parmi les ventes de voitures particulières et de véhicules utilitaires légers neufs, permettant, en 2030, d’atteindre les objectifs européens de réduction des émissions de CO2 des véhicules particuliers et utilitaires légers neufs ;
 
- Objectif de fin de vente des voitures particulières et des véhicules utilitaires légers neufs
+− Objectif de fin de vente des voitures particulières et des véhicules utilitaires légers neufs
 
 utilisant des énergies fossiles, d’ici à 2040 ;
 
- Rédaction tous les cinq ans, d’un rapport d’évaluation de l’Office parlementaire
+− Rédaction tous les cinq ans, d’un rapport d’évaluation de l’Office parlementaire
 
 d’évaluation des choix scientifiques et technologiques sur la mise en œuvre de l’article 73 de la loi d’orientation des mobilités.
 
@@ -4995,7 +4995,7 @@ Par ailleurs, l’article L.2213-2 du code général des collectivités territor
 
 La mobilité urbaine continue de croître dans les villes et la part du déplacement en voiture reste prédominante : les parkings-relais peuvent favoriser l’utilisation des transports en commun. Le développement de parkings-relais vise à :
 
- diminuer les émissions polluantes engendrées par les voitures en centre-urbains, réduire la congestion urbaine et libérer des places de stationnement en hyper centre ;  optimiser le système de transport en commun existant et créer un usage accru par un transfert modal "garanti" ;  permettre un changement de comportement en douceur des automobilistes vers le transport
+− diminuer les émissions polluantes engendrées par les voitures en centre-urbains, réduire la congestion urbaine et libérer des places de stationnement en hyper centre ; − optimiser le système de transport en commun existant et créer un usage accru par un transfert modal "garanti" ; − permettre un changement de comportement en douceur des automobilistes vers le transport
 
 collectif.
 
@@ -5013,7 +5013,7 @@ Partant du constat que l’automobile est encore omniprésente dans les centres 
 
 <!-- p. 231 -->
 
- pour chaque zone limitée ou interdite, en fonction de la taille de la ville, 1 à 4 (chiffre indicatif) parkings relais minimum soit prévus et financés, avec une connexion au réseau de transport public. Ces infrastructures devant être anticipées et financées sans attendre afin d’offrir de réelles alternatives aux citoyens ;  ces parkings relais soient installés près des transports en commun pour en faire des points multimodaux. Pour éviter l’artificialisation des sols, les parkings à étages végétalisés seront privilégiés chaque fois que possible ;  ces parkings relais donnent droit pour les utilisateurs à un ticket utilisable dans les
+− pour chaque zone limitée ou interdite, en fonction de la taille de la ville, 1 à 4 (chiffre indicatif) parkings relais minimum soit prévus et financés, avec une connexion au réseau de transport public. Ces infrastructures devant être anticipées et financées sans attendre afin d’offrir de réelles alternatives aux citoyens ; − ces parkings relais soient installés près des transports en commun pour en faire des points multimodaux. Pour éviter l’artificialisation des sols, les parkings à étages végétalisés seront privilégiés chaque fois que possible ; − ces parkings relais donnent droit pour les utilisateurs à un ticket utilisable dans les
 
 transports publics en centre-ville ;
 
@@ -5161,7 +5161,7 @@ Si l’on se réfère aux cinq dernières années (2015-2019), en application du
 
 Une modification du code général des collectivités territoriales est nécessaire pour anticiper le durcissement à venir des normes de qualité de l’air, suite à l’évolution des connaissances scientifiques et aux travaux les plus récents de l’Organisation Mondiale de la Santé et :
 
- étendre l’obligation de création de ZFE-m, outil d’encadrement pour la circulation des véhicules les plus polluants, aux agglomérations métropolitaines de plus de 150 000 habitants d’ici le 31 décembre 2024.  imposer un schéma de restriction pour certaines ZFE-m  transférer les compétences et prérogatives relatives aux ZFE-m du maire au président
+− étendre l’obligation de création de ZFE-m, outil d’encadrement pour la circulation des véhicules les plus polluants, aux agglomérations métropolitaines de plus de 150 000 habitants d’ici le 31 décembre 2024. − imposer un schéma de restriction pour certaines ZFE-m − transférer les compétences et prérogatives relatives aux ZFE-m du maire au président
 
 de l’EPCI.
 
@@ -5173,7 +5173,7 @@ de l’EPCI.
 
 Les dispositions du présent article répondent ainsi à plusieurs objectifs :
 
- Lutter contre la pollution atmosphérique liée aux transports routiers dans les agglomérations métropolitaines de plus de 150 000 habitants.  Garantir l’efficacité des ZFE-m rendues obligatoires par la loi d’orientation des mobilités  Faciliter la mise en œuvre des ZFE-m
+− Lutter contre la pollution atmosphérique liée aux transports routiers dans les agglomérations métropolitaines de plus de 150 000 habitants. − Garantir l’efficacité des ZFE-m rendues obligatoires par la loi d’orientation des mobilités − Faciliter la mise en œuvre des ZFE-m
 
 #### 3. OPTIONS ENVISAGÉES ET DISPOSITIF RETENU
 
@@ -5181,7 +5181,7 @@ La présente évolution rejoint les objectifs de la transcription juridique prop
 
 Le schéma de restriction envisagé pour les métropoles en dépassement est la mise en place de restrictions progressives de telle sorte que les voitures Crit’air 3, 4 ,5 et NC soient interdites en 2025 dans les ZFE-m :
 
- En 2023, interdiction pour les véhicules disposant d’une vignette Crit’air 5 ou moins ;  En 2024, interdiction pour les véhicules disposant d’une vignette Crit’air 4 ou moins ;  En 2025, interdiction pour les véhicules disposant d’une vignette Crit’air 3 ou moins.
+− En 2023, interdiction pour les véhicules disposant d’une vignette Crit’air 5 ou moins ; − En 2024, interdiction pour les véhicules disposant d’une vignette Crit’air 4 ou moins ; − En 2025, interdiction pour les véhicules disposant d’une vignette Crit’air 3 ou moins.
 
 Le transfert des prérogatives en matière de ZFE-m du maire au président de l’EPCI nécessite une modification du code général des collectivités territoriales.
 
@@ -5213,7 +5213,7 @@ A ce jour, environ 1.5 millions de voitures (2 millions en 2019) disposant de vi
 
 La présente modification législative consiste à accélérer ce renouvellement :
 
- dans les agglomérations de plus de 150 000 habitants par l’obligation d’instauration d’une ZFE-m ;  dans les territoires en dépassement des valeurs limites de qualité de l’air, par l’obligation
+− dans les agglomérations de plus de 150 000 habitants par l’obligation d’instauration d’une ZFE-m ; − dans les territoires en dépassement des valeurs limites de qualité de l’air, par l’obligation
 
 schéma de restriction visant à interdire in fine les vignettes Crit’air 3 à horizon 2025.
 
@@ -5225,7 +5225,7 @@ Grâce à la mise en place de ZFE-m dans les agglomérations de plus de 150 000 
 
 S’agissant de la création de nouvelles ZFE-m, les postes de dépenses principaux des collectivités sont les suivants :
 
- l’étude justifiant la création d’une ZFE-m (article R. 2213-1-0-1 du CGCT) ;  la communication (avec entre autres la campagne d’information locale d’une durée minimale de 3 mois et ses déclinaisons sur du plus long terme) ;  la logistique avec le panneautage et la signalisation.
+− l’étude justifiant la création d’une ZFE-m (article R. 2213-1-0-1 du CGCT) ; − la communication (avec entre autres la campagne d’information locale d’une durée minimale de 3 mois et ses déclinaisons sur du plus long terme) ; − la logistique avec le panneautage et la signalisation.
 
 S’agissant du coût moyen de l’étude, celui-ci est estimé à environ 100 000 €. Par ailleurs, la simplification introduite par la loi d’orientations des mobilités en matière de mise en place, par une commune, d’une zone à faibles émissions mobilité déjà étudiée par l’EPCI permettra de réduire les coûts pour les communes concernées. Pour la campagne d’information devant être menée, son coût est estimé à 450 000 €. Enfin, pour le dernier pôle de dépenses concernant la logistique, il a été évalué en fonction du périmètre choisi entre 15 000 et 150 000 €.
 
@@ -5235,7 +5235,7 @@ Le montant total des coûts de création d’une ZFE-m s’élèverait au plus �
 
 <!-- p. 241 -->
 
- du périmètre géographique, tout ou partie de la commune ;  des modalités horaires ;  des classes de véhicules interdites,  de la progressivité des règles de restriction de circulation dans le temps ;  des dérogations locales temporaires octroyées.
+− du périmètre géographique, tout ou partie de la commune ; − des modalités horaires ; − des classes de véhicules interdites, − de la progressivité des règles de restriction de circulation dans le temps ; − des dérogations locales temporaires octroyées.
 
 Le transfert des prérogatives en matière de ZFE-m du maire au président de l’EPCI simplifiera les procédures : un seul arrêté permettra d’encadrer la ZFE-m alors que le CGCT impose de prendre autant un arrêté par commune de la ZFE-m dès que le pouvoir de police de circulation n’a pas été transférée au président de l’EPCI.
 
@@ -5351,7 +5351,7 @@ La généralisation des voies réservées constitue un dispositif d’accompagne
 
 Les voies réservées au covoiturage permettent de réduire et fiabiliser le temps de déplacement des covoitureurs sur les axes soumis à une congestion récurrente. La mise en œuvre de voies réservées sur les axes routiers structurants, sans créer d’infrastructures nouvelles, vise à répondre à deux objectifs :
 
- à court terme, exploiter plus efficacement une infrastructure en permettant en moyenne un gain de temps des passagers empruntant le réseau, découlant du fait que les véhicules plus remplis (bus ou véhicules particuliers) ont des temps de parcours diminués et plus réguliers ;  à moyen terme, inciter les usagers à changer de mode de déplacement en ayant recours
+− à court terme, exploiter plus efficacement une infrastructure en permettant en moyenne un gain de temps des passagers empruntant le réseau, découlant du fait que les véhicules plus remplis (bus ou véhicules particuliers) ont des temps de parcours diminués et plus réguliers ; − à moyen terme, inciter les usagers à changer de mode de déplacement en ayant recours
 
 aux mobilités propres et partagées (covoiturage, transports en commun, véhicules à très faibles émissions), grâce à un traitement différencié des usagers.
 
@@ -5441,9 +5441,9 @@ S’agissant d’une disposition expérimentale, elle n’est pas codifiée.
 
 Les coûts moyens d’aménagement d’une voie réservée sont donnés à titre indicatif ci-après. Ils sont basés sur les coûts de réalisation moyens de voies réservées (aux bus, voire aux taxis) réalisées sur le réseau routier national. Les coûts de réalisation des voies réservées ouvertes au covoiturage et aux véhicules à très faibles émissions n’étant pas directement liés à la nature des usagers les empruntant mais à la nature des adaptations de l’infrastructure et des équipements, ils sont donc similaires :
 
- ratio moyen pour l’aménagement d’une voie réservée sur voie de circulation existante :
+− ratio moyen pour l’aménagement d’une voie réservée sur voie de circulation existante :
 
-0,5 à 1,2 M€/km ;  ratio moyen pour la création d’une nouvelle voie réservée (comprenant notamment des
+0,5 à 1,2 M€/km ; − ratio moyen pour la création d’une nouvelle voie réservée (comprenant notamment des
 
 travaux de chaussée), dans l’hypothèse où un tel projet s’intègre à un projet d’élargissement de la chaussée, sans élargissement d’ouvrages d’art : 3,5 M€/km.
 
@@ -5463,7 +5463,7 @@ Le pilotage du développement et du déploiement des dispositifs de contrôle au
 
 Les effets attendus pour les entreprises de l’ouverture de voies réservées aux mobilités partagées, comme le covoiturage et les transports en commun, et aux mobilités propres (véhicules à très faibles émissions) sont les suivants :
 
- gains de temps pour les usagers autorisés à circuler sur la voie réservée ;  gains de régularité des temps de parcours et diminution du stress lié à l’incertitude des temps de parcours pour les usagers autorisés à circuler sur la voie réservée ;  effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ;  incitation au développement du covoiturage (limitation du parc automobile,
+− gains de temps pour les usagers autorisés à circuler sur la voie réservée ; − gains de régularité des temps de parcours et diminution du stress lié à l’incertitude des temps de parcours pour les usagers autorisés à circuler sur la voie réservée ; − effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ; − incitation au développement du covoiturage (limitation du parc automobile,
 
 augmentation des relations sociales) et à l’utilisation de véhicules à très faibles émissions.
 
@@ -5471,7 +5471,7 @@ augmentation des relations sociales) et à l’utilisation de véhicules à trè
 
 Les effets attendus pour les particuliers de l’ouverture de voies réservées aux mobilités partagées, comme le covoiturage et les transports en commun, et aux mobilités propres (véhicules à très faibles émissions) sont les suivants :
 
- gains de temps pour les usagers autorisés à circuler sur la voie réservée ;  gains de régularité des temps de parcours et diminution du stress lié à l’incertitude des temps de parcours pour les usagers autorisés à circuler sur la voie réservée ;  effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ;  incitation au développement du covoiturage (limitation du parc automobile,
+− gains de temps pour les usagers autorisés à circuler sur la voie réservée ; − gains de régularité des temps de parcours et diminution du stress lié à l’incertitude des temps de parcours pour les usagers autorisés à circuler sur la voie réservée ; − effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ; − incitation au développement du covoiturage (limitation du parc automobile,
 
 augmentation des relations sociales) et à l’utilisation de véhicules à très faibles émissions.
 
@@ -5509,7 +5509,7 @@ Par ailleurs, le contrôle avec interception est très difficile à mettre en œ
 
 Les effets attendus de l’ouverture de voies réservées aux mobilités partagées, comme le covoiturage et les transports en commun, et aux mobilités propres (véhicules à très faibles émissions) sont les suivants :
 
- effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ;  incitation au développement du covoiturage (limitation du parc automobile, augmentation
+− effet pédagogique significatif du traitement différencié en faveur des mobilités partagées et des mobilités propres ; − incitation au développement du covoiturage (limitation du parc automobile, augmentation
 
 des relations sociales) et à l’utilisation de véhicules à très faibles émissions.
 
@@ -5671,7 +5671,7 @@ Une évaluation des impacts macroéconomiques est difficile à réaliser puisque
 
 On peut toutefois citer les ordres de grandeur suivants s’agissant du coût moyen par kilomètre parcouru par l’ensemble des usagers et noter que le coût complet de la voiture individuelle est en moyenne, au niveau national, environ 5 fois supérieur à celui des trajets en TRANSILIEN ou TER.
 
- Pour les services TRANSILIEN et TER, le prix payé par l’usager est d’environ 7,14 centimes d’euro par kilomètre (c€/km) en moyenne ;  Pour la voiture individuelle, le coût complet peut être estimé à environ 36 c€/km.
+− Pour les services TRANSILIEN et TER, le prix payé par l’usager est d’environ 7,14 centimes d’euro par kilomètre (c€/km) en moyenne ; − Pour la voiture individuelle, le coût complet peut être estimé à environ 36 c€/km.
 
 Toutefois, le coût réel est souvent très mal connu par l’utilisateur, et le coût perçu est généralement très inférieur, car ne prenant pas en compte la dépréciation du véhicule, voire les frais annexes (assurance, entretien et réparation, etc.). Le coût perçu par l’usager, lié principalement au carburant ou au stationnement payant, peut être estimé à environ 12 c€/km.
 
@@ -5983,7 +5983,7 @@ La Convention citoyenne sur le climat (CCC) propose d’imposer un suivi réguli
 
 <!-- p. 275 -->
 
- le décret n°2007-1340 du 11 septembre 2007 relatif à la qualification initiale et à la formation continue des conducteurs de certains véhicules affectés aux transports routiers de marchandises ou de voyageurs ;  l’arrêté du 3 janvier 2008 relatif au programme et aux modalités de mise en œuvre de la
+− le décret n°2007-1340 du 11 septembre 2007 relatif à la qualification initiale et à la formation continue des conducteurs de certains véhicules affectés aux transports routiers de marchandises ou de voyageurs ; − l’arrêté du 3 janvier 2008 relatif au programme et aux modalités de mise en œuvre de la
 
 formation professionnelle initiale et continue des conducteurs du transport routier de marchandises et de voyageurs.
 
@@ -6103,7 +6103,7 @@ Plusieurs pays européens ont institué un dispositif de prélèvement sur les p
 
 Au niveau communautaire, la faculté des États d’instituer ces prélèvements est encadrée par la directive dite « Eurovignette »68 du 17 juin 1999 qui prévoit deux mécanismes distincts de prélèvement :
 
- le droit d’usage (appelée couramment vignette), où le prélèvement dépend de la durée d’utilisation de l’infrastructure,  le péage, qui dépend de la distance parcourue par le véhicule.
+− le droit d’usage (appelée couramment vignette), où le prélèvement dépend de la durée d’utilisation de l’infrastructure, − le péage, qui dépend de la distance parcourue par le véhicule.
 
 La directive s’applique sur le réseau routier transeuropéen (RTE-T) et sur les autoroutes. Elle s’applique aux véhicules dont le poids total en charge autorisé (PTAC) est de plus de 3,5 tonnes mais laisse aux États membres la faculté de déterminer un niveau de PTAC à partir duquel les véhicules sont soumis au prélèvement supérieur à 3,5t (notamment 12 t).
 
@@ -6237,13 +6237,13 @@ Aussi, la CCC, a-t-elle choisi d’intégrer cette nouvelle obligation à la sui
 
 La France a procédé à la transposition en droit interne de la directive 2014/95 par la voie de plusieurs textes réglementaires:
 
- L’ordonnance n° 2017-1180 du 19 juillet 2017 relative à la publication d'informations non financières par certaines grandes entreprises et certains groupes d'entreprises  Le décret n° 2017-1265 du 9 août 2017 pris pour l'application de l'ordonnance n° 2017-
+− L’ordonnance n° 2017-1180 du 19 juillet 2017 relative à la publication d'informations non financières par certaines grandes entreprises et certains groupes d'entreprises − Le décret n° 2017-1265 du 9 août 2017 pris pour l'application de l'ordonnance n° 2017-
 
 1180 du 19 juillet 2017 relative à la publication d'informations non financières par certaines grandes entreprises et certains groupes d'entreprises
 
 Ces textes créent l’obligation de publier, pour les entreprises soumises, une déclaration de performance extra-financière (DPEF), de façon annuelle et jointe au rapport de gestion. La France a choisi un double critère de personnel et de chiffre d’affaires pour déterminer le champ d’application. L’article R. 225-104 du code de commerce précise que la DPEF s’applique aux :
 
- Sociétés cotées ayant plus de 500 salariés et, soit un total de bilan dépassant 20 M€, soit un chiffre d’affaires supérieur à 40 M€ ;  Sociétés non cotées ayant plus de 500 salariés avec un total de bilan ou de chiffre
+− Sociétés cotées ayant plus de 500 salariés et, soit un total de bilan dépassant 20 M€, soit un chiffre d’affaires supérieur à 40 M€ ; − Sociétés non cotées ayant plus de 500 salariés avec un total de bilan ou de chiffre
 
 d’affaire supérieur à 100 M€.
 
@@ -6251,7 +6251,7 @@ La France a choisi de créer un cadre spécifique de vérifications des informat
 
 L’article R. 225-105 précise sur quelles thématiques : sociales, environnementales ou de Gouvernance l’entreprise peut rapporter. En matière de changement climatique, les dispositions sont présentes aux II, A, 2° d. Il s’agit de rapporter sur les informations suivantes:
 
- Les postes significatifs d'émissions de gaz à effet de serre générées du fait de l'activité de la société, notamment par l'usage des biens et services qu'elle produit ;  Les mesures prises pour l'adaptation aux conséquences du changement climatique ;  Les objectifs de réduction fixés volontairement à moyen et long termes pour réduire les
+− Les postes significatifs d'émissions de gaz à effet de serre générées du fait de l'activité de la société, notamment par l'usage des biens et services qu'elle produit ; − Les mesures prises pour l'adaptation aux conséquences du changement climatique ; − Les objectifs de réduction fixés volontairement à moyen et long termes pour réduire les
 
 émissions de gaz à effet de serre et les moyens mis en œuvre à cet effet.
 
@@ -6501,7 +6501,7 @@ La mesure est applicable à toutes les AOM, en France métropolitaine et en Outr
 
 Deux instruments donnant un « signal prix » sur les émissions du transport aérien sont actuellement en vigueur : le système d’échange de quotas d’émissions européen (SEQE-UE ou EU ETS) et le CORSIA, mécanisme mondial de compensation, au niveau international :
 
- Le marché européen du carbone EU ETS est un système de plafonnement et d’échanges
+− Le marché européen du carbone EU ETS est un système de plafonnement et d’échanges
 
 de quotas d’émissions. L’aviation est entrée dans l’EU ETS dès 2012, au départ pour l’ensemble des vols décollant ou atterrissant en Europe, puis uniquement pour les vols intra-européens depuis 2013 suite à de vives protestations des Etats tiers (décision dite du « stop the clock »). Dans ce système, les compagnies aériennes doivent mesurer leurs émissions et rendre chaque année autant de quotas d’émissions que leurs émissions vérifiées. Pour des raisons historiques, les compagnies aériennes bénéficient de quotas gratuits, qui couvrent en 2018 (trafic pré-covid) approximativement la moitié des émissions de l’aviation et dont la quantité doit diminuer dans les années à venir. Avec les prix actuels des quotas (environ 25 euros/quotas soit 25€/tCO2), et compte-tenu des quotas gratuits reçus, l’ETS correspond à un prix du carbone de 12,5 €/tCO2, soit 3 centimes d’euros par litre de kérosène. Le programme du Pacte Vert pour l’Europe de la Commission européenne prévoit de supprimer les quotas gratuits à terme (proposition soutenue par la France). Les vols Outre-Mer ont jusqu’alors une dérogation et ne sont pas inclus dans l’EU ETS afin de préserver la continuité territoriale avec ces territoires.
 
@@ -6509,7 +6509,7 @@ de quotas d’émissions. L’aviation est entrée dans l’EU ETS dès 2012, au
 
 <!-- p. 298 -->
 
- Le mécanisme CORSIA (Carbon Offsetting and Reduction Scheme for International
+− Le mécanisme CORSIA (Carbon Offsetting and Reduction Scheme for International
 
 Aviation) s’appliquera à partir de 2021 aux vols internationaux. Adopté à l’OACI en 2016, il a pour objectif d’assurer la croissance neutre en carbone du transport aérien international par rapport à 201971. Comme il ne concerne que les vols internationaux, il n’a aucun recoupement avec la mesure de compensation des vols intérieurs. Pour être en conformité, les compagnies aériennes doivent acheter des crédits carbone émis par des programmes éligibles, en quantité correspondant à leurs émissions multipliées par la croissance mondiale du trafic par rapport à 2019. A cause de la crise du Covid et de ses effets sur le trafic aérien, les premières obligations réelles de compensation pourraient n’apparaître qu’en 2023 (voire plus tard, selon la reprise du trafic).
 
@@ -6654,7 +6654,7 @@ Cette mesure, qui fait écho aux contreparties environnementales demandées au g
 
 Les options envisagées étaient les suivantes :
 
- Interdire l’exploitation de services aériens sur des liaisons intérieures au territoire national, dès lors qu’un trajet alternatif, par un autre moyen de transport collectif, moins émetteur de CO2, existe en moins de 2h30, tout en prévoyant des aménagements possibles pour les liaisons avec une majorité de voyageurs en correspondance.  Interdire la vente de billets point à point lorsqu’il existe une alternative en moins de 2h30,
+− Interdire l’exploitation de services aériens sur des liaisons intérieures au territoire national, dès lors qu’un trajet alternatif, par un autre moyen de transport collectif, moins émetteur de CO2, existe en moins de 2h30, tout en prévoyant des aménagements possibles pour les liaisons avec une majorité de voyageurs en correspondance. − Interdire la vente de billets point à point lorsqu’il existe une alternative en moins de 2h30,
 
 sauf pour les passagers qui pourraient prouver qu’ils réalisent un trajet en correspondance.
 
@@ -6873,7 +6873,7 @@ La détermination des travaux et ouvrages susceptibles d’entraîner une augmen
 
 Le dispositif prévoit en outre des exceptions pour :
 
- l´aérodrome de Nantes-Atlantique, jusqu’au 31 décembre 2036. Le projet d’extension de cet aéroport a déjà été lancé, suite à une décision du Gouvernement, après l’abandon du projet de création de l’aérodrome de Notre-Dame-des-Landes. Ce projet prévoit notamment une extension de l’aérogare. Le projet de réaménagement de l’aérodrome de Nantes-Atlantique demeure pertinent malgré la crise sanitaire, l’arrêt de la liaison Nantes-Orly et une potentielle moindre croissance du trafic ;  l’aérodrome de Bâle-Mulhouse, établissement public franco-suisse. L’article 2 de la convention franco-suisse du 04 juillet 1949 portant construction et exploitation de l’aérodrome de Bâle-Mulhouse dispose que le Gouvernement français s’engage à acquérir les terrains nécessaires au développement de l’aérodrome et à les mettre à disposition de l’établissement public. Cet article semble donc s’opposer à ce que soit étendue l’interdiction d’extension d’aérodrome à l’aérodrome de Bâle-Mulhouse. D’autre part, du fait de son caractère binational et d’un trafic passagers à 80% suisse, une concertation avec l’Office fédéral de l’aviation civile s’imposerait préalablement à l’instauration de cette mesure, d’autant plus que celle-ci rendrait impossible le projet de doublet de piste de l’aérodrome ;  les hélistations73. Cette exception permet d´exclure de l´application du dispositif les hélistations, qui sont souvent créées pour permettre l’accès à des zones difficiles et/ou enclavées (par ex. à La Réunion) ou encore pour des usages hospitaliers ;  les aérodromes d´outre-mer. Cette exception prend en compte la particularité des territoires d´outre-mer et permet de répondre plus aisément aux besoins de désenclavement et de cohésion de ces territoires, entre eux (transport aérien inter-îles) et avec la métropole ; le projet de construction d’une piste longue à Mayotte est ainsi exclu du dispositif, comme souhaité par la CCC ;  les travaux nécessaires pour répondre à des exigences de sécurité, de défense nationale ou
+− l´aérodrome de Nantes-Atlantique, jusqu’au 31 décembre 2036. Le projet d’extension de cet aéroport a déjà été lancé, suite à une décision du Gouvernement, après l’abandon du projet de création de l’aérodrome de Notre-Dame-des-Landes. Ce projet prévoit notamment une extension de l’aérogare. Le projet de réaménagement de l’aérodrome de Nantes-Atlantique demeure pertinent malgré la crise sanitaire, l’arrêt de la liaison Nantes-Orly et une potentielle moindre croissance du trafic ; − l’aérodrome de Bâle-Mulhouse, établissement public franco-suisse. L’article 2 de la convention franco-suisse du 04 juillet 1949 portant construction et exploitation de l’aérodrome de Bâle-Mulhouse dispose que le Gouvernement français s’engage à acquérir les terrains nécessaires au développement de l’aérodrome et à les mettre à disposition de l’établissement public. Cet article semble donc s’opposer à ce que soit étendue l’interdiction d’extension d’aérodrome à l’aérodrome de Bâle-Mulhouse. D’autre part, du fait de son caractère binational et d’un trafic passagers à 80% suisse, une concertation avec l’Office fédéral de l’aviation civile s’imposerait préalablement à l’instauration de cette mesure, d’autant plus que celle-ci rendrait impossible le projet de doublet de piste de l’aérodrome ; − les hélistations73. Cette exception permet d´exclure de l´application du dispositif les hélistations, qui sont souvent créées pour permettre l’accès à des zones difficiles et/ou enclavées (par ex. à La Réunion) ou encore pour des usages hospitaliers ; − les aérodromes d´outre-mer. Cette exception prend en compte la particularité des territoires d´outre-mer et permet de répondre plus aisément aux besoins de désenclavement et de cohésion de ces territoires, entre eux (transport aérien inter-îles) et avec la métropole ; le projet de construction d’une piste longue à Mayotte est ainsi exclu du dispositif, comme souhaité par la CCC ; − les travaux nécessaires pour répondre à des exigences de sécurité, de défense nationale ou
 
 de mise aux normes réglementaires.
 
@@ -6917,7 +6917,7 @@ A plus long terme, l’évolution du trafic est incertaine. L’ensemble des aé
 
 En pratique, s’agissant des projets aéroportuaires connus, la mesure remet en question à court terme la réalisation des chantiers suivants (dont la pertinence devait en toute hypothèse être réévaluée à l’aune de la crise sanitaire) :
 
- Création d'un doublet de pistes à Lyon Saint-Exupéry,  Construction d'une 2ème piste parallèle à Bordeaux-Mérignac.
+− Création d'un doublet de pistes à Lyon Saint-Exupéry, − Construction d'une 2ème piste parallèle à Bordeaux-Mérignac.
 
 En revanche, les projets qui ne nécessitent pas l’obtention d’une DUP n’entrent pas dans le champ de la mesure. C’est notamment le cas du projet d’aménagement dit du « cœur d’aéroport » à Marseille-Provence, dont la pertinence est elle-aussi remise en cause, dans sa dimension la plus capacitaire, par la crise sanitaire.
 
@@ -6983,7 +6983,7 @@ En droit national, il n’existe pas d’obligation de compensation des émissio
 
 Deux instruments donnant un « signal prix » sur les émissions du transport aérien sont actuellement en vigueur : le système d’échange de quotas d’émissions européen (SEQE-UE ou EU ETS) et le CORSIA, mécanisme mondial de compensation, au niveau international :
 
- Le marché européen du carbone EU ETS est un système de plafonnement et d’échanges de quotas d’émissions. L’aviation est entrée dans l’EU ETS dès 2012, au départ pour l’ensemble des vols décollant ou atterrissant en Europe, puis uniquement pour les vols intra-européens depuis 2013 suite à de vives protestations des Etats tiers (décision dite du « stop the clock »). Dans ce système, les compagnies aériennes doivent mesurer leurs émissions et rendre chaque année autant de quotas d’émissions que leurs émissions vérifiées. Pour des raisons historiques, les compagnies aériennes bénéficient de quotas gratuits, qui couvrent en 2018 (trafic pré-covid) approximativement la moitié des émissions de l’aviation et dont la quantité doit diminuer dans les années à venir. Avec les prix actuels des quotas (environ 25 euros/quota soit 25€/tCO2), et compte-tenu des quotas gratuits reçus, l’ETS correspond à un prix du carbone de 12,5 €/tCO2, soit 3 centimes d’euros par litre de kérosène. Le programme du Pacte Vert pour l’Europe de la Commission européenne prévoit de supprimer les quotas gratuits à terme (proposition soutenue par la France). Les vols Outre-Mer ont jusqu’à présent une dérogation et ne sont pas inclus dans l’EU ETS afin de préserver la continuité territoriale avec ces territoires.  Le mécanisme CORSIA (Carbon Offsetting and Reduction Scheme for International
+− Le marché européen du carbone EU ETS est un système de plafonnement et d’échanges de quotas d’émissions. L’aviation est entrée dans l’EU ETS dès 2012, au départ pour l’ensemble des vols décollant ou atterrissant en Europe, puis uniquement pour les vols intra-européens depuis 2013 suite à de vives protestations des Etats tiers (décision dite du « stop the clock »). Dans ce système, les compagnies aériennes doivent mesurer leurs émissions et rendre chaque année autant de quotas d’émissions que leurs émissions vérifiées. Pour des raisons historiques, les compagnies aériennes bénéficient de quotas gratuits, qui couvrent en 2018 (trafic pré-covid) approximativement la moitié des émissions de l’aviation et dont la quantité doit diminuer dans les années à venir. Avec les prix actuels des quotas (environ 25 euros/quota soit 25€/tCO2), et compte-tenu des quotas gratuits reçus, l’ETS correspond à un prix du carbone de 12,5 €/tCO2, soit 3 centimes d’euros par litre de kérosène. Le programme du Pacte Vert pour l’Europe de la Commission européenne prévoit de supprimer les quotas gratuits à terme (proposition soutenue par la France). Les vols Outre-Mer ont jusqu’à présent une dérogation et ne sont pas inclus dans l’EU ETS afin de préserver la continuité territoriale avec ces territoires. − Le mécanisme CORSIA (Carbon Offsetting and Reduction Scheme for International
 
 Aviation) s’appliquera à partir de 2021 aux vols internationaux. Adopté à l’organisation de l’aviation civile internationale (OACI) en 2016, il a pour objectif d’assurer la croissance neutre en carbone du transport aérien international par rapport à 201974. Comme il ne concerne que les vols internationaux, il n’a aucun recoupement avec la mesure de compensation des vols intérieurs. Pour être en conformité, les compagnies aériennes doivent acheter des crédits carbone émis par des programmes éligibles, en quantité correspondant à leurs émissions multipliées par la croissance mondiale du trafic par rapport à 2019. A cause
 
@@ -7005,7 +7005,7 @@ L’objectif de réduire l’impact climatique du transport aérien est une prio
 
 La compensation complémentaire des autres mesures, permet de financer des projets de séquestration et de réduction d'émissions sur des secteurs dont le potentiel existe mais qui manquent de financement :
 
- Les projets de réduction d’émissions, sont des projets qui génèrent des émissions évitées par rapport à un scénario de référence  Les projets de séquestration sont des projets générant des émissions négatives en
+− Les projets de réduction d’émissions, sont des projets qui génèrent des émissions évitées par rapport à un scénario de référence − Les projets de séquestration sont des projets générant des émissions négatives en
 
 augmentant les puits de carbone naturels ou technologiques.
 
@@ -7041,7 +7041,7 @@ La disposition proposée pose le principe de l’obligation de compensation des 
 
 Un décret en Conseil d’Etat viendrait préciser et opérationnaliser le dispositif :
 
- la liste des vols exclus du dispositif : vols diplomatiques, vols sanitaires, vols humanitaires, etc. ;  les modalités de déclaration et de vérification des émissions à compenser : il sera proposé de s’appuyer sur les déclarations et vérifications en vigueur pour l’ETS et le CORSIA (par exemple vérification par un tiers, etc.) ;  les modalités de vérification des opérations de compensation ;  le calendrier annuel du dispositif : il sera proposé que le calendrier de ce dispositif soit calqué sur celui en vigueur pour l’ETS et le CORSIA (par exemple déclaration des émissions pour le 31 mars) ;  les modalités concrètes de compensation et la liste des programmes de compensation
+− la liste des vols exclus du dispositif : vols diplomatiques, vols sanitaires, vols humanitaires, etc. ; − les modalités de déclaration et de vérification des émissions à compenser : il sera proposé de s’appuyer sur les déclarations et vérifications en vigueur pour l’ETS et le CORSIA (par exemple vérification par un tiers, etc.) ; − les modalités de vérification des opérations de compensation ; − le calendrier annuel du dispositif : il sera proposé que le calendrier de ce dispositif soit calqué sur celui en vigueur pour l’ETS et le CORSIA (par exemple déclaration des émissions pour le 31 mars) ; − les modalités concrètes de compensation et la liste des programmes de compensation
 
 éligibles :
 
@@ -7085,11 +7085,11 @@ Le transport aérien est un outil de mobilité pour les populations et de dével
 
 #### Hypothèses :
 
- Reprise du trafic : le trafic aérien a été durement touché par la crise sanitaire et une grande incertitude pèse sur la dynamique de la reprise. Le trafic passager pourrait retrouver son niveau de 2019 entre 2024 et 2027, voire plus tard si les vaccins annoncés ne démontraient pas l’efficacité attendue75. Dans ces circonstances, l’évaluation du coût du dispositif proposé a été réalisée sur la base des émissions de CO2 de 2019 afin de proposer une base robuste de calcul.  Hypothèses sur le prix des crédits carbone : l’impact de la mesure dépendra du coût des
+− Reprise du trafic : le trafic aérien a été durement touché par la crise sanitaire et une grande incertitude pèse sur la dynamique de la reprise. Le trafic passager pourrait retrouver son niveau de 2019 entre 2024 et 2027, voire plus tard si les vaccins annoncés ne démontraient pas l’efficacité attendue75. Dans ces circonstances, l’évaluation du coût du dispositif proposé a été réalisée sur la base des émissions de CO2 de 2019 afin de proposer une base robuste de calcul. − Hypothèses sur le prix des crédits carbone : l’impact de la mesure dépendra du coût des
 
-crédits carbone admissibles. Deux hypothèses sont proposées, pour tenir compte des différences sensibles de prix existant entre crédits selon la qualité des projets autorisés.  Hypothèse de valorisation A : prix moyen de la compensation de 5€ par tonne de CO2.
+crédits carbone admissibles. Deux hypothèses sont proposées, pour tenir compte des différences sensibles de prix existant entre crédits selon la qualité des projets autorisés. • Hypothèse de valorisation A : prix moyen de la compensation de 5€ par tonne de CO2.
 
-Cette hypothèse est basée sur le niveau actuel du prix la tonne de CO2 dans les programmes de compensation et correspond à l’estimation du prix des crédits CORSIA à son entrée en vigueur, en 2021.  Hypothèse de valorisation B : prix moyen de la compensation de 30€ par tonne de
+Cette hypothèse est basée sur le niveau actuel du prix la tonne de CO2 dans les programmes de compensation et correspond à l’estimation du prix des crédits CORSIA à son entrée en vigueur, en 2021. • Hypothèse de valorisation B : prix moyen de la compensation de 30€ par tonne de
 
 CO2. Cette hypothèse, basée sur le prix atteint par la tonne de CO2 avant la crise dans le cadre de l’EU ETS, est plus représentative des perspectives de coût du quota EU-ETS à court-terme76 ainsi que de celui des crédits plus qualitatifs, comme ceux qui bénéficient du label bas carbone (> 30€/tCO2).
 
@@ -7209,7 +7209,7 @@ Les objectifs de réduction de la consommation énergétique des bâtiments ains
 
 Différentes directives européennes vont en ce sens afin que les Etats membres traduisent ces objectifs dans le droit national. On peut notamment citer :
 
- La directive sur la performance énergétique des bâtiments (DPEB) ;  La directive sur l’efficacité énergétique (DEE).
+− La directive sur la performance énergétique des bâtiments (DPEB) ; − La directive sur l’efficacité énergétique (DEE).
 
 La directive sur la performance énergétique des bâtiments (DPEB) prévoit tout d’abord que « les États membres [doivent prendre] (…) les mesures nécessaires pour garantir que des exigences minimales en matière de performance énergétique soient fixées pour les éléments de bâtiment qui font partie de l’enveloppe du bâtiment et qui ont un impact considérable sur la performance énergétique de cette enveloppe lorsqu’ils sont remplacés ou rénovés », et que ces mesures doivent tenir compte des conditions générales caractérisant le climat intérieur, afin d’éviter d’éventuels effets néfastes tels qu’une ventilation inadéquate, ainsi que des particularités locales.
 
@@ -7217,7 +7217,7 @@ Cette exigence a été traduite en France à l’aide de la règlementation ther
 
 La directive sur la performance énergétique des bâtiments (DPEB) apporte par ailleurs une définition des « rénovations importantes » :
 
- Rénovation dont le coût total concernant l’enveloppe du bâtiment ou les systèmes techniques du bâtiment est supérieur à 25 % de la valeur du bâtiment, à l’exclusion de la valeur du terrain sur lequel il se trouve ;  Rénovation concernant plus de 25 % de la surface de l’enveloppe du bâtiment.
+− Rénovation dont le coût total concernant l’enveloppe du bâtiment ou les systèmes techniques du bâtiment est supérieur à 25 % de la valeur du bâtiment, à l’exclusion de la valeur du terrain sur lequel il se trouve ; − Rénovation concernant plus de 25 % de la surface de l’enveloppe du bâtiment.
 
 Dans le cas de bâtiments faisant l’objet d’une « rénovation importante », la DPEB exige que « les États membres prennent les mesures nécessaires pour garantir que (…) la performance énergétique du bâtiment ou de sa partie rénovée soit améliorée de manière à pouvoir satisfaire aux exigences minimales en matière de performance énergétique fixées conformément à l’article 4 [de la directive] dans la mesure où cela est techniquement, fonctionnellement et économiquement réalisable », et « prennent en compte les questions liées à un climat intérieur sain, à la sécurité incendie et aux risques liés à une activité sismique intense ».
 
@@ -7275,19 +7275,19 @@ Modifications des textes législatifs existants :
 
 \1. Dans le code de la construction et de l’habitation, dans sa rédaction issue de l’ordonnance n°2020-71 du 29 janvier 2020 :
 
- Création d’un article L. 173-1-1 (définition des niveaux de performance énergétique) ;  Modification de l’article L. 126-28 ;  Création d’un article L. 126-28-1 (audit lors de la vente d’un bâtiment en mono propriété de classes F ou G) ;  Suppression des alinéas 3, 4 et 5 de l’article L. 126-29 (audit lors de la location d’un logement de classe F ou G) ;  Modification de l’article L. 126-31 (DPE pour les immeubles collectifs) ;  Modification de l’article L. 271-4 (introduction de l’audit énergétique, le cas
+− Création d’un article L. 173-1-1 (définition des niveaux de performance énergétique) ; − Modification de l’article L. 126-28 ; − Création d’un article L. 126-28-1 (audit lors de la vente d’un bâtiment en mono propriété de classes F ou G) ; − Suppression des alinéas 3, 4 et 5 de l’article L. 126-29 (audit lors de la location d’un logement de classe F ou G) ; − Modification de l’article L. 126-31 (DPE pour les immeubles collectifs) ; − Modification de l’article L. 271-4 (introduction de l’audit énergétique, le cas
 
 échéant, dans le dossier de diagnostic technique du logement).
 
 \2. Modifications dans la loi n°65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis
 
- Modification de l’article 24-4 (mise en cohérence des dispositions introduites dans
+− Modification de l’article 24-4 (mise en cohérence des dispositions introduites dans
 
 le présent projet de loi).
 
 \3. Modifications dans la loi n°2019-1147 du 8 novembre 2019 relative à l’énergie et au climat
 
- Modification de l’article 17  Modification de l’article 20  Modification de l’article 22
+− Modification de l’article 17 − Modification de l’article 20 − Modification de l’article 22
 
 332
 
@@ -7295,7 +7295,7 @@ le présent projet de loi).
 
 \4. Modification dans la loi n°2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique
 
- Modification de l’article 179
+− Modification de l’article 179
 
 #### 4.1.3. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -7307,7 +7307,7 @@ En introduction, il est précisé que la première mesure envisagée n’entraî
 
 Ce sont les obligations d’audit énergétique pour les mono propriétés au statut de passoire énergétique et de DPE pour les bâtiments d’habitation collective qui entraîneront un impact.
 
- Audit énergétique pour les bâtiments en mono propriété de classes F ou G dans le cas
+− Audit énergétique pour les bâtiments en mono propriété de classes F ou G dans le cas
 
 d’une vente
 
@@ -7319,7 +7319,7 @@ L’investissement total correspondant serait alors de 44M € par an (pour 73 0
 
 Cette obligation d’audit énergétique assouplit celle mise en place par la loi Energie Climat en la ciblant sur le segment du parc où elle serait la plus pertinente (mono propriétés). Au-delà du fait qu’elle entre en vigueur à la publication de la loi (1er janvier 2022 pour la loi Energie Climat), elle ne conduit donc pas à un coût additionnel par rapport au droit actuel.
 
- Obligation de DPE pour les bâtiments d’habitation collective
+− Obligation de DPE pour les bâtiments d’habitation collective
 
 333
 
@@ -7395,7 +7395,7 @@ Concernant les bâtiments d’habitation collective détenus par des bailleurs s
 
 Les impacts attendus sur la société sont les suivants :
 
- Baisse des consommations énergétiques et des émissions de gaz à effet de serre ;  Réduction de la précarité énergétique ;  Augmentation du confort dans les logements ;  Amélioration de la santé des occupants des logements (amélioration de la qualité de l’air
+− Baisse des consommations énergétiques et des émissions de gaz à effet de serre ; − Réduction de la précarité énergétique ; − Augmentation du confort dans les logements ; − Amélioration de la santé des occupants des logements (amélioration de la qualité de l’air
 
 intérieur).
 
@@ -7413,7 +7413,7 @@ La mesure n’a pas d’impact directement quantifiable sur les émissions de GE
 
 #### 5.1. CONSULTATIONS MENÉES
 
- Le Conseil national de la transaction et de la gestion immobilières, dont l’avis est obligatoire sur l'ensemble des projets de textes législatifs et réglementaires relatifs à la copropriété ;  Le Conseil supérieur de la construction et de l’efficacité énergétique ;  Le Conseil National de l’Habitat dont l’avis sera requis compte tenu de la définition des valeurs de référence du DPE qui conditionnent certaines aides à la rénovation énergétique ;  Consultation du public au titre du code de l’environnement.
+− Le Conseil national de la transaction et de la gestion immobilières, dont l’avis est obligatoire sur l'ensemble des projets de textes législatifs et réglementaires relatifs à la copropriété ; − Le Conseil supérieur de la construction et de l’efficacité énergétique ; − Le Conseil National de l’Habitat dont l’avis sera requis compte tenu de la définition des valeurs de référence du DPE qui conditionnent certaines aides à la rénovation énergétique ; − Consultation du public au titre du code de l’environnement.
 
 Le Conseil national d’évaluation des normes, le Conseil national de la transition écologique et le Conseil économique, social et environnemental ont été consultés.
 
@@ -7429,7 +7429,7 @@ La présente mesure s’appliquera sur l’ensemble du territoire métropolitain
 
 Certaines dispositions introduites à l’article 39 s’appliqueront de manière différée en Outre-mer. En effet, ces mesures s’appuient sur le diagnostic de performance énergétique, outil largement déployé en France métropolitaine. En revanche en outre-mer, le contexte est différent:
 
- La Réunion, Mayotte et la Guyane ne disposent pas de DPE opérationnels sur leurs
+− La Réunion, Mayotte et la Guyane ne disposent pas de DPE opérationnels sur leurs
 
 territoires ;
 
@@ -7437,7 +7437,7 @@ territoires ;
 
 <!-- p. 338 -->
 
- La Guadeloupe et Martinique78 disposent de leur propre DPE, respectivement DPEG et
+− La Guadeloupe et Martinique78 disposent de leur propre DPE, respectivement DPEG et
 
 DPEM, mis en place dans le cadre de leur habilitation à légiférer dans le domaine de l’énergie. Pour les bâtiments existants, le DPEM est réalisé sur la base des factures énergétiques. Suite à de très récents travaux d’évolution, la Guadeloupe a mis à jour son DPEG en vigueur, qui repose désormais sur une méthode conventionnelle aussi bien pour les bâtiments neufs que les bâtiments existants.79
 
@@ -7779,15 +7779,15 @@ B0600 2018 Agglomération de Nice-Menton TLV 13,00 €/m² 55 m² 715 €
 
 En appliquant l’absence de révision à l'IRL (+ 0,92% au T1 2020) pour un loyer appliqué dans l’une des trois situations suivantes, deux exemples en zone TLV et un en zone hors TLV, il en résulte que :
 
- TLV : En agglomération parisienne
+− TLV : En agglomération parisienne
 
 Le loyer moyen est de 18,00€/m² en 2018 pour une surface moyenne de 53 m². Le loyer moyen en € est de 954 €/mois. La perte financière pour le bailleur ou le gain pour le locataire s’élèverait en moyenne à 10 €/mois.
 
- TLV : Agglomération de Lyon
+− TLV : Agglomération de Lyon
 
 Le loyer moyen est de 11,00€/m² en 2018 pour une surface moyenne de 63 m². Le loyer moyen en € est de 693 €/mois. La perte financière pour le bailleur ou le gain pour le locataire s’élèverait en moyenne à 7 €/mois.
 
- Zone hors TLV - exemple Agglomération de Lorient
+− Zone hors TLV - exemple Agglomération de Lorient
 
 Le loyer moyen est de 8.20€/m² en 2018 pour une surface moyenne de 67 m². Le loyer moyen en € est de 549 €/mois. La perte financière pour le bailleur ou le gain pour le locataire s’élèverait en moyenne à 5 €/mois.
 
@@ -7799,13 +7799,13 @@ Le loyer moyen est de 8.20€/m² en 2018 pour une surface moyenne de 67 m². Le
 
 Le loyer moyen sur l'ensemble de la France n’est pas connu, de même que celui sur l'ensemble des zones TLV et hors TLV.
 
- Zone TLV
+− Zone TLV
 
 Une estimation du loyer moyen en TLV est faite à partir des données des observatoires locaux des loyers (voir plus haut) :  12,5€/m² pour une surface de 60m² soit 750 €/mois. Le nombre de logements concernés par les nouvelles dispositions en zone TLV est d’environ 600 000 logements. Le montant des loyers de ces logements est estimé à 450 M€ /mois
 
 La perte financière pour le bailleur ou le gain pour le locataire s’élèverait en moyenne en zone TLV à 5 M€/mois.
 
- Zone hors TLV
+− Zone hors TLV
 
 Une estimation du loyer moyen en zone hors TLV est faite à partir des données des observatoires locaux des loyers (voir plus haut) :  8,5€/m² pour une surface de 70 m² soit 595 €/mois. Le nombre de logements concernés par les nouvelles dispositions en zone détendue hors TLV est d’environ 1 million de logements. Le montant des loyers de ces logements est estimé à 595 M€ /mois
 
@@ -7847,7 +7847,7 @@ En revanche, l’’ensemble des dispositions introduites par l’article 49 ne 
 
 En outre-mer, le contexte est en effet différent :
 
- La Réunion, Mayotte et la Guyane ne disposent pas de DPE opérationnels sur leurs
+− La Réunion, Mayotte et la Guyane ne disposent pas de DPE opérationnels sur leurs
 
 territoires ;
 
@@ -7855,7 +7855,7 @@ territoires ;
 
 <!-- p. 354 -->
 
- La Guadeloupe et Martinique disposent de leur propre DPE, respectivement DPEG et
+− La Guadeloupe et Martinique disposent de leur propre DPE, respectivement DPEG et
 
 DPEM, mis en place dans le cadre de leur habilitation à légiférer dans le domaine de l’énergie. Pour les bâtiments existants, le DPEM est réalisé sur la base des factures énergétiques. Suite à de très récents travaux d’évolution, la Guadeloupe a mis à jour son DPEG en vigueur, qui repose désormais sur une méthode conventionnelle aussi bien pour les bâtiments neufs que les bâtiments existants.
 
@@ -7947,7 +7947,7 @@ De plus, cette même loi, en son article 22, a introduit un seuil de consommatio
 
 La présente proposition est donc opérante et cohérente avec le cadre juridique actuel, notamment avec la LEC, et plus particulièrement avec les deux articles suivants de cette même loi :
 
- Article 17 : introduction d’un seuil maximal de consommation d’énergie dans les critères de décence d’un logement ;  Article 22 : en 2028, la consommation d’énergie d’un logement doit être inférieure à celle
+− Article 17 : introduction d’un seuil maximal de consommation d’énergie dans les critères de décence d’un logement ; − Article 22 : en 2028, la consommation d’énergie d’un logement doit être inférieure à celle
 
 du niveau de « passoires thermiques ».
 
@@ -7955,7 +7955,7 @@ du niveau de « passoires thermiques ».
 
 La Charte de l’environnement, et en particulier de ses articles 1er, 2, 3 et 6, prévoit que :
 
- Article 1er : Chacun a le droit de vivre dans un environnement équilibré et respectueux de
+− Article 1er : Chacun a le droit de vivre dans un environnement équilibré et respectueux de
 
 la santé ;
 
@@ -7963,7 +7963,7 @@ la santé ;
 
 <!-- p. 359 -->
 
- Article 2 : Toute personne a le devoir de prendre part à la préservation et à l’amélioration de l’environnement ;  Article 3 : Toute personne doit, dans les conditions définies par la loi, prévenir les atteintes qu'elle est susceptible de porter à l'environnement ou, à défaut, en limiter les conséquences ;  Article 6 : Les politiques publiques doivent promouvoir un développement durable. A cet
+− Article 2 : Toute personne a le devoir de prendre part à la préservation et à l’amélioration de l’environnement ; − Article 3 : Toute personne doit, dans les conditions définies par la loi, prévenir les atteintes qu'elle est susceptible de porter à l'environnement ou, à défaut, en limiter les conséquences ; − Article 6 : Les politiques publiques doivent promouvoir un développement durable. A cet
 
 effet, elles concilient la protection et la mise en valeur de l'environnement, le développement économique et le progrès social.
 
@@ -7973,7 +7973,7 @@ Les objectifs de réduction de la consommation énergétique des bâtiments ains
 
 Différentes directives européennes vont en ce sens afin que les Etats membres traduisent ces objectifs dans le droit national. On peut notamment citer :
 
- La directive sur la performance énergétique des bâtiments (DPEB)89 ;  La directive sur l’efficacité énergétique (DEE)90.
+− La directive sur la performance énergétique des bâtiments (DPEB)89 ; − La directive sur l’efficacité énergétique (DEE)90.
 
 La directive sur la performance énergétique des bâtiments (DPEB) prévoit tout d’abord que « les États membres [doivent prendre] (…) les mesures nécessaires pour garantir que des exigences minimales en matière de performance énergétique soient fixées pour les éléments de bâtiment qui font partie de l’enveloppe du bâtiment et qui ont un impact considérable sur la performance énergétique de cette enveloppe lorsqu’ils sont remplacés ou rénovés », et que ces mesures doivent tenir compte des conditions générales caractérisant le climat intérieur, afin d’éviter d’éventuels effets néfastes tels qu’une ventilation inadéquate, ainsi que des particularités locales.
 
@@ -7989,7 +7989,7 @@ Cette exigence a été traduite en France à l’aide de la règlementation ther
 
 La directive sur la performance énergétique des bâtiments (DPEB) apporte par ailleurs une définition des « rénovations importantes » :
 
- Rénovation dont le coût total concernant l’enveloppe du bâtiment ou les systèmes techniques du bâtiment est supérieur à 25 % de la valeur du bâtiment, à l’exclusion de la valeur du terrain sur lequel il se trouve ;  Rénovation concernant plus de 25 % de la surface de l’enveloppe du bâtiment.
+− Rénovation dont le coût total concernant l’enveloppe du bâtiment ou les systèmes techniques du bâtiment est supérieur à 25 % de la valeur du bâtiment, à l’exclusion de la valeur du terrain sur lequel il se trouve ; − Rénovation concernant plus de 25 % de la surface de l’enveloppe du bâtiment.
 
 Dans le cas de bâtiments faisant l’objet d’une « rénovation importante », la DPEB exige que « les États membres prennent les mesures nécessaires pour garantir que (…) la performance énergétique du bâtiment ou de sa partie rénovée soit améliorée de manière à pouvoir satisfaire aux exigences minimales en matière de performance énergétique fixées conformément à l’article 4 [de la directive] dans la mesure où cela est techniquement, fonctionnellement et économiquement réalisable », et « prennent en compte les questions liées à un climat intérieur sain, à la sécurité incendie et aux risques liés à une activité sismique intense ».
 
@@ -8063,7 +8063,7 @@ Elle vise à harmoniser la disposition relative au critère de décence prévue 
 
 L’option retenue vise donc:
 
- La mise en cohérence du critère de performance énergétique dans la définition de la décence d’un logement mis en place par la LEC (seuil maximal de consommation en énergie finale) avec les niveaux de performance définis à l’article 38 du présent projet de loi ;  Le niveau de performance minimal en 2028 dans les critères de décence d’un logement ;  L’entrée en vigueur de la disposition au 1er janvier 2025. Cela tient compte du fait qu’un
+− La mise en cohérence du critère de performance énergétique dans la définition de la décence d’un logement mis en place par la LEC (seuil maximal de consommation en énergie finale) avec les niveaux de performance définis à l’article 38 du présent projet de loi ; − Le niveau de performance minimal en 2028 dans les critères de décence d’un logement ; − L’entrée en vigueur de la disposition au 1er janvier 2025. Cela tient compte du fait qu’un
 
 premier seuil de 450 kWh/m².an d’énergie finale va être fixé par décret à court terme comme le seuil « d’indécence énergétique » en 2023. Dans une seconde étape, à partir de 2025, un nouveau niveau de performance énergétique pourra être fixé par voie réglementaire en cohérence avec les niveaux proposés dans la loi.
 
@@ -8081,9 +8081,9 @@ La mesure prévue permet d’entériner au niveau législatif que le niveau de p
 
 La mesure envisagée modifie les articles 6 et 20-1 de de la loi du 6 juillet 1989 tendant à améliorer les rapports locatifs :
 
- Article 6 : le seuil maximal de consommation en énergie finale est remplacé par le niveau de performance minimal au sens de l’article 38 du présent projet de loi ;  Article 6 : en 2028, ce niveau ne doit pas correspondre au niveau « très consommateur »
+− Article 6 : le seuil maximal de consommation en énergie finale est remplacé par le niveau de performance minimal au sens de l’article 38 du présent projet de loi ; − Article 6 : en 2028, ce niveau ne doit pas correspondre au niveau « très consommateur »
 
-ou « extrêmement consommateur d’énergie » au sens de l’article L. 173-1-1 du code de la construction et de l’habitation ;  Article 20-1 : le seuil maximal de consommation en énergie finale est remplacé par le
+ou « extrêmement consommateur d’énergie » au sens de l’article L. 173-1-1 du code de la construction et de l’habitation ; − Article 20-1 : le seuil maximal de consommation en énergie finale est remplacé par le
 
 niveau de performance minimal au sens du présent projet de loi.
 
@@ -8185,7 +8185,7 @@ A ce titre, la présente mesure est considérée comme ne concernant ni spécifi
 
 Les impacts attendus sur la société sont les suivants :
 
- Baisse des consommations énergétiques et des émissions de gaz à effet de serre ;  Réduction de la précarité énergétique ;  Augmentation du confort dans les logements ;  Amélioration de la santé des occupants des logements (amélioration de la qualité de l’air
+− Baisse des consommations énergétiques et des émissions de gaz à effet de serre ; − Réduction de la précarité énergétique ; − Augmentation du confort dans les logements ; − Amélioration de la santé des occupants des logements (amélioration de la qualité de l’air
 
 intérieur).
 
@@ -8199,11 +8199,11 @@ Il faut ici distinguer deux catégories de particuliers :
 
 <!-- p. 368 -->
 
- Les particuliers « propriétaire-bailleur »
+− Les particuliers « propriétaire-bailleur »
 
 Ils seront impactés par la présente mesure dès lors que leur logement sera une passoire thermique. Pour mettre en location leur logement, ils devront réaliser des travaux de rénovation énergétique afin que leur logement ne constitue pas une passoire thermique. Comme présenté en partie 4.2, on estime qu’environ 1,2M de logements seront concernés en 2028. Sur la base d’un coût moyen de rénovation estimé à 15 000 € par logement, le coût global de ces rénovations serait de 13,4 Mds €. Afin d’aider ces propriétaires à réaliser les travaux, ceci nécessiterait des aides de l’Etat de l’ordre de 4,7 Mds €.
 
- Les particuliers « locataires »
+− Les particuliers « locataires »
 
 La mesure les impactera et permettra notamment de réduire la précarité énergétique, augmenter le confort et améliorer la qualité de l’air intérieur de leur logement. Au niveau de la facture énergétique, la mesure permettrait de la réduire de 25%, soit une réduction de la facture énergétique à l’échelle du ménage de l’ordre de 400€ par an (logement collectif) à 600 € par an (maison individuelle). A l’échelle globale, la mesure permettrait un gain annuel de 600 M € par an (voir partie 4.2 pour les détails et les hypothèses de calcul).
 
@@ -8225,7 +8225,7 @@ D’après les données de la base DPE redressée et du modèle Enerter, la cons
 
 L’impact serait alors le suivant (par an) :
 
- L’économie d’énergie estimée serait de 10 TWh (exprimée en énergie finale) ;  Les émissions de gaz à effet de serre évitées seraient de l’ordre de 2 Mt CO2.
+− L’économie d’énergie estimée serait de 10 TWh (exprimée en énergie finale) ; − Les émissions de gaz à effet de serre évitées seraient de l’ordre de 2 Mt CO2.
 
 368
 
@@ -8329,9 +8329,9 @@ En capitalisant sur l’expérience du réseau FAIRE et le déploiement du progr
 
 La mesure reprend majoritairement la proposition de la Convention citoyenne pour le climat, toutefois quelques éléments n’ont pas été retenus :
 
-####  L’obligation d’avoir au moins un guichet par EPCI : La proposition de la convention
+#### − L’obligation d’avoir au moins un guichet par EPCI : La proposition de la convention
 
-citoyenne vise à assurer une couverture totale du territoire par le service public. Cet objectif est partagé dans le cadre du déploiement du programme CEE « SARE », qui vise une contractualisation avec l’ensemble des régions métropolitaine d’ici fin 2020 de manière à couvrir l’ensemble du territoire et à supprimer ainsi, à terme, les « zones blanches ». Le projet de texte propose de renforcer le maillage à l’échelle des EPCI sans toutefois l’imposer. En effet, il semble nécessaire de permettre aux collectivités territoriales d’organiser les modalités de déploiement du SPPEH en fonction des besoins de leur territoire. Dans certains cas, le niveau pertinent de couverture pourrait être l’échelon départemental.  L’énumération des différents actes composant l’accompagnement : La proposition
+citoyenne vise à assurer une couverture totale du territoire par le service public. Cet objectif est partagé dans le cadre du déploiement du programme CEE « SARE », qui vise une contractualisation avec l’ensemble des régions métropolitaine d’ici fin 2020 de manière à couvrir l’ensemble du territoire et à supprimer ainsi, à terme, les « zones blanches ». Le projet de texte propose de renforcer le maillage à l’échelle des EPCI sans toutefois l’imposer. En effet, il semble nécessaire de permettre aux collectivités territoriales d’organiser les modalités de déploiement du SPPEH en fonction des besoins de leur territoire. Dans certains cas, le niveau pertinent de couverture pourrait être l’échelon départemental. − L’énumération des différents actes composant l’accompagnement : La proposition
 
 initiale des citoyens prévoit une énumération des différents actes qui définissent la notion d’« accompagnement ». L’objectif est d’offrir aux ménages un service plus complet. Ce but est partagé par le présent projet de texte, puisqu’il est prévu de rendre obligatoire, en plus de l’information et du conseil, l’acte d’accompagnement sur l’ensemble du territoire.
 
@@ -8339,7 +8339,7 @@ initiale des citoyens prévoit une énumération des différents actes qui défi
 
 <!-- p. 374 -->
 
-Toutefois, il est proposé de ne pas retenir une énumération très détaillée afin de privilégier une définition généraliste. En effet, la définition de l’accompagnement est précisée dans le cadre du programme « SARE », dans un guide des actes métiers, mis à jour régulièrement. L’offre d’accompagnement y est réalisée est précisée à travers 3 actes (accompagnement des ménages de 1er niveau, accompagnement des ménages avec suivi des travaux, prestation de maitrise d’œuvre). L’adoption d’une définition plus généraliste permet de donner plus de souplesse aux collectivités territoriales pour définir l’offre de service de leurs guichets et de l’adapter aux besoins de leur territoire.  L’obligation de demander une participation financière des ménages pour cofinancer la mission d’accompagnement : La formulation proposée permet de réaffirmer la gratuité du service pour les actes d’information et de conseil.  Toutefois, il est proposé de ne pas transcrire l’obligation de demander un financement par les ménages de l’acte d’accompagnement. En effet, les collectivités territoriales définissent librement les modalités de déploiement de leur offre de service d’accompagnement. Cette obligation de participation proposée par les citoyens pourrait mettre en difficulté les dispositifs déployés jusqu’alors, puisqu’une très grande partie des territoires proposent une prestation d’accompagnement gratuite. Globalement, cette évolution risquerait de désinciter les ménages à faire appel au réseau FAIRE. La convention a proposé que la réalisation d’audits énergétiques soit une prestation gratuite. Ce point n’a pas été retenu dans le texte proposé car la réalisation des audits relève du secteur privé et non du service public. La diminution du reste-à-charge des ménages est donc traité par le biais des dispositifs financiers. Aujourd’hui, grâce aux aides en place, les ménages modestes et très modestes peuvent bénéficier d’audits avec un reste-à-charge très faible voire nul.  L’obligation faite aux ménages de prendre contact avec un guichet pour demander les
+Toutefois, il est proposé de ne pas retenir une énumération très détaillée afin de privilégier une définition généraliste. En effet, la définition de l’accompagnement est précisée dans le cadre du programme « SARE », dans un guide des actes métiers, mis à jour régulièrement. L’offre d’accompagnement y est réalisée est précisée à travers 3 actes (accompagnement des ménages de 1er niveau, accompagnement des ménages avec suivi des travaux, prestation de maitrise d’œuvre). L’adoption d’une définition plus généraliste permet de donner plus de souplesse aux collectivités territoriales pour définir l’offre de service de leurs guichets et de l’adapter aux besoins de leur territoire. − L’obligation de demander une participation financière des ménages pour cofinancer la mission d’accompagnement : La formulation proposée permet de réaffirmer la gratuité du service pour les actes d’information et de conseil.  Toutefois, il est proposé de ne pas transcrire l’obligation de demander un financement par les ménages de l’acte d’accompagnement. En effet, les collectivités territoriales définissent librement les modalités de déploiement de leur offre de service d’accompagnement. Cette obligation de participation proposée par les citoyens pourrait mettre en difficulté les dispositifs déployés jusqu’alors, puisqu’une très grande partie des territoires proposent une prestation d’accompagnement gratuite. Globalement, cette évolution risquerait de désinciter les ménages à faire appel au réseau FAIRE. La convention a proposé que la réalisation d’audits énergétiques soit une prestation gratuite. Ce point n’a pas été retenu dans le texte proposé car la réalisation des audits relève du secteur privé et non du service public. La diminution du reste-à-charge des ménages est donc traité par le biais des dispositifs financiers. Aujourd’hui, grâce aux aides en place, les ménages modestes et très modestes peuvent bénéficier d’audits avec un reste-à-charge très faible voire nul. − L’obligation faite aux ménages de prendre contact avec un guichet pour demander les
 
 aides à la rénovation : Cette mesure fait peser une contrainte très forte sur les ménages en cristallisant leur parcours de rénovation autour d’un entretien avec un conseiller FAIRE. D’une part, on constate que la majorité des travaux sont réalisés sans l’intervention d’un guichet. Cela traduit des besoins très inégaux en fonction des ménages et des travaux qu’ils souhaitent réaliser. Une telle obligation ralentirait très fortement le parcours des ménages, avec selon les territoires plusieurs semaines d’attente avant d’avoir un rendez-vous avec un conseilleur. De plus, cette contrainte est orthogonale aux évolutions menées pour assouplir le processus et les critères d’attribution des aides. La communication autour du réseau FAIRE a été renforcée, afin que les ménages qui sont en demande d’accompagnement puissent contacter les conseillers de leur territoire. D’autre part, l’incitation à réaliser des travaux de rénovation globale est aussi véhiculée par le biais des critères techniques qui conditionnent l’attribution des aides financières.
 
@@ -8353,7 +8353,7 @@ Le dispositif retenu renforce le cadre du service public de la performance éner
 
 Les évolutions proposées sont issues de la proposition de la Convention citoyenne pour le climat et visent à :
 
- Inscrire dans la loi le lien entre le service public et les objectifs nationaux sur l’accroissement du nombre de logements rénovés ;  Inscrire la compétence pluridisciplinaire (technique, juridique, financière et sociale) des guichets afin d’apporter une réponse aux ménages sur les différents aspects d’un projet de rénovation énergétique ;  Renforcer la place de l’EPCI comme l’échelle pertinente pour le déploiement des guichets afin d’assurer la proximité du service public avec les citoyens ;  Détailler l’offre d’information et de conseil en mettant l’accent sur la neutralité, la gratuité et la personnalisation de l’appui offert aux ménages. Dans ce cadre, l’accompagnement à la mobilisation des aides financières est mis en avant dans la description des missions ;  Généraliser et uniformiser l’offre d’accompagnement offerte par le service public : cette évolution permet de répondre positivement aux besoins des ménages qui pourront bénéficier d’un suivi renforcé dans leur parcours, alors que dans le cadre antérieur, seuls les actes d’’information et de conseil étaient généralisés  Moderniser la rédaction du cadre législatif afin de l’adapter aux terminologies,
+− Inscrire dans la loi le lien entre le service public et les objectifs nationaux sur l’accroissement du nombre de logements rénovés ; − Inscrire la compétence pluridisciplinaire (technique, juridique, financière et sociale) des guichets afin d’apporter une réponse aux ménages sur les différents aspects d’un projet de rénovation énergétique ; − Renforcer la place de l’EPCI comme l’échelle pertinente pour le déploiement des guichets afin d’assurer la proximité du service public avec les citoyens ; − Détailler l’offre d’information et de conseil en mettant l’accent sur la neutralité, la gratuité et la personnalisation de l’appui offert aux ménages. Dans ce cadre, l’accompagnement à la mobilisation des aides financières est mis en avant dans la description des missions ; − Généraliser et uniformiser l’offre d’accompagnement offerte par le service public : cette évolution permet de répondre positivement aux besoins des ménages qui pourront bénéficier d’un suivi renforcé dans leur parcours, alors que dans le cadre antérieur, seuls les actes d’’information et de conseil étaient généralisés − Moderniser la rédaction du cadre législatif afin de l’adapter aux terminologies,
 
 notamment en remplaçant « plateforme » par « guichet », afin de répondre au besoin de la lisibilité du SPPEH
 
@@ -8451,17 +8451,17 @@ Le parc immobilier français compte environ 460 000 immeubles à usage total ou 
 
 Les copropriétés peuvent être gérées par des syndics professionnels ou par des syndics bénévoles. Au 10 janvier 2021, les copropriétés immatriculées au registre des copropriétés se répartissent ainsi selon la nature des mandats de gestion :
 
- 277 834 copropriétés gérées par des syndics professionnels, soit 60% ;  30 288 copropriétés gérées par des syndics bénévoles, soit 7%  152 456 copropriétés pour lesquelles le mandat est expiré ou n’est pas déclaré ;  962 copropriétés ayant déclaré être en administration provisoire.
+− 277 834 copropriétés gérées par des syndics professionnels, soit 60% ; − 30 288 copropriétés gérées par des syndics bénévoles, soit 7% − 152 456 copropriétés pour lesquelles le mandat est expiré ou n’est pas déclaré ; − 962 copropriétés ayant déclaré être en administration provisoire.
 
 Compte-tenu des enjeux liés à la rénovation énergétique des bâtiments et au vieillissement du parc de logement, la question de l’anticipation des travaux et de leur financement apparaît cruciale pour les copropriétés, afin de prévenir des difficultés dont le coût peut être très lourd lorsqu’une copropriété a atteint un stade de dégradation trop important, aussi bien pour les copropriétaires que pour les différentes autorités publiques concernées.
 
 Publié en 2012, le rapport Braye106 indiquait que « le besoin d’intervention publique ne fera que progresser au cours des années qui viennent » et « plusieurs phénomènes se conjuguent qui sont de nature   à faire basculer bon nombre de copropriétés dans les difficultés à plus ou moins brève échéance :
 
- tout d’abord, des besoins importants en travaux dans les années à venir, et un risque accru
+− tout d’abord, des besoins importants en travaux dans les années à venir, et un risque accru
 
 de dégradation et de dépréciation d'ensembles immobiliers qui ne parviendraient pas à se mettre à niveau : les copropriétés construites entre les années 50 à 80 (un peu moins de la
 
-379 moitié du parc) nécessitent aujourd'hui des réinvestissements lourds et des travaux d'amélioration énergétique (40 à 70 milliards de travaux, selon une étude de l’Anah, pour les 10 ans à venir), cependant que les copropriétés  plus anciennes rencontrent elles aussi des problèmes d'obsolescence technique ;  des enjeux sociaux, notamment dans ces copropriétés fragiles les plus concernées par les enjeux techniques : les anciens copropriétaires sont remplacés par de nouveaux dont les moyens sont moindres, notamment des accédants dont le niveau d'endettement est à la limite du supportable, qui peuvent peiner à s'acquitter des charges courantes, et seront d'autant plus dans l'incapacité de faire face à des dépenses de travaux ;  un modèle juridique et un mode de fonctionnement qui sont essentiellement bâtis pour
+379 moitié du parc) nécessitent aujourd'hui des réinvestissements lourds et des travaux d'amélioration énergétique (40 à 70 milliards de travaux, selon une étude de l’Anah, pour les 10 ans à venir), cependant que les copropriétés  plus anciennes rencontrent elles aussi des problèmes d'obsolescence technique ; − des enjeux sociaux, notamment dans ces copropriétés fragiles les plus concernées par les enjeux techniques : les anciens copropriétaires sont remplacés par de nouveaux dont les moyens sont moindres, notamment des accédants dont le niveau d'endettement est à la limite du supportable, qui peuvent peiner à s'acquitter des charges courantes, et seront d'autant plus dans l'incapacité de faire face à des dépenses de travaux ; − un modèle juridique et un mode de fonctionnement qui sont essentiellement bâtis pour
 
 [^104]: 104 Données issues du Registre national des copropriétés au 20 décembre 2020 : 458 835 copropriétés à usage total ou partiel d’habitation
 
@@ -8475,7 +8475,7 @@ accomplir des tâches de gestion courante sur des immeubles en assez bon état e
 
 Pour faciliter la réalisation de travaux dans les copropriétés et en anticiper le financement, la loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové (loi ALUR) a mis en place un dispositif à destination des immeubles en copropriété à usage total ou partiel d’habitation, qui repose sur 3 instruments :
 
- un diagnostic technique global, document d’information générale sur la situation de l’immeuble, dont la réalisation est une faculté ;  un plan pluriannuel de travaux, document de programmation des travaux dans le temps, dont la réalisation est également facultative ;  un fonds de travaux obligatoire, destiné au financement des travaux de la copropriété.
+− un diagnostic technique global, document d’information générale sur la situation de l’immeuble, dont la réalisation est une faculté ; − un plan pluriannuel de travaux, document de programmation des travaux dans le temps, dont la réalisation est également facultative ; − un fonds de travaux obligatoire, destiné au financement des travaux de la copropriété.
 
 Le diagnostic technique global, dont la réalisation est votée à la majorité simple (majorité des voix des copropriétaires présents, représentés ou votant par correspondance – article 24 de la loi du 10 juillet 1965), comporte ainsi quatre volets : un relatif aux parties communes et équipements communs, un état de la situation au regard des obligations légales et réglementaires au titre de la construction et de l’habitation, une analyse des améliorations possibles de la gestion technique et patrimoniale de l’immeuble et un diagnostic de performance. Il fait également apparaître une évaluation sommaire du coût et une liste des travaux nécessaires à la conservation de l'immeuble, en précisant notamment ceux qui doivent être menés dans les dix prochaines années.
 
@@ -8579,15 +8579,15 @@ Si, à la différence du diagnostic technique global et du plan pluriannuel de t
 
 Les données issues du registre des copropriétés au 20 décembre 2020 montrent que sur les 458 835 copropriétés immatriculées :
 
- 258 763 copropriétés ont déclaré un fonds de travaux d'un montant supérieur à 0€
+− 258 763 copropriétés ont déclaré un fonds de travaux d'un montant supérieur à 0€
 
-(56%) ;  124 145 ont déclaré un fonds de travaux d'un montant de 0€ (27%) ;  75 926 copropriétés (17%) n'ont pas renseigné cette donnée, facultative lors d'une
+(56%) ; − 124 145 ont déclaré un fonds de travaux d'un montant de 0€ (27%) ; − 75 926 copropriétés (17%) n'ont pas renseigné cette donnée, facultative lors d'une
 
 immatriculation faite par le notaire (immatriculation d'office ou nouvelle copropriété), obligatoire lors de la mise à jour annuelle.
 
 ##### Concernant les 179 471 copropriétés de moins de 10 lots principaux (fonds de travaux non obligatoire) :
 
- 61 220 (34%) ont déclaré un fonds de travaux supérieur à 0€ ;  60 862 (34%) ont déclaré un fonds de travaux d'un montant de 0€ ;  57 389 (32%) n'ont pas renseigné cette donnée.
+− 61 220 (34%) ont déclaré un fonds de travaux supérieur à 0€ ; − 60 862 (34%) ont déclaré un fonds de travaux d'un montant de 0€ ; − 57 389 (32%) n'ont pas renseigné cette donnée.
 
 La réalisation d’un DTG comprend plusieurs phases : l’inspection sur site, l’analyse réglementaire, l’établissement d’un rapport (comprenant une liste des travaux à effectuer et un chiffrage sommaire) et la présentation du DTG devant l’assemblée générale).
 
@@ -8599,15 +8599,15 @@ La réalisation d’un DTG comprend plusieurs phases : l’inspection sur site, 
 
 ##### Concernant les 224 042 copropriétés de 10 à 49 lots principaux :
 
- 157 911 (70%) ont déclaré un fonds de travaux supérieur à 0€ ;  51 363 (23%) ont déclaré un fonds de travaux d'un montant de 0€ ;  14 768 (7%) n'ont pas renseigné cette donnée.
+− 157 911 (70%) ont déclaré un fonds de travaux supérieur à 0€ ; − 51 363 (23%) ont déclaré un fonds de travaux d'un montant de 0€ ; − 14 768 (7%) n'ont pas renseigné cette donnée.
 
 ##### Concernant les 52 025 copropriétés de 50 à 199 lots principaux :
 
- 37 130 (71%) ont déclaré un fonds de travaux supérieur à 0€ ;  11 249 (22%) ont déclaré un fonds de travaux d'un montant de 0€ ;  3 646 (7%) n'ont pas renseigné cette donnée.
+− 37 130 (71%) ont déclaré un fonds de travaux supérieur à 0€ ; − 11 249 (22%) ont déclaré un fonds de travaux d'un montant de 0€ ; − 3 646 (7%) n'ont pas renseigné cette donnée.
 
 ##### Concernant les 3 296 copropriétés de 200 lots principaux et plus :
 
- 2 502 (76%) ont déclaré un fonds de travaux supérieur à 0€ ;  671 (20%) ont déclaré un fonds de travaux d'un montant de 0€ ;  123 (4%) n'ont pas renseigné cette donnée.
+− 2 502 (76%) ont déclaré un fonds de travaux supérieur à 0€ ; − 671 (20%) ont déclaré un fonds de travaux d'un montant de 0€ ; − 123 (4%) n'ont pas renseigné cette donnée.
 
 #### 2.2. OBJECTIFS POURSUIVIS
 
@@ -8663,7 +8663,7 @@ Outre ces travaux, ce projet de plan précise le coût estimatif des travaux et 
 
 L’ensemble des questions qui aboutissent à la réalisation des travaux sont soumises à l’approbation des copropriétaires réunis en assemblée générale et relèvent de majorités différentes au regard de l’impact qu’elles ont :
 
- les modalités d’élaboration du projet de plan pluriannuel de travaux relèvent de la majorité simple (majorité des voix des copropriétaires présents, représentés ou ayant voté par correspondance) ;  l’adoption du plan relève de la majorité absolue (majorité des voix de tous les copropriétaires) ;  les travaux sont adoptés selon la majorité qui leur est applicable, en fonction de leur
+− les modalités d’élaboration du projet de plan pluriannuel de travaux relèvent de la majorité simple (majorité des voix des copropriétaires présents, représentés ou ayant voté par correspondance) ; − l’adoption du plan relève de la majorité absolue (majorité des voix de tous les copropriétaires) ; − les travaux sont adoptés selon la majorité qui leur est applicable, en fonction de leur
 
 nature.
 
@@ -8679,7 +8679,7 @@ De surcroît, lorsque les copropriétaires décident lors d’une assemblée gé
 
 Enfin, une suspension de la cotisation est possible par un vote de l’assemblée générale lorsque son montant atteint un certain seuil :
 
- en l’absence de plan pluriannuel de travaux adopté : dès que le montant du fonds de travaux atteint un montant qui excède celui du budget prévisionnel ;  si un plan a été adopté : lorsque le montant du fonds de travaux excède 50 % du montant
+− en l’absence de plan pluriannuel de travaux adopté : dès que le montant du fonds de travaux atteint un montant qui excède celui du budget prévisionnel ; − si un plan a été adopté : lorsque le montant du fonds de travaux excède 50 % du montant
 
 des travaux prévus par le plan adopté et le montant du budget prévisionnel.
 
@@ -8705,9 +8705,9 @@ Deux catégories d’entreprises sont concernées : les entreprises assurant la 
 
 Pour les gestionnaires et administrateurs de copropriété, le syndic devra assumer tout ou partie des missions suivantes :
 
- mettre à l’ordre du jour de l’assemblée générale les modalités de réalisation du projet de plan pluriannuel de travaux ;
+− mettre à l’ordre du jour de l’assemblée générale les modalités de réalisation du projet de plan pluriannuel de travaux ;
 
- mettre à l’ordre du jour de l’assemblée générale l’adoption d’un plan pluriannuel de travaux et exécuter le cas échéant les décisions qui en résultent.
+− mettre à l’ordre du jour de l’assemblée générale l’adoption d’un plan pluriannuel de travaux et exécuter le cas échéant les décisions qui en résultent.
 
 La mise à l’ordre du jour de la réalisation d’un projet de plan pluriannuel de travaux, de son adoption ultérieure par l’assemblée générale, de la réalisation effective des travaux subséquents, ne relève pas d’une charge nouvelle pour le syndic de copropriété mais d’un ordonnancement et d’une régulation de l’obligation qui lui incombe de pourvoir à l’entretien de l’immeuble. De plus, l’exécution des décisions de l’assemblée générale, en aval de l’adoption éventuelle d’un plan, est une charge essentiellement relative et contingente de l’état de l’immeuble et des décisions de la copropriété, sans lien avec les mesures présentées. Le suivi de travaux donne en toute hypothèse lieu à la fixation conventionnelle d’honoraires spécifiques de nature à pallier la charge induite par la mesure. Dès lors, la commande d’un projet de plan et la communication du projet de plan aux copropriétaires en amont d’une assemblée générale peuvent être considérées comme les seules charges inhérentes à la mesure : mais elles relèvent de la mission générale de gestion et d’administration du syndic de copropriété et n’impliquent pas de travaux de conception ou de suivi accrus au regard des mécanismes existants.
 
@@ -8729,9 +8729,9 @@ S'agissant d'un document nouveau, cette évaluation n'est pas aisée, d’autant
 
 En toute hypothèse, le projet de plan pluriannuel de travaux devra :
 
- être établi par une personne disposant de compétences requises pour l’établissement du
+− être établi par une personne disposant de compétences requises pour l’établissement du
 
-DTG mentionné à l’article L. 731-1 du code de la construction et de l’habitation ;  comporter une liste de travaux, leur hiérarchisation, une estimation du montant de leur coût
+DTG mentionné à l’article L. 731-1 du code de la construction et de l’habitation ; − comporter une liste de travaux, leur hiérarchisation, une estimation du montant de leur coût
 
 et un échéancier sur 10 années.
 
@@ -8844,11 +8844,11 @@ Afin de réguler dans le temps les obligations nouvelles, notamment celle liée 
 
 Ainsi, le présent article entrera en vigueur :
 
- Le 1er janvier 2023, pour les copropriétés comprenant plus de 200 lots à usage de logements, de bureaux ou de commerces ;  Le 1er janvier 2024, pour les copropriétés comprenant un nombre de lots à usage de logements, de bureaux ou de commerces compris entre 51 et 200 ;  Le 1er janvier 2025, pour les copropriétés comprenant moins de 51 lots à usage de
+− Le 1er janvier 2023, pour les copropriétés comprenant plus de 200 lots à usage de logements, de bureaux ou de commerces ; − Le 1er janvier 2024, pour les copropriétés comprenant un nombre de lots à usage de logements, de bureaux ou de commerces compris entre 51 et 200 ; − Le 1er janvier 2025, pour les copropriétés comprenant moins de 51 lots à usage de
 
 logements, de bureaux ou de commerces. Par exception, il s’agira du :
 
-  Le 1er janvier 2024 lorsque le syndicat des copropriétaires comprend plus de 200
+−  Le 1er janvier 2024 lorsque le syndicat des copropriétaires comprend plus de 200
 
 lots à usage de logements, de bureaux ou de commerces ;
 
@@ -8856,7 +8856,7 @@ lots à usage de logements, de bureaux ou de commerces ;
 
 <!-- p. 395 -->
 
- Le 1er janvier 2025 lorsque le syndicat des copropriétaires comprend un nombre de lots à usage de logements, de bureaux ou de commerces compris entre 51 et 200 ;  Le 1er janvier 2026 lorsque le syndicat des copropriétaires comprend au plus 50 lots
+− Le 1er janvier 2025 lorsque le syndicat des copropriétaires comprend un nombre de lots à usage de logements, de bureaux ou de commerces compris entre 51 et 200 ; − Le 1er janvier 2026 lorsque le syndicat des copropriétaires comprend au plus 50 lots
 
 à usage de logements, de bureaux ou de commerces.
 
@@ -8888,7 +8888,7 @@ La liste des dépenses du syndicat pour travaux qui ne sont pas comprises dans l
 
 Les dispositions du domaine de la loi faisant intervenir explicitement un niveau de performance énergétique se réfèrent dans le droit actuel au seuil de 330 kWh/m2/an en énergie primaire correspondant à la limite actuelle du diagnostic de performance énergétique (DPE) entre les étiquettes E et F qualifiant un logement à consommation énergétique excessive, plus couramment dénommé « passoire thermique ». Les dispositions les plus récentes ont été fixées par la loi n°2019-1147 du 8 novembre 2019 relative à l’énergie et au climat (LEC) qui a inscrit dans ses priorités l’éradication des « passoires thermiques » qu’elle a définies provisoirement comme les logements dont la consommation conventionnelle en énergie primaire est supérieure à 331 kWh/m2/an. La LEC soumet notamment ces logements aux mesures suivantes, d’application progressive entre 2021 et 2028 :
 
- Suppression de la possibilité de révision du loyer en cas de travaux si les travaux réalisés ne permettent pas d’atteindre la sortie de l’état de passoires thermiques, dans le cas de logements situés en zones tendues ou susceptibles de faire l’objet d’une contribution du locataire au partage des économies de charges (2021)  Obligation d’information sur l’obligation de rénovation de ces logements d’ici le 1er janvier 2028 (2022)  Obligation de réalisation d’un audit énergétique à l’occasion de toute vente ou mise en location (2022)  Définition des conséquences du non-respect de l’obligation de rénovation de ces logements à la date du 1er janvier 2028 (2023)  Obligation de rénovation de ces logements (2028)  Obligation d’information sur le non-respect de l’obligation de rénovation de ces
+− Suppression de la possibilité de révision du loyer en cas de travaux si les travaux réalisés ne permettent pas d’atteindre la sortie de l’état de passoires thermiques, dans le cas de logements situés en zones tendues ou susceptibles de faire l’objet d’une contribution du locataire au partage des économies de charges (2021) − Obligation d’information sur l’obligation de rénovation de ces logements d’ici le 1er janvier 2028 (2022) − Obligation de réalisation d’un audit énergétique à l’occasion de toute vente ou mise en location (2022) − Définition des conséquences du non-respect de l’obligation de rénovation de ces logements à la date du 1er janvier 2028 (2023) − Obligation de rénovation de ces logements (2028) − Obligation d’information sur le non-respect de l’obligation de rénovation de ces
 
 logements (2028). Dans d’autres codes et au sein de différents textes législatifs (dont loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte, loi n° 89-462 du 6 juillet 1989
 
@@ -9280,17 +9280,17 @@ L’atteinte de l’objectif en 2050 est en général l’horizon fixé, conform
 
 <!-- p. 417 -->
 
- la nécessité de communiquer et de faire prendre conscience de cette question ;
+− la nécessité de communiquer et de faire prendre conscience de cette question ;
 
- la mise en place d’outils de connaissance (SIG) suffisamment précis et homogènes sur le territoire, pour mesurer et partager l’évolution du phénomène ;
+− la mise en place d’outils de connaissance (SIG) suffisamment précis et homogènes sur le territoire, pour mesurer et partager l’évolution du phénomène ;
 
- la recherche de la densification des centres urbains, par la connaissance de la vacance et par des outils fiscaux appropriés ;
+− la recherche de la densification des centres urbains, par la connaissance de la vacance et par des outils fiscaux appropriés ;
 
- la construction de la ville sur la ville, notamment pour le développement commercial, avec des outils financiers et fiscaux appropriés ;
+− la construction de la ville sur la ville, notamment pour le développement commercial, avec des outils financiers et fiscaux appropriés ;
 
- la réutilisation des friches et l’établissement d’inventaires communicables;
+− la réutilisation des friches et l’établissement d’inventaires communicables;
 
- l’adaptation des objectifs à la diversité des territoires et des populations (territoires tendus ou détendus, urbains ou ruraux).
+− l’adaptation des objectifs à la diversité des territoires et des populations (territoires tendus ou détendus, urbains ou ruraux).
 
 Dans le cadre de ce parangonnage, le cas de l’Allemagne a été particulièrement étudié.
 
@@ -9312,9 +9312,9 @@ Des certificats d’échanges de terres sont en outre prévus pour permettre aux
 
 Afin de densifier les villes et de réduire l’artificialisation, deux principes sont arrêtés :
 
- La nécessaire densification de l’existant est mise en avant, plus que la lutte intrinsèque contre l’artificialisation.
+− La nécessaire densification de l’existant est mise en avant, plus que la lutte intrinsèque contre l’artificialisation.
 
- La règle fédérale est que sauf exception il n’y a pas de droits à construire à l’extérieur des villes. Pour faire des opérations en dehors des zones agglomérées, il faut prouver que cela ne peut se faire qu’en dehors et verser des compensations lorsque les terres agricoles sont consommées.
+− La règle fédérale est que sauf exception il n’y a pas de droits à construire à l’extérieur des villes. Pour faire des opérations en dehors des zones agglomérées, il faut prouver que cela ne peut se faire qu’en dehors et verser des compensations lorsque les terres agricoles sont consommées.
 
 Outre ce cadre général déterminé au niveau fédéral, les Länder (plus prescriptifs que le niveau régional français) définissent des stratégies, variables d’un Land à l’autre. Par exemple la Bavière a rendu le recensement des friches obligatoire, ce qui n’est pas le cas général. La mise en œuvre relève des communes. Le problème identifié est celui d’un objectif national à atteindre, mais qui ne s’impose pas autoritairement au niveau des Länder puis de leurs communes, voire des communes autonomes.
 
@@ -9356,13 +9356,13 @@ Sans que cela fasse l’objet d’une proposition rédactionnelle et d’une dis
 
 Les enquêtes menées auprès des parties prenantes ont mis en évidence que :
 
- Les acteurs plébiscitent une définition simple, appropriable par tous et notamment par les collectivités qui disposent de peu d’ingénierie. Plusieurs recommandent que cette définition de l’artificialisation facilite sa mesure, en mobilisant les données fiscales ou d’occupation des sols.
+− Les acteurs plébiscitent une définition simple, appropriable par tous et notamment par les collectivités qui disposent de peu d’ingénierie. Plusieurs recommandent que cette définition de l’artificialisation facilite sa mesure, en mobilisant les données fiscales ou d’occupation des sols.
 
- Dans le même temps, les répondants privilégient une définition qui appréhende le degré d’atteinte à la fonctionnalité des sols (régulation hydraulique, préservation de la biodiversité, fertilité agronomique, …), en s’écartant d’une logique purement binaire (sols artificialisés versus non artificialisés) ;
+− Dans le même temps, les répondants privilégient une définition qui appréhende le degré d’atteinte à la fonctionnalité des sols (régulation hydraulique, préservation de la biodiversité, fertilité agronomique, …), en s’écartant d’une logique purement binaire (sols artificialisés versus non artificialisés) ;
 
- Ils demandent également que cette définition valorise les espaces de nature en ville et les surfaces non imperméabilisées. Le règlement des PLU peut déjà définir à un « coefficient de biotope par surface » (L. 151-22 et L. 151-43 du code de l’urbanisme) en imposant que « les surfaces non imperméabilisées ou éco aménageables d'un projet représentent une proportion minimale de l'unité foncière ; le règlement précise alors les types d'espaces, construits ou non, qui peuvent entrer dans le décompte de cette surface minimale en leur affectant un coefficient qui en exprime la valeur pour l'écosystème par référence à celle d'un espace équivalent de pleine terre ».
+− Ils demandent également que cette définition valorise les espaces de nature en ville et les surfaces non imperméabilisées. Le règlement des PLU peut déjà définir à un « coefficient de biotope par surface » (L. 151-22 et L. 151-43 du code de l’urbanisme) en imposant que « les surfaces non imperméabilisées ou éco aménageables d'un projet représentent une proportion minimale de l'unité foncière ; le règlement précise alors les types d'espaces, construits ou non, qui peuvent entrer dans le décompte de cette surface minimale en leur affectant un coefficient qui en exprime la valeur pour l'écosystème par référence à celle d'un espace équivalent de pleine terre ».
 
- La majorité des acteurs recommandent la comptabilisation du bâti agricole comme des surfaces artificialisées.
+− La majorité des acteurs recommandent la comptabilisation du bâti agricole comme des surfaces artificialisées.
 
 #### 3.2. OPTION RETENUE
 
@@ -9648,17 +9648,17 @@ Dans la majorité des Etats, une loi-cadre fixe des objectifs généraux, mais l
 
 L’atteinte de l’objectif en 2050 est en général l’horizon fixé, conformément aux recommandations de la commission européenne. Les moyens de l’atteindre, communs aux pays étudiés par la mission, relèvent de la prise en compte de six leviers fondamentaux:
 
- la nécessité de communiquer et de faire prendre conscience de cette question ;
+− la nécessité de communiquer et de faire prendre conscience de cette question ;
 
- la mise en place d’outils de connaissance (SIG) suffisamment précis et homogènes sur le territoire, pour mesurer et partager l’évolution du phénomène ;
+− la mise en place d’outils de connaissance (SIG) suffisamment précis et homogènes sur le territoire, pour mesurer et partager l’évolution du phénomène ;
 
- la recherche de la densification des centres urbains, par la connaissance de la vacance et par des outils fiscaux appropriés ;
+− la recherche de la densification des centres urbains, par la connaissance de la vacance et par des outils fiscaux appropriés ;
 
- la construction de la ville sur la ville, notamment pour le développement commercial, avec des outils financiers et fiscaux appropriés ;
+− la construction de la ville sur la ville, notamment pour le développement commercial, avec des outils financiers et fiscaux appropriés ;
 
- la réutilisation des friches et l’établissement d’inventaires communicables;
+− la réutilisation des friches et l’établissement d’inventaires communicables;
 
- l’adaptation des objectifs à la diversité des territoires et des populations (territoires tendus ou détendus, urbains ou ruraux).
+− l’adaptation des objectifs à la diversité des territoires et des populations (territoires tendus ou détendus, urbains ou ruraux).
 
 Dans le cadre de ce parangonnage, le cas de l’Allemagne a été particulièrement étudié.
 
@@ -9682,7 +9682,7 @@ Des certificats d’échanges de terres sont en outre prévus pour permettre aux
 
 Afin de densifier les villes et de réduire l’artificialisation, deux principes sont arrêtés :
 
- La nécessaire densification de l’existant est mise en avant, plus que la lutte intrinsèque contre l’artificialisation.  La règle fédérale est que sauf exception il n’y a pas de droits à construire à l’extérieur
+− La nécessaire densification de l’existant est mise en avant, plus que la lutte intrinsèque contre l’artificialisation. − La règle fédérale est que sauf exception il n’y a pas de droits à construire à l’extérieur
 
 des villes. Pour faire des opérations en dehors des zones agglomérées, il faut prouver que cela ne peut se faire qu’en dehors et verser des compensations lorsque les terres agricoles sont consommées.
 
@@ -9804,7 +9804,7 @@ Sur le modèle de procédures de mise en compatibilité des documents d’urbani
 
 Sont modifiés :
 
- Les articles L 4251-1, L. 4424-9 et L. 4433-7 du code général des collectivités territoriales ;  Les articles L. 123-1, L. 141-3, L. 141-8, L. 151-5 et L. 161-3 du code de l’urbanisme.
+− Les articles L 4251-1, L. 4424-9 et L. 4433-7 du code général des collectivités territoriales ; − Les articles L. 123-1, L. 141-3, L. 141-8, L. 151-5 et L. 161-3 du code de l’urbanisme.
 
 Des dispositions réglementaires assurent l’application de cette mesure (décret en Conseil d’Etat), plus particulièrement les modifications des articles L. 4251-1 du code général des collectivités territoriales et des articles L. 141-3 et L. 161-3 du code de l’urbanisme.
 
@@ -9918,7 +9918,7 @@ La mesure s'applique au territoire métropolitain et aux régions d’outre-mer 
 
 Un décret définit les conditions et modalités d’applications de certaines dispositions de cet article sur :
 
- la fixation de la trajectoire dans le SRADDET dans les règles générales du fascicule, pour notamment en permettre la territorialisation dans l’armature régionale ;  la fixation d’objectifs de réduction dans les ScoT et dans les PLU(i) et notamment pour
+− la fixation de la trajectoire dans le SRADDET dans les règles générales du fascicule, pour notamment en permettre la territorialisation dans l’armature régionale ; − la fixation d’objectifs de réduction dans les ScoT et dans les PLU(i) et notamment pour
 
 tenir compte de la vacance et des zones déjà artificialisées disponible pour y conduire des projets.
 
@@ -9954,7 +9954,7 @@ En 2020, la Convention Citoyenne pour le Climat a proposé de limiter l’artifi
 
 Plusieurs bases de données permettent de suivre la consommation des espaces naturels, agricoles et forestiers :
 
- le CORINE Land Cover (Coordination of Information on the Environment Land Cover), base de données de l’Agence européenne de l’environnement s’appuyant sur l’interprétation de données satellitaires pour évaluer l’occupation biophysique des sols ;  le Teruti-Lucas (Utilisation du territoire - Land Use/Cover Area frame statistical Survey), base nationale fondée sur un échantillon de parcelles enquêtées sur le terrain et alimentant les statistiques européennes d’Eurostat ;  les fichiers fonciers, correspondant aux données fiscales cadastrées, qui enregistrent les
+− le CORINE Land Cover (Coordination of Information on the Environment Land Cover), base de données de l’Agence européenne de l’environnement s’appuyant sur l’interprétation de données satellitaires pour évaluer l’occupation biophysique des sols ; − le Teruti-Lucas (Utilisation du territoire - Land Use/Cover Area frame statistical Survey), base nationale fondée sur un échantillon de parcelles enquêtées sur le terrain et alimentant les statistiques européennes d’Eurostat ; − les fichiers fonciers, correspondant aux données fiscales cadastrées, qui enregistrent les
 
 changements d’usage des sols, en particulier le passage d’un espace naturel, agricole ou forestier en terrain à bâtir.
 
@@ -10362,7 +10362,7 @@ Afin d’inverser ce phénomène, la France s’est fixé un objectif de « zér
 
 En parallèle, et sous l’impulsion de la convention citoyenne pour le climat, il apparait comme une évidence que la réorientation structurelle de notre modèle de développement et d’aménagement constitue un élément essentiel de sortie de la crise actuelle, et doit se faire également dans l’intérêt des générations futures. Elle doit viser la sobriété au sens large, y compris dans nos modes de consommation. L’aménagement commercial est actuellement régi par les articles L 750-1 à L 752-27 du code de commerce. Dans cette perspective, il est proposé par cette loi de modifier deux articles essentiels de cette section :
 
- l’article L 750-1, qui définit les objectifs auquel se doit de répondre la politique d’aménagement commercial ;  l’article L 752-6, qui détaille l’ensemble des critères évalués préalablement à la
+− l’article L 750-1, qui définit les objectifs auquel se doit de répondre la politique d’aménagement commercial ; − l’article L 752-6, qui détaille l’ensemble des critères évalués préalablement à la
 
 délivrance d’une autorisation d’exploitation commerciale (AEC). Ces éléments sont aujourd’hui évalués sur la base de 3 piliers principaux : le respect de l’aménagement du territoire, la prise en compte d’aspects liés au développement durable dans les projets et la protection du consommateur .
 
@@ -10418,7 +10418,7 @@ D’autre part, la proposition formulée est susceptible, telle que rédigée, d
 
 Une telle mesure a certes pour effet de limiter l’artificialisation de surfaces nouvelles pour la création de nouveaux commerces en périphérie, lorsque la densité commerciale dans la zone de chalandise est suffisante. Cependant :
 
- elle permet de justifier de nouvelles artificialisations en périphérie dans les secteurs où la densité commerciale est inférieure à la moyenne nationale, soit plutôt en zones détendues, sans tenir compte des besoins réels dans ces zones ;  elle ne s’intéresse pas à l’existence ou non d’une forte vacance commerciale, ce qui pourrait
+− elle permet de justifier de nouvelles artificialisations en périphérie dans les secteurs où la densité commerciale est inférieure à la moyenne nationale, soit plutôt en zones détendues, sans tenir compte des besoins réels dans ces zones ; − elle ne s’intéresse pas à l’existence ou non d’une forte vacance commerciale, ce qui pourrait
 
 conduire à l’installation de nouveaux commerces artificialisants en périphérie, alors même que de nombreux locaux commerciaux vacants en centre-ville auraient pu permettre de répondre à la demande des consommateurs.
 
@@ -10482,7 +10482,7 @@ Sans remettre en cause le principe de l’autorisation –  l’autorisation d�
 
 Toutefois, en présence d’une artificialisation modeste (ou compensée), des dérogations sont prévues, au nom du principe de réalité :
 
- le bilan coût/avantage d’un projet est positif si, au prix d’une artificialisation modeste, sont opportunément satisfaits d’autres objectifs d’intérêt général, en particulier en termes de revitalisation de territoire, de diversification de l’offre, d’accessibilité ;  il importe de ne pas fausser le jeu, libre et loyal, de la concurrence en accordant un avantage
+− le bilan coût/avantage d’un projet est positif si, au prix d’une artificialisation modeste, sont opportunément satisfaits d’autres objectifs d’intérêt général, en particulier en termes de revitalisation de territoire, de diversification de l’offre, d’accessibilité ; − il importe de ne pas fausser le jeu, libre et loyal, de la concurrence en accordant un avantage
 
 absolu, et injustifié, aux opérateurs économiques déjà en place et aux propriétaires des parcelles déjà artificialisées, seules susceptibles d’accueillir de nouveaux projets.
 
@@ -10508,13 +10508,13 @@ La CJUE admet néanmoins des « restrictions à la liberté d’établissement q
 
 Les principaux indicateurs économiques concernant les centres commerciaux sont les suivants140 :
 
- Investissements : 2,2 milliards € /an141 ;
+− Investissements : 2,2 milliards € /an141 ;
 
- Emplois : 100 000 emplois / an dont 14 000 pour la phase de construction et 86 000 pour la
+− Emplois : 100 000 emplois / an dont 14 000 pour la phase de construction et 86 000 pour la
 
 phase d’exploitation ;
 
- Fiscalité : 1 400 €/m²/an, soit pour les créations de centres commerciaux en 2016, 737 M€
+− Fiscalité : 1 400 €/m²/an, soit pour les créations de centres commerciaux en 2016, 737 M€
 
 de taxes et impôts générés142.
 
@@ -10556,7 +10556,7 @@ Les dossiers examinés en Commission Nationale d’Aménagement Commercial (CNAC
 
 Le ralentissement des créations d’ensembles commerciaux en artificialisation pourrait être compensé par un transfert de projets vers des zones commerciales en réhabilitation ou en construction dans des zones artificialisées, génératrices de forte valeur ajoutée et d’emplois, limitant ainsi l’impact sur les rentrées fiscales applicables à ce secteur économique.
 
- Les restrictions entraînées par le projet de mesure vont complexifier les modalités
+− Les restrictions entraînées par le projet de mesure vont complexifier les modalités
 
 d’établissement ou d’évolution, pour les acteurs économiques du secteur, des ensembles commerciaux, le critère d’absence d’artificialisation nouvelle des sols devenant désormais un véritable « pivot » de la procédure d’autorisation d’exploitation commerciale ;
 
@@ -10568,7 +10568,7 @@ Ce critère n’empêchera pas la construction mais aura un impact sur les modal
 
 Selon le type de projet envisagé, d’autres surcoûts sont potentiellement à prévoir :
 
- Une construction sur plusieurs étages (plus économe en espace et donc moins artificialisante au sol qu’une construction de plain-pied) multiplie par deux le coût dédié à la construction de l’ensemble commercial (renforts des structures etc.) ;  Une construction d’un parking en superstructure par rapport à un parking de plein air multiplie par 3 le coût dédié à ce poste de dépense ; il est multiplié par cinq pour une construction en souterrain ;  Des éventuels coûts de « libération » du terrain (éviction et relogement éventuel,
+− Une construction sur plusieurs étages (plus économe en espace et donc moins artificialisante au sol qu’une construction de plain-pied) multiplie par deux le coût dédié à la construction de l’ensemble commercial (renforts des structures etc.) ; − Une construction d’un parking en superstructure par rapport à un parking de plein air multiplie par 3 le coût dédié à ce poste de dépense ; il est multiplié par cinq pour une construction en souterrain ; − Des éventuels coûts de « libération » du terrain (éviction et relogement éventuel,
 
 démolition).
 
@@ -10584,7 +10584,7 @@ Le service instructeur au niveau départemental devra intégrer la nouvelle hié
 
 L’impact social de la mesure est difficilement mesurable :
 
- le solde net d’emplois dans le secteur du commerce prend en compte la potentielle baisse
+− le solde net d’emplois dans le secteur du commerce prend en compte la potentielle baisse
 
 de projets commerciaux en périphérie et la préservation ou l’accroissement de l’emploi dans les commerces existants notamment en centre-ville et s’avère difficile à quantifier.
 
@@ -10592,7 +10592,7 @@ de projets commerciaux en périphérie et la préservation ou l’accroissement 
 
 <!-- p. 482 -->
 
- les emplois indirects, notamment dans le secteur du BTP, seraient également impactés si le
+− les emplois indirects, notamment dans le secteur du BTP, seraient également impactés si le
 
 nombre de chantiers diminuait. A contrario, les chantiers de réhabilitation, rénovation et construction de centres commerciaux sur sols déjà artificialisés sera en augmentation et une grande partie des 20 à 30% des surcoûts estimés pour les 90 à 80 % de des projets subsistants se traduira au contraire en emplois supplémentaires. Le solde net des emplois du BTP et des emplois connexes issu de cette mesure est donc lui aussi difficile à estimer.
 
@@ -10946,7 +10946,7 @@ Il est prévu un décret en Conseil d’Etat pour préciser les conditions d’a
 
 La Convention Citoyenne sur le Climat a abouti à une proposition d’un ensemble de mesures législatives en particulier sur la thématique du logement. La Convention a souhaité que soit évalué le potentiel de réversibilité et d’évolution des bâtiments à travers deux axes : la réversibilité et l’évolution d'un bâtiment préalablement à sa démolition, et celles liées à sa potentielle transformation future. Cette mesure a pour objectif principal de réduire le nombre de démolitions, très fortement génératrices de déchets, au profit de rénovations qui permettent d’utiliser l’existant plutôt que de construire des bâtiments neufs. Cette mesure aura plusieurs impacts sur l’environnement, en particulier en matière de gestion des déchets en favorisant la transition d’une économie linéaire vers une économie circulaire. Elle permettra notamment :
 
- De réduire la quantité de déchets de démolition générés ;  D’augmenter la valorisation des produits et matériaux de construction en favorisant leur réutilisation et leur recyclage dans des projets de rénovation ;  De réduire la consommation de matière première pour la construction neuve de
+− De réduire la quantité de déchets de démolition générés ; − D’augmenter la valorisation des produits et matériaux de construction en favorisant leur réutilisation et leur recyclage dans des projets de rénovation ; − De réduire la consommation de matière première pour la construction neuve de
 
 bâtiment.
 
@@ -10988,7 +10988,7 @@ L’objectif de cette mesure est de fournir aux maîtres d’ouvrage un outil d�
 
 L’objectif se décline à la fois pour les bâtiments neufs et existants :
 
- D’une part, la mesure permet d’imposer une étude du potentiel de réversibilité et d’évolution des bâtiments existants avant toute opération de démolition ou de réhabilitation significative en vue d’éviter dans la mesure du possible certains travaux de démolition et de faciliter le réemploi des matériaux, des éléments de structure… ;  Ensuite, la mesure permet d’imposer une étude du potentiel de réversibilité et
+• D’une part, la mesure permet d’imposer une étude du potentiel de réversibilité et d’évolution des bâtiments existants avant toute opération de démolition ou de réhabilitation significative en vue d’éviter dans la mesure du possible certains travaux de démolition et de faciliter le réemploi des matériaux, des éléments de structure… ; • Ensuite, la mesure permet d’imposer une étude du potentiel de réversibilité et
 
 d’évolution lors de la construction de certaines catégories de bâtiments neufs afin d’identifier les solutions de changements d’usage possibles, de modification des volumes, et ce sur la base des techniques constructives choisies.
 
@@ -11126,7 +11126,7 @@ Cette mesure favorisera également la transition d’une économie linéaire ver
 
 La présente mesure nécessitera la consultation obligatoire des instances compétentes, en particulier :
 
- le Conseil Supérieur de la Construction et de l’Efficacité Energétique (CSCEE) ;  le Conseil National d’Evaluation des Normes (au titre du contrôle réglementaire CRC qui
+− le Conseil Supérieur de la Construction et de l’Efficacité Energétique (CSCEE) ; − le Conseil National d’Evaluation des Normes (au titre du contrôle réglementaire CRC qui
 
 peut être exercé les collectivités territoriales).
 
@@ -11156,11 +11156,11 @@ Cette mesure nécessitera plusieurs décrets d’application pour évaluer le po
 
 Un décret en Conseil d’Etat sera nécessaire pour déterminer :
 
- Le périmètre des opérations de construction neuve concernées par la mesure ;  Le contenu de l’attestation remise au maître d’ouvrage ;  Les compétences des personnes en charge de la réalisation de l’étude de réversibilité et d’évolution ;  Les modalités de transmission de l’attestation au ministre chargé de la construction.
+− Le périmètre des opérations de construction neuve concernées par la mesure ; − Le contenu de l’attestation remise au maître d’ouvrage ; − Les compétences des personnes en charge de la réalisation de l’étude de réversibilité et d’évolution ; − Les modalités de transmission de l’attestation au ministre chargé de la construction.
 
 Pour l’obligation d’évaluer le potentiel de réversibilité de bâtiments avant toute démolition, un décret sera nécessaire pour déterminer :
 
- Le contenu de l’étude du potentiel de réversibilité et d’évolution ;  Les compétences des personnes physiques ou morales en charge de sa réalisation.
+− Le contenu de l’étude du potentiel de réversibilité et d’évolution ; − Les compétences des personnes physiques ou morales en charge de sa réalisation.
 
 510
 
@@ -11248,7 +11248,7 @@ Le bon fonctionnement des écosystèmes français contribue à préserver les b�
 
 La stratégie nationale 2030 pour les aires protégées, qui concerne à la fois le milieu terrestre et le milieu marin, succède aux stratégies précédentes en matière d’aires protégées :
 
- la stratégie de création des aires protégées terrestres (SCAP) dont l’élaboration et la
+− la stratégie de création des aires protégées terrestres (SCAP) dont l’élaboration et la
 
 mise en œuvre constituaient une des mesures prioritaires du Grenelle de l'Environnement, définie par la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l'environnement (art.23) ;
 
@@ -11256,7 +11256,7 @@ mise en œuvre constituaient une des mesures prioritaires du Grenelle de l'Envir
 
 <!-- p. 516 -->
 
- la dernière version de la stratégie de création et de gestion des aires marines protégées
+− la dernière version de la stratégie de création et de gestion des aires marines protégées
 
 (SGAMP) a été élaborée en 2015. La loi n° 2006-436 du 14 avril 2006 relative aux parcs nationaux, aux parcs naturels marins et aux parcs naturels régionaux définit six catégories d’aires marines protégées et l’arrêté du 3 juin 2011 portant identification des catégories d'aires marines protégées entrant dans le champ de compétence de l'Agence des aires marines protégées complète la liste des aires marines protégées.
 
@@ -11446,17 +11446,17 @@ Depuis la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la 
 
 Les espaces naturels sensibles ont pour objectifs :
 
- de préserver la qualité de sites, des paysages, des milieux naturels et des champs d’expansion des crues et d’assurer la sauvegarde des habitats naturels ;  d’être aménagés pour être ouverts au public, sauf exception justifiée par la fragilité du
+− de préserver la qualité de sites, des paysages, des milieux naturels et des champs d’expansion des crues et d’assurer la sauvegarde des habitats naturels ; − d’être aménagés pour être ouverts au public, sauf exception justifiée par la fragilité du
 
 milieu naturel. L’ouverture d’un ENS au public peut en effet être limitée dans le temps sur tout ou partie de l’espace, voire être exclue, en fonction des capacités d’accueil et de la sensibilité des milieux ou des risques encourus par les usagers. Pour parvenir à remplir ces deux objectifs, les ENS sont entretenus en régie directe ou en délégation à d’autres acteurs. Ils répondent ainsi, localement, aux enjeux nationaux de préservation de la biodiversité et des écosystèmes.
 
 La nature d’un ENS est précisée par chaque Conseil départemental en fonction de ses caractéristiques territoriales et des critères qu’il se fixe. Généralement, les ENS sont des espaces susceptibles :
 
- de présenter un fort intérêt ou une fonction biologique et/ou paysagère ;  d’être fragiles et/ou menacés et devant de ce fait être préservés ;  de faire l’objet de mesures de protection et de gestion ;  d’être des lieux de découverte des richesses naturelles.
+− de présenter un fort intérêt ou une fonction biologique et/ou paysagère ; − d’être fragiles et/ou menacés et devant de ce fait être préservés ; − de faire l’objet de mesures de protection et de gestion ; − d’être des lieux de découverte des richesses naturelles.
 
 D’après l’assemblée des départements de France, la politique des espaces naturels sensibles concernait en 2015 :
 
- 99 départements ;  4 300 sites
+− 99 départements ; − 4 300 sites
 
 525
 
@@ -11488,9 +11488,9 @@ Le droit de préemption dans les espaces naturels sensibles est un outil qui a f
 
 Voici deux exemples illustrant l’efficacité du droit de préemption au titre de la politique des espaces naturels sensibles, telle qu’elle est poursuivie par le Conservatoire du littoral :
 
- sur le site du Conservatoire du littoral des Dunes et Marais de St Eloi créé en 2010 dans le
+− sur le site du Conservatoire du littoral des Dunes et Marais de St Eloi créé en 2010 dans le
 
-Morbihan, 6 opérations successives de préemption au titre des espaces naturels sensibles ont été réalisées entre 2010 et 2017. Une dernière acquisition foncière intervenue en 2019 par voie de préemption a permis de protéger 21 ha d’un seul tenant (ce qui est très rare en Bretagne). Cette opération a permis la protection du cœur du site, une zone humide essentielle à l’équilibre hydrologique du secteur où est maintenu un exploitant agricole pratiquant l’élevage extensif ;  sur le site du Cap d’Ailly créé en 1998 en Seine Maritime, 10 opérations successives de préemption ont été menées en 13 ans. Une dernière transaction, effectuée en 2019 a permis de protéger 18 ha d’un seul tenant (ce qui est très rare dans ce secteur) et la mise en œuvre du plan de gestion en faveur de l’accueil du public à proximité de la plage.  un outil contractuel : les conventions de gestion
+Morbihan, 6 opérations successives de préemption au titre des espaces naturels sensibles ont été réalisées entre 2010 et 2017. Une dernière acquisition foncière intervenue en 2019 par voie de préemption a permis de protéger 21 ha d’un seul tenant (ce qui est très rare en Bretagne). Cette opération a permis la protection du cœur du site, une zone humide essentielle à l’équilibre hydrologique du secteur où est maintenu un exploitant agricole pratiquant l’élevage extensif ; − sur le site du Cap d’Ailly créé en 1998 en Seine Maritime, 10 opérations successives de préemption ont été menées en 13 ans. Une dernière transaction, effectuée en 2019 a permis de protéger 18 ha d’un seul tenant (ce qui est très rare dans ce secteur) et la mise en œuvre du plan de gestion en faveur de l’accueil du public à proximité de la plage. − un outil contractuel : les conventions de gestion
 
 Le Conseil départemental peut passer des conventions avec des propriétaires publics ou privés en vue de l’ouverture au public. En tant que propriétaire, il peut passer des conventions d’usage avec des acteurs du territoire en charge de la gestion des sites. Les initiatives départementales présentées dans cette brochure illustrent cela.
 
@@ -11508,7 +11508,7 @@ L’utilisation du produit de cette taxe permet de réaliser des dépenses d’i
 
 Comme l’indique l’étude comparative « Gouvernance et Biodiversité » réalisée en 2016 par le comité français de l’Union internationale pour la conservation de la nature (UICN)150, certains pays, comme l’Allemagne, ont établi dans un but de protection de la nature des dispositifs de protection foncière similaires à ceux existants en France. 3 dispositifs y sont mis en œuvre :
 
- Un Droit d’expropriation dans un but de protection de la nature,  Un Droit de préemption dans un but de protection de la nature,  La Création de fondations (Stiftung) par les Länder pour une politique foncière et
+− Un Droit d’expropriation dans un but de protection de la nature, − Un Droit de préemption dans un but de protection de la nature, − La Création de fondations (Stiftung) par les Länder pour une politique foncière et
 
 contractuelle
 
@@ -11522,9 +11522,9 @@ La réintroduction du droit de préemption dans les zones de préemption des pé
 
 Dans ce contexte, la disposition proposée porte des mesures consistant :
 
- d’une part, à la réintroduction dans le code de l'urbanisme des dispositions de l'ancien article
+− d’une part, à la réintroduction dans le code de l'urbanisme des dispositions de l'ancien article
 
-L. 142-12 abrogé en 2016. La création à cet effet d’un nouvel article L. 215-4-1 permettrait, à compter de l’entrée en vigueur de la loi de redonner aux titulaires du droit de préemption dans les espaces naturels sensibles la possibilité d’exercer ce droit dans les zones de préemption créées au sein des périmètres sensibles créés entre 1959 et 1986. Les modalités d’exercice de ce droit devront être précisées par décret en conseil d’Etat ;  d’autre part, à la validation législative de l’ensemble des décisions de préemption
+L. 142-12 abrogé en 2016. La création à cet effet d’un nouvel article L. 215-4-1 permettrait, à compter de l’entrée en vigueur de la loi de redonner aux titulaires du droit de préemption dans les espaces naturels sensibles la possibilité d’exercer ce droit dans les zones de préemption créées au sein des périmètres sensibles créés entre 1959 et 1986. Les modalités d’exercice de ce droit devront être précisées par décret en conseil d’Etat ; − d’autre part, à la validation législative de l’ensemble des décisions de préemption
 
 intervenues dans des périmètres sensibles depuis le 1er janvier 2016 (dispositions non codifiées).
 
@@ -11596,7 +11596,7 @@ Ces dispositions viennent renforcer les compétences des départements en matiè
 
 En particulier, ces dispositions permettraient de redonner une base légale à de nombreuses zones de préemption instituées par arrêté préfectoral avant 1985 au sein des périmètres sensibles que comptent les départementaux littoraux. Ainsi par exemple, comme l’ont précisé plusieurs présidents de conseils départementaux par courriers adressés entre août et octobre 2020 aux ministres en charge de l’environnement et des collectivités territoriales :
 
- 39 zones de préemption (5 370 hectares) sur 91 sont concernées dans le département de la Manche151 ;  59 périmètres de préemption (7119 ha, soit 85% des surfaces classées en zone de préemption au titre de la politique des espaces naturels sensibles) sont concernés dans le département du Pas-de-Calais152 ;  43 zones de préemption répartis sur 37 communes, sont concernées dans le département
+− 39 zones de préemption (5 370 hectares) sur 91 sont concernées dans le département de la Manche151 ; − 59 périmètres de préemption (7119 ha, soit 85% des surfaces classées en zone de préemption au titre de la politique des espaces naturels sensibles) sont concernés dans le département du Pas-de-Calais152 ; − 43 zones de préemption répartis sur 37 communes, sont concernées dans le département
 
 du Finistère153.
 
@@ -11784,7 +11784,7 @@ L'objectif de l'habilitation à légiférer par ordonnance proposée est donc d'
 
 Il est envisagé d’habiliter le Gouvernement à légiférer par ordonnance pour prendre les dispositions législatives adéquates afin de préparer et faciliter l’adaptation des territoires littoraux soumis à l’évolution du trait de côte pour :
 
- identifier les collectivités concernées par le recul du trait de côte  Informer l’acquéreur et le locataire le plus en amont possible
+− identifier les collectivités concernées par le recul du trait de côte − Informer l’acquéreur et le locataire le plus en amont possible
 
 Le dispositif retenu consisterait à arrêter par voie réglementaire la liste des communes exposées au recul du trait de côte et devant (ou ayant la faculté d’établir, pour celles couvertes par un PPRL) établir une cartographie à intégrer en conséquence dans leur document d’urbanisme.
 
@@ -11804,7 +11804,7 @@ Néanmoins, il peut d’ores et déjà être fait état des impacts suivants :
 
 <!-- p. 541 -->
 
- La disposition envisagée consisterait à confier aux collectivités l’élaboration d’une cartographie afin que les politiques d’aménagement prennent en compte l’érosion littorale. Cette liste serait révisée selon le délai fixé avec la clause de revoyure des plans locaux d’urbanisme. Le caractère révisable de la liste permettrait d’adapter les dispositions aux évolutions des situations locales.  L’intégration du recul du trait de côte dans l’IAL, par une meilleure information des
+− La disposition envisagée consisterait à confier aux collectivités l’élaboration d’une cartographie afin que les politiques d’aménagement prennent en compte l’érosion littorale. Cette liste serait révisée selon le délai fixé avec la clause de revoyure des plans locaux d’urbanisme. Le caractère révisable de la liste permettrait d’adapter les dispositions aux évolutions des situations locales. − L’intégration du recul du trait de côte dans l’IAL, par une meilleure information des
 
 potentiels acquéreurs, permettrait d’intégrer cette exposition dans les prix du marché immobilier. L’information sera mise à disposition par l’État à partir des cartes faites par les collectivités. Il n’y aurait donc pas d’impact financier sur le coût du dispositif IAL. Cela contribuera aussi à une meilleure connaissance des différents phénomènes contenus dans l’IAL et ainsi participera à une amélioration de la prévention des risques.
 
@@ -11912,7 +11912,7 @@ Il est envisagé d’habiliter le Gouvernement à légiférer par ordonnance pou
 
 Dans ce cadre, la mesure proposée consisterait à mettre en place un régime de constructibilité gradué selon le degré de vulnérabilité des zones impactées, ce dans un quadruple objectif :
 
- Eviter le gel de l’activité économique et de tout aménagement de la bande côtière que provoquerait une inconstructibilité rigide, à laquelle aboutirait le choix de maintenir l’érosion dans les plans de prévention des risques littoraux ;  Encadrer les constructions nouvelles et les travaux sur les constructions existantes, de sorte à éviter la socialisation des coûts de la remise en état du terrain, nécessité inéluctable à terme, notamment en prévoyant une obligation de démolition à terme ;   Préserver la cohérence de la politique de constructibilité de l’interface terre-mer. En effet, des activités démontables peuvent être accueillies dans le cadre des concessions de plages au titre du service public balnéaire. Il ne serait pas logique que des activités touristiques démontables soient autorisées sur la plage et qu’elles ne puissent pas l’être au-delà du domaine public maritime naturel ;   Eviter que la situation ne se dégrade sur les secteurs exposés au recul du trait de côte et
+− Eviter le gel de l’activité économique et de tout aménagement de la bande côtière que provoquerait une inconstructibilité rigide, à laquelle aboutirait le choix de maintenir l’érosion dans les plans de prévention des risques littoraux ; − Encadrer les constructions nouvelles et les travaux sur les constructions existantes, de sorte à éviter la socialisation des coûts de la remise en état du terrain, nécessité inéluctable à terme, notamment en prévoyant une obligation de démolition à terme ; − − Préserver la cohérence de la politique de constructibilité de l’interface terre-mer. En effet, des activités démontables peuvent être accueillies dans le cadre des concessions de plages au titre du service public balnéaire. Il ne serait pas logique que des activités touristiques démontables soient autorisées sur la plage et qu’elles ne puissent pas l’être au-delà du domaine public maritime naturel ; − − Eviter que la situation ne se dégrade sur les secteurs exposés au recul du trait de côte et
 
 que le maire recoure à ses pouvoirs de police pour mettre un terme à un danger grave et imminent en favorisant plutôt des mesures d’anticipation.
 
@@ -12166,13 +12166,13 @@ La mesure envisagée consiste à habiliter le Gouvernement à prendre par voie d
 
 <!-- p. 562 -->
 
-Définir ou adapter les outils d’aménagement et de maîtrise foncière nécessaires à l’adaptation des territoires exposés au recul du trait de côte, notamment en instaurant un droit de préemption spécifique et en ajustant les missions des établissements publics fonciers et des gestionnaires de foncier public, ainsi qu’en définissant les modalités d’évaluation des biens exposés au recul du trait de côte, et, le cas échéant, les modalités de calcul des indemnités d’expropriation et les mesures d’accompagnement.;  Créer un nouveau régime de contrat de bail réel immobilier de longue durée, par lequel
+Définir ou adapter les outils d’aménagement et de maîtrise foncière nécessaires à l’adaptation des territoires exposés au recul du trait de côte, notamment en instaurant un droit de préemption spécifique et en ajustant les missions des établissements publics fonciers et des gestionnaires de foncier public, ainsi qu’en définissant les modalités d’évaluation des biens exposés au recul du trait de côte, et, le cas échéant, les modalités de calcul des indemnités d’expropriation et les mesures d’accompagnement.; − Créer un nouveau régime de contrat de bail réel immobilier de longue durée, par lequel
 
 un bailleur consent à un preneur des droits réels, en contrepartie d’une redevance foncière, en vue d’occuper ou de louer, d’exploiter, d’aménager, de construire ou de réhabiliter des installations, ouvrages et bâtiments situés dans des zones exposées au recul du trait de côte ou à des risques naturels aggravés par le changement climatique.
 
 Le principe de ce bail repose sur la dissociation de la propriété foncière et la propriété bâtie, sur le modèle des baux réels constitutifs de droits réels immobiliers. L’article en précise d’ores et déjà les principales caractéristiques, à savoir que ce contrat permettra, en contrepartie d’une redevance foncière, d’occuper ou de louer, d’exploiter, d’aménager, de construire ou de réhabiliter des installations, ouvrages et bâtiments situés dans des zones exposées au recul du trait de côte ou à des risques naturels aggravés par le changement climatique. A terme, les installations, ouvrages et bâtiments seront démolis et le terrain dépollué et renaturé. Le délai tiendra compte de la survenance des phénomènes naturels et de l’exposition du bien, et des conditions de résiliation anticipée du bail en cas d’aggravation des risques seront prévues.
 
- Des adaptations pour les territoires ultramarins seront à également à prévoir. Il s’agirait
+− Des adaptations pour les territoires ultramarins seront à également à prévoir. Il s’agirait
 
 de prendre en compte l’horizon temporel des activités soumises à un aléa comme le recul du trait de côte en maintenant aussi longtemps que possible des activités dans les secteurs exposés, tout en fixant les conditions consécutives d’une réalisation anticipée ou postérieure de ce risque et en informant pleinement les locataires sur sa réalisation.
 
@@ -12234,7 +12234,7 @@ Un délai d’habilitation de douze mois apparaît nécessaire afin de faire abo
 
 La loi n° 2018-938 du 30 octobre 2018 pour l’équilibre des relations commerciales dans le secteur agricole et alimentaire et une alimentation saine durable et accessible à tous (dite loi EGalim) a introduit deux dispositions en lien avec la diversification des sources de protéines en restauration collective :
 
- l’obligation, à partir du 1er novembre 2019, de proposer un menu végétarien (menu pouvant être composé de protéines animales, comme les produits laitiers ou les œufs, ou végétales, comme les céréales et les légumes secs) hebdomadaire en restauration collective scolaire (privée et publique), sous forme d’une expérimentation de 2 ans ;  l’obligation de mettre en place un plan pluriannuel de diversification de protéines
+− l’obligation, à partir du 1er novembre 2019, de proposer un menu végétarien (menu pouvant être composé de protéines animales, comme les produits laitiers ou les œufs, ou végétales, comme les céréales et les légumes secs) hebdomadaire en restauration collective scolaire (privée et publique), sous forme d’une expérimentation de 2 ans ; − l’obligation de mettre en place un plan pluriannuel de diversification de protéines
 
 incluant des alternatives à base de protéines végétales pour les restaurants collectifs (sauf restaurants d’entreprise privés) servant plus de 200 couverts/jour en moyenne. La loi précitée prévoit également, à l’article L. 230-5-6 du code rural et de la pêche maritime, une évaluation de l’expérimentation du menu végétarien hebdomadaire au 1er mai 2021 de ses impacts, notamment sur le gaspillage alimentaire, le coût des régimes et la fréquentation. Les résultats doivent être transmis au Parlement au plus tard six mois avant son terme, soit au 1er mai 2021.
 
@@ -12286,7 +12286,7 @@ La disposition envisagée a pour objet d’introduire l’expérimentation de la
 
 La première option possible est celle proposée par la Convention citoyenne pour le climat (Mesure SN 1.1.6) qui envisage que la proposition d’un menu végétarien quotidien soit rendue obligatoire pour l’ensemble de la restauration collective publique dès le 1er janvier 2022. Une telle proposition fixe une ambition forte mais constitue une accélération trop importante soulevant à la fois des enjeux d’adaptation et de faisabilité, de santé publique et d’acceptation sociétale.
 
- Faisabilité : La mise en place de ce dispositif reviendrait à étendre l’expérimentation mise en place par la loi EGalim, à savoir la proposition d’un menu végétarien par semaine (ce qui revient à une alternative obligatoire une fois par semaine dans le cas de choix multiples, et un menu végétarien par semaine en cas de menu unique), à tous les jours de la semaine, sur un périmètre plus large que la restauration scolaire. Or cette expérimentation n’a pas encore été évaluée, car la loi EGalim prévoit une évaluation de son impact, notamment sur le gaspillage alimentaire, la fréquentation, et le coût des repas au 1er mai 2021. Le Conseil d’Etat, dans son rapport intitulé « Les expérimentations, comment innover dans la conduite des politiques publiques ? » s’inquiète du fait que « trop d’expérimentations sont encore généralisées avant d’être évaluées et avant même que l’administration ne dispose d’un bilan suffisant sur leur mise en œuvre ». Il convient donc, d’une part d’attendre l’évaluation de l’expérimentation introduite par la loi EGalim, et d’autre part d’introduire une nouvelle expérimentation pour ce dispositif quotidien, qui nécessite, étant donné son ampleur, d’être testé dans quelques sites pilotes avant d’envisager sa généralisation.
+− Faisabilité : La mise en place de ce dispositif reviendrait à étendre l’expérimentation mise en place par la loi EGalim, à savoir la proposition d’un menu végétarien par semaine (ce qui revient à une alternative obligatoire une fois par semaine dans le cas de choix multiples, et un menu végétarien par semaine en cas de menu unique), à tous les jours de la semaine, sur un périmètre plus large que la restauration scolaire. Or cette expérimentation n’a pas encore été évaluée, car la loi EGalim prévoit une évaluation de son impact, notamment sur le gaspillage alimentaire, la fréquentation, et le coût des repas au 1er mai 2021. Le Conseil d’Etat, dans son rapport intitulé « Les expérimentations, comment innover dans la conduite des politiques publiques ? » s’inquiète du fait que « trop d’expérimentations sont encore généralisées avant d’être évaluées et avant même que l’administration ne dispose d’un bilan suffisant sur leur mise en œuvre ». Il convient donc, d’une part d’attendre l’évaluation de l’expérimentation introduite par la loi EGalim, et d’autre part d’introduire une nouvelle expérimentation pour ce dispositif quotidien, qui nécessite, étant donné son ampleur, d’être testé dans quelques sites pilotes avant d’envisager sa généralisation.
 
 La mise en place de ce dispositif pour les cantines à menu unique (concernant notamment la restauration scolaire des écoles primaires, soit de l’ordre de 300 millions de repas par an, ce qui représente environ 10% des repas de la restauration collective) nécessite un effort d’organisation supplémentaire, car il implique notamment de préparer deux menus différents en cuisine, au lieu d’un menu unique. C’est un changement important, tout particulièrement pour les petites communes qui pourraient ne pas disposer du personnel ni des infrastructures nécessaires.
 
@@ -12318,9 +12318,9 @@ De plus, le périmètre de la restauration collective publique dans son ensemble
 
 L’introduction d’un menu végétarien doit permettre de diminuer les coûts matières des repas et d’augmenter la qualité des produits répondant ainsi à l’obligation d’approvisionner les cantines en produits issus de l’agriculture biologique. Afin de suivre les recommandations nutritionnelles du Programme national pour la nutrition et la santé, privilégier les produits biologiques limite l’exposition aux pesticides notamment.
 
- Justice sociale : La restauration collective propose un repas équilibré à l’ensemble des enfants, du fait de fréquences réglementaires à respecter, notamment sur un minimum de 4 repas à base de viande et 4 repas à base de poisson sur 20 repas successifs. Selon une étude réalisée en 2016 par Florent Vieux, Nicole Darmon et Christophe Dubois165, le respect de ces critères assure une bonne qualité nutritionnelle de l’alimentation. Pour certains enfants issus des milieux les plus défavorisés, les repas servis en restauration collective sont les seuls de bonne qualité nutritionnelle, leur permettant d’avoir des apports suffisants notamment en fer, calcium, zinc et vitamine B-12.
+− Justice sociale : La restauration collective propose un repas équilibré à l’ensemble des enfants, du fait de fréquences réglementaires à respecter, notamment sur un minimum de 4 repas à base de viande et 4 repas à base de poisson sur 20 repas successifs. Selon une étude réalisée en 2016 par Florent Vieux, Nicole Darmon et Christophe Dubois165, le respect de ces critères assure une bonne qualité nutritionnelle de l’alimentation. Pour certains enfants issus des milieux les plus défavorisés, les repas servis en restauration collective sont les seuls de bonne qualité nutritionnelle, leur permettant d’avoir des apports suffisants notamment en fer, calcium, zinc et vitamine B-12.
 
- Acceptation sociétale : Si le repas végétarien est perçu positivement par les jeunes générations, il n’en va pas de même pour les autres. Ainsi, la mise en œuvre de l’expérimentation du menu végétarien hebdomadaire prévue par la loi EGalim s’est heurtée à de fortes réticences et des refus d’appliquer la mesure en particulier dans certains départements ruraux et marqués par une tradition d’élevage.
+− Acceptation sociétale : Si le repas végétarien est perçu positivement par les jeunes générations, il n’en va pas de même pour les autres. Ainsi, la mise en œuvre de l’expérimentation du menu végétarien hebdomadaire prévue par la loi EGalim s’est heurtée à de fortes réticences et des refus d’appliquer la mesure en particulier dans certains départements ruraux et marqués par une tradition d’élevage.
 
 La deuxième option possible, qui a été retenue, consiste quant à elle à introduire une seconde phase de l’expérimentation, à compter du [1er septembre 2021 ou la date de promulgation de la loi], avec la possibilité pour des collectivités territoriales volontaires de proposer quotidiennement dans les services de restauration dont elles ont la charge le choix d’un menu végétarien quotidien sous réserve du respect de règles garantissant l’équilibre nutritionnel et le respect d’exigences adaptées à l’âge des convives. Cette seconde phase de l’expérimentation devrait également faire l’objet d’une évaluation de son impact sur le gaspillage alimentaire, sur les taux de fréquentation, sur le coût des repas et la qualité nutritionnelle des repas servis. Elle porterait également sur les modalités d’application à la restauration scolaire à menu unique et ses résultats devront être transmis au Parlement au plus tard six mois avant son terme.
 
@@ -12430,7 +12430,7 @@ Ces dispositions seront applicables sur tout le territoire métropolitain et dan
 
 L’obligation, introduite par la loi n° 2018-938 du 30 octobre 2018 pour l’équilibre des relations commerciales dans le secteur agricole et alimentaire et une alimentation saine durable et accessible à tous (dite loi EGAlim), d’atteindre d’ici le 1er janvier 2022 une part au moins égale à 50% de produits durables et de qualité, dont au moins 20 % de produits biologiques dans les repas servis concerne :
 
- tous les restaurants collectifs dont les personnes morales de droit public ont la charge (art. L. 230-5-1 du code rural et de la pêche maritime) ;  les restaurants collectifs dépendant de personnes morales de droit privé en charge des
+− tous les restaurants collectifs dont les personnes morales de droit public ont la charge (art. L. 230-5-1 du code rural et de la pêche maritime) ; − les restaurants collectifs dépendant de personnes morales de droit privé en charge des
 
 établissements scolaires et universitaires, des établissements d’accueil des enfants de moins de 6 ans, des établissements de santé, des établissements sociaux et médico-sociaux et des établissements pénitentiaires, mentionnés à l’article L. 230-5 et L.230-5-2 du code rural et de la pêche maritime. Au-delà de l’approvisionnement, il existe plusieurs autres obligations qui incombent à la restauration collective. Ainsi, les personnes morales en charge de ces restaurants collectifs doivent informer, une fois par an, par voie d'affichage et par communication électronique, les usagers des restaurants collectifs dont elles ont la charge de la part des produits durables et de qualité entrant dans la composition des repas servis et des démarches qu'elles ont entreprises pour développer l'acquisition de produits issus du commerce équitable (art. L. 230-5-3 du code rural et de la pêche maritime).
 
@@ -12832,13 +12832,13 @@ Il est prévu une trajectoire de baisse volontaire. Cela représente plutôt une
 
 A contrario, lors de la mise en œuvre de la redevance proposée à partir du 1er janvier 2025, plusieurs pistes pourront être envisagées pour limiter l’impact économique :
 
- supprimer la redevance aux agences de l’eau pour pollution des élevages.
+− supprimer la redevance aux agences de l’eau pour pollution des élevages.
 
- flécher les recettes vers des « chèques éco-agriculture » en faveur de l’acquisition de
+− flécher les recettes vers des « chèques éco-agriculture » en faveur de l’acquisition de
 
 matériels agricoles moins émissifs et/ou plus précis
 
- abonder une mesure dédiée à la qualité de l’air au niveau des plans de compétitivité et
+− abonder une mesure dédiée à la qualité de l’air au niveau des plans de compétitivité et
 
 d’adaptation des exploitations agricoles dans le cadre des programmes régionaux de développement rural.
 
@@ -13074,11 +13074,11 @@ Adoptée pour la première fois en 2015, la SNBC a été révisée en 2018-2019,
 
 Le 1er juin 2018, la Commission européenne a publié trois propositions de règlements européens portant réforme de la Politique agricole commune (PAC) :
 
-####  Une proposition de règlement dit « plans stratégiques relevant de la PAC » [COM
+#### − Une proposition de règlement dit « plans stratégiques relevant de la PAC » [COM
 
-(2018) 392] établissant les règles pour le soutien apporté à la fois par le FEAGA et le Feader, qui réunit donc les actuels règlements « développement rural », « paiements directs » et une partie de l'actuel règlement « OCM unique » s’agissant des dispositifs sectoriels ;  Une proposition de règlement dit « horizontal » [COM (2018) 393] fixant les règles de
+(2018) 392] établissant les règles pour le soutien apporté à la fois par le FEAGA et le Feader, qui réunit donc les actuels règlements « développement rural », « paiements directs » et une partie de l'actuel règlement « OCM unique » s’agissant des dispositifs sectoriels ; − Une proposition de règlement dit « horizontal » [COM (2018) 393] fixant les règles de
 
-#### de financement, de gestion (cadre d’audit et de contrôle) et de suivi de la politique agricole commune ;  Une proposition de règlement dit « Omnibus » [COM (2018) 394] regroupant des
+#### de financement, de gestion (cadre d’audit et de contrôle) et de suivi de la politique agricole commune ; − Une proposition de règlement dit « Omnibus » [COM (2018) 394] regroupant des
 
 modifications des actuels règlements « Organisation Commune de Marché (OCM) Unique » (hors programmes sectoriels), « qualité » et « POSEI ». Ce règlement traite des mesures de gestion du marché et de l'encadrement réglementaire des OCM, ainsi que des aides directes dans les outremers. Il porte donc sur des éléments qui ne sont pas dans le champ d’action du règlement « plans stratégiques PAC ».
 
@@ -13088,27 +13088,27 @@ modifications des actuels règlements « Organisation Commune de Marché (OCM) U
 
 Le trilogue entre le Conseil, le Parlement européen et la Commission européenne se déroulera au cours de la présidence portugaise, au premier semestre 2021. Les règlements devraient donc être adoptés et publiés pendant l’année 2021. L’architecture de la PAC en deux fonds distincts reste inchangée (premier pilier financé par le FEAGA et second pilier financé par le FEADER et des co-financements nationaux). Néanmoins, dans l’objectif d’améliorer les performances de la PAC, la Commission européenne a proposé que la prochaine PAC soit construite sur un nouveau modèle de mise en œuvre, transversal à ces deux fonds, appuyé sur :
 
- une planification stratégique de la PAC à l’échelle nationale décrite dans un Plan
+− une planification stratégique de la PAC à l’échelle nationale décrite dans un Plan
 
 stratégique national (PSN PAC), axé autour de 9 objectifs spécifiques, couvrant pour la première fois les deux piliers et intégrant 3 grands types d’intervention : les aides directes aux agriculteurs et les programmes de soutien sectoriel (premier pilier) et les aides du développement rural (second pilier) ;
 
- une nouvelle architecture environnementale de la PAC articulée entre les deux piliers,
+− une nouvelle architecture environnementale de la PAC articulée entre les deux piliers,
 
 combinant des outils réglementaires et incitatifs pour les agriculteurs pour rémunérer les pratiques favorables à l’environnement et au climat ou encourager la conversion vers des systèmes plus économes en intrants (notamment les pesticides) et respectueux des ressources naturelles ;
 
- des interventions communément définies à l’échelle européenne, puis paramétrées au
+− des interventions communément définies à l’échelle européenne, puis paramétrées au
 
 niveau national en fonction des besoins et des objectifs des États membres ;
 
- un suivi de la performance de la PAC dans les différents États membres, réalisé par la
+− un suivi de la performance de la PAC dans les différents États membres, réalisé par la
 
 Commission.
 
 A ce stade des négociations européennes relatives à la réforme de la PAC, il est envisagé que le Plan Stratégique National relevant de la PAC entre en vigueur au 1er janvier 2023.Pour répondre aux nouveaux défis, et en particulier celui de mieux accompagner les agriculteurs à travers la PAC afin que leur réponse aux attentes sociétales se renforce, mais également que les agriculteurs puissent réduire leurs impacts sur les ressources naturelles et l’environnement contribuant ainsi davantage à la lutte contre le changement climatique et renforçant la résilience de leurs exploitations, la Commission européenne propose plusieurs éléments nouveaux :
 
-####  une conditionnalité des aides renforcée intégrant l’actuel verdissement, ce qui équivaut à un relèvement des règles minimales à respecter pour avoir accès aux aides de la PAC ;  la création de l’éco-régime, nouveau dispositif portant des objectifs environnementaux
+#### − une conditionnalité des aides renforcée intégrant l’actuel verdissement, ce qui équivaut à un relèvement des règles minimales à respecter pour avoir accès aux aides de la PAC ; − la création de l’éco-régime, nouveau dispositif portant des objectifs environnementaux
 
-et climatiques sur le premier pilier, permettant de rémunérer les services rendus par certaines pratiques agricoles. L’éco-régime est, à ce stade des négociations, obligatoire pour les États membres et volontaire pour les agriculteurs ; la Commission européenne a récemment exprimé le souhait qu’il se voit attribuer une part minimale des dépenses du premier pilier de la PAC ;  la fixation d’un pourcentage minimal de dépenses « environnementales » sur le second
+et climatiques sur le premier pilier, permettant de rémunérer les services rendus par certaines pratiques agricoles. L’éco-régime est, à ce stade des négociations, obligatoire pour les États membres et volontaire pour les agriculteurs ; la Commission européenne a récemment exprimé le souhait qu’il se voit attribuer une part minimale des dépenses du premier pilier de la PAC ; − la fixation d’un pourcentage minimal de dépenses « environnementales » sur le second
 
 #### pilier de la PAC à 30 %, un suivi spécifique des dépenses climatiques à hauteur de 40
 
@@ -13116,7 +13116,7 @@ et climatiques sur le premier pilier, permettant de rémunérer les services ren
 
 <!-- p. 610 -->
 
-#### % sur la PAC dans sa globalité et le relèvement de certaines dépenses environnementales sectorielles.  La France soutient cette nouvelle architecture environnementale et le renforcement de
+#### % sur la PAC dans sa globalité et le relèvement de certaines dépenses environnementales sectorielles. − La France soutient cette nouvelle architecture environnementale et le renforcement de
 
 l’ambition environnementale et climatique de la future PAC. A cette fin, il convient de renforcer la cohérence entre la déclinaison nationale de la PAC et les stratégies nationales définies par ailleurs dans le cadre de la lutte contre les changements climatiques et la préservation de la biodiversité.
 
@@ -13130,7 +13130,7 @@ Le nouveau modèle de mise en œuvre proposé par la Commission européenne est 
 
 #### Chaque Etat membre doit établir et intégrer dans le PSN le cadre de performance, de suivi et d’évaluation, en vue :
 
-####  d’évaluer l’impact, l’efficacité, l’efficience, la pertinence des interventions financées par son PSN ;  de fixer des valeurs cibles (objectifs chiffrés) pour tous les indicateurs de résultat contribuant aux objectifs spécifiques du PSN ;  de suivre les progrès accomplis vers ces valeurs cibles.
+#### − d’évaluer l’impact, l’efficacité, l’efficience, la pertinence des interventions financées par son PSN ; − de fixer des valeurs cibles (objectifs chiffrés) pour tous les indicateurs de résultat contribuant aux objectifs spécifiques du PSN ; − de suivre les progrès accomplis vers ces valeurs cibles.
 
 #### Ce cadre comprend les éléments suivants :
 
@@ -13138,9 +13138,9 @@ Le nouveau modèle de mise en œuvre proposé par la Commission européenne est 
 
 <!-- p. 611 -->
 
-####  un ensemble d'indicateurs commun de contexte, de réalisation, de résultat et d’impact ;  des valeurs cibles et des valeurs intermédiaires annuelles (jalons) par indicateur de résultat,  la collecte, le stockage et la transmission de données : le règlement1 prévoit que chaque
+#### − un ensemble d'indicateurs commun de contexte, de réalisation, de résultat et d’impact ; − des valeurs cibles et des valeurs intermédiaires annuelles (jalons) par indicateur de résultat, − la collecte, le stockage et la transmission de données : le règlement1 prévoit que chaque
 
-#### EM organise un système d’information aux fins du suivi et de l’évaluation, dans lequel il enregistre et conserve les informations essentielles sur la mise en œuvre du PSN ;  des rapports réguliers sur la performance, rédigés par l’organisme payeur puis certifié par l’organisme de certification au 15 février, pour l’année financière PAC (du 16/10 N-1 au 15/10 N) ;  des mécanismes, prévus par la réglementation européenne, destinés à récompenser les bonnes performances (une prime de performance et à remédier aux faibles performances (plan d’actions dans le cadre de l’examen de la performance).  un plan d’évaluation (évaluations ex ante, et ex post) et toutes autres activités d’évaluation in itinere jugées pertinentes.
+#### EM organise un système d’information aux fins du suivi et de l’évaluation, dans lequel il enregistre et conserve les informations essentielles sur la mise en œuvre du PSN ; − des rapports réguliers sur la performance, rédigés par l’organisme payeur puis certifié par l’organisme de certification au 15 février, pour l’année financière PAC (du 16/10 N-1 au 15/10 N) ; − des mécanismes, prévus par la réglementation européenne, destinés à récompenser les bonnes performances (une prime de performance et à remédier aux faibles performances (plan d’actions dans le cadre de l’examen de la performance). − un plan d’évaluation (évaluations ex ante, et ex post) et toutes autres activités d’évaluation in itinere jugées pertinentes.
 
 L'article 126 de la proposition de règlement dit « plans stratégiques relevant de la PAC » (article « Évaluation des plans stratégiques relevant de la PAC durant la période de mise en œuvre et ex post ») prévoit l'élaboration d'un plan d’évaluation par l’autorité de gestion et précise que pendant la période de programmation, l’autorité de gestion effectue des évaluations de chaque programme, y compris des évaluations d’efficacité, d’efficience et d’impact, sur la base du plan d’évaluation. Le plan d’évaluation comprend plusieurs évaluations qui peuvent porter, par exemple, sur l’évaluation des effets et contributions de la PAC aux objectifs nationaux ou bien encore sur l’innovation, l’emploi, la réduction des gaz à effet de serre.
 
@@ -13170,7 +13170,7 @@ Une des options envisagées était la proposition SN2.4.2 de la Convention citoy
 
 Cette option de la CCC devait se traduire par la création d’un article L. 4 dans le code rural et de la pêche maritime précisant que :
 
- les plans nationaux établis en déclinaison de la Politique agricole commune européenne soient compatibles avec ces stratégies nationales-;  les dispositifs de suivi de ces plans nationaux intègrent des indicateurs relatifs à leur
+− les plans nationaux établis en déclinaison de la Politique agricole commune européenne soient compatibles avec ces stratégies nationales-; − les dispositifs de suivi de ces plans nationaux intègrent des indicateurs relatifs à leur
 
 performance en matière climatique et de biodiversité ;
 
@@ -13480,7 +13480,7 @@ La pollution de l’eau et des milieux aquatiques et marins est principalement r
 
 <!-- p. 626 -->
 
- L’article L. 216-6 du code de l’environnement réprime d’une peine de deux ans d’emprisonnement et de 75 000 euros d’amende le fait de jeter, déverser ou laisser s'écouler dans les eaux superficielles, souterraines ou les eaux de la mer dans la limite des eaux territoriales, directement ou indirectement, une ou des substances quelconques dont l'action ou les réactions entraînent, même provisoirement, des effets nuisibles sur la santé ou des dommages à la flore ou à la faune ;  Les articles L. 218-73 et L. 432-2 du code de l’environnement sont deux infractions spéciales du délit de pollution de l’article L. 216-6 du code de l’environnement. Celles-ci répriment les rejets nuisibles en mer ou dans les eaux salées portant atteinte à la faune marine et les rejets nuisibles dans les cours d’eaux portant atteinte à la faune piscicole ;  Les articles L. 218-12 et L. 218-13 répriment d’une peine allant jusqu’à 10 ans
+− L’article L. 216-6 du code de l’environnement réprime d’une peine de deux ans d’emprisonnement et de 75 000 euros d’amende le fait de jeter, déverser ou laisser s'écouler dans les eaux superficielles, souterraines ou les eaux de la mer dans la limite des eaux territoriales, directement ou indirectement, une ou des substances quelconques dont l'action ou les réactions entraînent, même provisoirement, des effets nuisibles sur la santé ou des dommages à la flore ou à la faune ; − Les articles L. 218-73 et L. 432-2 du code de l’environnement sont deux infractions spéciales du délit de pollution de l’article L. 216-6 du code de l’environnement. Celles-ci répriment les rejets nuisibles en mer ou dans les eaux salées portant atteinte à la faune marine et les rejets nuisibles dans les cours d’eaux portant atteinte à la faune piscicole ; − Les articles L. 218-12 et L. 218-13 répriment d’une peine allant jusqu’à 10 ans
 
 d’emprisonnement et 15 millions d’euros d’amende les infractions intentionnelles de pollution maritime par les navires et, lorsqu’elles sont involontaires mais résultent d’une faute caractérisée et exposent à un dommage irréversible l’environnement, jusqu’à 7 ans d’emprisonnement et 10,5 millions d’euros d’amende (article L. 218-19 du code de l’environnement).
 
@@ -13966,7 +13966,7 @@ Dans un esprit similaire à celui de l’article 63, l’article 64 précise bie
 
 En comparaison du droit existant, le montant des peines encourues est singulièrement renforcé, puisqu’elles peuvent être portées jusqu’à :
 
- cinq ans d’emprisonnement et  un million d’euros d’amende, ce montant pouvant être porté jusqu’au quintuple de
+− cinq ans d’emprisonnement et − un million d’euros d’amende, ce montant pouvant être porté jusqu’au quintuple de
 
 l’avantage tiré de la commission de l’infraction.
 
@@ -13982,7 +13982,7 @@ Enfin le nouvel article L. 230-3 prévoit que sont qualifiés d’écocide :
 
 <!-- p. 643 -->
 
- - l’infraction prévue au nouvel article L. 230-1, lorsqu’elle est commise de manière intentionnelle ;  les infractions prévues au nouveau II de l’article L. 173-3 et au nouvel article L. 230-2
+− - l’infraction prévue au nouvel article L. 230-1, lorsqu’elle est commise de manière intentionnelle ; − les infractions prévues au nouveau II de l’article L. 173-3 et au nouvel article L. 230-2
 
 lorsqu’elles sont commises en ayant connaissance du caractère grave et durable des dommages sur la santé, la flore, la faune ou la qualité de l’air, de l’eau ou des sols, susceptibles d’être induits par les faits.
 
@@ -13990,7 +13990,7 @@ L’écocide constitue donc, dans toutes ses formes, un acte intentionnel ayant 
 
 Ainsi, les peines sont nettement augmentées, pour être portées à :
 
- dix ans d’emprisonnement et  4,5 millions d’euros d’amende, ce montant pouvant être porté jusqu’au décuple de
+− dix ans d’emprisonnement et − 4,5 millions d’euros d’amende, ce montant pouvant être porté jusqu’au décuple de
 
 l’avantage tiré de la commission de l’infraction.
 
@@ -14000,7 +14000,7 @@ Sur les nouvelles peines pouvant être prononcées contre les personnes morales 
 
 L’article 68 ajoute, à l’article L. 173-8 du code de l’environnement, de nouvelles peines pouvant être prononcées contre les personnes morales reconnues pénalement des infractions délictuelles prévues par le code de l‘environnement :
 
- La dissolution, lorsque la personne morale a été créée ou, lorsqu'il s'agit d'un crime ou d'un délit puni en ce qui concerne les personnes physiques d'une peine d'emprisonnement supérieure ou égale à trois ans, détournée de son objet pour commettre les faits incriminés ;  L'interdiction, pour une durée de cinq ans au plus de percevoir toute aide publique
+− La dissolution, lorsque la personne morale a été créée ou, lorsqu'il s'agit d'un crime ou d'un délit puni en ce qui concerne les personnes physiques d'une peine d'emprisonnement supérieure ou égale à trois ans, détournée de son objet pour commettre les faits incriminés ; − L'interdiction, pour une durée de cinq ans au plus de percevoir toute aide publique
 
 attribuée par l'Etat, les collectivités territoriales, leurs établissements ou leurs groupements ainsi que toute aide financière versée par une personne privée chargée d'une mission de service public.
 

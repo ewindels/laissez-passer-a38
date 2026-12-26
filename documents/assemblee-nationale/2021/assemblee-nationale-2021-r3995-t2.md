@@ -7150,7 +7150,7 @@ Son objectif est de parvenir à un équilibre qui vise l’effectivité de la me
 
 A.  LES MODIFICATIONS APPORTÉES AUX DOCUMENTS D’AMÉNAGEMENT RÉGIONAUX
 
- Insertion au nombre des objectifs du SRADDET de la lutte contre
+• Insertion au nombre des objectifs du SRADDET de la lutte contre
 
 l’artificialisation des sols
 
@@ -7161,7 +7161,7 @@ Le a du 1° du I insère la « lutte contre l’artificialisation des sols » pa
 <!-- p. 331 -->
 <!-- entete-page: — 331 — -->
 
- Insertion au SRADDET d’une trajectoire et d’un objectif chiffré
+• Insertion au SRADDET d’une trajectoire et d’un objectif chiffré
 
 maximal d’artificialisation
 
@@ -7175,7 +7175,7 @@ Le 1° du III détermine que la première période décennale retenue pour les d
 
 Le 2° du III précise que sur cette période, le rythme maximal d’artificialisation des sols défini par le SRADDET ne peut dépasser la moitié de la consommation d’espace observée sur les années 2011-2021.
 
- Insertion au PADDUC, aux SAR et au SDRIF d’une trajectoire et
+• Insertion au PADDUC, aux SAR et au SDRIF d’une trajectoire et
 
 d’un objectif décennal de réduction du rythme de l’artificialisation
 
@@ -7187,7 +7187,7 @@ Le 1° du II intègre des dispositions identiques au SDRIF.
 
 B.  LES MODIFICATIONS APPORTÉES AUX DOCUMENTS DE PLANIFICATION TERRITORIAUX
 
- Insertion au SCoT d’une trajectoire et d’un objectif chiffré maximal
+• Insertion au SCoT d’une trajectoire et d’un objectif chiffré maximal
 
 d’artificialisation
 
@@ -7202,7 +7202,7 @@ Il est intégré au sein du projet d’aménagement stratégique (PAS), qui cons
 
 Le taux de réduction du rythme est calculé par rapport à la consommation d’espace constatée sur la période décennale précédente. Il tient compte – et peut donc être rehaussé, dans des modalités qui seront déterminées par voie réglementaire – de la vacance de locaux et de la disponibilité de zones déjà artificialisées.
 
- Subordination dans le SCoT de l’ouverture à l’urbanisation de
+• Subordination dans le SCoT de l’ouverture à l’urbanisation de
 
 nouveaux secteurs à une double condition
 
@@ -7216,7 +7216,7 @@ L’article L. 141-8 du code de l’urbanisme dans sa rédaction devant entrer e
 
 L’étude de densification est un nouveau document qui devra être réalisé par l’autorité compétente pour l’élaboration du PLU. Pour rappel (cf. supra), les dispositions du DOO sont opposables au PLU dans un lien de compatibilité. Le DOO a donc vocation à définir les secteurs préférentiels pour l’ouverture à l’urbanisation nouvelle. Le PLU pourra s’appuyer sur ces secteurs pour déployer sa stratégie de développement territorial, après avoir précisé les besoins et évalué les capacités de construction au sein des espaces déjà urbanisés.
 
- Encadrement de la détermination dans le PLU des objectifs de
+• Encadrement de la détermination dans le PLU des objectifs de
 
 modération de la consommation de l’espace et de lutte contre l’étalement urbain
 
@@ -7227,7 +7227,7 @@ Le a du 4° du II précise les modalités de la détermination des objectifs de 
 
 C’est par rapport à l’objectif de réduction du rythme de l’artificialisation des sols fixé par le SCoT ou, en l’absence de SCoT, par le document régional pertinent (cf. supra), que seront fixés ces objectifs : l’article détermine qu’ils devront permettre d’atteindre le taux de réduction.
 
- Subordination dans le PLU(i) de l’ouverture à l’urbanisation de sols
+• Subordination dans le PLU(i) de l’ouverture à l’urbanisation de sols
 
 ENAF à la justification que la capacité de construire et d’aménager est déjà mobilisée dans les espaces urbanisés
 
@@ -7235,11 +7235,11 @@ Le b du 4° du II impose que le PADD du PLU contienne une obligation de subordon
 
 L’autorité qui élabore le PADD tient compte, pour justifier l’ouverture à urbanisation d’un nouvel espace, de la capacité à mobiliser les locaux vacants, les friches et les espaces déjà urbanisés.
 
- Insertion de dispositions similaires dans la carte communale
+• Insertion de dispositions similaires dans la carte communale
 
 Le 5° du II intègre aux dispositions sur la carte communale, qui figurent à l’article L. 161-3 du code l’urbanisme, des dispositions similaires à celles qui concernent le PLU.
 
- Dispositions portant modification de tous les documents mentionnés
+• Dispositions portant modification de tous les documents mentionnés
 
 à l’article afin de les amener à satisfaire l’objectif d’absence de toute artificialisation nette
 
@@ -7262,7 +7262,7 @@ Le 6° du IV organise l’engagement de la modification du PLU(i) dans un délai
 
 Le 7° du IV organise l’engagement de la modification de la carte communale dans un délai de trois mois à compter de l’entrée en vigueur du SCoT modifié. En l’absence de SCoT, l’engagement de la modification de la carte communale doit avoir lieu dans un délai de trois mois à compter de l’entrée en vigueur du document d’aménagement régional modifié.
 
- Dispositions de sanction en cas d’absence de modification
+• Dispositions de sanction en cas d’absence de modification
 
 Le 8° du IV organise les modalités d’intégration des objectifs aux documents territoriaux en cas d’absence d’adaptation des documents d’aménagement régionaux. Si ces documents n’ont pas été adaptés dans les dix mois à compter de la publication de la présente loi, les documents territoriaux (SCoT, PLU(i), carte communale) doivent intégrer directement les objectifs décrits.
 
@@ -7776,13 +7776,13 @@ Le présent article modifie l’article L. 752-6 du code de commerce, qui préci
 
 Il insère audit article un nouveau principe général de l’appréciation de la CDAC, selon lequel elle ne peut délivrer une autorisation d’exploitation commerciale lorsque l’implantation ou l’extension de surface commerciale envisagée engendre une artificialisation des sols.
 
- Impossibilité de l’octroi d’une AEC pour les projets commerciaux
+• Impossibilité de l’octroi d’une AEC pour les projets commerciaux
 
 ayant une surface totale de vente supérieure à 10 000 m² et entraînant une artificialisation des sols
 
 En vertu de l’alinéa 8, cette impossibilité de délivrer une AEC est absolue en ce qui concerne les projets ayant une surface de vente supérieure à 10 000 mètres carrés (m²). Cette disposition signifie donc notamment la fin, pour l’avenir, des centres régionaux classés comme « régionaux » (surface de vente supérieure à 40 000 m²) et « super-régionaux » (surface de vente supérieure à 80 000 m²).
 
- Conditionnement de l’octroi d’une AEC pour les projets
+• Conditionnement de l’octroi d’une AEC pour les projets
 
 commerciaux ayant une surface totale de vente inférieure à 10 000 m² et entraînant une artificialisation des sols
 
@@ -7938,11 +7938,11 @@ Le dispositif proposé vise à mieux assurer l’intégration des zones d’acti
 
 Le 1° du I crée une nouvelle section 4 dans le code de l’urbanisme relatif aux zones d’activité économique :
 
- Définition de la zone d’activité économique
+• Définition de la zone d’activité économique
 
 L’article L. 318-8-1 (nouveau) définit la catégorie des zones d’activité économique, qui comprend les zones d’activité industrielle, commerciale, tertiaire, artisanale, touristique, portuaire ou aéroportuaire, qui sont évoquées dans plusieurs dispositions du code général des collectivités territoriales (2) (alinéa 5).
 
- Création d’une obligation, à la charge de l’EPCI, d’établir un
+• Création d’une obligation, à la charge de l’EPCI, d’établir un
 
 inventaire des ZAE relevant de sa compétence
 
@@ -7961,7 +7961,7 @@ L’article L. 318-8-2 (nouveau) confie, à l’EPCI chargée de la création, d
 
 3° le taux de vacance au sein de la zone, calculé en rapportant au nombre total d’unités foncières dans la zone celui des unités foncières non affectées à une activité entrant dans le champ de la cotisation foncière des entreprises (alinéa 10).
 
- Insertion de l’organisation de la mutation des activités économiques
+• Insertion de l’organisation de la mutation des activités économiques
 
 parmi les opérations d’aménagement
 
@@ -7969,7 +7969,7 @@ Le 3° du I modifie l’article L. 300-1 du code de l’urbanisme, qui définit 
 
 Le présent alinéa y ajoute l’organisation de la mutation des activités économiques (alinéa 14).
 
- Octroi au préfet, au maire et au président d’EPCI de la faculté
+• Octroi au préfet, au maire et au président d’EPCI de la faculté
 
 d’imposer des travaux d’office pour la réhabilitation des locaux vacants aux propriétaires dans une ZAE située dans le périmètre d’un PPA ou d’une ORT, sous peine d’expropriation
 
@@ -7982,7 +7982,7 @@ Dans une zone d’activité économique, lorsque l’absence d’entretien d’u
 
 Si le propriétaire n’obtempère pas dans un délai d’un an, l’expropriation des locaux peut être engagée par l’autorité qui a procédé à la mise en demeure, au profit de l’autorité qui la prononce (alinéa 17).
 
- Clarification des dispositions permettant la constitution d’associations foncières urbaines et confirmation de la possibilité d’y associer des personnes publiques propriétaires
+• Clarification des dispositions permettant la constitution d’associations foncières urbaines et confirmation de la possibilité d’y associer des personnes publiques propriétaires
 
 Le III et le IV (alinéas 20 à 22) concernent l’hypothèque légale. Ces dispositions visent à faciliter la participation des personnes publiques aux opérations de requalification des zones d’activité. Par modification introduite à l’article 6 de l’ordonnance n° 2004-632 du 1er juillet 2004 relative aux associations syndicales de propriétaires, il est disposé que lorsque les personnes publiques sont membres d’une copropriété, l’hypothèque légale ne peut s’appliquer à ceux de leurs immeubles qui appartiennent au domaine public.
 

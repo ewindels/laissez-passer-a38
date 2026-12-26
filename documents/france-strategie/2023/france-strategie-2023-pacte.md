@@ -56,9 +56,9 @@ D’autre part, la loi organique du 14 mars 2022 relative aux lois de financemen
 
 Le rapport s’organise en trois parties :
 
- une synthèse des travaux ;
+− une synthèse des travaux ;
 
- la première partie est consacrée au sujet de la gouvernance et du partage de la valeur
+− la première partie est consacrée au sujet de la gouvernance et du partage de la valeur
 
 en entreprise. Les quatre thématiques de la loi Pacte directement concernées sont analysées (épargne retraite, intéressement et participation, actionnariat salarié, administrateurs salariés). Le comité, ayant décidé d’approfondir le suivi de ces thématiques, a lancé une étude complémentaire sur les raisons de l’adoption par les entreprises des différents dispositifs de partage de la valeur à leur disposition.
 
@@ -68,11 +68,11 @@ en entreprise. Les quatre thématiques de la loi Pacte directement concernées s
 
 Il envisage également de lancer une autre étude sur la constitution d’une base de données sur les administrateurs siégeant au conseil d’administration des sociétés. Les résultats de ces travaux sont attendus pour le rapport de l’année 2024 ;
 
- la seconde partie présente en détail les thématiques non abordées dans la première
+− la seconde partie présente en détail les thématiques non abordées dans la première
 
 partie et ayant fait l’objet d’un suivi ;
 
- des documents complémentaires figurent en annexes.
+− des documents complémentaires figurent en annexes.
 
 <!-- p. 7 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 OCTOBRE 2023 -->
@@ -516,17 +516,17 @@ Le 26 juin 2023, le projet de loi portant transposition de l’accord national i
 
 Celui-ci reprend les propositions de l’ANI, notamment les suivantes :
 
- les entreprises de moins de 50 salariés pourront mettre en place à titre volontaire un dispositif de participation de branche ou d’entreprise pouvant être moins favorable que la formule légale ;
+• les entreprises de moins de 50 salariés pourront mettre en place à titre volontaire un dispositif de participation de branche ou d’entreprise pouvant être moins favorable que la formule légale ;
 
- les entreprises de 11 à 49 salariés devront mettre en place au moins un dispositif de partage de la valeur dès lors qu’elles sont profitables ;
+• les entreprises de 11 à 49 salariés devront mettre en place au moins un dispositif de partage de la valeur dès lors qu’elles sont profitables ;
 
- une nouvelle obligation de négocier sur les bénéfices exceptionnels concernera les entreprises de 50 salariés et plus qui disposent d’un ou plusieurs délégués syndicaux, lorsqu’elles ouvrent une négociation sur un dispositif de participation ou d’intéressement ;
+• une nouvelle obligation de négocier sur les bénéfices exceptionnels concernera les entreprises de 50 salariés et plus qui disposent d’un ou plusieurs délégués syndicaux, lorsqu’elles ouvrent une négociation sur un dispositif de participation ou d’intéressement ;
 
- le versement de la prime de partage de la valeur pourra s’effectuer en deux fois par an dans la limite des plafonds totaux d’exonération (3 000 euros ou 6 000 euros). Le montant restera, pour les salariés dont la rémunération est inférieure à trois Smic, exonéré de cotisations fiscales et sociales ainsi que d’impôt sur le revenu jusqu’au 31 décembre 2026 ;
+• le versement de la prime de partage de la valeur pourra s’effectuer en deux fois par an dans la limite des plafonds totaux d’exonération (3 000 euros ou 6 000 euros). Le montant restera, pour les salariés dont la rémunération est inférieure à trois Smic, exonéré de cotisations fiscales et sociales ainsi que d’impôt sur le revenu jusqu’au 31 décembre 2026 ;
 
- le « plan de partage de la valorisation de l’entreprise » sera mis en place par accord ;
+• le « plan de partage de la valorisation de l’entreprise » sera mis en place par accord ;
 
- les plafonds d’attribution des actions gratuites seront rehaussés.
+• les plafonds d’attribution des actions gratuites seront rehaussés.
 
 En première lecture, les députés ont amendé le projet de loi pour avancer au 1er janvier 2024, soit d’un an, la mise en œuvre à titre expérimental des dispositifs de partage de la valeur dans les entreprises de 11 à 49 salariés non soumises à l’obligation de participation. Ils ont dispensé de cette expérimentation les sociétés anonymes à participation ouvrière (SAPO). De plus, cette obligation à titre expérimental du partage de la valeur a été étendue aux entreprises de l’économie sociale et solidaire (associations, mutuelles, coopératives) qui emploient au moins 11 salariés et qui ont réalisé un résultat excédentaire au moins égal à 1 % de leurs recettes pendant trois exercices.
 
@@ -559,7 +559,7 @@ Un accord de place renforçant la transparence des frais du PER et mettant en pl
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 OCTOBRE 2023 -->
 
-######  Voir l’article 71 de la loi Pacte
+###### • Voir l’article 71 de la loi Pacte
 
 Éléments d’analyse
 
@@ -693,7 +693,7 @@ Par ailleurs, dans le prolongement de la loi Pacte, la loi n° 2020-734 du 17 ju
 
 L’accord national interprofessionnel (ANI) du 10 février 2023 relatif au partage de la valeur au sein de l’entreprise vise à renforcer ces dispositifs : il propose l’instauration, pour les entreprises de 11 à 49 salariés, d’un mécanisme légal de partage de la valeur si elles dégagent pendant trois années consécutives un bénéfice au moins égal à 1 % de leur chiffre d’affaires. Les partenaires sociaux ayant participé à cet accord mettent aussi en lumière d’autres dispositifs possibles de partage de la valeur et rappellent que le salaire reste la forme essentielle de la reconnaissance du travail.
 
-######  Voir l’article 155 de la loi Pacte
+###### • Voir l’article 155 de la loi Pacte
 
 Éléments d’analyse
 
@@ -816,7 +816,7 @@ Sources : Dares, enquêtes Acemo-Pipa et Acemo TPE 2021, dans Briand A. (2022), 
 
 Le comité Impacte a commandé début 2022 une enquête auprès des dirigeants d’entreprise sur l’intéressement et la participation à BVA. Il s’agit d’un échantillon de 606 entreprises de 10 salariés et plus issus de tous les secteurs d’activité. L’échantillon est représentatif des secteurs d’activité, des différentes tailles d’entreprise et des régions.
 
- La quasi-totalité des dirigeants d’entreprise connaissent les dispositifs d’intéressement
+• La quasi-totalité des dirigeants d’entreprise connaissent les dispositifs d’intéressement
 
 (98 %) et de participation (97 %) et voient bien de quoi il s’agit. Une très large majorité des dirigeants pense que l’intéressement devrait être rendu obligatoire, au moins pour les plus grandes entreprises, mais une majorité de dirigeants estime que le seuil d’obligation du versement de la participation ne devrait pas être abaissé1.
 
@@ -826,11 +826,11 @@ Le comité Impacte a commandé début 2022 une enquête auprès des dirigeants d
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 44 OCTOBRE 2023 -->
 
- 42 % des entreprises proposent un dispositif d’intéressement ou de participation, avec
+• 42 % des entreprises proposent un dispositif d’intéressement ou de participation, avec
 
 de larges disparités en fonction de la taille de l’entreprise (36 % des entreprises de 10 à 49 salariés, 73 % des entreprises de 50 à 249 salariés et 83 % des entreprises de plus de 250 salariés). Dans ces entreprises, les dirigeants ne font pas état, dans leur grande majorité, de difficultés dans la mise en place du dispositif, même si une petite minorité pointe des difficultés liées à la fiscalité ou à la communication aux salariés. Ces dispositifs ont été, la plupart du temps, mis en place par accord au sein du comité social et économique, par convention collective ou par ratification à la majorité des deux tiers des salariés. Environ un tiers des dirigeants d’entreprise ne proposant pas de dispositif d’intéressement ou de participation déclarent l’envisager à l’avenir.
 
- Pour les dirigeants, ces dispositifs représentent des moyens de motiver et fidéliser les
+• Pour les dirigeants, ces dispositifs représentent des moyens de motiver et fidéliser les
 
 salariés et d’accroître leur productivité. La majorité des dirigeants estiment que pour avoir un impact sur la motivation des salariés, le montant de la prime doit être au moins égal à la moitié d’un mois de salaire.
 
@@ -864,7 +864,7 @@ La loi de finances 2021 a apporté des modifications au cadre de l’actionnaria
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 46 OCTOBRE 2023 -->
 
-######  Voir les articles 162 à 168 de la loi Pacte
+###### • Voir les articles 162 à 168 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1025,7 +1025,7 @@ De plus, la loi Pacte a étendu aux sociétés non cotées comptant 1 000 salari
 
 Enfin, les représentants des salariés (autres que les représentants des salariés actionnaires) peuvent bénéficier à leur demande, lors de leur première année d’exercice, d’une formation à la gestion adaptée à l’exercice de leur mandat.
 
-######  Voir les articles 184 à 186 de la loi Pacte
+###### • Voir les articles 184 à 186 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1191,11 +1191,11 @@ Encadré – Rappel sur les dispositifs de partage de la valeur
 
 Les différents dispositifs de partage de la valeur sont rapidement rappelés ci-après. Pour une description plus minutieuse ainsi qu’une mise en perspective avec les autres pays européens, le lecteur peut à se reporter au rapport d’information de l’Assemblée nationale de M. Margueritte et de Mme Sas sur l’évaluation des outils de partage de la valeur en entreprise1, à une publication de la direction générale du Trésor2 ainsi qu’à une note du Conseil d’analyse économique3.
 
- La participation est un mécanisme de redistribution des bénéfices de l’entreprise, obligatoire dans les entreprises dont l’effectif est de 50 salariés ou plus et facultative dans les autres. Le salarié bénéficiaire reçoit une prime dont le montant est fixé par la formule légale ou l’accord de participation de l’entreprise (dans ce cas, le mode de calcul est plus favorable aux salariés).
+• La participation est un mécanisme de redistribution des bénéfices de l’entreprise, obligatoire dans les entreprises dont l’effectif est de 50 salariés ou plus et facultative dans les autres. Le salarié bénéficiaire reçoit une prime dont le montant est fixé par la formule légale ou l’accord de participation de l’entreprise (dans ce cas, le mode de calcul est plus favorable aux salariés).
 
- L’intéressement est un mécanisme d’épargne salariale lié aux résultats ou aux performances de l’entreprise. Toutes les entreprises peuvent le mettre en place par voie d’accord avec les salariés. Dans les entreprises de moins de 50 salariés, l’intéressement peut être mis en place par décision unilatérale de l’employeur. Le salarié bénéficiaire de l’intéressement perçoit une prime dont le montant et les conditions de versement sont fixés par l’accord d’entreprise ou par la décision unilatérale.
+• L’intéressement est un mécanisme d’épargne salariale lié aux résultats ou aux performances de l’entreprise. Toutes les entreprises peuvent le mettre en place par voie d’accord avec les salariés. Dans les entreprises de moins de 50 salariés, l’intéressement peut être mis en place par décision unilatérale de l’employeur. Le salarié bénéficiaire de l’intéressement perçoit une prime dont le montant et les conditions de versement sont fixés par l’accord d’entreprise ou par la décision unilatérale.
 
- La prime de partage de la valeur (anciennement appelée « prime Macron » ou « prime exceptionnelle de pouvoir d’achat ») permet à l’employeur de verser au salarié une prime, facultative. Son montant maximum est de 3 000 euros, porté à un maximum de 6 000 euros dans certains cas (comme la signature d’un accord d’intéressement).
+• La prime de partage de la valeur (anciennement appelée « prime Macron » ou « prime exceptionnelle de pouvoir d’achat ») permet à l’employeur de verser au salarié une prime, facultative. Son montant maximum est de 3 000 euros, porté à un maximum de 6 000 euros dans certains cas (comme la signature d’un accord d’intéressement).
 
 L’actionnariat salarié permet à une entreprise d’associer ses salariés à son capital. Il est mobilisable dans les sociétés par actions, qu’elles soient cotées ou non et tous les salariés d’une entreprise peuvent en bénéficier. Il est mis en place par l’intermédiaire de l’augmentation de capital réservée aux salariés, la cession de titres réservés aux salariés, l’attribution gratuite d’actions ou encore de stock-options.
 
@@ -1209,7 +1209,7 @@ L’actionnariat salarié permet à une entreprise d’associer ses salariés à
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 62 OCTOBRE 2023 -->
 
- L’épargne salariale est un système d’épargne collectif mis en place dans certaines entreprises. Les sommes distribuées aux salariés au titre de l’intéressement et de la participation peuvent être placées dans des plans d’épargne salariale qui peuvent prendre la forme de plan d’épargne entreprise (PEE) ou de plan d’épargne retraite (PER). Ces supports peuvent également recevoir, dans certaines limites, des versements volontaires du salarié et de l’entreprise (on parle alors d’abondement). Conformément à la loi Pacte du 19 mai 2019 et comme prévu par l’ordonnance du 24 juillet 2019 portant réforme de l’épargne retraite, les contrats PERP (plan d’épargne retraite populaire), Madelin pour les indépendants, Perco (plan d’épargne pour la retraite collectif, pour les salariés) et Préfon ne sont plus commercialisés depuis le 1er octobre 2020.
+• L’épargne salariale est un système d’épargne collectif mis en place dans certaines entreprises. Les sommes distribuées aux salariés au titre de l’intéressement et de la participation peuvent être placées dans des plans d’épargne salariale qui peuvent prendre la forme de plan d’épargne entreprise (PEE) ou de plan d’épargne retraite (PER). Ces supports peuvent également recevoir, dans certaines limites, des versements volontaires du salarié et de l’entreprise (on parle alors d’abondement). Conformément à la loi Pacte du 19 mai 2019 et comme prévu par l’ordonnance du 24 juillet 2019 portant réforme de l’épargne retraite, les contrats PERP (plan d’épargne retraite populaire), Madelin pour les indépendants, Perco (plan d’épargne pour la retraite collectif, pour les salariés) et Préfon ne sont plus commercialisés depuis le 1er octobre 2020.
 
 ###### Renforcer l’information sur les conseils d’administration
 
@@ -1297,7 +1297,7 @@ En vue du déploiement du guichet unique au 1er janvier 2023, le décret n° 202
 
 L’arrêté du 28 décembre 2022 a introduit une procédure dérogatoire (appelée communément « procédure de continuité ») à partir du 1er janvier 2023, destinée à assurer la continuité du service en cas de difficulté grave de fonctionnement du service informatique du guichet unique. En conséquence, l’ancien dispositif du « guichet entreprises » a pu être appelé pour les procédures non encore ouvertes au 1er janvier 2023 sur le guichet unique. Le guichet entreprises rencontrant des difficultés, l’arrêté du 17 février 2023 adapte la procédure dérogatoire en précisant les modalités de saisine des organismes compétents pour assurer la continuité du service, ainsi que les modes de transmission d'informations et de pièces. Pour certains types de formalités, il autorise ainsi l’utilisation d’Infogreffe et la transmission de certains documents sous format papier aux greffes. L’arrêté du 27 juin 2023 proroge la procédure dérogatoire jusqu’au 31 décembre 2023.
 
-######  Voir les articles 1 et 2 de la loi Pacte
+###### • Voir les articles 1 et 2 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1443,7 +1443,7 @@ Aujourd’hui, le seul indicateur de suivi disponible est le volume de dossiers 
 
 Depuis le 1er janvier 2020, la loi Pacte a regroupé ou relevé les seuils sociaux et réduit les obligations légales que ces derniers représentent pour les employeurs. Principalement regroupées autour de trois seuils désormais (11, 50, 250 salariés), diverses obligations ont ainsi été réduites, comme l’établissement d’un règlement intérieur, la contribution au Fonds national d’aide au logement ou encore la mise à disposition d’un local de restauration. Le calcul des effectifs, qui détermine le dépassement ou non des seuils sociaux, est désormais harmonisé (il s’agit de l’effectif « sécurité sociale ») : pour l’année n, il correspond à la moyenne des effectifs de chaque mois de l’année civile n-1. La loi prévoit en outre qu’un seuil est considéré franchi uniquement lorsque l’effectif a été atteint pendant cinq années consécutives ; en revanche, le franchissement à la baisse d’un seuil d’effectif sur une année exonère immédiatement l’employeur des obligations en cause.
 
-######  Voir l’article 11 de la loi Pacte
+###### • Voir l’article 11 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1530,7 +1530,7 @@ Source : France Stratégie, à partir des données de l’Acoss
 
 La loi Pacte impose, depuis le 1er janvier 2020, que chaque produit d’assurance-vie en unités de compte présente au moins une unité de compte placée dans un investissement socialement responsable, solidaire ou vert. À partir du 1er janvier 2022, les contrats doivent proposer des produits en unités de compte investis dans les trois types d’encours. Une unité de compte doit respecter certains critères quant à sa composition et sa labellisation. La loi Pacte impose aussi que les produits d’épargne retraite proposent au moins deux profils d’investissement, dont un qui comprend un fonds solidaire.
 
-######  Voir les articles 71 (pour l’épargne retraite) et 72 (pour l’assurance-vie) de la loi Pacte
+###### • Voir les articles 71 (pour l’épargne retraite) et 72 (pour l’assurance-vie) de la loi Pacte
 
 Éléments d’analyse
 
@@ -1546,15 +1546,15 @@ Le législateur a choisi, entre autres moyens d’encouragement, le développeme
 
 La loi Pacte prévoit que les produits d’assurance-vie et d’épargne retraite proposent des UC répondant à trois objectifs :
 
- investissement socialement responsable, par l’obtention du label ISR auprès
+− investissement socialement responsable, par l’obtention du label ISR auprès
 
 d’auditeurs accrédités ;
 
- financement de la transition énergétique et écologique, par l’obtention du label Greenfin
+− financement de la transition énergétique et écologique, par l’obtention du label Greenfin
 
 auprès d’auditeurs accrédités ;
 
- investissement dans des entreprises solidaires d’utilité sociale, selon des modalités qui
+− investissement dans des entreprises solidaires d’utilité sociale, selon des modalités qui
 
 ne correspondent pas à l’obtention d’un label1.
 
@@ -1590,15 +1590,15 @@ Le projet de loi « industrie verte » adopté par l’Assemblée nationale en p
 
 Le 6 juillet 2021, la Commission européenne a rendu publique sa stratégie pour le financement de la transition vers une économie durable. Elle reprend la base du plan d’action pour le financement de la croissance durable adopté par la Commission en 2018. Elle se fonde sur trois éléments constitutifs :
 
- la publication d’informations en matière de durabilité par les grandes entreprises et les
+− la publication d’informations en matière de durabilité par les grandes entreprises et les
 
 entreprises cotées (« Corporate Sustainability Reporting Directive » ou CSRD) ainsi que par les acteurs des marchés financiers proposant des produits d’investissement et les conseillers financiers (« Sustainable Finance Disclosure Regulation » ou SFDR) ;
 
- la « taxonomie », un système de classification des activités en fonction de leur
+− la « taxonomie », un système de classification des activités en fonction de leur
 
 durabilité ;
 
- des outils d’investissement tels qu’un règlement sur les indices de référence climatiques
+− des outils d’investissement tels qu’un règlement sur les indices de référence climatiques
 
 ou de normes sur les obligations vertes.
 
@@ -1606,15 +1606,15 @@ ou de normes sur les obligations vertes.
 
 Depuis 2021, un ensemble de réglementations est mis en place afin de suivre cette stratégie. Le règlement sur la publication d’informations en matière de durabilité dans le secteur des services financiers (SFDR) a commencé à entrer en vigueur en 2021. Il permet notamment de séparer les catégories d’actifs en fonction de leur durabilité. L’objectif du règlement SFDR est d’offrir un cadre de transparence sur les fonds d’investissement. Il existe trois catégories :
 
- les fonds relevant de l’article 6 (ils intègrent les considérations relatives au risque
+− les fonds relevant de l’article 6 (ils intègrent les considérations relatives au risque
 
 environnemental, social et de gouvernance financièrement importantes dans le processus de décision d’investissement, ou expliquent pourquoi le risque lié au développement durable n’est pas pertinent) ;
 
- les fonds relevant de l’article 8 (ils promeuvent des caractéristiques sociales ou
+− les fonds relevant de l’article 8 (ils promeuvent des caractéristiques sociales ou
 
 environnementales et peuvent investir dans des investissements durables) ;
 
- les fonds relevant de l’article 9 (ils ont un objectif d’investissement durable).
+− les fonds relevant de l’article 9 (ils ont un objectif d’investissement durable).
 
 [^1]: 1 Ces fonds ont pour objectif d’apporter des financements de longue durée à des projets d’infrastructure, à des sociétés non cotées ou à des PME cotées qui émettent des instruments de capitaux propres ou de dette.
 
@@ -1733,7 +1733,7 @@ Dans le cadre des discussions sur le projet de loi relatif à l’industrie vert
 
 La loi Pacte entend renforcer le rôle de l’assurance-vie dans le financement de l’économie. Elle vise à accroître la mobilité de l’assurance-vie vers les nouveaux plans d’épargne retraite, notamment par un avantage fiscal spécifique. Elle renforce également les obligations d’information de l’assureur, pour les contrats euros et les contrats en unités de compte, que ce soit avant ou après la conclusion du contrat. Ces informations concernent en particulier le montant de la valeur de rachat, le rendement garanti ou encore les performances passées (brutes et nettes de frais). La loi Pacte étend également la liste des instruments financiers pouvant être éligibles aux contrats d’assurance-vie. Un accord de place a été signé le 2 février 2022. Il engage ses signataires à publier un tableau standardisé de frais. L’arrêté du 24 février 2022 instaure un nouveau cadre de transparence. Il vient renforcer l’information précontractuelle et l’information annuelle sur les frais du plan d’épargne retraite (PER) et de l’assurance-vie. Enfin, un arrêté du 4 avril 2023 prévoit que l’information précontractuelle présente les frais de rétrocession de commission dans les frais de gestion et les frais totaux.
 
-######  Voir l’article 72 de la loi Pacte
+###### • Voir l’article 72 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1905,7 +1905,7 @@ Le projet de loi « industrie verte » s’inscrit dans la continuité de la loi
 
 Depuis le 1er juillet 2020, la loi Pacte permet un retrait partiel après cinq années de détention sans entraîner la clôture du PEA-PME (plan d’épargne en actions dédié aux PME). Avant cinq ans, cette possibilité a été élargie sous certaines conditions (licenciement, retraite anticipée, invalidité, etc.). De plus, divers instruments de dettes (titres participatifs, obligations à taux fixe, etc.) peuvent désormais, sous certains plafonnements, être logés dans un PEA-PME. Depuis le 23 août 2019, le plafond du PEA PME-ETI est passé de 75 000 euros à 225 000 euros, tandis que le plafond du PEA est maintenu à 150 000 euros. En outre, les frais des PEA et PEA-PME sont plafonnés depuis le 1er juillet 2020.
 
-######  Voir les articles 89 à 93 de la loi Pacte
+###### • Voir les articles 89 à 93 de la loi Pacte
 
 Éléments d’analyse
 
@@ -1963,7 +1963,7 @@ La loi Pacte a autorisé le transfert au secteur privé de la majorité du capit
 
 L’ANJ regroupe, en les élargissant, les prérogatives de l’ancienne Arjel, du ministère du Budget sur les jeux de loterie et les paris sportifs en point de vente, ainsi que celles exercées conjointement par les ministères du Budget et de l’Agriculture sur le réseau physique des paris sur les courses hippiques (le Pari mutuel urbain - PMU). FDJ et le PMU doivent soumettre à l’approbation de l’ANJ, chaque année, leurs programmes des jeux pour l’année suivante. Ils doivent également, à l’instar des autres opérateurs agréés, fournir leur plan d’actions contre le jeu excessif et le jeu des mineurs, ainsi qu’un document détaillant leur stratégie publi-promotionnelle annuelle et leur plan d’actions en matière de lutte contre la fraude et le blanchiment. Pour les activités sous droits exclusifs, l’exploitation de chaque jeu (grattage, tirage, en point de vente et en ligne) est soumise à une autorisation préalable de l’ANJ, qui a des capacités de contrôle et de sanction.
 
-######  Voir les articles 137 et 138 de la loi Pacte
+###### • Voir les articles 137 et 138 de la loi Pacte
 
 <!-- p. 108 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
@@ -2031,11 +2031,11 @@ Depuis 2020, le groupe FDJ a inscrit une raison d’être dans ses statuts : « 
 
 En termes de développement, le renforcement de l’offre commerciale du groupe FDJ passe actuellement par trois canaux.
 
- Dans le domaine des jeux en concurrence, une offre de poker en ligne sur l’application
+− Dans le domaine des jeux en concurrence, une offre de poker en ligne sur l’application
 
 ParionsSport est lancée et en 2023 l’acquisition de l’opérateur de paris sportifs et hippiques ZEturf doit être finalisée (l’Autorité de la concurrence a donné son avis favorable sous conditions le 15 septembre 20233).
 
- Le nombre de points d’encaissement pour l’activité « paiement & services » doit être
+− Le nombre de points d’encaissement pour l’activité « paiement & services » doit être
 
 augmenté. Elle permet de réaliser des encaissements pour le compte de tiers dans le réseau des points de vente FDJ (essentiellement les buralistes). À cet égard, FDJ a remporté en 2020 un appel d’offres de la direction générale des Finances publiques pour l’encaissement en numéraire et en carte bancaire des impôts, amendes ou factures de collectivités locales. Le groupe a également lancé la marque Nirio pour des services de paiement des factures du quotidien (bailleurs, énergéticiens, etc.) et a acquis deux sociétés spécialisées dans la gestion et le paiement en point de vente (Aleda et L’Addition).
 
@@ -2049,11 +2049,11 @@ augmenté. Elle permet de réaliser des encaissements pour le compte de tiers da
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 110 OCTOBRE 2023 -->
 
- Les partenariats internationaux sont élargis. Fin 2022, FDJ et Scientific Games (société
+− Les partenariats internationaux sont élargis. Fin 2022, FDJ et Scientific Games (société
 
 américaine de services aux loteries) ont annoncé un partenariat pour commercialiser de nouveaux jeux phygitaux1.
 
- En juillet 2023, FDJ a signé un accord pour l’acquisition de Premier Lotteries Ireland qui
+− En juillet 2023, FDJ a signé un accord pour l’acquisition de Premier Lotteries Ireland qui
 
 détient les droits exclusifs pour opérer la loterie nationale irlandaise jusqu’en 2034. La finalisation de cette transaction reste soumise aux conditions suspensives usuelles, notamment l’autorisation du régulateur de la loterie nationale irlandaise.
 
@@ -2164,7 +2164,7 @@ En matière de prévention des comportements d’addiction aux jeux, FDJ propose
 
 Si le capital de La Poste reste intégralement public, la loi Pacte autorise l’État à ne plus détenir la majorité du capital afin de permettre la constitution d’un grand pôle financier public sous le contrôle de la Caisse des dépôts. Par ailleurs, le décret n° 2020-622 du 20 mai 2020 dispose que La Poste et ses filiales chargées d’une mission de service public, comme La Banque Postale, sont soumises au contrôle économique et financier de l’État qui est prévu par le décret du 26 mai 1955. La création du nouveau pôle financier public est intervenue le 4 mars 2020 avec le transfert à La Poste de la majorité du capital de CNP Assurances et la détention majoritaire du capital de La Poste par la Caisse des dépôts.
 
-######  Voir l’article 151 de la loi Pacte
+###### • Voir l’article 151 de la loi Pacte
 
 Éléments d’analyse
 
@@ -2222,19 +2222,19 @@ La Poste assure quatre missions de service public2, un champ plus large que celu
 
 Les missions sont :
 
- Le service universel postal, qui consiste à lever et à distribuer courrier et colis (envois
+• Le service universel postal, qui consiste à lever et à distribuer courrier et colis (envois
 
 réalisés par le public à l’unité) six jours sur sept au domicile, sur tout le territoire, à des prix encadrés (le courrier représente les quatre cinquièmes du volume de cette mission) ;
 
- Le transport et la distribution de la presse, sur tout le territoire, six jours sur sept, à des
+• Le transport et la distribution de la presse, sur tout le territoire, six jours sur sept, à des
 
 tarifs inférieurs aux tarifs du service universel ;
 
- L’aménagement du territoire avec la présence d’au moins 17 000 points de contact
+• L’aménagement du territoire avec la présence d’au moins 17 000 points de contact
 
 (pas plus de 10 % de la population d’un département ne peut se trouver éloignée de plus de cinq kilomètres et de plus de vingt minutes de trajet automobile d’un point de contact de La Poste3) ;
 
- L’accessibilité bancaire en vertu de laquelle toute personne peut ouvrir un livret A et
+• L’accessibilité bancaire en vertu de laquelle toute personne peut ouvrir un livret A et
 
 effectuer gratuitement des opérations de dépôt et de retrait à partir de 1,50 euro4.
 
@@ -2257,14 +2257,14 @@ pour quelques opérateurs postaux européens
 
 | Opérateur postal | Service universel postal | Transport et distribution de la presse | Accès à des services financiers de base | Aménagement du territoire | Missions de proximité des facteurs |
 | --- | --- | --- | --- | --- | --- |
-| La Poste (France) |  |  |  |  |  |
-| › bPost (Belgique) |  |  |  |  |  |
-| › Poste Italiane (Italie) |  |  |  |  |  |
-| › PostNL (Pays-Bas) |  |  |  |  |  |
-| › Deutsche Post DHL (Allemagne) |  |  |  |  |  |
-| › Correos (Espagne) |  |  |  |  |  |
-| › Royal Mail (Royaume-Uni) |  |  |  |  |  |
-| › La Poste (Suisse) |  |  |  |  |  |
+| La Poste (France) | √ | √ | √ | √ |  |
+| › bPost (Belgique) | √ | √ | √ | √ | √ |
+| › Poste Italiane (Italie) | √ | √ | √ |  |  |
+| › PostNL (Pays-Bas) | √ |  |  |  |  |
+| › Deutsche Post DHL (Allemagne) | √ |  |  |  |  |
+| › Correos (Espagne) | √ |  |  |  |  |
+| › Royal Mail (Royaume-Uni) | √ |  |  | √ |  |
+| › La Poste (Suisse) | √ | √ | √ |  |  |
 <!-- /tableau -->
 
 Source : Cour des comptes (2023), Les missions de service public du groupe La Poste. Un coût croissant, un usage moins fréquent – Exercices 2017-2022, coll. « Audit Flash », mai, p. 13 ; d’après La Poste, CGEFi (traitement Cour des comptes)
@@ -2273,11 +2273,11 @@ Source : Cour des comptes (2023), Les missions de service public du groupe La Po
 
 La réalisation des missions de service public de La Poste est suivie et contrôlée par différents acteurs institutionnels. La Cour des comptes considère que cette architecture de gouvernance des missions de La Poste est satisfaisante1.
 
- L’Agence des participations de l’État (ministère de l’Économie, des Finances et de la
+• L’Agence des participations de l’État (ministère de l’Économie, des Finances et de la
 
 Souveraineté industrielle et numérique) siège au conseil d’administration de La Poste. L’Agence représente l’État actionnaire qui, ainsi, participe à la nomination et à la fixation de la rémunération des dirigeants, suit le budget, les cessions et les acquisitions ainsi que le plan pluriannuel stratégique.
 
- Le directeur général des Entreprises (ministère de l’Économie, des Finances et de la
+• Le directeur général des Entreprises (ministère de l’Économie, des Finances et de la
 
 Souveraineté industrielle et numérique) siège au conseil d’administration de La Poste en tant que commissaire du gouvernement. La Direction assure le suivi des obligations des missions de service public assurées par La Poste, y compris l’accessibilité bancaire.
 
@@ -2287,25 +2287,25 @@ Souveraineté industrielle et numérique) siège au conseil d’administration d
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 120 OCTOBRE 2023 -->
 
- Le Contrôle général économique et financier (ministère de l’Économie, des Finances et
+• Le Contrôle général économique et financier (ministère de l’Économie, des Finances et
 
 de la Souveraineté industrielle et numérique) évalue la performance du groupe.
 
- La direction générale du Trésor assure le pilotage de la mission d’accessibilité bancaire.
+• La direction générale du Trésor assure le pilotage de la mission d’accessibilité bancaire.
 
- La Caisse des dépôts et des consignations est actionnaire de contrôle. À ce titre, elle
+• La Caisse des dépôts et des consignations est actionnaire de contrôle. À ce titre, elle
 
 compte des représentants au conseil d’administration de La Poste, dont le directeur général de la Caisse des dépôts et le directeur général de la Banque des Territoires.
 
- L’Arcep (Autorité de régulation des communications électroniques, des postes et de la
+• L’Arcep (Autorité de régulation des communications électroniques, des postes et de la
 
 distribution de la presse) assure la régulation des activités postales. Elle contrôle les obligations de qualité de service de La Poste fixé par le pouvoir exécutif, à travers des dispositifs de suivi (notamment la publication par La Poste d’un tableau de bord annuel). Elle encadre les tarifs des prestations du service universel. Enfin, elle évalue le coût net de la mission d’aménagement du territoire, le coût net de la mission de transport et de distribution de la presse et le coût net de la mission de service universel postal.
 
- La Commission européenne se prononce sur la conformité des missions et de leur
+• La Commission européenne se prononce sur la conformité des missions et de leur
 
 compensation au regard du droit européen.
 
- Le Parlement opère un rôle de contrôle et de proposition et il vote le projet de loi de
+• Le Parlement opère un rôle de contrôle et de proposition et il vote le projet de loi de
 
 finances dans lequel figurent les montants destinés à soutenir les missions de service public de La Poste.
 
@@ -2610,7 +2610,7 @@ La Poste fait savoir que la difficulté d’évaluation de la mission tient au f
 
 Le Fonds pour l’innovation et l’industrie (FII) a été lancé le 15 janvier 2018. Il consistait en un ensemble d’actifs de 10 milliards d’euros dont a été doté Bpifrance. Ce fonds visait à promouvoir les technologies de rupture comme l’intelligence artificielle, la nanoélectro-nique ou encore le stockage d’énergie. Les 10 milliards d’euros d’actifs n’avaient pas vocation à être consommés mais étaient placés avec l’objectif d’engendrer un rendement annuel récurrent attendu de 250 millions d’euros. Les produits ainsi obtenus devaient servir au financement de dispositifs de soutien à l’innovation de rupture, sous la forme de subventions, d’avances remboursables ou encore de prêts. La loi de finances initiale pour 2023 a supprimé le FII. Il a été remplacé par une dotation de 262,50 millions d’euros alloués au programme 425 « Financement structurel des écosystèmes d’innovation ».
 
-######  Voir les articles 147 à 150 de la loi Pacte
+###### • Voir les articles 147 à 150 de la loi Pacte
 
 Éléments d’analyse
 
@@ -2669,7 +2669,7 @@ Pour toutes les raisons évoquées précédemment, le projet de loi de finance 2
 
 Pour les activités de nature à porter atteinte aux intérêts de la défense nationale, participant à l’exercice de l’autorité publique ou de nature à porter atteinte à l’ordre public et à la sécurité publique, la loi Pacte prévoit que les pouvoirs du ministre chargé de l’Économie dans le cadre du contrôle des investissements directs étrangers en France (IDEF) soient renforcés, à travers notamment la consolidation des possibilités d’injonction, de mesures conservatoires et de sanctions. En outre, le seuil de participation déclenchant le contrôle d’un IDEF est abaissé de 25 % à 10 % pour les entreprises cotées (décret n° 2020-892 du 22 juillet 2020), initialement jusqu’à fin 2020, puis prorogé jusqu’au 31 décembre 2023 (décret n° 2022-1622 du 23 décembre 2022)1. Depuis l’arrêté du 10 septembre 2021 relatif aux investissements étrangers en France, on retrouve, parmi les technologies critiques, celles intervenant dans la production d’énergie renouvelable.
 
-######  Voir les articles 152 à 154 de la loi Pacte.
+###### • Voir les articles 152 à 154 de la loi Pacte.
 
 Éléments d’analyse
 
@@ -2862,7 +2862,7 @@ La qualité de société à mission apparaît au registre du commerce et des soc
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 144 OCTOBRE 2023 -->
 
-######  Voir les articles 169 à 177 de la loi Pacte
+###### • Voir les articles 169 à 177 de la loi Pacte
 
 Éléments d’analyse
 
@@ -2918,17 +2918,17 @@ Le ministre de l’Économie et des Finances demandait, en septembre 2019, que l
 
 Les principales caractéristiques des sociétés à mission sont les suivantes5 :
 
- elles sont plutôt jeunes puisque 76 % ont été créées après 2010. D’ailleurs, 36 % des
+− elles sont plutôt jeunes puisque 76 % ont été créées après 2010. D’ailleurs, 36 % des
 
 sociétés à mission ont inscrit directement la mission dans leurs statuts lors de leur création ;
 
- elles appartiennent majoritairement aux services (76 %), le commerce arrivant en
+− elles appartiennent majoritairement aux services (76 %), le commerce arrivant en
 
 deuxième position (12 %) ;
 
- elles se répartissent sur tout le territoire mais 46 % se concentrent en Île-de-France ;
+− elles se répartissent sur tout le territoire mais 46 % se concentrent en Île-de-France ;
 
- 9 % d’entre elles possèdent un label RSE.
+− 9 % d’entre elles possèdent un label RSE.
 
 Du point de vue de la répartition territoriale, la surreprésentation de l’Île-de-France dans les sociétés à mission pourrait s’expliquer, entre autres, par le fait que la région est naturellement sur-représentée par rapport aux autres en concentrant 26 %1 du nombre d’unités légales actives en France et en accueillant beaucoup de sièges sociaux (dont on fait l’hypothèse qu’ils sont dépositaires du statut d’entreprise à mission pour leur groupe).
 
@@ -2954,13 +2954,13 @@ Deux ans après la promulgation de la loi Pacte, le ministre de l’Économie et
 
 \1. Rédiger un guide de bonnes pratiques à destination des TPE et PME.
 
- Cette recommandation est mise en œuvre. Plusieurs sites internet donnent cette
+⇨ Cette recommandation est mise en œuvre. Plusieurs sites internet donnent cette
 
 information, par exemple celui de Bpifrance5.
 
 \2. Multiplier les actions de sensibilisation et de formation en mobilisant les réseaux ainsi que la Communauté des entreprises à mission, le Conseil national des greffiers des tribunaux de commerce et Bpifrance.
 
- La Communauté des entreprises à mission et le Conseil national des greffiers sont
+⇨ La Communauté des entreprises à mission et le Conseil national des greffiers sont
 
 actifs sont actifs dans ce domaine. De plus, les pouvoirs publics participent à la visibilité de la Communauté : par exemple, Olivia Grégoire, ministre déléguée chargée des Petites et Moyennes Entreprises, du Commerce, de l’Artisanat et du Tourisme a ouvert la conférence du 23 mars 2023 sur le baromètre des entreprises à mission.
 
@@ -2980,31 +2980,31 @@ actifs sont actifs dans ce domaine. De plus, les pouvoirs publics participent à
 
 \3. Développer des raisons d’être dans les entités publiques.
 
- Cette recommandation est largement mise en œuvre pour celles relevant de l’APE
+⇨ Cette recommandation est largement mise en œuvre pour celles relevant de l’APE
 
 (voir supra) ; les informations ne sont pas disponibles sur celles relevant de Bpifrance.
 
 \4. Inviter les établissements publics à caractère industriel et commercial (EPIC) à se doter d’une raison d’être.
 
- S’il n’y a pas eu de démarche formelle effectuée. Au cas par cas, certains
+⇨ S’il n’y a pas eu de démarche formelle effectuée. Au cas par cas, certains
 
 établissements publics peuvent se dotent d’une raison d’être (voir Annexe 11). Au 31 août 2022, ils sont par exemple deux à figurer dans le portefeuille de l’APE et à posséder une raison d’être (port de La Rochelle et RATP).
 
 \5. Étendre les articles L. 210-10 à L. 210-12 du Code de commerce aux sociétés civiles et aux groupements d’intérêt économique. Étudier l’extension de cette qualité aux associations.
 
- Cette recommandation n’est pas mise en œuvre. Les associations demeurent
+⇨ Cette recommandation n’est pas mise en œuvre. Les associations demeurent
 
 exclues de la qualité de société à mission.
 
 \6. Émettre une circulaire à destination des greffiers pour homogénéiser les conditions de déclaration de la qualité de société à mission.
 
- Cette recommandation est en cours de mise en œuvre. Le Conseil national des
+⇨ Cette recommandation est en cours de mise en œuvre. Le Conseil national des
 
 greffiers des tribunaux de commerce développe les pratiques en matière de contrôle des entreprises à mission1 auprès des 141 greffes de son maillage territorial. Des développements concernant les sociétés à mission sont intégrés dans la formation initiale et continue des collaborateurs, et dans les formations annuelles des greffiers des tribunaux de commerce. Par exemple, un webinaire sur ce thème est organisé à destination des greffiers des tribunaux de commerce le 28 septembre 2023. De plus, un partenariat avec la Communauté des entreprises à mission (voir ci-après) permet de renforcer l’expertise en matière de contrôle sur la conformité de la société avec la qualité de mission.
 
 \7. Établir un lien direct entre le Conseil national des greffiers des tribunaux de commerce et la Communauté des entreprises à mission pour croiser les listes.
 
- Cette recommandation est mise en œuvre. Le 28 février 2022, une convention
+⇨ Cette recommandation est mise en œuvre. Le 28 février 2022, une convention
 
 de partenariat est signée entre le Conseil national des greffiers des tribunaux de commerce et la Communauté des entreprises à mission par laquelle ils mettent en commun leurs moyens en vue de la sensibilisation et de la formation des entreprises et des professionnels. Par cette collaboration, conclue pour une durée de deux ans, des travaux communs sont coordonnés afin d’améliorer la publication de statistiques sur les entreprises à mission, de mettre en œuvre des actions communes de communication et de formation, et de développer les bonnes pratiques en matière de contrôle des entreprises à mission. Le Conseil national communique à la Communauté des entreprises à mission les statistiques relatives aux sociétés à mission afin d’alimenter l’Observatoire des sociétés à mission.
 
@@ -3016,25 +3016,25 @@ de partenariat est signée entre le Conseil national des greffiers des tribunaux
 
 \8. Recommander que les sociétés dotées d’une raison d’être statutaire rendent compte une fois par an à leurs actionnaires.
 
- La mise en œuvre de cette recommandation est possible et elle n’est pas
+⇨ La mise en œuvre de cette recommandation est possible et elle n’est pas
 
 généralisée ; elle est à la main de chaque société.
 
 \9. Conditionner une fraction de la rémunération variable (cible minimale de 20 %) des salariés et dirigeants d’entreprise à des critères extra-financiers objectifs en lien avec la raison d’être.
 
- La mise en œuvre de cette recommandation est possible et elle n’est pas
+⇨ La mise en œuvre de cette recommandation est possible et elle n’est pas
 
 généralisée ; elle est à la main de chaque société. À la connaissance du comité, il n’y a pas eu de prises de position d’organisations professionnelles sur le sujet.
 
 \10. Obliger les sociétés à mission à publier, à partir de 2027 sur l’exercice 2026, un rapport de durabilité.
 
- Cette recommandation va être mise en œuvre selon la taille de l’entreprise en
+⇨ Cette recommandation va être mise en œuvre selon la taille de l’entreprise en
 
 application de la directive CRSD. La directive européenne NFRD (Non Financial Reporting Directive) qui encadre aujourd’hui les déclarations de performance extra-financière des sociétés européennes, sera bientôt remplacée par une nouvelle directive, plus ambitieuse : la directive (UE) 2022/2464, dite « CSRD » (Corporate Sustainability Reporting Directive), qui s’appliquera progressivement à compter du 1er janvier 20241.
 
 \11. Réaffirmer le rôle du conseil d’administration et/ou des instances dirigeantes dans la gouvernance de l’entreprise et préciser le rôle du comité de mission.
 
- Le principe de hiérarchie des organes sociaux et celui de répartition des compétences
+⇨ Le principe de hiérarchie des organes sociaux et celui de répartition des compétences
 
 demeurent constants au regard du Code de commerce. On peut tout de même mentionner que le droit des sociétés s’ouvre de plus en plus aux attentes sociétales2.
 
@@ -3048,13 +3048,13 @@ demeurent constants au regard du Code de commerce. On peut tout de même mention
 
 \12. Clarifier le champ d’intervention de l’organisme tiers indépendant (OTI).
 
- Cette recommandation est mise en œuvre. La Communauté des entreprises à
+⇨ Cette recommandation est mise en œuvre. La Communauté des entreprises à
 
 mission a conduit des travaux avec la Compagnie nationale des commissaires aux comptes (CNCC) et l’Afnor. Ils ont abouti à la publication du guide méthodologique de vérification des sociétés à mission à destination des organismes tiers indépendants1. Sa vocation est de devenir le socle de référence pour les OTI dans le respect du décret du 27 mai 2021 qui précise les modalités de réalisation de leurs missions. Enfin, le Comité français d’accréditation (COFRAC) audite les cabinets pour qu’ils soient officiellement accrédités comme OTI, après avoir vérifié la recevabilité de leur dossier. Au 16 août 2023, 29 OTI ont l’habilitation à réaliser des audits à titre provisoire (dossier recevable) et 11 sont officiellement accrédités2.
 
 \13. Inciter toute société européenne à se doter d’une raison d’être.
 
- En Italie, depuis le 1er janvier 2016, il existe la qualité de Società Benefit3.
+⇨ En Italie, depuis le 1er janvier 2016, il existe la qualité de Società Benefit3.
 
 Les entreprises qui l’ont adoptée doivent mentionner dans leurs statuts un ou plusieurs buts de « bénéfice commun ». Au 30 septembre 2021, 1 344 sociétés possèdent la qualité4. Ailleurs en Europe, les lois n’ont pour l’instant pas prévu d’introduire des équivalents à la société à mission.
 
@@ -3109,7 +3109,7 @@ Cet appel à projet complète l’initiative de l’association Entreprises à m
 
 La loi Pacte a créé, lors de sa promulgation le 23 mai 2019, le fonds de pérennité. Il s’agit d’un véhicule juridique hybride destiné à recueillir les titres de capital – actions ou parts sociales – d’une ou plusieurs sociétés transmis de manière irrévocable et gratuite par leurs fondateurs dans le but de contribuer à la pérennité économique de ces sociétés et, le cas échéant, de réaliser ou de financer des œuvres ou des missions d’intérêt général. Les statuts du fonds de pérennité déterminent notamment la dénomination, l’objet, le siège et les modalités de fonctionnement du fonds. En vertu du décret n° 2020-537 du 7 mai 2020, le Contrôle général économique et financier (CGEFi) est désigné comme l’autorité administrative chargée du contrôle des fonds de pérennité. La circulaire du 30 décembre 2020 relative à l’organisation, au fonctionnement et au contrôle des fonds de pérennité précise les modalités d’échanges de documents.
 
-######  Voir l’article 177 de la loi Pacte
+###### • Voir l’article 177 de la loi Pacte
 
 Éléments d’analyse
 
@@ -3142,7 +3142,7 @@ Les modalités de la mise en œuvre d’une base de données sur les délais de 
 
 La loi Pacte, en transposition de la directive européenne relative à la facturation électronique, oblige à la transmission des factures sous forme électronique, pour les titulaires et sous-traitants admis au paiement direct de contrats conclus par l’État, les collectivités territoriales et les établissements publics. En outre, dans le cadre de la dématérialisation des marchés publics, prévue par le Plan de transformation numérique de la commande publique (2017-2022), la facturation via le portail unique « Chorus Pro » est obligatoire pour les grandes entreprises et les personnes publiques (depuis le 1er janvier 2017), pour les entreprises de taille intermédiaire (depuis le 1er janvier 2018), pour les petites et moyennes entreprises (depuis le 1er janvier 2019) et pour les micro-entreprises (depuis le 1er janvier 2020). Par ailleurs, la loi Pacte a également introduit la possibilité de pratiquer l’affacturage inversé afin de payer plus rapidement les fournisseurs. Afin de répondre au besoin de transparence sur les délais de paiement des entités publiques, la loi Pacte prévoyait également la création d’une base de données sur les délais de paiement.
 
-######  Voir l’article 193 et 221 de la loi Pacte
+###### • Voir l’article 193 et 221 de la loi Pacte
 
 Éléments d’analyse
 
@@ -3426,19 +3426,19 @@ Source : comité
 
 Les thématiques suivantes n’ont pas été suivies en 2023 :
 
- Entreprises individuelles à responsabilité limitée : le rapport 2022 mentionnait que ce dispositif n’avait pas trouvé son public. De plus, depuis le 15 février 2022, il n’est donc plus possible de créer une EIRL. Le nouveau statut unique d’entrepreneur individuel est entré en vigueur à compter du 15 mai 2022 pour toute création d’entreprise individuelle ;
+• Entreprises individuelles à responsabilité limitée : le rapport 2022 mentionnait que ce dispositif n’avait pas trouvé son public. De plus, depuis le 15 février 2022, il n’est donc plus possible de créer une EIRL. Le nouveau statut unique d’entrepreneur individuel est entré en vigueur à compter du 15 mai 2022 pour toute création d’entreprise individuelle ;
 
- Droit des sûretés : il est, en 2023, trop tôt pour juger de l’application de la loi. D’une part, il convient de laisser passer un délai pour observer d’éventuelles défaillances d’opérations financières intervenues depuis le 1er janvier 2022 et, d’autre part, il faut laisser à la jurisprudence le temps de se construire pour l’analyser ;
+• Droit des sûretés : il est, en 2023, trop tôt pour juger de l’application de la loi. D’une part, il convient de laisser passer un délai pour observer d’éventuelles défaillances d’opérations financières intervenues depuis le 1er janvier 2022 et, d’autre part, il faut laisser à la jurisprudence le temps de se construire pour l’analyser ;
 
- Levée de fonds par émission de jetons numériques : le rapport 2022 mentionnait que ce dispositif n’avait pas trouvé son public ;
+• Levée de fonds par émission de jetons numériques : le rapport 2022 mentionnait que ce dispositif n’avait pas trouvé son public ;
 
- Opposition aux brevets : cette disposition juridique, peu utilisée, n’appelait pas de nouveaux développements ;
+• Opposition aux brevets : cette disposition juridique, peu utilisée, n’appelait pas de nouveaux développements ;
 
- Aéroports de Paris : la privatisation de la société n’a pas eu lieu ;
+• Aéroports de Paris : la privatisation de la société n’a pas eu lieu ;
 
- Engie : l’État n’a pas vendu ses parts du capital de la société ;
+• Engie : l’État n’a pas vendu ses parts du capital de la société ;
 
- Certification des comptes : le rapport de l’année 2022 mentionnait que l’évaluation de cette mesure n’était pas probante.
+• Certification des comptes : le rapport de l’année 2022 mentionnait que l’évaluation de cette mesure n’était pas probante.
 
 <!-- p. 175 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 173 OCTOBRE 2023 -->
@@ -3691,11 +3691,11 @@ Les produits de finance solidaire permettent de diriger l’épargne vers des en
 
 Le label Finansol a été créé en 1997 pour distinguer les produits d’épargne solidaire des autres produits d’épargne auprès du grand public. Contrairement aux labels Greenfin et ISR, le label Finansol n’est pas un label d’État. Il est attribué par un comité d’experts indépendants issus de la société civile, selon des critères de solidarité et transparence :
 
- les critères de solidarité portent sur la nature de l’investissement du produit d’épargne
+− les critères de solidarité portent sur la nature de l’investissement du produit d’épargne
 
 dont tout ou partie doit être affecté au financement d’entreprises solidaires et sur le soutien à des activités associatives (au moins 25 % des intérêts de l’épargne sont versés sous forme de don à des organismes bénéficiaires) ;
 
- les critères de transparence portent sur la disponibilité des informations sur le produit
+− les critères de transparence portent sur la disponibilité des informations sur le produit
 
 labellisé, notamment sur le caractère solidaire du produit et sur une remontée à FAIR (Financer, Accompagner, Impacter, Rassembler) des données de la finance solidaire.
 
@@ -3970,7 +3970,7 @@ Objet
 
 L’objet des fonds de pérennité est double :
 
- à titre principal, ils gèrent les titres de capital qui leur ont été apportés par les
+− à titre principal, ils gèrent les titres de capital qui leur ont été apportés par les
 
 fondateurs, exercent les droits de vote qui y sont attachés et utilisent leurs ressources, conformément aux principes et objectifs définis dans leurs statuts, dans le but de contribuer à la pérennité économique des sociétés dont ils ont la qualité d’associé.
 
@@ -3980,7 +3980,7 @@ fondateurs, exercent les droits de vote qui y sont attachés et utilisent leurs 
 
 Les statuts doivent indiquer les « principes et objectifs appliqués à la gestion des titres ou parts […], à l’exercice des droits de vote qui y sont attachés et à l’utilisation des ressources du fonds, ainsi que l’indication des actions envisagées dans ce cadre1 ». Ces titres et parts sont en principe inaliénables ;
 
- ils peuvent également, de façon facultative, réaliser ou financer des œuvres ou des
+− ils peuvent également, de façon facultative, réaliser ou financer des œuvres ou des
 
 missions d’intérêt général, lesquelles doivent alors être définies dans leurs statuts.
 
@@ -4012,19 +4012,19 @@ Comptes et rapport annuels
 
 Les fonds de pérennité sont tenus d’établir :
 
- des comptes annuels comprenant au moins un bilan et un compte de résultat ;
+− des comptes annuels comprenant au moins un bilan et un compte de résultat ;
 
- un rapport d’activité annuel3.
+− un rapport d’activité annuel3.
 
 Contrôle
 
 La loi soumet les fonds de pérennité dont le montant total des ressources dépasse 10 000 euros à la clôture d’un exercice au contrôle financier exercé par un commissaire aux comptes (CAC). La loi et le décret d’application investissent le CAC :
 
- d’une mission de certification des comptes annuels du fonds et de vérification de leur
+− d’une mission de certification des comptes annuels du fonds et de vérification de leur
 
 concordance avec le rapport d’activité ;
 
- d’un devoir d’alerte s’il relève, à l’occasion de sa mission, des « faits de nature à
+− d’un devoir d’alerte s’il relève, à l’occasion de sa mission, des « faits de nature à
 
 compromettre la continuité de l’activité du fonds4 ». Le décret d’application précise les étapes de la procédure d’alerte, qui comprennent notamment des échanges avec le conseil d’administration du fonds de pérennité et la transmission à l’autorité administrative du rapport spécial que le CAC peut être amené à établir à l’autorité administrative.
 
@@ -4044,19 +4044,19 @@ Par ailleurs, la loi soumet tous les fonds de pérennité à un contrôle admini
 
 À ce titre, les préfectures de département sont chargées de recevoir :
 
- la déclaration de constitution du fonds, assortie du dépôt de ses statuts, et le dépôt des
+− la déclaration de constitution du fonds, assortie du dépôt de ses statuts, et le dépôt des
 
 modifications des statuts. Les préfectures procèdent alors à un contrôle formel (compétence territoriale, complétude du dossier de déclaration et des statuts) ;
 
- le rapport annuel d’activité, les comptes annuels, le rapport du commissaire aux
+− le rapport annuel d’activité, les comptes annuels, le rapport du commissaire aux
 
 comptes relatif aux comptes annuels et le rapport spécial du commissaire aux comptes sur les « faits de nature à compromettre la continuité de l’activité du fonds » (voir supra). Le contrôle des préfectures se limite à vérifier que les dépôts ont été effectués dans les délais légaux. Si tel n’est pas le cas, le CGEFi a la faculté de mettre le fonds en demeure de respecter ses obligations.
 
 Quant au CGEFi, il est chargé de :
 
- s’assurer de la régularité du fonctionnement du fonds ;
+− s’assurer de la régularité du fonctionnement du fonds ;
 
- en cas de « dysfonctionnement grave affectant la réalisation de l’objet du fonds »2, mettre
+− en cas de « dysfonctionnement grave affectant la réalisation de l’objet du fonds »2, mettre
 
 le fonds en demeure d’y remédier et, s’il n’y est pas remédié, saisir l’autorité judiciaire aux fins de dissolution du fonds. Les « dysfonctionnements graves », limitativement énumérés par le décret d’application, concernent les principales irrégularités pouvant affecter le fonctionnement du fonds3. Il est précisé que le CAC est tenu d’informer l’autorité administrative des « dysfonctionnements graves »4 qu’il relève à l’occasion de sa mission.
 
@@ -4080,9 +4080,9 @@ Les fonds de pérennité peuvent être dissous dans les conditions définies par
 
 Le régime comptable des fonds de pérennité est prévu par le règlement n° 2019-05 du 8 novembre 2019 relatif aux comptes annuels des fonds de pérennité de l’Autorité des normes comptables2. Ce règlement prévoit que :
 
- les comptes annuels des fonds de pérennité sont établis selon le plan comptable général ;
+− les comptes annuels des fonds de pérennité sont établis selon le plan comptable général ;
 
- les apports des titres et parts constituant la dotation des fonds de pérennité sont inscrits
+− les apports des titres et parts constituant la dotation des fonds de pérennité sont inscrits
 
 au compte 102 « Apport au fonds de pérennité ». Il s’agit d’un compte de capital.
 
@@ -4090,11 +4090,11 @@ au compte 102 « Apport au fonds de pérennité ». Il s’agit d’un compte de
 
 Au moment de la constitution :
 
- les apports de titres ou de parts sont soumis aux droits de mutation à titre gratuit (taux
+− les apports de titres ou de parts sont soumis aux droits de mutation à titre gratuit (taux
 
 de 60 %)3. Toutefois, la loi Pacte a étendu le bénéfice du régime dit Dutreil aux apports de titres et de parts aux fonds de pérennité, de sorte que lorsque les conditions d’appli-cation de ce régime sont satisfaites4, une exonération partielle, à hauteur de 75 % de la valeur des titres et parts, s’applique (soit un taux effectif de 15 %)5. En outre, sous certaines conditions – en particulier, que le donateur soit âgé de moins de 70 ans –, les droits liquidés peuvent être réduits de 50 % (soit un taux effectif de 7,5 %)6 ;
 
- depuis la loi de finances pour 20207, les apports de titres ou de parts par des personnes
+− depuis la loi de finances pour 20207, les apports de titres ou de parts par des personnes
 
 morales soumises à l’impôt sur les sociétés lors de la constitution des fonds de pérennité bénéficient d’un sursis d’imposition8 ;
 
@@ -4118,7 +4118,7 @@ morales soumises à l’impôt sur les sociétés lors de la constitution des fo
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 210 OCTOBRE 2023 -->
 
- enfin, du point de vue des fonds de pérennité, les apports des titres ou parts constituant
+− enfin, du point de vue des fonds de pérennité, les apports des titres ou parts constituant
 
 leur dotation ne sont pas imposables à l’impôt sur les sociétés entre leurs mains1.
 

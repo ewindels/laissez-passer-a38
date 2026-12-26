@@ -57,7 +57,7 @@ Il assure les relations de l’État avec le COJO et, en liaison avec les préfe
 
 Au sein de quatre ministères stratégiques pour l’organisation des Jeux, ont également été désignés par arrêté ministériel un responsable administratif chargé de la conduite et du pilotage de ce dossier :
 
- Au ministère de l’Intérieur, un préfet, coordinateur national pour la sécurité des Jeux Olympiques et Paralympiques 2024, nommé en avril 2018 ;  Au ministère de l’éducation nationale et de la jeunesse et au ministère de l’enseignement supérieur et de la recherche, un recteur, délégué ministériel aux Jeux Olympiques et Paralympiques 2024, nommé également en avril 2018 ;  Au ministère de la culture, un délégué ministériel aux Jeux Olympiques et Paralympiques 2024, nommé en janvier 2019 ;  Au ministère des sports, un directeur de projet  « Jeux Olympiques et Paralympiques 2024 », nommé dès juillet 2016.
+• Au ministère de l’Intérieur, un préfet, coordinateur national pour la sécurité des Jeux Olympiques et Paralympiques 2024, nommé en avril 2018 ; • Au ministère de l’éducation nationale et de la jeunesse et au ministère de l’enseignement supérieur et de la recherche, un recteur, délégué ministériel aux Jeux Olympiques et Paralympiques 2024, nommé également en avril 2018 ; • Au ministère de la culture, un délégué ministériel aux Jeux Olympiques et Paralympiques 2024, nommé en janvier 2019 ; • Au ministère des sports, un directeur de projet  « Jeux Olympiques et Paralympiques 2024 », nommé dès juillet 2016.
 
 Dans l’ensemble des autres ministères, la DIJOP a identifié un référent sur ce sujet et a organisé des réunions régulières avec l’ensemble de ces responsables tout au long du 1er semestre 2019, en vue d’élaborer un programme étatique d’héritage des Jeux de 2024 (voir infra).
 
@@ -116,18 +116,18 @@ En 2018, conformément à ses statuts, la SOLIDEO a tenu quatre conseils d’adm
 
 Lors de ces réunions, ont notamment été approuvés :
 
- la liste des ouvrages dont la supervision est confiée à la SOLIDEO ainsi que celle des maîtres d’ouvrages retenus,  la charte en faveur de l’emploi et du développement territorial,  la charte sociale des Jeux Olympiques et Paralympiques Paris 2024,  un dispositif détaillé de supervision à travers la mise en place de trois niveaux de contrôle pour chaque projet : évaluation mensuelle du suivi de la convention d’objectif, évaluation trimestrielle par le comité de site, remontée de toute difficulté particulière au CA  le mécanisme d’alerte et de défaillance éventuelle d’un maître d’ouvrage, ainsi que le dispositif pour y remédier,  le lancement d’une procédure de déclaration d’utilité publique (DUP) pour l’acquisition des parcelles nécessaires à la réalisation du Village olympique et paralympique ainsi qu’au Cluster des médias,  les deux premières conventions d’objectifs relatives à des ouvrages olympiques : ces conventions, conclues entre la SOLIDEO, le COJO et les maîtres d’ouvrage fixent le financement des études préalables nécessaires à l’évaluation de la programmation, les coûts et les délais de chaque opération, le degré d’ambition des ouvrages ainsi que la contribution financière de la SOLIDEO.
+• la liste des ouvrages dont la supervision est confiée à la SOLIDEO ainsi que celle des maîtres d’ouvrages retenus, • la charte en faveur de l’emploi et du développement territorial, • la charte sociale des Jeux Olympiques et Paralympiques Paris 2024, • un dispositif détaillé de supervision à travers la mise en place de trois niveaux de contrôle pour chaque projet : évaluation mensuelle du suivi de la convention d’objectif, évaluation trimestrielle par le comité de site, remontée de toute difficulté particulière au CA • le mécanisme d’alerte et de défaillance éventuelle d’un maître d’ouvrage, ainsi que le dispositif pour y remédier, • le lancement d’une procédure de déclaration d’utilité publique (DUP) pour l’acquisition des parcelles nécessaires à la réalisation du Village olympique et paralympique ainsi qu’au Cluster des médias, • les deux premières conventions d’objectifs relatives à des ouvrages olympiques : ces conventions, conclues entre la SOLIDEO, le COJO et les maîtres d’ouvrage fixent le financement des études préalables nécessaires à l’évaluation de la programmation, les coûts et les délais de chaque opération, le degré d’ambition des ouvrages ainsi que la contribution financière de la SOLIDEO.
 
 Depuis le début de l’année 2019 se sont déroulés trois CA de la SOLIDEO, les 22 mars, 4 juillet et 19 septembre.
 
 Les principales délibérations adoptées lors de ces trois réunions statutaires ont porté sur les points suivants :
 
- la création et l’approbation du dossier de réalisation des Zones d’Aménagement Concertées (ZAC) relatives, d’une part, au Village olympique et paralympique et, d’autre part, au Cluster des médias,  une stratégie ambitieuse en matière environnementale, d’héritage paralympique et d’accessibilité universelle,  l’approbation de 21 nouvelles conventions d’objectifs, dont celles qui concernent les deux nouveaux équipements sportifs à construire : le centre aquatique olympique à Saint-Denis et une grande salle de 7 500 places dans le nord de Paris (« Paris Arena 2 »),  l’attribution de 88 % de l’enveloppe consacrée à la rénovation des sites d’entrainement, répartie entre 15 équipements sportifs franciliens,
+• la création et l’approbation du dossier de réalisation des Zones d’Aménagement Concertées (ZAC) relatives, d’une part, au Village olympique et paralympique et, d’autre part, au Cluster des médias, • une stratégie ambitieuse en matière environnementale, d’héritage paralympique et d’accessibilité universelle, • l’approbation de 21 nouvelles conventions d’objectifs, dont celles qui concernent les deux nouveaux équipements sportifs à construire : le centre aquatique olympique à Saint-Denis et une grande salle de 7 500 places dans le nord de Paris (« Paris Arena 2 »), • l’attribution de 88 % de l’enveloppe consacrée à la rénovation des sites d’entrainement, répartie entre 15 équipements sportifs franciliens,
 
 <!-- p. 8 -->
 <!-- pied-page: 6 -->
 
- l’adhésion de la SOLIDEO au fonds d’innovation « Paris Fonds Vert » pour faire rayonner l’innovation française sur la thématique de la construction en lien avec le développement durable.
+• l’adhésion de la SOLIDEO au fonds d’innovation « Paris Fonds Vert » pour faire rayonner l’innovation française sur la thématique de la construction en lien avec le développement durable.
 
 Chaque CA permet également de faire un point d’étape sur les procédures et les chantiers de travaux relatifs aux ouvrages olympiques. A ce stade, aucune alerte ou risque de dérive des coûts ni de délais n’a été identifiée par les tutelles de la SOLIDEO sur les objets olympiques.
 
@@ -197,19 +197,19 @@ Les coûts prévisionnels par ouvrage figurent dans le tableau ci-après.
 
 A noter que le coût d’objectif de chaque opération comporte :
 
- L’estimation du coût des études et travaux en euros 2016,
+❑ L’estimation du coût des études et travaux en euros 2016,
 
- Une provision pour aléas et imprévus (PAI),
+❑ Une provision pour aléas et imprévus (PAI),
 
- Une provision pour risques identifiés adaptée au contexte de chaque opération (PRI).
+❑ Une provision pour risques identifiés adaptée au contexte de chaque opération (PRI).
 
 La répartition pluriannuelle détaillée 2020-2025 des dépenses liées à ces projets est en cours : elle sera communiquée et rendue publique lors du prochain conseil d’administration de la SOLIDEO, le 28 novembre 2019.
 
 Hors ouvrages, le budget de la SOLIDEO comporte d’autres lignes :
 
- Les « frais SOLIDEO » incluent la masse salariale de l’établissement (plafond d’emplois prévu à 90 ETPT en 2020) et ses charges de fonctionnement, y compris celles communes aux ouvrages olympiques.
+▪ Les « frais SOLIDEO » incluent la masse salariale de l’établissement (plafond d’emplois prévu à 90 ETPT en 2020) et ses charges de fonctionnement, y compris celles communes aux ouvrages olympiques.
 
- Le Fonds d’innovation est décrit ci-après.  La réserve pour complément de programmes, prévue notamment en cas de modifications demandées sur certains ouvrages. La SOLIDEO a mis en place en parallèle une architecture complète de pilotage de suivi de l’avancement des opérations qui lui ont été confiées, selon l’architecture présentée ci-après :
+▪ Le Fonds d’innovation est décrit ci-après. ▪ La réserve pour complément de programmes, prévue notamment en cas de modifications demandées sur certains ouvrages. La SOLIDEO a mis en place en parallèle une architecture complète de pilotage de suivi de l’avancement des opérations qui lui ont été confiées, selon l’architecture présentée ci-après :
 
 Comitologie
 
@@ -268,7 +268,7 @@ JOP 2024 MAÎTRES D’OUVRAGE
 
 ## Le Conseil d’administration de la SOLIDEO a validé en septembre 2019 la mise en place d’un budget de 47,9 M€ dédié à l’innovation visant à :
 
- proposer des réponses aux grands enjeux auxquels nos villes doivent faire face à l’horizon 2050 ;  soutenir l’innovation au sein des ouvrages pérennes ;  construire des démonstrateurs de la ville de demain et de l’excellence environnementale française ;  contribuer à la transformation des pratiques au profit des filières stratégiques nationales impliquées dans les projets de la SOLIDEO. L’État en sera le principal financeur selon la clef de répartition suivante (en K€) :
+• proposer des réponses aux grands enjeux auxquels nos villes doivent faire face à l’horizon 2050 ; • soutenir l’innovation au sein des ouvrages pérennes ; • construire des démonstrateurs de la ville de demain et de l’excellence environnementale française ; • contribuer à la transformation des pratiques au profit des filières stratégiques nationales impliquées dans les projets de la SOLIDEO. L’État en sera le principal financeur selon la clef de répartition suivante (en K€) :
 
 <!-- tableau id=p011-t249 pages=11 -->
 |  | Maître d'ouvrage | Etat | Région Ile-de-France | Ville de Paris | CD93 | EPT Plaine Commune | Métropole Grand Paris | EPT Terres d'envol |
@@ -286,7 +286,7 @@ Conventions avec les financeurs
 
 Le budget dédié à l’innovation sera mobilisé à travers :
 
- la souscription à un Fonds d’investissement « vert » pour 12 M€ qui soutiendra des entreprises innovantes du secteur, dans le cadre d’un règlement de gestion que la SOLIDEO sera autorisée à signer par son conseil d’administration ;  le versement de subventions (36 M€) sur proposition d’un comité d’innovation créé par la SOLIDEO et dont la composition devrait comprendre plusieurs personnalités qualifiées. Ces subventions viendront compenser tout ou partie des « surcoûts innovants » des objets olympiques financés par des maîtres d’ouvrage publics ou privés.
+• la souscription à un Fonds d’investissement « vert » pour 12 M€ qui soutiendra des entreprises innovantes du secteur, dans le cadre d’un règlement de gestion que la SOLIDEO sera autorisée à signer par son conseil d’administration ; • le versement de subventions (36 M€) sur proposition d’un comité d’innovation créé par la SOLIDEO et dont la composition devrait comprendre plusieurs personnalités qualifiées. Ces subventions viendront compenser tout ou partie des « surcoûts innovants » des objets olympiques financés par des maîtres d’ouvrage publics ou privés.
 
 ### 2.3 Financement public
 
@@ -294,7 +294,7 @@ Entre le 2e semestre 2018 et le 1er semestre 2019, l’ensemble des 12 collectiv
 
 En outre, il convient de noter qu’en fin d’année dernière et au début de cette année, deux de ces entités ont revalorisé leur niveau de soutien à la SOLIDEO par rapport aux délibérations initialement voté :
 
- la ville de Marseille a ainsi approuvé une subvention de 10 M € supplémentaires à la SOLIDEO (22 M € au lieu de 12 M €) : ces moyens seront consacrés à la marina ;  la Métropole du Grand Paris a voté une augmentation de sa subvention à la SOLIDEO de 1,8 M € (qui passe donc de 15 M € à 16,8 M €) pour lui permettre d’honorer sa quote-part à la réserve pour aléas constituée par l’établissement public.
+• la ville de Marseille a ainsi approuvé une subvention de 10 M € supplémentaires à la SOLIDEO (22 M € au lieu de 12 M €) : ces moyens seront consacrés à la marina ; • la Métropole du Grand Paris a voté une augmentation de sa subvention à la SOLIDEO de 1,8 M € (qui passe donc de 15 M € à 16,8 M €) pour lui permettre d’honorer sa quote-part à la réserve pour aléas constituée par l’établissement public.
 
 <!-- p. 12 -->
 <!-- pied-page: 10 -->
@@ -336,12 +336,12 @@ S’agissant de la stratégie d’engagement des collectivités territoriales et
 
 Les candidatures en vue de l’obtention du label s’effectueront via une plateforme électronique. L’attribution du label est conditionnée à l’obligation de respecter au moins 9 critères :
 
- 3 au titre de la célébration : par exemple, diffusion dans un lieu public d’épreuves des Jeux Olympiques et Paralympiques de Tokyo 2020, actions en faveur de l’environnement ou de l’inclusion des personnes handicapées ;  3 au titre de l’héritage : à titre d’illustration, organiser une épreuve sportive lors de la journée olympique du 23 juin, mettre en place la semaine olympique et paralympique dans les établissements scolaires ou promouvoir la pratique sportive auprès des personnels de la collectivité ;
+• 3 au titre de la célébration : par exemple, diffusion dans un lieu public d’épreuves des Jeux Olympiques et Paralympiques de Tokyo 2020, actions en faveur de l’environnement ou de l’inclusion des personnes handicapées ; • 3 au titre de l’héritage : à titre d’illustration, organiser une épreuve sportive lors de la journée olympique du 23 juin, mettre en place la semaine olympique et paralympique dans les établissements scolaires ou promouvoir la pratique sportive auprès des personnels de la collectivité ;
 
 <!-- p. 14 -->
 <!-- pied-page: 12 -->
 
- 3 au titre de l’engagement : par exemple, relayer l’actualité du projet Paris 2024 sur le site internet de la collectivité ou du club, valoriser l’engagement des bénévoles auprès des clubs ou encore désigner un référent Paris 2024 au sein de la collectivité ou du club.
+• 3 au titre de l’engagement : par exemple, relayer l’actualité du projet Paris 2024 sur le site internet de la collectivité ou du club, valoriser l’engagement des bénévoles auprès des clubs ou encore désigner un référent Paris 2024 au sein de la collectivité ou du club.
 
 Par ailleurs, la labellisation d’une collectivité comme « Terre de Jeux » lui permet de candidater pour un autre label, celui de « centres de préparation aux Jeux » (CPJ).
 
@@ -353,7 +353,7 @@ S’agissant des sports et des sites, le choix de 4 sports additionnels a été 
 
 La stratégie d’héritage et de durabilité du COJO, encore en cours de finalisation et à articuler avec les programmes d’héritage de l’État, du mouvement sportif et des principales collectivités est structurée autour de deux blocs :
 
- Bâtir un nouveau modèle de Jeux exemplaires, durables, solidaires et attractifs (engagements indissociables de l’organisation des Jeux eux-mêmes) : les thématiques concernées relèvent de l’exemplarité environnementale, de la solidarité et de l’inclusion sociale ainsi que du développement des territoires  Profiter de l’opportunité unique des Jeux pour que le sport change les vies et contribue à une société plus active, inclusive et tournée vers l’autre (engagements à initier ou à renforcer grâce à l’élan donné par les Jeux, mais non consubstantiels à leur organisation) : on retrouve ici les thèmes du bien-être et de la santé, de l’éducation et du changement de regard sur le handicap, la diversité, l’égalité femme-homme, …
+• Bâtir un nouveau modèle de Jeux exemplaires, durables, solidaires et attractifs (engagements indissociables de l’organisation des Jeux eux-mêmes) : les thématiques concernées relèvent de l’exemplarité environnementale, de la solidarité et de l’inclusion sociale ainsi que du développement des territoires • Profiter de l’opportunité unique des Jeux pour que le sport change les vies et contribue à une société plus active, inclusive et tournée vers l’autre (engagements à initier ou à renforcer grâce à l’élan donné par les Jeux, mais non consubstantiels à leur organisation) : on retrouve ici les thèmes du bien-être et de la santé, de l’éducation et du changement de regard sur le handicap, la diversité, l’égalité femme-homme, …
 
 Pour mener à bien cette stratégie, le COJO disposera de moyens importants, de l’ordre de 100 M € (50 M € exclusivement dédiés à l’héritage et 48 M € pour l’excellence environnementale).
 
@@ -425,7 +425,7 @@ Elles s’appliquent également aux rémunérations versées aux salariés de l'
 
 Le décret n° 2015-910 du 23 juillet 2015 modifié donne ainsi la liste des compétitions sportives internationales organisées en France bénéficiaires du régime fiscal prévu à l’article 1655 septies du CGI :
 
- le Championnat d'Europe de basket-ball masculin 2015 ;  le Championnat d'Europe de football masculin 2016 ;  le Championnat du monde de handball masculin 2017 ;  le Championnat du monde de hockey sur glace masculin 2017 ;  la Ryder Cup et la Ryder Cup Junior 2018 ;  la Coupe du monde féminine FIFA 2019 et la Coupe du monde féminine U-20 FIFA 2018 ;  la Coupe du monde de rugby à XV 2023.
+• le Championnat d'Europe de basket-ball masculin 2015 ; • le Championnat d'Europe de football masculin 2016 ; • le Championnat du monde de handball masculin 2017 ; • le Championnat du monde de hockey sur glace masculin 2017 ; • la Ryder Cup et la Ryder Cup Junior 2018 ; • la Coupe du monde féminine FIFA 2019 et la Coupe du monde féminine U-20 FIFA 2018 ; • la Coupe du monde de rugby à XV 2023.
 
 La liste des grands événements sportifs figurant dans le décret précité sera prochainement complétée par les Jeux Olympiques et Paralympiques de 2024, puisque l’organisation en a été obtenue par la France avant le 31 décembre 2017.
 
@@ -477,7 +477,7 @@ A travers ses différentes actions, l’ANS aura donc notamment pour objectif de
 
 Les équipes olympiques étrangères en concurrence directe avec la France (États-Unis, Grande-Bretagne, Japon, Chine…) se sont en effet déjà organisées et structurées pour exploiter les informations grâce aux technologies numériques. Des équipes de data et sport scientists sont intégrées aux staffs, les centres d’entraînement sont équipés avec des outils numériques, les projets de recherche en la matière sont encouragés. A ce titre, le conseil d’administration du 18 juin 2019 de l’ANS a d’ores et déjà validé les critères d’intervention relatifs aux projets transverses d’optimisation de la performance et notamment le Plan National Data. Ce programme initié dès 2018 et mené en étroite collaboration avec l’INSEP, a pour ambition de :
 
- créer un outil d’aide à la décision national mutualisé permettant d’étayer les stratégies de l’Agence Nationale du Sport (estimation du potentiel de médailles, couloirs de performance…), des fédérations et des cellules de performance (optimisation des charges d’entrainement, prévention des blessures…) ;  créer un cercle vertueux de questionnement des systèmes de performance avec l’ensemble des acteurs ;  stimuler la construction et le partage de savoirs au sein de la communauté sportive ;  faire des économies d’échelle.
+• créer un outil d’aide à la décision national mutualisé permettant d’étayer les stratégies de l’Agence Nationale du Sport (estimation du potentiel de médailles, couloirs de performance…), des fédérations et des cellules de performance (optimisation des charges d’entrainement, prévention des blessures…) ; • créer un cercle vertueux de questionnement des systèmes de performance avec l’ensemble des acteurs ; • stimuler la construction et le partage de savoirs au sein de la communauté sportive ; • faire des économies d’échelle.
 
 Un travail d’opérationnalisation de ce plan national data a été mené depuis la mi-juillet 2019 et se traduit par l’élaboration d’une feuille de route pour créer un « Sport Data Hub » (SDH), visant à proposer une offre de service globale à l’écosystème sportif français. L’année 2020 se traduira ainsi par le développement et la première phase de déploiement de ce plan national data.
 

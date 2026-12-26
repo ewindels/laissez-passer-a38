@@ -276,11 +276,11 @@ En 2018, le périmètre du programme 131 est resté inchangé.
 
 En 2018, le périmètre du programme 175 est demeuré inchangé. Les actions 1 et 2 ont cependant été renommées comme suit :
 
- Action 01 - « Monuments historiques et patrimoine monumental ».
+• Action 01 - « Monuments historiques et patrimoine monumental ».
 
 L’intitulé de l’action 01 a été mis à jour afin de respecter la structuration actuelle du programme, présenté à ce titre en deux rubriques dans la justification au premier euro (JPE) des projets annuels de performance : « crédits d’entretien et de restauration des monuments historiques » et « autres crédits du patrimoine monumental » ;
 
- Action 02 – « Architecture et espaces protégés ». L’intitulé de l’action
+• Action 02 – « Architecture et espaces protégés ». L’intitulé de l’action
 
 02 du programme 175 a été modifié afin de tenir compte de l’intégralité des crédits de cette action et notamment du poids relatif aux espaces protégés.
 
@@ -301,21 +301,21 @@ En 2019, le périmètre du programme 131 reste inchangé.
 
 L’action 01 a cependant été renommée comme suit : « Soutien à la création, à la production et à la diffusion des arts visuels ». Les sous actions de l’action 01 ont été renommées afin de tenir compte du changement d’intitulé de l’action 01 :
 
- Sous-action 01 : « Arts visuels (CPER) » ;
+• Sous-action 01 : « Arts visuels (CPER) » ;
 
- Sous-action 02 : « Acquisitions et commandes publiques dans le
-
-secteur des arts visuels » ;
-
- Sous-action 04 : « Structuration des professions et de l’économie du
+• Sous-action 02 : « Acquisitions et commandes publiques dans le
 
 secteur des arts visuels » ;
 
- Sous-action 06 : « Aide à la création et la diffusion en matière d’arts
+• Sous-action 04 : « Structuration des professions et de l’économie du
+
+secteur des arts visuels » ;
+
+• Sous-action 06 : « Aide à la création et la diffusion en matière d’arts
 
 visuels » ;
 
- Sous-action 08 : « Institutions et lieux de création et de diffusion en
+• Sous-action 08 : « Institutions et lieux de création et de diffusion en
 
 matière d’arts visuels ».
 
@@ -327,18 +327,18 @@ En 2019, l’action 07 « Patrimoine linguistique » a été supprimée, afin de
 
 En 2019, trois modifications ont été apportées au périmètre du programme 224 :
 
- Création d’une sous-action 27 « Sécurisation des sites et évènements
+• Création d’une sous-action 27 « Sécurisation des sites et évènements
 
 culturels » au sein de l’action 02 « Soutien à la démocratisation et à l’éducation artistique et culturelle » afin de tenir compte du rattachement au sein du programme 224 des crédits dédiés à l’accompagnement des acteurs culturels dans la mise à niveau des dispositifs de sécurité face à un contexte de menace élevée ;
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
- Création d’une sous-action 03 « Indemnité compensatrice CSG
+• Création d’une sous-action 03 « Indemnité compensatrice CSG
 
 artistes auteurs » au sein de l’action 08 « Développement et professionnalisation de l’emploi dans le spectacle » afin de prendre en compte l’extension de cette action à l’indemnité compensatrice de la CSG aux artistes-auteurs ;
 
- Création d’une action 09 « Langue française et langues de France »
+• Création d’une action 09 « Langue française et langues de France »
 
 afin de tenir compte du transfert des crédits relatifs au patrimoine linguistique du programme 175 vers le programme 224. Une sous-action 01 « Politique linguistique » a été créée.
 
@@ -350,11 +350,11 @@ Enfin, aucun changement n’est intervenu en 2018 dans l’imputation des dépen
 
 En premier lieu, il convient de noter que la préparation du budget 2018 a été marquée par les particularités suivantes :
 
- inscription dans le cadre de l’élaboration d’une trajectoire quinquennale
+• inscription dans le cadre de l’élaboration d’une trajectoire quinquennale
 
 sur la période 2018-2022, exercice pluriannuel inédit (les lois de programmation des finances publiques couvraient jusqu’alors un triennal) ;
 
- changement d’exécutif au printemps 2017.
+• changement d’exécutif au printemps 2017.
 
 Par ailleurs, les autorisations d’engagement (AE) et les crédits de paiement (CP) de la mission Culture dans la LFI 2018 (3,1 Md€ d’AE et 2,94 Md€ de CP – T2 compris) n’enregistrent qu’une augmentation très marginale par rapport à la LFI 2017 (+ 0,07 Md€ en AE et + 0,03 Md€ en CP– T2 compris).
 
@@ -398,11 +398,11 @@ Recommandation n°1 : Cesser la pratique consistant à appliquer la réserve de 
 
 ###### Le CBCM a cependant relevé quelques points d’attention :
 
- les pièces constitutives du DPGECP lui sont parvenues tardivement
+• les pièces constitutives du DPGECP lui sont parvenues tardivement
 
 (le 15 mars 2018 au lieu du 15 février). Il a donc appelé à une révision du calendrier afin qu’en 2019 l’exercice DPGECP soit cadré dans les délais réglementaires ;
 
- « les facteurs d’évolution significatifs dont l’évaluation est la plus
+• « les facteurs d’évolution significatifs dont l’évaluation est la plus
 
 incertaine en début de gestion, notamment au vu des constats de la gestion 2017, sont l’impact financier du schéma d’emploi et les rétablissements de crédits. En raison de la marge prévisionnelle réduite par rapport au plafond de crédits, l’actualisation de ces facteurs en cours de gestion doit pouvoir être compensée, sous plafond de crédits, par les enveloppes discrétionnaires pilotées par le ministère, au titre desquelles figure prioritairement le CIA. En conséquence, au-delà de votre souhait légitime de mettre en place pour la première fois une modulation individualisée basée sur l’avis du chef de service, le montant définitif de l’enveloppe globale qui peut être consacrée par le ministère au CIA devra être ajusté en fin de gestion, notamment en fonction de la possibilité ou non de pouvoir mobiliser la réserve de précaution initiale. »
 
@@ -419,15 +419,15 @@ Concernant le programme 131, l’avis était « favorable avec réserve » essen
 
 En effet, la programmation établie par le RPROG du P. 131 fait apparaître que ce dernier aura à faire face aux besoins complémentaires non programmés suivants (3,2 M€ en AE=CP) en gestion 2018 :
 
- -la contribution de l’État au remboursement à l’AFT de l’emprunt
+• -la contribution de l’État au remboursement à l’AFT de l’emprunt
 
 contracté par la Cité de la musique-Philarmonie de Paris pour 2 M€ en AE=CP ;
 
- -un complément de subvention pour charges de service public pour le
+• -un complément de subvention pour charges de service public pour le
 
 Théâtre national de l’Opéra Comique d’un montant de 0,5 M€ ;
 
- -des compléments de crédits de sécurité à déléguer en DRAC pour un
+• -des compléments de crédits de sécurité à déléguer en DRAC pour un
 
 montant estimé à 0,7 M€ destinés à subventionner des structures non labellisées (e.g. les Chorégies d’Orange) et donc inéligibles au fonds d’urgence du spectacle vivant géré par le CNV.
 
@@ -477,35 +477,35 @@ En effet, les crédits votés en LFI 2018 se sont avérés pour certains disposi
 
 De plus, les quelques aléas survenus ont pu être financés sous enveloppe de crédits ouverts en gestion 2018. Il en fut ainsi pour :
 
- le financement intégral sur crédits du ministère de la culture (P224)
+• le financement intégral sur crédits du ministère de la culture (P224)
 
 d’une mesure de compensation de la hausse de la CSG des artistes-auteurs, évaluée début 2018 à 18 M€ en AE et en CP, qui a engendré une dépense d’intervention de 13,08 M€ en gestion 2018 ;
 
- le financement partiel de l’indemnité compensatrice de la hausse de la
+• le financement partiel de l’indemnité compensatrice de la hausse de la
 
 CSG des agents rémunérés par des opérateurs de l’État (à titre principal BnF et Louvre) ;
 
- le financement partiel (500 K€) des réparations par le Centre des
+• le financement partiel (500 K€) des réparations par le Centre des
 
 Monuments Nationaux des dégradations de l’Arc de Triomphe subies le 1er décembre 2018 ;
 
- la transaction mettant fin au contentieux relatif à l’opération
+• la transaction mettant fin au contentieux relatif à l’opération
 
 d’installation de l’École nationale supérieure d’architecture de Paris-Belleville dans les locaux de l’ancien lycée Diderot (1,95 M€) ;
 
- la prise en charge de la restauration d’archives (0,74 M€) consécutives à
+• la prise en charge de la restauration d’archives (0,74 M€) consécutives à
 
 l’inondation accidentelle à l’été 2017 d’un immeuble de l’administration centrale ;
 
- le versement d’une aide exceptionnelle de 9 M€ à Presstalis au titre de
+• le versement d’une aide exceptionnelle de 9 M€ à Presstalis au titre de
 
 l’aide à la modernisation de la distribution de la presse - par redéploiement en provenance de la dotation du fonds stratégique pour le développement de la presse - compte tenu des graves difficultés de trésorerie rencontrées par la messagerie de presse ;
 
- le financement (0,97 M€) de l’aide aux quotidiens nationaux
+• le financement (0,97 M€) de l’aide aux quotidiens nationaux
 
 d’information politique et générale à faibles ressources publicitaires (QFRP) octroyée au journal « L’Opinion », non budgété en PLF 2018 bien qu’éligible à ce type d’aide à partir de 2017, par redéploiement depuis la dotation du fonds stratégique pour le développement de la presse ;
 
- le financement d’une subvention publique exceptionnelle de 3,87 M€ au
+• le financement d’une subvention publique exceptionnelle de 3,87 M€ au
 
 bénéfice de l’Agence France Presse afin de contribuer à la mise en œuvre du plan de transformation de l’agence.
 
@@ -552,14 +552,14 @@ Source : Ministère de la culture – Retraitement Cour des comptes
 
 La réserve de précaution du P. 131, d’un montant initial de 21,21 M€ en AE et de 19,12 M€ en CP, se décompose de la manière suivante :
 
- 4 716 485 € en AE et 4 734 485 € en CP constituent la réserve de
+• 4 716 485 € en AE et 4 734 485 € en CP constituent la réserve de
 
 précaution relative aux opérateurs du programme ; le gel par opérateur a été calculé conformément aux dispositions de la circulaire du 11 août 2017 (NOR : CPAB1721203C), qui prévoit un taux pondéré prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 3 % pour le reste de la subvention) ;
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
- 16 497 949 € en AE et 14 391 283 M€ en CP portent sur les crédits hors
+• 16 497 949 € en AE et 14 391 283 M€ en CP portent sur les crédits hors
 
 opérateurs ; le taux de mise en réserve appliqué de manière homogène est le taux réglementaire de 3 %.
 
@@ -569,11 +569,11 @@ Par voie de conséquence, la réserve résiduelle du programme 131 était de 0 �
 
 La réserve de précaution du P. 175, d’un montant initial de 22,18 M€ en AE et de 21,28 M€ en CP, se décompose de la manière suivante :
 
- 7 872 729 € en AE 8 082 729 € en CP qui constituent la réserve de
+• 7 872 729 € en AE 8 082 729 € en CP qui constituent la réserve de
 
 précaution relative aux opérateurs du programme 175 ; le gel par opérateur a été calculé conformément aux dispositions de la circulaire du 11 août 2017 (NOR : CPAB1721203C), qui prévoit un taux pondéré prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 3 % pour le reste de la subvention) ;
 
- 14 307 283 € en AE et 13 200 330 € en CP constituant la réserve de
+• 14 307 283 € en AE et 13 200 330 € en CP constituant la réserve de
 
 précaution hors crédits opérateurs ; le taux de mise en réserve appliqué de manière homogène est le taux réglementaire de 3%.
 
@@ -581,7 +581,7 @@ Selon le ministère de la culture, « afin de soutenir la stratégie patrimonial
 
 La réserve de précaution du P. 224, d’un montant initial de 19,63 M€ en AE et de 17,66 M€ en CP, se décompose de la manière suivante :
 
- 3 556 941 € en AE=CP (dont 1 066 266 € de contributions au CAS « Pensions ») de réserve sur les crédits de titre 2 ; conformément aux dispositions de la circulaire du 29 novembre 2017 (NOR CPAB1730542C), les crédits de personnels sont affectés d’un taux de mise en réserve de 0,5% ;  16 072 424 € en AE et 14 107 966 € en CP de réserve de précaution hors dépenses de personnel, se décomposant en :
+• 3 556 941 € en AE=CP (dont 1 066 266 € de contributions au CAS « Pensions ») de réserve sur les crédits de titre 2 ; conformément aux dispositions de la circulaire du 29 novembre 2017 (NOR CPAB1730542C), les crédits de personnels sont affectés d’un taux de mise en réserve de 0,5% ; • 16 072 424 € en AE et 14 107 966 € en CP de réserve de précaution hors dépenses de personnel, se décomposant en :
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION CULTURE 27 -->
@@ -621,15 +621,15 @@ Cf. annexe tableau détaillé sur la programmation et l’exécution des crédit
 
 Les reports de crédits de 2017 sur la gestion 2018 s’établissent à 69,85 M€ en AE et 15,04 M€ en CP (contre respectivement 111,36 M€ et 19,61 M€ en 2017). Ils se décomposent en trois grandes catégories de dépenses :
 
- 57,03 M€ d’AE affectées mais non engagées (AENE) en 2017 (contre
+• 57,03 M€ d’AE affectées mais non engagées (AENE) en 2017 (contre
 
 90,66 M€ en 2016) qui, conformément à l’article 15 de la LOLF et à l’article 158 du GBCP, sont reportables de droit pendant deux ans. Comme cela avait déjà été observé au cours des quatre exercices précédents, la quasi-totalité de ces AE sont portées par le programme 175-Patrimoines (54,21 M€).
 
- 9,54 M€ en AE et 13,18 M€ en CP (contre respectivement 13,47 M€ en
+• 9,54 M€ en AE et 13,18 M€ en CP (contre respectivement 13,47 M€ en
 
 AE et 13,35 M€ en CP pour l’exercice précédent) correspondent à des reports de fonds de concours également reportables de droit.
 
- 3,28 M€ en AE et 1,85 M€ en CP (contre respectivement 7,21 M€ en AE
+• 3,28 M€ en AE et 1,85 M€ en CP (contre respectivement 7,21 M€ en AE
 
 et 6,25 M€ en CP lors de l’exercice précédent) correspondent à des reports de droit commun, arbitrés et fléchés sur des opérations spécifiques.
 
@@ -696,15 +696,15 @@ La LFR n°2018-1104 du 10 décembre 2018 est venue diminuer le montant des créd
 
 La répartition entre les trois programmes composant la mission Culture est présentée comme suit :
 
-######  une ouverture de crédits à hauteur de 20,1 M€ en AE et en CP sur
+###### • une ouverture de crédits à hauteur de 20,1 M€ en AE et en CP sur
 
 le programme 131 Création , destinée à être versée à l’Opéra national de Paris au titre des travaux à engager sur le site de Bastille dans le cadre du projet de Cité du Théâtre sur le site des ateliers Berthier, regroupant la Comédie-Française, le Théâtre de l’Odéon et le Conservatoire National Supérieur des Arts Dramatiques (CNSAD) ;
 
-######  une annulation de crédits à hauteur de 97,89 M€ en AE et 40,65 M€
+###### • une annulation de crédits à hauteur de 97,89 M€ en AE et 40,65 M€
 
 en CP sur le programme 224 Transmission des savoirs et démocratisation de la culture 20, venant, pour partie, gager l’ouverture de crédits sur le programme 131 mentionnée ci-dessus, ainsi que le dégel partiel des autres programmes du périmètre Culture ;
 
- le programme 175 Patrimoine  n’a pas été concerné par les ouvertures
+• le programme 175 Patrimoine  n’a pas été concerné par les ouvertures
 
 et annulations de la loi de finances rectificative.
 
@@ -725,11 +725,11 @@ Le montant des reports de la gestion 2017 vers la gestion 2018 pour le programme
 
 À ce stade, et à titre prévisionnel, les reports de 2018 vers 2019 s’élèveraient à 18 792 022 € en AE et 3 741 945 € en CP (respectivement + 13,71 M€, soit + 270 %, et + 3,59 M€, soit +2 393 % par rapport à l’exercice précédent) et se décomposeraient de la manière suivante :
 
- 16 997 190 € en AE et 3 781 945 € en CP au titre de reports frictionnels :
+• 16 997 190 € en AE et 3 781 945 € en CP au titre de reports frictionnels :
 
 o 14 190 000 € en AE et 3 740 000 € en CP correspondant au financement de la maîtrise d’œuvre du projet de la cité du théâtre qui n’a pu être versé en 2018 au GIP Berthier, faute de sa constitution dans les délais ; o 2 800 000 € en AE pour le CDN de Nanterre. o 7 190 € en AE et 41 945 € en CP correspondant aux
 
-attributions de produits du Mobilier National.  aucun report de crédit n’est prévu au titre de reports sur fonds de concours ;  1 794 832 € en AE au titre des reports d’AENE.
+attributions de produits du Mobilier National. • aucun report de crédit n’est prévu au titre de reports sur fonds de concours ; • 1 794 832 € en AE au titre des reports d’AENE.
 
 ##### Programme 175 Patrimoines
 
@@ -740,7 +740,7 @@ Le montant des reports de la gestion 2017 vers la gestion 2018 pour le programme
 <!-- p. 33 -->
 <!-- entete-page: MISSION CULTURE 33 -->
 
- 13 888 835 € en AE et 15 655 758 € en CP au titre des reports sur fonds de concours ;  3 950 987 € en AE et 37 524 € en CP au titre des reports de droit commun dont 94 688 € en AE et 10 599 € en CP au titre des attributions de produits ;  52 874 355 € en AE au titre des reports d’AENE.
+• 13 888 835 € en AE et 15 655 758 € en CP au titre des reports sur fonds de concours ; • 3 950 987 € en AE et 37 524 € en CP au titre des reports de droit commun dont 94 688 € en AE et 10 599 € en CP au titre des attributions de produits ; • 52 874 355 € en AE au titre des reports d’AENE.
 
 Selon le CBCM, le ministère de la culture a souhaité, après publication de la LFR, en accord avec la direction du budget, mettre en réserve des crédits disponibles en AE du programme 175 pour un montant de 13,9 M€ qui sont donc éligibles aux reports généraux de ce programme.
 
@@ -750,7 +750,7 @@ Le montant des reports de la gestion 2017 vers la gestion 2018 pour le P. 224 es
 
 À ce stade, et à titre prévisionnel, les reports 2018 vers 2019 s’élèveraient à 2 110 816 € en AE et 3 790 869 € en CP (respectivement + 216 702 €, soit + 11,44 %, et + 1,03 M€ soit + 37,32 %) et se décomposeraient comme suit :
 
- 1 432 683 € en AE et 2 890 672 € en CP au titre des reports sur fonds de concours ;  135 647 € en AE et 900 197 € en CP au titre des reports de droit commun dont 15 647 € en AE et 35 597 € en CP au titre des reports d’attribution de produit ;  542 486 € en AE au titre des reports d’AENE.
+• 1 432 683 € en AE et 2 890 672 € en CP au titre des reports sur fonds de concours ; • 135 647 € en AE et 900 197 € en CP au titre des reports de droit commun dont 15 647 € en AE et 35 597 € en CP au titre des reports d’attribution de produit ; • 542 486 € en AE au titre des reports d’AENE.
 
 #### 1.2.2 La conformité aux principes et règles du droit budgétaire
 
@@ -935,14 +935,14 @@ En outre, la nette augmentation prévisible des reports de crédits sur l’exer
 
 La poursuite de l’augmentation (+ 16,03 % en AE et + 18,41 % en CP) des dépenses de titre 7 (dotations en fonds propres des opérateurs), sensible depuis 2015, vient corroborer l’observation précédente. En 2017, la hausse du T7 était déjà de + 25 % en AE et de + 11 % en CP, malgré le contexte budgétaire contraint. Outre le renouvellement des équipements existants, des schémas directeurs patrimoniaux annoncent la relance à venir de grands travaux d’aménagement très coûteux : notamment le Grand Palais, l’Hôtel de la Marine, le château de Villers-Cotterêts, l’opéra national de Paris, etc. Ce dernier a ainsi bénéficié concomitamment, fin décembre 2018, de deux versements (engagements distincts) de subvention d’investissement au titre de la même opération Berthier - Bastille/salle modulable :
 
- un versement de 21,5 M€ en AE et en CP correspondant pour l’essentiel
+• un versement de 21,5 M€ en AE et en CP correspondant pour l’essentiel
 
 aux crédits ouverts en LFR au P. 131 ;
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
- un versement de 12 M€ en AE et 3 M€ en CP financés sur les crédits
+• un versement de 12 M€ en AE et 3 M€ en CP financés sur les crédits
 
 disponibles en gestion (hors ouverture LFR).
 
@@ -1043,11 +1043,11 @@ Source : ministère de la Culture – Retraitement Cour des comptes
 
 Le schéma d’emplois prévu en LFI 2018 s’établit à un solde de – 110 ETP (valorisé à – 23 ETPT) :
 
- 60 emplois supprimés en administration centrale ;
+• 60 emplois supprimés en administration centrale ;
 
- 25 emplois supprimés en DRAC ;
+• 25 emplois supprimés en DRAC ;
 
- 25 emplois supprimés en EP/SCN.
+• 25 emplois supprimés en EP/SCN.
 
 Le schéma d’emplois prévu en DPGECP 2018 s’établit à un solde de -110 ETP (valorisé à -61 ETPT). Le report des nominations de plusieurs concours avec un nombre important de lauréats (AASM, CHED) a modifié l’impact en ETPT par rapport à la programmation LFI.
 
@@ -1230,23 +1230,23 @@ Plusieurs projets d’aménagement méritent une attention particulière en rais
 
 ###### Pour le P. 131 :
 
-######  Le déménagement des bureaux et réserves du Centre National des Arts
+###### • Le déménagement des bureaux et réserves du Centre National des Arts
 
 Plastiques (CNAP) sur un site unique à Pantin, dont la réalisation est prévue pour 2017-2022. Le coût global de l’opération, estimé à 61,85 M€28, comprend l’acquisition du foncier pour 13,5 M€ TTC réalisée avant 2018. En 2018, l’exécuté s’élève à 33,05 M€ en AE et 2,5 M€ en CP. Les crédits restant à mobiliser après 2018 sont de 6,57 M€ en AE et 37,12 M€ en CP.
 
- La reconversion des ateliers Berthier en cité du théâtre, dont la
+• La reconversion des ateliers Berthier en cité du théâtre, dont la
 
 réalisation est prévue pour 2017-2023. Le coût global de l’opération est estimé à 86 M€29. Exécuté avant 2018 : 3,1 M€ en AE et 1,5 M€ en CP. Exécuté en 2018 : 14,19 M€ en AE et 3,79 M€ en CP. Les crédits restant à mobiliser après 2018 s’élèvent à 52,71 M€ en AE et 64,71 M€ en CP.
 
 Ce projet est intrinsèquement lié à la relocalisation sur le site de Bastille des fonctions de l’Opéra national de Paris actuellement hébergées aux ateliers Berthier : projet « Aménagement délaissés Bastille ». Ce dernier comprend l’aménagement de la salle modulable de l’Opéra Bastille et la construction d’un bâtiment dédié aux fonctions logistiques sur le terrain des délaissés, regroupant les activités actuellement installées dans les ateliers Berthier.
 
- L’aménagement de la salle modulable de l’opéra Bastille, dont la
+• L’aménagement de la salle modulable de l’opéra Bastille, dont la
 
 réalisation est prévue pour 2017-2022. Le coût global de l’opération est estimé à 59 M€. Exécuté avant 2018 : 1,5 M€ en AE et 0,5 M€ en CP. Exécuté en 2018 : 33,5 M€ en AE et 24,5 M€ en CP. Ni les crédits restant à mobiliser après 2018 ni le coût pour le ministère de la culture (hors EP) ne sont communiqués, car le plan de financement n’est toujours pas stabilisé.
 
 Le projet Ateliers Berthier / Bastille, en tant qu’offre culturelle nouvelle, est sans doute davantage susceptible de connaître des dérapages financiers que les opérations qui consistent à remettre à niveau des équipements existants. Il devra donc faire l’objet d’une attention particulière (d’autant que son plan de financement n’est pas stabilisé).
 
- Traitement des façades CND, dont la réalisation est prévue pour 2017-
+• Traitement des façades CND, dont la réalisation est prévue pour 2017-
 
 \2019. Le coût global de l’opération est estimé à 20 M€30. Exécuté avant 2018 : 0,25 M€ en AE et 0,25 M€ en CP. Exécuté en 2018 : 6 M€ en AE.
 
@@ -1259,21 +1259,21 @@ Les crédits restant à mobiliser après 2018 s’élèvent à 13,75 M€ en AE 
 
 ###### Pour le P. 175 :
 
- Restauration et aménagement de Villers-Cotterêts (CMN), dont la
+• Restauration et aménagement de Villers-Cotterêts (CMN), dont la
 
 réalisation est prévue pour 2018-2022. Le coût global de l’opération est estimé à 110 M€31. Aucune exécution avant 2018. Exécuté en 2018 : 2,4 M€ en AE et en CP. Les crédits restant à mobiliser après 2018 s’élèvent à 52,6 M€ en AE et en CP. Le plan de financement n’est cependant pas totalement stabilisé.
 
 Là encore, une vigilance particulière s’impose dans le suivi de ce projet, puis des chantiers à venir, car il s’agit d’une offre culturelle nouvelle, susceptible de connaître des dérapages financiers importants.
 
- Les phases I et II du schéma directeur de rénovation de l’établissement
+• Les phases I et II du schéma directeur de rénovation de l’établissement
 
 public du château de Fontainebleau, dont la réalisation est prévue pour 2014-2026. Le coût global de l’opération est estimé à 98 M€32. Exécuté avant 2018 : 22,04 M€ en AE et 21,12 M€ en CP. Exécuté en 2018 :12 M€ en AE et 11 M€ en CP. Les crédits restant à mobiliser après 2018 s’élèvent à 63,95 M€ en AE et 65,87 M€ en CP.
 
- Le schéma directeur immobilier de l’EP de Versailles, dont la réalisation
+• Le schéma directeur immobilier de l’EP de Versailles, dont la réalisation
 
 est prévue pour 2003-2026. Le coût global de l’opération est estimé à 192 M€33. Exécuté avant 2018 : 79 M€ en AE et 44,57 M€ en CP. Exécuté en 2018 : 15,57 M€ en AE et 11,57 M€ en CP. Les crédits restant à mobiliser après 2018 s’élèvent à 45,88 M€ en AE et 84,3 M€ en CP.
 
-######  Le schéma directeur de restauration et d’aménagement (SDRA) du
+###### • Le schéma directeur de restauration et d’aménagement (SDRA) du
 
 Grand-Palais (dont phase 0), dont la réalisation est prévue pour 2014-2024, est en cours de chantier. Les financeurs sont le P. 175 et le P.186. Le coût global de l’opération est désormais estimé à 466 M€34. Exécuté avant 2018 : 31,04 M€ en AE et en CP. Exécuté en 2018 : 15,4 M€ en AE et en CP. Les crédits restant à mobiliser après 2018 s’élèvent à 59,05 M€ en AE et en CP.
 
@@ -1284,7 +1284,7 @@ Grand-Palais (dont phase 0), dont la réalisation est prévue pour 2014-2024, es
 
 Nouveau grand chantier culturel, la restauration et le réaménagement du Grand Palais des Champs-Élysées, dont le plan de financement est désormais complètement stabilisé, n’en restent pas moins assujettis aux risques qui pèsent sur ce type d’opération (dérives des coûts et des délais) et qui appellent une vigilance rigoureuse des parties prenantes aux fins d’éviter qu’en soit affecté l’équilibre économique général, ce dont l’État aurait en dernier ressort à supporter les conséquences (compte tenu de l’existence d’une garantie de l’État).
 
-######  La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
+###### • La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
 
 de France (BnF) (P-334/175), dont la réalisation est prévue pour 2007-2021, est en cours de chantier. Le coût global de l’opération est estimé à 240,89 M€ TDC TTC, dont 125,14 M€ en phase I et 115,75 M€ en phase II (hors coût de déménagement et de premier équipement).
 
@@ -1292,7 +1292,7 @@ Son financement est réparti de la façon suivante :
 
 ‐ 42,66 M€ en phase 1 ont été financés par le ministère de l’Enseignement supérieur, de la recherche et de l’innovation au titre de la tutelle qu'il exerce sur l'École nationale des Chartes et de celle qu'il partage avec le MC sur l'Institut national d’histoire de l’art. ‐ 198,235 M€ de participation du ministère de la Culture au total, dont 163,25 M€ sur le programme 334, 34,17 M€ sur le programme 175 et 800 k€ par mécénat.
 
- Parmi les autres projets nécessitant des investissements importants,
+• Parmi les autres projets nécessitant des investissements importants,
 
 figure la rénovation du Centre Pompidou estimée, selon le scénario privilégié par le CNAC-GP (travaux sur cinq ans en site ouvert au public) à 171,6 M€. A ce stade, aucune opération n’est engagée, le ministère et l’établissement ne disposant pas des fonds suffisants. Seule la remise en état de la « chenille » (succession d’escaliers mécaniques) a débuté à l’automne 2018 pour un coût évalué à 19 M€. Toutefois, compte tenu de l’état du bâtiment, des travaux de rénovation de grande envergure seront inéluctables à moyen ou long terme.
 
@@ -1383,11 +1383,11 @@ et les réformes structurelles engagées.
 
 A la date du 25 février 2019, la Cour n’a reçu :
 
- Ni les emplois État affectés dans les opérateurs (T2 des opérateurs)
+• Ni les emplois État affectés dans les opérateurs (T2 des opérateurs)
 
- Ni les emplois sous plafond rémunérés par les opérateurs (T3)
+• Ni les emplois sous plafond rémunérés par les opérateurs (T3)
 
- Ni les emplois opérateurs hors plafond
+• Ni les emplois opérateurs hors plafond
 
 Il est regrettable que le ministère de la culture ne possède pas les outils de pilotage lui permettant de disposer d’un suivi régulier des effectifs des opérateurs, en vue de dégager rapidement des tendances de fond. Le déploiement progressif de l’outil de gestion administrative RenoiRH (RENouveau Interministériel de gestion des Ressources Humaines) dans les établissements publics pourrait, s’il se révèle aussi performant que le suggère le ministère, constituer dans un proche avenir une opportunité de progresser dans l’agrégation des données.
 
@@ -1431,18 +1431,18 @@ Bien qu’en régression par rapport à 2017, la grande majorité des RAP (78,7 
 
 D’après le PAP 2019, la prévision de consommation de CP en 2019 sur AE engagées antérieurement s’élève à 207,28 M€, soit 23 % des CP demandées en PLF 2019, dont notamment :
 
- 155,33 M€ (75 %) afin de financer des opérations d’investissement
+• 155,33 M€ (75 %) afin de financer des opérations d’investissement
 
 menées en DRAC au bénéfice des monuments historiques, des musées territoriaux ou du patrimoine archivistique et archéologique ;
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION CULTURE 59 -->
 
- 36,42 M€ (18 %) sont consacrés aux crédits centraux alloués notamment
+• 36,42 M€ (18 %) sont consacrés aux crédits centraux alloués notamment
 
 à la restauration des monuments historiques (20,38 M€) et aux grands projets d’investissement engagés sur le programme Patrimoines, tels que les travaux de restauration du site Richelieu (3 M€), le site des archives nationales de Paris (1,5 M€ au titre des monuments historiques et 1,9 M€ au titre de la partie archivistique) et le bail pour le gardiennage des biens culturels (2,9 M
 
- 15,25 M€ (7 %) sont consacrés notamment aux schémas directeurs de
+• 15,25 M€ (7 %) sont consacrés notamment aux schémas directeurs de
 
 Versailles (6,5 M€), du Grand Palais (4,68 M€) et de Fontainebleau (4,05 M€).
 
@@ -1573,25 +1573,25 @@ Les transferts, d’un montant total de 0,54 M€, sont répartis entre transfer
 
 Les amendements comprennent :
 
- un rabot sur la mission Culture d’un montant de 5,46 M€, intégralement
+• un rabot sur la mission Culture d’un montant de 5,46 M€, intégralement
 
 supporté par le programme 224 ;
 
- une minoration des crédits du programme 224, à hauteur de 0,5 M€, afin
+• une minoration des crédits du programme 224, à hauteur de 0,5 M€, afin
 
 de gager l’ouverture de crédit, du même montant, sur le programme 334 Média, livre et industries culturelles, au titre du Bureau de l’export ;
 
- un rabot sur le programme 186, à hauteur de 0,19 M€ ;
+• un rabot sur le programme 186, à hauteur de 0,19 M€ ;
 
- une majoration de crédits à hauteur de 0,12 M€ sur le programme 175,
+• une majoration de crédits à hauteur de 0,12 M€ sur le programme 175,
 
 au titre de la politique en faveur des musées ;
 
- une minoration des dépenses de titre 2 du programme 224 votée au titre
+• une minoration des dépenses de titre 2 du programme 224 votée au titre
 
 du décalage du calendrier de mise en œuvre du protocole PPCR à hauteur de 2,67 M€ ;
 
- une majoration des dépenses de titre 2 du programme 224 à hauteur de
+• une majoration des dépenses de titre 2 du programme 224 à hauteur de
 
 3,53 M€ au titre du coût prévisionnel de l'indemnité de compensation CSG.
 
@@ -1643,11 +1643,11 @@ Fin 2018, la demande de financement sur crédits budgétaires de l’aménagemen
 
 À la suite d’un arbitrage du Premier ministre, l’ONP a ainsi bénéficié concomitamment, fin décembre 2018, de deux versements (engagements distincts) de subvention d’investissement au titre de la même opération Berthier-Bastille / salle modulable :
 
- un versement de 21,5 M€ en AE et en CP correspondant essentiellement
+• un versement de 21,5 M€ en AE et en CP correspondant essentiellement
 
 aux crédits ouverts en LFR au P. 131 ;
 
- un versement de 12 M€ en AE et 3 M€ en CP financés sur les crédits
+• un versement de 12 M€ en AE et 3 M€ en CP financés sur les crédits
 
 disponibles en gestion (hors ouverture LFR).
 
@@ -1659,19 +1659,19 @@ Le 5 février 2019, l’ONP annonce : « Parachever l’Opéra Bastille, tel est
 
 ###### Objectifs de l’opération, selon l’ONP :
 
- regrouper à Bastille des activités jusqu’alors assurées aux Ateliers
+• regrouper à Bastille des activités jusqu’alors assurées aux Ateliers
 
 Berthier (Paris 17ème) que l’Opéra national de Paris quittera en 2020 ;
 
- réorganiser le travail de certains services aujourd’hui partagés entre les
+• réorganiser le travail de certains services aujourd’hui partagés entre les
 
 salles de Garnier et Bastille ;
 
- créer des espaces dédiés à l’événementiel ;
+• créer des espaces dédiés à l’événementiel ;
 
- créer un nouveau restaurant rue de Lyon ;
+• créer un nouveau restaurant rue de Lyon ;
 
- aménager la salle modulable pour accueillir : « des formes de spectacles
+• aménager la salle modulable pour accueillir : « des formes de spectacles
 
 plus légères à des prix accessibles » proposées par les musiciens de l’orchestre, les artistes de chœurs, les danseurs ; les répétitions lyriques et chorégraphiques données jusque-là dans les ateliers Berthier ; les activités et les spectacles jeune public de l’Académie de l’Opéra.
 
@@ -1686,11 +1686,11 @@ plus légères à des prix accessibles » proposées par les musiciens de l’or
 
 ###### Calendrier :
 
- Jusqu’en 2020, études de conception, appels d’offres pour les marchés
+• Jusqu’en 2020, études de conception, appels d’offres pour les marchés
 
 de travaux
 
-######  2020 : date de début des travaux
+###### • 2020 : date de début des travaux
 
 Dans sa réponse au ROP de la Cour des comptes relatif aux résultats et à la gestion budgétaire de la mission Culture en 2017, le secrétariat général du MC précisait, page 8, en réaction à la recommandation n°439  : « Les problématiques de soutenabilité sont plus particulièrement au cœur des projets phares que constituent le SDRA du Grand Palais et le projet Ateliers Berthier / Bastille. (…) Le risque de dépassement ne saurait être négligé pour cette dernière opération, pas plus que pour tout autre projet de grande envergure ; c’est pour cette raison que le ministère accorde une vigilance toute particulière à la maîtrise des coûts ; ces problématiques sont au centre de la comitologie dédiée mise en place par le ministère. »
 
@@ -1789,9 +1789,9 @@ Une mission de préfiguration de la Cité internationale de la langue française
 
 En 2018, comme en 2017 et 2016, 22 dispositifs fiscaux sont rattachés à titre principal à la mission Culture :
 
- 14 sur le programme 175 – Patrimoines ;
+• 14 sur le programme 175 – Patrimoines ;
 
- 8 sur le programme 131 – Création.
+• 8 sur le programme 131 – Création.
 
 D’après le PAP 2019, le coût des dépenses fiscales s’élève en 2018 à 306 M€, contre 299 M€ en 2017 et 376 M€ en 2016.
 
@@ -1842,11 +1842,11 @@ La variété est exclue à compter du 1er janvier 2019 du bénéfice de ce créd
 
 Pour définir un artiste émergent, deux nouveaux critères sont retenus :
 
- un critère de nombre de représentations minimum (4) dans trois lieux
+• un critère de nombre de représentations minimum (4) dans trois lieux
 
 différents ;
 
- un critère de jauge du lieu de représentation en remplacement du nombre
+• un critère de jauge du lieu de représentation en remplacement du nombre
 
 d'entrées payantes (12 000 entrées payantes pendant les trois années précédentes). Ce critère s'applique à toutes les esthétiques et le nombre de personnes constituant la jauge sera défini par décret en fonction de la catégorie de spectacles concernée.
 
@@ -1867,11 +1867,11 @@ En 2018, comme la représentation nationale l’avait souhaité lors des débats
 
 En partenariat avec des cabinets externes, le ministère de la culture a ainsi produit :
 
- une étude sur l’impact du crédit d’impôt pour dépenses de production
+• une étude sur l’impact du crédit d’impôt pour dépenses de production
 
 phonographique diffusée le 31 juillet 201844 (article 220 octies du code général des impôts - CGI) ;
 
- une étude sur l’impact du crédit d’impôt en faveur de la production de
+• une étude sur l’impact du crédit d’impôt en faveur de la production de
 
 spectacles vivants musicaux ou de variétés45, remise le 25 juillet 2018 (article 220 quindecies du CGI).
 
@@ -1944,11 +1944,11 @@ Selon le ministère de la Culture, 78,84 % des crédits du P-131, 87,08 % des cr
 
 Par ailleurs, dans la présentation de la programmation pluriannuelle au début du PAP, figure la proportion de crédits de la mission Culture représentée par les indicateurs les plus représentatifs. Il apparaît ainsi que 32,27 % des crédits de la mission Culture sont associés à quatre indicateurs :
 
- l’indicateur 175-2.2 du P. 175 (fréquentation des institutions
+• l’indicateur 175-2.2 du P. 175 (fréquentation des institutions
 
 patrimoniales et architecturales), auquel sont associés 13,69 % des crédits de la mission48 ;
 
- l’indicateur 131-1.1 du P. 131 (renouvellement des bénéficiaires des
+• l’indicateur 131-1.1 du P. 131 (renouvellement des bénéficiaires des
 
 dispositifs de soutien à la création), auquel sont associés 2,62 % des crédits de la mission49 ;
 
@@ -1957,11 +1957,11 @@ dispositifs de soutien à la création), auquel sont associés 2,62 % des crédi
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
- l’indicateur 224-1-1 du P. 224 (taux d’insertion professionnelle des
+• l’indicateur 224-1-1 du P. 224 (taux d’insertion professionnelle des
 
 diplômés de l’enseignement supérieur culture), auquel sont associés 9,65 % des crédits de la mission50 ;
 
- l’indicateur 224-2.1 du P. 224 (part des enfants et adolescents ayant
+• l’indicateur 224-2.1 du P. 224 (part des enfants et adolescents ayant
 
 bénéficié d’une action d’éducation artistique et culturelle), auquel sont associés 6,31 % des crédits de la mission51.
 
@@ -2132,29 +2132,29 @@ Ces orientations démontrent que l’INRAP, pleinement soutenu par ses ministèr
 
 contribution aux politiques publiques culturelles. En 2017, onze COP ont été signés pour les opérateurs suivants :
 
- l’Académie de France à Rome ;
+• l’Académie de France à Rome ;
 
- la Cité de la Musique-Philharmonie de Paris ;
+• la Cité de la Musique-Philharmonie de Paris ;
 
- le Conservatoire national supérieur d'art dramatique ;
+• le Conservatoire national supérieur d'art dramatique ;
 
- les Écoles nationales supérieures d'art de Bourges et de Dijon ;
+• les Écoles nationales supérieures d'art de Bourges et de Dijon ;
 
- l’École nationale supérieure des beaux-arts ;
+• l’École nationale supérieure des beaux-arts ;
 
- l’Établissement public du château de Fontainebleau
+• l’Établissement public du château de Fontainebleau
 
- l’Établissement public de la Réunion des musées nationaux et
+• l’Établissement public de la Réunion des musées nationaux et
 
 du Grand Palais des Champs-Élysées ;
 
- le Théâtre national de la Colline ;
+• le Théâtre national de la Colline ;
 
- le Théâtre national de l'Odéon ;
+• le Théâtre national de l'Odéon ;
 
- Universcience ;
+• Universcience ;
 
- le Centre national d’art et de culture – Georges Pompidou.
+• le Centre national d’art et de culture – Georges Pompidou.
 
 Pour autant, compte tenu de la complexité de mise en œuvre de cette procédure et du nombre d’opérateurs, il apparaît difficile d’arriver à une couverture simultanée de tous les opérateurs par un
 
@@ -2218,9 +2218,9 @@ Le dialogue ministériel avec le CBCM sur le contrôle interne budgétaire s’e
 
 Le pilotage ministériel des dispositifs de contrôles internes budgétaires et comptables, coordonnés et réunis sous le terme de contrôle interne financier (CIF) depuis 2011, repose aujourd’hui sur l’organisation de la gouvernance financière mise en place en 201456 et structurée sur deux niveaux de pilotage, pour mémoire :
 
- L’instance de pilotage stratégique : le collège des responsables de programme (COPROG), animé par le secrétaire général, en sa qualité de responsable de la fonction financière ministérielle (RFFiM), se prononce sur la stratégie ministérielle du CIF et tient lieu, pour le ministère, de comité de maîtrise des risques en matière budgétaire et comptable. À cet effet, une cartographie stratégique des risques ministériels et le plan d’action associé, actualisés chaque année, sont présentés afin de permettre à ce niveau de pilotage d’examiner et de valider, de manière effective, les orientations et priorités majeures du dispositif de CIF à mettre en œuvre au sein du ministère.
+• L’instance de pilotage stratégique : le collège des responsables de programme (COPROG), animé par le secrétaire général, en sa qualité de responsable de la fonction financière ministérielle (RFFiM), se prononce sur la stratégie ministérielle du CIF et tient lieu, pour le ministère, de comité de maîtrise des risques en matière budgétaire et comptable. À cet effet, une cartographie stratégique des risques ministériels et le plan d’action associé, actualisés chaque année, sont présentés afin de permettre à ce niveau de pilotage d’examiner et de valider, de manière effective, les orientations et priorités majeures du dispositif de CIF à mettre en œuvre au sein du ministère.
 
- L’instance de pilotage opérationnel : le comité des responsables financiers (COREFI), qui réunit les sous-directeurs et chefs de service en charge des affaires financières du ministère, permet quant à lui de renforcer le pilotage du CIF et la synthèse à un niveau plus opérationnel. À ce titre, il examine et valide, sur le fond, les documents de pilotage opérationnel du dispositif ministériel de CIF et leur actualisation (cartographie des processus, cartographie des risques/plan d’action ministériel, bilan annuel).
+• L’instance de pilotage opérationnel : le comité des responsables financiers (COREFI), qui réunit les sous-directeurs et chefs de service en charge des affaires financières du ministère, permet quant à lui de renforcer le pilotage du CIF et la synthèse à un niveau plus opérationnel. À ce titre, il examine et valide, sur le fond, les documents de pilotage opérationnel du dispositif ministériel de CIF et leur actualisation (cartographie des processus, cartographie des risques/plan d’action ministériel, bilan annuel).
 
 [^56]: 56 En 2014, le ministère de la Culture a en effet fait évoluer sa comitologie financière ministérielle, suite à l’adoption du nouvel arrêté de contrôle du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire ministériel et en cohérence avec les responsabilités financières définies dans le décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Cette évolution des structures de gouvernance avait pour objectif de coordonner de manière plus efficace les niveaux stratégique et opérationnel de pilotage des processus financiers ministériels.
 
@@ -2237,11 +2237,11 @@ Dans la continuité des exercices précédents, la collaboration opérationnelle
 
 Parmi les actions communes marquantes en 2018, qui témoignent du bon niveau de collaboration opérationnelle en la matière, peuvent être cités à titre d’exemples :
 
- la formalisation, par le biais d’une note du 30 mai 2018, des modalités
+• la formalisation, par le biais d’une note du 30 mai 2018, des modalités
 
 pratiques d’exercice du visa (ou de l’avis préalable) par le contrôle budgétaire sur les projets d’actes d’engagement (hors titre 2) : de nouveaux formulaires partagés entre le département du contrôle budgétaire et le centre de services partagés de l’administration centrale ont à cet effet été mis en place ;
 
- les travaux de fond engagés en 2018 et actuellement en cours sur la
+• les travaux de fond engagés en 2018 et actuellement en cours sur la
 
 cartographie des risques et le plan d’action ministériel : ce chantier, conduit en partenariat avec le CBCM, a pour objectifs d’améliorer le suivi des risques ministériels et des mesures de couverture associées et de favoriser notamment l’évaluation du dispositif ministériel de CIB .
 
@@ -2446,13 +2446,13 @@ Le Grand Palais, bâti pour l’Exposition universelle de 1900, est un site embl
 
 Le schéma directeur de restauration et d’aménagement du Grand Palais (SDRA), validé par le conseil d’administration de la Rmn-GP en 2011 et par la Commission nationale des monuments historiques en 2012, permettra de remplir plusieurs objectifs :
 
- redonner au Grand Palais sa cohérence et son unité d’origine ;  remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ;  ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
+• redonner au Grand Palais sa cohérence et son unité d’origine ; • remettre le monument aux niveaux des normes techniques et de sécurité en vigueur ; • ouvrir de nouveaux espaces d’exposition et d’accueil en vue d’accueillir des événements de rang international. Le monument fait partie des sites patrimoniaux retenus pour accueillir les épreuves des jeux olympiques et paralympiques de 2024 (escrime et taekwondo).
 
-######  Plan de financement et suivi
+###### ➢ Plan de financement et suivi
 
 Le coût total des travaux, validé en réunion interministérielle le 12  anvier 2016, s’élève à 466 M€. Les modalités de financement sont les suivantes :
 
- 128 M€ de financement sur crédits budgétaires ;  150 M€ d’emprunt bancaire, contracté par la Rmn-GP ;  160 M€ financés par dotation de l’État au titre du PIA 3 ;  25 M€ de mécénat ;  3 M€ de mécénat et partenariat pour Universcience, au titre de la muséographie et des dépenses annexes du Palais de la découverte.
+• 128 M€ de financement sur crédits budgétaires ; • 150 M€ d’emprunt bancaire, contracté par la Rmn-GP ; • 160 M€ financés par dotation de l’État au titre du PIA 3 ; • 25 M€ de mécénat ; • 3 M€ de mécénat et partenariat pour Universcience, au titre de la muséographie et des dépenses annexes du Palais de la découverte.
 
 <!-- p. 109 -->
 <!-- entete-page: MISSION CULTURE 109 -->
@@ -2463,7 +2463,7 @@ Un suivi financier ad hoc est assuré par l’établissement et ses tutelles dan
 
 Le ministère de la Culture assure un suivi étroit de ce projet de très grande ampleur. Il siège aux comités stratégique et de pilotage, qui se sont respectivement tenus le 14 juin et le 25 septembre 2018. De plus, un comité stratégique dans un format élargi s’est réuni le 23 novembre 2018 : la finalisation de la phase d’avant-projet définitif devait faire l'objet d'une troisième et dernière présentation en commission ministérielle des projets immobiliers (CMPI), en vue d’une validation des études et du lancement de la phase travaux. La concomitance des calendriers du comité stratégique et de la CMPI a ainsi induit la constitution d’une instance ad hoc, sous la co-présidence du secrétaire général du ministère et du directeur général des patrimoines.
 
-######  Analyse socio-économique et soutenabilité du SDRA
+###### ➢ Analyse socio-économique et soutenabilité du SDRA
 
 La soutenabilité financière du SDRA a été évaluée par plusieurs expertises externes (Roland-Berger en 2014 et Lazard Frères en 2015, Axequo Conseil et Finance Consult en 2017). Une analyse socio-économique avait par ailleurs été présentée lors de la CMPI du 14 octobre 2014 et avait fait l’objet d’une contre-expertise par le secrétariat général pour l’investissement qui a rendu un avis favorable (annexé au présent document).
 
@@ -2472,7 +2472,7 @@ Le scénario de rénovation aujourd’hui privilégié repose sur un plan d’af
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-######  Etat d’avancement des travaux
+###### ➢ Etat d’avancement des travaux
 
 Les travaux sur les toitures du Palais d’Antin (Palais de la Découverte) ont été conduits en avance de phase pour pallier des urgences sanitaires. Ils ont ainsi débuté en août 2016 et ont porté sur la verrière de la rotonde et sur les décors en stuc. La maîtrise d’ouvrage a été confiée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) par convention de mandat le 28 janvier 2015. Les opérations de rénovation se sont bien déroulées, s’achevant à la date prévue, en septembre 2017.
 
@@ -2487,7 +2487,7 @@ Enfin, la rénovation du commissariat du VIIIème arrondissement a été intégr
 
 Les grandes étapes en cours ou à venir sont :
 
- 2019 : validation des études de projet et consultation des entreprises ;  2020 : travaux préparatoires ;  Décembre 2020 – décembre 2022 : fermeture complète du site et travaux ;  Avril 2023 – juin 2024 : réception de la Nef, des balcons et des galeries sur Nef puis achèvement des travaux en vue de la livraison totale du bâtiment ;  Juin 2024 : réouverture totale dans la perspective des jeux olympiques et paralympiques.
+• 2019 : validation des études de projet et consultation des entreprises ; • 2020 : travaux préparatoires ; • Décembre 2020 – décembre 2022 : fermeture complète du site et travaux ; • Avril 2023 – juin 2024 : réception de la Nef, des balcons et des galeries sur Nef puis achèvement des travaux en vue de la livraison totale du bâtiment ; • Juin 2024 : réouverture totale dans la perspective des jeux olympiques et paralympiques.
 
 ###### Schéma directeur du CNAC-GP
 
@@ -2510,15 +2510,15 @@ La Cité du Théâtre est un projet qui devra impulser un nouvel élan artistiqu
 
 La Cité du théâtre abritera :
 
- les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ;
+• les nouveaux locaux du Conservatoire National Supérieur d’Art Dramatique ;
 
- les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ;
+• les salles de spectacle, de répétition et les espaces techniques de l’Odéon-Théâtre de l’Europe ;
 
- deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
+• deux salles pour la Comédie-Française lui permettant de présenter l’ensemble des répertoires et des formes contemporaines.
 
 Avec des espaces communs tournés vers le public, le partage des bibliothèques et des centres de ressources, des lieux de travail et de vie, la Cité du théâtre a vocation à devenir un site culturel majeur favorisant la diversité sociale et générationnelle du nouveau quartier et s’inscrivant au cœur du Grand Paris.
 
-######  Plan de financement
+###### ➢ Plan de financement
 
 Le coût d’objectif de l'opération est estimé à 86 M€ HT TDC pour l'opération Cité du Théâtre et 59 M€ HT TDC pour l'opération connexe sur le site Bastille (cf. infra).
 
@@ -2529,7 +2529,7 @@ La cession du bâtiment du CNSAD (rue du Conservatoire dans le IXème arrondisse
 <!-- p. 113 -->
 <!-- entete-page: MISSION CULTURE 113 -->
 
-######  Etat d’avancement du projet
+###### ➢ Etat d’avancement du projet
 
 La procédure de dialogue compétitif est terminée sur le site Berthier, le choix entre 3 projets devrait intervenir prochainement.
 
@@ -2545,22 +2545,22 @@ Le « projet Bastille » traduit les perspectives de développement de l’Opér
 
 -L’aménagement de la salle modulable : cette salle, d’abord destinée aux répétitions, pourra aussi accueillir environ 800 spectateurs dans une très grande modularité. Les artistes vont répéter dans de meilleures conditions qu’à Berthier et libérer le plateau du Palais Garnier pour permettre d’y donner davantage de spectacles. L’Académie de l’Opéra national de Paris (jeune public ; jeunes artistes) pourra également y proposer ses spectacles. Par ailleurs, cette salle permettra de présenter une nouvelle offre culturelle à des prix accessibles au public : musique contemporaine ou baroque; danse contemporaine ; concerts de musique de chambre, etc. Enfin, cet espace permettra à l’Opéra de développer ses ressources propres, enjeu majeur pour l’établissement (location d’espaces, bar, billetterie, restaurant, etc.).
 
-######  Plan de financement
+###### ➢ Plan de financement
 
 Pour un coût total de 59 M€ :
 
- 3,5 M€ ont été versés à l’opérateur entre 2017 et 2018 ;
+• 3,5 M€ ont été versés à l’opérateur entre 2017 et 2018 ;
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
- 21,5 M€ de crédits supplémentaires en AE et en CP ont été obtenus en fin de gestion 2018, notamment grâce à l’ouverture de crédits en LFR 2018 sur le programme Création ;
+• 21,5 M€ de crédits supplémentaires en AE et en CP ont été obtenus en fin de gestion 2018, notamment grâce à l’ouverture de crédits en LFR 2018 sur le programme Création ;
 
- 1 M€ sont budgétisés en 2019 ;
+• 1 M€ sont budgétisés en 2019 ;
 
- les modalités de couverture du solde de financement sont actuellement à l’étude dans le cadre de la préparation du PLF 2020 et du triennal 2021-2022.
+• les modalités de couverture du solde de financement sont actuellement à l’étude dans le cadre de la préparation du PLF 2020 et du triennal 2021-2022.
 
-######  Etat d’avancement du projet
+###### ➢ Etat d’avancement du projet
 
 Un lauréat issu de la procédure dialogue compétitif a été désigné en novembre 2018. Et la consultation des entreprises est programmée en 2019.
 
@@ -2577,21 +2577,21 @@ L'OPPIC assure la maîtrise d'ouvrage déléguée. Les études préalables de 20
 <!-- p. 115 -->
 <!-- entete-page: MISSION CULTURE 115 -->
 
-#####  Plan de financement
+##### ➢ Plan de financement
 
 Le coût prévisionnel de cette opération est estimé à 61,85 M€ TDC TTC.
 
 Le plan de financement prévoit un financement par le programme 131 de 51,55 M€ dont 15,5 M€ ont été versés en 2017 et 2018 pour l’acquisition du foncier. L’opérateur finance sur 10,30 M€ sur ses fonds propres.
 
-#####  Etat d’avancement du projet
+##### ➢ Etat d’avancement du projet
 
 L'opération proprement dite (études et travaux) se déroulera jusqu'en 2022 suivant le calendrier suivant :
 
- études de maîtrise d’œuvre et pré-programmation en 2018 ;
+• études de maîtrise d’œuvre et pré-programmation en 2018 ;
 
- notification des marchés d'entreprises et lancement des travaux en 2019 ;
+• notification des marchés d'entreprises et lancement des travaux en 2019 ;
 
- poursuite des travaux jusqu'en 2022
+• poursuite des travaux jusqu'en 2022
 
 Ce projet a fait l’objet d’une évaluation socio-économique présentée en CMPI le 7 mars 2018 (documents annexés).
 
@@ -2599,13 +2599,13 @@ Ce projet a fait l’objet d’une évaluation socio-économique présentée en 
 
 Afin de donner au Château de Fontainebleau les moyens de poursuivre son développement culturel, touristique et économique, le schéma directeur vise à :
 
- assurer la sécurité des personnes et des biens, tout en veillant au respect et à l’intégrité du monument ;
+• assurer la sécurité des personnes et des biens, tout en veillant au respect et à l’intégrité du monument ;
 
- engager les chantiers de conservation, restauration et restructuration indispensables pour les années à venir ;
+• engager les chantiers de conservation, restauration et restructuration indispensables pour les années à venir ;
 
- améliorer l'accueil et les services offerts aux public ;
+• améliorer l'accueil et les services offerts aux public ;
 
- améliorer les conditions de travail des personnels.
+• améliorer les conditions de travail des personnels.
 
 Le schéma directeur s’étend à l’ensemble du Domaine national et traite de sujets divers et complexes, tels que la sécurité incendie, la remise à niveau de la sûreté et des installations techniques, l’amélioration de l’accessibilité aux personnes en situation de handicap et la restructuration de l’accueil et des services aux publics, ainsi que la restauration et la remise en valeur des ouvrages patrimoniaux, des jardins, du parc et des ouvrages hydrauliques.
 
@@ -2626,13 +2626,13 @@ Afin de garantir la soutenabilité financière du projet tout au long du déroul
 
 Le schéma directeur de l’établissement public du château et du domaine de Versailles (EPV) a été lancé en 2003 et porte sur quatre priorités :
 
- la restauration du monument historique et de ses décors ;
+• la restauration du monument historique et de ses décors ;
 
- la mise en sécurité de l’ensemble du site ;
+• la mise en sécurité de l’ensemble du site ;
 
- l’amélioration de l’accueil des publics ;
+• l’amélioration de l’accueil des publics ;
 
- l’amélioration des conditions de travail.
+• l’amélioration des conditions de travail.
 
 L’EPV a confié à l’OPPIC le suivi d'une partie des opérations de la première phase, qui s’est achevée en 2016 avec l’ouverture au public de l’accueil des visiteurs individuels dans le pavillon Dufour et la Vieille Aile. Le montant total de cette première phase est de 158,9 M€. L’État a contribué à hauteur de 122 M€, via des crédits du programme Patrimoines, soit 77 % du montant total des travaux. L’EPV a apporté 36,9 M€ de ressources propres, soit 23 %.
 
@@ -2649,7 +2649,7 @@ Le projet se réalise en deux phases afin de permettre l’ouverture partielle d
 
 Cette réhabilitation vise notamment à rénover le bâtiment et ses équipements, à améliorer les conditions de conservation des collections, à rénover et étendre les services offerts aux publics, à faciliter le travail des chercheurs pour établir un pôle d'excellence scientifique.
 
-#####  Plan de financement
+##### ➢ Plan de financement
 
 Le coût total actualisé du projet est estimé à 240,89 M€ TDC TTC, dont 125,14 M€ en phase 1 et 115,75 M€ en phase 2 (hors coût de déménagement et de premier équipement).
 
@@ -2671,15 +2671,15 @@ Source : Ministère de la culture
 
 Pour 2018, l’Inrap a bénéficié de 79,7 M€ de subvention de fonctionnement en notification initiale nette de gel de la part du ministère de la Culture, ventilée comme suit :
 
- 72 M€ en remplacement de l’affectation du produit de la redevance
+• 72 M€ en remplacement de l’affectation du produit de la redevance
 
 d’archéologie préventive (RAP), budgétisée en 2016. Cette subvention est destinée au financement de l’ensemble des activités non concurrentielles de l’établissement et, en priorité, de la réalisation des diagnostics. Elle intègre 2,5 M€ au titre du financement des missions non concurrentielles nouvelles confiées à l’INRAP (conservation du mobilier archéologique de l’État et réalisation de diagnostics sous-marins).
 
- 7,2 M€ au titre de la compensation des charges de service public qui
+• 7,2 M€ au titre de la compensation des charges de service public qui
 
 incombent à l’établissement dans le secteur concurrentiel ;
 
- 0,5 M€ de subvention de fonctionnement à des fins de recherche.
+• 0,5 M€ de subvention de fonctionnement à des fins de recherche.
 
 La dotation en fonds propres est de 1,47 M€.
 

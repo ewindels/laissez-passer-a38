@@ -81,11 +81,11 @@ Le présent projet de loi de financement rectificative de la sécurité sociale 
 
 #### Article liminaire
 
-# 
+# 1
 
 Pour l’année 2023, les prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques, les prévisions de solde par sous-secteur, la prévision, déclinée par sous-secteur d’administration publique et exprimée en milliards d’euros courants et en pourcentage d’évolution en volume, des dépenses d’administrations publiques, les prévisions de prélèvements obligatoires, de dépenses et d’endettement de l’ensemble des administrations publiques exprimées en pourcentage du produit intérieur brut, ainsi que les prévisions, pour la même année, de ces mêmes agrégats telles qu’elles figurent dans le projet de loi de programmation des finances publiques pour les années 2023 à 2027, s’établissent comme suit :
 
-# 
+# 2
 
 <!-- tableau id=p005-t276 pages=5 -->
 | En % du PIB sauf mention contraire › Projet de loi de financement rectificative de la sécurité sociale pour 2023 | 2023 › Projet de loi de financement rectificative de la sécurité sociale pour 2023 | 2023 › PLPFP 2023-2027 |
@@ -160,150 +160,150 @@ Les incertitudes autour de ces prévisions sont particulièrement importantes. L
 
 #### Article 1er
 
-# 
+# 1
 
 #### I. – Après l’article L. 2142-4-1 du code des transports, il est rétabli un article ainsi rédigé :
 
-# 
+# 2
 
 « Art. L. 2142-4-2. – Les salariés dont le contrat de travail est régi par le statut particulier mentionné à l’article L. 2142-4 et qui sont recrutés jusqu’au 31 août 2023 sont affiliés à un régime spécial de retraite régi par les dispositions de l’article L. 711-1 du code de la sécurité sociale. »
 
 <!-- p. 9 -->
 <!-- entete-page: – 9 – -->
 
-# 
+# 3
 
 #### II. – À l’article L. 142-9 du code monétaire et financier, après le troisième alinéa est inséré un alinéa ainsi rédigé :
 
-# 
+# 4
 
 #### « Les agents régis par ce statut et recrutés jusqu’au 31 août 2023 sont affiliés à un régime spécial de retraite régi par les dispositions de l’article L. 711-1 du code de la sécurité sociale. »
 
-# 
+# 5
 
 #### III. – Le paragraphe 2 de l’article 1er de la loi du 12 juillet 1937 instituant une caisse de retraite et d’assistance des clercs de notaires est ainsi modifié :
 
-# 
+# 6
 
 #### 1° Au premier alinéa, les mots : « de vieillesse ou » et les mots : « et, en cas de décès, d’une pension au profit du conjoint et des enfants mineurs, » sont supprimés ;
 
-# 
+# 7
 
 #### 2° Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 8
 
 « Cette caisse a également pour objet la constitution, pour les clercs et employés de notaire recrutés jusqu’au 31 août 2023, d’une pension en cas de vieillesse et, en cas de décès, d’une pension au profit de leur conjoint et de leurs enfants mineurs. »
 
-# 
+# 9
 
 #### IV. – Le premier alinéa du I de l’article 16 de la loi n° 2004-803 du 9 août 2004 relative au service public de l’électricité et du gaz et aux entreprises électriques et gazières est ainsi modifié :
 
-# 
+# 10
 
 #### 1° Le mot : « vieillesse, » est supprimé ;
 
-# 
+# 11
 
 #### 2° Après les mots : « de l’électricité et du gaz », sont insérés les mots : « et du régime d’assurance vieillesse prévu par ce même article, pour les personnels salariés recrutés jusqu’au 31 août 2023, ».
 
-# 
+# 12
 
 #### V. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 13
 
 1° Au deuxième alinéa de l’article L. 160-17, les mots : « assurés mentionnés aux articles L. 712-1 et L. 712-2 » sont remplacés par les mots : « fonctionnaires et anciens fonctionnaires de l’État, autres que ceux relevant de la caisse nationale militaire de sécurité sociale » ;
 
-# 
+# 14
 
 #### 2° A l’article L. 200-1 :
 
-# 
+# 15
 
 #### a) Le 2° est remplacé par les dispositions suivantes :
 
-# 
+# 16
 
 #### « 2° Au titre des accidents du travail et des maladies professionnelles, les personnes mentionnées aux articles L. 411-1, L. 412-2 et L. 412-8 ; » ;
 
 <!-- p. 10 -->
 <!-- entete-page: – 10 – -->
 
-# 
+# 17
 
 #### b) Après le 5°, il est inséré un 6° ainsi rédigé :
 
-# 
+# 18
 
 #### « 6° Au titre de l’assurance vieillesse, les assurés relevant de l’article L. 381-32. » ;
 
-# 
+# 19
 
 #### 3° L’article L. 311-2 est complété par les mots : « ou de leur statut » ;
 
-# 
+# 20
 
 #### 4° Après la section 9 du chapitre 1er du titre VIII du livre III, il est rétabli une section 10 ainsi rédigée :
 
-#  
+# 21 22
 
 #### « Section 10
 
 #### « Membres du Conseil économique, social et environnemental
 
-# 
+# 23
 
 #### « Art. L. 381-32. – Les membres du Conseil économique, social et environnemental sont affiliés à l’assurance vieillesse du régime général de sécurité sociale. » ;
 
-# 
+# 24
 
 5° A l’article L. 411-1, les mots : « salariée ou travaillant, à quelque titre ou en quelque lieu que ce soit, pour un ou plusieurs employeurs ou chefs d’entreprise » sont remplacés par les mots : « mentionnée à l’article L. 311-2 » ;
 
-# 
+# 25
 
 #### 6° Les articles L. 711-3, L. 711-6, L. 712-1, L. 712-2, L. 712-10 et L. 713-4 sont abrogés ;
 
-# 
+# 26
 
 #### 7° A l’article L. 711-7, le second alinéa est supprimé ;
 
-# 
+# 27
 
 #### 8° A l’article L. 712-3, après les mots : « décédés » sont insérés les mots : « sont aux moins égales à celles qui résultent de la législation relative au régime général de sécurité sociale. Elles » ;
 
-# 
+# 28
 
 #### 9° A l’article L. 712-9 :
 
-# 
+# 29
 
 - au premier alinéa, après le mot : « invalidité », sont insérés les mots : « dont bénéficient les fonctionnaires civils » et les mots : « des fonctionnaires et pour ceux qui sont en activité une cotisation au moins égale de l’État » sont remplacés par les mots : « à la charge de l’employeur » ;
 
-# 
+# 30
 
 #### – le second alinéa est supprimé ;
 
-# 
+# 31
 
 #### 10° A l’article L. 712-10-1, les mots : « L. 712-1 et L. 712-3 du premier alinéa de l’article L. 712-9 et de l’article L. 712-10 » sont remplacés par les mots : « L. 712-3 et L. 712-9 » ;
 
 <!-- p. 11 -->
 <!-- entete-page: – 11 – -->
 
-# 
+# 32
 
 11° A l’article L. 921-1, les mots : « Les catégories de salariés soumis à titre obligatoire à l’assurance vieillesse du régime général de sécurité sociale ou des assurances sociales agricoles et les anciens salariés de même catégorie, » sont remplacés par les mots : « Les personnes mentionnées à l’article L. 311-2 et les salariés des professions agricoles » ;
 
-# 
+# 33
 
 #### 12° Au premier alinéa de l’article L. 921-2-1, après le mot : « public », sont insérés les mots : « et les personnes mentionnées à l’article L. 381-32 ».
 
-# 
+# 34
 
 #### VI. – A l’article L. 4163-4 du code du travail, les mots : « ainsi que » sont remplacés par les mots : « , ceux régis par un statut particulier et » ;
 
-# 
+# 35
 
 VII. – Les dispositions du 4° du V s’appliquent aux membres du Conseil économique, social et environnemental entrant en fonction à compter du 1er septembre 2023. Les dispositions des I à IV, des 1°, 3° et 5° à 12° du V et celles du VI entrent en vigueur à compter de la même date.
 
@@ -324,79 +324,79 @@ Cette mesure nécessitera à terme de revoir le circuit financier de financement
 
 #### Article 2
 
-# 
+# 1
 
 #### I. – Au chapitre Ier du titre II du livre Ier de la cinquième partie du code du travail, il est rétabli une section 4 comprenant trois articles ainsi rédigés :
 
-#  
+# 2 3
 
 #### « Section 4
 
 #### « Indicateurs relatifs à l’emploi des salariés âgés
 
-# 
+# 4
 
 « Art. L. 5121-6. – L’employeur prend en compte un objectif d’amélioration de l’embauche et du maintien en activité des salariés âgés.
 
-# 
+# 5
 
 « Art. L. 5121-7. – Dans les entreprises d’au moins trois cents salariés, l’employeur publie chaque année des indicateurs relatifs à l’emploi des salariés âgés ainsi qu’aux actions mises en œuvre pour favoriser leur emploi au sein de l’entreprise.
 
-# 
+# 6
 
 #### « La liste des indicateurs et leur méthode de calcul sont fixées par décret.
 
-# 
+# 7
 
 « Une convention ou un accord de branche étendue peut, dans des conditions définies par voie réglementaire, déterminer la liste des indicateurs mentionnés au premier alinéa et leur méthode de calcul, qui se substituent alors à celles fixées par le décret mentionné au précédent alinéa pour les entreprises de la branche concernée.
 
 <!-- p. 13 -->
 <!-- entete-page: – 13 – -->
 
-# 
+# 8
 
 « Un décret fixe les conditions d’application du présent article, notamment les modalités de mise en œuvre du troisième alinéa, ainsi que la date et les modalités de publication des indicateurs et de leur transmission à l’autorité administrative.
 
-# 
+# 9
 
 « Art. L. 5121-8. – Les entreprises qui méconnaissent l’obligation de publication prévue à l’article L. 5121-7 peuvent se voir appliquer par l’autorité administrative une pénalité dans la limite de 1 % des rémunérations et gains au sens du premier alinéa de l’article L. 242-1 du code de la sécurité sociale et du premier alinéa de l’article L. 741-10 du code rural et de la pêche maritime versés aux travailleurs salariés ou assimilés au cours de l’année civile précédant celle au titre de laquelle l’obligation est méconnue.
 
-# 
+# 10
 
 « La pénalité est prononcée dans des conditions prévues par décret en Conseil d’État. Son montant tient compte des efforts constatés dans l’entreprise en matière d’emploi des seniors ainsi que des motifs de méconnaissance de l’obligation de publication.
 
-# 
+# 11
 
 #### « Le produit de cette pénalité est affecté à la caisse mentionnée à l’article L. 222-1 du code la sécurité sociale. »
 
-# 
+# 12
 
 #### II. – La sous-section 4 de la section 3 du chapitre II du titre IV du livre II de la deuxième partie du code du travail est ainsi modifiée :
 
-# 
+# 13
 
 #### 1° A l’article L. 2242-20, après le septième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 14
 
 #### « 7° L’emploi des salariés âgés, en s’appuyant sur les indicateurs publiés par l’entreprise en application de l’article L. 5121-7, et l’amélioration de leurs conditions de travail. » ;
 
-# 
+# 15
 
 #### 2° A l’article L. 2242-21, au 6°, les mots : « l’emploi des salariés âgés et » et les mots : « et l’amélioration des conditions de travail des salariés âgés » sont supprimés.
 
-# 
+# 16
 
 III. – Le Gouvernement engage, dès la publication de la présente loi, une concertation avec les organisations syndicales de salariés et d’employeurs représentatives au niveau national et interprofessionnel en vue de l’adoption du décret mentionné au deuxième alinéa de l’article L. 5121-7 du code du travail.
 
-# 
+# 17
 
 #### IV. – Les dispositions du I et du II du présent article entrent en vigueur à compter du 1er juillet 2024.
 
 <!-- p. 14 -->
 <!-- entete-page: – 14 – -->
 
-# 
+# 18
 
 #### Par dérogation, elles s’appliquent à compter du 1er novembre 2023 pour les entreprises d’au moins 1 000 salariés.
 
@@ -423,47 +423,47 @@ Le dispositif entrera en vigueur progressivement. L’obligation de publication 
 
 #### Article 3
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° Au 6° de l’article L. 213-1, après les mots : « du code du travail », la fin de l’alinéa est supprimée ;
 
-# 
+# 3
 
 #### 2° L’article L. 213-1-1 est complété par les dispositions suivantes :
 
-# 
+# 4
 
 #### « 5° Des cotisations dues aux organismes mentionnés à l’article L. 921-4, à l’exception de celles recouvrées dans le cadre de l’un des dispositifs prévus à l’article L. 133-5-6 ;
 
-# 
+# 5
 
 #### « 6° Des cotisations dues à la caisse mentionnée à l’article 3 de l’ordonnance n° 45-993 du 17 mai 1945 relative aux services publics des départements et communes et de leurs établissements publics ;
 
-# 
+# 6
 
 #### « 7° Des cotisations dues à l’institution mentionnée à l’article L. 921-2-1 ;
 
-# 
+# 7
 
 #### « 8° Des cotisations mentionnées à l’article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites ;
 
-# 
+# 8
 
 #### « 9° De la contribution mentionnée à l’article 14 de la loi du 25 juillet 1994 relative à l’organisation du temps de travail, aux recrutements et aux mutations dans la fonction publique. » ;
 
-# 
+# 9
 
 3° Les articles L. 243-6-3, L. 243-6-6, L. 243-6-7 sont rétablis dans leur version en vigueur antérieurement à l’entrée en vigueur des dispositions de l’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 ;
 
-# 
+# 10
 
 #### 4° Le deuxième alinéa de l’article L. 921-2-1 est rétabli dans sa version en vigueur antérieurement à l’entrée en vigueur des dispositions du même article.
 
-# 
+# 11
 
 II. – Au c du 4° du XII de l’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020, les mots : « aux cotisations d’assurance vieillesse des agents de la fonction publique territoriale et de la fonction publique hospitalière, aux cotisations d’assurance vieillesse des agents non titulaires de la fonction publique, aux cotisations de retraite additionnelle des agents de la fonction publique, aux contributions mentionnées à l’article 14 de la loi n° 94-628 du 25 juillet 1994 relative à l’organisation du temps de travail, aux recrutements et aux
 
@@ -472,11 +472,11 @@ II. – Au c du 4° du XII de l’article 18 de la loi n° 2019-1446 du 24 déce
 
 #### mutations dans la fonction publique, à la cotisation due au titre de l’allocation temporaire d’invalidité des agents des collectivités locales, » sont supprimés.
 
-# 
+# 12
 
 #### III. – Le III de l’article 7 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023 est supprimé.
 
-# 
+# 13
 
 IV. – Les dispositions des 1° et 2° du I, du II et du III entrent en vigueur à compter du 1er janvier 2023. Les dispositions du 4° du I s’appliquent aux cotisations dues au titre des périodes d’activité courant à compter de la même date.
 
@@ -497,11 +497,11 @@ Les dispositions prises ces dernières années afin de mettre en place un cadre 
 
 #### Article 4
 
-# 
+# 1
 
 #### Pour l’année 2023, est approuvé le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale :
 
-# 
+# 2
 
 ###### (en milliards d’euros)
 
@@ -527,18 +527,18 @@ Ce solde est inférieur de 0,4 Md€ par rapport à celui voté en loi de financ
 
 #### Article 5
 
-# 
+# 1
 
 #### I. – Pour l’année 2023, l’objectif d’amortissement de la dette sociale par la Caisse d’amortissement de la dette sociale est fixé à 17,7 milliards d’euros.
 
-# 
+# 2
 
 #### II. – Pour l’année 2023, les prévisions de recettes par catégorie affectées au Fonds de réserve pour les retraites demeurent fixées conformément au II de l’article 24 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023.
 
 <!-- p. 18 -->
 <!-- entete-page: – 18 – -->
 
-# 
+# 3
 
 III. – Pour l’année 2023, les prévisions de recettes par catégorie mises en réserve par le Fonds de solidarité vieillesse demeurent fixées conformément au III de l’article 24 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023.
 
@@ -571,490 +571,490 @@ L’annexe présente les sous-jacents économiques qui ont permis la constructio
 
 #### Article 7
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° A l’article L. 161-17-2 :
 
-# 
+# 3
 
 #### a) Au premier alinéa, le nombre : « soixante-deux » est remplacé par le nombre : « soixante-quatre » et la date : « 1er janvier 1955 » est remplacée par la date : « 1er janvier 1968 » ;
 
-# 
+# 4
 
 b) Au deuxième alinéa, les dates : « 1er janvier 1955 », « 1er juillet 1951 » et « 31 décembre 1954 » sont remplacées respectivement par les dates : « 1er janvier 1968 », « 1er septembre 1961 » et « 31 décembre 1967 » et les mots : « de manière croissante : « sont remplacés par les mots : « de manière croissante, à raison de trois mois par génération. » ;
 
-# 
+# 5
 
 #### c) Les 1° et 2° sont abrogés ;
 
-# 
+# 6
 
 #### 2° A l’article L. 161-17-3 :
 
-# 
+# 7
 
 #### a) Au 2°, la date : « 31 décembre 1963 » est remplacée par la date : « 30 août 1961 » ;
 
-# 
+# 8
 
 #### b) Au 3°, les dates : « 1er janvier 1964 » et « 31 décembre 1966 » sont remplacées respectivement par les dates : « 1er septembre 1961 » et « 31 décembre 1962 » ;
 
-# 
+# 9
 
 #### c) Au 4°, les mots : « entre le 1er janvier 1967 et le 31 décembre 1969 » sont remplacés par les mots : « en 1963 » ;
 
-# 
+# 10
 
 #### d) Au 5°, les mots : « entre le 1er janvier 1970 et le 31 décembre 1972 » sont remplacés par les mots : « en 1964 » ;
 
 <!-- p. 20 -->
 <!-- entete-page: – 20 – -->
 
-# 
+# 11
 
 #### e) Au 6°, la date : « 1er janvier 1973 » est remplacée par la date : « 1er janvier 1965 » ;
 
-# 
+# 12
 
 #### 3° Au 1° de l’article L. 351-8, les mots : « prévu à l’article L. 161-17-2 augmenté de cinq années » sont remplacés par les mots : « prévu au premier alinéa de l’article L. 161-17-2 augmenté de trois années » ;
 
-# 
+# 13
 
 #### II. – Le code des communes est ainsi modifié :
 
-# 
+# 14
 
 #### 1° L’article L. 416-1 est abrogé ;
 
-# 
+# 15
 
 2° A l’article L. 417-11, les mots : « Par dérogation aux dispositions de l’article précédent » sont supprimés. Après les mots : « les agents », sont insérés les mots : « et anciens agents » et les mots : « énumérées au 3° de l’article L. 416-1 » sont remplacés par les mots : « mentionnées au dixième alinéa du 1° du I de l’article L. 24 du code des pensions civiles et militaire de retraite ».
 
-# 
+# 16
 
 #### III. – Le code des pensions civiles et militaires de retraite est ainsi modifié :
 
-# 
+# 17
 
 #### 1° A l’article L. 12 :
 
-# 
+# 18
 
 a) Au i, après les mots : « dans la limite de cinq annuités à tous les militaires », sont insérés les mots : « et anciens militaires » et les mots : « ; le maximum de bonifications est donné aux militaires qui quittent le service à cinquante-neuf ans ; la bonification est diminuée d’une annuité pour chaque année supplémentaire de service jusqu’à l’âge mentionné à l’article L. 161-17-2 du code de la sécurité sociale. » sont supprimés ;
 
-# 
+# 19
 
 #### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 20
 
 « Les bonifications acquises, en application des règles qui les régissent, pour services accomplis dans différents emplois classés dans la catégorie active et la bonification prévue au i peuvent se cumuler dans la limite de vingt trimestres. »
 
-# 
+# 21
 
 #### 2° A l’article L. 13 :
 
-# 
+# 22
 
 #### a) Au I, les mots : « fixé à cent soixante trimestres » sont remplacés par les mots : « celui mentionnée au 6° de l’article L. 161-17-3 du code de la sécurité sociale » ;
 
-# 
+# 23
 
 #### b) Le II et le III sont abrogés.
 
 <!-- p. 21 -->
 <!-- entete-page: – 21 – -->
 
-# 
+# 24
 
 #### 3° A l’article L. 14 :
 
-# 
+# 25
 
 #### a) Au 1° du I, les mots : « la limite d’âge du grade détenu par le pensionné » sont remplacés par les mots : « l’âge d’annulation de la décote prévu à l’article L. 14 bis » ;
 
-# 
+# 26
 
 #### b) Le I est complété par un alinéa ainsi rédigé :
 
-# 
+# 27
 
 « L’effet en durée d’assurance de l’une des bonifications mentionnées au dernier alinéa de l’article L. 12 ou du cumul mentionné à ce même alinéa peut être additionné avec la majoration de durée d’assurance mentionnée à l’article 78 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites dans la limite de vingt trimestres. » ;
 
-# 
+# 28
 
 #### c) Au II, les mots : « cinquante-deux » sont remplacés par les mots : « cinquante-quatre ».
 
-# 
+# 29
 
 #### 4° Le paragraphe Ier du chapitre II du titre III du livre Ier est complété par un article L. 14 bis ainsi rédigé :
 
-# 
+# 30
 
 #### « Art. L. 14 bis. – L’âge d’annulation de la décote est égal à :
 
-# 
+# 31
 
 #### « 1° Pour le fonctionnaire civil, à l’âge mentionné à l’article L. 161-17-2 du code de la sécurité sociale augmenté de trois années ;
 
-# 
+# 32
 
 #### « 2° Pour le fonctionnaire bénéficiant d’un droit au départ au titre du deuxième alinéa du 1° du I de l’article L. 24, à l’âge anticipé mentionné à cet alinéa augmenté de trois années ;
 
-# 
+# 33
 
 #### « 3° Pour le fonctionnaire bénéficiant d’un droit au départ au titre des troisième alinéa et suivants du 1° du I de l’article L. 24, à l’âge minoré mentionné à ce troisième alinéa augmenté de trois années ;
 
-# 
+# 34
 
 « 4° Pour le militaire mentionné à la première phrase du II de l’article L. 14 ou le fonctionnaire mentionné aux troisième, quatrième et cinquième alinéas de l’article L. 556-8 du code général de la fonction publique, à la limite d’âge de leur grade ;
 
-# 
+# 35
 
 #### « 5° Par dérogation au 2°, pour les fonctionnaires bénéficiant d’un droit au départ à l’âge anticipé au titre d’un emploi dont la limite d’âge est fixée à 64 ans, à cet âge. » ;
 
-# 
+# 36
 
 #### 5° A l’article L. 24 :
 
-# 
+# 37
 
 #### a) Le premier alinéa du I est complété par le mot : « soit : « ;
 
 <!-- p. 22 -->
 <!-- entete-page: – 22 – -->
 
-# 
+# 38
 
 b) Au deuxième alinéa, les mots : « civil est radié des cadres par limite d’âge, ou s’il », les mots : « à la date de l’admission à la retraite » et les mots : « ou de cinquante-sept ans s’il a accompli au moins dix-sept ans de services dans des emplois classés dans la catégorie active. » sont supprimés ;
 
-# 
+# 39
 
 c) Au troisième alinéa, avant la première phrase est insérée la phrase suivante : « Par dérogation à l’alinéa précédent, la liquidation de la pension peut, pour les fonctionnaires occupant ou ayant occupé un emploi classé en catégorie active, intervenir à compter d’un âge anticipé égal à l’âge mentionné au premier alinéa de l’article L. 161-17-2 du code de la sécurité sociale diminué de cinq années. Cette faculté est ouverte à la condition que le fonctionnaire puisse se prévaloir, au total, d’au moins dix-sept ans de services accomplis indifféremment dans de tels emplois, dits services actifs. » ;
 
-# 
+# 40
 
 #### d) Le 1° du I est complété par onze alinéas ainsi rédigés :
 
-# 
+# 41
 
 « En outre, l’occupation de certains de ces emplois permet de porter l’âge anticipé à un âge minoré égal à l’âge mentionné au premier alinéa de l’article L. 161-17-2 du code de la sécurité sociale diminué de dix années, dès lors que le fonctionnaire peut se prévaloir de services dits super-actifs, accomplis indifféremment :
 
-# 
+# 42
 
 #### « – dans le corps des identificateurs de l’institut médico-légal de la préfecture de police ;
 
-# 
+# 43
 
 #### « – dans les réseaux souterrains en tant que fonctionnaire des réseaux souterrains des égouts ;
 
-# 
+# 44
 
 #### « – en tant que personnel de surveillance de l’administration pénitentiaire ;
 
-# 
+# 45
 
 #### « – en tant que fonctionnaire des services actifs de la police nationale appartenant au corps mentionné au deuxième alinéa de l’article L. 556-8 du code général de la fonction publique.
 
-# 
+# 46
 
 #### « Les services super-actifs peuvent être comptabilisés comme services actifs.
 
-# 
+# 47
 
 #### « Le droit à la liquidation à l’âge minoré est ouvert à la condition d’avoir accompli, au total, une durée de services super-actifs égale à :
 
-# 
+# 48
 
 #### « – pour le fonctionnaire ou l’ancien fonctionnaire des réseaux souterrains et le fonctionnaire ou l’ancien fonctionnaire du corps des identificateurs de l’institut-médico-légal, douze années de services super-actifs, dont la moitié de manière consécutive et d’avoir accompli trente-deux années de services effectifs au sens de l’article L. 13 ;
 
 <!-- p. 23 -->
 <!-- entete-page: – 23 – -->
 
-# 
+# 49
 
 « – pour le fonctionnaire ou l’ancien fonctionnaire des services actifs de police mentionnée plus haut ainsi que pour le surveillant ou l’ancien surveillant pénitentiaire, vingt-sept années de service super-actifs, déduction faite des services militaires obligatoires.
 
-# 
+# 50
 
 « Lorsque le fonctionnaire a occupé plusieurs emplois parmi ceux mentionnés aux deux alinéas précédents et se prévaut de durées de services super-actifs cumulées, la condition de durée de service applicable pour bénéficier de l’âge de départ minoré est celle associée à l’emploi que le fonctionnaire a occupé le plus longtemps.
 
-# 
+# 51
 
 #### « Bénéficie d’un droit à la liquidation à l’âge minoré l’ingénieur ou l’ancien ingénieur du contrôle de la navigation aérienne ayant effectué dix-sept années de service dans les services actifs. »
 
-# 
+# 52
 
 #### e) Le I est complété est par un 6° ainsi rédigé :
 
-# 
+# 53
 
 #### « 6° Par limite d’âge. »
 
-# 
+# 54
 
 #### 6° Il est créé un article L. 24 bis ainsi rédigé :
 
-# 
+# 55
 
 « Art. L. 24 bis. – Les services accomplis par un fonctionnaire dans un emploi classé en catégorie active au cours de la période de dix ans précédant sa titularisation sont comptabilisés comme des services actifs pour l’acquisition du droit au départ anticipé mentionné au deuxième alinéa du 1° du I de l’article L. 24.
 
-# 
+# 56
 
 « De même, les services accomplis par le fonctionnaire dans des fonctions incombant aux fonctionnaires mentionnés au quatrième, cinquième, sixième et septième alinéas du 1° du I de l’article L. 24 au cours de la période de dix ans précédant sa titularisation sont comptabilisés comme services super-actifs permettant un droit au départ à l’âge minoré mentionné au même article. »
 
-# 
+# 57
 
 #### 7° A l’article L. 25 :
 
-# 
+# 58
 
 #### a) Au deuxième alinéa, les mots « de cinquante-sept ans s’ils ont accompli dix-sept ans de services dans des emplois classés dans la catégorie active » sont remplacés par les mots : « minoré ou anticipé dans les conditions définies au deuxième à treizième alinéa du 1° du I de l’article L. 24 » ;
 
 <!-- p. 24 -->
 <!-- entete-page: – 24 – -->
 
-# 
+# 59
 
 #### b) Aux 2°, 3° et 4°, les mots : « de cinquante-deux ans » sont remplacés par les mots : « défini par l’article L. 161-17-2 du code de la sécurité sociale abaissé de dix années ».
 
-# 
+# 60
 
 IV. – Aux articles L. 732-25 et L. 781-33 du code rural et de la pêche maritime, les mots : « prévu à l’article L. 161-17-2 du code la sécurité sociale augmenté de cinq années » sont remplacés par les mots : « prévu au premier alinéa de l’article L. 161-17-2 du code de la sécurité sociale augmenté de trois années » ;
 
-# 
+# 61
 
 #### V. – Au 2° de l’article L. 5421-4 du code du travail, les mots : « à l’article L. 161-17-2 du même code augmenté de cinq ans » sont remplacés par les mots : « au 1° de l’article L. 351-8 du même code » ;
 
-# 
+# 62
 
 #### VI. – Le chapitre Ier, du titre Ier, du livre IX de la quatrième partie du code de l’éducation est complété par un article L. 911-9 ainsi rédigé :
 
-# 
+# 63
 
 « Art. L. 911-9. – Quand ils atteignent la limite d’âge en cours d’année scolaire, les enseignants du premier et du second degré, les personnels d’inspection ainsi que les maîtres contractuels et agréés des établissements d’enseignement privés sous contrat restent en fonction à leur demande, si les besoins du service le justifient, jusqu’à la fin de l’année scolaire. »
 
-# 
+# 64
 
 #### VII. – Le code général de la fonction publique est ainsi modifié :
 
-# 
+# 65
 
 #### 1° A l’article L. 556-1 :
 
-# 
+# 66
 
 #### a) Au 1°, le mot « premier » est remplacé par le mot « deuxième » ;
 
-# 
+# 67
 
 #### b) Après le 2°, sont ajoutés trois alinéas ainsi rédigés :
 
-# 
+# 68
 
 « Toutefois, le fonctionnaire occupant un emploi qui ne relève pas de la catégorie active et auquel s’applique la limite d’âge mentionnée au 1° ou une limite d’âge qui lui est égale ou supérieure peut, sur autorisation, être maintenu en fonctions jusqu’à l’âge de soixante-dix ans.
 
-# 
+# 69
 
 #### « Le refus d’autorisation est motivé.
 
-# 
+# 70
 
 #### « Le bénéfice cumulé de ce maintien en fonctions et des reculs de limite d’âge prévus aux articles L. 556-2 à L. 556-5 ne peut conduire le fonctionnaire à être maintenu en fonctions au-delà de soixante-dix ans. »
 
 <!-- p. 25 -->
 <!-- entete-page: – 25 – -->
 
-# 
+# 71
 
 #### 2° A l’article L. 556-7 :
 
-# 
+# 72
 
 a) Au premier alinéa, les mots : « est maintenu en activité jusqu’à l’âge égal à la limite d’âge, sur sa demande lorsqu’il atteint cette limite d’âge, prévue au même 1° sous réserve de son aptitude physique » sont remplacés par les mots : « bénéficie, sur sa demande et sous réserve de son aptitude physique, d’une prolongation d’activité jusqu’à l’âge fixé au 1° de l’article L. 556-1 » ;
 
-# 
+# 73
 
 #### b) Au quatrième alinéa, les mots : « le maintien en » sont remplacés par les mots : « la prolongation d’ » ;
 
-# 
+# 74
 
 #### c) Au cinquième alinéa, les mots : « maintien en » sont remplacés par les mots : « prolongation d’ » ;
 
-# 
+# 75
 
 #### 3° A l’article L. 556-8, les mots : « comprise entre cinquante-sept et soixante-deux ans » sont remplacés par les mots : « fixée comme suit :
 
-# 
+# 76
 
 #### « – à cinquante-sept ans pour les fonctionnaires appartenant au corps d’encadrement et d’application et au corps de commandement ;
 
-# 
+# 77
 
 #### « – à soixante ans pour les commissaires de police ;
 
-# 
+# 78
 
 #### « – à soixante-et-un ans pour les commissaires divisionnaires de police et pour les commissaires généraux de police ;
 
-# 
+# 79
 
 « – à soixante-deux ans pour les emplois de contrôleurs généraux et d’inspecteurs généraux des services actifs de la police nationale, de chef de service de l’inspection générale de la police nationale et de directeurs des services actifs de l’administration centrale et de la préfecture de police. » ;
 
-# 
+# 80
 
 #### 4° L’article L. 556-11 est complété par trois alinéas ainsi rédigés :
 
-# 
+# 81
 
 « Toutefois, l’agent contractuel occupant un emploi auquel s’applique la limite d’âge mentionnée au premier alinéa du présent article ou une limite d’âge qui lui est égale ou supérieure peut, sur autorisation, être maintenu en fonctions jusqu’à l’âge de soixante-dix ans.
 
-# 
+# 82
 
 #### « Le refus d’autorisation est motivé.
 
-# 
+# 83
 
 #### « Le bénéfice cumulé de ce maintien en fonctions et des reculs de limite d’âge prévus à l’article L. 556-12 du présent code ne peut conduire l’agent contractuel à être maintenu en fonctions au-delà de soixante-dix ans. »
 
 <!-- p. 26 -->
 <!-- entete-page: – 26 – -->
 
-# 
+# 84
 
 VIII – Au deuxième alinéa de l’article L. 6151-3 du code de la santé publique, les mots : « l’âge de soixante-sept ans » sont remplacés par les mots : « l’âge mentionné au 1° de l’article L. 556-1 du code général de la fonction publique ».
 
-# 
+# 85
 
 #### IX. – Le code de justice administrative est ainsi modifié :
 
-# 
+# 86
 
 #### 1° A l’article L. 133-7-1 :
 
-# 
+# 87
 
 a) Au premier alinéa, les mots : « résultant de la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public » sont remplacés par les mots : « résultant du 1° de l’article L. 556-1 du code général de la fonction publique ou de l’article 1er de la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public et, le cas échéant, à l’issue des reculs et prolongations de limite d’âge mentionnés aux articles L. 556-2, L. 556-3, L. 556-4 et L. 556-5 du même code » et les mots : « maximal de maintien mentionné à l’article 1er de la loi n° 86-1304 du 23 décembre 1986 relative à la limite d’âge et aux modalités de recrutement de certains fonctionnaires civils de l’État » sont remplacés par les mots : « mentionné au cinquième alinéa de l’article L. 556-1 du même code pour exercer les fonctions de conseiller d’État ou des fonctions dans lesquelles ils sont mis à disposition ou détachés » ;
 
-# 
+# 88
 
 #### b) Le troisième alinéa est supprimé ;
 
-# 
+# 89
 
 2° Au premier alinéa de l’article L. 233-7, les mots : « résultant de la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public » sont remplacés par les mots : « résultant du 1° de l’article L. 556-1 du code général de la fonction publique et, le cas échéant, à l’issue des reculs et prolongations de limite d’âge mentionnés aux articles L. 556-2, L. 556-3, L. 556-4 et L. 556-5 du même code », et les mots : « maximal de maintien mentionné à l’article 1er de la loi n° 86-1304 du 23 décembre 1986 relative à la limite d’âge et aux modalités de recrutement de certains fonctionnaires civils de l’État » sont remplacés par les mots : « mentionné au cinquième alinéa de l’article L. 556-1 du même code pour exercer l’une des fonctions dévolues aux premiers conseillers ou des fonctions dans lesquelles ils sont mis à disposition ou détachés. » ;
 
-# 
+# 90
 
 #### 3° L’article L. 233-8 est abrogé.
 
-# 
+# 91
 
 #### X. – La loi n° 57-444 du 8 avril 1957 instituant un régime particulier de retraites en faveur des personnels actifs de police est ainsi modifiée :
 
 <!-- p. 27 -->
 <!-- entete-page: – 27 – -->
 
-# 
+# 92
 
 #### 1° A l’article 1er :
 
-# 
+# 93
 
 #### a) Au premier alinéa, après les mots : « les agents », sont insérés les mots : « et anciens agents » ;
 
-# 
+# 94
 
 b) La phrase : « Toutefois, la bonification ainsi maintenue ou acquise sera réduite à concurrence de la durée des services accomplis au-delà de cinquante-cinq ans sans qu’il soit tenu compte des reculs de limite d’âge pour enfants » est supprimée ;
 
-# 
+# 95
 
 #### 2° L’article 2 est abrogé.
 
-# 
+# 96
 
 #### XI. – A l’article 125 de la loi n° 83-1179 du 29 décembre 1983 de finances pour 1984 :
 
-# 
+# 97
 
 #### 1° Au III avant le premier alinéa sont insérés les deux alinéas suivants :
 
-# 
+# 98
 
 « Les sapeurs-pompiers professionnels, y compris pour la durée de services accomplis sur les emplois de directeur départemental, de directeur départemental adjoint et de sous-directeur des services d’incendie et de secours de tous grades, bénéficient à compter de l’âge de cinquante-sept ans et sous certaines conditions, notamment d’une durée minimale de service susceptible d’être prise en compte dans la constitution de leurs droits à pension du régime de retraite des agents des collectivités locales et d’une durée de dix-sept ans de service effectif en qualité de sapeur-pompier professionnel, d’une bonification du temps du service accompli pour la liquidation de leur pension de retraite dans la limite de cinq annuités.
 
-# 
+# 99
 
 « Cet avantage est également accordé aux sapeurs-pompiers professionnels radiés des cadres pour invalidité imputable au service ainsi qu’aux sapeurs-pompiers professionnels reclassés pour raison opérationnelle et aux sapeurs-pompiers professionnels admis au bénéfice d’un congé pour raison opérationnelle. » ;
 
-# 
+# 1100
 
 #### 2° L’avant-dernier alinéa est supprimé.
 
-# 
+# 1101
 
 #### XII. – A l’article 1er de la loi n° 84-834 du 13 septembre 1984 relative à la limite d’âge dans la fonction publique et le secteur public, après les mots : « aux dispositions » sont insérés les mots : « du 1° ».
 
-# 
+# 1102
 
 #### XIII. – La loi n° 86-1304 du 23 décembre 1986 relative à la limite d’âge et aux modalités de recrutement de certains fonctionnaires civils de l’État est ainsi modifiée :
 
 <!-- p. 28 -->
 <!-- entete-page: – 28 – -->
 
-# 
+# 1103
 
 #### 1° A l’article 1er :
 
-# 
+# 1104
 
 a) Au premier alinéa, après les mots : « les membres » sont insérés les mots : « du corps », les mots : « l’âge limite résultant » sont remplacés par les mots : « la limite d’âge résultant du 1° de l’article L. 556-1 du code général de la fonction publique ou de l’article 1er », après les mots : « secteur public » sont insérés les mots : « et, le cas échéant, à l’issue des reculs et prolongations de limite d’âge mentionnés aux articles L. 556-2, L. 556-3, L. 556-4 et   L. 556-5 du même code », les mots : « la limite d’âge qui était en vigueur avant l’intervention de la loi n° 84-834 du 13 septembre 1984 précitée » sont remplacés par les mots : « l’âge mentionné au cinquième alinéa de l’article L. 556-1 du même code » et les mots : « les fonctions, de » sont remplacés par les mots : « les fonctions de » ;
 
-# 
+# 1105
 
 #### b) L’article est complété par un alinéa ainsi rédigé :
 
-# 
+# 1106
 
 « Le maintien en activité, y compris dans des fonctions exercées par la voie du détachement ou de la mise à disposition, jusqu’à l’âge mentionné au cinquième alinéa de l’article L. 556-1 du code général de la fonction publique est accordé sur demande, en considération de l’intérêt du service et de l’aptitude de l’intéressé. » ;
 
-# 
+# 1107
 
 #### 2° L’article 4 est abrogé.
 
-# 
+# 1108
 
 #### XIV. – La loi n° 89-1007 du 31 décembre 1989 relative au corps des ingénieurs du contrôle de la navigation aérienne est ainsi modifiée :
 
-# 
+# 1109
 
 #### 1° L’article 4 est abrogé ;
 
-# 
+# 1110
 
 #### 2° A l’article 5, après les mots : « les ingénieurs », sont insérés les mots : « et anciens ingénieurs ».
 
-# 
+# 1111
 
 #### XV. – L’article 24 de la loi n° 96-452 du 28 mai 1996 portant diverses mesures d’ordre sanitaire, social et statutaire est ainsi modifié :
 
-# 
+# 1112
 
 #### 1° Au II :
 
-# 
+# 1113
 
 #### a) Au premier alinéa, les mots : « des corps mentionnés au I ci-dessus » sont remplacés par les mots : « appartenant ou ayant appartenu aux corps du personnel de surveillance de l’administration pénitentiaire » ;
 
-# 
+# 1114
 
 #### b) La seconde phrase du deuxième alinéa est supprimé ;
 
-# 
+# 1115
 
 #### c) Au troisième alinéa du II, les mots : « Par dérogation au 1° du I de l’article L. 24 du code des pensions civiles et militaires de retraite, la
 
@@ -1063,203 +1063,203 @@ a) Au premier alinéa, après les mots : « les membres » sont insérés les mo
 
 liquidation de la pension civile intervient pour les fonctionnaires de ces corps qui sont admis à la retraite sur leur demande s’ils justifient de vingt-sept années de services effectifs en position d’activité dans ces corps ou de services militaires obligatoires et s’ils se trouvent à moins de cinq ans de la limite d’âge de leur corps prévue au I du présent article. La bonification peut leur être accordée » sont remplacés par les mots : « La bonification peut être accordée aux fonctionnaires mentionnés au septième alinéa de l’article L. 24 du code des pensions civiles et militaires de retraite » ;
 
-# 
+# 1116
 
 #### 2° Le III est abrogé.
 
-# 
+# 1117
 
 XVI. – A l’article 78 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites, les mots : « aux fonctionnaires relevant de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, dont la limite d’âge est fixée à soixante-deux ans » sont remplacés par les mots : « aux personnes ayant ou ayant eu la qualité de fonctionnaire hospitalier au sens de l’article L. 5 du code général de la fonction publique » et le chiffre : « I » est remplacé par les mots : « deuxième alinéa du 1° du I ».
 
-# 
+# 1118
 
 #### XVII. – L’article 93 de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003 est ainsi modifié :
 
-# 
+# 1119
 
 #### 1° Après les mots : « les fonctionnaires appartenant », sont insérés les mots : « ou ayant appartenu » ;
 
-# 
+# 1120
 
 #### 2° Le deuxième alinéa du I et le II sont abrogés.
 
-# 
+# 1121
 
 XVIII. – Au quatrième alinéa du II de l’article 3 de la loi n° 2005-5 du 5 janvier 2005 relative à la situation des maîtres des établissements d’enseignement privés sous contrat, les mots : « de soixante-deux ans » sont remplacés par les mots : « mentionné à l’article L. 161-17-2 du code de la sécurité sociale ».
 
-# 
+# 1122
 
 #### XIX. – A l’article 37 de la loi n° 2010-751 du 5 juillet 2010 relative à la rénovation du dialogue social et comportant diverses dispositions relatives à la fonction publique :
 
-# 
+# 1123
 
 #### a) Au I, les mots : « soixante-sept ans » sont remplacés par les mots : « l’âge mentionné au 1° de l’article L. 556-1 du code général de la fonction publique » ;
 
-# 
+# 1124
 
 #### b) Au III, le dernier alinéa est remplacé par un alinéa ainsi rédigé :
 
 <!-- p. 30 -->
 <!-- entete-page: – 30 – -->
 
-# 
+# 1125
 
 « Par dérogation aux dispositions du premier alinéa du 1° du I de l’article L. 24 du code des pensions civiles et militaires de retraite, l’âge d’ouverture du droit à pension applicable aux fonctionnaires mentionnés au présent III est fixé à soixante-deux ans. Par dérogation à l’article L. 14 bis du code des pensions civiles et militaires de retraite, leur âge d’annulation de la décote est fixé à soixante-cinq ans. ».
 
-# 
+# 1126
 
 #### XX. – 1° Par dérogation aux dispositions de l’article L. 13 du code des pensions civiles et militaires de retraites, la durée des services et de bonifications requise pour les fonctionnaires nés :
 
-# 
+# 1127
 
 #### – avant le 1er septembre 1961, est celle applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1128
 
 #### – entre le 1er septembre 1961 et le 31 décembre 1964, est celles fixées aux 2° à 5° de l’article L. 161-17-3 du code de la sécurité sociale ;
 
-# 
+# 1129
 
 #### 2° Par dérogation aux dispositions de l’article L. 13 du code des pensions civiles et militaires de retraites et du 1° du présent XX,
 
-# 
+# 1130
 
 #### a) La durée des services et de bonification requise pour les fonctionnaires bénéficiant, au titre de la catégorie active, d’un droit au départ à l’âge anticipé, est fixée :
 
-# 
+# 1131
 
 #### – pour ceux nés avant le 1er septembre 1966, à celle applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1132
 
 #### – pour ceux nés à compter du 1er septembre 1966, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1968 et 1969 ;
 
-# 
+# 1133
 
 #### b) Pour les fonctionnaires bénéficiant, au titre de la catégorie super-active, d’un droit au départ à l’âge minoré, cette durée est fixée à ;
 
-# 
+# 1134
 
 #### – pour ceux nés avant le 1er septembre 1971, celle applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1135
 
 #### – pour ceux nés à compter du 1er septembre 1971, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1973 et 1974 ;
 
-# 
+# 1136
 
 #### 3° Par dérogation aux dispositions de l’article L. 13 du code des pensions civiles et militaires de retraite, la durée de services et de bonifications requise pour les fonctionnaires civils, autres que ceux mentionnés aux 1° et 2° du présent XX et militaires remplissant les conditions de liquidation de la pension avant l’âge de soixante ans est égale à :
 
 <!-- p. 31 -->
 <!-- entete-page: – 31 – -->
 
-# 
+# 1137
 
 #### – pour ceux pouvant liquider leur pension avant le 1er septembre 2023, celle applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1138
 
 - pour ceux pouvant liquider leur pension à compter du 1er septembre 2023, 169 trimestres. Cette durée augmente d’un trimestre par an à compter du 1er janvier 2025 pour atteindre au 1er janvier 2027 la durée mentionnée au 6° de l’article L. 161-17-3 du code de la sécurité sociale.
 
-# 
+# 1139
 
 #### 4° Par dérogation au III de l’article L. 14 du code des pensions civiles et militaires de retraite, l’âge à compter duquel le coefficient de majoration s’applique est :
 
-# 
+# 1140
 
 a) Pour les fonctionnaires mentionnés au deuxième alinéa du 1°, au deuxième alinéa du a du 6°, au deuxième alinéa du b du 6°, et au deuxième alinéa du 3° du présent XX, celui applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1141
 
 #### b) Pour les fonctionnaires mentionnés au a du 6° du présent XX, à l’âge défini par ce même a augmenté de cinq années ;
 
-# 
+# 1142
 
 #### c) Pour les fonctionnaires mentionnées au b du 6° du présent XX, à l’âge défini par ce même b augmenté de dix années ;
 
-# 
+# 1143
 
 5° a) Pour l’application du 1° de l’article L. 14 bis du code des pensions civiles et militaires de retraite, l’âge d’annulation de la décote des fonctionnaires nés avant le 1er janvier 1968 est égal à soixante-sept ans. Par dérogation, pour ceux nés avant le 1er janvier 1958, l’âge d’annulation de la décote est celui applicable avant l’entrée en vigueur du présent article ;
 
-# 
+# 1144
 
 b) Pour l’application du 2° et 3° de l’article L. 14 bis du code des pensions civiles et militaires de retraite, l’âge d’annulation de la décote des fonctionnaires mentionnés respectivement aux a et b du 6° du présent XX est respectivement égal à soixante-deux ans et cinquante-sept ans. Par dérogation, pour les fonctionnaires actifs nés avant le 1er janvier 1963 et les fonctionnaires super-actifs nés avant le 1er janvier 1968, l’âge d’annulation de la décote est celui applicable avant l’entrée en vigueur du présent article.
 
-# 
+# 1145
 
 #### 6° Par dérogation aux dispositions de l’article L. 24 du code des pensions civiles et militaires de retraite :
 
 <!-- p. 32 -->
 <!-- entete-page: – 32 – -->
 
-# 
+# 1146
 
 #### a) Pour les fonctionnaires relevant du deuxième alinéa du 1° du I de l’article L. 24 du code des pensions civiles et militaires de retraite et nés :
 
-# 
+# 1147
 
 #### – avant le 1er septembre 1966, l’âge anticipé est fixé à 57 ans ;
 
-# 
+# 1148
 
 #### – à compter du 1er septembre 1966, l’âge anticipé résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-neuf ans ;
 
-# 
+# 1149
 
 #### b) Pour les fonctionnaires relevant des troisième alinéa et suivants du 1° du I de l’article L. 24 du code des pensions civiles et militaires de retraite et nés :
 
-# 
+# 1150
 
 #### – avant le 1er septembre 1971, l’âge minoré est fixé à 52 ans ;
 
-# 
+# 1151
 
 #### – à compter du 1er septembre 1971, l’âge minoré résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-quatre ans.
 
-# 
+# 1152
 
 #### 7° Par dérogation aux 2°, 3° et 4° de l’article L. 25 du code des pensions civiles et militaires de retraite, l’âge avant lequel la liquidation ne peut intervenir, applicable avant l’entrée en vigueur de la présente loi, est :
 
-# 
+# 1153
 
 #### – pour les militaires nés avant le 1er septembre 1971, fixé à 52 ans ;
 
-# 
+# 1154
 
 #### – pour les militaires nés à compter du 1er septembre 1971, rehaussé de trois mois à compter du 1er septembre 2023 et augmente de trois mois par an à partir du 1er janvier 2024 jusqu’à atteindre l’âge de cinquante-quatre ans.
 
-# 
+# 1155
 
 XXI. – Les cotisations versées avant la date de publication de la présente loi de financement rectificative de la sécurité sociale en application des articles L. 351-14, L. 351-14-1, L. 634-2-1, L. 643-2, L. 653-5, L. 742-2, L. 742-4 et L. 742-7 du code de la sécurité sociale, de l’article L. 9 bis du code des pensions civiles et militaires de retraite et des articles L. 732-27-1 et L. 732-52 du code rural et de la pêche maritime, ainsi que celles versées en application des dispositions réglementaires ayant le même objet applicables aux fonctionnaires affiliés à la caisse nationale de retraite des agents des collectivités locales et aux ouvriers régis par le régime des pensions des ouvriers des établissements industriels de l’État, par l’assuré né à compter du 1er septembre 1961, lui sont remboursées sur sa demande à la condition qu’il n’ait fait valoir aucun des droits aux pensions personnelles de retraite auxquels il peut prétendre au titre des régimes de retraite de base et complémentaires légalement obligatoires.
 
 <!-- p. 33 -->
 <!-- entete-page: – 33 – -->
 
-# 
+# 1156
 
 Le montant des cotisations à rembourser est calculé en revalorisant les cotisations versées par l’assuré par application chaque année du coefficient annuel de revalorisation mentionné à l’article L. 161-23-1 du code de la sécurité sociale.
 
-# 
+# 1157
 
 #### Les demandes de remboursement sont présentées dans un délai de deux ans suivant la date de publication de la présente loi.
 
-# 
+# 1158
 
 XXII. – Les assurés ayant demandé leur pension antérieurement à la date d’entrée en vigueur de la présente loi et dont la pension entre en jouissance postérieurement au 31 août 2023 bénéficient, sur leur demande, d’une annulation de leur pension ou de leur demande de pension. Les conditions de cette annulation sont fixées par décret.
 
-# 
+# 1159
 
 #### XXIII. – Les dispositions du 6° du III sont applicables aux services accomplis en qualité d’agent contractuel à compter de l’entrée en vigueur de la présente loi.
 
-# 
+# 1160
 
 XXIV. – Le présent article est applicable aux fonctionnaires affiliés à la Caisse nationale de retraites des agents des collectivités locales ainsi qu’aux ouvriers régis par le régime des pensions des ouvriers des établissements industriels de l’État, dans des conditions déterminées, en tant que de besoin, par décret en Conseil d’État.
 
-# 
+# 1161
 
 #### XXV. – 1° Les dispositions des VII, IX, XII et XIII entrent en vigueur deux mois après la date de publication de la présente loi de financement rectificative de la sécurité sociale.
 
-# 
+# 1162
 
 #### 2° Les autres dispositions du présent article, à l’exception des VI et VIII, entrent en vigueur pour les pensions prenant effet à compter du 1er septembre 2023.
 
@@ -1291,309 +1291,309 @@ Il s’agit au travers de ces mesures d’améliorer l’équilibre financier du
 
 #### Article 8
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° A l’article L. 161-18, les mots : « l’avant-dernier alinéa de l’article L. 732-23 » sont remplacés par les mots : « l’article L. 732-18-4 » ;
 
-# 
+# 3
 
 #### 2° Au premier alinéa de l’article L. 161-21-1, le taux : « 80 % » est remplacé par le taux : « 50 % » ;
 
-# 
+# 4
 
 3° Aux premier et dernier alinéas de l’article L. 341-15, aux premier et deuxième alinéas de l’article L. 341-17 et aux premier et deuxième alinéas de l’article L. 351-7-1 A, les mots : « au premier alinéa de l’article L. 351-1 » sont remplacés par les mots : « à l’article L. 351-1-5 » ;
 
-# 
+# 5
 
 #### 4° A l’article L. 341-16 :
 
-# 
+# 6
 
 #### a) Au deuxième alinéa, les mots : « au premier alinéa de l’article L. 351-1 » sont remplacés par les mots : « à l’article L. 351-1-5 » ;
 
 <!-- p. 36 -->
 <!-- entete-page: – 36 – -->
 
-# 
+# 7
 
 #### b) Au troisième alinéa, après la référence : « L. 351-1 », sont insérés les mots : « , à l’exclusion de son premier alinéa, » ;
 
-# 
+# 8
 
 #### 5° Au début de la section 1 du chapitre Ier du titre V du livre III, il est inséré un article L. 351-1-0 ainsi rédigé :
 
-# 
+# 9
 
 « Art. L. 351-1-0. – La condition d’âge prévue au premier alinéa de l’article L. 351-1 est abaissée d’au moins deux ans, dans des conditions fixées par décret, pour les assurés mentionnés à l’article L. 161-22-1-5 et pour les assurés bénéficiaires d’un départ en retraite au titre des articles L. 351-1-1, L. 351-1-3, L. 351-1-4 et L. 351-1-5. Cette condition d’âge est abaissée d’une durée ne pouvant excéder deux ans pour les assurés mentionnés à l’article L. 351-6-1. »
 
-# 
+# 10
 
 #### 6° A l’article L.351-1-1 :
 
-# 
+# 11
 
 #### a) Les mots : « un âge » sont remplacés par les mots : « un des trois âges » ;
 
-# 
+# 12
 
 #### b) Après les mots : « au versement de cotisations », sont insérés les mots : « à la charge de l’assuré » ;
 
-# 
+# 13
 
 #### c) L’article est complété par les mots : « , ainsi que les périodes validées en application des articles L. 381-1 et L. 381-2 du code de la sécurité sociale. » ;
 
-# 
+# 14
 
 #### 7° Au premier alinéa de l’article L. 351-1-3, les mots : « tout ou partie de » sont supprimés ;
 
-# 
+# 15
 
 #### 8° La section 1 du chapitre Ier du titre V du livre III est complétée par un article L. 351-1-5 ainsi rédigé :
 
-# 
+# 16
 
 « Art. L. 351-1-5. – La condition d’âge prévue au premier alinéa de l’article L. 351-1 est abaissée, dans des conditions fixées par décret, pour les assurés reconnus inaptes au travail dans les conditions prévues à l’article L. 351-7 et ceux justifiant d’une incapacité permanente au moins égale à un taux fixé par décret. » ;
 
-# 
+# 17
 
 #### 9° A l’article L. 351-8 :
 
-# 
+# 18
 
 #### a) Le 1° ter est abrogé ;
 
-# 
+# 19
 
 #### b) Au 2°, les mots : « dans les conditions prévues à l’article L. 351-7 » sont remplacés par les mots : « et les assurés justifiant d’une incapacité permanente au moins égale à un taux fixé par décret admis à demander la liquidation de leur pension de retraite dans les conditions prévues à l’article L. 351-1-5 » ;
 
 <!-- p. 37 -->
 <!-- entete-page: – 37 – -->
 
-# 
+# 20
 
 #### 10° Au troisième alinéa de l’article L. 382-24, les mots : « du premier alinéa de l’article L. 351-1 » sont remplacés par les mots : « de l’article L. 351-1-5 » ;
 
-# 
+# 21
 
 #### 11° L’article L. 643-3 est ainsi modifié :
 
-# 
+# 22
 
 #### a) Après le quatrième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 23
 
 « II. – La condition d’âge prévue au premier alinéa du I du présent article est abaissée d’au moins deux ans, dans des conditions fixées par décret, pour les assurés bénéficiaires d’un départ en retraite au titre des III à V du présent article. » ;
 
-# 
+# 24
 
 #### b) Aux cinquième et sixième alinéas qui deviennent sixième et septième, les références : « II » et « III » sont respectivement remplacées par les références : « III » et « IV » ;
 
-# 
+# 25
 
 c) Au II qui devient III, les mots : « un âge » sont remplacés par les mots : « un des trois âges » et, après les mots : « à la charge de l’assuré », sont insérés les mots : « ou des organismes débiteurs des prestations familiales pour les périodes validées en application des articles L. 3811 et L. 381-2 du code de la sécurité sociale. » ;
 
-# 
+# 26
 
 #### d) Au III qui devient IV, les mots : « tout ou partie de » sont supprimés ;
 
-# 
+# 27
 
 #### e) Il est ajouté un V ainsi rédigé :
 
-# 
+# 28
 
 #### « V. – La condition d’âge prévue au premier alinéa du I du présent article est abaissée, dans des conditions fixées par décret, pour les assurés relevant des 2° et 3° de l’article L. 643-4 » ;
 
-# 
+# 29
 
 #### 12° Au troisième alinéa de l’article L. 643-4, les mots : « premier alinéa du I de l’article L. 643-3 » sont remplacés par les mots : « V de l’article L. 643-3 » ;
 
-# 
+# 30
 
 #### 13° L’article L. 653-2 est ainsi modifié :
 
-# 
+# 31
 
 #### a) Après le quatrième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 32
 
 #### « II. – La condition d’âge prévue au premier alinéa du I du présent article est abaissée d’au moins deux ans, dans des conditions fixées par décret, pour les assurés bénéficiaires d’un départ en retraite au titre des III à V du présent article. » ;
 
 <!-- p. 38 -->
 <!-- entete-page: – 38 – -->
 
-# 
+# 33
 
 #### b) Aux cinquième et sixième alinéas qui deviennent sixième et septième, les références : « II » et « III » sont respectivement remplacées par les références : « III » et « IV » ;
 
-# 
+# 34
 
 c) Au II qui devient III, les mots : « un âge » sont remplacés par les mots : « un des trois âges » et après les mots : « à la charge de l’assuré », sont insérés les mots : « ou des organismes débiteurs des prestations familiales pour les périodes validées en application des articles L. 3811 et L. 381-2 du code de la sécurité sociale. » ;
 
-# 
+# 35
 
 #### d) Au III qui devient IV, les mots : « tout ou partie de » sont supprimés ;
 
-# 
+# 36
 
 #### e) Il est ajouté un V ainsi rédigé :
 
-# 
+# 37
 
 #### « V. – La condition d’âge prévue au premier alinéa du I du présent article est abaissée, dans des conditions fixées par décret, pour les assurés relevant des 2° et 3° de l’article L. 653-4. » ;
 
-# 
+# 38
 
 #### 14° Au troisième alinéa de l’article L. 653-4, les mots : « premier alinéa de l’article L. 653- 2 » sont remplacés par les mots : « V de l’article L. 653-2 » ;
 
-# 
+# 39
 
 #### 15° Au dixième alinéa de l’article L. 821-1, les mots : « à l’âge minimum auquel s’ouvre le droit à pension de vieillesse » sont remplacés par les mots : « à l’âge prévu à l’article L. 351-1-5 ».
 
-# 
+# 40
 
 #### II. – Le code de l’action sociale et des familles est ainsi modifié :
 
-# 
+# 41
 
 #### 1° A l’article L. 117-3, la référence : « L. 161-17-2 » est remplacée par la référence : « L. 351-1-5 » ;
 
-# 
+# 42
 
 #### 2° Au deuxième alinéa de l’article L. 262-10, les mots : « au premier alinéa de l’article L. 351-1 » sont remplacés par les mots : « à l’article L. 351-1-5 ».
 
-# 
+# 43
 
 #### III. – Le code des pensions civiles et militaires de retraite est ainsi modifié :
 
-# 
+# 44
 
 1° Au 5° du I de l’article L. 24, les mots : « par rapport à un âge de référence de soixante ans » sont remplacés par les mots : « d’au moins deux ans par rapport à l’âge mentionné à l’article L. 161-17-2 du code de la sécurité sociale » et les mots : « tout ou partie de » sont supprimés ;
 
 <!-- p. 39 -->
 <!-- entete-page: – 39 – -->
 
-# 
+# 45
 
 #### 2° L’article L. 25 bis est ainsi modifié :
 
-# 
+# 46
 
 #### a) Les mots : « un âge » sont remplacés par les mots : « un des trois âges » ;
 
-# 
+# 47
 
 #### b) Après le mot : « abaissé », sont insérés les mots : « d’au moins deux ans » ;
 
-# 
+# 48
 
 #### c) Après le mot : « maternité », sont insérés les mots : « , des périodes validées en application des articles L. 381-1 et L. 381-2 du code de la sécurité sociale ;
 
-# 
+# 49
 
 #### d) L’article est complété par les mots : « à la charge de l’assuré. »
 
-# 
+# 50
 
 #### IV. – Le code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 51
 
 #### 1° Au début de la section 3 du chapitre II du titre III du livre VII, il est inséré un article L. 732-18-0 ainsi rédigé :
 
-# 
+# 52
 
 « Art. L. 732-18-0. – La condition d’âge prévue au premier alinéa de l’article L. 732-18 est abaissée d’au moins deux ans, dans des conditions fixées par décret, pour les assurés mentionnés à l’article L. 732-29 et pour les assurés bénéficiaires d’un départ en retraite au titre des articles L. 732-18-1, L. 732-18-2, L. 732-18-3 et L. 732-18-4. »
 
-# 
+# 53
 
 #### 2° L’article L. 732-18-1 est ainsi modifié :
 
-# 
+# 54
 
 #### a) Les mots : « un âge » sont remplacés par les mots : « un des trois âges » ;
 
-# 
+# 55
 
 #### b) Après les mots : « au versement de cotisations », sont insérés les mots : « à la charge de l’assuré » ;
 
-# 
+# 56
 
 #### c) L’article est complété par les mots : « , ainsi que les périodes validées en application des articles L. 381-1 et L. 381-2 du code de la sécurité sociale. » ;
 
-# 
+# 57
 
 #### 3° Au premier alinéa de l’article L. 732-18-2, les mots : « tout ou partie de » sont supprimés ;
 
-# 
+# 58
 
 #### 4° Après l’article L. 732-18-3, il est inséré un article L. 732-18-4 ainsi rédigé :
 
-# 
+# 59
 
 #### « Art. L. 732-18-4. – La condition d’âge prévue à l’article L. 732-18 est abaissée, dans des conditions fixées par décret, pour les assurés reconnus inaptes au travail dans les conditions prévues à l’article L. 351-7 du code de la sécurité sociale et ceux justifiant d’une incapacité permanente au moins égale à un taux fixé par décret. » ;
 
 <!-- p. 40 -->
 <!-- entete-page: – 40 – -->
 
-# 
+# 60
 
 #### 5° Les dispositions de l’article L. 732-23 sont remplacées par les dispositions suivantes :
 
-# 
+# 61
 
 #### « Les anciens prisonniers de guerre bénéficient d’une pension à un âge variant suivant la durée de captivité dans des conditions fixées par décret.
 
-# 
+# 62
 
 #### « Les anciens prisonniers de guerre évadés de guerre, au-delà d’un certain temps de captivité, et les anciens prisonniers rapatriés pour maladie peuvent choisir le régime le plus favorable.
 
-# 
+# 63
 
 #### « Toute partie de mois n’est pas prise en considération.
 
-# 
+# 64
 
 #### « Les dispositions ci-dessus s’appliquent à tous les anciens combattants pour leur durée de service actif passé sous les drapeaux. »
 
-# 
+# 65
 
 6° Aux articles L. 732-25 et L. 781-33, les mots : « de l’article L. 732-23 » sont remplacés par les mots : « des articles L. 732-18-2 et L. 732-18-4 du présent code, ainsi qu’aux assurés mentionnés aux 3°, 4° bis et 5° de l’article L. 351-8 du code de la sécurité sociale dans des conditions fixées par décret » ;
 
-# 
+# 66
 
 #### 7° A l’article L. 732-30, la référence : « L. 732-18 » est remplacée par la référence : « L. 732-18-4 » ;
 
-# 
+# 67
 
 #### V. – Le 3° de l’article L. 5421-4 du code du travail est ainsi modifié :
 
-# 
+# 68
 
 #### – après la référence : « L. 351-1-4 », est insérée la référence : « , L. 351-1-5 » ;
 
-# 
+# 69
 
 #### – la référence : « L. 723-10-1 » est remplacée par la référence : « L. 653-2 » ;
 
-# 
+# 70
 
 #### – la référence : « L. 732-18-3 » est remplacée par la référence : « L. 732-18-4 » ;
 
-# 
+# 71
 
 VI. – 1° Le III est applicable aux fonctionnaires affiliés à la Caisse nationale de retraites des agents des collectivités locales ainsi qu’aux ouvriers régis par le régime des pensions des ouvriers des établissements industriels de l’État, dans des conditions déterminées, en tant que de besoin, par décret en Conseil d’État.
 
 <!-- p. 41 -->
 <!-- entete-page: – 41 – -->
 
-# 
+# 72
 
 #### 2° Les dispositions du présent article entrent en vigueur pour les pensions prenant effet à compter du 1er septembre 2023.
 
@@ -1620,195 +1620,195 @@ Enfin, il assouplit les conditions d’accès à la retraite anticipée des trav
 
 #### Article 9
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° Après l’article L. 221-1-4, il est inséré un article L. 221-1-5 ainsi rédigé :
 
-# 
+# 3
 
 « Art. L. 221-1-5. – I. – Il est créé un fonds d’investissement dans la prévention de l’usure professionnelle auprès de la commission des accidents du travail et des maladies professionnelles mentionnée à l’article L. 221-5 au sein de la Caisse nationale de l’assurance maladie mentionnée à l’article L. 221-1. Le montant de la dotation de la branche accidents du travail et maladies professionnelles du régime général au fonds est fixé chaque année par arrêté.
 
-# 
+# 4
 
 « II. – Le fonds a pour mission de participer au financement par les employeurs d’actions de sensibilisation et de prévention, d’actions de formation mentionnées à l’article L. 6323-6 du code du travail, et d’actions de reconversion et de prévention de la désinsertion professionnelle à destination des salariés particulièrement exposés aux facteurs mentionnés au 1° du I de l’article L. 4161-1 du code du travail.
 
-# 
+# 5
 
 « III. – Les orientations du fonds, qui encadrent l’attribution des ressources du fonds dans les conditions prévues au IV, sont définies par la commission mentionnée à l’article L. 221-5 après avis de la formation compétente du Conseil d’orientation des conditions de travail. Elles se fondent sur une cartographie des métiers et activités particulièrement exposés aux facteurs mentionnés au 1° du I de l’article L. 4161-1 du code du travail, qui s’appuie sur les listes établies, le cas échéant, par les branches professionnelles, en application de l’article L. 4163-2-1 du code du travail. La commission établit cette cartographie, notamment pour les secteurs dans lesquels les branches n’ont pas conclu de conventions, en se fondant sur les données disponibles relatives à la sinistralité et aux expositions professionnelles. La commission peut, dans ce cadre, être assistée d’un comité d’experts, dont le fonctionnement et la composition sont définis par décret.
 
 <!-- p. 43 -->
 <!-- entete-page: – 43 – -->
 
-# 
+# 6
 
 #### « IV. – Le fonds peut financer :
 
-# 
+# 7
 
 #### « 1° Des entreprises en vue de soutenir leurs démarches de prévention des risques mentionnés aux 1° du I de l’article L. 4161-1 du code du travail et leurs actions de formation en faveur des salariés exposés à ces facteurs ;
 
-# 
+# 8
 
 « 2° Des organismes de branche mentionnés à l’article L. 4643-1 du code du travail et ayant conventionné avec la caisse nationale de l’assurance maladie mentionnée à l’article L. 221-1 dans des conditions définies par voie réglementaire ;
 
-# 
+# 9
 
 « 3° L’organisme mentionné à l’article L. 6123-5 du code du travail, qui répartit la dotation ainsi reçue, dans les conditions prévues au 5° ) du même article, entre les commissions paritaires interprofessionnelles régionales mentionnées à l’article L. 6323-17-6 du code du travail, pour le financement de projets de transition professionnelle.
 
-# 
+# 10
 
 « V. – Le fonctionnement de ce fonds, les conditions de sa participation au financement des actions mentionnées au II, les modalités d’identification des métiers et activités exposants aux facteurs mentionnés au 1° du I de l’article L. 4161-1 du code du travail ainsi que les modalités de gestion et d’affectation de ses ressources sont précisés par décret en Conseil d’État. »
 
-# 
+# 11
 
 #### 2° A l’article L. 351-1-4 :
 
-# 
+# 12
 
 #### a) Au premier alinéa du I, les mots : « et ayant entraîné des lésions identiques à celles indemnisées au titre d’une maladie professionnelle » sont supprimés ;
 
-# 
+# 13
 
 b) L’avant-dernier alinéa du III est complété par une phrase ainsi rédigée : « L’avis de la commission pluridisciplinaire n’est pas requis pour les assurés justifiant d’une incapacité permanente reconnue au titre d’une maladie professionnelle. » ;
 
-# 
+# 14
 
 #### c) Au dernier alinéa du III, la dernière phrase est supprimée ;
 
-# 
+# 15
 
 #### 3° Au troisième alinéa de l’article L. 351-6-1, après la référence : « L. 351-1 », sont insérés les mots : « et pour la détermination de la durée d’assurance mentionnée au troisième alinéa de l’article L. 351-1 » ;
 
 <!-- p. 44 -->
 <!-- entete-page: – 44 – -->
 
-# 
+# 16
 
 4° L’article L. 434-2 est complété par un alinéa ainsi rédigé : « Les victimes titulaires d’une rente sont informées, selon des modalités prévues par décret, sur le bénéfice des dispositions prévues à l’article L. 351-1-4 du code de la sécurité sociale avant un âge fixé par décret. »
 
-# 
+# 17
 
 #### II. – L’article L. 732-18-3 du code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 18
 
 #### 1° Au I, les mots : « et ayant entraîné des lésions identiques à celles indemnisées au titre d’une maladie professionnelle » sont supprimés ;
 
-# 
+# 19
 
 2° L’avant-dernier alinéa du III est ainsi complété : « L’avis de la commission pluridisciplinaire n’est pas requis pour les assurés justifiant d’une incapacité permanente reconnue au titre d’une maladie professionnelle. »
 
-# 
+# 20
 
 #### 3° Au dernier alinéa du III, la dernière phrase est supprimée ;
 
-# 
+# 21
 
 #### III. – Le code du travail est ainsi modifié :
 
-# 
+# 22
 
 #### 1° A l’article L. 4162-1, les mots : « à l’article L. 2133-1 » sont remplacés par les mots : « à l’article L. 2331-1 » ;
 
-# 
+# 23
 
 #### 2° Après l’article L. 4163-2, il est inséré un article L. 4163-2-1 ainsi rédigé :
 
-# 
+# 24
 
 « Art. L. 4163-2-1. – Dans le cadre de conventions, notamment celles prévues aux articles L. 2241-4 et L. 4162-1, les branches professionnelles peuvent établir des listes de métiers ou d’activités particulièrement exposés aux facteurs mentionnés au 1° du I de l’article L. 4161-1, en vue de l’application de l’article L. 221-1-5 du code de la sécurité sociale. » ;
 
-# 
+# 25
 
 3° A l’article L. 4163-5, la dernière phrase du troisième alinéa est remplacée par une phrase ainsi rédigée : « Il définit le nombre de points auxquels ouvrent droit les expositions simultanées à plusieurs facteurs de risques professionnels, en fonction du nombre de facteurs auxquels le salarié est exposé. ».
 
-# 
+# 26
 
 #### 4° Le I de l’article L. 4163-7 est ainsi modifié :
 
-# 
+# 27
 
 #### a) Au premier alinéa, le mot : « trois » est remplacé par le mot : « quatre » ;
 
-# 
+# 28
 
 #### b) Après le quatrième alinéa du I, il est inséré un 4° ainsi rédigé :
 
 <!-- p. 45 -->
 <!-- entete-page: – 45 – -->
 
-# 
+# 29
 
 « 4° Le financement des frais afférents à une ou plusieurs actions mentionnées au 1°, au 2° ou au 3° de l’article L. 6313-1 dans le cadre d’un projet de reconversion professionnelle et, le cas échéant, de sa rémunération dans le cadre d’un congé de reconversion professionnelle lorsqu’il suit cette action de formation en tout ou partie durant son temps de travail, en vue d’accéder à un emploi non exposé aux facteurs de risques professionnels mentionnés au I de l’article L. 4163-1. » ;
 
-# 
+# 30
 
 #### c) Après le premier alinéa du III, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 31
 
 « L’organisme gestionnaire mentionné à l’article L. 4163-14 exerce une action de communication sur le dispositif à l’égard des employeurs mentionnés à l’article L. 4163-4 et des bénéficiaires du compte professionnel de prévention. »
 
-# 
+# 32
 
 #### 5° Après l’article L. 4163-8, sont insérés les articles L. 4163-8-1, L. 4163-8-2 et L. 4163-8-3 ainsi rédigés :
 
-# 
+# 33
 
 « Art. L. 4163-8-1. – Lorsque le titulaire du compte professionnel de prévention décide de mobiliser tout ou partie des points inscrits sur le compte pour l’utilisation mentionnée au 4° du I de l’article L. 4163-7, ces points sont convertis en euros :
 
-# 
+# 34
 
 #### « 1° Pour abonder son compte personnel de formation afin de financer les coûts pédagogiques afférents à son projet de reconversion professionnelle ;
 
-# 
+# 35
 
 #### « 2° Le cas échéant, pour assurer sa rémunération pendant son congé de reconversion professionnelle.
 
-# 
+# 36
 
 « Art. L. 4163-8-2. – Le projet de reconversion professionnelle mentionné au 4° du I de l’article L. 4163-7 fait l’objet d’un accompagnement par l’un des opérateurs financés par l’organisme mentionné à l’article L. 6123-5 au titre du conseil en évolution professionnelle mentionné à l’article L. 6111-6. Cet opérateur informe, oriente et aide le salarié à formaliser son projet.
 
-# 
+# 37
 
 « Art. L. 4163-8-3. – Les commissions paritaires interprofessionnelles régionales mentionnées à l’article L. 6323-17-6 assurent l’instruction et la prise en charge administrative et financière des projets de reconversion professionnelle dans des conditions fixées par décret. »
 
-# 
+# 38
 
 #### 6° Au deuxième alinéa de l’article L. 4163-15 la référence : « 1°, 2° et 3° », est remplacée par la référence : « 1°, 2°, 3° et 4° » ;
 
 <!-- p. 46 -->
 <!-- entete-page: – 46 – -->
 
-# 
+# 39
 
 #### 7° Après l’article L.4624-2-1, il est inséré un article L. 4624-2-1-1 ainsi rédigé :
 
-# 
+# 40
 
 « Art. L. 4624-2-1-1. – Les salariés exerçant ou ayant exercé pendant une durée définie par voie réglementaire des métiers ou activités particulièrement exposés aux facteurs mentionnés au 1° du I de l’article L. 4161-1 bénéficient d’un suivi individuel spécifique défini comme suit :
 
-# 
+# 41
 
 « 1° A l’occasion de la visite de mi-carrière prévue à l’article L. 4624-2-2, le professionnel de santé au travail apprécie l’état de santé du salarié et identifie, le cas échéant, ses altérations. En fonction de son diagnostic, il peut proposer des mesures individuelles d’aménagement, d’adaptation ou de transformation du poste de travail ou des mesures d’aménagement du temps de travail dans les conditions prévues à L. 4624-3. Il peut également orienter le salarié, le cas échéant, vers la cellule pluridisciplinaire de prévention de la désinsertion professionnelle prévue à l’article L. 4622-8-1 et vers les dispositifs prévus au 1° et 2° de l’article L. 323-3-1 du code de la sécurité sociale. Il informe le salarié des modalités d’accès au conseil en évolution professionnelle.
 
-# 
+# 42
 
 « 2° Le diagnostic mentionné au 1° est tracé dans le dossier médical en santé au travail du salarié mentionné au L. 4624-8 et permet, si le professionnel de santé au travail l’estime nécessaire, de réévaluer les modalités du suivi individuel de son état de santé ;
 
-# 
+# 43
 
 « 3° Une visite médicale est organisée entre le soixantième et soixante-et-unième anniversaire du salarié. A cette occasion, si l’état de santé du salarié le justifie, le professionnel de santé au travail informe celui-ci de la possibilité de bénéficier de la pension pour inaptitude prévue à l’article L. 351-7 du code de la sécurité sociale et transmet le cas échéant un avis favorable au médecin-conseil. Cette visite tient lieu de visite médicale au titre du suivi individuel du salarié.
 
-# 
+# 44
 
 #### « Un décret en Conseil d’État définit les conditions d’application du présent article. » ;
 
-# 
+# 45
 
 8° Pour l’application des dispositions de l’article L. 4624-2-1-1 du code du travail tel qu’il résulte du 7° du II du présent article, les salariés ayant atteint au 1er septembre 2023 un âge qui dépasse l’échéance prévue à l’article L. 4624-2-2 du même code pour effectuer la visite médicale de mi-carrière prévue au même article bénéficient de l’examen prévu au 1° de l’article L. 4624-2-1-1 du même code à l’occasion de leur premier examen réalisé
 
@@ -1817,62 +1817,62 @@ b) L’avant-dernier alinéa du III est complété par une phrase ainsi rédigé
 
 #### après le 1er septembre 2023. Les dispositions résultant des 2° et 3° du même article L. 4624-2-1-1 leur sont applicables à l’issue de cet examen.
 
-# 
+# 46
 
 #### 9° Au 5° de l’article L. 6123-5, après les mots : « à l’article L. 6323-17-1 » sont insérés les mots : « et les projets de reconversion professionnelle mentionnés au 4° du I de l’article L. 4163-7 ».
 
-# 
+# 47
 
 #### 10° L’article L. 6323-17-1, est complété par un troisième alinéa ainsi rédigé :
 
-# 
+# 48
 
 « Le projet de transition professionnelle des salariés concernés par les facteurs de risques professionnels mentionnés au 1° du I de l’article L. 4161-1 peut être financé par la dotation versée par France compétences aux commissions paritaires interprofessionnelles régionales au titre du fonds d’investissement dans la prévention de l’usure professionnelle, en vue d’accéder à un emploi non exposé aux facteurs de risques professionnels mentionnés à l’article L. 4161-1, si le projet de transition professionnelle du salarié fait l’objet d’un cofinancement assuré par son employeur, dans des conditions déterminées par décret. »
 
-# 
+# 49
 
 #### 11° Le I de l’article L. 6323-17-2 est complété par un alinéa ainsi rédigé :
 
-# 
+# 50
 
 « Pour bénéficier du projet de transition professionnelle financé par le fonds mentionné à l’article L. 221-1-5 du code de la sécurité sociale, le salarié doit justifier d’une durée minimale d’activité professionnelle dans un métier concerné par les facteurs de risques professionnels mentionnés au 1° du I de l’article L. 4161-1. Cette durée minimale d’activité, déterminée par décret, n’est pas exigée pour le salarié mentionné à l’article L. 5212-13. ».
 
-# 
+# 51
 
 IV. – A l’article 109 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023 les mots : « 128,4 millions » sont remplacés par les mots : « 150,2 millions » et les mots : « 9 millions » sont remplacés par les mots : « 9,7 millions ».
 
-# 
+# 52
 
 V. – Les branches professionnelles engagent dans les deux mois suivant la promulgation de la présente loi une négociation en vue d’aboutir à l’établissement des listes de métiers ou d’activités particulièrement exposés aux facteurs mentionnés au 1° du I de l’article L. 4161-1 dans les conditions prévues à l’article L. 4163-2-1. Pour les dépenses engagées en 2023, le fonds établit ses orientations mentionnées à l’article L. 221-1-5 du code de la sécurité sociale en se fondant sur les données disponibles relatives à la sinistralité et aux expositions professionnelles.
 
 <!-- p. 48 -->
 <!-- entete-page: – 48 – -->
 
-# 
+# 53
 
 VI. – 1° Il est créé, au sein de la Caisse nationale de l’assurance maladie, un fonds pour la prévention de l’usure professionnelle, destiné à soutenir les employeurs, d’une part, des établissements et services mentionnés aux 1° et 2° de l’article L. 5 du code général de la fonction publique et, d’autre part, des établissements publics locaux et établissements dotés ou non de la personnalité morale créés ou gérés par des personnes morales de droit public autres que l’État et ses établissements publics, accueillant des personnes en situation de handicap, des personnes confrontées à des difficultés spécifiques ou des personnes âgées, qui proposent des prestations de soins et dont le financement relève des objectifs de dépenses mentionnés au I de l’article L. 314-3 du code de l’action sociale et des familles et à l’article L. 314-3-2 du même code.
 
-# 
+# 54
 
 #### 2° Le fonds concourt au financement :
 
-# 
+# 55
 
 #### a) Des actions de sensibilisation et de prévention de l’usure professionnelle par les établissements et services mentionnés au 1° ;
 
-# 
+# 56
 
 #### b) Des dispositifs d’organisation de travail permettant l’aménagement de fin de carrière au sein des établissements et services mentionnés au 1° qui sont particulièrement exposés à des facteurs d’usure professionnelle.
 
-# 
+# 57
 
 #### La nature des actions mentionnées au a, la nature et l’éligibilité aux dispositifs mentionnés au b ainsi que les conditions d’appréciation par l’employeur sont définies par décret.
 
-# 
+# 58
 
 3° Le fonds est alimenté par une dotation des régimes obligatoires de base d’assurance maladie dont le montant est fixé chaque année par arrêté des ministres chargés de la santé, de la sécurité sociale et des comptes publics.
 
-# 
+# 59
 
 #### 4° Les modalités d’application du présent VI, notamment la gouvernance de ce fonds, sont précisées par décret.
 
@@ -1906,78 +1906,78 @@ Enfin, l’article crée un fonds de prévention de l’usure professionnelle da
 
 #### Article 10
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° A l’article L. 114-4 :
 
-# 
+# 3
 
 #### a) Après le 3° du II, il est inséré un 4° ainsi rédigé :
 
-# 
+# 4
 
 « 4° Analysant si le montant de la majoration prévue au premier alinéa de l’article L. 351-10 permet aux assurés mentionnés à l’article L. 311-2 et à l’article L. 722-20 du code rural et de la pêche maritime, ayant travaillé à temps complet avec un revenu équivalent au salaire minimum de croissance et justifiant d’une durée d’assurance cotisée, tant au régime général que dans un ou plusieurs autres régimes obligatoires, identique à la durée d’assurance nécessaire pour bénéficier du taux plein, de se voir servir, lors de la liquidation de leurs pensions, un montant brut mensuel total des pensions de vieillesse de droit personnel, par les régimes légaux ou rendus légalement obligatoires, de base et complémentaires, au moins égal à 85 % du montant mensuel du salaire minimum de croissance net des cotisations et contributions sociales obligatoires d’origine légale ou conventionnelle. » ;
 
 <!-- p. 51 -->
 <!-- entete-page: – 51 – -->
 
-# 
+# 5
 
 #### b) Après le 5° du III, il est inséré un 6° ainsi rédigé :
 
-# 
+# 6
 
 #### « 6° Les mesures permettant d’atteindre l’objectif mentionné au 4° du II. » ;
 
-# 
+# 7
 
 #### 2° A l’article L. 351-10 :
 
-# 
+# 8
 
 a) Au premier alinéa, les mots : « lorsque la durée d’assurance ayant donné lieu à cotisations à la charge de l’assuré, accomplie tant dans le régime général que dans un ou plusieurs autres régimes obligatoires, est au moins égale à une limite fixée par décret. » sont remplacés par les mots : « et, dans la limite d’un plafond fixé par décret, des périodes validées en application des articles L. 381-1 et L. 381-2 du code de la sécurité sociale, lorsque la durée d’assurance correspondant à ces périodes accomplies, tant dans le régime général que dans un ou plusieurs autres régimes obligatoires, est au moins égale à un seuil déterminé par décret. » ;
 
-# 
+# 9
 
 #### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 10
 
 « Le montant du minimum majoré prévu à la deuxième phrase du premier alinéa est revalorisé, au 1er janvier de chaque année, d’un taux au moins égal à l’évolution, depuis   le 1er janvier précédent, du salaire minimum de croissance mentionné à l’article L. 3231-2 du code du travail. »
 
-# 
+# 11
 
 #### 3° Au deuxième alinéa de l’article L. 815-13 :
 
-# 
+# 12
 
 #### a) Après les mots : « fixé par décret », sont insérés les mots : « et revalorisé dans les mêmes conditions que celles prévues à l’article L. 816-2 » ;
 
-# 
+# 13
 
 #### b) La deuxième phrase est supprimée ;
 
-# 
+# 14
 
 #### II. – Le code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 15
 
 #### 1° Au 3° de l’article L. 731-3, le taux : « 26,67 % » est remplacé par le taux : « 26,02 % » ;
 
-# 
+# 16
 
 #### 2° Au premier alinéa de l’article L. 732-54-3, après les mots : « un plafond dont le montant est », sont insérés les mots : « fixé par décret et est au moins » ;
 
-# 
+# 17
 
 #### 3° A l’article L. 732-56 :
 
-# 
+# 18
 
 #### a) Au 2° du II, les mots : « et qui justifient, dans un ou plusieurs autres régimes obligatoires, d’une durée d’assurance ou de périodes reconnues
 
@@ -1986,66 +1986,66 @@ a) Au premier alinéa, les mots : « lorsque la durée d’assurance ayant donn�
 
 équivalentes au moins égale à celle requise par l’article L. 732-25 pour ouvrir droit à une pension à taux plein du régime d’assurance vieillesse des professions non salariées agricoles, et » sont remplacés par les mots : « qui ont liquidé leur pension à taux plein dans le régime d’assurance vieillesse des personnes non salariées des professions agricoles, et qui justifient » ;
 
-# 
+# 19
 
 b) Au 2° du V, les mots : « et qui justifient, dans un ou plusieurs autres régimes obligatoires, d’une durée d’assurance, ou de périodes reconnues équivalentes, au moins égale à la durée requise par l’article L. 732-25 pour ouvrir droit à une pension à taux plein du régime d’assurance vieillesse des professions non salariées agricoles et » sont remplacés par les mots : « qui ont liquidé leur pension à taux plein dans le régime d’assurance vieillesse des personnes non salariées des professions agricoles, et qui justifient » ;
 
-# 
+# 20
 
 #### c) Au VI, les mots : « de durée d’assurance » sont supprimés ;
 
-# 
+# 21
 
 #### 4° A l’article L. 732-58 :
 
-# 
+# 22
 
 #### a) Au troisième alinéa, le taux : « 26,73 % » est remplacé par le taux : « 27,38 % » ;
 
-# 
+# 23
 
 #### b) Le cinquième alinéa est déplacé et devient le quatrième alinéa ;
 
-# 
+# 24
 
 5° Au deuxième alinéa de l’article L. 732-60, les mots : « à la date du 1er janvier 2003 au compte des personnes visées au II de l’article L. 732-56, à la date d’effet de la retraite au compte des personnes visées au III de l’article L. 732-56, à la date du 1er février 2014 au compte des personnes mentionnées au V du même article, à la date d’effet de la retraite au compte des personnes mentionnées au VI dudit article » sont remplacés par les mots : « au compte des personnes mentionnées aux II, III, V et VI de l’article L. 732-56 » ;
 
-# 
+# 25
 
 6° Au 2° du I de l’article L. 732-63, les mots : « et qui justifient, dans un ou plusieurs autres régimes obligatoires, d’une durée d’assurance ou de périodes reconnues équivalentes au moins égale à la durée requise par l’article L. 732-25, dans sa rédaction en vigueur à la date de liquidation de la pension de retraite, pour ouvrir droit à une pension à taux plein du régime d’assurance vieillesse de base des personnes non salariées des professions agricoles et » sont remplacés par les mots : « qui liquident leur pension à taux plein dans le régime d’assurance vieillesse des personnes non salariées des professions agricoles, et qui justifient » ;
 
 <!-- p. 53 -->
 <!-- entete-page: – 53 – -->
 
-# 
+# 26
 
 #### 7° Au premier alinéa de l’article L. 781-40, les mots : « Pour l’application de l’article L. 732-56, la référence à l’article L. 781-33 est substituée à la référence à l’article L. 732-25 et » sont supprimés.
 
-# 
+# 27
 
 III. – Les montants des majorations prévues aux première et deuxième phrases du premier alinéa de l’article L. 351-10 du code de la sécurité sociale et à l’article L. 732-54-1 du code rural et de la pêche maritime sont augmentés par décret pour les pensions de retraite prenant effet à compter du 1er septembre 2023.
 
-# 
+# 28
 
 Le montant du seuil prévu au premier alinéa de l’article L. 815-12 du code de la sécurité sociale, dans sa rédaction antérieure à l’ordonnance n° 2004-605 du 24 juin 2004, est revalorisé dans les conditions prévues à l’article L. 816-2 du code de la sécurité sociale.
 
-# 
+# 29
 
 IV. – Les pensions de vieillesse personnelles de base du régime général de sécurité sociale, y compris les pensions servies aux personnes relevant à la date de prise d’effet de leur pension d’un régime ultérieurement intégré au régime général, ainsi que les pensions du régime des salariés agricoles, ayant pris effet avant le 31 août 2023, sont assorties d’une majoration, dont le montant est défini par décret, lorsque les deux conditions suivantes sont remplies :
 
-# 
+# 30
 
 #### 1° La pension a été liquidée à taux plein ;
 
-# 
+# 31
 
 2° Le total des périodes ayant donné lieu à cotisations à la charge de l’assuré tant dans les régimes mentionnés au premier alinéa que dans un ou plusieurs autres régimes obligatoires de base est supérieur ou égal à une durée fixée par décret ;
 
-# 
+# 32
 
 Cette majoration est versée intégralement lorsque le total des périodes ayant donné lieu à cotisations à la charge de l’assuré dans le régime concerné est supérieur ou égal à la limite prévue au troisième alinéa de l’article L. 351-1 du code de la sécurité sociale applicable à l’assuré. Lorsque le total est inférieur à cette limite, le montant de la majoration est réduit dans la même proportion.
 
-# 
+# 33
 
 La somme de la pension du régime de base concerné et de la majoration calculée en application du précédent alinéa ne peut pas excéder un plafond, dont le maximum est fixé par décret et qui est réduit, le cas échéant, en fonction du nombre de trimestres d’assurance validés par l’assuré dans le régime concerné rapporté à la limite prévue au troisième alinéa de l’article
 
@@ -2054,39 +2054,39 @@ La somme de la pension du régime de base concerné et de la majoration calculé
 
 #### L. 351-1 du même code applicable à l’assuré. En cas de dépassement, la majoration est écrêtée.
 
-# 
+# 34
 
 La majoration est versée sous réserve que le montant mensuel des pensions personnelles de retraite attribuées au titre d’un ou plusieurs régimes légaux ou rendus légalement obligatoires, de base et complémentaires, incluant cette majoration, n’excède pas le montant prévu à l’article L. 173-2 du même code. En cas de dépassement, la majoration est écrêtée.
 
-# 
+# 35
 
 #### L’attribution de la majoration ne conduit pas à la révision du montant des majorations de pension mentionnées aux deux derniers alinéas de l’article L. 351-10 du même code dues à l’assuré.
 
-# 
+# 36
 
 #### La pension majorée en application des alinéas précédents est ensuite revalorisée dans les conditions prévues à l’article L. 161-23-1 du même code.
 
-# 
+# 37
 
 #### La majoration prévue au présent IV est due à compter du 1er septembre 2023 et versée au plus tard en septembre 2024.
 
-# 
+# 38
 
 #### V. – Les dispositions du 3° du I entrent en vigueur le 1er septembre 2023.
 
-# 
+# 39
 
 #### Les dispositions du 3°, du 5°, du 6° et du 7° du II sont applicables à compter du 1er septembre 2023, y compris pour les assurés dont la pension a pris effet avant cette date.
 
-# 
+# 40
 
 #### Les dispositions du 2° du I et du 2° du II s’appliquent aux pensions prenant effet à compter du 1er septembre 2023.
 
-# 
+# 41
 
 #### Les dispositions du 1° du II et du a du 4° du même II sont applicables à compter du 1er janvier 2023.
 
-# 
+# 42
 
 Pour l’application des dispositions du 6° du II aux assurés dont les pensions ont pris effet avant le 1er septembre 2023, les montants du salaire minimum de croissance et des éléments de calcul du complément différentiel de points de retraite complémentaire obligatoire prévu par l’article L. 732-63 du code rural et de la pêche maritime sont ceux en vigueur au 1er septembre 2023.
 
@@ -2127,19 +2127,19 @@ Par ailleurs, les mesures de revalorisation des petites pensions sont complété
 
 #### Article 11
 
-# 
+# 1
 
 #### I. – L’article L. 351-3 du code de la sécurité sociale est complété par un 9° ainsi rédigé :
 
-# 
+# 2
 
 « 9° Les périodes de stage dont les cotisations sociales ont été prises en charge par l’État et ayant pour finalité l’insertion dans l’emploi par la pratique d’une activité professionnelle énumérées par décret en Conseil d’État, ainsi que celles mentionnées à l’article 3 de la loi n° 79-575 du 10 juillet 1979 et à l’article 35 de la loi n° 84-130 du 24 février 1984. »
 
-# 
+# 3
 
 II. – L’État prend en charge chaque année, pour les trimestres validés au cours de l’année précédente et sur une base forfaitaire fixée par décret, les coûts que représente, pour l’assurance vieillesse du régime général de sécurité sociale et du régime des salariés agricoles, l’application du 9° de l’article L. 351-3 du code de la sécurité sociale.
 
-# 
+# 4
 
 #### III. – Les I et II sont applicables aux pensions prenant effet à compter du 1er septembre 2023.
 
@@ -2165,142 +2165,142 @@ Ces stages se sont accompagnés de cotisations sociales acquittées par l’Etat
 
 #### Article 12
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° À l’article L. 131-2, après la référence : « L. 381-1 », est insérée la référence : « , L. 381-2 » ;
 
-# 
+# 3
 
 #### 2° Au 1° de l’article L. 131-8 :
 
-# 
+# 4
 
 #### a) Au troisième alinéa, le taux : « 17,19 % » est remplacé par le taux : « 16,87 % » ;
 
-# 
+# 5
 
 #### b) Au cinquième alinéa, le taux : « 4,25 % » est remplacé par le taux : « 4,57 % » ;
 
-# 
+# 6
 
 #### 3° À l’article L. 134-1, après la référence : « L. 381-1 », est insérée la référence : « , L. 381-2 » ;
 
-# 
+# 7
 
 #### 4° À l’article L. 200-1, après la référence : « L. 381-1 », est insérée la référence : « , L. 381-2 » ;
 
-# 
+# 8
 
 #### 5° Au chapitre Ier du titre VIII du livre III :
 
-# 
+# 9
 
 #### a) La section 1 est renommée : « Bénéficiaires du complément familial, de la prestation d’accueil du jeune enfant » ;
 
-# 
+# 10
 
 #### b) L’article L. 381-1 est ainsi modifié :
 
-# 
+# 11
 
 #### – les troisième à neuvième alinéas sont supprimés ;
 
-# 
+# 12
 
 #### – la deuxième phrase du dixième alinéa, devenu le troisième, est supprimée ;
 
-# 
+# 13
 
 #### – au onzième alinéa, devenu le quatrième, les mots : « en tant que de besoin » sont supprimés.
 
-# 
+# 14
 
 #### c) Après l’article L. 381-1, il est rétabli une section 2 ainsi rédigée :
 
 <!-- p. 60 -->
 <!-- entete-page: – 60 – -->
 
-#  
+# 15 16
 
 #### « Section 2
 
 #### « Parents d’enfants malades ou en situation de handicap – Aidants de personnes en situation de handicap ou en perte d’autonomie
 
-# 
+# 17
 
 « Art. L. 381-2. – La personne bénéficiaire de l’allocation journalière de présence parentale mentionnée à l’article L. 544-1 est affiliée à l’assurance vieillesse du régime général de sécurité sociale à l’exclusion des fonctionnaires, magistrats et militaires lorsqu’ils bénéficient d’un congé de présence parentale pris en compte dans le régime spécial de retraite dont ils relèvent.
 
-# 
+# 18
 
 « La personne bénéficiaire de l’allocation journalière du proche aidant mentionnée à l’article L. 168-8, à l’exclusion des fonctionnaires, magistrats et militaires lorsqu’ils bénéficient d’un congé de proche aidant pris en compte dans le régime spécial de retraite dont ils relèvent, est affiliée à l’assurance vieillesse du régime général de sécurité sociale. Est également affiliée obligatoirement à l’assurance vieillesse du régime général de sécurité sociale la personne bénéficiaire du congé de proche aidant mentionné à l’article L. 3142-16 du code du travail pour les périodes pour lesquelles elle ne bénéficie pas de l’allocation journalière mentionnée à l’article L. 168-8 du présent code. Dans ce second cas, l’affiliation est subordonnée au dépôt d’une demande par la personne bénéficiaire du congé, dans des conditions définies par décret.
 
-# 
+# 19
 
 « Le travailleur non salarié mentionné à l’article L. 611-1 du présent code, à l’article L. 722-4 du code rural et de la pêche maritime ou au 2° de l’article L. 722-10 du même code ainsi que le conjoint collaborateur mentionné à l’article L. 661-1 du présent code ou aux articles L. 321-5 et L. 732-34 du code rural et de la pêche maritime qui interrompt son activité professionnelle pour s’occuper d’une personne mentionnée à l’article L. 3142-16 du code du travail présentant un handicap ou une perte d’autonomie définis en application de l’article L. 3142-24 du même code est affilié obligatoirement à l’assurance vieillesse du régime général de sécurité sociale. Cette affiliation n’est pas subordonnée à la déclaration de la cessation d’activité auprès de l’organisme unique mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce ou à la radiation prévue à l’article L. 613-4 du présent code. Elle est subordonnée au dépôt d’une demande par le travailleur non salarié, dans des conditions définies par décret.
 
 <!-- p. 61 -->
 <!-- entete-page: – 61 – -->
 
-# 
+# 20
 
 #### « L’affiliation à l’assurance vieillesse du régime général de sécurité sociale au titre des deuxième et troisième alinéas ne peut excéder une durée totale d’un an sur l’ensemble de la carrière.
 
-# 
+# 21
 
 « En outre, est affiliée obligatoirement à l’assurance vieillesse du régime général de sécurité sociale, pour autant qu’elle n’exerce aucune activité professionnelle ou seulement une activité à temps partiel, la personne et, pour un couple, l’un ou l’autre de ses membres :
 
-# 
+# 22
 
 « 1° Ayant la charge d’un enfant handicapé qui n’est pas admis dans un internat, dont l’incapacité permanente est au moins égale à un taux fixé par décret et qui n’a pas atteint l’âge limite d’attribution de l’allocation d’éducation de l’enfant handicapé mentionnée à l’article L. 541-1, ou pour lequel elle est éligible au complément de cette allocation prévu au deuxième alinéa du même article ;
 
-# 
+# 23
 
 « 2° Ou apportant son aide à une personne adulte handicapée dont la commission prévue à l’article L. 146-9 du code de l’action sociale et des familles reconnaît, selon des modalités définies par décret, que l’état nécessite une assistance ou une présence et dont le taux d’incapacité permanente est au moins égal au taux mentionné au 1°, et qui est, pour le bénéficiaire, une des personnes mentionnées aux 1° à 9° de l’article L. 3142-16 du code de travail.
 
-# 
+# 24
 
 « Le financement de l’assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. La Caisse nationale de solidarité pour l’autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux deuxième à septième alinéas » ;
 
-# 
+# 25
 
 #### 6° A l’article L. 742-1, la référence : « L. 381-1 » est remplacée par la référence : « L. 381-2 » ;
 
-# 
+# 26
 
 #### 7° Le chapitre 3 du titre V du livre VII est ainsi modifié :
 
-# 
+# 27
 
 a) La sous-section 2 de la section 2 est renommée : « Bénéficiaires du complément familial, de la prestation d’accueil du jeune enfant – Parents d’enfants malades ou en situation de handicap – Aidants de personnes en situation de handicap ou en perte d’autonomie » ;
 
 <!-- p. 62 -->
 <!-- entete-page: – 62 – -->
 
-# 
+# 28
 
 #### b) A l’article L. 753-6, les mots : « qui ont la charge d’un enfant, d’un adulte handicapé ou d’une personne âgée dépendante, ou » et les mots : « ou de l’allocation journalière de présence parentale » sont supprimés ;
 
-# 
+# 29
 
 #### c) Après l’article L. 753-6, il est ajouté un nouvel article L. 753-6-1 ainsi rédigé :
 
-# 
+# 30
 
 #### « Art. L. 753-6-1. – L’article L. 381-2 est applicable aux personnes résidant dans les collectivités mentionnées à l’article L. 751-1. »
 
-# 
+# 31
 
 #### II. – À l’article L. 732-54-1 du code rural et de la pêche maritime, les mots : « de l’article L. 381-1 » sont remplacés par les mots : « des articles L. 381-1 et L. 381-2 ».
 
-# 
+# 32
 
 #### III. – Les dispositions du présent article, à l’exception du 2° du I, entrent en vigueur à des dates fixées par décret et au plus tard le 1er septembre 2023.
 
-# 
+# 33
 
 #### Le 2° du I est applicable à compter du 1er janvier 2023.
 
@@ -2333,164 +2333,164 @@ Avec 40 000 nouveaux bénéficiaires liés à ces élargissements, ce sont ainsi
 
 #### Article 13
 
-# 
+# 1
 
 #### I. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 2
 
 #### 1° Au IV de l’article L. 161-17 :
 
-# 
+# 3
 
 a) A la dernière phrase, les mots : « L. 351-15 et L. 241-3-1 » sont remplacés par les mots : « L. 161-22-1-5 et L. 241-3-1 du présent code, ainsi qu’aux articles L. 11 bis et L. 89-1 du code des pensions civiles et militaires de retraite » ;
 
-# 
+# 4
 
 #### b) Il est ajouté une phrase ainsi rédigée : « Une simulation de liquidation partielle dans le cadre d’une retraite progressive est jointe à cette estimation. » ;
 
-# 
+# 5
 
 #### 2° Le paragraphe 3 de la sous-section 4 de la section 1 du chapitre Ier du titre VI du livre Ier comporte trois sous-paragraphes :
 
 <!-- p. 64 -->
 <!-- entete-page: – 64 – -->
 
-# 
+# 6
 
 a) Le sous-paragraphe 1 est intitulé : « Cumul d’une activité professionnelle et d’une retraite ». Il comprend les articles L. 161-22, L. 161-22-1 résultant du 5° du présent I, et les articles L. 161-22-1-1, L. 161-22-1-2, L. 161-22-1-3 et L. 161-22-1-4 résultant du 6° du même I ;
 
-# 
+# 7
 
 #### b) Le sous-paragraphe 2 est intitulé : « Retraite progressive ». Il comprend les articles L. 161-22-1-5, L. 161-22-1-6, L. 161-22-1-7, L. 161-22-1-8 et L. 161-22-1-9 résultant du 7° du présent I ;
 
-# 
+# 8
 
 #### c) Le sous-paragraphe 3 est intitulé : « Remboursement des cotisations d’assurance vieillesse ». Il comprend l’article L. 161-22-2 ;
 
-# 
+# 9
 
 #### 3° A l’article L. 161-22 :
 
-# 
+# 10
 
 a) Au premier alinéa, après les mots : « est subordonné », sont insérés les mots : « , pour les assurés exerçant une activité salariée », et les mots : « ou, pour les assurés exerçant une activité non salariée relevant du ou desdits régimes, à la cessation de cette activité » sont supprimés ;
 
-# 
+# 11
 
 #### b) Au deuxième alinéa, après les mots : « sécurité sociale », sont insérés les mots : « au titre du 1° de l’article L. 200-1, à l’exception des activités relevant de l’article L. 611-1 » ;
 
-# 
+# 12
 
 #### c) Au 6°, les mots : « à l’article L. 811-2 » sont remplacés par les mots : « aux articles L. 6522-2, L. 6523-3 et L. 6523-4 » ;
 
-# 
+# 13
 
 #### d) L’antépénultième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 14
 
 #### « 9° Activité donnant lieu à la perception des indemnités mentionnées à l’article L. 382-31. » ;
 
-# 
+# 15
 
 #### e) A l’avant-dernier alinéa :
 
-# 
+# 16
 
 #### – les mots : « premier alinéa » sont remplacés par les mots : « présent article » ;
 
-# 
+# 17
 
 #### – les mots : « le bénéfice » sont remplacés par les mots : « ou qui bénéficie » ;
 
-# 
+# 18
 
 #### – la référence : « L. 351-15 » est remplacée par la référence : « L. 161-22-1-5 » ;
 
-# 
+# 19
 
 #### 4° L’article L. 161-22-1 A est abrogé ;
 
-# 
+# 20
 
 #### 5° L’article L. 161-22-1 est remplacé par les dispositions suivantes :
 
 <!-- p. 65 -->
 <!-- entete-page: – 65 – -->
 
-# 
+# 21
 
 « Art. L. 161-22-1. – La reprise ou la poursuite d’une activité par le bénéficiaire d’une pension de vieillesse personnelle servie par un régime de retraite de base légalement obligatoire n’ouvre droit à aucun avantage de vieillesse, de droit direct ou dérivé, auprès d’aucun régime légal ou rendu légalement obligatoire d’assurance vieillesse, de base ou complémentaire.
 
-# 
+# 22
 
 #### « Les dispositions du premier alinéa ne sont pas opposables :
 
-# 
+# 23
 
 « 1° Aux assurés demandant à bénéficier d’une fraction de pension dans le cadre d’un dispositif de retraite progressive prévu par des dispositions législatives ou réglementaires, notamment par celles de l’article L. 161-22-1-5 ;
 
-# 
+# 24
 
 « 2° Aux assurés remplissant les conditions leur permettant de cumuler intégralement le service de leur pension de vieillesse et les revenus tirés de l’exercice d’une activité professionnelle, prévues aux troisième à sixième alinéas de l’article L. 84 du code des pensions civiles et militaires de retraite, ainsi qu’aux quatrième à septième alinéas de l’article L. 161-22, aux troisième à sixième alinéas des articles L. 634-6 et L. 643-6 et à l’article L. 653-7 du présent code, sous réserve que la reprise d’activité, lorsqu’elle a lieu chez le dernier employeur, intervienne au plus tôt six mois après la date d’entrée en jouissance de la pension. »
 
-# 
+# 25
 
 #### 6° Après l’article L. 161-22-1, sont insérés quatre articles ainsi rédigés :
 
-# 
+# 26
 
 « Art. L. 161-22-1-1. – Les assurés mentionnés au 2° de l’article L. 161-22-1 se constituent de nouveaux droits à retraite au titre des régimes de base dans les conditions prévues au présent article, sans préjudice des dispositions ou stipulations régissant les régimes complémentaires auxquels ils sont affiliés. Ces nouveaux droits sont sans incidence sur le montant de la pension de vieillesse résultant de la première liquidation.
 
-# 
+# 27
 
 « La nouvelle pension de vieillesse, résultant de l’exercice d’une activité professionnelle faisant suite à la liquidation d’une première pension, bénéficie du taux plein ou du pourcentage maximal mentionnés à l’article L. 161-17-3.
 
-# 
+# 28
 
 « Seules sont retenues les périodes d’assurance ayant donné lieu à cotisations à la charge de l’assuré, à l’exclusion des périodes correspondant à des versements mentionnés aux articles L. 173-7 et L. 634-2-1 du présent code et au I de l’article 108 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022.
 
 <!-- p. 66 -->
 <!-- entete-page: – 66 – -->
 
-# 
+# 29
 
 #### « Aucune majoration, aucun supplément ni aucun accessoire ne peut être octroyé au titre de cette nouvelle pension et de la pension de droit dérivé qui en est issue.
 
-# 
+# 30
 
 #### « Les articles L. 161-22-2 et L. 173-1 du présent code ne s’appliquent pas à cette nouvelle pension.
 
-# 
+# 31
 
 #### « Le montant de la nouvelle pension liquidée conformément aux alinéas précédents ne peut dépasser un plafond annuel déterminé par décret.
 
-# 
+# 32
 
 « Art. L. 161-22-1-2. – Aucun droit ne peut être acquis dans un régime de retraite de base après la liquidation d’une seconde pension de vieillesse en application des dispositions de l’article L. 161-22-1-1. Si plusieurs pensions sont liquidées simultanément postérieurement à la première liquidation, des droits sont acquis au titre de chacune de ces pensions.
 
-# 
+# 33
 
 « Par dérogation, les dispositions des articles L. 161-22, L. 161-22-1 et celles de l’alinéa précédent ne font pas obstacle à la constitution de droits supplémentaires, dans des conditions prévues par décret en Conseil d’État, au bénéfice :
 
-# 
+# 34
 
 #### « 1° Des assurés relevant du régime mentionné à l’article L. 5551-1 du code des transports ;
 
-# 
+# 35
 
 #### « 2° Des artistes du ballet relevant de la caisse de retraite des personnels de l’Opéra national de Paris ;
 
-# 
+# 36
 
 « 3° Des anciens agents relevant du régime de retraite des mines, d’une des entreprises minières ou ardoisières mentionnées au titre Ier de la loi n° 2004-105 du 3 février 2004 portant création de l’agence nationale pour la garantie des droits des mineurs et diverses dispositions relatives aux mines, lorsque l’entreprise a cessé définitivement son activité ou a été mise en liquidation avant le 31 décembre 2015.
 
-# 
+# 37
 
 « Art. L. 161-22-1-3. – La constitution de nouveaux droits à pension de vieillesse en application du 2° de l’article L. 161-22-1 ne fait pas obstacle à l’attribution des droits ou prestations dont le bénéfice est subordonné, par les dispositions législatives et réglementaires qui les régissent, à la liquidation des droits à retraite.
 
-# 
+# 38
 
 « Art. L. 161-22-1-4. – Les plafonds prévus à l’article L. 85 du code des pensions civiles et militaires de retraite, au deuxième alinéa de l’article L. 161-22 et au premier alinéa des articles L. 634-6 et L. 643-6 du présent code et le délai de reprise d’activité prévu au deuxième alinéa de l’article
 
@@ -2499,512 +2499,512 @@ a) Au premier alinéa, après les mots : « est subordonné », sont insérés l
 
 L. 161-22 et au troisième alinéa de l’article L. 161-22-1 peuvent être suspendus par décret pour une durée qui ne peut excéder un an et qui peut être renouvelée pour une durée ne pouvant excéder six mois, lorsque des circonstances exceptionnelles nécessitent, en urgence, la poursuite ou la reprise d’activités par des assurés susceptibles de les exercer. Ce décret précise les catégories d’activités et d’assurés concernés par les dérogations. Il peut prévoir l’application rétroactive de la suspension des plafonds concernés, dans la limite d’un mois avant la date de sa publication.
 
-# 
+# 39
 
 « Le décret peut le cas échéant suspendre, dans les mêmes conditions, les règles de plafond ou de délai minimal de reprise d’activité, analogues à celles mentionnées au premier alinéa, prévues par les dispositions ou stipulations régissant les régimes complémentaires de retraite.
 
-# 
+# 40
 
 #### « Les dispositions de l’alinéa précédent sont d’ordre public. » ;
 
-# 
+# 41
 
 #### 7° Au sous-paragraphe 2 du paragraphe 3 de la sous-section 4 de la section 1 du chapitre Ier du titre VI du livre Ier, il est créé cinq articles ainsi rédigés :
 
-# 
+# 42
 
 « Art. L. 161-22-1-5. – Le bénéfice d’une retraite progressive est accordé, à condition d’avoir atteint un âge inférieur à celui mentionné à l’article L. 161-17-2 et déterminé par décret et de justifier d’une durée d’assurance et de périodes reconnues équivalentes fixées par décret en Conseil d’État, à :
 
-# 
+# 43
 
 « 1° L’assuré qui exerce une activité salariée à temps partiel ou à temps réduit par rapport à la durée maximale légale ou conventionnelle exprimée en jours ou en demi-journées, et qui justifie d’une quotité de temps de travail comprise entre deux limites définies par décret en Conseil d’État ;
 
-# 
+# 44
 
 « 2° L’assuré exerçant une activité salariée ou non salariée qui, n’étant pas assujetti à une durée d’activité définie par un employeur, exerce à titre exclusif une activité lui procurant un revenu minimal et donnant lieu à diminution des revenus professionnels ;
 
-# 
+# 45
 
 #### « 3° L’assuré exerçant à titre exclusif une activité de chef d’exploitation ou d’entreprise agricole qui s’engage dans la cessation progressive de son activité.
 
-# 
+# 46
 
 #### « Les conditions de revenu minimal et de diminution des revenus professionnels mentionnées au 2° ainsi que la condition de cessation progressive d’activité agricole mentionnée au 3° sont déterminées par décret.
 
 <!-- p. 68 -->
 <!-- entete-page: – 68 – -->
 
-# 
+# 47
 
 #### « Le bénéfice de la retraite progressive entraîne la liquidation provisoire et le service d’une même fraction de pension dans tous les régimes de retraite de base légalement obligatoires.
 
-# 
+# 48
 
 « La fraction de retraite servie varie, dans des conditions fixées par voie réglementaire, en fonction de la durée du travail à temps partiel ou à temps réduit par rapport à la durée maximale légale ou conventionnelle, en fonction de la diminution des revenus professionnels ou de la réduction de l’activité agricole. En cas de modification du temps de travail, des revenus professionnels ou de l’activité agricole conservée, cette fraction de retraite est modifiée au terme d’un délai déterminé par voie réglementaire.
 
-# 
+# 49
 
 « Les majorations de pension mentionnées au premier alinéa de l’article L. 351-10 et à l’article L. 351-12 du présent code et à l’article L. 732-54-2 du code rural et de la pêche maritime sont attribuées lors de la liquidation provisoire si les conditions en sont remplies ou, si elles ne le sont pas, lors de la liquidation ultérieure de la pension complète si les conditions en sont remplies à cette date. Lorsqu’elles sont attribuées lors de la liquidation provisoire, elles sont révisées lors de la liquidation de la pension complète.
 
-# 
+# 50
 
 « Les modalités d’application du présent article aux assurés exerçant des activités à temps partiel, ou des activités à temps réduit par rapport à la durée maximale légale ou conventionnelle, auprès de plusieurs employeurs, sont précisées par voie réglementaire.
 
-# 
+# 51
 
 #### « L’assuré est informé des conditions d’application de l’article L. 241-3-1 du présent code.
 
-# 
+# 52
 
 #### « Art. L. 161-22-1-6. – Les dispositions du présent sous-paragraphe sont applicables, sans que la condition d’exercice à temps partiel ne leur soit opposable :
 
-# 
+# 53
 
 #### « 1° Aux agents contractuels de la fonction publique exerçant leur activité à titre exclusif dans le cadre d’un service à temps incomplet ou d’un ou plusieurs emplois à temps non complet ;
 
-# 
+# 54
 
 #### « 2° Aux fonctionnaires occupant à titre exclusif un ou plusieurs emplois permanents à temps non complet mentionnés aux articles L. 613-6 et L. 613-10 du code général de la fonction publique.
 
-# 
+# 55
 
 #### « Les agents mentionnés au 1° et au 2° occupant plusieurs emplois à temps non complet bénéficient de la retraite progressive sous réserve que leur durée totale de travail n’excède pas un pourcentage, fixé par décret, de la durée annuelle mentionnée au second alinéa de l’article L. 611-1 du même code.
 
 <!-- p. 69 -->
 <!-- entete-page: – 69 – -->
 
-# 
+# 56
 
 « Art. L. 161-22-1-7. – Le service de la fraction de pension est remplacé par le service de la pension complète, à la demande de l’assuré, lorsque celui-ci en remplit les conditions d’attribution. La pension complète est liquidée en tenant compte du montant de la pension initiale et de la durée d’assurance accomplie depuis son entrée en jouissance, dans des conditions fixées par décret.
 
-# 
+# 57
 
 #### « Le bénéfice de la retraite progressive ne peut pas être à nouveau demandé.
 
-# 
+# 58
 
 « Art. L. 161-22-1-8. – Le service de la fraction de pension est supprimé à titre définitif, sans possibilité de présenter une nouvelle demande tendant au bénéfice de la retraite progressive, lorsque l’assuré reprend une activité à temps complet ou lorsque le revenu tiré de l’activité professionnelle atteint ou excède le montant de revenu professionnel perçu antérieurement au service de la fraction de pension, ou lorsque les conditions de la cessation d’activité agricole ne sont pas respectées.
 
-# 
+# 59
 
 #### « Le service de la fraction de pension est suspendu lorsque, en dehors des cas mentionnés au premier alinéa, les conditions pour en bénéficier ne sont plus réunies.
 
-# 
+# 60
 
 « Art. L. 161-22-1-9. – Les dispositions des articles L. 341-15 et L. 341-16 ne font pas obstacle à la substitution de la fraction de pension de vieillesse prévue à l’article L. 161-22-1-5 à la pension d’invalidité de l’assuré lorsqu’il atteint l’âge mentionné à l’article L. 351-1-5. »
 
-# 
+# 61
 
 #### 8° L’article L. 323-2 est complété par un alinéa ainsi rédigé :
 
-# 
+# 62
 
 #### « Les dispositions du premier alinéa ne sont pas applicables aux personnes mentionnées à l’article L. 161-22-1-5 du présent code et à l’article L. 732-29 du code rural et de la pêche maritime. »
 
-# 
+# 63
 
 #### 9° Au premier alinéa de l’article L. 341-14-1 :
 
-# 
+# 64
 
 #### a) Avant la référence : « L. 351-1-1 », sont insérés les mots : « L. 161-22-1-5, » ;
 
-# 
+# 65
 
 #### b) A sa première occurrence, la référence : « L. 351-15 » est supprimée et, à ses deuxième et troisième occurrences, cette même référence est remplacée par la référence : « L. 161-22-1-5 » ;
 
 <!-- p. 70 -->
 <!-- entete-page: – 70 – -->
 
-# 
+# 66
 
 #### 10° Dans la section 5 du chapitre Ier du titre IV du livre III, après l’article L. 341-14-1, est ajouté un article ainsi rédigé :
 
-# 
+# 67
 
 « Art. L. 341-14-2. – La pension ou la solde de réforme servis en application des articles L. 6 et L. 7 du code des pensions civiles et militaires de retraite peuvent être cumulés avec la pension d’invalidité prévue à l’article L. 341-1 du présent code jusqu’à un seuil et dans des conditions déterminées par décret en Conseil d’État. » ;
 
-# 
+# 68
 
 #### 11° L’article L. 341-16 est complété par un alinéa ainsi rédigé :
 
-# 
+# 69
 
 « En cas de reprise ou de poursuite d’activité ouvrant droit à une nouvelle pension de retraite, la demande de retraite mentionnée aux premier et deuxième alinéas est celle effectuée lors de la première liquidation de la retraite. » ;
 
-# 
+# 70
 
 #### 12° Au premier alinéa de l’article L. 341-17, les mots : « avant-dernier et dernier » sont remplacés par les mots : « troisième et quatrième » ;
 
-# 
+# 71
 
 #### 13° Le premier alinéa de l’article L. 342-1 est complété par une phrase ainsi rédigée :
 
-# 
+# 72
 
 « Lorsque l’assuré était retraité et, à la suite d’une reprise ou poursuite d’activité dans les conditions prévues au 2° de l’article L. 161-22-1, titulaire de droits à une nouvelle pension de retraite, ceux-ci ouvrent droit à pension de veuve ou de veuf dans les mêmes conditions. » ;
 
-# 
+# 73
 
 #### 14° La section 10 du chapitre Ier du titre V du livre III est abrogée ;
 
-# 
+# 74
 
 #### 15° Le premier alinéa de l’article L. 353-1 est complété par une phrase ainsi rédigée :
 
-# 
+# 75
 
 « Lorsque, à la suite d’une reprise ou poursuite d’activité dans les conditions prévues au 2° de l’article L. 161-22-1, l’assuré était titulaire de droits à une nouvelle pension de retraite, ceux-ci ouvrent droit à pension de réversion dans les mêmes conditions. » ;
 
-# 
+# 76
 
 #### 16° L’article L. 634-3-1 est abrogé ;
 
-# 
+# 77
 
 #### 17° A l’article L. 634-6 :
 
-# 
+# 78
 
 #### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 79
 
 #### « Les revenus procurés par une activité indépendante relevant du champ de l’article L. 631-1 peuvent être cumulés avec une pension de retraite relevant du même champ, sous réserve qu’ils soient inférieurs à des seuils adaptés selon les zones géographiques concernées et déterminés dans des conditions fixées par décret. »
 
 <!-- p. 71 -->
 <!-- entete-page: – 71 – -->
 
-# 
+# 80
 
 #### b) Au deuxième alinéa, après le mot : « reprend », sont insérés les mots : « ou poursuit » ;
 
-# 
+# 81
 
 #### c) Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 82
 
 « Les dispositions de l’article L. 161-22 et du présent article ne sont pas opposables à l’assuré qui demande ou qui bénéficie de sa pension au titre de l’article L. 161-22-1-5 du présent code, de l’article L. 732-29 du code rural et de la pêche maritime et de l’article L. 89-1 du code des pensions civiles et militaires de retraite » ;
 
-# 
+# 83
 
 #### 18° A l’article L. 643-6 :
 
-# 
+# 84
 
 #### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 85
 
 « Les revenus procurés par une activité relevant du régime d’assurance vieillesse des professions libérales peuvent être cumulés avec une pension de retraite relevant du même champ, sous réserve qu’ils soient inférieurs à un seuil déterminé dans des conditions fixées par décret. » ;
 
-# 
+# 86
 
 #### b) Au deuxième alinéa, après le mot : « reprend », sont insérés les mots : « ou poursuit » ;
 
-# 
+# 87
 
 #### c) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 88
 
 « Les dispositions du premier alinéa de l’article L. 161-22 et du présent article ne sont pas opposables à l’assuré qui demande le bénéfice ou qui bénéficie de sa pension au titre de l’article L. 161-22-1-5 du présent code, de l’article L. 732-29 du code rural et de la pêche maritime et de l’article L. 89-1 du code des pensions civiles et militaires de retraite. »
 
-# 
+# 89
 
 #### II. – Le code des pensions civiles et militaires de retraite est ainsi modifié :
 
-# 
+# 90
 
 1° Au neuvième alinéa de l’article L. 5, les mots : « en application de l’article 37 de la loi n° 84-16 du 11 janvier 1984 précitée, de l’article 60 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et de l’article 46 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière » sont supprimés ;
 
 <!-- p. 72 -->
 <!-- entete-page: – 72 – -->
 
-# 
+# 91
 
 #### 2° Au 1° de l’article L. 11 :
 
-# 
+# 92
 
 a) Les mots : « ont été autorisés à accomplir un service à temps partiel dans les conditions prévues à l’article 37 de la loi n° 84-16 du 11 janvier 1984 précitée » sont remplacés par les mots : « ont accompli un service à temps partiel » ;
 
-# 
+# 93
 
 #### b) Sont ajoutés six alinéas ainsi rédigés :
 
-# 
+# 94
 
 #### « Toutefois, est pris en compte comme du temps plein :
 
-# 
+# 95
 
 #### « – le temps partiel de droit pour élever un enfant mentionné à l’article L. 9 ;
 
-# 
+# 96
 
 #### « – le temps partiel exercé dans le cadre du congé de présence parentale mentionné à l’article L. 9 ;
 
-# 
+# 97
 
 #### « – le cas échéant, dans les conditions prévues par les textes qui le prévoient, le temps partiel accordé sur le fondement du 2° de l’article L. 9 ;
 
-# 
+# 98
 
 #### « – le temps partiel exercé dans le cadre du congé de proche aidant mentionné à l’article L. 634-2 du code général de la fonction publique ;
 
-# 
+# 99
 
 #### « – le temps partiel thérapeutique mentionné à l’article L. 823-1 de ce même code. » ;
 
-# 
+# 1100
 
 #### 3° Au dernier alinéa du I de l’article L. 14, les mots : « telles que définies à l’article L. 5 » sont supprimés ;
 
-# 
+# 1101
 
 #### 4° Le premier alinéa de l’article L. 38 est complété par une phrase ainsi rédigée :
 
-# 
+# 1102
 
 « Lorsque, à la suite d’une reprise ou poursuite d’activité dans les conditions prévues au 2° de l’article L. 161-22-1, l’assuré était titulaire de droits à une nouvelle pension de retraite, ceux-ci ouvrent droit à pension de réversion dans les mêmes conditions. » ;
 
-# 
+# 1103
 
 #### 5° A l’article L. 84 :
 
-# 
+# 1104
 
 #### a) Au premier alinéa, les mots : « Par dérogation, les articles L. 161-22 et L. 161-22-1 A » sont remplacés par les mots : « Les articles L. 161-22, L. 161-22-1, L. 161-22-1-1 et L. 161-22-1-2 » ;
 
-# 
+# 1105
 
 #### b) Le deuxième alinéa est complété par les mots : « et à l’article L. 161-22-1-1 du code de la sécurité sociale » ;
 
 <!-- p. 73 -->
 <!-- entete-page: – 73 – -->
 
-# 
+# 1106
 
 #### c) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 1107
 
 « Les dispositions des articles L. 84 à L. 86-1 ne sont pas applicables à l’assuré qui demande ou bénéficie d’une pension au titre de l’article L. 89-1 du présent code et des articles L. 161-22-1-5 et L. 161-22-1-9 du code de la sécurité sociale. » ;
 
-# 
+# 1108
 
 #### 6° Le titre III du livre II est complété par un chapitre V ainsi rédigé :
 
-#  
+# 1109 1110
 
 ###### « CHAPITRE V
 
 #### « Retraite progressive
 
-# 
+# 1111
 
 « Art. L. 89-1. – Par dérogation à l’article L. 26, une pension partielle est servie, à sa demande, au fonctionnaire qui exerce à titre exclusif son activité à temps partiel dans les conditions prévues au chapitre II du titre Ier du livre VI du code général de la fonction publique dès lors qu’il :
 
-# 
+# 1112
 
 #### « 1° A atteint l’âge fixé au premier alinéa de l’article L.161-22-1-5 du code de la sécurité sociale ;
 
-# 
+# 1113
 
 #### « 2° Justifie d’une durée d’assurance mentionnée à l’article L. 14 du présent code égale à celle fixée au même premier alinéa de l’article L. 161-22-1-5 du code de la sécurité sociale.
 
-# 
+# 1114
 
 #### « Le bénéfice de la pension partielle entraîne l’application des dispositions du sixième alinéa de cet article L. 161-22-1-5, dont les autres dispositions ne sont pas applicables.
 
-# 
+# 1115
 
 « La pension partielle est liquidée selon les conditions et modalités de calcul applicables à sa date d’effet. Le montant servi varie en fonction de à la quotité de travail à temps partiel effectuée. En cas d’évolution de cette quotité, le montant de pension partiel servi est modifié.
 
-# 
+# 1116
 
 « Le montant garanti de pension mentionné à l’article L. 17 du présent code et la majoration de pension mentionnée à l’article L. 18 sont attribués lors de la liquidation partielle si les conditions en sont remplies ou, si elles ne le sont pas, lors de la liquidation ultérieure de la pension complète, si les conditions en sont remplies à cette date. Lorsqu’ils sont attribués lors de la liquidation partielle, ils sont révisés lors de la liquidation de la pension complète.
 
-# 
+# 1117
 
 #### « Les dispositions du présent article sont applicables sans que la condition d’exercice à temps partiel ne leur soit opposable, aux fonctionnaires exerçant leur activité à titre exclusif dans le cadre d’un service à temps incomplet ou d’un ou plusieurs emplois à temps non complet dans les conditions mentionnées aux articles L. 613-5 et L. 613-9 du code général de la fonction publique.
 
 <!-- p. 74 -->
 <!-- entete-page: – 74 – -->
 
-# 
+# 1118
 
 « Lorsqu’ils occupent plusieurs emplois à temps non complet, les fonctionnaires mentionnés à l’alinéa précédent bénéficient de la retraite progressive sous réserve que leur durée totale de travail n’excède pas le pourcentage mentionné au dernier alinéa de l’article L. 161-22-1-6 du code de la sécurité sociale.
 
-# 
+# 1119
 
 « Art. L. 89-2. – La pension complète est liquidée en tenant compte des services accomplis pendant la durée de perception de la pension partielle et du montant de la pension initiale, dans des conditions fixées par voie règlementaire.
 
-# 
+# 1120
 
 #### « Le service de la pension partielle prend fin à titre définitif lorsque la pension complète intervient ou lorsque le fonctionnaire reprend une activité à temps plein ou à temps complet.
 
-# 
+# 1121
 
 #### « Le service de la pension partielle est suspendu lorsque le fonctionnaire, en dehors des cas prévus à l’alinéa précédent, ne réunit plus les conditions pour en bénéficier. »
 
-# 
+# 1122
 
 #### III. – Le code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 1123
 
 #### 1° L’article L. 732-29 est remplacé par les dispositions suivantes :
 
-# 
+# 1124
 
 « Art. L. 732-29. – Les dispositions des articles L. 161-22-1-5, L. 161-22-1-6, L. 161-22-1-7, L. 161-22-1-8 et L. 161-22-1-9 du code de la sécurité sociale sont applicables aux assurés relevant du régime des personnes non salariées des professions agricoles. » ;
 
-# 
+# 1125
 
 #### 2° A l’article L. 732-39 :
 
-# 
+# 1126
 
 #### a) Le premier alinéa est précédé d’un « I. – » ;
 
-# 
+# 1127
 
 #### b) Au deuxième alinéa, les mots : « le régime d’assurance vieillesse des personnes non salariées des professions agricoles » sont remplacés par les mots : « un régime d’assurance vieillesse de base » ;
 
-# 
+# 1128
 
 #### c) Au troisième alinéa :
 
-# 
+# 1129
 
 #### – l’alinéa est précédé d’un « II. – » ;
 
 <!-- p. 75 -->
 <!-- entete-page: – 75 – -->
 
-# 
+# 1130
 
 #### – les mots : « des alinéas précédents » sont remplacés par les mots : « du I » ;
 
-# 
+# 1131
 
 #### – le mot : « premier » est remplacé par le mot : « deuxième » ;
 
-# 
+# 1132
 
 #### d) Au quatrième alinéa :
 
-# 
+# 1133
 
 #### – l’alinéa est précédé d’un « III. – » ;
 
-# 
+# 1134
 
 #### – les mots : « aux deux premiers alinéas » sont remplacés par les mots : « au I » ;
 
-# 
+# 1135
 
 #### e) Au septième alinéa, les mots : « aux deux premiers alinéas » sont remplacés par les mots : « au I » ;
 
-# 
+# 1136
 
 #### f) Au neuvième alinéa :
 
-# 
+# 1137
 
 #### – l’alinéa est précédé d’un « IV. – » ;
 
-# 
+# 1138
 
 #### – le mot : « Elles » est remplacé par les mots : « Les dispositions du I » ;
 
-# 
+# 1139
 
 #### – les mots : « et 7° » sont remplacés par les mots : « ,7° et 9 » ;
 
-# 
+# 1140
 
 #### g) Le dixième alinéa est précédé d’un « V. – » ;
 
-# 
+# 1141
 
 #### h) Le onzième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 1142
 
 « Les dispositions du présent article ne sont pas applicables à l’assuré qui demande ou qui bénéficie d’une pension au titre de l’article L. 732-29 du présent code, de l’article L. 89-1 du code des pensions civiles et militaires de retraite et de l’article L. 161-22-1-5 du code de la sécurité sociale. » ;
 
-# 
+# 1143
 
 #### i) Il est ajouté un VI ainsi rédigé :
 
-# 
+# 1144
 
 « VI. – L’article L. 161-22 du code de la sécurité sociale n’est pas applicable aux personnes relevant du présent article. La poursuite ou la reprise d’une activité par les personnes mentionnées au III et, sous réserve du respect des conditions prévues aux quatrième et cinquième alinéas du III, par les personnes mentionnées au IV, donne lieu à la constitution de nouveaux droits à pension dans les conditions prévues à l’article L. 161-22-1-1 du code de la sécurité sociale. » ;
 
-# 
+# 1145
 
 #### 3° A l’article L. 732-40 :
 
 <!-- p. 76 -->
 <!-- entete-page: – 76 – -->
 
-# 
+# 1146
 
 #### a) Après les mots : « régime obligatoire », sont ajoutés les mots : « dans les conditions prévues à l’article L. 161-22-1-1 du code de la sécurité sociale » ;
 
-# 
+# 1147
 
 #### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 1148
 
 #### « Les dispositions de l’article L. 161-22 du code de la sécurité sociale ne sont pas applicables aux assurés mentionnés à l’alinéa précédent. »
 
-# 
+# 1149
 
 #### 4° Le premier alinéa de l’article L. 732-41 est complété par une phrase ainsi rédigée :
 
-# 
+# 1150
 
 « Lorsque, à la suite d’une reprise ou poursuite d’activité dans les conditions prévues au 2° de l’article L. 161-22-1 du code de la sécurité sociale, l’assuré était titulaire d’une nouvelle pension de retraite, celle-ci ouvre droit à pension de réversion dans les mêmes conditions. »
 
-# 
+# 1151
 
 #### IV. – L’article L. 5552-21 du code des transports est remplacé par les dispositions suivantes :
 
-# 
+# 1152
 
 « Art. L. 5552-21. – L’article L. 161-22-1 du code de la sécurité sociale est applicable à toute reprise d’activité entrainant affiliation au régime d’assurance vieillesse des marins, sauf dans les cas mentionnés aux articles L. 5552-7 et L. 5552-10 du présent code. »
 
-# 
+# 1153
 
 #### V. – Le code du travail est ainsi modifié :
 
-# 
+# 1154
 
 #### 1° L’article L. 1237-7 est complété par un alinéa ainsi rédigé :
 
-# 
+# 1155
 
 #### « Chaque salarié ne peut bénéficier que d’une seule indemnité de départ ou de mise à la retraite. L’indemnité est attribuée lors de la première liquidation complète de la retraite. » ;
 
-# 
+# 1156
 
 #### 2° L’article L. 1237-9 est complété par un alinéa ainsi rédigé :
 
-# 
+# 1157
 
 #### « Chaque salarié ne peut bénéficier que d’une seule indemnité de départ ou de mise à la retraite. L’indemnité est attribuée lors de la première liquidation complète de la retraite. » ;
 
-# 
+# 1158
 
 #### 3° Après l’article L. 3121-60, il est inséré un article ainsi rédigé :
 
-# 
+# 1159
 
 « Art. L. 3121-60-1. – Lorsqu’un salarié ayant conclu une convention de forfait en jours et ayant atteint l’âge prévu au premier alinéa de l’article L. 161-22-1-5 du code de la sécurité sociale demande à travailler à temps réduit par rapport à la durée maximale légale ou conventionnelle exprimée
 
@@ -3013,90 +3013,90 @@ a) Les mots : « ont été autorisés à accomplir un service à temps partiel d
 
 #### en jours, il adresse sa demande dans des conditions fixées par décret à l’employeur. A défaut de réponse dans un délai de deux mois à compter de la réception de la demande, l’accord de l’employeur est réputé acquis.
 
-# 
+# 1160
 
 #### « Le refus de l’employeur est justifié par l’incompatibilité de la durée souhaitée par le salarié avec l’activité économique de l’entreprise. » ;
 
-# 
+# 1161
 
 #### 4° Après l’article L. 3123-4, il est inséré un article ainsi rédigé :
 
-# 
+# 1162
 
 « Art. L. 3123-4-1. – Lorsqu’un salarié ayant atteint l’âge prévu au premier alinéa de l’article L. 161-22-1-5 du code de la sécurité sociale demande à travailler à temps partiel, il adresse sa demande dans des conditions fixées par décret à l’employeur. A défaut de réponse dans un délai de deux mois à compter de la réception de la demande, l’accord de l’employeur est réputé acquis.
 
-# 
+# 1163
 
 #### « Le refus de l’employeur est justifié par l’incompatibilité de la durée souhaitée par le salarié avec l’activité économique de l’entreprise. » ;
 
-# 
+# 1164
 
 #### 5° Avant le dernier alinéa de l’article L. 3123-7, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 1165
 
 #### « Une durée de travail inférieure à celle prévue au premier alinéa peut être fixée, à sa demande, au bénéfice du salarié ayant atteint l’âge prévu au premier alinéa de l’article L. 61-22-1-5 du code de la sécurité sociale. » ;
 
-# 
+# 1166
 
 6° Au 2° de l’article L. 5312-1, après les mots : « promotion professionnelle », sont insérés les mots : « , participer à leur information sur les dispositifs de transition entre emploi et retraite, notamment sur celui prévu à l’article L. 161-22-1-5 du code de la sécurité sociale ».
 
-# 
+# 1167
 
 VI. – Les articles L. 84 à L. 86-1 et L. 89-1 et L. 89-2 du code des pensions civiles et militaires de retraite, dans leur rédaction issue du présent article, sont applicables aux assurés relevant de la Caisse nationale de retraites des agents des collectivités locales ainsi qu’à ceux relevant du régime des pensions des ouvriers des établissements industriels de l’État, dans des conditions déterminées par décret en Conseil d’État.
 
-# 
+# 1168
 
 #### VII. – Le I de l’article 11 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat est remplacé par les dispositions suivantes :
 
-# 
+# 1169
 
 #### « I. – Les indemnités mentionnées à l’article L. 382-31 du code de la sécurité sociale acquises postérieurement à la liquidation complète d’une pension de vieillesse ouvrent droit à une nouvelle pension de retraite, de droit direct ou dérivé, dans le régime prévu à l’article L. 921-2-1 du même code. ».
 
 <!-- p. 78 -->
 <!-- entete-page: – 78 – -->
 
-# 
+# 1170
 
 VIII. – L’article 20-8-5 de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l’amélioration de la santé publique, à l’assurance maladie, maternité, invalidité, décès et autonomie, au financement de la sécurité sociale à Mayotte et à la caisse de sécurité sociale de Mayotte est complété par un alinéa ainsi rédigé :
 
-# 
+# 1171
 
 #### « En cas de reprise ou de poursuite d’activité ouvrant droit à une nouvelle pension de retraite, la pension de retraite mentionnée à l’alinéa précédent est celle résultant de la première liquidation de la retraite. »
 
-# 
+# 1172
 
 #### IX. – L’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte est ainsi modifiée :
 
-# 
+# 1173
 
 1° Au 2° de l’article 11-2, les mots : « la référence à l’article L. 241-3-1 est supprimée » sont remplacés par les mots : « les mots : ", L. 161-22-1-5 et L. 241-3-1 du présent code, ainsi qu’à l’article L. 11 bis du code des pensions civiles et militaires de retraite " sont remplacés par les mots : "et L. 161-22-1-5 du présent code" » ;
 
-# 
+# 1174
 
 #### 2° A l’article 14-1 :
 
-# 
+# 1175
 
 a) Les références : « L. 161-22, L. 161-22-1 A, L. 161-17-1-1, L. 161-17-1-2, L. 351-15 et L. 351-16 » sont remplacées par les références : « L. 161-17-1-1, L. 161-17-1-2 et L. 161-22 à L. 161-22-1-9 » et sont ajoutés les mots : « sous réserve des adaptations suivantes : « ;
 
-# 
+# 1176
 
 #### b) Sont ajoutés les alinéas suivants :
 
-# 
+# 1177
 
 #### « 1° A l’article L. 161-22 :
 
-# 
+# 1178
 
 #### « a) Au deuxième alinéa, après la référence : “L. 711-1”, sont insérés les mots : “ou, pour les salariés, du régime de retraite de base obligatoire de sécurité sociale applicable aux résidents à Mayotte” ;
 
-# 
+# 1179
 
 #### « b) Au a, les mots : “1° de l’article L. 351-8” sont remplacés par les mots : “second alinéa de l’article 6 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ;
 
-# 
+# 1180
 
 #### « c) Au b, les mots : “premier alinéa de l’article L. 351-1” sont remplacés par les mots : “premier alinéa de l’article 6 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à
 
@@ -3105,43 +3105,43 @@ a) Les références : « L. 161-22, L. 161-22-1 A, L. 161-17-1-1, L. 161-17-1-2,
 
 #### Mayotte” et les mots : “au deuxième alinéa du même article” sont remplacés par les mots : “à la première phrase du premier alinéa de l’article 12 de la même ordonnance” ;
 
-# 
+# 1181
 
 « d) Au septième alinéa, les mots : “à l’article L. 161-17-2” sont remplacés par les mots : “au premier alinéa de l’article 6 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ;
 
-# 
+# 1182
 
 #### « 2° A l’article L. 161-22-1-1 :
 
-# 
+# 1183
 
 « a) Au deuxième alinéa, les mots : “à l’article L. 161-17-3” sont remplacés par les mots : “au premier alinéa de l’article 12 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ;
 
-# 
+# 1184
 
 #### « b) Au troisième alinéa, les mots : “aux articles L. 173-7 et L. 634-2-1 du présent code et au I” sont remplacés par les mots : “au II” ;
 
-# 
+# 1185
 
 #### « c) Le cinquième alinéa est supprimé ;
 
-# 
+# 1186
 
 « 3° A l’article L. 161-22-1-3, les mots : “à l’avant-dernier alinéa de l’article L. 17 et au troisième alinéa de l’article L. 84 du code des pensions civiles et militaires de retraite, au III de l’article L. 732-39, au second alinéa de l’article L. 732-51-1, au dernier alinéa de l’article L. 732-54-1 et au quatrième alinéa du I de l’article L. 732-63 du code rural et de la pêche maritime”, “à l’article L. 351-10-1, au second alinéa de L. 353-6,” et : “et à l’article L. 815-5” sont supprimés ;
 
-# 
+# 1187
 
 #### « 4° A l’article L. 161-22-1-5 :
 
-# 
+# 1188
 
 « a) Au premier alinéa, les mots : “à l’article L. 161-17-2” sont remplacés par les mots : “au premier alinéa de l’article 6 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ;
 
-# 
+# 1189
 
 « b) Au huitième alinéa, les mots : “au premier alinéa de l’article L. 351-10 et à l’article L. 351-12 du présent code et à l’article L. 732-54-2 du code rural et de la pêche maritime” sont remplacés par les mots : “au premier alinéa de l’article 14 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ;
 
-# 
+# 1190
 
 #### « 5° A l’article L. 161-22-1-9, les mots : “Les dispositions des articles L. 341-15 et L. 341-16” sont remplacés par les mots : “Les dispositions de
 
@@ -3150,39 +3150,39 @@ a) Les références : « L. 161-22, L. 161-22-1 A, L. 161-17-1-1, L. 161-17-1-2,
 
 l’article 20-8-5 de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l’amélioration de la santé publique, à l’assurance maladie, maternité, invalidité, décès et autonomie, au financement de la sécurité sociale à Mayotte et à la caisse de sécurité sociale de Mayotte” et les mots : “à l’article L. 161-17-2” sont remplacés par les mots : “au premier alinéa de l’article 6 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” » ;
 
-# 
+# 1191
 
 #### 3° A l’article 23-4, après le I, il est inséré un I bis ainsi rédigé :
 
-# 
+# 1192
 
 #### « I bis. – L’article L. 634-6 du code de la sécurité sociale est applicable aux travailleurs non-salariés mentionnés à l’article 23-1 sous réserve de l’adaptation suivante :
 
-# 
+# 1193
 
 #### « Au premier alinéa, la référence : “L. 631-1” est remplacée par les mots : “23-1 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte” ».
 
-# 
+# 1194
 
 X. – Les dispositions du premier alinéa de l’article L. 323-2 du code de la sécurité sociale ne sont pas applicables aux personnes mentionnées à l’article L. 732-29 du code rural et de la pêche maritime et aux articles L. 351-15 et L. 634-3-1 du code de la sécurité sociale.
 
-# 
+# 1195
 
 XI. – Par dérogation au 2° de l’article L. 161-22-1 du code de la sécurité sociale et à l’article L. 161-22-1-1 du même code, dans leur rédaction issue de la présente loi, les médecins bénéficiaires de l’exonération de cotisation prévue à l’article 13 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023 ne se constituent, au titre des périodes concernées, aucun droit à retraite de base en vue d’une seconde pension.
 
-# 
+# 1196
 
 #### XII. – Les dispositions du présent article entrent en vigueur le 1er septembre 2023, sous réserve des dispositions suivantes :
 
-# 
+# 1197
 
 #### 1° Le premier alinéa de l’article L. 161-22-1-4 du code de la sécurité sociale, dans sa rédaction issue du présent article, entre en vigueur le 1er janvier 2023 ;
 
-# 
+# 1198
 
 #### 2° Le second alinéa de l’article L. 161-22-1-4 du même code, dans sa rédaction issue du présent article ainsi que le VII du présent article entrent en vigueur le lendemain de la publication de la présente loi ;
 
-# 
+# 1199
 
 #### 3° La liquidation des pensions de droit direct ou dérivé intervenant à compter de la date mentionnée au premier alinéa du présent XII prend en
 
@@ -3191,23 +3191,23 @@ XI. – Par dérogation au 2° de l’article L. 161-22-1 du code de la sécurit
 
 compte, le cas échéant, les droits en vue d’une nouvelle pension de vieillesse constitués à partir du 1er janvier 2023 conformément aux dispositions du 2° de l’article L. 161-22-1 et de l’article L. 161-22-1-1 du code de la sécurité sociale, dans leur rédaction issue du présent article ;
 
-# 
+# 2100
 
 4° Les articles L. 732-29 du code rural et de la pêche maritime et les articles L. 351-15, L. 351-16 et L. 634-3-1 du code de la sécurité sociale, dans leur rédaction antérieure à la présente loi, continuent de s’appliquer aux assurés bénéficiaires d’une retraite progressive à la date d’entrée en vigueur du présent article. Toutefois, la liquidation de la pension complète ne peut être obtenue que lorsque ces assurés remplissent les conditions d’âge et de durée d’assurance prévues aux articles L. 161-17-2 et L. 161-17-3 du même code, dans leur rédaction issue de la présente loi ;
 
-# 
+# 2101
 
 #### 5° L’avant-dernier alinéa de l’article L. 3123-7 du code du travail, dans sa rédaction issue du présent article, est applicable aux personnes mentionnées au 4° du présent XII ;
 
-# 
+# 2102
 
 #### 6° Le X du présent article entre en vigueur à compter du premier jour du mois suivant la publication de la présente loi ;
 
-# 
+# 2103
 
 7° Le délai mentionné au 2° de l’article L. 161-22-1 du code de la sécurité sociale, dans sa rédaction issue du présent article, n’est pas applicable aux assurés ayant liquidé leur pension de retraite au plus tard six mois après le lendemain de la publication de la présente loi ;
 
-# 
+# 2104
 
 8° La dernière phrase du premier alinéa de l’article L. 3121-60-1 et la dernière phrase du premier alinéa de l’article L. 3123-4-1 du code du travail ne s’appliquent qu’aux demandes présentées à partir de l’entrée en vigueur du présent article.
 
@@ -3278,14 +3278,14 @@ L’article 5 de la loi du 7 août 2020 relative à la dette sociale et à l’a
 
 #### Article 19
 
-# 
+# 1
 
 #### Pour l’année 2023, les prévisions des charges des organismes concourant au financement des régimes obligatoires de sécurité sociale sont fixées ainsi qu’il suit :
 
 <!-- p. 85 -->
 <!-- entete-page: – 85 – -->
 
-# 
+# 2
 
 ###### (en milliards d’euros)
 
@@ -3316,38 +3316,38 @@ Les dépenses d’assurance-vieillesse des régimes obligatoires de base de séc
 
 #### ANNEXE
 
-# 
+# 1
 
 ###### Rapport décrivant les prévisions de recettes et les objectifs de dépenses par branche des régimes obligatoires de base, les prévisions de recettes et de dépenses des organismes concourant au financement de ces régimes ainsi que l’objectif national des dépenses d’assurance maladie pour les quatre années à venir
 
-# 
+# 2
 
 ###### La présente annexe décrit l’évolution des agrégats de dépenses, de recettes et de soldes de l’ensemble des régimes obligatoires de base de sécurité sociale et du Fonds de solidarité vieillesse (FSV) pour la période 2023-2026.
 
-# 
+# 3
 
 Le solde des régimes obligatoires de base a connu en 2020 sous l’effet des dépenses de crise sanitaire et de la récession qui a suivi, une dégradation sans précédent et a atteint le niveau de - 39,7 milliards d’euros. Il s’est redressé en 2021 à - 24,3 milliards d’euros, sous l’effet de la reprise progressive de l’activité et de l’atténuation graduelle des contraintes sanitaires, et est prévu en 2022 à -18,9 milliards d’euros dans la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023.
 
-# 
+# 4
 
 La reprise de l’activité économique se poursuivrait en 2023, bien qu’en ralentissement après les forts rebonds enregistrés en 2021 et en 2022. Les dépenses liées à la crise sanitaire diminueraient sensiblement cette année, tandis que le contexte de forte inflation conduirait à l’inverse à une hausse des prestations. Au total, ces mouvements conduiraient à une nette diminution du déficit cette année, qui verrait également les premiers effets de la réforme des retraites portée par le présent projet de loi de financement rectificative de la sécurité sociale (I). Les comptes de la sécurité sociale demeureraient toutefois fortement dégradés à moyen terme, sous l’effet de recettes durablement affectées par la crise, d’une hausse des dépenses de la branche Maladie et de la situation des comptes de la branche Vieillesse, les effets de la réforme des retraites se matérialisant seulement progressivement au gré de l’élévation progressive de l’âge de départ à la retraite et l’équilibre global du système de retraite étant en partie assuré par les régimes complémentaires de retraite, hors du champ de la présente annexe. La trajectoire présentée traduirait enfin la mise en œuvre des mesures votées dans la loi de financement de la sécurité sociale pour 2023 (II). La branche Vieillesse serait dans une situation de déficits élevés durant les années à venir, atténués par la montée en charge progressive de la réforme. La branche Maladie présenterait également des déficits élevés, bien que plus réduits, notamment du fait d’un transfert entre la branche Famille et la branche Maladie dès 2023. La branche Famille et la branche Accidents du travail et maladies professionnelles (AT-MP) dégageraient des excédents. Enfin, la nouvelle branche Autonomie présenterait une trajectoire excédentaire à moyen terme, reflétant le surcroît de recettes de la contribution sociale généralisée (CSG) apporté en 2024, lui permettant de financer dans la durée les dépenses prévues dans la loi de financement de la sécurité sociale (LFSS) pour 2023 (III).
 
-# 
+# 5
 
 I. – Le projet de loi de financement rectificative de la sécurité sociale pour 2023 s’inscrit dans un contexte macroéconomique, inchangé par rapport à celui prévu en LFSS 2023, de forte poussée de l’inflation, en lien avec la situation géopolitique et sur les marchés de l’énergie, et de ralentissement marqué de la croissance attendu pour cette année.
 
 <!-- p. 87 -->
 <!-- entete-page: – 87 – -->
 
-# 
+# 6
 
 L’hypothèse de croissance du produit intérieur brut (PIB) retenue est de 1,0 % en 2023, après 2,7 % en 2022. Le rythme d’inflation resterait toujours élevé, à 4,3 % en 2023 au sens de l’indice des prix à la consommation hors tabac (IPCHT), après 5,4 % en 2022. À moyen terme, la croissance effective du PIB serait supérieure à son rythme potentiel de 1,35 % par an et atteindrait 1,6 % en 2024, puis 1,7 % en 2025 et 2026, tandis que l’inflation refluerait pour s’établir à 1,75 % par an à cet horizon. La masse salariale du secteur privé, principal déterminant de la progression des recettes de la sécurité sociale, progresserait de 5,0 % en 2023 avant de revenir progressivement à son rythme tendanciel.
 
-# 
+# 7
 
 ###### Le tableau ci-dessous détaille les principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe :
 
-# 
+# 8
 
 <!-- tableau id=p087-t224 pages=87 -->
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -3365,30 +3365,30 @@ L’hypothèse de croissance du produit intérieur brut (PIB) retenue est de 1,0
 
 ###### ** En moyenne annuelle, incluant les effets en moyenne annuelle de la revalorisation anticipée au 1er juillet 2022 de 4,0 %.
 
-# 
+# 9
 
 La trajectoire présentée dans cette annexe repose sur les mesures votées dans la LFSS pour 2023 ainsi que la réforme des retraites présentée dans le présent projet de loi de financement rectificative de la sécurité sociale. Le solde atteindrait ainsi -7,5 milliards d’euros en 2023.
 
-# 
+# 10
 
 La trajectoire de l’objectif national de dépenses d’assurance maladie (ONDAM) intègre en 2023 une provision de 1 milliard d’euros au titre des dépenses liées à la crise sanitaire. La progression de l’ONDAM hors crise est par ailleurs marquée à partir de 2020 par le « Ségur de la santé ». La progression hors dépenses de crise restera soutenue, à + 3,5 % en 2023, en lien notamment avec la poursuite de la montée en charge du « Ségur » mais également avec la revalorisation de 3,5 % du point d’indice de la fonction publique intervenue en juillet 2022 et la compensation des effets de l’inflation sur les charges des établissements de santé et des établissements et services médico-sociaux (2,2 milliards d’euros d’effet cumulé). La progression tendancielle de l’ONDAM, c’est-à-dire avant mesures d’économies, atteindrait 4,4 % cette année, tenant compte, au-delà des effets liés au contexte d’inflation, de la montée en charge des mesures nouvelles dans ce champ, en ville, à l’hôpital et dans le secteur médico-social, et des économies permises par la maîtrise médicalisée et la lutte contre la fraude. L’atteinte du taux de progression de 3,5 % hors crise sera permise par les mesures de régulation et d’économie, s’élevant à un total de 1,7 milliard d’euros. Dans une perspective pluriannuelle, le taux de progression de l’ONDAM hors crise serait ramené à 2,8 % en 2024, puis à 2,7 % en 2025 et à 2,6 % en 2026.
 
 <!-- p. 88 -->
 <!-- entete-page: – 88 – -->
 
-# 
+# 11
 
 Dans le champ des régimes de base de retraite, la trajectoire intègre les dispositions présentées dans la présente loi, portant une hausse progressive de l’âge d’ouverture des droits (AOD) de soixante-deux à soixante-quatre ans, au rythme d’un trimestre par génération à compter du 1er septembre 2023, et une accélération de la durée d’assurance requise (DAR), au rythme d’un trimestre par génération, contre un trimestre toutes les trois générations jusqu’à présent. La trajectoire intègre également des mesures d’accompagnement et de hausse des minima de pensions. Ces mesures viseront en premier lieu à dispenser de la hausse de l’AOD les personnes inaptes au travail ou reconnues invalides. Elles permettront également aux assurés ayant commencé à travailler précocement de partir plus tôt que l’âge de droit commun avec notamment un renforcement du dispositif « carrières longues », développeront les transitions entre l’activité et la retraite et amélioreront les dispositifs de prévention et de réparation de l’usure professionnelle. Enfin, les minima de pension seront revalorisés pour les nouveaux retraités à partir de 2023 mais également pour ceux déjà partis à la retraite et bénéficiant du minimum contributif. La réforme emporte également des mesures en recettes, avec des hausses des taux des cotisations vieillesse dues par les employeurs publics (CNRACL) et par les employeurs privés, cette hausse étant compensée pour ces derniers par une baisse à due concurrence des cotisations AT-MP. La présente annexe porte sur le champ des régimes obligatoires de base et du FSV à l’horizon 2026, mais la réforme des retraites présentée dans la présente loi de financement rectificative de la sécurité sociale aura des impacts financiers qui monteront en charge au-delà de 2026, ainsi que sur les régimes complémentaires. Le système de retraite pris dans son ensemble retournera ainsi à l’équilibre à l’horizon 2030. Une étude d’impact financière spécifique a été jointe au projet de loi.
 
-# 
+# 12
 
 ###### Dans le champ de la famille, la trajectoire intègre, sur un horizon pluriannuel, la réforme du service public de la petite enfance ainsi que celle du complément de mode de garde et l’augmentation de l’allocation de soutien familial intervenue en novembre 2022.
 
-# 
+# 13
 
 Dans le champ de l’autonomie, elle intègre un plan de recrutements d’aides-soignants et d’infirmiers en établissements d’hébergement pour personnes âgées dépendantes (EHPAD), l’accroissement des moyens consacrés au maintien à domicile avec le développement des services de soins infirmiers à domicile (SSIAD) et la mise en place de temps dédiés au lien social auprès de nos aînés bénéficiant d’un plan d’aide à domicile.
 
-# 
+# 14
 
 Le Haut Conseil des finances publiques (HCFP), dans son avis n° 2023-1 du 18 janvier 2023 relatif au projet de loi de financement rectificative de la sécurité sociale pour 2023, « considère que la prévision de croissance [pour 2023] associée au PLFRSS reste élevée » et que les prévisions d’inflation et de masse salariale sont « un peu basses ».
 
@@ -3397,23 +3397,23 @@ Le Haut Conseil des finances publiques (HCFP), dans son avis n° 2023-1 du 18 ja
 
 ###### S’agissant de la trajectoire des comptes publics et de l’impact de la réforme des retraites sur l’équilibre 2023, il considère que le « coût net estimé à 0,4 Md€ […] est réaliste ».
 
-# 
+# 15
 
 II. – Au-delà du contexte macroéconomique, la trajectoire financière traduit la normalisation progressive de la situation sanitaire et la mise en œuvre des mesures votées en loi de financement de la sécurité sociale pour 2023, ainsi que la réforme du système de retraite présentée dans la présente loi.
 
-# 
+# 16
 
 Comme lors de la crise économique et financière de 2008-2009, la sécurité sociale a joué un rôle majeur d’amortisseur économique et social, tant en matière de prélèvements que de dépenses. Majoritairement proportionnelles au niveau d’activité, les recettes se sont fortement contractées alors que les dépenses se sont maintenues s’agissant des prestations retraites et famille, dont les déterminants ne sont pas affectés par la crise, et ont fortement progressé pour ce qui concerne la branche Maladie.
 
-# 
+# 17
 
 Après un net rebond en 2021, à + 8,0 % sur l’ensemble des régimes obligatoires de base de sécurité sociale (ROBSS) et du FSV pris à périmètre constant, les recettes auraient continué de progresser de + 5,3 % en 2022 selon les prévisions de la loi de financement de la sécurité sociale pour 2023, portées par la progression de l’emploi et des salaires, dans un contexte de forte inflation produisant ses effets au-delà des règles d’indexation automatique du salaire minimum (+ 8,6 % de progression de la masse salariale privée). Dans le même temps, les dépenses ont également été dynamiques mais dans une moindre proportion. Elles progresseraient de 4,1 % en valeur en 2022. En résultante, le déficit des régimes obligatoires de base et du FSV diminuerait à nouveau en 2022, de 5,4 milliards d’euros, et s’établirait à 18,9 milliards d’euros.
 
-# 
+# 18
 
 En 2023, le déficit des régimes obligatoires de base et du FSV atteindrait 7,5 milliards d’euros, en très nette amélioration par rapport à 2022 (11,4 milliards d’euros). Les dépenses ne progresseraient que de 2,0 %, à la faveur d’une diminution des dépenses sous ONDAM du fait de dépenses liées à la crise attendues en net repli, provisionnées à hauteur de 1 milliard d’euros, mais avec une poursuite des effets de l’inflation sur les prestations : à la revalorisation anticipée de 4,0 % de juillet 2022 s’est ainsi ajoutée une revalorisation de 0,8 % au 1er janvier 2023 pour les retraites, et s’ajouterait au 1er avril 2023 pour les autres prestations sociales une revalorisation de 1,7 %. Les recettes croîtraient de 4,0 %, soutenues par la masse salariale du secteur privé.
 
-# 
+# 19
 
 À partir de 2024, les prestations continueraient d’être portées par le contexte d’inflation persistant, mais avec un effet retard moyen d’une année pour les pensions et les autres prestations, alors que les recettes réagiraient davantage au contexte contemporain de l’année. Le ralentissement progressif de l’inflation, au rythme d’un point par an environ (de 4,3 % en 2023 à 2,1 % en 2025), participerait ainsi à une dégradation du solde en 2024 et à nouveau en 2025, malgré une progression maîtrisée de l’ONDAM et la montée en charge progressive de la réforme des retraites. En 2024, le déficit des régimes obligatoires de base et du FSV se creuserait ainsi à 8,9 milliards d’euros, les recettes évoluant de + 4,2 %, légèrement en deçà de la dépense (+ 4,3 %). En 2025, il atteindrait 12,7 milliards d’euros, avec une progression des recettes de + 3,1 %, moindre que celle des dépenses (+ 3,7 %). Le déficit se réduirait à partir de 2026, l’effet du différentiel d’inflation d’une année sur l’autre disparaissant quasiment alors que les effets
 
@@ -3422,35 +3422,35 @@ En 2023, le déficit des régimes obligatoires de base et du FSV atteindrait 7,5
 
 ###### de la réforme des retraites continueraient de monter en charge. Il atteindrait ainsi 12,3 milliards d’euros à cet horizon.
 
-# 
+# 20
 
 ###### III. – D’ici 2026, les branches des régimes obligatoires de base de la sécurité sociale connaîtraient des évolutions différenciées.
 
-# 
+# 21
 
 La branche Maladie, qui connaitrait une nouvelle résorption de son déficit en 2022 avec un solde atteignant -21,9 milliards d’euros, verrait son solde se redresser plus nettement, à -7,2 milliards d’euros en 2023, sous l’effet de dépenses de crise attendues en très nette baisse (1 milliard d’euros provisionnés). L’amélioration du solde serait par ailleurs soutenue par le transfert pérenne du coût des indemnités journalières liées au congé maternité post-natal, de 2 milliards d’euros en 2023.
 
-# 
+# 22
 
 Le projet de loi prévoit un financement du fonds de prévention à l’usure professionnelle en soutien aux employeurs des établissements publics de santé et médico-sociaux. Les effets et le financement de la hausse du taux des cotisations vieillesse CNRACL sont intégrés dans la trajectoire. La branche Maladie verrait son solde s’améliorer continuellement à l’horizon 2026, en raison à la fois de recettes dynamiques et de dépenses évoluant de manière contenue. En 2026, son déficit s’établirait à 3,2 milliards d’euros.
 
-# 
+# 23
 
 La branche Autonomie verrait son solde passer en déficit en 2022, à - 0,4 milliard d’euros, et se creuser à nouveau en 2023, sous l’effet d’un objectif global de dépenses porté respectivement à 5,1 % et à 5,2 % dans les champs des personnes âgées et des personnes handicapées. Il atteindrait - 1,3 milliard d’euros en 2023.
 
-# 
+# 24
 
 À partir de 2024, la branche Autonomie bénéficiera d’une fraction de CSG augmentée de 0,15 point supplémentaire de la part de la CADES, en application de la loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l’autonomie. La Caisse nationale de solidarité pour l’autonomie (CNSA) afficherait alors un excédent de 0,7 milliard d’euros, qui diminuerait par la suite, du fait notamment de 50 000 créations à terme de postes en EHPAD et du financement de temps dédiés au lien social auprès des personnes âgées qui bénéficient d’un plan d’aide à domicile. La branche financera par ailleurs la meilleure prise en compte des trimestres cotisés au titre du congé proche aidant dans le cadre de la présente réforme.
 
-# 
+# 25
 
 S’agissant de la branche Accidents du travail et maladies professionnelles (AT-MP), son excédent passerait à 2,0 milliards d’euros en 2022, puis s’élèverait à 2,2 milliards d’euros en 2023. A partir de 2024, la branche verrait le niveau de ses cotisations baisser au bénéfice de la branche retraite. De plus, elle prendrait en charge de nouvelles dépenses liées à la meilleure prise en compte de la pénibilité et de l’usure professionnelle dans le cadre de la réforme. Au total, son excédent atteindrait encore 2,1 milliards d’euros en 2026.
 
-# 
+# 26
 
 ###### Le solde de la branche Vieillesse des régimes obligatoires de base de la sécurité sociale et du FSV poursuivrait en 2022 son amélioration engagée en 2021, après le creux enregistré en 2020, à - 1,2 milliard d’euros.
 
-# 
+# 27
 
 ###### À partir de 2023, le solde de la branche serait directement affecté par les effets démographiques du vieillissement (augmentation de la taille des générations qui partent
 
@@ -3459,30 +3459,30 @@ S’agissant de la branche Accidents du travail et maladies professionnelles (AT
 
 à la retraite) et par la dégradation marquée du solde de la CNRACL mais bénéficierait de la hausse progressive de l’âge effectif de départ portée par la présente loi. Le solde de la branche serait également particulièrement sensible au contexte d’inflation, notamment au ralentissement projeté des prix, avec comme conséquence une progression des recettes en phase avec le contexte de prix de l’année, moindre cependant que l’inflation de l’année précédente dont s’approche le taux de revalorisation appliqué au 1er janvier de l’année. Ainsi, en 2023, les revalorisations des pensions liées à la prise en compte de l’inflation porteraient la progression des charges de la branche vieillesse et du FSV à 4,5 %, contre 4,0 % pour les recettes. Le déficit de la branche, y compris fonds de solidarité active, atteindrait ainsi 2,6 milliards d’euros en 2023 et jusqu’à 12,1 milliards d’euros à l’horizon 2026. Les éléments relatifs à l’ensemble des régimes, qui permettent d’atteindre l’équilibre à l’horizon 2030, sont présentés dans l’étude d’impact du projet de loi.
 
-# 
+# 28
 
 La branche Famille verrait son excédent se réduire légèrement en 2022, à 2,6 milliards d’euros, reflétant le transfert d’une fraction de taxe sur les salaires à la branche Maladie décidé par la loi de financement de la sécurité sociale pour 2022 pour compenser le coût lié aux indemnités journalières dérogatoires pour garde d’enfants (1,0 milliard d’euros) supporté par cette branche.
 
-# 
+# 29
 
 L’excédent serait moindre en 2023 en raison du transfert de la part du congé maternité post-natal, pour 2,0 milliards d’euros, prévu par la loi de financement de la sécurité sociale pour 2022. De plus, conformément aux engagements du Président de la République, l’allocation de soutien familial a été revalorisée de 50 % en novembre 2022. L’excédent de la branche Famille diminuerait ainsi de moitié, pour s’établir à 1,3 milliard d’euros en 2023.
 
-# 
+# 30
 
 À l’horizon 2026, l’excédent de la branche diminuerait et s’élèverait à 0,8 milliard d’euros, du fait de dépenses portées par l’indexation des prestations légales et de la montée en charge des mesures du quinquennat concernant la branche Famille s’agissant du complément de mode de garde et du service public de la petite enfance.
 
 <!-- p. 92 -->
 <!-- entete-page: – 92 – -->
 
-# 
+# 31
 
 ###### Prévisions des recettes, dépenses et soldes des régimes de base et du FSV
 
-# 
+# 32
 
 ###### Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
 
-# 
+# 33
 
 ###### (En milliards d’euros)
 
@@ -3517,11 +3517,11 @@ L’excédent serait moindre en 2023 en raison du transfert de la part du congé
 | Solde | -0,2 | -37,3 | -22,7 | -20,7 | -8,8 | -10,7 | -15,0 | -15,1 |
 <!-- /tableau -->
 
-# 
+# 34
 
 ###### Recettes, dépenses et soldes du Fonds de solidarité vieillesse
 
-# 
+# 35
 
 ###### (En milliards d’euros)
 
@@ -3538,11 +3538,11 @@ L’excédent serait moindre en 2023 en raison du transfert de la part du congé
 <!-- p. 93 -->
 <!-- entete-page: – 93 – -->
 
-# 
+# 36
 
 ###### Recettes, dépenses et soldes des régimes obligatoires de base et du Fonds de solidarité vieillesse
 
-# 
+# 37
 
 ###### (En milliards d’euros)
 

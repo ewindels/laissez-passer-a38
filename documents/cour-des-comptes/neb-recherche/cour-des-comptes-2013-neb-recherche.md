@@ -392,16 +392,16 @@ d) Fonds de concours
 
 Le programme 190 a bénéficié du rattachement de fonds de concours pour un total de 200,40 M€ en 2013, répartis comme suit :
 
- 200 M€ au titre du FDC 23-1-2-168 « Participation au financement du soutien au développement de l'A350 ». Ce fonds de concours permet, par l’émission de titres de perception auprès de l’ONERA, de procéder au reversement sur le programme des crédits perçus par l’ONERA et destinés au 7 Les AE "disponibles" et non consommées sur le P 172 intègrent des AE d'années bien antérieures à 2013 remontées dans Chorus pour annulation (en loi de règlement), pour 5,8 M€. Les crédits réellement non consommés en AE s'élèvent à un peu moins de 65 000 €. Le ministère indique que ces chiffres seront corrigés dans le RAP.
+− 200 M€ au titre du FDC 23-1-2-168 « Participation au financement du soutien au développement de l'A350 ». Ce fonds de concours permet, par l’émission de titres de perception auprès de l’ONERA, de procéder au reversement sur le programme des crédits perçus par l’ONERA et destinés au 7 Les AE "disponibles" et non consommées sur le P 172 intègrent des AE d'années bien antérieures à 2013 remontées dans Chorus pour annulation (en loi de règlement), pour 5,8 M€. Les crédits réellement non consommés en AE s'élèvent à un peu moins de 65 000 €. Le ministère indique que ces chiffres seront corrigés dans le RAP.
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 21 -->
 
 financement de l’A350XWB dans le cadre des investissements d’avenir. Le ministère reverse ces sommes à la société AIRBUS. Le contexte de ce FDC est analysé plus bas ;
 
- 0,13 M€ au titre du FDC 23-2-2-410 « Recettes provenant de la vente de publications, de documents divers, d'espaces publicitaires et de l'organisation ou la participation à des colloques, conférences, séminaires, salons et locations de salles ou d'espaces » ;
+− 0,13 M€ au titre du FDC 23-2-2-410 « Recettes provenant de la vente de publications, de documents divers, d'espaces publicitaires et de l'organisation ou la participation à des colloques, conférences, séminaires, salons et locations de salles ou d'espaces » ;
 
- 0,27 M€ au titre du FDC 23-1-1-936 « Participation de la Commission européenne au financement de projets ERA-NET ». La prévision des crédits des fonds de concours rattachés au programme 150 se révèle assez aléatoire : pour 49,3 M€ en AE et 56,9 M€ en CP prévus pour le P150 dans le document de synthèse de la répartition par programme des crédits et des emplois, 22,68 M€ en AE et 55,48 M€ en CP ont effectivement été rattachés. De même, pour le programme 231, 2,3 M€ étaient prévus en AE=CP, pour 28,66 M€ en AE et 60,41 M€ en CP effectivement rattachés. En ressources, les crédits de fonds de concours sont bien référencés dans Chorus. Ils sont ensuite délégués dans les BOP locaux. La notification précise le montant, la provenance et la destination des crédits.
+− 0,27 M€ au titre du FDC 23-1-1-936 « Participation de la Commission européenne au financement de projets ERA-NET ». La prévision des crédits des fonds de concours rattachés au programme 150 se révèle assez aléatoire : pour 49,3 M€ en AE et 56,9 M€ en CP prévus pour le P150 dans le document de synthèse de la répartition par programme des crédits et des emplois, 22,68 M€ en AE et 55,48 M€ en CP ont effectivement été rattachés. De même, pour le programme 231, 2,3 M€ étaient prévus en AE=CP, pour 28,66 M€ en AE et 60,41 M€ en CP effectivement rattachés. En ressources, les crédits de fonds de concours sont bien référencés dans Chorus. Ils sont ensuite délégués dans les BOP locaux. La notification précise le montant, la provenance et la destination des crédits.
 
 En revanche, l’exécution des opérations n’est pas suivie sous Chorus : les opérations sont répertoriées dans des tableaux partagés entre la DAF et le département des affaires immobilières.
 
@@ -1014,9 +1014,9 @@ Créé en 1983, le crédit d’impôt en faveur de la recherche a connu une réf
 
 La loi de finances initiale pour 2013 comporte deux modifications du dispositif du crédit d’impôt recherche :
 
- la suppression des taux majorés de 40 % la première année et 35 % la deuxième année. L’évaluation de la réduction de créance attendue est de 60 millions d’euros ;
+− la suppression des taux majorés de 40 % la première année et 35 % la deuxième année. L’évaluation de la réduction de créance attendue est de 60 millions d’euros ;
 
- la création du « crédit d’impôt en faveur de l’innovation », extension du dispositif du CIR qui permet aux PME de prendre en compte dans l’assiette de leur CIR certaines dépenses d’innovation dans la limite de 400 000 € par an et le taux applicable est de 20 %. La dépense fiscale y afférente est rattachée à titre principal au programme 192. Estimée à 300 M€ lors de la présentation du projet de loi de finances pour 2013, son coût en exécution 2013 devrait être inférieur compte tenu du retard de sa mise en œuvre effective. Le PAP 2014 estime la dépense à 160 M€ en 2014.
+− la création du « crédit d’impôt en faveur de l’innovation », extension du dispositif du CIR qui permet aux PME de prendre en compte dans l’assiette de leur CIR certaines dépenses d’innovation dans la limite de 400 000 € par an et le taux applicable est de 20 %. La dépense fiscale y afférente est rattachée à titre principal au programme 192. Estimée à 300 M€ lors de la présentation du projet de loi de finances pour 2013, son coût en exécution 2013 devrait être inférieur compte tenu du retard de sa mise en œuvre effective. Le PAP 2014 estime la dépense à 160 M€ en 2014.
 
 <!-- p. 51 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 51 -->
@@ -1122,9 +1122,9 @@ En 2013, les actions du PIA ont fait l’objet de 19 décisions de redéploiemen
 
 Les actions du PIA relevant de la mission MIRES sont concernées par quatre opérations :
 
- trois opérations pour un montant total de 52 M€ des crédits annulés en loi de finances rectificative et rétablis sur les programmes : 37 M€ en provenance de deux actions de l’ANR (rétablis sur le programme 172) et 15 M€ en provenance de l’ADEME (rétablis sur le programme 190). Ces crédits sont redéployés pour le financement du dispositif « innovation de rupture » géré par BPI-Groupe à hauteur de 17 M€ et rattaché au programme 192, et le dispositif « R&D cœur de filière numérique » géré par le FSN à hauteur de 35 M€ et rattaché au programme 134 ;
+− trois opérations pour un montant total de 52 M€ des crédits annulés en loi de finances rectificative et rétablis sur les programmes : 37 M€ en provenance de deux actions de l’ANR (rétablis sur le programme 172) et 15 M€ en provenance de l’ADEME (rétablis sur le programme 190). Ces crédits sont redéployés pour le financement du dispositif « innovation de rupture » géré par BPI-Groupe à hauteur de 17 M€ et rattaché au programme 192, et le dispositif « R&D cœur de filière numérique » géré par le FSN à hauteur de 35 M€ et rattaché au programme 134 ;
 
- une opération de rétablissement de crédits de 19,5 M€ sur le programme 192 provenant de l’action « projets de recherche et développement structurants des pôles de compétitivité », redéployés vers la nouvelle action « Prêts numériques » gérée par la BPI-Groupe et relevant du même programme. La régularité de ces opérations est examinée en partie III-A.
+− une opération de rétablissement de crédits de 19,5 M€ sur le programme 192 provenant de l’action « projets de recherche et développement structurants des pôles de compétitivité », redéployés vers la nouvelle action « Prêts numériques » gérée par la BPI-Groupe et relevant du même programme. La régularité de ces opérations est examinée en partie III-A.
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 55 -->
@@ -1619,9 +1619,9 @@ Le programme 192 n’a pas connu d’ouverture de crédits complémentaires. En 
 
 Au terme de deux transferts, pour un montant total de 52 M€ d’AE et 38 M€ de CP, les crédits disponibles ont été supérieurs de 37,7 M€ en AE et inférieurs de 1,55 M€ en CP à ceux inscrits en LFI :
 
- en juillet, un transfert de 53 M€ en AE et 39 M€ en CP du programme 144 « environnement et prospective de la politique de défense » du ministère de la Défense vers le programme 192 a été effectué afin d’une part de financer des projets dans le cadre du régime d’appui pour la recherche duale destinée aux PME et d’autre part, de contribuer au fonds unique interministériel (FUI) dans le cadre du soutien aux projets de recherche et de développement des pôles de compétitivité ;
+− en juillet, un transfert de 53 M€ en AE et 39 M€ en CP du programme 144 « environnement et prospective de la politique de défense » du ministère de la Défense vers le programme 192 a été effectué afin d’une part de financer des projets dans le cadre du régime d’appui pour la recherche duale destinée aux PME et d’autre part, de contribuer au fonds unique interministériel (FUI) dans le cadre du soutien aux projets de recherche et de développement des pôles de compétitivité ;
 
- en novembre, un transfert d’1M€ AE et CP a été réalisé du programme 192 vers le programme 191 « recherche Duale (civile et militaire) » afin de financer une partie des contrats de recherche passés par le commissariat à l’énergie atomique et aux énergies alternatives (CEA) avec le secteur privé, en vue de développer la prochaine génération  de supercalculateurs. Les crédits consommés ont été inférieurs aux crédits disponibles de 19,17 M€ en AE et de 0,79 M€ en CP. L’exécution 2013 du programme 192 a donc été globalement conforme aux prévisions inscrites en LFI.
+− en novembre, un transfert d’1M€ AE et CP a été réalisé du programme 192 vers le programme 191 « recherche Duale (civile et militaire) » afin de financer une partie des contrats de recherche passés par le commissariat à l’énergie atomique et aux énergies alternatives (CEA) avec le secteur privé, en vue de développer la prochaine génération  de supercalculateurs. Les crédits consommés ont été inférieurs aux crédits disponibles de 19,17 M€ en AE et de 0,79 M€ en CP. L’exécution 2013 du programme 192 a donc été globalement conforme aux prévisions inscrites en LFI.
 
 Les mesures de régulation n’ont pas eu de réel impact sur le fonctionnement même des services puisque les dépenses obligatoires ont été honorées et les dépenses d’interventions prévues ont été réalisées.
 
@@ -1942,9 +1942,9 @@ Concernant l’action IDEX, action particulièrement structurante, qui bénéfic
 
 Sans attendre les résultats de cette évaluation, le PLF 2014 prévoit, dans le programme 409, une nouvelle enveloppe de 3,1 Md€ pour de nouveaux Idex, sous deux formes :
 
- des campus à très fort potentiel de recherche dans tous les champs disciplinaires (comme dans le cadre du premier PIA) ;
+• des campus à très fort potentiel de recherche dans tous les champs disciplinaires (comme dans le cadre du premier PIA) ;
 
- des « campus à spectre disciplinaire plus restreint mais présentant de fortes identités thématiques et qui ont noué avec le monde économique des relations partenariales et coopératives intenses, leur permettant un rayonnement particulier dans le contexte universitaire international. »
+• des « campus à spectre disciplinaire plus restreint mais présentant de fortes identités thématiques et qui ont noué avec le monde économique des relations partenariales et coopératives intenses, leur permettant un rayonnement particulier dans le contexte universitaire international. »
 
 Le calendrier affiché est celui d’un dépôt des dossiers en fin d’année civile 2014 et d’une sélection des projets à l’été 2015, suivie éventuellement d’une deuxième vague. Seule cette seconde vague, lancée à l’automne 2016, serait compatible avec le calendrier d’évaluation des Idex du premier PIA.
 

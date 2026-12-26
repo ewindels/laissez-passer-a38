@@ -227,7 +227,7 @@ Le décalage annoncé d’un an, à 2020 désormais, de l’objectif du retour d
 
 Dans le prolongement de l’audit des finances publiques, prises dans leur ensemble (État, collectivités locales, administrations sociales), auquel elle a procédé en mai dernier2, comme de ses rapports des années antérieures sur la sécurité sociale, la Cour s’est ainsi attachée à approfondir la trajectoire financière de celle-ci à horizon 2020. Elle a analysé dans différents champs de dépenses les progrès réalisés, mais aussi les voies et moyens possibles pour répondre à l’exigence d’un rééquilibrage à la fois plus rapide et pérenne des comptes sociaux et assurer la préservation d’un instrument de solidarité majeur : en 2016, la sécurité sociale a versé 459 Md€ de prestations, soit l’équivalent de 20,6 % du PIB.
 
-
+⁂
 
 ###### Un retour à l’équilibre des comptes qui se décale encore, une concentration accrue des déficits sur l’assurance maladie, une dégradation des perspectives en matière d’assurance vieillesse
 
@@ -429,7 +429,7 @@ Depuis 2000, les établissements de soins de l’assurance maladie (1 Md€ de r
 
 Les pensions de retraite de base et complémentaires versées à des résidents dans un pays étranger (Algérie, Portugal, Espagne, Maroc et Italie au premier chef) représentent un enjeu financier important (6,5 Md€ en 2015). Les risques spécifiques qui leur sont liés sont très insuffisamment pris en compte. Pour l’essentiel, la lutte contre le risque de fraude à l’existence d’un pensionné en réalité décédé repose sur l’envoi annuel par chaque régime, de manière non coordonnée, d’un certificat d’existence à viser par une autorité locale. Ces certificats ne font l’objet que de contrôles très limités, même quand il s’agit d’assurés à l’âge particulièrement élevé, pouvant aller jusqu’à 117 ans. Les très rares contrôles effectués sur place, ciblés sur des situations individuelles identifiées comme à risque, font apparaître des taux d’anomalie particulièrement importants. Il importe ainsi de développer fortement les mutualisations entre les régimes de retraite grâce notamment à l’instauration d’un certificat d’existence commun, et, comme certains de nos voisins l’ont déjà fait, de développer rapidement des échanges dématérialisés d’informations avec les pays à forts enjeux financiers.
 
-
+⁂
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -1391,7 +1391,7 @@ L’article 87 de la loi de financement pour 2015 a modifié les règles
 
 de prise en charge par le FSV du minimum contributif à compter du 1er janvier 2016. Cette disposition a remplacé la prise en charge forfaitaire en vigueur jusqu’en 2015 par une prise en charge proportionnelle. En 2016, le financement qu’apporte le FSV aux régimes de retraite a correspondu à la moitié des dépenses de ces derniers relatives au minimum contributif, ce qui a entraîné une baisse de 0,4 Md€ des dépenses du fonds à ce titre.
 
-
+⁂
 
 Les résultats de l’année 2016 apparaissent contrastés.
 
@@ -1865,7 +1865,7 @@ Au total, le maintien d’un ONDAM en progression de +2 % en 2018 appellerait, t
 
 Au-delà de 2018, le montant des dépenses nouvelles associées aux mesures déjà décidées devrait diminuer, mais des mesures supplémentaires liées notamment aux négociations conventionnelles avec diverses professions de santé devraient intervenir. À titre d’illustration, si la progression annuelle de l’ONDAM était relevée à +2,3 % à partir de 2018, il en résulterait, toutes choses égales par ailleurs, une détérioration supplémentaire du solde 2020 de 1,7 Md€, qui pourrait remettre en cause le retour effectif du régime général et du FSV à l’équilibre à cette date.
 
-
+⁂
 
 Dans le cadre d’une progression de l’ONDAM maintenue à +2 %, la révision des hypothèses économiques par rapport à la loi de financement pour 2017 repousse de 2019 à 2020 la perspective de retour à l’équilibre du régime général et du FSV. Des économies supérieures à celles de 2017 seront nécessaires dans le domaine de l’assurance maladie pour maintenir la progression de l’ONDAM à +2 % entre 2018 et 2020 comme prévu par la loi de financement pour 2017. Par ailleurs, la dégradation importante des soldes de la branche vieillesse d’ici 2020, mise en lumière par le Conseil d’orientation des retraites à périmètre inchangé de recettes, appelle également des mesures rapides de redressement. Ces efforts supplémentaires sont indispensables en tout état de cause pour limiter l’accroissement de la dette sociale.
 
@@ -1976,7 +1976,7 @@ La CADES conserve elle-même un endettement net à court terme (soit 10,5 Md€ 
 
 Au total, une augmentation des taux courts de 100 points de base entraînerait de l’ordre de 600 M€ de charges d’intérêts supplémentaires pour l’ACOSS et la CADES en 2020.
 
-
+⁂
 
 Ces perspectives appellent à intensifier fortement l’effort de maîtrise de la dépense afin d’accélérer au plus vite le retour à l’équilibre du régime général et du FSV et ainsi réduire au minimum l’accumulation de déficits au-delà de 2017. Cet effort doit concerner en priorité l’assurance maladie, qui concentre désormais la grande majorité du déficit de la sécurité sociale et pour laquelle d’importantes marges d’efficience demeurent à dégager, comme l’illustrent plusieurs chapitres de ce rapport et de ceux qui l’ont précédé. Mais il doit aussi s’appliquer aux retraites au regard de la dégradation de leurs perspectives financières mise en lumière par les récentes projections du COR.
 
@@ -2156,7 +2156,7 @@ En ce qui concerne l’évolution tendancielle des charges des établissements, 
 
 En outre, l’annexe 9 du projet de loi de financement ne précise toujours pas la méthodologie utilisée pour évaluer les économies prises en compte dans la construction de l’ONDAM, notamment celles relatives aux achats hospitaliers et au « virage ambulatoire », c’est-à-dire la réduction de la place de l’hospitalisation classique dans les prises en charge au profit de modalités plus légères (réduction de la durée du séjour hospitalier, hospitalisation de jour ou à domicile, soins post-hospitaliers en ville).
 
-
+⁂
 
 Le taux retenu au titre de l’évolution du tendanciel global des dépenses avant économies restait au total soutenu (+3,6 %), bien que moins élevé que celui de la prévision initiale de 2015 (+3,9 %).
 
@@ -2339,7 +2339,7 @@ Au total cependant, « l’ONDAM hospitalier » n’a que peu varié dans la par
 
 La réduction des ressources de ce fonds a été compensée par des prélèvements accrus sur les réserves de l’ANFH et du FEH à hauteur de 200 M€ dans le cadre de la prévision 2016 rectifiée par la loi de financement pour 2017 (contre 40 M€ dans la construction initiale de l’ONDAM).
 
-
+⁂
 
 Au-delà des fragilités constatées les années précédentes dans l’élaboration des tendanciels et dans la documentation des économies, la construction de l’ONDAM 2016 a ajouté des biais inusuels de présentation majorant les économies et en affectant la sincérité. L’objectif révisé n’a pas retracé l’évolution réelle des dépenses, pour partie reportées sur d’autres financeurs extérieurs au champ de l’ONDAM.
 
@@ -2569,7 +2569,7 @@ Cette mesure, qui a engendré une économie de l’ordre de 35 M€ en 2016, est
 
 L’économie correspondante n’a cependant qu’un caractère transitoire, d’autant qu’elle s’accompagne d’une augmentation des charges des années suivantes. En effet, le protocole d’accord prévoit que cette mesure d’économies sur 2016 sera strictement compensée par des dépenses d’un montant équivalent au cours des trois prochaines années dans le cadre de l’enveloppe de dépenses convenue avec l’assurance maladie. Cette compensation apparaît d’autant plus anormale que, loin d’être stables, les dépenses de biologie en ville ont augmenté de +2,2 % en 2016.
 
-
+⁂
 
 En définitive, les leviers utilisés pour afficher un ONDAM 2016 exécuté conforme à la prévision conduisent à minorer une série de dépenses dans des conditions discutables.
 
@@ -2855,7 +2855,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : EN 2016, UN OBJECTIF 
 
 119
 
-
+⁂
 
 À la suite du rebasage en 2014 et 2015 de l’assiette de l’ONDAM en fonction des dépenses effectivement exécutées, comme l’avait alors recommandé la Cour, le respect des ONDAM successifs a été de plus en plus tendu, comme le traduisent des écarts d’exécution de plus en plus modestes.
 
@@ -3123,7 +3123,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : EN 2016, UN OBJECTIF 
 
 après année les résultats décevants de la maîtrise médicalisée des dépenses. Il appartient à la loi de définir les objectifs et les mécanismes nécessaires.
 
-
+⁂
 
 Bien que l’ONDAM 2017, compte tenu de ses biais de construction et de présentation, recouvre une progression réelle des dépenses (+2,4 %) sensiblement supérieure à celle affichée, pourtant rehaussée (à +2,1 %) par rapport aux années précédentes, l’absence de rebasage des dépenses de soins de ville fait peser un risque sur son exécution en 2017, malgré les dépenses mises en réserve en début d’année.
 
@@ -3325,7 +3325,7 @@ apprécie la qualité de l’information procurée au Parlement dans le cadre et
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour pour les branches et l’activité de recouvrement du régime général et commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et le FSV, commissaires aux comptes agissant de fait en tant qu’auditeurs contractuels pour certains régimes73).
 
-
+⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2016, établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2018.
 
@@ -3635,7 +3635,7 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la CADES et du FRR par leurs auditeurs externes (Cour s’agissant des branches et de l’activité de recouvrement du régime général et commissaires aux comptes pour les autres régimes, le FSV, la CADES et le FRR).
 
-
+⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2016, établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2018 ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 9 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -4339,7 +4339,7 @@ LE PILOTAGE DE LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE : CRÉER LES 
 
 De 2011 à 2015, le gain de recettes conservé par les régimes de base et par le FSV après transferts à la CADES, soit 24 Md€, est proche de l’ampleur de la réduction du déficit structurel des régimes de base et du FSV au cours de cette même période (soit 22 Md€).
 
-
+⁂
 
 Dans la première moitié des années 2000, les dépenses de sécurité sociale ont connu une dynamique soutenue, sous l’effet de mesures nouvelles dont la conjoncture économique a favorisé l’adoption. À partir de 2006, et singulièrement depuis 2011, la progression des dépenses a été freinée par des mesures d’économies. Jusqu’en 2014 compris, leur rythme d’augmentation a néanmoins continué à dépasser la croissance potentielle, elle-même affaiblie à la suite de la récession de 2009. Ce faisant, l’évolution des dépenses a entraîné une détérioration du solde structurel des régimes de base de sécurité sociale et du FSV de près de 37 Md€ entre 2000 et 2016, qui a conduit à l’accumulation, selon les hypothèses, de 170 Md€ à 215 Md€ de déficits structurels sur cette même période.
 
@@ -4758,7 +4758,7 @@ Ces mouvements reviennent ainsi dans les faits à faire financer l’assurance m
 <!-- entete-page: 196 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2017 – septembre 2017 -->
 
-
+⁂
 
 Sur la période 2000-2016, la contribution de l’État au financement de la sécurité sociale a progressé de plus de 28 Md€, essentiellement, mais non exclusivement, au titre de la compensation financière des allègements généraux de charges sociales et, de manière majoritaire, sous la forme de transferts de recettes fiscales. Cette contribution croissante, qui se traduit aujourd’hui par un gain net de 4 Md€ pour la sécurité sociale, a significativement contribué à la divergence de trajectoire financière entre le budget de l’État et la sécurité sociale.
 
@@ -5423,7 +5423,7 @@ spécialistes sont issues de plusieurs sources : la DGFiP, la CNAMTS – ces deu
 
 La CNAMTS n’utilise pas les données les plus récentes de la DGFiP dans le cadre des négociations conventionnelles. Ainsi, pour la négociation de la convention médicale de 2016, elle s’est appuyée sur les montants d’honoraires de 2014 et 2015, auxquels elle a appliqué des taux de charge actualisés jusqu’en 2013 par la DREES, pour obtenir des revenus estimatifs par tête. Pour leur part, les syndicats de médecins s’appuient sur des données plus précises : la communication des bénéfices non commerciaux, par tête et par spécialité, effectuée par la CARMF.
 
-
+⁂
 
 Les dépenses de médecine de spécialité connaissent une progression dynamique. Malgré un rythme d’évolution qui fragilise de manière croissante la réalisation des objectifs d’évolution des dépenses d’assurance maladie fixés par les pouvoirs publics, les outils de régulation de ces dépenses conservent une portée limitée. La hausse des dépenses s’accompagne d’une accentuation des écarts de revenus entre spécialités, dans un contexte d’aggravation d’inégalités majeures pour l’accès aux soins des patients.
 
@@ -5642,7 +5642,7 @@ Source : Cour des comptes d’après les données communiquées par la CNAMTS.
 
 Dans une étude sur l’accessibilité aux professionnels de santé libéraux179, la DREES a observé que l’accessibilité aux gynécologues de secteur 1 est de seulement 19 % dans l’unité urbaine de Paris, de 47 % dans les communes des grands pôles urbains autres que la capitale et de 69 % dans les communes des pôles urbains de moyenne et de petite taille. Pour les ophtalmologues, cette proportion est de 23 % dans l’unité urbaine de Paris, de 46 % dans les autres grands pôles urbains et de 59 % dans les pôles de moyenne et de petite taille. D’autres spécialités font apparaître des proportions plus élevées d’accessibilité aux spécialistes de secteur 1 (respectivement de 44 %, 79 % et 86 % pour les psychiatres et 46 %, 71 % et 85 % pour les pédiatres).
 
-
+⁂
 
 Malgré l’importance globale du nombre de spécialistes, des obstacles persistants tendent à s’aggraver pour accéder aux soins de spécialité en ville. Un grand nombre de territoires, urbains et ruraux, ne comptent pas ou plus assez de spécialistes, quel qu’en soit le secteur d’exercice, ce qui provoque un allongement croissant des délais d’obtention de rendez-vous et un report de la demande de soins vers l’hôpital et notamment les services d’urgence. D’autres zones sont au contraire de plus en plus sur-dotées. Dans ces dernières, des dépassements des tarifs opposables qui sont allés croissant jusqu’à ces dernières années permettent aux spécialistes de secteur 2, eux-mêmes de plus en plus nombreux, de maintenir leurs revenus, mais affectent fortement l’accès aux soins de certains assurés.
 
@@ -7011,7 +7011,7 @@ Pour les professionnels également, la télémédecine comporte des avantages im
 
 Par ailleurs, la formalisation de la prise en charge collégiale du patient (« protocolisation ») permet des transferts de connaissances et de savoir-faire internes à l’équipe de soins et un recentrage des praticiens médicaux sur les actes à forte valeur ajoutée médicale. Ainsi, une expérience de télé-dermatologie aux Pays-Bas met en lumière, outre les transferts de connaissances des médecins spécialistes vers les généralistes, la sécurisation des interventions de ces derniers permise par l’interrogation à distance de médecins spécialistes sur des situations particulières, ainsi que la mise en œuvre de délégations d’actes et de procédures standardisés en direction des infirmiers.
 
-
+⁂
 
 Sous ses différentes formes, le développement de la télémédecine pourrait apporter beaucoup à notre système de santé en termes d’accès aux soins, d’efficience de l’organisation des soins et de prises en charge sanitaire de meilleure qualité. Cependant, ce développement demeure embryonnaire dans notre pays. Le caractère fragmentaire de l’action menée par les pouvoirs publics concourt à expliquer cet état de fait.
 
@@ -7194,7 +7194,7 @@ EHPAD, dit TDT (télé-expertise dossier traitant), qui a pour objet d’assurer
 
 Ces deux derniers actes, dont la convention médicale nationale du 25 août 2016 avait prévu le principe, ont été inscrits à la nomenclature par la voie d’un avenant (n° 2) à cette dernière. La définition de deux autres actes de télésurveillance, en cardiologie et au titre de plaies chroniques et complexes, annoncée par cette même convention, demeure en discussion.
 
-
+⁂
 
 En définitive, la télémédecine connaît en France un développement encore extrêmement limité. Ainsi, les 257 814 actes subventionnés en 2015 par le FIR dans le cadre d’expérimentations représentent l’équivalent de 0,3 % des actes et consultations externes effectués par les établissements de santé en une année. En prenant place dans un cadre national homogène et pérenne, les actes récemment inscrits à la nomenclature élargissent les possibilités de progression de la télémédecine, mais couvrent un périmètre encore étroit de situations dans lesquelles la télémédecine pourrait se substituer à des modes d’intervention classiques ou suppléer à leur absence.
 
@@ -7453,7 +7453,7 @@ En tout état de cause, la coexistence en France de trois mécanismes distincts 
 
 S’agissant en revanche de la télésurveillance, un système de tarification forfaitaire apparaîtrait mieux approprié pour favoriser son développement qui offre un fort potentiel d’économies.
 
-
+⁂
 
 L’action des pouvoirs publics en faveur du développement de la télémédecine devrait s’appuyer sur la définition d’objectifs quantifiés afin de favoriser la substitution d’actes de télésurveillance à domicile à des prises en charge traditionnelles pour les patients atteints de maladies chroniques lourdes et souvent invalidantes.
 
@@ -8101,7 +8101,7 @@ LA FIXATION DU PRIX DES MÉDICAMENTS : DES RÉSULTATS SIGNIFICATIFS, DES ENJEUX 
 
 Dans le cadre de l’ONDAM, les produits liés aux remises conventionnelles viennent en réduction des dépenses de médicaments. Si les remises peuvent sembler en première analyse avoir la même portée que des baisses des prix fabricant, elles emportent en réalité des surcoûts pour l’assurance maladie et pour les assurés sociaux.
 
-En premier lieu, le brouillage du « signal prix » adressé aux médecins par une échelle des prix publics déconnectée de la réalité des prix nets de remises est de nature à favoriser des comportements de sur-prescription de médicaments dont le coût ne reflète pas l’apport thérapeutique réel ou le degré d’innovation. Ainsi, la rosuvastatine (Crestor) représente 30 % des statines prescrites en France contre 0,5 % en Allemagne. Or, elle bénéficie d’un prix plus élevé que les autres statines en dépit d’une ASMR V et de la générication des autres comparateurs.
+En premier lieu, le brouillage du « signal prix » adressé aux médecins par une échelle des prix publics déconnectée de la réalité des prix nets de remises est de nature à favoriser des comportements de sur-prescription de médicaments dont le coût ne reflète pas l’apport thérapeutique réel ou le degré d’innovation. Ainsi, la rosuvastatine (Crestor®) représente 30 % des statines prescrites en France contre 0,5 % en Allemagne. Or, elle bénéficie d’un prix plus élevé que les autres statines en dépit d’une ASMR V et de la générication des autres comparateurs.
 
 En outre, les établissements de santé négocient avec les entreprises pharmaceutiques leurs achats de médicaments au titre de la « liste en sus » sans connaître les remises confidentielles négociées par le CEPS. Ils subissent ainsi une complète asymétrie d’information, dont les conséquences financières sont supportées in fine par l’assurance maladie.
 
@@ -8314,7 +8314,7 @@ Le Brintellix® (vortioxétine) est un antidépresseur commercialisé par Lundbe
 
 Le prix fabricant de ce médicament dépasse très nettement celui de ses comparateurs, constitués entre autres d’inhibiteurs sélectifs de la recapture de sérotonine déjà existants, dont le CTJ moyen est de 0,29 €. Des clauses conventionnelles de nature diverses (posologie, CTJ) et prévoyant le versement de remises au bénéfice de l’assurance maladie permettent de réduire le CTJ du Brintellix® après remises, mais son prix net demeure néanmoins supérieur à celui de ses comparateurs.
 
-En dépit d’une ASMR V, avec un comparateur ancien, le Brintellix® a obtenu des prix anormalement favorables après échanges avec certains cabinets concernés. Ont pesé dans la décision publique des considérations industrielles, notamment le maintien en activité d’un site français employant 200 salariés. À la majorité de ses membres, le CEPS a finalement approuvé les prix et remises en 2016. L’impact financier de cette décision ne pourra être apprécié qu’à compter de la fin 2017 en fonction de la part de marché obtenue par le Brintellix.
+En dépit d’une ASMR V, avec un comparateur ancien, le Brintellix® a obtenu des prix anormalement favorables après échanges avec certains cabinets concernés. Ont pesé dans la décision publique des considérations industrielles, notamment le maintien en activité d’un site français employant 200 salariés. À la majorité de ses membres, le CEPS a finalement approuvé les prix et remises en 2016. L’impact financier de cette décision ne pourra être apprécié qu’à compter de la fin 2017 en fonction de la part de marché obtenue par le Brintellix®.
 
 <!-- p. 375 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2017 – septembre 2017 -->
@@ -8325,7 +8325,7 @@ LA FIXATION DU PRIX DES MÉDICAMENTS : DES RÉSULTATS SIGNIFICATIFS, DES ENJEUX 
 
 Si des interventions directes des pouvoirs publics dans la fixation du prix des médicaments pour des motifs industriels et d’emploi ne sont ni nouvelles, ni propres à la France, il apparaît dommageable que l’assurance maladie, dont le déficit reste considérable, soit ainsi mise à contribution pour financer une « politique industrielle » pour laquelle existent d’autres outils plus pertinents, comme le crédit d’impôt recherche. De fait, le cadre juridique de la fixation du prix des médicaments expose les pouvoirs publics à des pressions difficiles à écarter.
 
-
+⁂
 
 À l’intérieur d’une enveloppe de dépenses de médicaments remboursables par l’assurance maladie maîtrisée au cours des années récentes, de nombreuses marges d’efficience médico-économique perdurent dans les mécanismes de fixation du prix des médicaments. Le compromis actuel entre les pouvoirs publics et les entreprises pharmaceutiques, fondé sur l’octroi de prix élevés accompagnés de remises qui en abaissent le coût net - y compris pour des médicaments peu ou non innovants - apparaît pour partie inadapté aux enjeux d’efficience des dépenses d’assurance maladie. Conjugué à une gestion encore insuffisamment dynamique des prix du stock des médicaments anciens et à la permanence d’interventions auprès des pouvoirs publics en faveur de certains médicaments, pour des motifs étrangers à des préoccupations thérapeutiques, ce compromis contribue à engendrer des surcoûts durables. Un rééquilibrage de la position des pouvoirs publics dans la négociation du prix des médicaments apparaît indispensable.
 
@@ -8403,7 +8403,7 @@ Le Sovaldi® (sofosbuvir) est un antiviral d’action directe commercialisé par
 
 En anticipation du coût très élevé du sofosbuvir, au regard des conditions de son introduction aux États-Unis, le ministère de la santé a dans un premier temps (arrêté du 18 novembre 2014) limité la prise en charge du Sovaldi® aux stades de fibrose les plus avancés, sur le fondement des recommandations de la HAS. Le CEPS s’est accordé sur un prix élevé (avis du 20 novembre 2014), conduisant à un coût de 41 000 € pour 12 semaines de traitement. Cette inscription a été considérée comme excessivement restreinte par de nombreuses associations de patients.
 
-Par la suite, l’arrivée sur le marché de nouveaux traitements du VHC comme Harvoni® (Gilead Sciences), Daklinza® (Bristol Myers-Squibb) et Olysio® (Janssen-Cilag) a facilité l’élargissement de l’accès au sofosbuvir (arrêtés du 29 mai 2015, du 10 juin 2016 et du 31 mars 2017). Ce dernier texte a rendu effectif l’extension de la prise en charge à l’ensemble des malades du VHC. En avril 2017, le CEPS a obtenu d’importantes baisses de prix sur l’ensemble de la classe thérapeutique (de 25 % à 33 %). Elles ont notamment permis d’abaisser les coûts de traitement annuel par patient contre l’hépatite C, nets de remises, à 28 700€, contre 41 000€ au moment de la première inscription du Sovaldi.
+Par la suite, l’arrivée sur le marché de nouveaux traitements du VHC comme Harvoni® (Gilead Sciences), Daklinza® (Bristol Myers-Squibb) et Olysio® (Janssen-Cilag) a facilité l’élargissement de l’accès au sofosbuvir (arrêtés du 29 mai 2015, du 10 juin 2016 et du 31 mars 2017). Ce dernier texte a rendu effectif l’extension de la prise en charge à l’ensemble des malades du VHC. En avril 2017, le CEPS a obtenu d’importantes baisses de prix sur l’ensemble de la classe thérapeutique (de 25 % à 33 %). Elles ont notamment permis d’abaisser les coûts de traitement annuel par patient contre l’hépatite C, nets de remises, à 28 700€, contre 41 000€ au moment de la première inscription du Sovaldi®.
 
 [^398]: 398 Rapport de la commission des comptes de la sécurité sociale, résultats pour 2015 et prévisions pour 2016 et 2017, septembre 2016. 399 Le Sovaldi® a obtenu une ASMR modérée (III) dans le traitement des patients infectés par un VHC de génotype 3 (20 % des génotypes) naïfs de traitement antiviral. 400 HAS.
 
@@ -8992,7 +8992,7 @@ Source : Cour des comptes à partir des données de la DREES.
 
 Ces disparités territoriales ont cependant une incidence limitée sur l’accès au médicament. À la différence d’autres professionnels de santé438, le réseau officinal dessert en proximité la totalité ou presque de la population française : 97 % de la population vit à moins de 10 minutes en voiture d’une officine et 99,5 % à moins de 15 minutes439. Dans l’éventualité d’une baisse de 10 % du nombre des officines, 98 % de la population serait toujours à moins de 15 minutes d’une pharmacie en voiture.
 
-
+⁂
 
 La distribution du médicament procède d’un cadre réglementaire contraignant, encadrant l’activité des grossistes répartiteurs en leur confiant des missions de service public et dictant des règles précises pour l’installation des pharmaciens d’officine. Il s’appuie sur un système de rémunération des acteurs qui assure au grossiste répartiteur une rémunération dépendant directement et exclusivement du prix des médicaments livrés et au pharmacien d’officine une rémunération combinant marge assise sur le prix des médicaments et, de manière croissante, honoraires de dispensation et incitations à la distribution de génériques. Il n’a pas fait obstacle à la persistance d’un réseau officinal exceptionnellement dense au regard des populations à desservir, qui, en contrepartie du service apprécié de proximité que rend le pharmacien tant dans son activité de dispensation que dans son rôle de conseil, pèse sur les coûts de la distribution des médicaments.
 
@@ -9403,7 +9403,7 @@ Source : Cour des comptes d’après les données du CEPS et de la CSRP.
 
 Pour une part, l’écart de prix sur les génériques qui peut être constaté entre la France et les autres pays européens reflète l’importance de ces marges. Ces montants de remises versés par les entreprises pharmaceutiques aux pharmaciens d’officine, pris en charge par l’assurance maladie au sein du prix fabricant hors taxe accordé aux entreprises, laissent entrevoir des économies substantielles sur les dépenses de médicaments génériques permettant de rapprocher les prix français de ceux de ses voisins européens.
 
-
+⁂
 
 Ces constats appellent un réexamen par les pouvoirs publics des mécanismes financiers mis en place en vue d’élargir la diffusion des médicaments génériques. Alors que les prix de vente des médicaments génériques sont, en France, nettement supérieurs à ceux pratiqués chez nos voisins européens, le fait que 50 % au moins de la dépense de médicaments génériques revienne aux pharmacies d’officine qui les distribuent révèle l’existence d’importantes marges de renégociation des prix ou des modalités de distribution de ces médicaments.
 
@@ -10124,7 +10124,7 @@ Le congé paternel en France (11 jours avec 100 % du salaire dans la limite de 8
 
 En revanche, le congé parental est particulièrement long en France : en cas de partage entre les deux parents, il atteint une année pour le premier enfant et trois ans à partir du deuxième ; à défaut, il s’élève à 6 mois et à 24 mois. En revanche, il est peu rémunéré, là où plusieurs pays le conçoivent comme un véritable revenu de remplacement. Il s’élève ainsi à 392,09 € par mois, alors qu’il croît avec le salaire antérieur dans la limite de plafonds en Allemagne, en Autriche, en Suède et au Danemark, pour y atteindre respectivement jusqu’à 1 800 €, 2 000 €, 2 200 € et 3 700 € par mois489.
 
-
+⁂
 
 La France déploie une politique ambitieuse de soutien financier aux familles qui redistribue une fraction élevée et constante dans le temps de la richesse nationale en jouant sur l’ensemble des instruments disponibles : prestations monétaires, avantages fiscaux et prestations en nature. Dans un contexte où certains pays ont accru leur effort en direction des familles, sa position relative tend cependant à s’éroder. Par ailleurs, ce soutien financier, tout en étant très significatif, n’a pas un caractère exceptionnellement élevé quand on le ramène au nombre d’enfants concernés.
 
@@ -10933,7 +10933,7 @@ Source : Cour des comptes d’après les informations de la direction de la séc
 
 Comme le montre le tableau qui précède, les réformes de la politique familiale contribuent ainsi, tout au moins à ce jour, au redressement financier de la branche famille.
 
-
+⁂
 
 En définitive, les familles aisées ou relativement aisées avec enfants ont supporté un effort total proche de 3,3 Md€, soit en perte ou en réduction de prestations (1,55 Md€), soit en augmentations d’impôt sur le revenu (1,7 Md€). Les montants économisés sur les prestations ont été redéployés entièrement en faveur des familles modestes, avec un ciblage plus ou moins prononcé : pour un quart par l’intermédiaire de l’ARS qui bénéficie à un peu moins de 40 % des familles avec enfant, pour les trois quarts par le complément familial, l’allocation de soutien familial et la composante familiale du RSA, qui visent principalement, selon les cas, les 5 % à 15 % de familles avec enfants les plus modestes.
 
@@ -11420,7 +11420,7 @@ Quant au taux d’emploi des femmes ayant un ou plusieurs enfants en bas âge, i
 
 Plus généralement, sur l’ensemble de la période récente, la baisse de la dépense au titre du congé parental est concomitante à la hausse de la dépense au titre du CMG. Les données disponibles ne permettent pas toutefois de confirmer l’interprétation qui pourrait en être tirée d’un choix des mères de jeunes enfants davantage axé vers le retour sur le marché du travail, puisque leur taux d’activité tend plutôt à s’effriter.
 
-
+⁂
 
 Les réformes mises en œuvre au cours de la dernière législature ont eu des effets massifs de redistribution entre les familles les plus aisées et les plus modestes avec enfants. À titre principal, elles ont été financées par les familles des deux derniers déciles de revenu, qui y ont d’autant plus contribué qu’elles ont davantage d’enfants, et bénéficié principalement aux familles des deux premiers déciles, en particulier aux familles monoparentales avec deux enfants et plus et aux couples avec trois enfants et plus. Les familles aux revenus intermédiaires entre ces deux extrêmes ont été dans l’ensemble peu affectées par les réformes, sauf pour la minorité d’entre elles qui a perdu tout ou partie du bénéfice de l’allocation de base de la PAJE.
 
@@ -11580,7 +11580,7 @@ Si une telle perspective était retenue, la prime de naissance (923,08 € par e
 
 Une autre voie d’évolution possible pourrait consister à majorer, le cas échéant, l’allocation de base de la PAJE au premier enfant. Cette allocation de 184,62 € (lorsqu’elle est versée à taux plein) bénéficie à 744 000 familles avec un enfant (pour 1,7 million de bénéficiaires au total et un coût de 3,9 Md€). Sous certaines hypothèses550, la relever de 25 % en faveur des familles en question aurait un coût de l’ordre de 425 M€. Une mesure de cette nature répondrait à la perception suivant laquelle, si le niveau de vie se dégrade en proportion du nombre d’enfants, c’est bien l’arrivée du premier enfant qui est à l’origine d’un ressaut subit des dépenses du ménage. Elle pourrait être financée par une modulation accrue des allocations familiales, ou par leur fiscalisation.
 
-
+⁂
 
 Le tableau ci-après récapitule l’ensemble des mesures analysées supra qui pourraient permettre de répondre, soit par des ajustements ciblés, soit par des réformes de grande ampleur, aux enjeux relatifs au développement de l’accueil du jeune enfant en établissement afin de favoriser le travail des mères, au renforcement du soutien apporté aux familles monoparentales ou nombreuses à faibles revenus afin d’atténuer la situation de pauvreté d’un grand nombre d’enfants et de mieux compenser le coût du premier enfant pour l’ensemble des familles.
 
@@ -12367,7 +12367,7 @@ Toutefois, les résultats sont d’ampleur limitée puisque la masse salariale (
 
 En outre, les économies réalisées sur la masse salariale ont été pour partie compensées par le développement de la sous-traitance (+5,5 M€ entre 2012 et 2015) et de l’intérim (+6,8 M€).
 
-
+⁂
 
 Les UGECAM, en tant qu’opérateurs de soins, se sont recentrées sur les soins de suite et de réadaptation et repositionnées, dans une logique de développement, sur des activités médico-sociales identifiées comme relais de croissance. Néanmoins, malgré les mesures d’efficience engagées, elles connaissent des déséquilibres économiques structurels en raison de leurs charges d’exploitation, notamment de personnel, élevées, et pour partie masqués par la persistance des concours financiers de la CNAMTS. Il importe dès lors de faire du retour à l’équilibre réel une priorité de premier rang de la prochaine COG 2018-2021 de l’assurance maladie avec l’État, tout en reconsidérant la stratégie de développement de l’offre de soins de l’assurance maladie déployée par les UGECAM.
 
@@ -13060,7 +13060,7 @@ Cette démarche de coopération entre le ministère des affaires étrangères, l
 
 Au moment des constats de la Cour (mai 2017), la CNAVTS n’avait pas communiqué à l’AGIRC-ARRCO l’identité des plus de 70 assurés et ayants droit pour lesquels elle a effectué des suspensions de versement des prestations de base afin que les institutions de retraite complémentaire interrompent leurs propres règlements. Sur ces assurés et ayants droit, 16, soit 22 %, continuaient à percevoir des retraites complémentaires.
 
-
+⁂
 
 La dimension internationale des paiements de retraites est insuffisamment prise en compte par les organismes qui en assurent la gestion, comme le montrent le manque de fiabilité des données et l’hétérogénéité des dispositifs destinés à limiter les risques et à lutter contre les fraudes, au-delà du trait commun lié à l’envoi en ordre dispersé de demandes de certificats d’existence. Des objectifs plus ambitieux de maîtrise des risques liés au versement de prestations de retraite à des résidents à l’étranger apparaissent ainsi nécessaires.
 
@@ -14831,15 +14831,15 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
 - notre activité chirurgicale répond :
 
- à un besoin de proximité de la population locale, en forte
+• à un besoin de proximité de la population locale, en forte
 
 croissance, et très excentrée par rapport aux autres établissements de santé ;
 
- aux activités professionnelles des chirurgiens installés sur le
+• aux activités professionnelles des chirurgiens installés sur le
 
 secteur depuis quelques années ou plus récemment ;
 
- à la politique nationale de développement de l'ambulatoire.
+• à la politique nationale de développement de l'ambulatoire.
 
 <!-- p. 674 -->
 <!-- entete-page: 674 COUR DES COMPTES -->
@@ -14925,17 +14925,17 @@ Aussi, non seulement le Centre Hospitalier répond aux exigences du Décret de p
 
 Pour l'année 2015, le nombre d'actes de chirurgie gynécologique se décomposent donc de la manière suivante :
 
- césariennes : 263 séjours (230 en 2016) ;
+• césariennes : 263 séjours (230 en 2016) ;
 
- actes de chirurgie en hospitalisation complète : 412 séjours (433
+• actes de chirurgie en hospitalisation complète : 412 séjours (433
 
 en 2016) ;
 
- actes de chirurgie en « ambulatoire » (ex : résection endo-
+• actes de chirurgie en « ambulatoire » (ex : résection endo-
 
 utérine, hystéroscopie, abrasion de la muqueuse…) : 118 séjours (134 en 2016) ;
 
- IVG instrumentales : 56 séjours (75 en 2016).
+• IVG instrumentales : 56 séjours (75 en 2016).
 
 Pour avoir une vision exhaustive de l'activité, il semble donc indispensable de prendre en compte l'intégralité des actes chirurgicaux qui sont réalisés dans les blocs et qui sont indissociables, comme le permettent les autorisations administratives, d'une activité obstétricale réalisée par des praticiens hospitaliers intervenant dans les deux secteurs.
 
@@ -15427,11 +15427,11 @@ En outre, des baisses de prix sont intervenues par la suite.
 
 Ainsi, la Cour peut utilement indiquer s’agissant de Xolair® :
 
- une baisse de prix de 7 % en 2015 ;
+• une baisse de prix de 7 % en 2015 ;
 
- une baisse de prix de 8 % en 2016 ;
+• une baisse de prix de 8 % en 2016 ;
 
- une baisse de prix de 4 % en 2017.
+• une baisse de prix de 4 % en 2017.
 
 <!-- p. 702 -->
 <!-- entete-page: 702 COUR DES COMPTES -->
@@ -15966,7 +15966,7 @@ La conclusion d'une convention pourra être l'occasion de mieux définir les bes
 
 \3. Pour ce qui concerne plus précisément les chiffres.
 
- Relatifs au nombre de bénéficiaires d'une pension de retraite
+• Relatifs au nombre de bénéficiaires d'une pension de retraite
 
 (cf.  présentation)
 
@@ -15983,7 +15983,7 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
 avec les organismes sur le plan technique et à des décisions des tutelles sur les moyens.
 
- Relatifs aux écarts entre le CLEISS et la CNAV, écarts non
+• Relatifs aux écarts entre le CLEISS et la CNAV, écarts non
 
 expliqués
 

@@ -3030,19 +3030,19 @@ Finalité : le tiers payant dispense de l’avance de frais des soins par l’as
 
 Le projet de loi de modernisation de notre système de santé prévoit de généraliser la pratique du tiers payant à tous les Français en 2017. Aujourd’hui, la réglementation définit déjà certains cas dans lesquels les patients peuvent bénéficier du tiers payant. Celui-ci peut s’appliquer à la seule part obligatoire remboursée par l’assurance maladie ou au montant total de l'acte (part obligatoire + part complémentaire).
 
- Les cas les plus fréquents de dispense d’avance de frais concernent les soins en rapport avec un accident du travail
+− Les cas les plus fréquents de dispense d’avance de frais concernent les soins en rapport avec un accident du travail
 
 ou une maladie professionnelle et les soins dispensés à un bénéficiaire de la couverture maladie universelle (CMUC).
 
- Les honoraires perçus pendant une hospitalisation dans un établissement sous convention avec l'Assurance Maladie
+− Les honoraires perçus pendant une hospitalisation dans un établissement sous convention avec l'Assurance Maladie
 
 (pour la part obligatoire et, le cas échéant, pour la part complémentaire) sont également facturés en tiers payant.
 
- La règlementation prévoit aussi une dispense d’avance de frais pour certains actes : actes de prévention dans le
+− La règlementation prévoit aussi une dispense d’avance de frais pour certains actes : actes de prévention dans le
 
 cadre de dépistage organisé, prescription de contraceptifs ou d’examens biologiques à une mineure de moins de 15 an, examens de prévention bucco-dentaire aux enfants ou adolescents âgés de 6, 9, 12, 15 et 18 ans, aux femmes enceintes dans certaines conditions etc.
 
- Enfin, depuis le 1er juillet 2015, le tiers payant intégral est également proposé aux patients disposant de l'ACS, dès
+− Enfin, depuis le 1er juillet 2015, le tiers payant intégral est également proposé aux patients disposant de l'ACS, dès
 
 lors qu'ils ont souscrit un contrat complémentaire sélectionné par le ministère de la Santé, figurant sur la liste des offres établie par celui-ci. Cette information figure dans la carte Vitale du patient. Ces patients disposent d'une attestation « de tiers payant intégral TPI », délivrée par leur caisse d'Assurance Maladie. Cette attestation porte également la mention de la désignation d'un médecin traitant1.
 
@@ -3401,7 +3401,7 @@ Ancienne formulation (ESPS 20041 à 2010) :
 
 2) Si oui : « À quels soins avez vous renoncé pour raisons financières? »
 
-3 réponses libres possibles
+→3 réponses libres possibles
 
 3) « (Pour chaque soin) Avez-vous renoncé définitivement à ce soin ou l’avez-vous reporté dans le temps ? »
 

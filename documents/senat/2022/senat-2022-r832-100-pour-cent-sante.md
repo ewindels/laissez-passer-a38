@@ -505,7 +505,7 @@ La contradiction implique que toutes les constatations et appréciations faites 
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-
+⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur le fondement du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -522,13 +522,13 @@ Des échanges sont également intervenus avec l’ensemble des parties prenantes
 
 grandes familles de complémentaires santé (FNMF, France Assureurs et CTIP), syndicats de professionnels de santé des secteurs dentaire, optique et de l’audioprothèse, association des réseaux de soins (APFS), représentants des fabricants des trois secteurs susmentionnés (Snitem, Gifo et Comident) et représentants des patients (FAS) et des consommateurs (Que-Choisir).
 
-
+⁂
 
 Le projet de communication a été préparé, puis délibéré le 05 juillet 2022, par la sixième chambre, présidée par M. Denis Morin, président de chambre, et composée de MM.  Stéphane Seiller, Luc Machard, Frédéric Chastenet de Géry, Yves Colcombet, conseillers maîtres, ainsi que, en tant que rapporteurs, Mme Anne Fichen, conseillère référendaire et M. Erwan Samyn, conseiller référendaire en service extraordinaire et, en tant que contre-rapporteur, M. François de la Guéronnière, conseiller maître.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani, Charpy, Mme Podeur, M. Gautier, Mme Démier et M. Bertucci, présidents de chambre de la Cour, MM. Martin, Meddah, Advielle, Lejeune et Mme Renet, présidents de chambre régionale des comptes, ainsi que Mme Hirsch, Procureure générale, a été consulté sur le projet de communication le 6 juillet 2022. Le Premier président a approuvé la transmission du texte définitif au Parlement le 20 juillet 2022.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

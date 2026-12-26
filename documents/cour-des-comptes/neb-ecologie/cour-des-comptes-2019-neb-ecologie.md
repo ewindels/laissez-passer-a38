@@ -439,7 +439,7 @@ Source : Cour des comptes, d’après données d’exécution hors titre 2 des c
 
 La fongibilité infra-annuelle entre fonds de concours et crédits budgétaires a été de nouveau mobilisée, par exemple pour couvrir des dépenses devant être soutenues en fonds de concours par l’AFITF, l’Agence n’étant pas en mesure de le faire à ce moment-là, faute de recettes suffisantes. Une alerte avait été faite par le CBCM en 2018 (cf. NEB précédente). La pratique a été réduite cette année, une partie des recettes de la TICPE ayant été versée plus tôt. La Cour invite le MTES à cesser cette pratique.
 
-
+⁂
 
 La gestion infra-annuelle des crédits de la mission s’est encore améliorée par rapport à 2018.
 
@@ -1837,15 +1837,15 @@ La diversité de ces fonds se retrouve également au niveau des recettes. Certai
 
 La plupart d’entre eux relèvent d’une stricte logique de débudgétisation, ce que la Cour a rappelé déjà à plusieurs reprises. Ils se caractérisent par leur transparence à l’égard de l’État. Les gestionnaires de ces comptes n’ont en effet qu’un pouvoir de décision limité :
 
-Dans le cas de l’ESTE119, du Fonds « Service public de
+•Dans le cas de l’ESTE119, du Fonds « Service public de
 
 l’énergie »120 ou du FICE121, la CDC ne fait qu’assurer une gestion administrative et financière minimale de paiement.
 
-Le fonds relatif aux études Cigéo géré par l’ANDRA fait l’objet
+•Le fonds relatif aux études Cigéo géré par l’ANDRA fait l’objet
 
 d’une comptabilisation distincte. Il ne vise qu’à isoler des dépenses et des recettes qui relèvent du champ de spécialité de l’établissement, sans qu’il soit assuré que cet objectif n’aurait pu être atteint par une solution internalisée.
 
-S’agissant du fonds Barnier, la proximité avec l’État est encore
+•S’agissant du fonds Barnier, la proximité avec l’État est encore
 
 plus grande. Tout d’abord, le comité de gestion du fonds n’a qu’un rôle consultatif limité. En outre, les évolutions progressives du champ d’intervention de ce fonds l’ont conduit à prendre en charge des dépenses qui auraient dû être supportées par l’État122. Enfin, la pratique témoigne d’une gestion de plus en plus intégrée du fonds avec les enjeux budgétaires de l’État : la Cour a relevé dans ses précédentes NEB le versement de fonds de concours au budget général ou des prélèvements sur les réserves du fonds. Plus récemment, l’article 44 de la loi de finances pour 2018, en modifiant l’article 46 de la loi de finances pour 2012, a plafonné les recettes du Fonds « Barnier » à 137 M€, les recettes perçues en dépassement de ce plafond étant affectées au budget général.
 

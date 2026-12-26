@@ -2593,7 +2593,7 @@ Source : Cour des comptes. Note de lecture : En bleu, les accords internationaux
 <!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 <!-- pied-page: 109 -->
 
-######  Objectifs de la politique énergétique et climatique dans le cadre européen énergie- climat
+###### • Objectifs de la politique énergétique et climatique dans le cadre européen énergie- climat
 
 Les objectifs de la politique climatique et de la gouvernance énergétique européenne se décomposent en deux échelles distinctes :
 
@@ -2701,7 +2701,7 @@ Ci-après l’extrait de l’article 2 du règlement portant sur l’objectif de
 <!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 <!-- pied-page: 114 -->
 
-######  Objectifs de la politique énergétique dans le code de l’énergie
+###### • Objectifs de la politique énergétique dans le code de l’énergie
 
 <!-- tableau id=p114-t130 pages=114 -->
 Tableau n° 12 :  Objectifs de la politique énergétique nationale
@@ -2719,7 +2719,7 @@ Tableau n° 12 :  Objectifs de la politique énergétique nationale
 
 Source : Code de l’énergie (article L.100-4 du code de l’énergie).
 
-######  Objectifs de la politique énergétique dans les documents stratégiques
+###### • Objectifs de la politique énergétique dans les documents stratégiques
 
 ###### - Le plan climat
 
@@ -2983,7 +2983,7 @@ Depuis, l’article 92 de la loi de finances initiale pour 2024 a prévu la capa
 
 Le secteur aérien a une incidence significative sur l’environnement. En 2017, le secteur aérien représente 3,8 % des émissions de GES dans l’Union européenne (Agence européenne environnementale, 2018)329. Pour autant, le secteur bénéficie d’un régime fiscal favorable en France du fait notamment de normes européennes.
 
-######  Règles de taxation du secteur aérien
+###### • Règles de taxation du secteur aérien
 
 Contrairement à une idée communément admise, aucune règle internationale n’interdit la taxation du kérosène. Aux termes de la convention de Chicago de 1944330, n’est pas taxé seulement le carburant qui se trouve à bord de l’aéronef d’un État contractant à son arrivée sur le territoire d’un autre État contractant et s’y trouvant encore lors de son départ.
 
@@ -2993,7 +2993,7 @@ L’exonération de taxation du kérosène en France provient du droit européen
 
 Enfin, la livraison de carburant aux aéronefs est également exonérée de TVA aux termes de la directive TVA de 2006335, pour les vols internationaux et intra-européens.
 
-######  Taxation du secteur aérien en France
+###### • Taxation du secteur aérien en France
 
 En France, la consommation de carburant d’aviation est exonérée d’accise pour l’ensemble des vols à caractère commercial336. Les vols ne donnant pas lieu à une prestation de service à titre onéreux sont soumis aux accises au titre de leur carburant (carburéacteur ou essence d’aviation). Ces vols sont les vols de loisirs mais également l’aviation d’affaires privés, c’est-à-dire les jets privés propriétés d’une personne physique ou morale. La consommation de carburant d’aviation faisant l’objet d’une taxation représenterait ainsi 0,8 % de la consommation totale de carburants d’aviation.
 
@@ -3017,7 +3017,7 @@ dans le cas d’un scénario avec un prix du carbone à 100 €/tCO2
 
 Source : DG Trésor. Note : les prélèvements du secteur comme les externalités sont ramenés en passagers-kilomètres transportés qui constitue la métrique du trafic aérien Note bis : un prix du quota ETS de 100 €/tCO2, relativement conservateur, est ici retenu
 
-######  Qualification de « dépense fiscale »
+###### • Qualification de « dépense fiscale »
 
 Dans les documents budgétaires, cette absence d’impôt est comptabilisée comme dépense fiscale338 jusqu’en 2009, date à laquelle elle est déclassée. Elle fait ensuite l’objet d’une information dans les documents budgétaires de 2012 à 2017, année pour laquelle son coût est de 3,1 Md€. Après cette date, elle n’apparaît plus dans le tome II Voies et moyens, en raison, selon l’administration, de l’absence de norme juridique de référence : « la norme est l’application d’un tarif nul sur la base du droit international […] dès lors, la non-taxation ne peut être qualifiée de dépense fiscale »339.
 
@@ -3049,11 +3049,11 @@ Des réflexions sont par ailleurs en cours au niveau européen pour taxer direct
 <!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 <!-- pied-page: 137 -->
 
-######  Les impositions liées à l’aérien, visant notamment à compenser l’exonération de taxation du kérosène
+###### • Les impositions liées à l’aérien, visant notamment à compenser l’exonération de taxation du kérosène
 
 D’autres mécanismes existent pour compenser une telle exonération en France. A ainsi été mise en œuvre une taxe sur les billets d’avion dès 2005 : la taxe de solidarité sur les billets d’avion (TSBA) dont le produit devait initialement abonder le fonds de solidarité pour le développement. Une partie des recettes contribue désormais au financement de l’Agence de financement des infrastructures de France (AFITF). Son niveau est forfaitaire et dépend de la nature du vol suivant sa destination (intra-européenne ou extra-européenne) et la classe du billet (économique ou Business/Première).
 
-######  L’articulation avec le SEQE
+###### • L’articulation avec le SEQE
 
 Le secteur de l’aviation est concerné par le marché carbone au niveau européen. La directive ETS aviation de 2008345 prévoit la restitution de quotas d’émissions correspondant aux vols aériens réalisés par des aéronefs au départ ou à l’arrivée de l’espace économique européen (EEE). Son application a toutefois été limitée aux vols intracommunautaires, qui représentent 40 % des émissions totales du secteur aérien européen. Par ailleurs, seuls 15 % des quotas sont mis aux enchères346 si bien que d’après la DG Trésor, en France, seuls 52 % des émissions de GES des compagnies aériennes sont couvertes par l’achat de quotas en France.
 
@@ -3061,7 +3061,7 @@ La révision de la directive ETS, adoptée au premier trimestre 2023, prévoit l
 
 Sans que l’articulation entre la tarification du secteur de l’aviation et le SEQE soit pleinement efficiente, il est notable qu’au sein du programme 614 du budget annexe « Contrôle et exploitation aériens » (BACEA), un des objectifs de performance concerne le « respect des marchés carbone appliqués à l’aviation ».
 
-######  Une sous-taxation du secteur aérien
+###### • Une sous-taxation du secteur aérien
 
 En prenant en compte les différents dispositifs précisés ci-avant, censés compenser l’absence de taxation notamment du kérosène, on constate que le secteur aérien est taxé à hauteur de 0,6 Md€ en 2021. Or, si aucune exonération n’existait, et avec l’hypothèse forte d’une absence de changement de comportements des agents économiques, cette taxation serait de 5,75 Md€. Même en considérant qu’en l’absence d’exonération le marché ETS ne serait plus nécessaire, le différentiel avec la situation actuelle serait de 3,5 Md€.
 
@@ -3105,7 +3105,7 @@ En 2017, elles représentaient un coût total pour l’État de 3,57 Md€, et c
 
 La Cour a cherché à estimer le coût de ces dépenses fiscales, à la fois depuis leur déréférencement, mais également en appliquant un tarif plus élevé, adapté à leur coût environnemental. Les calculs ont été effectués en s’appuyant sur des données publiques ouvertes et disponibles en ligne.
 
-######  Dépense fiscale « maritime »
+###### • Dépense fiscale « maritime »
 
 Le coût de la dépense fiscale « maritime » (n° 800101) a été estimé en utilisant les données d’émissions de CO2 du transport maritime et de consommation annuelle de produits raffinés dans le transport maritime, fournies par le bilan énergétique de la France pour 2022. Ce document statistique, dressé chaque année par le Service des données et études statistiques (SDES) du ministère de la transition écologique (MTE), retrace pour l’année écoulée l’ensemble des ressources primaires et de la consommation finale de produits énergétiques par les unités résidentes sur le territoire national. Chaque ressource primaire d’énergie est décomposée entre la production nationale (fioul lourd), le déstockage et le solde importateur.
 
@@ -3132,7 +3132,7 @@ Tableau n° 17 : Comparaison du coût de la dépense fiscale résultant de la no
 
 Source : Cour des comptes d’après documents budgétaires et données SDES.
 
-######  Dépense fiscale « aviation »
+###### • Dépense fiscale « aviation »
 
 Le coût de la dépense fiscale « aviation » (n° 800109) peut être estimé avec les données d’émissions de CO2 du transport aérien et de consommation annuelle de carburéacteur présentes dans le bilan énergétique de la France. La consommation annuelle de carburéacteur étant données en Mtep, une conversion est réalisée pour obtenir soit son litrage, à raison d’un facteur de conversion d’environ 0,84, le montant des droits d’accise appliqué étant alors le taux minimum applicable aux carburants du pétrole lampant précisé dans la directive sur la taxation de l’énergie, de 330 €/m3 ; soit en TWh, à raison d’un facteur de conversion d’1/1,1630353.
 
@@ -3174,13 +3174,13 @@ Source : Cour des comptes d’après documents budgétaires et données SDES et 
 
 En France, l’essence est davantage taxée que le gazole. Ce différentiel n’est pas considéré comme dépense fiscale par l’administration car il s’agit, selon la direction de la législation fiscale, de deux catégories différentes telles que résultant de la directive taxation de l’énergie (DTE). Au regard toutefois des faibles différences entre ces deux types de carburant pétrolier s’agissant des émissions de GES, les pouvoirs publics ont décidé un rattrapage de taxation, interrompu en 2018 du fait des « gilets jaunes ».
 
-######  Un différentiel de taxation toujours existant entre le gazole et l’essence
+###### • Un différentiel de taxation toujours existant entre le gazole et l’essence
 
 Depuis les années 1980, le différentiel de taxation entre le gazole et l’essence a conduit à la diéselisation du parc automobile356.
 
 Un rattrapage a été décidé, sous la forme d’une augmentation du tarif du gazole ou d’une diminution du tarif de l’essence. À partir de 2018, ce rattrapage a toutefois été gelé, si bien que le différentiel s’établit à partir de cette date à 8,89 € /hl. Le tarif du gazole est fixé à 59,40 €/hl tandis que celui pour l’essence est à 68,29 €/hl, soit une différence de 13 %.
 
-######  Un niveau de différentiel non-justifié au regard de l’incidence des deux carburants sur l’environnement
+###### • Un niveau de différentiel non-justifié au regard de l’incidence des deux carburants sur l’environnement
 
 Selon l’IFPEN, un véhicule essence consomme davantage de carburants pour une distance similaire, et émet ainsi 11 % de CO2 de plus qu’un véhicule diesel. En prenant en compte les émissions des autres GES que le CO2, globalement supérieures pour le gazole, le différentiel n’est plus que de 6 % environ en défaveur de l’essence357.
 
@@ -3188,7 +3188,7 @@ Selon l’IFPEN, un véhicule essence consomme davantage de carburants pour une 
 
 Dans tous les cas, le différentiel de taxation existant entre le gazole et l’essence de 13 % n’est pas justifié.
 
-######  Un coût important pour les finances publiques de ce qu’il faut considérer comme une dépense fiscale
+###### • Un coût important pour les finances publiques de ce qu’il faut considérer comme une dépense fiscale
 
 D’après l’administration fiscale, ce différentiel n’est pas une dépense fiscale du fait de la directive taxation de l’énergie qui prévoit deux catégories différentes pour ces deux types d’énergie. Au regard toutefois de l’incidence de ce différentiel sur l’environnement, la Cour (2016) avait déjà considéré qu’il s’agissait d’une dépense fiscale, qu’elle estimait en 2016359 à 6,1 Md€.
 
@@ -3218,7 +3218,7 @@ Source : Cour des comptes, d’après données du SDES, de l’INSEE et des lois
 
 Le différentiel de taxation entre le gazole et l’essence représente ainsi un coût pour les finances publiques de 3,6 Md€ en 2021, TVA comprise.
 
-######  Un différentiel qui pourrait s’établir à 6 % au regard de l’incidence environnementale du gazole
+###### • Un différentiel qui pourrait s’établir à 6 % au regard de l’incidence environnementale du gazole
 
 Si l’on retient que le diesel émet 6 % de moins de GES que l’essence (dans un champ qui intègre les polluants atmosphériques, selon les travaux de l’IFPEN), alors qu’un différentiel de 6 % pourrait être justifié. Comme le tarif de l’essence est fixé à 68,29 €/hl, celui pour le gazole pourrait être ainsi fixé à 64,19 €/hl.
 

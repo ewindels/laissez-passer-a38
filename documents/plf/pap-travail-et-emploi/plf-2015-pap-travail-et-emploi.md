@@ -1843,7 +1843,7 @@ En dépit de la conjoncture, les E2C ont stabilisé leurs résultats avec un tau
 En 2015, comme en 2014, 12 000 places en E2C seront cofinancées sur la base d’un coût moyen annuel par place établi à 6 000 €, soit un coût total pour l’État en 2014 de 24 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p058-t534 pages=58 -->
-| Nombre de places cofinancées en E2C en 2014 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2015 (3)  (4) |
+| Nombre de places cofinancées en E2C en 2014 (1) | Coût unitaire moyen annuel (2) | Coût total (3) = (1) * (2) | Financement État (4) | Crédits prévus en PLF 2015 (3) × (4) |
 | --- | --- | --- | --- | --- |
 | 12 000 | 6 000€ | 72 M€ | 1/3 du coût total | 24 M€ |
 <!-- /tableau -->
@@ -2017,7 +2017,7 @@ Le FDI est destiné à soutenir et à développer les structures d’insertion p
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les éléments de justification au premier euro des crédits prévus en PLF 2015, soit 12,07 M€ en autorisations d’engagement et en crédits de paiement, sont les suivants :
 
 <!-- tableau id=p062-t678 pages=62 -->
-| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2015 (1)  (2) |
+| Équivalent temps plein (ETP) (1) | Coût moyen unitaire (2) | Crédits prévus au PLF 2015 (1) × (2) |
 | --- | --- | --- |
 | 5 542 | 2 177,59 | 12,07 M€ |
 <!-- /tableau -->

@@ -111,7 +111,7 @@ Le rapport a été adressé pour contradiction à la direction générale des fi
 
 Des échanges ont eu lieu avec France générosités, le centre français des fondations et des fonds de dotation, et la compagnie nationale des commissaires aux comptes.
 
-
+⁂
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
@@ -125,7 +125,7 @@ Le projet de rapport a été délibéré, le 9 février 2024 par la cinquième c
 
 Il a ensuite été examiné et approuvé le 27 février 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, Mme Démier, M. Bertucci, M. Meddah, et Mme Mercereau, présidentes et présidents et de chambre, M. Soubeyran, M. Machard et M. Glimet, présidents de section, représentant les présidentes et président des première, quatrième et sixième chambres, M. Lejeune, M. Serre, Mme Daussin-Charpantier, Mme Renet et Mme Bonnafoux, présidentes et présidents de chambre régionale des comptes et M. Gautier, Procureur général, entendu en ses avis.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

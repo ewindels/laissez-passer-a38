@@ -1913,19 +1913,19 @@ Pour inciter les entreprises concernées par le programme, à progresser dans la
 
 Fin 2017, sur les 8 000 établissements ciblés, 7 576 étaient encore en activité, parmi lesquels 6 940 se sont engagés dans la démarche et progressent de la façon suivante :
 
- 6 496 établissements ont franchi l’étape 1 « En quoi suis-je concerné par les TMS ? » et ont pris conscience des
+− 6 496 établissements ont franchi l’étape 1 « En quoi suis-je concerné par les TMS ? » et ont pris conscience des
 
 enjeux de la prévention des TMS dans leur entreprise
 
- 5 396 ont franchi l’étape 2 « Par quoi commencer ? » en s’engageant et définissant un projet de prévention des
+− 5 396 ont franchi l’étape 2 « Par quoi commencer ? » en s’engageant et définissant un projet de prévention des
 
 TMS pour l'établissement
 
- 4 085 ont franchi l’étape 3 « Comment agir ? » en ayant mis en œuvre le plan d'action issu du diagnostic
+− 4 085 ont franchi l’étape 3 « Comment agir ? » en ayant mis en œuvre le plan d'action issu du diagnostic
 
 réalisé dans le cadre de leur projet de prévention des TMS
 
- 2 527 ont atteint l’étape 4 « Quels résultats pour mon entreprise ? » en évaluant la pertinence des actions
+− 2 527 ont atteint l’étape 4 « Quels résultats pour mon entreprise ? » en évaluant la pertinence des actions
 
 mises en œuvre et leur montée en compétences dans le cadre de leur projet de prévention des TMS.
 

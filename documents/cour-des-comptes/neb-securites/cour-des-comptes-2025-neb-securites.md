@@ -852,26 +852,26 @@ Tableau n° 12 : évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2024 | Montant 2025 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Transport et déplacements | 65,92 | 61,97 | -5,99 % |  |
-|  | Immobilier | 804,93 | 839,03 | 4,24 % |  |
+|  | Transport et déplacements | 65,92 | 61,97 | -5,99 % | ↘ |
+|  | Immobilier | 804,93 | 839,03 | 4,24 % | ↗ |
 |  | dont énergie, fluides | 128,17 | 123,81 | -3,40 % | ≈ |
-| › P 152 | Alimentation Gend. Mobile | 79,12 | 66,00 | -16,58 % |  |
-|  | Transport et déplacements Gend. Mobile | 180,89 | 137,48 | -24,00 % |  |
-|  | Transport collectif de personnes et de biens | 0,00 | 5,13 | 100,00 % |  |
+| › P 152 | Alimentation Gend. Mobile | 79,12 | 66,00 | -16,58 % | ↘ |
+|  | Transport et déplacements Gend. Mobile | 180,89 | 137,48 | -24,00 % | ↘ |
+|  | Transport collectif de personnes et de biens | 0,00 | 5,13 | 100,00 % | ↗ |
 |  | Carburant | 70,49 | 67,68 | -3,99 % | ≈ |
-|  | Réservations hôtels | 267,09 | 80,67 | -69,80 % |  |
+|  | Réservations hôtels | 267,09 | 80,67 | -69,80 % | ↘ |
 |  | Alimentation CRS | 15,53 | 15,18 | -2,25 % | ≈ |
-|  | Carburant | 72,02 | 69,17 | -3,96 % |  |
+|  | Carburant | 72,02 | 69,17 | -3,96 % | ↘ |
 |  | Immobilier | 303,31 | 294,53 | -2,89 % | ≈ |
 | › P 176 | Dont énergie, fluides | 73,85 | 73,12 | -0,99 % | ≈ |
-|  | Equipement, habillement, munitions, moyens de protections | 103,10 | 99,33 | -3,66 % |  |
-|  | Informatique (licences, applications…) | 57,22 | 107,17 | 87,29 % |  |
-|  | Transport et déplacement | 122,38 | 139,27 | 13,80 % |  |
-|  | MCO Avions | 46,64 | 59,35 | 27,25 % |  |
-|  | Retardant | 3,80 | 10,21 | 168,75 % |  |
-| › P 161 | MCO Hélicoptères | 38,46 | 68,79 | 78,85 % |  |
-|  | Carburant aéronefs | 17,35 | 15,69 | -9,55 % |  |
-|  | Location bombardiers d'eau | 24,39 | 28,04 | 14,96 % |  |
+|  | Equipement, habillement, munitions, moyens de protections | 103,10 | 99,33 | -3,66 % | ↘ |
+|  | Informatique (licences, applications…) | 57,22 | 107,17 | 87,29 % | ↗ |
+|  | Transport et déplacement | 122,38 | 139,27 | 13,80 % | ↗ |
+|  | MCO Avions | 46,64 | 59,35 | 27,25 % | ↗ |
+|  | Retardant | 3,80 | 10,21 | 168,75 % | ↗ |
+| › P 161 | MCO Hélicoptères | 38,46 | 68,79 | 78,85 % | ↗ |
+|  | Carburant aéronefs | 17,35 | 15,69 | -9,55 % | ↘ |
+|  | Location bombardiers d'eau | 24,39 | 28,04 | 14,96 % | ↗ |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après responsables de programme et Chorus

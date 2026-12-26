@@ -188,13 +188,13 @@ La mission Engagements financiers de l’Etat rassemble, sur un exercice donné,
 
 Pour l’exercice 2012, l’Etat a honoré quatre catégories d’engagements financiers :
 
- en tant qu’émetteur de titres de dette, l’Etat s’est acquitté du paiement des intérêts sur ses emprunts dans le cadre du programme 117-Charge de la dette et trésorerie de l’Etat ;
+− en tant qu’émetteur de titres de dette, l’Etat s’est acquitté du paiement des intérêts sur ses emprunts dans le cadre du programme 117-Charge de la dette et trésorerie de l’Etat ;
 
- en tant que souscripteur d’engagements pris dans le cadre d’accords bien définis, l’Etat a apporté un concours financier à certains acteurs économiques dans le cadre du programme 114-Appels en garantie de l’Etat ou dans celui du programme 339 – Recapitalisation de Dexia, créé par la LFR du 29 décembre 2012 ;
+− en tant que souscripteur d’engagements pris dans le cadre d’accords bien définis, l’Etat a apporté un concours financier à certains acteurs économiques dans le cadre du programme 114-Appels en garantie de l’Etat ou dans celui du programme 339 – Recapitalisation de Dexia, créé par la LFR du 29 décembre 2012 ;
 
- dans le cadre de la politique de l’épargne, l’Etat finance, par l’intermédiaire d’institutions publiques ou privées, des aides accordées aux épargnants dans le cadre du programme 145-Epargne ou aux bénéficiaires de rentes contractées avant 1987 dans le cadre du programme 168-Majoration de rentes ;
+− dans le cadre de la politique de l’épargne, l’Etat finance, par l’intermédiaire d’institutions publiques ou privées, des aides accordées aux épargnants dans le cadre du programme 145-Epargne ou aux bénéficiaires de rentes contractées avant 1987 dans le cadre du programme 168-Majoration de rentes ;
 
- en tant que membre de la zone euro, l’Etat s’est engagé à abonder jusqu’en 2014 au capital du mécanisme européen de stabilité (MES) chargé de porter assistance aux Etats en difficulté financière ou budgétaire. Cet engagement de solidarité européenne est retranscrit depuis la LFR du 14 mars 2012 dans le cadre du programme 336 – Dotation en capital du MES. Les six programmes de la mission Engagements financiers de l’Etat relèvent du ministre de l’économie et des finances. Ils sont placés sous la responsabilité du directeur général du Trésor, à l’exception du programme 339 – Recapitalisation de Dexia dont est chargé le commissaire aux participations de l’Etat.
+− en tant que membre de la zone euro, l’Etat s’est engagé à abonder jusqu’en 2014 au capital du mécanisme européen de stabilité (MES) chargé de porter assistance aux Etats en difficulté financière ou budgétaire. Cet engagement de solidarité européenne est retranscrit depuis la LFR du 14 mars 2012 dans le cadre du programme 336 – Dotation en capital du MES. Les six programmes de la mission Engagements financiers de l’Etat relèvent du ministre de l’économie et des finances. Ils sont placés sous la responsabilité du directeur général du Trésor, à l’exception du programme 339 – Recapitalisation de Dexia dont est chargé le commissaire aux participations de l’Etat.
 
 La charge de la dette ainsi que les appels en garantie de l’Etat constituent deux des trois catégories de dépenses auxquelles l’article 10 de la LOLF confère un caractère évaluatif. Les programmes Epargne,
 
@@ -261,9 +261,9 @@ L’action n° 3 « Trésorerie de l’Etat » finance la gestion de la trésore
 
 La charge de la dette de l’Etat s’est élevée en 2012 à 46,303 Md€, soit 2,470 Md€ de moins qu’en loi de finances initiale. Ce résultat tient aux principales évolutions suivantes :
 
- la baisse des taux courts, qui sont tombés à un niveau proche de zéro, voire parfois négatif, au cours du second semestre, a réduit la charge des BTF à 206 M€, soit 2,9 Md€ de moins que prévu ;
+− la baisse des taux courts, qui sont tombés à un niveau proche de zéro, voire parfois négatif, au cours du second semestre, a réduit la charge des BTF à 206 M€, soit 2,9 Md€ de moins que prévu ;
 
- l’inflation française et européenne, un peu supérieure aux anticipations, a en revanche alourdi la charge des emprunts indexés de 0,7 Md€. Le solde des opérations de trésorerie, en dégradation sensible par rapport à 2011, a été conforme aux prévisions de la LFI.
+− l’inflation française et européenne, un peu supérieure aux anticipations, a en revanche alourdi la charge des emprunts indexés de 0,7 Md€. Le solde des opérations de trésorerie, en dégradation sensible par rapport à 2011, a été conforme aux prévisions de la LFI.
 
 La charge de la dette a fait l’objet de trois révisions à la baisse en loi de finances rectificative. Ces révisions ont porté sur un total de 2,4 Md€.
 
@@ -523,9 +523,9 @@ L’exercice 2012 est marqué par un net repli de la dépense budgétaire affér
 
 L’action n°03 du programme 114 regroupe les outils mobilisés en faveur du financement des entreprises et de l’industrie. Dans la période récente, les garanties traditionnellement mises en œuvre par l’Etat dans ce secteur23 se sont vues complétées d’instruments nouveaux créés en réponse au déclenchement de la crise financière, dont notamment :
 
- le Fonds de sécurisation du crédit interentreprises (FSCI) et
+− le Fonds de sécurisation du crédit interentreprises (FSCI) et
 
- la Société de financement de l’économie française (SFEF).
+− la Société de financement de l’économie française (SFEF).
 
 a) Fonds de sécurisation du crédit interentreprises
 
@@ -772,21 +772,21 @@ A la lumière de ces éléments, la Cour maintient sa recommandation tendant à 
 
 En dernière analyse, la soutenabilité budgétaire du programme 114 – Appels en garantie de l’Etat est le produit de trois facteurs : l’encours des garanties octroyées, les risques d’appels associés et la contribution éventuelle d’entités lui offrant une couverture, subrogative ou non. A cet égard, l’analyse de l’exécution budgétaire pour 2012 fait ressortir :
 
- que l’Etat a pris en garantie de nouveaux risques ;
+− que l’Etat a pris en garantie de nouveaux risques ;
 
- que l’encours des garanties existantes a notablement progressé ;
+− que l’encours des garanties existantes a notablement progressé ;
 
- que le caractère massif de l’encours de certaines dettes garanties, notamment celle du Fonds européen de stabilité financière, présentent un caractère inédit.
+− que le caractère massif de l’encours de certaines dettes garanties, notamment celle du Fonds européen de stabilité financière, présentent un caractère inédit.
 
 a) De nouveaux risques pris en garantie
 
 La loi du 29 décembre 2012 de finances rectificative pour 2012 a prévu la mise en place de nouveaux dispositifs de garantie :
 
- l’article 80 accorde la garantie de l’Etat aux emprunts contractés par l’Unedic en 2013, dans la limite de 5 Md€ ;
+− l’article 80 accorde la garantie de l’Etat aux emprunts contractés par l’Unedic en 2013, dans la limite de 5 Md€ ;
 
- l’article 82 accorde la garantie de l’Etat aux emprunts contractés en 2013, 2014 et 2015 par l’Union d’économie sociale du logement auprès du Fonds d’épargne dans la limite de 1 Md€ par an en principal ;
+− l’article 82 accorde la garantie de l’Etat aux emprunts contractés en 2013, 2014 et 2015 par l’Union d’économie sociale du logement auprès du Fonds d’épargne dans la limite de 1 Md€ par an en principal ;
 
- l’article 85 accorde la garantie de l’Etat aux emprunts contractés par la banque PSA Finances en 2013, dans la limite de 7 Md€. L’article 84 de la loi accorde par ailleurs à la Coface le bénéfice de la garantie de l’Etat pour la distribution de nouveaux dispositifs de soutien à l’internationalisation des entreprises notamment une garantie de refinancement privé des crédits à l’exportation, avec intervention de l’Etat en cas de défaillance de la banque privée prêteuse ainsi que de nouveaux dispositifs en faveur des exportations aéronautiques civiles.
+− l’article 85 accorde la garantie de l’Etat aux emprunts contractés par la banque PSA Finances en 2013, dans la limite de 7 Md€. L’article 84 de la loi accorde par ailleurs à la Coface le bénéfice de la garantie de l’Etat pour la distribution de nouveaux dispositifs de soutien à l’internationalisation des entreprises notamment une garantie de refinancement privé des crédits à l’exportation, avec intervention de l’Etat en cas de défaillance de la banque privée prêteuse ainsi que de nouveaux dispositifs en faveur des exportations aéronautiques civiles.
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 35 -->
@@ -866,9 +866,9 @@ Libellé comme suit : « répondre aux besoins des entreprises en garanties du r
 
 La direction générale du Trésor souligne que le suivi de cet indicateur devrait  permettre :
 
- d’éviter une trop grande concentration du portefeuille sur les mauvais risques, c’est-à-dire sur les entreprises notées CCC ou moins sur la grille de notation de la Coface ;
+− d’éviter une trop grande concentration du portefeuille sur les mauvais risques, c’est-à-dire sur les entreprises notées CCC ou moins sur la grille de notation de la Coface ;
 
- d’éviter, à l’inverse, une concentration du portefeuille sur les meilleurs risques, c’est-à-dire sur les entreprises notées BBB ou plus, ce qui serait certes positif d’un point de vue budgétaire mais constituerait une infraction au principe de subsidiarité auquel la Coface est soumise. Ce nouvel indicateur répond à la recommandation de la Cour.
+− d’éviter, à l’inverse, une concentration du portefeuille sur les meilleurs risques, c’est-à-dire sur les entreprises notées BBB ou plus, ce qui serait certes positif d’un point de vue budgétaire mais constituerait une infraction au principe de subsidiarité auquel la Coface est soumise. Ce nouvel indicateur répond à la recommandation de la Cour.
 
 d) Mettre en place, au sein de la direction générale du Trésor, un dispositif de recensement et de suivi de l’ensemble des garanties, y compris celles qui ne relèvent pas des politiques publiques conduites
 
@@ -913,11 +913,11 @@ Pour ce qui concerne le programme 114 – Appels en garantie de l’Etat, le sui
 
 Pour l’exercice 2012, la Cour formule trois recommandations :
 
- donner une information plus complète sur les enjeux du programme 114, en veillant notamment à ce que ses indicateurs couvrent l’ensemble des actions du programme ;
+− donner une information plus complète sur les enjeux du programme 114, en veillant notamment à ce que ses indicateurs couvrent l’ensemble des actions du programme ;
 
- mettre la structure du programme en cohérence avec la présentation de l’annexe du compte général de l’Etat ;
+− mettre la structure du programme en cohérence avec la présentation de l’annexe du compte général de l’Etat ;
 
- consolider le dispositif de recensement des garanties, notamment en le formalisant par la rédaction d’un guide de procédure adapté.
+− consolider le dispositif de recensement des garanties, notamment en le formalisant par la rédaction d’un guide de procédure adapté.
 
 [^38]: 38 Cf. article 11 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable. 39 Cf. courrier du directeur général du Trésor en date du 24 avril 2012.
 
@@ -928,11 +928,11 @@ Pour l’exercice 2012, la Cour formule trois recommandations :
 
 Placé sous la responsabilité du directeur général du Trésor, le programme 145 – Epargne rassemble divers dispositifs relevant de la politique publique de l’épargne. Mobilisant des crédits d’intervention, des crédits de fonctionnement ainsi qu’un large volant de dépenses fiscales, il a pour finalités combinées :
 
- de favoriser l’investissement dans le financement du logement à l’aide de dispositifs de portée générale40 ou ciblés41 ;
+− de favoriser l’investissement dans le financement du logement à l’aide de dispositifs de portée générale40 ou ciblés41 ;
 
- d’encourager la collecte d’épargne réglementée42 afin de financer, notamment, le logement social ;
+− d’encourager la collecte d’épargne réglementée42 afin de financer, notamment, le logement social ;
 
- de soutenir la constitution par les ménages d’une épargne de long terme, essentiellement sous forme d’assurance-vie.
+− de soutenir la constitution par les ménages d’une épargne de long terme, essentiellement sous forme d’assurance-vie.
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -1368,7 +1368,7 @@ Pour ce qui concerne le programme 145 – Epargne, le suivi des recommandations 
 
 Pour l’exercice 2012, la Cour formule la recommandation suivante :
 
- Eviter toute mesure de gestion de crédits susceptible de se traduire en fin d’exercice par un déficit du compte de l’Etat auprès du Crédit foncier de France.
+− Eviter toute mesure de gestion de crédits susceptible de se traduire en fin d’exercice par un déficit du compte de l’Etat auprès du Crédit foncier de France.
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1566,10 +1566,10 @@ Le programme 336 – Dotation en capital du MES est constitué d’une action un
 
 La loi de finances rectificative du 14 mars 2012 a doté le programme 336 de 16,31 Md€ d’autorisations d’engagement (AE) et de 6,52 Md€ de crédits de paiement (CP).
 
- Le montant des autorisations d’engagement correspondait à la quote-part française de 20,3856 % dans le capital appelé du mécanisme européen de stabilité (80 Md€ au total) que la France s’est engagée à apporter, par cinquième, d’ici la mi-2014.
+− Le montant des autorisations d’engagement correspondait à la quote-part française de 20,3856 % dans le capital appelé du mécanisme européen de stabilité (80 Md€ au total) que la France s’est engagée à apporter, par cinquième, d’ici la mi-2014.
 
 <!-- tableau id=p064-t559 pages=64 -->
- Le montant des crédits de paiement correspondait aux deux premières tranches que la France a versées en 2012 (cf. infra).
+− Le montant des crédits de paiement correspondait aux deux premières tranches que la France a versées en 2012 (cf. infra).
 
 | € | LFR 14 mars 2012 AE | LFR 14 mars 2012 CP | Exécution 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- |
@@ -1628,9 +1628,9 @@ Les indicateurs de suivi de la performance du programme 336 – Dotation en capi
 <!-- p. 67 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 67 -->
 
- le taux de revue positive traduit l’appréciation des évaluateurs quant au respect des conditionnalités des programmes d’assistance. Sa valeur cible est fixée à 100 % ;
+− le taux de revue positive traduit l’appréciation des évaluateurs quant au respect des conditionnalités des programmes d’assistance. Sa valeur cible est fixée à 100 % ;
 
- le taux de respect des objectifs fixés dans les revues mesure l’atteinte par les pays bénéficiaires des objectifs révisés fixés par les accords signés avec le MES. Sa valeur cible est fixée à 100 %. A la lumière du montant facial des crédits de paiement du programme 336, la définition d’indicateurs de performance détaillés apparaît pleinement justifiée. Elle contribue en effet à informer le plus largement possible le Parlement et le citoyen sur la destination et l’utilité des dépenses nouvelles et importantes qu’il recouvre.
+− le taux de respect des objectifs fixés dans les revues mesure l’atteinte par les pays bénéficiaires des objectifs révisés fixés par les accords signés avec le MES. Sa valeur cible est fixée à 100 %. A la lumière du montant facial des crédits de paiement du programme 336, la définition d’indicateurs de performance détaillés apparaît pleinement justifiée. Elle contribue en effet à informer le plus largement possible le Parlement et le citoyen sur la destination et l’utilité des dépenses nouvelles et importantes qu’il recouvre.
 
 La direction générale du Trésor a d’ores et déjà indiqué que ces indicateurs « seront estimés dans le cadre du rapport annuel de performance 2012 ». Constatant toutefois qu’ils n’ont pas été reportés au projet annuel de performance présenté dans le cadre du PLF 2013, la Cour s’assurera de la pérennité de leur suivi pour l’ensemble des exercices budgétaires de la période 2012 – 2014.
 

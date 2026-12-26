@@ -50,11 +50,11 @@ L’IR-CEHR et les prélèvements sociaux ont deux principes communs : ils sont 
 
 ### Au-delà de ces adaptations purement techniques, le législateur prévoit également des règles fiscales (assiette, taux) différentes selon la catégorie de revenus ou de contribuables considérée, dans le but :
 
- d’accroître l’efficacité économique de l’impôt — comme l’illustre la création du prélèvement forfaitaire unique (PFU) sur les revenus du capital en 2018 ;
+◆ d’accroître l’efficacité économique de l’impôt — comme l’illustre la création du prélèvement forfaitaire unique (PFU) sur les revenus du capital en 2018 ;
 
- d’atteindre des objectifs de politiques publiques en recourant à des dépenses fiscales incitatives plutôt qu’en allouant des crédits budgétaires ;
+◆ d’atteindre des objectifs de politiques publiques en recourant à des dépenses fiscales incitatives plutôt qu’en allouant des crédits budgétaires ;
 
- et de modifier la répartition des charges publiques pour tenir compte des capacités contributives des personnes touchant ces revenus.
+◆ et de modifier la répartition des charges publiques pour tenir compte des capacités contributives des personnes touchant ces revenus.
 
 Le législateur peut également maintenir des différences de traitement introduites antérieurement mais ne trouvant plus de justification, pour préserver la stabilité de la norme fiscale.
 
@@ -74,11 +74,11 @@ D’une manière générale, les modalités d’évaluation doivent être adapt�
 
 Sur la base des données disponibles, les rapporteurs relèvent plusieurs incohérences dans l’imposition applicable à certains revenus et recommandent leur révision sans toutefois rechercher des gains budgétaires nets. En particulier :
 
- les pensions de retraites bénéficient d’avantages importants au regard de l’IR et de la CSG, sous la forme respectivement d’un abattement d’assiette et d’un taux normal dérogatoire. Ces mesures sont essentiellement justifiées par une volonté de réduire les charges pesant sur les retraités. Elles sont pourtant insuffisamment ciblées, puisqu’elles bénéficient à l’ensemble des retraités, alors que ceux-ci constituent une catégorie socio-professionnelle plus aisée et moins sujette à la pauvreté que le reste de la population. Les rapporteurs recommandent en conséquence la suppression de ces avantages ;
+◆ les pensions de retraites bénéficient d’avantages importants au regard de l’IR et de la CSG, sous la forme respectivement d’un abattement d’assiette et d’un taux normal dérogatoire. Ces mesures sont essentiellement justifiées par une volonté de réduire les charges pesant sur les retraités. Elles sont pourtant insuffisamment ciblées, puisqu’elles bénéficient à l’ensemble des retraités, alors que ceux-ci constituent une catégorie socio-professionnelle plus aisée et moins sujette à la pauvreté que le reste de la population. Les rapporteurs recommandent en conséquence la suppression de ces avantages ;
 
- plusieurs phénomènes de distorsion sont liés aux règles de calcul des charges nécessaires à l’acquisition des revenus. En particulier, en matière de bénéfices industriels et commerciaux, les rapporteurs réitèrent la recommandation de mettre fin à la possibilité de double-amortissement des immeubles mis en location meublée non professionnelle. Ils soulignent également la nécessité de davantage objectiver les règles de déductions forfaitaires représentatives de charges, dont certaines sont anciennes et n’ont pas été réactualisées en fonction des mutations économiques ;
+◆ plusieurs phénomènes de distorsion sont liés aux règles de calcul des charges nécessaires à l’acquisition des revenus. En particulier, en matière de bénéfices industriels et commerciaux, les rapporteurs réitèrent la recommandation de mettre fin à la possibilité de double-amortissement des immeubles mis en location meublée non professionnelle. Ils soulignent également la nécessité de davantage objectiver les règles de déductions forfaitaires représentatives de charges, dont certaines sont anciennes et n’ont pas été réactualisées en fonction des mutations économiques ;
 
- en matière de plus-values, les abattements forfaitaires pour durée de détention sont décorrélés de toute réalité économique et sont à l’origine de variations très importantes de taux d’imposition effectifs ; ils gagneraient à être davantage documentés, voire remplacés par l’application d’un coefficient d’inflation. En outre, la purge des plus-values latentes lors de la transmission des biens à titre gratuit constitue un avantage fort au bénéfice de cette catégorie de revenus qui n’apparaît pas justifié aux rapporteurs. La jurisprudence du Conseil constitutionnel sur l’interdiction d’imposer un revenu non disponible complique toutefois la possibilité de mettre fin à ce mécanisme.
+◆ en matière de plus-values, les abattements forfaitaires pour durée de détention sont décorrélés de toute réalité économique et sont à l’origine de variations très importantes de taux d’imposition effectifs ; ils gagneraient à être davantage documentés, voire remplacés par l’application d’un coefficient d’inflation. En outre, la purge des plus-values latentes lors de la transmission des biens à titre gratuit constitue un avantage fort au bénéfice de cette catégorie de revenus qui n’apparaît pas justifié aux rapporteurs. La jurisprudence du Conseil constitutionnel sur l’interdiction d’imposer un revenu non disponible complique toutefois la possibilité de mettre fin à ce mécanisme.
 
 Enfin, la création du PFU en 2018 introduit des distorsions en faveur des revenus du capital, plus mobiles, avec un objectif affiché de favoriser les investissements et de renforcer l’attractivité fiscale de la France. Les premiers éléments d’évaluation indiquent que ses effets économiques sont encore limités à court-terme, même si son coût budgétaire est pour l’heure maîtrisé. Tout en rappelant la nécessité d’assurer une forme de stabilité fiscale à l’issue de la réforme de 2018, les rapporteurs appellent à poursuivre les travaux d’évaluation du PFU à moyen-terme.
 
@@ -252,11 +252,11 @@ Les différentes propositions du rapport visent à corriger les incohérences re
 
 Le rapport est accompagné de trois annexes :
 
- l’annexe I expose de façon plus détaillée les règles de détermination d’assiette des différentes cédules de l’impôt sur le revenu ;
+◆ l’annexe I expose de façon plus détaillée les règles de détermination d’assiette des différentes cédules de l’impôt sur le revenu ;
 
- l’annexe II détaille les calculs réalisés par les rapporteurs sur les impositions cumulées ;
+◆ l’annexe II détaille les calculs réalisés par les rapporteurs sur les impositions cumulées ;
 
- la lettre de mission des rapporteurs figure en annexe III.
+◆ la lettre de mission des rapporteurs figure en annexe III.
 
 Les rapporteurs ont eu la possibilité de bénéficier de données chiffrées non publiques communiquées par la direction de la sécurité sociale (DSS). Ils n’ont en revanche pas obtenu de la direction de la législation fiscale (DLF) la communication de données sur l’effet des règles de calcul de l’impôt, au-delà de celles publiées chaque année en annexe du projet de loi de finances.
 
@@ -329,13 +329,13 @@ L’un des principes essentiels de cet impôt, auquel il est souvent identifié,
 
 ### Outre la progressivité, l’impôt sur le revenu repose, dès l’origine, sur deux principes essentiels tenant au calcul de son assiette :
 
- l’universalité des revenus pris en compte. Dès 1914, la loi10 inclut dans l’assiette de l’impôt les revenus de plusieurs cédules explicitement déterminées, qui correspondent aux principales sources de revenus récurrentes que touchent les ménages français de l’époque. Elle y ajoute, à titre générique, « les bénéfices de toutes les occupations lucratives auxquelles il se livre ». Si la jurisprudence du Conseil d’État a permis de préciser la définition d’un « bénéfice » ou d’un « revenu », le législateur a, à plusieurs reprises, modifié la loi de façon à inclure explicitement certaines catégories de recettes, y compris illicites, dans l’assiette de l’impôt sur le revenu. Il en va ainsi des plus-values de cession en 1976 ou des produits d’assurance-vie en 198311 – des abattements spécifiques restant néanmoins prévus pour ces catégories de revenus jusqu’alors non assujettis ;
+◆ l’universalité des revenus pris en compte. Dès 1914, la loi10 inclut dans l’assiette de l’impôt les revenus de plusieurs cédules explicitement déterminées, qui correspondent aux principales sources de revenus récurrentes que touchent les ménages français de l’époque. Elle y ajoute, à titre générique, « les bénéfices de toutes les occupations lucratives auxquelles il se livre ». Si la jurisprudence du Conseil d’État a permis de préciser la définition d’un « bénéfice » ou d’un « revenu », le législateur a, à plusieurs reprises, modifié la loi de façon à inclure explicitement certaines catégories de recettes, y compris illicites, dans l’assiette de l’impôt sur le revenu. Il en va ainsi des plus-values de cession en 1976 ou des produits d’assurance-vie en 198311 – des abattements spécifiques restant néanmoins prévus pour ces catégories de revenus jusqu’alors non assujettis ;
 
- l’imposition de revenus nets de charges nécessaires à leur acquisition. Dès 1914 également12, la loi prévoit, pour établir l’assiette de l’impôt, la déduction des charges encourues : l’impôt porte sur le bénéfice des activités lucratives — notion comptable correspondant à la différence entre les produits et les charges de l’entreprise —, et la loi prévoit explicitement la possibilité de déduction des intérêts d’emprunts, des arrérages de rente, et de report des déficits d’une activité sur le revenu global.
+◆ l’imposition de revenus nets de charges nécessaires à leur acquisition. Dès 1914 également12, la loi prévoit, pour établir l’assiette de l’impôt, la déduction des charges encourues : l’impôt porte sur le bénéfice des activités lucratives — notion comptable correspondant à la différence entre les produits et les charges de l’entreprise —, et la loi prévoit explicitement la possibilité de déduction des intérêts d’emprunts, des arrérages de rente, et de report des déficits d’une activité sur le revenu global.
 
 Ces principes relatifs à la fixation de l’assiette de l’impôt sur le revenu sont désormais codifiés aux articles 12 et 13 du CGI. De façon constante depuis la promulgation du CGI en 1945, ces articles énoncent que :
 
- « l’impôt est dû chaque année à raison des bénéfices ou revenus que le contribuable réalise ou dont il dispose au cours de la même année » (art. 12) ;
+◆ « l’impôt est dû chaque année à raison des bénéfices ou revenus que le contribuable réalise ou dont il dispose au cours de la même année » (art. 12) ;
 
 [^9]: 9 Loi du 15 juillet 1914 portant fixation du budget général des dépenses et des recettes de l’exercice 1914, publiée au Journal officiel du 18 juillet 1914.
 
@@ -349,7 +349,7 @@ Ces principes relatifs à la fixation de l’assiette de l’impôt sur le reven
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 15 - -->
 
- « le bénéfice ou revenu imposable est constitué par l’excédent du produit brut […] sur les dépenses effectuées en vue de l’acquisition et de la conservation du revenu » (art. 13).
+◆ « le bénéfice ou revenu imposable est constitué par l’excédent du produit brut […] sur les dépenses effectuées en vue de l’acquisition et de la conservation du revenu » (art. 13).
 
 Ils constituent la sous-section consacrée à la « définition générale du revenu imposable » dans le chapitre du CGI consacrée à l’impôt sur le revenu.
 
@@ -363,11 +363,11 @@ La conjonction de ces deux principes est complexe dans sa mise en œuvre, dans l
 
 Compte tenu du principe d’universalité, la totalité des revenus doivent, en principe, être assujettis à l’impôt. Le législateur, l’administration fiscale et le Conseil d’État ont dû tirer les conséquences du fait que les modalités de rémunération de l’activité économique pouvaient revêtir de nombreuses formes. Pour chaque catégorie, le législateur a dû déterminer :
 
- quel était le fait générateur de l’imposition, autrement dit à partir de quel moment le revenu ou le bénéfice pouvait être considéré comme disponible et donc imposé ;
+◆ quel était le fait générateur de l’imposition, autrement dit à partir de quel moment le revenu ou le bénéfice pouvait être considéré comme disponible et donc imposé ;
 
- quelles étaient les charges qui devaient être considérées comme nécessaires ou utiles à l’acquisition des revenus considérés ;
+◆ quelles étaient les charges qui devaient être considérées comme nécessaires ou utiles à l’acquisition des revenus considérés ;
 
- dans quelle mesure, si ces charges excèdent les produits qu’elles génèrent, les déficits pouvaient être imputés sur le revenu net global ou reportés sur les revenus des années ultérieures.
+◆ dans quelle mesure, si ces charges excèdent les produits qu’elles génèrent, les déficits pouvaient être imputés sur le revenu net global ou reportés sur les revenus des années ultérieures.
 
 Ces décisions conduisent à adapter les principes énoncés aux articles 12 et 13 à la diversité des sources de revenus considérés. Ainsi, le calcul d’une plus-value de cession d’un bien ne peut logiquement être réalisé sur les mêmes bases que la détermination du revenu net issu d’une rente viagère constituée à titre onéreux. En outre, il n’existe pas de manière « naturelle » de déterminer le revenu taxable. C’est donc le législateur qui détermine les règles d’assiette pour chaque catégorie de revenus. Ainsi, les articles 150-0 D et 150 V du CGI établissent l’assiette de l’impôt sur le revenu frappant respectivement les plus-values sur valeurs mobilières et droits sociaux et les plus-values sur biens immobiliers, et prévoient des différences de traitement. Par exemple, les premières peuvent donner lieu à compensation entre les plus-values et les moins-values constatées sur une année ; les secondes sont calculées en tenant compte des frais de notaires, d’intermédiation et des droits de mutation ; et les règles de prise en compte de la valeur du temps et de l’érosion monétaire sont différentes entre ces catégories. La juste appréciation par le législateur de ce qu’est un revenu disponible et une charge nécessaire à son acquisition constitue donc un élément clef de l’égalité de traitement entre les différentes catégories de revenus, et donc de l’équité fiscale et de la neutralité économique de l’impôt.
 
@@ -399,21 +399,21 @@ Source : Rapporteurs.
 
 Ces catégories sont :
 
- les revenus fonciers (I) ;
+◆ les revenus fonciers (I) ;
 
- les bénéfices industriels et commerciaux (II) ;
+◆ les bénéfices industriels et commerciaux (II) ;
 
- les bénéfices de l’exploitation agricole (IV) ;
+◆ les bénéfices de l’exploitation agricole (IV) ;
 
- les traitements, salaires, pensions et rentes viagères (V), auxquels se rattachent les rémunérations allouées aux gérants et associés de certaines sociétés (III) ;
+◆ les traitements, salaires, pensions et rentes viagères (V), auxquels se rattachent les rémunérations allouées aux gérants et associés de certaines sociétés (III) ;
 
- les bénéfices des professions non commerciales (VI) ;
+◆ les bénéfices des professions non commerciales (VI) ;
 
- les revenus des capitaux mobiliers (VII) ;
+◆ les revenus des capitaux mobiliers (VII) ;
 
- les profits réalisés sur des instruments financiers à terme (VII bis) ;
+◆ les profits réalisés sur des instruments financiers à terme (VII bis) ;
 
- les plus-values de cession à titre onéreux de biens ou de droits de toutes natures (VII ter).
+◆ les plus-values de cession à titre onéreux de biens ou de droits de toutes natures (VII ter).
 
 Les différentes catégories comportent en principe une cohérence interne. Celle-ci est toutefois variable : par exemple, la catégorie des bénéfices non commerciaux (BNC) inclut l’ensemble des revenus sporadiques (qui ne se rattachent à aucune autre catégorie) ; la catégorie des traitements, salaires, pensions et rentes viagères inclut des sous-catégories de revenus dont chacune obéit à des règles qui lui sont propres.
 
@@ -499,11 +499,11 @@ Des choix de politique fiscale ont conduit à compliquer l’algorithme qui déf
 
 Les principaux mécanismes pouvant être cités sont les suivants :
 
- le plafonnement de l’effet du quotient par demi-part, c’est-à-dire de la différence entre l’impôt dû et l’impôt qui serait dû si le foyer fiscal ne disposait pas de cette demi-part. Le plafonnement ne concerne pas la part acquise au mariage ou à la signature d’un contrat de PACS17. Son montant est en principe de 1 759 € par demi-part sur les revenus de 2023 déclarés en 2024 mais peut connaître de nombreux ajustements ;
+◆ le plafonnement de l’effet du quotient par demi-part, c’est-à-dire de la différence entre l’impôt dû et l’impôt qui serait dû si le foyer fiscal ne disposait pas de cette demi-part. Le plafonnement ne concerne pas la part acquise au mariage ou à la signature d’un contrat de PACS17. Son montant est en principe de 1 759 € par demi-part sur les revenus de 2023 déclarés en 2024 mais peut connaître de nombreux ajustements ;
 
- la mise en œuvre d’un système de quotient pour les revenus exceptionnels. En présence de tels revenus, l’impôt du contribuable est calculé dans un premier temps sur les seuls revenus normaux. Est ensuite établie une cotisation d’impôt supplémentaire virtuelle qui découlerait de l’application du barème aux revenus normaux majorés du quart des revenus exceptionnels. L’impôt total dû est égal à l’impôt sur les revenus normaux, augmenté du quadruple de cette cotisation supplémentaire virtuelle ;
+◆ la mise en œuvre d’un système de quotient pour les revenus exceptionnels. En présence de tels revenus, l’impôt du contribuable est calculé dans un premier temps sur les seuls revenus normaux. Est ensuite établie une cotisation d’impôt supplémentaire virtuelle qui découlerait de l’application du barème aux revenus normaux majorés du quart des revenus exceptionnels. L’impôt total dû est égal à l’impôt sur les revenus normaux, augmenté du quadruple de cette cotisation supplémentaire virtuelle ;
 
- l’application de prélèvements forfaitaires libératoires à certains sous-ensembles constituant le revenu. Les revenus frappés par le prélèvement forfaitaire libératoire sont imposés à un taux proportionnel, puis exclus de l’assiette du revenu net global. Ils n’ont donc d’effet ni sur l’assiette, ni sur le taux moyen lors de l’application du barème. Parmi ces prélèvements forfaitaires libératoires, doivent notamment être cités le prélèvement forfaitaire unique (PFU) sur les revenus du capital, au taux de 12,8 % ;
+◆ l’application de prélèvements forfaitaires libératoires à certains sous-ensembles constituant le revenu. Les revenus frappés par le prélèvement forfaitaire libératoire sont imposés à un taux proportionnel, puis exclus de l’assiette du revenu net global. Ils n’ont donc d’effet ni sur l’assiette, ni sur le taux moyen lors de l’application du barème. Parmi ces prélèvements forfaitaires libératoires, doivent notamment être cités le prélèvement forfaitaire unique (PFU) sur les revenus du capital, au taux de 12,8 % ;
 
 [^17]: 17 Toutefois, l’application des règles de calcul suffit à borner l’effet du quotient conjugal : pour un couple sans enfant à charge, l’effet du quotient est maximisé lorsque l’un des membres du foyer perçoit des revenus doubles du seuil d’entrée dans la tranche supérieure de l’impôt sur le revenu, alors que l’autre membre ne perçoit pas de revenu. Pour l’imposition 2024 des revenus 2023, l’effet du quotient est alors de 22 855 €. En tenant compte de la CEHR, l’effet maximal de la conjugalisation est atteint pour un foyer constitué d’un membre percevant un revenu de 1 000 000 € et d’un individu sans revenu ; l’effet atteint alors 35 355 € pour les revenus 2023.
 
@@ -511,7 +511,7 @@ Les principaux mécanismes pouvant être cités sont les suivants :
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 20 - -->
 
- la mise en œuvre après l’étape 4c d’une décote et le non-recouvrement de l’impôt dû en dessous du seuil de 61 € apprécié après décote. Ces deux mécanismes conjugués ont pour effet de réduire ou d’annuler l’impôt dû après application du barème en dessous d’un certain montant, afin de retarder l’entrée dans l’impôt des foyers à faibles revenus. L’effet de la décote dépend du statut du foyer fiscal, selon que celui-ci est composé ou non d’un couple soumis à imposition commune (cf. tableau 4).
+◆ la mise en œuvre après l’étape 4c d’une décote et le non-recouvrement de l’impôt dû en dessous du seuil de 61 € apprécié après décote. Ces deux mécanismes conjugués ont pour effet de réduire ou d’annuler l’impôt dû après application du barème en dessous d’un certain montant, afin de retarder l’entrée dans l’impôt des foyers à faibles revenus. L’effet de la décote dépend du statut du foyer fiscal, selon que celui-ci est composé ou non d’un couple soumis à imposition commune (cf. tableau 4).
 
 <!-- tableau id=p020-t220 pages=20 -->
 Tableau 4 : Modalités d’application de la décote et du seuil de non-recouvrement applicables aux revenus 2023, à partir de l’impôt dû avant décote (𝑰𝒂𝒅), pour obtenir l’impôt total (𝑰𝒕𝒐𝒕) en euros
@@ -530,17 +530,17 @@ En outre, l’impôt sur le revenu est complété par un prélèvement additionn
 
 Néanmoins, à la différence de l’impôt sur le revenu :
 
- le seul critère de personnalisation applicable concerne les couples soumis à imposition commune. Autrement dit, les parts liées aux enfants et les parts de solidarité ne sont pas prises en compte ;
+◆ le seul critère de personnalisation applicable concerne les couples soumis à imposition commune. Autrement dit, les parts liées aux enfants et les parts de solidarité ne sont pas prises en compte ;
 
- cet impôt est assis sur une assiette appelée revenu fiscal de référence, plus large que le revenu net global du foyer utilisé pour le calcul de l’IR. Ce dernier est obtenu par la réintégration de certaines charges déductibles et revenus exonérés19, ainsi que celle des revenus ayant été soumis à un prélèvement libératoire de l’impôt sur le revenu. Ainsi, par exemple, les revenus du capital relevant du prélèvement forfaitaire unique sont soumis à la CEHR si le revenu fiscal de référence du foyer excède 250 000 € en tenant compte de ces revenus du capital.
+◆ cet impôt est assis sur une assiette appelée revenu fiscal de référence, plus large que le revenu net global du foyer utilisé pour le calcul de l’IR. Ce dernier est obtenu par la réintégration de certaines charges déductibles et revenus exonérés19, ainsi que celle des revenus ayant été soumis à un prélèvement libératoire de l’impôt sur le revenu. Ainsi, par exemple, les revenus du capital relevant du prélèvement forfaitaire unique sont soumis à la CEHR si le revenu fiscal de référence du foyer excède 250 000 € en tenant compte de ces revenus du capital.
 
 ### L’enchevêtrement de ces nombreuses règles a pour effet de rendre impossible une présentation unifiée et courte sans perte de rigueur. Le tableau 5 présente toutefois un barème unifié simplifié des prélèvements dus sous les hypothèses suivantes :
 
- le foyer est réduit à un couple soumis à imposition commune ou à un individu seul ;
+◆ le foyer est réduit à un couple soumis à imposition commune ou à un individu seul ;
 
- le revenu imposable au titre de l’impôt sur le revenu est égal au revenu fiscal de référence — en particulier, tous les revenus du foyer sont imposés au barème ;
+◆ le revenu imposable au titre de l’impôt sur le revenu est égal au revenu fiscal de référence — en particulier, tous les revenus du foyer sont imposés au barème ;
 
- le contribuable réside en métropole.
+◆ le contribuable réside en métropole.
 
 [^18]: 18 Le caractère « exceptionnel » de cette contribution est lié au fait qu’en application du III de l’article 2 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, le texte créant la CEHR est applicable « jusqu’à l’imposition des revenus de l’année au titre de laquelle le déficit public des administrations publiques est nul ».
 
@@ -573,15 +573,15 @@ Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 202
 
 Le calcul de l’impôt sur le revenu est compliqué par l’application à toutes les étapes de mécanismes dérogatoires et de plafonnement des effets desdits mécanismes, constituant des dépenses fiscales. Parmi les principales catégories de mécanismes dérogatoires, peuvent être cités :
 
- l’exonération expresse de certaines catégories de revenus, ou l’application d’abattements pour la détermination du revenu brut ;
+◆ l’exonération expresse de certaines catégories de revenus, ou l’application d’abattements pour la détermination du revenu brut ;
 
- la possibilité de déduire certaines dépenses sans qu’il s’agisse de charges nécessaires à l’acquisition des revenus ;
+◆ la possibilité de déduire certaines dépenses sans qu’il s’agisse de charges nécessaires à l’acquisition des revenus ;
 
- l’application d’abattements spéciaux sur le revenu net global ;
+◆ l’application d’abattements spéciaux sur le revenu net global ;
 
- l’octroi de demi-parts supplémentaires de solidarité, qui conduisent à abaisser le taux d’imposition des revenus ;
+◆ l’octroi de demi-parts supplémentaires de solidarité, qui conduisent à abaisser le taux d’imposition des revenus ;
 
- la mise en œuvre de divers crédits et réductions d’impôts avant ou après décote, de plein droit en fonction de la situation du contribuable ou afin de compenser certaines dépenses.
+◆ la mise en œuvre de divers crédits et réductions d’impôts avant ou après décote, de plein droit en fonction de la situation du contribuable ou afin de compenser certaines dépenses.
 
 Ces dispositifs sont étudiés de façon plus approfondie par le rapport particulier n° 5.
 
@@ -591,19 +591,19 @@ Ces dispositifs sont étudiés de façon plus approfondie par le rapport particu
 
 Les prélèvements sociaux forment un ensemble d’impositions sur les revenus bruts. Cette catégorie regroupe quatre prélèvements :
 
- la contribution sociale généralisée (CSG). Ce nom générique recouvre quatre impositions juridiquement distinctes pesant respectivement sur les revenus d’activité et de remplacement, les revenus du patrimoine, les produits de placement et les gains et mises de jeux. Celles-ci s’appliquent au taux de :  8,3 % (taux normal) sur les pensions de retraite et d’invalidité ;  6,2 % sur les indemnités d’activité partielle et d’activité partielle de longue durée, les indemnités journalières de sécurité sociale (IJSS) et les allocations chômage ;
+◆ la contribution sociale généralisée (CSG). Ce nom générique recouvre quatre impositions juridiquement distinctes pesant respectivement sur les revenus d’activité et de remplacement, les revenus du patrimoine, les produits de placement et les gains et mises de jeux. Celles-ci s’appliquent au taux de : • 8,3 % (taux normal) sur les pensions de retraite et d’invalidité ; • 6,2 % sur les indemnités d’activité partielle et d’activité partielle de longue durée, les indemnités journalières de sécurité sociale (IJSS) et les allocations chômage ;
 
 <!-- p. 22 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 22 - -->
 
- 6,6 % sur les produits et mises de jeux ;  9,2 % sur l’ensemble des autres revenus assujettis (activité, capital) ;
+• 6,6 % sur les produits et mises de jeux ; • 9,2 % sur l’ensemble des autres revenus assujettis (activité, capital) ;
 
- la contribution pour le remboursement de la dette sociale (CRDS), au taux de 0,5 % sur la totalité des revenus ;
+◆ la contribution pour le remboursement de la dette sociale (CRDS), au taux de 0,5 % sur la totalité des revenus ;
 
- la contribution additionnelle de solidarité et d’autonomie (CASA), frappant les retraites, pensions d’invalidité et allocations de préretraites au taux de 0,3 % ;
+◆ la contribution additionnelle de solidarité et d’autonomie (CASA), frappant les retraites, pensions d’invalidité et allocations de préretraites au taux de 0,3 % ;
 
- le prélèvement de solidarité sur les seuls revenus du patrimoine, au taux de 7,5 %.
+◆ le prélèvement de solidarité sur les seuls revenus du patrimoine, au taux de 7,5 %.
 
 En particulier, le cumul des impositions applicables donne lieu à un prélèvement au taux non personnalisé de 9,7 % sur les revenus d’activité et de 17,2 % sur les revenus du patrimoine et des produits de placement.
 
@@ -641,9 +641,9 @@ La contribution sociale sur les revenus d’activité et de remplacement est pr�
 
 Contrairement à l’IR, la CSG est due par les personnes physiques, remplissant deux conditions :
 
- elles sont domiciliées fiscalement en France (au sens du domicile fiscal IR)22 ;
+◆ elles sont domiciliées fiscalement en France (au sens du domicile fiscal IR)22 ;
 
- elles sont à la charge d’un régime français d’assurance maladie obligatoire.
+◆ elles sont à la charge d’un régime français d’assurance maladie obligatoire.
 
 Cette seconde condition est issue du droit de l’Union européenne23, qui fixe une règle d’unicité de la législation applicable en matière de sécurité sociale. En effet, si la CSG est considérée comme faisant partie des « impositions de toutes natures » en droit interne24, elle est considérée comme une cotisation sociale par le juge européen25 du fait de son affectation aux régimes de sécurité sociale français, ouvrant droit à exonération pour les contribuables qui n’en bénéficient pas.
 
@@ -655,11 +655,11 @@ Avec un rendement de près de 142 Md€ en 2022, la CSG est le deuxième impôt 
 
 Les revenus d’activité connaissent peu d’exceptions d’assiette. L’article L. 136-1-1 du code de la sécurité sociale prévoit une assiette large en matière de revenus d’activité. Ces derniers intègrent :
 
- les revenus salariaux et assimilés (traitements, indemnités, émoluments, salaires, allocations, pensions, rentes viagères) ;
+◆ les revenus salariaux et assimilés (traitements, indemnités, émoluments, salaires, allocations, pensions, rentes viagères) ;
 
- les revenus des travailleurs indépendants ;
+◆ les revenus des travailleurs indépendants ;
 
- les revenus des exploitants agricoles (au sens des revenus de l’article L. 731-14 du code rural et de la pêche maritime)26.
+◆ les revenus des exploitants agricoles (au sens des revenus de l’article L. 731-14 du code rural et de la pêche maritime)26.
 
 Les règles de prise en compte des charges nécessaires à l’acquisition des revenus sont différentes pour la CSG et pour l’IR. En particulier, la contribution sociale sur les revenus d’activité est assise sur les revenus bruts.
 
@@ -677,29 +677,29 @@ Les règles de prise en compte des charges nécessaires à l’acquisition des r
 
 Ainsi :
 
- en ce qui concerne les traitements et salaires, l’assiette retenue est proche de celle utilisée pour le calcul des cotisations sociales (cf. 3.2.1), sans déduction des cotisations à la charge du salarié. Toutefois, l’assiette de la CSG intègre également les contributions patronales finançant les prestations de retraite et de prévoyance non obligatoires, les indemnités de mise à la retraite, de licenciement ou de départ volontaire dans le cadre d’un plan social pour la partie qui excède les montants conventionnels ou légaux, les primes liées à la participation et à l’intéressement des salariés ;
+◆ en ce qui concerne les traitements et salaires, l’assiette retenue est proche de celle utilisée pour le calcul des cotisations sociales (cf. 3.2.1), sans déduction des cotisations à la charge du salarié. Toutefois, l’assiette de la CSG intègre également les contributions patronales finançant les prestations de retraite et de prévoyance non obligatoires, les indemnités de mise à la retraite, de licenciement ou de départ volontaire dans le cadre d’un plan social pour la partie qui excède les montants conventionnels ou légaux, les primes liées à la participation et à l’intéressement des salariés ;
 
- pour les revenus des travailleurs indépendants, l’assiette intègre les cotisations sociales personnelles obligatoires et les déductions ou exonérations accordées. Dans le cadre de la loi de financement de la sécurité sociale pour 2024, une réforme de l’assiette de la CSG et des cotisations sociales est prévue pour les indépendants à compter de l’imposition des revenus 2025 ; cette réforme conduit désormais à asseoir la CSG ainsi que la CRDS et les cotisations sociales sur une même assiette, qui constitue le pendant du revenu brut des travailleurs salariés27.
+◆ pour les revenus des travailleurs indépendants, l’assiette intègre les cotisations sociales personnelles obligatoires et les déductions ou exonérations accordées. Dans le cadre de la loi de financement de la sécurité sociale pour 2024, une réforme de l’assiette de la CSG et des cotisations sociales est prévue pour les indépendants à compter de l’imposition des revenus 2025 ; cette réforme conduit désormais à asseoir la CSG ainsi que la CRDS et les cotisations sociales sur une même assiette, qui constitue le pendant du revenu brut des travailleurs salariés27.
 
 En outre, s’agissant des revenus du travail, les charges nécessaires à l’acquisition des revenus sont évaluées forfaitairement à 1,75 %, sans possibilité de prise en compte des frais réels. Ainsi, la CSG (comme la CRDS, cf. 3.1.2) est calculée sur 98,25 % des revenus entrant dans le champ de l’abattement, notamment les salaires et primes attachées aux salaires28.
 
 L’assiette de contribution sociale sur les revenus d’activité connaît toutefois de rares exonérations, portant sur :
 
- les revenus des stagiaires et apprentis ;
+◆ les revenus des stagiaires et apprentis ;
 
- les accessoires du salaire (titres restaurant, vacances, services à domicile) ;
+◆ les accessoires du salaire (titres restaurant, vacances, services à domicile) ;
 
- les revenus issus de l’actionnariat salarié, qui font néanmoins l’objet de prélèvements ad hoc (cf. 3.2.2) ;
+◆ les revenus issus de l’actionnariat salarié, qui font néanmoins l’objet de prélèvements ad hoc (cf. 3.2.2) ;
 
- les indemnités de rupture du contrat de travail.
+◆ les indemnités de rupture du contrat de travail.
 
 Les revenus de remplacement sont soumis à la CSG, bien que des exonérations sur condition de revenus aient été introduites selon un principe de solidarité. L’article L. 136-1-2 du CSS intègre dans l’assiette de la CSG plusieurs revenus de remplacement :
 
- les pensions de retraite et d’invalidité ;
+◆ les pensions de retraite et d’invalidité ;
 
- les allocations de chômage et de préretraite ;
+◆ les allocations de chômage et de préretraite ;
 
- les indemnités journalières de sécurité sociale (IJSS) versées en substitution du salaire par la branche maladie-maternité-décès-invalidité.
+◆ les indemnités journalières de sécurité sociale (IJSS) versées en substitution du salaire par la branche maladie-maternité-décès-invalidité.
 
 [^27]: 27 Cette assiette est elle-même définie comme égale à 74 % du revenu avant cotisations sociales, CSG, CRDS et impôt sur le revenu, pendant du revenu « superbrut » des travailleurs salariés.
 
@@ -715,19 +715,19 @@ Par ailleurs, la déduction forfaitaire pour frais professionnels de 1,75 % s’
 
 La CSG sur les revenus du capital est perçue selon les mêmes modalités que l’IR. La CSG porte sur deux catégories de revenus du capital :
 
- les revenus du patrimoine ;
+◆ les revenus du patrimoine ;
 
- les produits de placement.
+◆ les produits de placement.
 
 Les revenus du patrimoine au sens de la CSG sont les mêmes que ceux considérés pour l’IR31 (article L. 136-6-1 du CSS). Ils recouvrent les montants nets des revenus fonciers, rentes viagères à titre onéreux, capitaux mobiliers, plus-values, épargne salariale, locations meublées non professionnelles. Les règles d’assiette sont le plus souvent communes, mais le code de la sécurité sociale prévoit la réintégration à l’assiette de la CSG de revenus bénéficiant d’exonérations ou d’abattements au titre de l’IR32.
 
 La CSG distingue les produits de placement au sein des revenus du capital. Pensée à l’origine comme temporaire, la CSG sur les produits de placement recouvre :
 
- les revenus mobiliers (par exemple, les obligations) soumis à prélèvement forfaitaire unique libératoire de l’IR ;
+◆ les revenus mobiliers (par exemple, les obligations) soumis à prélèvement forfaitaire unique libératoire de l’IR ;
 
- certaines plus-values (immobilières notamment) ;
+◆ certaines plus-values (immobilières notamment) ;
 
- les revenus d’épargne qui sont, en principe, exonérés d’IR (intérêts PEL, assurance vie).
+◆ les revenus d’épargne qui sont, en principe, exonérés d’IR (intérêts PEL, assurance vie).
 
 L’assiette de CSG connaît des exonérations en matière de produits de placement, à l’image des exonérations pratiquées en matière d’IR (revenus des livrets d’épargne réglementés).
 
@@ -749,13 +749,13 @@ Enfin, certains produits de jeux (gains des machines à sous) sont également so
 
 La CSG est un impôt cédulaire présentant différents taux en fonction des catégories d’assiette :
 
- en principe, un taux normal de 9,2 % sur l’ensemble des revenus assujettis, ce qui, aujourd’hui, concerne essentiellement les revenus d’activité et du capital ;
+◆ en principe, un taux normal de 9,2 % sur l’ensemble des revenus assujettis, ce qui, aujourd’hui, concerne essentiellement les revenus d’activité et du capital ;
 
- un taux « normal » dérogatoire33 de 8,3 % (depuis la loi du 24 décembre 2018) sur les pensions de retraite et d’invalidité ;
+◆ un taux « normal » dérogatoire33 de 8,3 % (depuis la loi du 24 décembre 2018) sur les pensions de retraite et d’invalidité ;
 
- un taux « normal » dérogatoire de 6,2 % sur les allocations chômage, les indemnités journalières de sécurité sociale (IJSS), les indemnités d’activité partielle et d’activité partielle de longue durée ;
+◆ un taux « normal » dérogatoire de 6,2 % sur les allocations chômage, les indemnités journalières de sécurité sociale (IJSS), les indemnités d’activité partielle et d’activité partielle de longue durée ;
 
- un taux de 6,2 % sur les produits et mises de jeux.
+◆ un taux de 6,2 % sur les produits et mises de jeux.
 
 Comme vu supra, en fonction de leur revenu et de leur nombre de parts, les foyers fiscaux peuvent se voir appliquer sur leurs pensions de retraite le taux normal, un taux médian, réduit, ou nul (exonération). Les taux applicables sont synthétisés dans le tableau 7. Le taux personnalisé s’applique sur l’ensemble des revenus du foyer et non pas de façon marginale, ce qui implique des effets de seuils, lesquels sont eux-mêmes atténués par des mesures de sursis avant changement de tranche. En matière d’allocations chômage, un taux réduit à 3,8 % est prévu pour les foyers fiscaux répondant aux conditions de revenu.
 
@@ -809,9 +809,9 @@ Créée en 1996, la CRDS a pour but de financer la caisse d’amortissement de l
 
 Comme la CSG, la CRDS est due par toutes les personnes physiques remplissant les deux conditions suivantes :
 
- elles sont domiciliées fiscalement en France ;
+◆ elles sont domiciliées fiscalement en France ;
 
- elles sont à la charge d’un régime français d’assurance maladie obligatoire.
+◆ elles sont à la charge d’un régime français d’assurance maladie obligatoire.
 
 Elle est recouvrée à la source par les Urssaf sur les revenus d’activité et de remplacement et par l’administration fiscale sur les autres revenus, sur le même modèle que la CSG. Son taux est unique et est fixé à 0,5 %. Elle n’est pas déductible de l’assiette de l’IR.
 
@@ -819,11 +819,11 @@ En matière d’assiette, la CRDS suit en principe les mêmes règles que la CSG
 
 Les revenus d’activité sont entendus largement. Tous les éléments soumis à cotisations salariales sont soumis à la CRDS, avec des extensions d’assiette concernant :
 
- les contributions patronales finançant les prestations de retraite supplémentaire et de prévoyance complémentaire ;
+◆ les contributions patronales finançant les prestations de retraite supplémentaire et de prévoyance complémentaire ;
 
- les indemnités de mise à la retraite, de licenciement ou de départ volontaire dans le cadre d’un plan social ;
+◆ les indemnités de mise à la retraite, de licenciement ou de départ volontaire dans le cadre d’un plan social ;
 
- les allocations versées par les employeurs au titre du congé parental.
+◆ les allocations versées par les employeurs au titre du congé parental.
 
 Comme pour la CSG, certains revenus d’activité bénéficient d’un abattement pour frais professionnels de 1,75 %.
 
@@ -831,23 +831,23 @@ Les revenus de remplacement entrent, avec peu d’exceptions, dans l’assiette 
 
 En revanche, l’assiette de la CRDS inclut des revenus de remplacement exclus de la CSG comme :
 
- les aides au logement et notamment les aides personnalisées au logement (APL), l’allocation de logement sociale (ALS) et l’allocation de logement familiale (ALF) ;
+◆ les aides au logement et notamment les aides personnalisées au logement (APL), l’allocation de logement sociale (ALS) et l’allocation de logement familiale (ALF) ;
 
 <!-- p. 28 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 28 - -->
 
- les prestations familiales comme les AF, la PAJE, l’allocation de rentrée scolaire et aussi les prestations extralégales ;
+◆ les prestations familiales comme les AF, la PAJE, l’allocation de rentrée scolaire et aussi les prestations extralégales ;
 
- la prime d’activité.
+◆ la prime d’activité.
 
 La CRDS connaît les mêmes règles d’exonération que la CSG pour les pensions et allocations chômage des foyers fiscaux éligibles, sans pour autant introduire de taux réduits. Enfin, certains revenus de remplacement bénéficient de l’abattement de 1,75 %.
 
 ### Les revenus du patrimoine et les produits de placement sont également couverts par la CRDS :
 
- en matière de revenus du patrimoine, l’ensemble des revenus est couvert : revenus fonciers, rentes viagères à titre onéreux, revenus des capitaux mobiliers, plus-values, revenus de l’épargne salariale. Sont également inclus les revenus issus des locations meublées non professionnelles, du régime micro BNC ou encore les revenus de source étrangère ;
+◆ en matière de revenus du patrimoine, l’ensemble des revenus est couvert : revenus fonciers, rentes viagères à titre onéreux, revenus des capitaux mobiliers, plus-values, revenus de l’épargne salariale. Sont également inclus les revenus issus des locations meublées non professionnelles, du régime micro BNC ou encore les revenus de source étrangère ;
 
- en matière de produits de placement, comme pour la CSG, la CRDS touche les revenus soumis à prélèvement forfaitaire libératoire et les revenus exonérés d’IR. Elle dispose de règles particulières pour les bons/contrats de capitalisation, PEA, PEP, CEL, PEL, PER ou encore l’épargne salariale.
+◆ en matière de produits de placement, comme pour la CSG, la CRDS touche les revenus soumis à prélèvement forfaitaire libératoire et les revenus exonérés d’IR. Elle dispose de règles particulières pour les bons/contrats de capitalisation, PEA, PEP, CEL, PEL, PER ou encore l’épargne salariale.
 
 Enfin, la CRDS inclut dans son assiette les produits des ventes de métaux et bijoux, de manière articulée avec la taxe forfaitaire existant sur ces revenus.
 
@@ -861,9 +861,9 @@ Le prélèvement de solidarité est aujourd’hui un impôt totalement affecté 
 
 L’assiette du prélèvement est composée :
 
- des revenus du patrimoine des résidents fiscaux, pour lesquels il est recouvré par voie de rôle distinct de l’IR, selon les mêmes modalités que la CSG (article L. 136-6 du CSS) ;
+◆ des revenus du patrimoine des résidents fiscaux, pour lesquels il est recouvré par voie de rôle distinct de l’IR, selon les mêmes modalités que la CSG (article L. 136-6 du CSS) ;
 
- des produits de placement (article L. 136-7 du CSS), pour lesquels il est recouvré par prélèvement libératoire.
+◆ des produits de placement (article L. 136-7 du CSS), pour lesquels il est recouvré par prélèvement libératoire.
 
 ### 3.1.3.2. La CASA concerne certains revenus de remplacement comme les pensions
 
@@ -901,9 +901,9 @@ Certaines cotisations sociales revêtent un caractère principalement contributi
 
 ### En revanche, certains versements peuvent être considérées comme principalement non contributifs et échapper à la logique de cotisation. Il s’agit en particulier :
 
- des cotisations maladie-maternité-invalidité-décès40 qui financent des prestations en nature ou en espèces en cas d’incapacité de travail, sans que la cotisation soit directement contributive. En effet, les recettes sont toutes affectées à la branche maladie et le principe d’affiliation est très universalisé (à travers la cotisation ou la CSG). Concernant le seul financement des IJSS, la contributivité est plus directe (ouverture de droits et calcul sur la base des derniers salaires), bien qu’il soit difficile d’isoler la part des cotisations finançant spécifiquement ces prestations pour les régimes salariés41 ;
+◆ des cotisations maladie-maternité-invalidité-décès40 qui financent des prestations en nature ou en espèces en cas d’incapacité de travail, sans que la cotisation soit directement contributive. En effet, les recettes sont toutes affectées à la branche maladie et le principe d’affiliation est très universalisé (à travers la cotisation ou la CSG). Concernant le seul financement des IJSS, la contributivité est plus directe (ouverture de droits et calcul sur la base des derniers salaires), bien qu’il soit difficile d’isoler la part des cotisations finançant spécifiquement ces prestations pour les régimes salariés41 ;
 
- des cotisations de la branche famille : les recettes sont bien affectées à des prestations universelles mais sans condition d’affiliation et sans calcul reposant sur les montants de cotisations ou de salaires.
+◆ des cotisations de la branche famille : les recettes sont bien affectées à des prestations universelles mais sans condition d’affiliation et sans calcul reposant sur les montants de cotisations ou de salaires.
 
 La porosité entre imposition des revenus et cotisations sociales non contributives est particulièrement manifeste, s’agissant des branches maladie et famille de la sécurité sociale. Ainsi, à sa création en loi de finances pour 1991, la CSG, alors au taux de 1,1 % et à la charge du salarié, s’est substituée à une fraction des cotisations de la branche famille à la charge de l’employeur, sans conséquences économiques pour les salariés ni les entreprises42. De même, en 1997, l’augmentation de la CSG à 3,4 % a compensé la réduction des cotisations salariales pour la branche maladie, contribuant à son universalisation.
 
@@ -942,31 +942,31 @@ Enfin, si, en droit, une partie des cotisations sociales liées au travail salar
 
 L’assiette des cotisations sociales admet certaines exonérations. Les cotisations sont assises sur les revenus d’activité tels qu’ils sont pris en compte pour la détermination de l’assiette de la CSG, sauf dispositions expresses contraires (L.242-1 du CSS). Ainsi, entrent dans l’assiette des cotisations :
 
- les salaires et assimilés ;
+◆ les salaires et assimilés ;
 
- les indemnités et assimilés ;
+◆ les indemnités et assimilés ;
 
- les prestations sociales complémentaires ;
+◆ les prestations sociales complémentaires ;
 
- les revenus de remplacement complémentaires aux IJSS en cas d’arrêt maladie, maternité ou accident du travail ;
+◆ les revenus de remplacement complémentaires aux IJSS en cas d’arrêt maladie, maternité ou accident du travail ;
 
- les prestations familiales « extralégales » ;
+◆ les prestations familiales « extralégales » ;
 
- les avantages en espèces servis par le comité d’entreprise ;
+◆ les avantages en espèces servis par le comité d’entreprise ;
 
- les avantages en nature tels que nourriture et logement, mise à disposition de véhicule professionnel pour un usage privé.
+◆ les avantages en nature tels que nourriture et logement, mise à disposition de véhicule professionnel pour un usage privé.
 
 Cependant, certaines exonérations existent et se concentrent sur :
 
- les rémunérations des apprentis et stagiaires, qui sont également exemptées de prélèvements sociaux (cf. 3.1) ;
+◆ les rémunérations des apprentis et stagiaires, qui sont également exemptées de prélèvements sociaux (cf. 3.1) ;
 
- les accessoires de salaires (chèques ou de titres de paiement pour la restauration, les vacances, les services à domicile), eux aussi exemptés de prélèvements sociaux ;
+◆ les accessoires de salaires (chèques ou de titres de paiement pour la restauration, les vacances, les services à domicile), eux aussi exemptés de prélèvements sociaux ;
 
- les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites). L’épargne salariale est toutefois soumise à forfait social et l’attribution de stock-options ou d’actions gratuites fait l’objet de prélèvements spécifiques (cf. 3.2.2) ;
+◆ les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites). L’épargne salariale est toutefois soumise à forfait social et l’attribution de stock-options ou d’actions gratuites fait l’objet de prélèvements spécifiques (cf. 3.2.2) ;
 
- le financement de la protection sociale complémentaire collective et obligatoire (prévoyance complémentaire et retraite supplémentaire). Cependant, ces versements sont soumis à la CRDS et au forfait social et les retraites chapeau sont soumises à un prélèvement ad hoc (cf. 3.2.2) ;
+◆ le financement de la protection sociale complémentaire collective et obligatoire (prévoyance complémentaire et retraite supplémentaire). Cependant, ces versements sont soumis à la CRDS et au forfait social et les retraites chapeau sont soumises à un prélèvement ad hoc (cf. 3.2.2) ;
 
- enfin, les indemnités versées dans certains cas de rupture du contrat de travail (plan de sauvegarde de l’emploi, licenciement, rupture conventionnelle). L’employeur reste toutefois soumis à un taux de 30 %.
+◆ enfin, les indemnités versées dans certains cas de rupture du contrat de travail (plan de sauvegarde de l’emploi, licenciement, rupture conventionnelle). L’employeur reste toutefois soumis à un taux de 30 %.
 
 L’assiette retenue est soit l’intégralité des revenus, soit le revenu dans un plafond déterminé, sur laquelle s’appliquent différents taux (cf. tableau 10).
 
@@ -996,21 +996,21 @@ Source : PLACSS 2022.
 
 Pour les travailleurs indépendants, le régime de cotisations a été adapté. Il repose sur la même base que l’impôt sur le revenu (bénéfice net imposable) ou, le cas échéant, sur une adaptation du régime IS. Le principe est une montée en puissance progressive des cotisations en fonction des années d’activité. Un professionnel libéral est soumis à deux cotisations non-contributives :
 
- cotisation maladie-maternité hors IJ : 7,2 % pour des revenus compris entre 51 005 € et 231 840 € ;
+◆ cotisation maladie-maternité hors IJ : 7,2 % pour des revenus compris entre 51 005 € et 231 840 € ;
 
- cotisation familiale : 3,10 % pour un revenu au-delà de 64 915 €.
+◆ cotisation familiale : 3,10 % pour un revenu au-delà de 64 915 €.
 
 Par ailleurs, un régime dit « micro-social » a été mis en place pour certaines activités50. Dans ce cas, le montant des cotisations sociales du travailleur est calculé en appliquant au chiffre d'affaires mensuel ou trimestriel un taux de cotisations qui varie en fonction de l'activité exercée. À titre d’exemple, les prestataires de services commerciaux au régime micro-social se voient appliquer un taux de 21,1 %, auquel s’ajoute une contribution formation professionnelle de 0,3 %. Ce taux unique rassemble en réalité plusieurs prelèvements à la fois contributifs et non contributifs :
 
- cotisation d'assurance maladie-maternité ;
+◆ cotisation d'assurance maladie-maternité ;
 
- cotisation d'allocations familiales ;
+◆ cotisation d'allocations familiales ;
 
- cotisation invalidité-décès ;
+◆ cotisation invalidité-décès ;
 
- cotisations de retraite de base et de retraite complémentaire ;
+◆ cotisations de retraite de base et de retraite complémentaire ;
 
- CSG et CRDS.
+◆ CSG et CRDS.
 
 [^46]: 46 Les plafonds ne sont pas identiques selon les cotisations considérées. Par exemple, le plafond applicable aux cotisations d’assurance vieillesse est le plafond annuel de la Sécurité sociale (PASS). Les cotisations chômage et AGS s’appliquent différemment à quatre plafonds distincts, et les cotisations AGIRC-ARRCO à trois tranches distinguées.
 
@@ -1030,27 +1030,27 @@ Par ailleurs, un régime dit « micro-social » a été mis en place pour certai
 
 D’autres prélèvements ou contributions, assimilés à de la fiscalité, sont calculés sur les salaires bruts. Un premier ensemble de cotisations et de contributions est à la charge des employeurs et porte sur une assiette alignée sur celle des cotisations de sécurité sociale. Il s’agit en particulier :
 
- de la contribution solidarité autonomie (CSA) : avec un taux de 0,3 % appliqué sur les salaires déplafonnés, elle est destinée au financement de la caisse nationale de solidarité pour l’autonomie ;
+◆ de la contribution solidarité autonomie (CSA) : avec un taux de 0,3 % appliqué sur les salaires déplafonnés, elle est destinée au financement de la caisse nationale de solidarité pour l’autonomie ;
 
- du versement au fonds national d’aide au logement (FNAL) : cette contribution assure le financement des allocations logement. La contribution employeur est assise sur la part des revenus d’activité tels qu’ils sont pris en compte pour la détermination de l’assiette des cotisations patronales d’assurance maladie, avec un taux compris entre 0,1 et 0,5 % (en fonction du nombre de salariés) ;
+◆ du versement au fonds national d’aide au logement (FNAL) : cette contribution assure le financement des allocations logement. La contribution employeur est assise sur la part des revenus d’activité tels qu’ils sont pris en compte pour la détermination de l’assiette des cotisations patronales d’assurance maladie, avec un taux compris entre 0,1 et 0,5 % (en fonction du nombre de salariés) ;
 
- de la contribution patronale au dialogue social (taux de 0,016 %), destinée à financer les organisations syndicales et les organisations professionnelles d’employeurs ;
+◆ de la contribution patronale au dialogue social (taux de 0,016 %), destinée à financer les organisations syndicales et les organisations professionnelles d’employeurs ;
 
- du versement mobilité, dont le taux dépend de l’autorité organisatrice des mobilités51 ;
+◆ du versement mobilité, dont le taux dépend de l’autorité organisatrice des mobilités51 ;
 
- de la contribution unique à la formation et à l’alternance (regroupement de la taxe d’apprentissage de 0,68 % et de la participation à la formation professionnelle de 1,0 %). Une contribution similaire existe pour les travailleurs indépendants ; pour les professions libérales réglementées, elle est forfaitaire et s’élève à 116 € en 202352 ;
+◆ de la contribution unique à la formation et à l’alternance (regroupement de la taxe d’apprentissage de 0,68 % et de la participation à la formation professionnelle de 1,0 %). Une contribution similaire existe pour les travailleurs indépendants ; pour les professions libérales réglementées, elle est forfaitaire et s’élève à 116 € en 202352 ;
 
- de la participation des employeurs à l’effort de construction : à partir de 50 salariés, l’employeur s’acquitte d’une contribution équivalente à 0,45 % de la masse salariale.
+◆ de la participation des employeurs à l’effort de construction : à partir de 50 salariés, l’employeur s’acquitte d’une contribution équivalente à 0,45 % de la masse salariale.
 
 Par ailleurs, un forfait social a été introduit pour certaines rémunérations ou gains assujettis à la CSG mais exonérés de cotisations sociales. Le taux normal de contribution est de 20 % (soit un taux proche du taux des cotisations non contributives, cf. 3.2.1) et porte notamment sur l’épargne salariale et la protection sociale complémentaire. Des taux réduits existent pour la prévoyance complémentaire (8 %) ou pour certains accords d’intéressement ou de participation conclus au sein des petites entreprises. Le forfait social finance notamment la CNAV.
 
 En complément, des contributions ad hoc ont été créées :
 
- depuis 2004, sur les « retraites chapeau », à travers un prélèvement à la charge de l’employeur (taux compris entre 24 % et 48 %) et un prélèvement à la charge des bénéficiaires (7 % et 14 %) ;
+◆ depuis 2004, sur les « retraites chapeau », à travers un prélèvement à la charge de l’employeur (taux compris entre 24 % et 48 %) et un prélèvement à la charge des bénéficiaires (7 % et 14 %) ;
 
- depuis 2008, sur les attributions de stock-options (contribution patronale au taux de 30 % et salariale au taux de 10 % actuellement) ou d’actions gratuites (contribution patronale au taux de 20 % et contribution salariale au taux de 10 % pour la fraction des gains d’acquisition supérieure à 300 000 euros, CSG en-deçà) ;
+◆ depuis 2008, sur les attributions de stock-options (contribution patronale au taux de 30 % et salariale au taux de 10 % actuellement) ou d’actions gratuites (contribution patronale au taux de 20 % et contribution salariale au taux de 10 % pour la fraction des gains d’acquisition supérieure à 300 000 euros, CSG en-deçà) ;
 
- sur les indemnités versées en cas de rupture conventionnelle individuelle et de mise à la retraite d’office par l’employeur53.
+◆ sur les indemnités versées en cas de rupture conventionnelle individuelle et de mise à la retraite d’office par l’employeur53.
 
 [^51]: 51 Le taux moyen estimé par la DSS est de 1,65 %.
 
@@ -1072,11 +1072,11 @@ Ces graphiques permettent d’observer la relative stabilité des prélèvements
 
 S’agissant des prélèvements à la charge de l’employeur, ceux-ci représentent globalement une charge progressive jusqu’à 70 000 € (3,5 SMIC), puis stable jusqu’à 165 000 € (4 PASS), avant d’être décroissante. En effet :
 
- jusqu’à 1,6 SMIC (environ 32 000 €), la réduction générale de cotisations patronales entraîne une hausse progressive des taux de prélèvements. Ceux-ci passent, suivant une fonction homographique, de 3,95 % au niveau du SMIC (cotisations AGS, versement mobilité, cotisation formation-apprentissage, participation de l’employeur à l’effort de construction, non concernées par la réduction générale) à 38 % à 1,6 SMIC ;
+◆ jusqu’à 1,6 SMIC (environ 32 000 €), la réduction générale de cotisations patronales entraîne une hausse progressive des taux de prélèvements. Ceux-ci passent, suivant une fonction homographique, de 3,95 % au niveau du SMIC (cotisations AGS, versement mobilité, cotisation formation-apprentissage, participation de l’employeur à l’effort de construction, non concernées par la réduction générale) à 38 % à 1,6 SMIC ;
 
- à 2,5 SMIC (50 000 €) puis 3,5 SMIC (70 000 €), le taux de prélèvements connaît des effets de seuil significatifs, liés à la perte non lissée des allègements de cotisations aux branches maladie puis famille. Le taux de prélèvements atteint en conséquence 46 % du salaire brut ;
+◆ à 2,5 SMIC (50 000 €) puis 3,5 SMIC (70 000 €), le taux de prélèvements connaît des effets de seuil significatifs, liés à la perte non lissée des allègements de cotisations aux branches maladie puis famille. Le taux de prélèvements atteint en conséquence 46 % du salaire brut ;
 
- à partir de 4 PASS, la baisse du taux de cotisation est liée à la saturation des plafonds de cotisations contributives au régime d’assurance-chômage (4 PASS, soit 165 000 €), puis AGIRC-ARRCO (8 PASS, soit 330 000 €).
+◆ à partir de 4 PASS, la baisse du taux de cotisation est liée à la saturation des plafonds de cotisations contributives au régime d’assurance-chômage (4 PASS, soit 165 000 €), puis AGIRC-ARRCO (8 PASS, soit 330 000 €).
 
 Les graphiques 3 et 4 présentent la même information, en distinguant cette fois cependant les prélèvements selon le caractère contributif ou non contributif du régime concerné. Dans cette vision, les prélèvements non contributifs sont uniquement progressifs et quasiment constants à partir de 3,5 SMIC (tangentent 32,4 %). En revanche, les prélèvements contributifs, après une hausse jusqu’à 1,6 SMIC due à la réduction générale de cotisations patronales, connaissent une diminution très faible jusqu’à 4 PASS (saturation du régime d’assurance-chômage), puis plus marquée au-delà, et encore plus à partir de 8 PASS (saturation de l’AGIRC-ARRCO).
 
@@ -1612,9 +1612,9 @@ Le présent rapport a également comme objectif de calculer les impositions cumu
 
 L’OCDE a publié en 2023 une étude comparée des taux d’imposition moyens portant sur le travail et sur le capital54. Les prélèvements retenus sont les suivants, pour l’année 2021 :
 
- pour les revenus du travail : impôt sur le revenu, cotisations sociales (salariales et patronales), taxes sur les salaires payées par les entreprises ;
+◆ pour les revenus du travail : impôt sur le revenu, cotisations sociales (salariales et patronales), taxes sur les salaires payées par les entreprises ;
 
- pour les revenus du capital (cas des dividendes) : impôt sur le revenu, prélèvements sociaux mais aussi impôt sur les sociétés dû sur la part distribuée des bénéfices.
+◆ pour les revenus du capital (cas des dividendes) : impôt sur le revenu, prélèvements sociaux mais aussi impôt sur les sociétés dû sur la part distribuée des bénéfices.
 
 L’inclusion des cotisations sociales, quelles qu’elles soient, dans les revenus du travail a pour effet de neutraliser les disparités de mode de financement de la protection sociale entre les pays de l’OCDE.
 
@@ -1624,7 +1624,7 @@ Il en résulte, pour un individu percevant 20 fois le salaire moyen en France, u
 
 ### Le présent rapport se propose d’affiner la comparaison des impositions cumulées entre catégories de revenus, à partir des points méthodologiques suivants :
 
- une étude de davantage de situations types parmi les revenus du travail et du capital. Sont ainsi distingués :  pour les revenus du travail les revenus salariés et les revenus des professions libérales réglementées ;  pour les revenus du capital les revenus issus de dividendes, de plus-values de cession d’actions, de coupons sur obligations, de plus-values de cessions immobilières à moyen et long terme, et les revenus fonciers ;  une étude des cas où les revenus représentent le SMIC (soit environ 0,46 fois le salaire moyen en 2022) et 0,75 fois le salaire moyen. Par ailleurs, pour des raisons d’harmonisation avec les autres rapports particuliers, les cas-types à 3 salaires moyens sont remplacés par des cas-types à 2,5 salaires moyens ;
+◆ une étude de davantage de situations types parmi les revenus du travail et du capital. Sont ainsi distingués : • pour les revenus du travail les revenus salariés et les revenus des professions libérales réglementées ; • pour les revenus du capital les revenus issus de dividendes, de plus-values de cession d’actions, de coupons sur obligations, de plus-values de cessions immobilières à moyen et long terme, et les revenus fonciers ; • une étude des cas où les revenus représentent le SMIC (soit environ 0,46 fois le salaire moyen en 2022) et 0,75 fois le salaire moyen. Par ailleurs, pour des raisons d’harmonisation avec les autres rapports particuliers, les cas-types à 3 salaires moyens sont remplacés par des cas-types à 2,5 salaires moyens ;
 
 [^54]: 54 The taxation of labour vs. capital income: A focus on high earners, OECD Taxation Working Papers No. 65, 2023.
 
@@ -1632,9 +1632,9 @@ Il en résulte, pour un individu percevant 20 fois le salaire moyen en France, u
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 40 - -->
 
- un raffinement du périmètre d’imposition au numérateur et des revenus considérés au dénominateur ;
+◆ un raffinement du périmètre d’imposition au numérateur et des revenus considérés au dénominateur ;
 
- une étude de certains arbitrages possibles :  pour les dividendes, les effets de l’option pour le prélèvement forfaitaire unique (PFU) lorsque celle-ci est possible ;  pour les revenus du travail salarié, les effets de choix d’optimisation pouvant résulter d’une décision de l’employeur en bénéficiant des avantages fiscaux existant sur les heures supplémentaires, l’intéressement et la prime de partage de la valeur.
+◆ une étude de certains arbitrages possibles : • pour les dividendes, les effets de l’option pour le prélèvement forfaitaire unique (PFU) lorsque celle-ci est possible ; • pour les revenus du travail salarié, les effets de choix d’optimisation pouvant résulter d’une décision de l’employeur en bénéficiant des avantages fiscaux existant sur les heures supplémentaires, l’intéressement et la prime de partage de la valeur.
 
 ## 4.2. L’étude couvre l’ensemble des prélèvements obligatoires non contributifs qui réduisent le revenu perçu par le contribuable
 
@@ -1669,9 +1669,9 @@ Pour garantir une cohérence entre les différents types de revenus, les cas-typ
 
 Les rapporteurs ont cherché à retenir une définition économique de l’impôt et du revenu. Cet objectif suppose :
 
- au numérateur, de définir le périmètre des impôts de façon à inclure l’ensemble des prélèvements obligatoires qui, économiquement, sont sans contrepartie et réduisent le revenu perçu par le bénéficiaire, quel qu’en soit le redevable d’un point de vue juridique ;
+◆ au numérateur, de définir le périmètre des impôts de façon à inclure l’ensemble des prélèvements obligatoires qui, économiquement, sont sans contrepartie et réduisent le revenu perçu par le bénéficiaire, quel qu’en soit le redevable d’un point de vue juridique ;
 
- au dénominateur, de retenir une base d’imposition pertinente. Cette base correspond à l’ensemble du coût assumé en vue de l’acquisition du revenu : impôts versés sur celui-ci, frais engagés, charges d’amortissement, érosion monétaire.
+◆ au dénominateur, de retenir une base d’imposition pertinente. Cette base correspond à l’ensemble du coût assumé en vue de l’acquisition du revenu : impôts versés sur celui-ci, frais engagés, charges d’amortissement, érosion monétaire.
 
 Ces retraitements permettent de passer d’un taux d’imposition facial, qui rapporte les impôts au sens légal au revenu imposable, à un « taux d’imposition économique », qui rapporte les prélèvements obligatoires sans contrepartie au revenu au sens économique56.
 
@@ -1681,17 +1681,17 @@ Les principales étapes des calculs permettant d’aboutir aux résultats de la 
 
 Pour l’ensemble des impositions, les rapporteurs prennent en compte, au numérateur, au moins les deux catégories suivantes d’impositions :
 
- l’impôt sur le revenu et la contribution exceptionnelle sur les hauts revenus (IR+CEHR) ;
+◆ l’impôt sur le revenu et la contribution exceptionnelle sur les hauts revenus (IR+CEHR) ;
 
- les prélèvements sociaux, c’est-à-dire la contribution sociale généralisée, la contribution au remboursement de la dette sociale et le prélèvement de solidarité sur les revenus du capital (CSG+CRDS+PS).
+◆ les prélèvements sociaux, c’est-à-dire la contribution sociale généralisée, la contribution au remboursement de la dette sociale et le prélèvement de solidarité sur les revenus du capital (CSG+CRDS+PS).
 
 ### 4.2.3. Pour les revenus du travail, il est retenu un périmètre constitué des impôts et des cotisations sociales à des régimes à caractère principalement non contributif
 
 En ce qui concerne les revenus du travail, pour le calcul des taux d’imposition cumulés, les rapporteurs ajoutent les principaux prélèvements à caractère non contributif, soit :
 
- les cotisations aux régimes maladie-maternité-décès-invalidité, incluant les parts finançant les droits à IJSS57, et allocations familiales, désormais universalisées ;
+◆ les cotisations aux régimes maladie-maternité-décès-invalidité, incluant les parts finançant les droits à IJSS57, et allocations familiales, désormais universalisées ;
 
- la contribution de solidarité pour l’autonomie (CSA) ;
+◆ la contribution de solidarité pour l’autonomie (CSA) ;
 
 [^56]: 56 Cette notion est notamment proposée par Henri Sterdyniak dans la note Pour une définition économique du revenu, publiée dans la revue de l’OFCE en avril 2007. Elle est notamment reprise par le rapport du conseil des prélèvements obligatoires de 2015, Impôt sur le revenu, contribution sociale généralisée : quelles réformes ? Elle diffère de la notion de revenu économique proposée par l’institut des politiques publiques dans sa note Quels impôts les milliardaires paient-ils ? publiée en juin 2023, qui réintègre dans le revenu économique les bénéfices non distribués des sociétés contrôlées par les foyers fiscaux imposés.
 
@@ -1701,7 +1701,7 @@ En ce qui concerne les revenus du travail, pour le calcul des taux d’impositio
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 42 - -->
 
- les divers autres prélèvements sur le salaire brut : contribution au fonds national d’action logement, contribution au dialogue social, versement mobilité, taxe d’apprentissage, participation à la formation professionnelle, participation à l’effort de construction58.
+◆ les divers autres prélèvements sur le salaire brut : contribution au fonds national d’action logement, contribution au dialogue social, versement mobilité, taxe d’apprentissage, participation à la formation professionnelle, participation à l’effort de construction58.
 
 Ces différents prélèvements sont agrégés sous l’étiquette « cotisations non contributives ».
 
@@ -1715,11 +1715,11 @@ Néanmoins, le traitement des cotisations patronales vieillesse, retraite compl�
 
 Pour compléter les analyses, les rapporteurs se proposent donc, pour les revenus du travail, d’étudier la répartition des versements de l’employeur (pour les salariés) ou du revenu brut avant impôts et charges (pour les indépendants), dit salaire ou revenu « superbrut », entre trois destinations :
 
- revenus immédiatement disponibles (salaire net après tous impôts) ;
+◆ revenus immédiatement disponibles (salaire net après tous impôts) ;
 
- cotisations sociales contributives (salaire ou revenu « différé »), finançant des droits qui seront eux-mêmes imposés après leur liquidation ;
+◆ cotisations sociales contributives (salaire ou revenu « différé »), finançant des droits qui seront eux-mêmes imposés après leur liquidation ;
 
- impositions économiques (CSG-CRDS-PS, IR-CEHR et cotisations non contributives).
+◆ impositions économiques (CSG-CRDS-PS, IR-CEHR et cotisations non contributives).
 
 La somme des cotisations sociales contributives et des impositions économiques constitue la part du salaire « administré », c’est-à-dire la partie du coût pour l’employeur qui est perçue par les administrations publiques. L’étude de ce ratio permet de s’affranchir de la classification entre contributions contributives et contributions non contributives, qui reste imparfaite.
 
@@ -1737,9 +1737,9 @@ D’une part, à l’instar de l’OCDE, pour le calcul du taux d’imposition �
 
 En revanche, la prise en compte de l’impôt sur les sociétés est plus complexe, s’agissant des plus-values de cession de droits sociaux. En effet, une partie de la valeur du droit réside dans les capitaux propres de l’entreprise : ceux-ci sont réduits par l’impôt sur les sociétés, qui frappe également les résultats non distribués. En revanche, la valorisation des titres dépend également de mécanismes spéculatifs, qui sont quant à eux indépendants de l’impôt sur les sociétés acquitté. La mission présente donc séparément les plus-values selon deux scénarios stylisés :
 
- en considérant que l’ensemble de la plus-value provient de résultats non distribués, ce qui requiert de réintégrer 25 % d’IS ;
+◆ en considérant que l’ensemble de la plus-value provient de résultats non distribués, ce qui requiert de réintégrer 25 % d’IS ;
 
- en considérant que l’ensemble de la plus-value provient de mécanismes de marchés, auquel cas aucun IS ne doit être réintégré.
+◆ en considérant que l’ensemble de la plus-value provient de mécanismes de marchés, auquel cas aucun IS ne doit être réintégré.
 
 La base considérée pour le calcul du taux d’imposition économique est alors dans chaque cas un revenu « superbrut », c’est-à-dire avec réintégration de l’IS considéré.
 
@@ -1749,11 +1749,11 @@ Néanmoins, le passage de la valeur brute à la valeur nette ne peut pas être r
 
 Pour le calcul du taux d’imposition économique sur les plus-values, trois scénarios sont considérés et seront discutés en section 7.5.1.1 :
 
- le cas de plus-values sur cession d’actions sur une durée de dix ans, les actions étant achetées et revendues au cours moyen de l’indice CAC 40 au 2 janvier 2014 et au 31 décembre 2023, soit une progression de 83,98 % en dix ans en euros courants59. Compte tenu de l’érosion monétaire, on a 1 €2013 = 1,18 €202360. La plus-value réelle, en euros constants, est donc de 66,03 % ;
+◆ le cas de plus-values sur cession d’actions sur une durée de dix ans, les actions étant achetées et revendues au cours moyen de l’indice CAC 40 au 2 janvier 2014 et au 31 décembre 2023, soit une progression de 83,98 % en dix ans en euros courants59. Compte tenu de l’érosion monétaire, on a 1 €2013 = 1,18 €202360. La plus-value réelle, en euros constants, est donc de 66,03 % ;
 
- le cas de plus-values sur opération immobilière, en considérant un appartement ancien acheté au quatrième trimestre 2013 et revendu au quatrième trimestre 2023 au prix moyen du marché du centre de Paris61. Sur cette période, la plus-value brute est de 25,80 %62, mais la plus-value réelle, ajustée de l’inflation, est de 7,84 % ;
+◆ le cas de plus-values sur opération immobilière, en considérant un appartement ancien acheté au quatrième trimestre 2013 et revendu au quatrième trimestre 2023 au prix moyen du marché du centre de Paris61. Sur cette période, la plus-value brute est de 25,80 %62, mais la plus-value réelle, ajustée de l’inflation, est de 7,84 % ;
 
- le cas d’une opération similaire, en considérant le même appartement acheté cette fois-ci au quatrième trimestre 2000 et revendu au quatrième trimestre 2023, soit après 23 ans (durée d’extinction de l’assiette de l’impôt sur le revenu sur plus-values immobilières). Sur cette période, la plus-value brute est de 269,30 %, et l’on a 1 €2000 = 1,44 €2023, d’où une plus-value réelle, ajustée de l’inflation, de 224,94 %.
+◆ le cas d’une opération similaire, en considérant le même appartement acheté cette fois-ci au quatrième trimestre 2000 et revendu au quatrième trimestre 2023, soit après 23 ans (durée d’extinction de l’assiette de l’impôt sur le revenu sur plus-values immobilières). Sur cette période, la plus-value brute est de 269,30 %, et l’on a 1 €2000 = 1,44 €2023, d’où une plus-value réelle, ajustée de l’inflation, de 224,94 %.
 
 [^59]: 59 Indice au 2 janvier 2014 : 4 158 pts ; indice au 31 décembre 2023 : 7 650 pts (source : ABC Bourse).
 
@@ -1769,9 +1769,9 @@ Pour le calcul du taux d’imposition économique sur les plus-values, trois sc�
 
 Pour le calcul du taux d’imposition économique sur les coupons d’obligations, deux scénarios sont étudiés :
 
- dans le premier, le placement porte sur une obligation assimilable au Trésor (OAT) à dix ans émise début 2010 au taux de 3,5 % par an, avec remboursement au pair début 202063. Sur cette période, compte tenu de l’inflation, le rendement réel est de 2,55 % par an ;
+◆ dans le premier, le placement porte sur une obligation assimilable au Trésor (OAT) à dix ans émise début 2010 au taux de 3,5 % par an, avec remboursement au pair début 202063. Sur cette période, compte tenu de l’inflation, le rendement réel est de 2,55 % par an ;
 
- dans le second, le placement porte également sur une OAT à dix ans, mais avec une émission début 2014 au taux de 2,25 %. Dans ce cas, compte tenu de l’inflation, le rendement réel est de 0,73 % par an.
+◆ dans le second, le placement porte également sur une OAT à dix ans, mais avec une émission début 2014 au taux de 2,25 %. Dans ce cas, compte tenu de l’inflation, le rendement réel est de 0,73 % par an.
 
 Aussi, pour ces types de revenus, le taux d’imposition économique sera calculé comme le ratio entre les prélèvements obligatoires (IR, CSG, CRDS, PS, CEHR) perçus au numérateur, et l’enrichissement réel, ajusté de l’inflation, au dénominateur.
 
@@ -1779,11 +1779,11 @@ Aussi, pour ces types de revenus, le taux d’imposition économique sera calcul
 
 Les rapporteurs ont dans un premier temps comparé les taux d’imposition effectifs de quatre types de revenus (cf. graphique 5) :
 
- les revenus issus de dividendes ; l’hypothèse est faite que l’actionnaire retient l’option la plus avantageuse pour lui entre imposition au barème et imposition au prélèvement forfaitaire unique ;
+◆ les revenus issus de dividendes ; l’hypothèse est faite que l’actionnaire retient l’option la plus avantageuse pour lui entre imposition au barème et imposition au prélèvement forfaitaire unique ;
 
- les revenus fonciers, qui sont des revenus du capital imposés au barème ;
+◆ les revenus fonciers, qui sont des revenus du capital imposés au barème ;
 
- les revenus du travail, salarié ou indépendant.
+◆ les revenus du travail, salarié ou indépendant.
 
 Les taux d’imposition cumulés des revenus fonciers et des revenus salariés sont comparables, avec des écarts jusqu’à trois points sur les revenus fonciers (à 2,5 salaires moyens). L’écart est favorable aux revenus fonciers sur l’ensemble de la distribution, sauf sur les plus bas revenus. Les effets du prélèvement social, qui ne frappe pas les salaires, et des cotisations sociales non contributives, auxquelles seuls les salaires sont assujettis, sont donc comparables.
 
@@ -1932,11 +1932,11 @@ Source : Rapporteurs. Note : Pour un salarié rémunéré au SMIC, le coût tota
 
 En revanche, une particularité pour les travailleurs salariés réside dans la possibilité de bénéficier d’exonérations de cotisations sociales et d’autres avantages sur certaines formes annexes de rémunération, telles que :
 
- exonération de cotisations sociales sur les revenus issus de l’intéressement des employés aux résultats de l’entreprise, dans la double-limite de 75 % du plafond annuel de la sécurité sociale et 20 % du revenu brut. Cet intéressement est cependant assujetti à un « forfait social » de 20 % de la valeur distribuée si l’employeur est une entreprise de plus de 250 salariés ;
+◆ exonération de cotisations sociales sur les revenus issus de l’intéressement des employés aux résultats de l’entreprise, dans la double-limite de 75 % du plafond annuel de la sécurité sociale et 20 % du revenu brut. Cet intéressement est cependant assujetti à un « forfait social » de 20 % de la valeur distribuée si l’employeur est une entreprise de plus de 250 salariés ;
 
- exonération de l’impôt sur le revenu sur la rémunération des heures supplémentaires, dans la limite de 7 500 € par an ;
+◆ exonération de l’impôt sur le revenu sur la rémunération des heures supplémentaires, dans la limite de 7 500 € par an ;
 
- possibilité de verser une prime de partage de la valeur de 6 000 € au maximum, exclue à la fois de l’assiette des cotisations sociales et de l’assiette de l’IR-CEHR et de la CSG-CRDS si le revenu du salarié est inférieur au triple du salaire minimum interprofessionnel de croissance (SMIC).
+◆ possibilité de verser une prime de partage de la valeur de 6 000 € au maximum, exclue à la fois de l’assiette des cotisations sociales et de l’assiette de l’IR-CEHR et de la CSG-CRDS si le revenu du salarié est inférieur au triple du salaire minimum interprofessionnel de croissance (SMIC).
 
 Les optimisations ne peuvent conduire à ce que le salaire « classique » soit inférieur au SMIC.
 
@@ -1954,9 +1954,9 @@ Néanmoins, des effets de diminution du taux d’imposition économique supérie
 
 ### Par ailleurs, outre une réduction du niveau d’imposition économique, ces mécanismes entraînent une forte baisse des taux de cotisations sociales contributives. Ainsi :
 
- au niveau de 0,75 SM (24 815 € de revenus après tous impôts), le travail salarié « classique » donnera lieu au paiement de 11 307 € de cotisations sociales contributives ; les optimisations réduisent ce niveau à 2 689 € ;
+◆ au niveau de 0,75 SM (24 815 € de revenus après tous impôts), le travail salarié « classique » donnera lieu au paiement de 11 307 € de cotisations sociales contributives ; les optimisations réduisent ce niveau à 2 689 € ;
 
- au niveau de 1 SM (31 506 € de revenus), le travail salarié « classique » donne lieu au paiement de 15 042 € ; les optimisations réduisent ce montant à 8 841 €.
+◆ au niveau de 1 SM (31 506 € de revenus), le travail salarié « classique » donne lieu au paiement de 15 042 € ; les optimisations réduisent ce montant à 8 841 €.
 
 Les effets de cette baisse de taux de cotisations sociales pour le salarié restent toutefois à nuancer, puisqu’ils proviennent en partie de la réduction générale de cotisations patronales, qui est sans effets sur les droits à sécurité sociale.
 
@@ -1966,37 +1966,37 @@ Les rapporteurs ont enfin étudié les différences existant au sein de la caté
 
 Leur première analyse porte sur les différences selon la nature des revenus. Les catégories suivantes sont comparées :
 
- des revenus de capitaux mobiliers : coupons sur obligations, dividendes, plus-values sur actions du CAC 40 entre 2013 et 2023 ;
+◆ des revenus de capitaux mobiliers : coupons sur obligations, dividendes, plus-values sur actions du CAC 40 entre 2013 et 2023 ;
 
- des revenus immobiliers : revenus fonciers, plus-values sur bien immobilier.
+◆ des revenus immobiliers : revenus fonciers, plus-values sur bien immobilier.
 
 Pour les coupons et les plus-values, les cas-types correspondent à ceux décrits en 4.2.4, c’est-à-dire :
 
- pour les coupons, le cas d’obligations assimilables au Trésor (OAT) à dix ans émises début 2010 et début 2014 ;
+◆ pour les coupons, le cas d’obligations assimilables au Trésor (OAT) à dix ans émises début 2010 et début 2014 ;
 
 <!-- p. 49 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 49 - -->
 
- pour les plus-values de cessions immobilières, le cas d’une opération d’achat-vente d’un bien immobilier dans le centre de Paris acheté début 2001 ou début 2014 et revendu en fin 2023 ;
+◆ pour les plus-values de cessions immobilières, le cas d’une opération d’achat-vente d’un bien immobilier dans le centre de Paris acheté début 2001 ou début 2014 et revendu en fin 2023 ;
 
- pour les plus-values de cession d’actions, le cas d’actions achetées au cours moyen de l’indice CAC 40 en début 2014 et revendues fin 2023.
+◆ pour les plus-values de cession d’actions, le cas d’actions achetées au cours moyen de l’indice CAC 40 en début 2014 et revendues fin 2023.
 
 Pour les plus-values de cession d’actions, deux hypothèses extrêmes sont retenues afin d’apprécier la diversité des situations économiques des entreprises en matière d’impôt sur les sociétés :
 
- dans la première (« sans bénéfices imposés non distribués »), l’entreprise n’a réalisé aucun bénéfice imposé et non distribué ; l’appréciation de la valeur de l’action repose donc exclusivement sur les anticipations du marché. Le revenu ne peut donc pas être regardé comme ayant été grevé de l’IS sur les résultats de l’entreprise (cf. 4.2) ;
+◆ dans la première (« sans bénéfices imposés non distribués »), l’entreprise n’a réalisé aucun bénéfice imposé et non distribué ; l’appréciation de la valeur de l’action repose donc exclusivement sur les anticipations du marché. Le revenu ne peut donc pas être regardé comme ayant été grevé de l’IS sur les résultats de l’entreprise (cf. 4.2) ;
 
- dans la seconde (« 100 % bénéfices imposés non distribués »), l’hypothèse est faite que l’appréciation de la valeur de l’action correspond exactement à l’augmentation de la valeur des capitaux propres de l’entreprise liée à des bénéfices non distribués. Dans cette hypothèse, puisque les bénéfices ont été frappés par l’IS, celle-ci réduit d’autant le revenu.
+◆ dans la seconde (« 100 % bénéfices imposés non distribués »), l’hypothèse est faite que l’appréciation de la valeur de l’action correspond exactement à l’augmentation de la valeur des capitaux propres de l’entreprise liée à des bénéfices non distribués. Dans cette hypothèse, puisque les bénéfices ont été frappés par l’IS, celle-ci réduit d’autant le revenu.
 
 Les comparaisons sont effectuées à 2,5 SM, niveau limite à partir duquel le PFU devient plus intéressant que le barème sur l’ensemble des revenus, dividendes inclus. L’imposition est considérée au PFU lorsque celui-ci est possible, c’est-à-dire dans tous les cas autres que les revenus fonciers64.
 
 La comparaison fait apparaître des taux d’imposition très fortement hétérogènes. De multiples facteurs interviennent pour expliquer ces écarts :
 
- le recours au barème pour les revenus fonciers, tandis que les autres catégories de revenus sont imposées à un taux forfaitaire ;
+◆ le recours au barème pour les revenus fonciers, tandis que les autres catégories de revenus sont imposées à un taux forfaitaire ;
 
- la prise en compte de l’impôt sur les sociétés pour le calcul du taux imposition économique des dividendes et des plus-values sur cession d’actions dans l’un des scénarios ;
+◆ la prise en compte de l’impôt sur les sociétés pour le calcul du taux imposition économique des dividendes et des plus-values sur cession d’actions dans l’un des scénarios ;
 
- les effets de l’érosion monétaire. Ce phénomène est le plus marqué sur les exemples d’opérations considérés : il conduit en effet à des taxations égales ou proches de 100 % pour certaines mauvaises opérations, dont les bénéfices ont été effacés par l’érosion monétaire mais qui n’échappent pas pour autant à l’impôt (cf. notamment 7.5.1.1).
+◆ les effets de l’érosion monétaire. Ce phénomène est le plus marqué sur les exemples d’opérations considérés : il conduit en effet à des taxations égales ou proches de 100 % pour certaines mauvaises opérations, dont les bénéfices ont été effacés par l’érosion monétaire mais qui n’échappent pas pour autant à l’impôt (cf. notamment 7.5.1.1).
 
 [^64]: 64 Dans le scénario retenu pour les plus-values sur cession d’actions, il s’agit d’une hypothèse simplificatrice. En effet, les plus-values de cession de valeurs mobilières et droits sociaux acquis avant le 1er janvier 2018, lorsqu’ils sont imposés au barème, font l’objet d’un abattement proportionnel qui atteint 65 % pour une durée de détention supérieure à huit ans. Dans cette situation, à 2,5 SM, l’option pour le barème et l’abattement serait plus intéressante que le PFU.
 
@@ -2165,13 +2165,13 @@ La détermination de l’assiette, du taux et des modalités de recouvrement des
 
 La jurisprudence du Conseil constitutionnel retient que le législateur ne peut, dans l’exercice de sa compétence fiscale, porter atteinte au principe d’égalité devant l’impôt. Ce dernier est fondé sur deux principes énoncés par la DDHC :
 
- égalité devant la loi fiscale, découlant de l’application à la matière fiscale de l’article 6, qui dispose que la loi « doit être la même pour tous, soit qu’elle protège, soit qu’elle punisse ». Ainsi, le Conseil constitutionnel vérifie que des contribuables placés dans une situation identique sont traités de façon identique ;
+◆ égalité devant la loi fiscale, découlant de l’application à la matière fiscale de l’article 6, qui dispose que la loi « doit être la même pour tous, soit qu’elle protège, soit qu’elle punisse ». Ainsi, le Conseil constitutionnel vérifie que des contribuables placés dans une situation identique sont traités de façon identique ;
 
- égalité devant les charges publiques, affirmée par l’article 13 : « une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». L’application de ce principe par le juge constitutionnel passe par une évaluation de la capacité contributive des contribuables.
+◆ égalité devant les charges publiques, affirmée par l’article 13 : « une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». L’application de ce principe par le juge constitutionnel passe par une évaluation de la capacité contributive des contribuables.
 
 ### Le principe d’égalité devant les charges publiques permet au Conseil constitutionnel de réaliser une série de contrôles. Ceux-ci peuvent porter sur :
 
- le taux : il s’agit de garantir que les impositions sur les revenus des ménages respectent une exigence de progressivité globale et de prise en compte du foyer67 et que le taux retenu n’a pas un caractère confiscatoire68 ;
+◆ le taux : il s’agit de garantir que les impositions sur les revenus des ménages respectent une exigence de progressivité globale et de prise en compte du foyer67 et que le taux retenu n’a pas un caractère confiscatoire68 ;
 
 [^65]: 65 Cette section est principalement fondée sur l’ouvrage de Lignereux (B.), Précis de droit constitutionnel fiscal, éd. LexisNexis, 2e édition (mai 2023), dont elle synthétise les titres 1 et 2 de la deuxième partie. Les rapporteurs tiennent à remercier l’auteur pour cette matière essentielle à leur analyse.
 
@@ -2185,7 +2185,7 @@ La jurisprudence du Conseil constitutionnel retient que le législateur ne peut,
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 53 - -->
 
- l’assiette : le Conseil constitutionnel s’assure que les revenus ou les biens taxés sont réellement disponibles69 et peut censurer des dispositions relatives au calcul de l’assiette qui n’apprécieraient pas suffisamment la capacité contributive, par exemple un impôt sur les plus-values qui ne tiendrait pas compte de l’érosion monétaire parce qu’il serait assis sur une base brute70. Il se reconnaît par ailleurs un pouvoir de contrôle sur la pertinence du choix de l’assiette taxable. Toutefois des censures sur ce fondement sont exceptionnelles71. En matière d’imposition sur les revenus, tous types de revenus peuvent être inclus dans l’assiette, y compris par exemple des indemnités de réparation d’un préjudice72 ou des revenus exceptionnels, que le législateur peut alors décider d’étaler sur une durée qui n’a pas à être corrélée au temps nécessaire à leur acquisition73. Enfin, le Conseil constitutionnel refuse de donner valeur constitutionnelle à l’article 13 du CGI, et retient donc que « concernant l’appréciation des facultés contributives, le Conseil constitutionnel n’exige pas que l’imposition porte toujours sur un revenu net74 ».
+◆ l’assiette : le Conseil constitutionnel s’assure que les revenus ou les biens taxés sont réellement disponibles69 et peut censurer des dispositions relatives au calcul de l’assiette qui n’apprécieraient pas suffisamment la capacité contributive, par exemple un impôt sur les plus-values qui ne tiendrait pas compte de l’érosion monétaire parce qu’il serait assis sur une base brute70. Il se reconnaît par ailleurs un pouvoir de contrôle sur la pertinence du choix de l’assiette taxable. Toutefois des censures sur ce fondement sont exceptionnelles71. En matière d’imposition sur les revenus, tous types de revenus peuvent être inclus dans l’assiette, y compris par exemple des indemnités de réparation d’un préjudice72 ou des revenus exceptionnels, que le législateur peut alors décider d’étaler sur une durée qui n’a pas à être corrélée au temps nécessaire à leur acquisition73. Enfin, le Conseil constitutionnel refuse de donner valeur constitutionnelle à l’article 13 du CGI, et retient donc que « concernant l’appréciation des facultés contributives, le Conseil constitutionnel n’exige pas que l’imposition porte toujours sur un revenu net74 ».
 
 Les deux principes d’égalité devant la loi et devant les charges publiques, dont la distinction est parfois malaisée, sont souvent invoqués conjointement lorsqu’est en cause une différence de traitement entre éléments d’assiette ou de taux75. Ainsi, récemment, le Conseil constitutionnel a pu censurer les dispositions de la loi de finances initiale pour 2024 prévoyant une exonération d’impôt sur le revenu à raison des traitements et salaires perçus par les salariés des fédérations sportives internationales fiscalement domiciliées en France, constatant que cette exonération entraînait une rupture d’égalité devant les charges publiques76. Lorsque les deux principes sont invoqués conjointement, le Conseil constitutionnel mène parfois l’analyse de conformité au regard de l’un et l’autre de ces principes sans les distinguer77, sans que cela soit systématique78.
 
@@ -2217,11 +2217,11 @@ Les deux principes d’égalité devant la loi et devant les charges publiques, 
 
 Les principes d’égalité devant l’impôt et devant les charges publiques n’interdisent pas au législateur d’instaurer des différences de traitement. Ils encadrent cependant les cas dans lesquels de telles différences de traitement peuvent être instaurées et permettent de limiter l’ampleur des différences traitées. Les principaux contrôles que réalise le Conseil constitutionnel sur de telles mesures sont les suivants :
 
- il vérifie dans un premier temps que la différence de traitement est justifiée par une différence de situation ou par un objectif d’intérêt général ;
+◆ il vérifie dans un premier temps que la différence de traitement est justifiée par une différence de situation ou par un objectif d’intérêt général ;
 
- il recherche ensuite dans les deux cas si la différence de traitement est en rapport direct avec l’objet de la loi qui l’établit et se fonde sur des critères objectifs et rationnels pour les atteindre ;
+◆ il recherche ensuite dans les deux cas si la différence de traitement est en rapport direct avec l’objet de la loi qui l’établit et se fonde sur des critères objectifs et rationnels pour les atteindre ;
 
- il s’assure enfin que les différenciations ainsi établies ne sont pas d’une ampleur telle qu’elles causeraient une rupture manifeste d’égalité devant les charges publiques.
+◆ il s’assure enfin que les différenciations ainsi établies ne sont pas d’une ampleur telle qu’elles causeraient une rupture manifeste d’égalité devant les charges publiques.
 
 Selon l’interprétation constante du Conseil constitutionnel, le principe d’égalité ne fait pas obstacle à ce que des situations différentes soient réglées de façon différente, ni à ce que le législateur y déroge pour un motif d’intérêt général. Cette interprétation de l’article 6 de la DDHC s’applique en fiscalité comme dans les autres matières. Ainsi, pour défendre une différence de traitement entre catégories de revenus établie par la loi fiscale, le Gouvernement et le législateur peuvent soit démontrer l’existence d’une différence objective de situation, c’est-à-dire que la loi querellée n’a pas pour effet de traiter différemment des contribuables qui seraient placés dans une situation identique, soit exposer l’objectif d’intérêt général poursuivi.
 
@@ -2235,9 +2235,9 @@ Dans le premier cas, le Conseil constitutionnel contrôle l’existence d’une 
 
 Quel que soit le motif de dérogation, le Conseil constitutionnel procède à un contrôle de cohérence de la différence instituée par rapport à l’objet de la loi. Ce contrôle se distingue lui-même en deux branches :
 
- le Conseil constitutionnel vérifie tout d’une part que la différence de traitement instituée est en rapport direct avec l’objet de la loi qui l’établit, conformément à son interprétation constante de l’article 6 de la DDHC80. Par exemple, dans une affaire de 2016, le Conseil constitutionnel fut amené à connaître d’un dispositif instituant un avantage fiscal réservé à certains ménages. L’exclusion des autres ménages était justifiée par le fait que leur accorder ce même avantage aurait pu les placer dans une situation excessivement favorable, ce que le législateur souhaitait éviter. Toutefois, le Conseil constitutionnel, releva que certains ménages exclus n’étaient pas dans la situation que le législateur souhaitait éviter. Ce faisant le Conseil constitutionnel censura le dispositif81 ;
+◆ le Conseil constitutionnel vérifie tout d’une part que la différence de traitement instituée est en rapport direct avec l’objet de la loi qui l’établit, conformément à son interprétation constante de l’article 6 de la DDHC80. Par exemple, dans une affaire de 2016, le Conseil constitutionnel fut amené à connaître d’un dispositif instituant un avantage fiscal réservé à certains ménages. L’exclusion des autres ménages était justifiée par le fait que leur accorder ce même avantage aurait pu les placer dans une situation excessivement favorable, ce que le législateur souhaitait éviter. Toutefois, le Conseil constitutionnel, releva que certains ménages exclus n’étaient pas dans la situation que le législateur souhaitait éviter. Ce faisant le Conseil constitutionnel censura le dispositif81 ;
 
- il recherche d’autre part, pour l’application de l’article 13, si le critère de différenciation est fondé sur des critères objectifs et rationnels en fonction du but que le législateur s’est fixé. Le Conseil constitutionnel vérifie donc la rationalité des critères de définition des assujettis, de l’assiette taxable, et des éventuelles différences de traitement instituées en faveur de certains contribuables ou de certains éléments d’assiette. Ce contrôle est tout particulièrement marqué lorsque la différence de traitement poursuit une finalité incitative. C’est par exemple sur ce fondement qu’a été prononcée la censure du dispositif d’exonération d’impôt sur les revenus des personnels salariés par une fédération sportive internationale prévu par la loi de finances initiale pour 2024 : relevant que le dispositif proposé s’appliquerait y compris lorsque les salariés sont déjà établis fiscalement en France, le Conseil constitutionnel a jugé que la différence de traitement n’était pas fondée sur un critère objectif et rationnel en fonction du but poursuivi82.
+◆ il recherche d’autre part, pour l’application de l’article 13, si le critère de différenciation est fondé sur des critères objectifs et rationnels en fonction du but que le législateur s’est fixé. Le Conseil constitutionnel vérifie donc la rationalité des critères de définition des assujettis, de l’assiette taxable, et des éventuelles différences de traitement instituées en faveur de certains contribuables ou de certains éléments d’assiette. Ce contrôle est tout particulièrement marqué lorsque la différence de traitement poursuit une finalité incitative. C’est par exemple sur ce fondement qu’a été prononcée la censure du dispositif d’exonération d’impôt sur les revenus des personnels salariés par une fédération sportive internationale prévu par la loi de finances initiale pour 2024 : relevant que le dispositif proposé s’appliquerait y compris lorsque les salariés sont déjà établis fiscalement en France, le Conseil constitutionnel a jugé que la différence de traitement n’était pas fondée sur un critère objectif et rationnel en fonction du but poursuivi82.
 
 ## 5.3. En pratique, le législateur jouit d’une forte latitude pour traiter différemment les revenus de différentes natures
 
@@ -2281,13 +2281,13 @@ Le seul contrôle de l’ampleur de la différence de traitement est indirect et
 
 ### Finalement, confronté à une règle propre à une catégorie de revenus ou à une différence de traitement instaurée entre deux catégories, le contrôle du Conseil constitutionnel peut être résumé comme suit :
 
- vérification du fait que les revenus taxés sont effectivement disponibles, avec une tolérance pour des impositions de faible taux portant sur la valeur brute d’un bien cédé ;
+◆ vérification du fait que les revenus taxés sont effectivement disponibles, avec une tolérance pour des impositions de faible taux portant sur la valeur brute d’un bien cédé ;
 
- contrôle sur la cohérence entre la mesure proposée et l’objectif poursuivi, étant toutefois précisé qu’un objectif de politique fiscale (faire peser une charge fiscale plus ou moins élevée sur une catégorie de contribuables ou de revenus) constitue un objectif en tant que tel ;
+◆ contrôle sur la cohérence entre la mesure proposée et l’objectif poursuivi, étant toutefois précisé qu’un objectif de politique fiscale (faire peser une charge fiscale plus ou moins élevée sur une catégorie de contribuables ou de revenus) constitue un objectif en tant que tel ;
 
- absence d’erreur manifeste d’appréciation dans le choix du critère de distinction, qui doit être objectif et rationnel compte tenu de l’objectif poursuivi ;
+◆ absence d’erreur manifeste d’appréciation dans le choix du critère de distinction, qui doit être objectif et rationnel compte tenu de l’objectif poursuivi ;
 
- vérification, enfin, que l’ampleur de la différence de taux ou de l’exonération ne créerait pas une inégalité manifeste devant les charges publiques en ce qu’elle conduirait à des prélèvements confiscatoires ou insignifiants au regard des facultés contributives.
+◆ vérification, enfin, que l’ampleur de la différence de taux ou de l’exonération ne créerait pas une inégalité manifeste devant les charges publiques en ce qu’elle conduirait à des prélèvements confiscatoires ou insignifiants au regard des facultés contributives.
 
 Ces différentes étapes sont nettement illustrées par la décision du Conseil constitutionnel relative à la création du prélèvement forfaitaire unique, ci-après citée in extenso88 :
 
@@ -2345,13 +2345,13 @@ Par la suite, en fonction de la nature de l’objectif poursuivi par le législa
 
 En substance, les différences de traitement entre catégories de revenus peuvent avoir pour effet :
 
- soit d’adapter la norme à des situations techniquement différentes, sans la dénaturer (motifs 1.1 à 1.5). Ces adaptations peuvent notamment porter sur la possibilité matérielle d’appliquer la norme, les effets éventuellement excessifs qu’aurait son application ou la complexité administrative qu’elle génère. Ces mesures ne sont généralement pas considérées comme des dépenses fiscales. L’évaluation de leur opportunité consiste notamment à apprécier leur caractère distorsif, qui normalement doit être minimisé à court terme (encouragent-elles des arbitrages à faible coût en faveur d’un régime plutôt que d’un autre ?) et à long terme (envoient-elles un signal économique favorable à l’allocation des moyens de production vers une activité plutôt qu’une autre ?) ;
+◆ soit d’adapter la norme à des situations techniquement différentes, sans la dénaturer (motifs 1.1 à 1.5). Ces adaptations peuvent notamment porter sur la possibilité matérielle d’appliquer la norme, les effets éventuellement excessifs qu’aurait son application ou la complexité administrative qu’elle génère. Ces mesures ne sont généralement pas considérées comme des dépenses fiscales. L’évaluation de leur opportunité consiste notamment à apprécier leur caractère distorsif, qui normalement doit être minimisé à court terme (encouragent-elles des arbitrages à faible coût en faveur d’un régime plutôt que d’un autre ?) et à long terme (envoient-elles un signal économique favorable à l’allocation des moyens de production vers une activité plutôt qu’une autre ?) ;
 
- soit de reconnaître des situations comme distinctes d’un point de vue socio-économique, et en conséquence de modifier la norme fiscale applicable (motif 2). Ce type de dispositifs vise explicitement à orienter les comportements économiques des agents, sans perte de rendement fiscal, par exemple en tirant profit d’un « effet Laffer90 », ou sans perte d’efficacité socio-économique. Le législateur cherche alors volontairement à créer une distorsion entre catégories de revenus, mais les objectifs poursuivis restent purement fiscaux. L’évaluation du dispositif consiste alors à chercher dans quelle mesure la distorsion induite est proportionnée au résultat économique recherché ;
+◆ soit de reconnaître des situations comme distinctes d’un point de vue socio-économique, et en conséquence de modifier la norme fiscale applicable (motif 2). Ce type de dispositifs vise explicitement à orienter les comportements économiques des agents, sans perte de rendement fiscal, par exemple en tirant profit d’un « effet Laffer90 », ou sans perte d’efficacité socio-économique. Le législateur cherche alors volontairement à créer une distorsion entre catégories de revenus, mais les objectifs poursuivis restent purement fiscaux. L’évaluation du dispositif consiste alors à chercher dans quelle mesure la distorsion induite est proportionnée au résultat économique recherché ;
 
- soit de poursuivre des objectifs de politiques publiques autres que fiscale (motif 3), notamment sous la forme de dépenses fiscales. Pour celles-ci, l’opportunité dépend de la capacité à évaluer l’efficacité de la mesure et son coût ainsi que de l’intérêt qu’a le recours à la dépense fiscale par rapport à une dépense budgétaire. L’évaluation de tels dispositifs repose alors sur des méthodes bien documentées : identification des objectifs et des indicateurs de résultat, isolement de l’effet de la mesure fiscale, confrontation des effets mesurés aux objectifs poursuivis et au coût de la mesure ;
+◆ soit de poursuivre des objectifs de politiques publiques autres que fiscale (motif 3), notamment sous la forme de dépenses fiscales. Pour celles-ci, l’opportunité dépend de la capacité à évaluer l’efficacité de la mesure et son coût ainsi que de l’intérêt qu’a le recours à la dépense fiscale par rapport à une dépense budgétaire. L’évaluation de tels dispositifs repose alors sur des méthodes bien documentées : identification des objectifs et des indicateurs de résultat, isolement de l’effet de la mesure fiscale, confrontation des effets mesurés aux objectifs poursuivis et au coût de la mesure ;
 
- soit de modifier la répartition des charges publiques (motif 4), en fonction de ce que le législateur estime « juste ». Ces mesures visent donc en principe à affiner la prise en compte des facultés contributives des contribuables, au-delà de ce qui est juridiquement demandé par le Conseil constitutionnel. Toutefois, ce dernier motif a vocation à être exceptionnel, dans la mesure où la capacité contributive est normalement indépendante de la nature du revenu considéré, à supposer que l’assiette de ce dernier reflète effectivement les charges nécessaires à leur acquisition. L’évaluation de telles mesures consiste donc principalement à vérifier en quoi elles sont plus efficaces que l’application de règles plus globales (progressivité de l’IR etc.).
+◆ soit de modifier la répartition des charges publiques (motif 4), en fonction de ce que le législateur estime « juste ». Ces mesures visent donc en principe à affiner la prise en compte des facultés contributives des contribuables, au-delà de ce qui est juridiquement demandé par le Conseil constitutionnel. Toutefois, ce dernier motif a vocation à être exceptionnel, dans la mesure où la capacité contributive est normalement indépendante de la nature du revenu considéré, à supposer que l’assiette de ce dernier reflète effectivement les charges nécessaires à leur acquisition. L’évaluation de telles mesures consiste donc principalement à vérifier en quoi elles sont plus efficaces que l’application de règles plus globales (progressivité de l’IR etc.).
 
 Enfin, un dernier motif tient à l’héritage du passé (motif 5) : certaines différences de traitement sont reconnues comme insuffisamment justifiées, mais bénéficient d’une stabilité dans le temps et d’une forte intégration au système fiscal. La normalisation à court terme est jugée trop complexe, par exemple au regard du principe de sécurité juridique. L’évaluation consiste alors à apprécier s’il existe une trajectoire permettant de mettre en extinction la différence de traitement à un horizon raisonnable.
 
@@ -2397,15 +2397,15 @@ Comme toute typologie, les catégories proposées par les rapporteurs ne sont pa
 
 ### En complément de ces questions évaluatives spécifiques, certaines questions sont transversales à l’ensemble des différences de traitement. Il s’agit notamment des suivantes :
 
- Quelle catégorie de contribuables bénéficie-t-elle de la mesure ? Celle-ci a-t-elle des conséquences sur la progressivité d’ensemble du système fiscal et social ?
+◆ Quelle catégorie de contribuables bénéficie-t-elle de la mesure ? Celle-ci a-t-elle des conséquences sur la progressivité d’ensemble du système fiscal et social ?
 
- Est-il possible de connaître le coût ou le gain pour les finances publiques de la mesure considérée ? Si oui, quel est-il ?
+◆ Est-il possible de connaître le coût ou le gain pour les finances publiques de la mesure considérée ? Si oui, quel est-il ?
 
- Quel est l’effet de la mesure sur le taux effectif d’imposition des revenus ?
+◆ Quel est l’effet de la mesure sur le taux effectif d’imposition des revenus ?
 
- La justification de la mesure est-elle intelligible, et donc compréhensible pour les contribuables (en lien avec le consentement à l’impôt) ?
+◆ La justification de la mesure est-elle intelligible, et donc compréhensible pour les contribuables (en lien avec le consentement à l’impôt) ?
 
- Quelles sont les conséquences de la mesure en termes de complexité administrative ? Celle-ci est-elle susceptible d’induire des pertes de droits ou des erreurs déclaratives pour les contribuables ? La mesure est-elle susceptible de générer de la fraude ?
+◆ Quelles sont les conséquences de la mesure en termes de complexité administrative ? Celle-ci est-elle susceptible d’induire des pertes de droits ou des erreurs déclaratives pour les contribuables ? La mesure est-elle susceptible de générer de la fraude ?
 
 Cette typologie des motifs des différences de traitement est orthogonale à la typologie des natures des différences de traitement considérées : exonération complète ou abattement applicable à certains revenus, évaluation forfaitaire du revenu ou des charges afférentes, possibilités de déductions supplémentaires, différé d’imposition, réduction ou crédit d’impôt, taux spécifiques.
 
@@ -2477,11 +2477,11 @@ Par ailleurs, la mission relève certains manques propres à la CSG, c’est-à-
 
 Du reste, les principales différences de traitement en matière de CSG sont documentées dans l’annexe 2 du PLACSS 2022 mais n’ont pas encore fait l’objet d’évaluations. Ce sont notamment :
 
- les différents taux « normaux » selon la nature des revenus ;
+◆ les différents taux « normaux » selon la nature des revenus ;
 
- l’application aux revenus salariaux d’un abattement forfaitaire représentatif des frais professionnels ;
+◆ l’application aux revenus salariaux d’un abattement forfaitaire représentatif des frais professionnels ;
 
- les exemptions d’assiette comme les indemnités de rupture du contrat de travail.
+◆ les exemptions d’assiette comme les indemnités de rupture du contrat de travail.
 
 Sans remettre en cause le périmètre d’évaluation retenu par l’administration, les rapporteurs insistent sur l’utilité qu’aurait une évaluation régulière de ces dispositifs. En particulier, compte tenu de l’enjeu financier qu’elles représentent, les différences de taux « normaux » de CSG entre catégories de revenus gagneraient à être priorisées dans le programme triennal d’évaluation. Les rapporteurs proposent, en section 0 du présent rapport, de premiers éléments d’évaluation.
 
@@ -2557,23 +2557,23 @@ Par ailleurs, compte tenu de la diversité des revenus appréhendés par l’imp
 
 Le rapport exclut ainsi explicitement de très nombreuses dispositions qui constituent des traitements propres à certaines catégories de revenus ou des différences de traitements entre catégories de revenus, telles que :
 
- les différences de règles d’évaluation des charges nécessaires à l’acquisition des revenus par cédule ;
+◆ les différences de règles d’évaluation des charges nécessaires à l’acquisition des revenus par cédule ;
 
- les différents taux forfaitaires représentatifs de ces charges applicables à certains contribuables ;
+◆ les différents taux forfaitaires représentatifs de ces charges applicables à certains contribuables ;
 
- les règles d’abattement pour prise en compte de la valeur du temps ;
+◆ les règles d’abattement pour prise en compte de la valeur du temps ;
 
- les prélèvements forfaitaires libératoires, parmi lesquels en particulier le prélèvement forfaitaire unique (PFU) ;
+◆ les prélèvements forfaitaires libératoires, parmi lesquels en particulier le prélèvement forfaitaire unique (PFU) ;
 
- les mécanismes de report d’imposition des plus-values, ou de purge des plus-values.
+◆ les mécanismes de report d’imposition des plus-values, ou de purge des plus-values.
 
 Comme en matière sociale, les rapporteurs prennent acte de la définition de la dépense fiscale retenue par l’administration. Ils regrettent toutefois qu’aucune information ne soit produite de façon régulière sur les effets de ces mécanismes spécifiques à certaines catégories de revenus et de n’avoir pu, dans le cadre de leurs échanges avec l’administration fiscale, obtenir d’éléments, même partiels, permettant de procéder à un chiffrage.
 
 Ce faisant, les rapporteurs recommandent :
 
- d’enrichir le rapport Voies et moyens d’éléments de chiffrage des principaux dispositifs créés par le code général des impôts qui, sans constituer des dépenses fiscales à proprement parler, constituent des différences de traitement entre catégories de revenus et qui apparaissent susceptibles d’avoir des effets de distorsion entre activités ;
+◆ d’enrichir le rapport Voies et moyens d’éléments de chiffrage des principaux dispositifs créés par le code général des impôts qui, sans constituer des dépenses fiscales à proprement parler, constituent des différences de traitement entre catégories de revenus et qui apparaissent susceptibles d’avoir des effets de distorsion entre activités ;
 
- d’inclure dans le programme d’évaluation ceux de ces mécanismes dont l’effet budgétaire est le plus élevé.
+◆ d’inclure dans le programme d’évaluation ceux de ces mécanismes dont l’effet budgétaire est le plus élevé.
 
 Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des principaux dispositifs d’exonération et d’abattement ciblés sur certaines catégories de revenus qui sont considérés comme faisant partie de la norme et inclure les principaux d’entre eux dans le programme d’évaluation à court terme prévu par ledit rapport.
 
@@ -2601,7 +2601,7 @@ Enfin, la lettre de mission invitait les rapporteurs à proposer une évaluation
 
 En réalisant cette analyse, les rapporteurs n’ont pas étudié les effets du « mitage » de certaines catégories par la juxtaposition de dépenses fiscales. En effet, certaines catégories de revenus font l’objet de plusieurs dépenses fiscales dont chacune est individuellement ciblée mais qui, juxtaposées, pourraient avoir pour effet de faire baisser la pression fiscale sur l’ensemble des revenus d’une certaine catégorie de façon peu ciblée. Tel est notamment le cas s’agissant :
 
- des revenus de l’épargne, de nombreux produits spécifiques faisant l’objet d’exonérations conditionnées ou de taux réduits (livrets d’épargne réglementés, épargne logement, plans d’épargne en action, bons de capitalisation, produits d’assurance-vie). Ceux-ci font l’objet de 30 dépenses fiscales recensées dans les Voies et moyens en 2024. Parmi ces 30 dépenses fiscales, 24 voient leur coût mesuré par la DLF et représentent un montant total cumulé de 2,7 Md€ en 2022 ;
+◆ des revenus de l’épargne, de nombreux produits spécifiques faisant l’objet d’exonérations conditionnées ou de taux réduits (livrets d’épargne réglementés, épargne logement, plans d’épargne en action, bons de capitalisation, produits d’assurance-vie). Ceux-ci font l’objet de 30 dépenses fiscales recensées dans les Voies et moyens en 2024. Parmi ces 30 dépenses fiscales, 24 voient leur coût mesuré par la DLF et représentent un montant total cumulé de 2,7 Md€ en 2022 ;
 
 [^98]: 98 À l’exclusion des spécificités ayant trait aux revenus transfrontaliers et outre-mer, écartés du cadrage du rapport par le Conseil des prélèvements obligatoires.
 
@@ -2609,9 +2609,9 @@ En réalisant cette analyse, les rapporteurs n’ont pas étudié les effets du 
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 73 - -->
 
- des revenus tirés des investissements dans le secteur de l’immobilier, qui font l’objet de 32 dépenses fiscales en 2024. Sur ces 32 dépenses fiscales, 24 voient leur coût mesuré ; celui-ci s’élève de façon cumulée à 3,9 Md€ en 2022 ;
+◆ des revenus tirés des investissements dans le secteur de l’immobilier, qui font l’objet de 32 dépenses fiscales en 2024. Sur ces 32 dépenses fiscales, 24 voient leur coût mesuré ; celui-ci s’élève de façon cumulée à 3,9 Md€ en 2022 ;
 
- des revenus salariés, compte tenu des dispositifs cumulés d’exonération sur certains accessoires du salaire (heures supplémentaires, prime de partage de la valeur, épargne salariale, etc.) pouvant s’appliquer. Les compléments de rémunération font l’objet de 13 dépenses fiscales, dont 12 sont valorisées, pour un montant total de 5,5 Md€ en 2022.
+◆ des revenus salariés, compte tenu des dispositifs cumulés d’exonération sur certains accessoires du salaire (heures supplémentaires, prime de partage de la valeur, épargne salariale, etc.) pouvant s’appliquer. Les compléments de rémunération font l’objet de 13 dépenses fiscales, dont 12 sont valorisées, pour un montant total de 5,5 Md€ en 2022.
 
 De tels cumuls de différences de traitement sont davantage étudiés dans le cadre du rapport particulier n° 5 et, s’agissant de leurs effets sur la progressivité de l’impôt, dans le cadre du rapport particulier n° 2.
 
@@ -2623,9 +2623,9 @@ La qualification fiscale des revenus tirés de la location d’immeubles d’hab
 
 Cette distinction emporte des conséquences substantielles sur la détermination des charges déductibles des revenus. En effet :
 
- en matière de BIC, sont déductibles du revenu les charges correspondant aux dotations aux amortissement du bien mis à bail, conformément au 2° du 1 de l’article 39 du CGI ;
+◆ en matière de BIC, sont déductibles du revenu les charges correspondant aux dotations aux amortissement du bien mis à bail, conformément au 2° du 1 de l’article 39 du CGI ;
 
- en matière de revenus fonciers, de telles charges ne sont en principe pas déductibles, exception faite des dépenses d’agrandissement et d’amélioration102, ou de divers dispositifs fiscaux ciblés concourant à la politique du logement.
+◆ en matière de revenus fonciers, de telles charges ne sont en principe pas déductibles, exception faite des dépenses d’agrandissement et d’amélioration102, ou de divers dispositifs fiscaux ciblés concourant à la politique du logement.
 
 En principe, la possibilité d’amortir les biens utilisés dans le cadre d’une activité industrielle et commerciale est compensée par le régime des plus-values professionnelles. Ainsi, lors de la cession d’un bien affecté à l’usage professionnel, les amortissements constatés sont repris sur la valeur d’acquisition du bien pour le calcul de la plus-value taxable. Ce régime correspond donc en principe à un décalage dans le temps de l’assiette de l’impôt, mais non à une érosion de sa base.
 
@@ -2643,9 +2643,9 @@ En principe, la possibilité d’amortir les biens utilisés dans le cadre d’u
 
 En revanche, si la location meublée est exercée à titre non professionnel, alors :
 
- les revenus tirés de la location du bien sont assujettis au régime des BIC, ce qui permet la déduction des charges de dotation aux amortissements ;
+◆ les revenus tirés de la location du bien sont assujettis au régime des BIC, ce qui permet la déduction des charges de dotation aux amortissements ;
 
- une fois le bien vendu, les plus-values tirées de la cession sont soumises au régime des plus-values des particuliers, et non à celui des plus-values des professionnels. À ce titre, le prix d’acquisition retenu pour le calcul de l’impôt sur la plus-value de cession n’est pas diminué de la somme des dotations aux amortissements précédemment appliqués.
+◆ une fois le bien vendu, les plus-values tirées de la cession sont soumises au régime des plus-values des particuliers, et non à celui des plus-values des professionnels. À ce titre, le prix d’acquisition retenu pour le calcul de l’impôt sur la plus-value de cession n’est pas diminué de la somme des dotations aux amortissements précédemment appliqués.
 
 Cette analyse n’est pas modifiée par les modifications introduites au régime de la location meublée non professionnelle par la loi de finances initiale pour 2024 (cf. 7.2.3.1).
 
@@ -2699,9 +2699,9 @@ Pour le calcul de l’assiette de l’impôt sur le revenu, le 3° de l’arti
 
 ### S’agissant des bénéfices des travailleurs indépendants, la situation dépend du point de savoir si ceux-ci relèvent ou non du régime des micro-entrepreneurs. Ainsi :
 
- pour les travailleurs indépendants autres que les micro-entrepreneurs, les charges ne peuvent être déduites sur une base forfaitaire. L’assiette est constituée des bénéfices au sens comptable du terme, retraités de certains produits non imposables et de certaines charges non déductibles109 ;
+◆ pour les travailleurs indépendants autres que les micro-entrepreneurs, les charges ne peuvent être déduites sur une base forfaitaire. L’assiette est constituée des bénéfices au sens comptable du terme, retraités de certains produits non imposables et de certaines charges non déductibles109 ;
 
- pour les micro-entrepreneurs, les charges sont obligatoirement déduites sur une base forfaitaire, comme une proportion fixe du chiffre d’affaires brut. Le taux de déduction dépend de la cédule considérée. Il est de (cf. annexe I) :  71 % pour certaines activités industrielles et commerciales : achat de biens destinés à être revendus en l’état, fabrication de produits à partir de matières premières, vente de denrées destinées à la consommation sur place et fourniture de prestations d’hébergement (hôtels, chambres d’hôte, meublés de tourisme classés) ;  50 % pour les autres activités relevant de la catégorie des bénéfices industriels et commerciaux ;  34 % pour les activités libérales relevant de la catégorie des bénéfices non commerciaux ;  30 % pour les activités de location de biens meublés de tourisme non classé, majoré à 51 % lorsque la location n’est pas réalisée en zone tendue. Ce taux permet de déterminer le revenu net cédulaire pour l’application du barème de l’impôt sur les revenus. Lorsque le contribuable a opté pour le prélèvement libératoire de l’impôt sur le revenu, il subit un prélèvement forfaitaire sur son chiffre d’affaires brut, dont le taux dépend de l’activité concernée, et qui correspond à l’application d’un impôt de 3,45 % au revenu net déterminé après application des déductions précédemment considérées. Enfin, la CSG est prélevée avec les cotisations sociales sous la forme d’une cotisation unique liquidée sur la base du chiffre d’affaires brut ; le taux de cotisation dépend également du secteur d’activité considérée.
+◆ pour les micro-entrepreneurs, les charges sont obligatoirement déduites sur une base forfaitaire, comme une proportion fixe du chiffre d’affaires brut. Le taux de déduction dépend de la cédule considérée. Il est de (cf. annexe I) : • 71 % pour certaines activités industrielles et commerciales : achat de biens destinés à être revendus en l’état, fabrication de produits à partir de matières premières, vente de denrées destinées à la consommation sur place et fourniture de prestations d’hébergement (hôtels, chambres d’hôte, meublés de tourisme classés) ; • 50 % pour les autres activités relevant de la catégorie des bénéfices industriels et commerciaux ; • 34 % pour les activités libérales relevant de la catégorie des bénéfices non commerciaux ; • 30 % pour les activités de location de biens meublés de tourisme non classé, majoré à 51 % lorsque la location n’est pas réalisée en zone tendue. Ce taux permet de déterminer le revenu net cédulaire pour l’application du barème de l’impôt sur les revenus. Lorsque le contribuable a opté pour le prélèvement libératoire de l’impôt sur le revenu, il subit un prélèvement forfaitaire sur son chiffre d’affaires brut, dont le taux dépend de l’activité concernée, et qui correspond à l’application d’un impôt de 3,45 % au revenu net déterminé après application des déductions précédemment considérées. Enfin, la CSG est prélevée avec les cotisations sociales sous la forme d’une cotisation unique liquidée sur la base du chiffre d’affaires brut ; le taux de cotisation dépend également du secteur d’activité considérée.
 
 S’agissant des bénéfices agricoles, la situation est comparable, sous réserve de deux ajustements : les revenus bruts sont considérés sur la base des trois exercices précédents110, et le taux de déduction forfaitaire pour le régime micro est porté à 87 %.
 
@@ -2709,11 +2709,11 @@ En matière de revenus fonciers, de la même façon, les charges sont en princip
 
 En matière de plus-values immobilières, trois catégories de charges doivent être distinguées :
 
- le prix de l’acquisition du bien, incluant les éventuels travaux réalisés dessus ;
+◆ le prix de l’acquisition du bien, incluant les éventuels travaux réalisés dessus ;
 
- les majorations correspondant aux frais afférents à l’acquisition et à la cession supportés par le contribuable tels que les frais d’actes et de publicité foncière, la rémunération des intermédiaires ou la taxe sur la valeur ajoutée ;
+◆ les majorations correspondant aux frais afférents à l’acquisition et à la cession supportés par le contribuable tels que les frais d’actes et de publicité foncière, la rémunération des intermédiaires ou la taxe sur la valeur ajoutée ;
 
- les charges correspondant aux intérêts d’emprunts.
+◆ les charges correspondant aux intérêts d’emprunts.
 
 [^109]: 109 L’article 18 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024 réforme les règles de calcul d’assiette de la CSG pour les revenus des travailleurs indépendants autres que les micro-entrepreneurs et fait donc apparaître, facialement, un abattement supplémentaire de 26 % sur l’assiette de la CSG aux articles L. 136-1 et L. 136-4 du code de la sécurité sociale. Cet abattement correspond exactement au taux de cotisations sociales applicables à ces contribuables, et n’a donc pas le caractère d’une déduction forfaitaire.
 
@@ -2776,11 +2776,11 @@ Ces déductions forfaitaires n’ont pas nécessairement vocation à être repr�
 
 ### Néanmoins, des taux de déduction forfaitaire manifestement disproportionnés sont susceptibles d’entraîner des risques de trois natures :
 
- risques d’incitations économiques non recherchées par le législateur, dans le cas où les contribuables ont la possibilité d’arbitrer en fonction de l’avantage fiscal ;
+◆ risques d’incitations économiques non recherchées par le législateur, dans le cas où les contribuables ont la possibilité d’arbitrer en fonction de l’avantage fiscal ;
 
- risques relatifs à l’acceptabilité de l’impôt : un taux de déduction excessif peut être perçu par les contribuables comme un avantage fiscal pur, rendant la taxation des autres revenus peu acceptable ;
+◆ risques relatifs à l’acceptabilité de l’impôt : un taux de déduction excessif peut être perçu par les contribuables comme un avantage fiscal pur, rendant la taxation des autres revenus peu acceptable ;
 
- risques de perte de rendement du système fiscal, dans le cas où un abattement serait excessif.
+◆ risques de perte de rendement du système fiscal, dans le cas où un abattement serait excessif.
 
 Atténuer ou contenir ces risques requiert que les règles de déduction puissent évoluer en fonction de la réalité économique constatée pour les activités qui en bénéficient. En conséquence, il est nécessaire que le taux de déduction puisse faire l’objet d’évaluations ponctuelles, permettant de connaître l’effet collectif (perte de revenus induite) et individuel (modification du taux d’imposition effectif induite par le taux de revenus) et de le mettre en regard des objectifs recherchés par le législateur.
 
@@ -2788,9 +2788,9 @@ Les rapporteurs n’ont toutefois pas eu connaissance, par la direction généra
 
 ### La plupart des dispositifs de déduction forfaitaire sont anciens au regard du rythme de transformation de l’économie. Ainsi :
 
- l’abattement de 10 % sur les traitements et salaires vise à représenter les frais professionnels supportés par le salarié : frais de transport, de documentation, de formation, etc. Il n’a pas évolué dans son principe depuis la codification du CGI en 1950117, alors que l’organisation du travail salarié a connu de profondes transformations depuis lors ;
+◆ l’abattement de 10 % sur les traitements et salaires vise à représenter les frais professionnels supportés par le salarié : frais de transport, de documentation, de formation, etc. Il n’a pas évolué dans son principe depuis la codification du CGI en 1950117, alors que l’organisation du travail salarié a connu de profondes transformations depuis lors ;
 
- la fraction d’une rente viagère constituée à titre onéreux à intégrer à l’assiette de l’impôt sur le revenu doit en principe dépendre de l’espérance de vie du débirentier et du taux de rémunération des placements sans risque. Cependant, la fraction prévue forfaitairement par l’article 158 du CGI comporte des effets de seuil de forte ampleur (variation de 20 % le jour du cinquantième anniversaire), qui ne peuvent pas refléter la réalité actuarielle. En outre, les taux forfaitaires prévus par l’article 158 du CGI n’ont pas été modifiés depuis 1979, alors que l’espérance de vie de la population a considérablement augmenté depuis cette date118 et que les taux d’intérêt ont connu une baisse structurelle.
+◆ la fraction d’une rente viagère constituée à titre onéreux à intégrer à l’assiette de l’impôt sur le revenu doit en principe dépendre de l’espérance de vie du débirentier et du taux de rémunération des placements sans risque. Cependant, la fraction prévue forfaitairement par l’article 158 du CGI comporte des effets de seuil de forte ampleur (variation de 20 % le jour du cinquantième anniversaire), qui ne peuvent pas refléter la réalité actuarielle. En outre, les taux forfaitaires prévus par l’article 158 du CGI n’ont pas été modifiés depuis 1979, alors que l’espérance de vie de la population a considérablement augmenté depuis cette date118 et que les taux d’intérêt ont connu une baisse structurelle.
 
 Les autres règles de déduction étudiées par les rapporteurs ont toutes été modifiées entre 2003 et 2012, soit une ancienneté comprise entre 12 et 21 ans.
 
@@ -2806,9 +2806,9 @@ Seul le taux de déduction forfaitaire valable pour une partie des activités re
 
 ### En conséquence, les rapporteurs estiment souhaitable que :
 
- l’administration fiscale réalise des travaux permettant de connaître la distribution des taux de charges sur chiffres d’affaires pour les différents régimes « micro » et du taux de charges nécessaires à l’acquisition des traitements et salaires, en vue de maîtriser les effets budgétaires et économiques de ces taux ;
+◆ l’administration fiscale réalise des travaux permettant de connaître la distribution des taux de charges sur chiffres d’affaires pour les différents régimes « micro » et du taux de charges nécessaires à l’acquisition des traitements et salaires, en vue de maîtriser les effets budgétaires et économiques de ces taux ;
 
- les résultats de ces travaux soient communiqués, à intervalle périodique, au Parlement afin de lui permettre de procéder au réexamen des taux de déduction forfaitaire retenus.
+◆ les résultats de ces travaux soient communiqués, à intervalle périodique, au Parlement afin de lui permettre de procéder au réexamen des taux de déduction forfaitaire retenus.
 
 ### Proposition n° 3 : Mesurer les effets induits par les principales règles de déduction forfaitaire de charges, notamment en matière de traitements et salaires et pour les régimes « micro », et procéder au réexamen des taux applicables.
 
@@ -2869,11 +2869,11 @@ Les échanges menés par les rapporteurs ne permettent pas de donner une estimat
 
 Quoi qu’il en soit, une nouvelle évaluation des taux et une harmonisation entre les pratiques applicables en matière d’IR et de CSG apparaissent souhaitables. Une piste de réflexion pourrait par exemple consister à :
 
- retenir un taux d’abattement forfaitaire commun à l’IR et à la CSG visant à être représentatif de la réalité du montant des frais professionnels engagés par les salariés pour l’acquisition de leurs revenus. Cette évolution aurait pour effet de modifier les assiettes des deux impôts ;
+◆ retenir un taux d’abattement forfaitaire commun à l’IR et à la CSG visant à être représentatif de la réalité du montant des frais professionnels engagés par les salariés pour l’acquisition de leurs revenus. Cette évolution aurait pour effet de modifier les assiettes des deux impôts ;
 
- maintenir la possibilité pour les contribuables d’exposer à l’administration leurs frais réels, en retenant une déclaration unique pour l’IR et la CSG ;
+◆ maintenir la possibilité pour les contribuables d’exposer à l’administration leurs frais réels, en retenant une déclaration unique pour l’IR et la CSG ;
 
- afin de conserver une incitation à la simplification administrative, n’admettre cette possibilité d’exposer les frais réels que pour les contribuables faisant état de frais professionnels nettement supérieurs au taux forfaitaire retenu. Par exemple, seuls les contribuables exposant un taux de frais professionnels sur salaire supérieur à 10 % seraient admis à présenter ceux-ci à l’administration fiscale.
+◆ afin de conserver une incitation à la simplification administrative, n’admettre cette possibilité d’exposer les frais réels que pour les contribuables faisant état de frais professionnels nettement supérieurs au taux forfaitaire retenu. Par exemple, seuls les contribuables exposant un taux de frais professionnels sur salaire supérieur à 10 % seraient admis à présenter ceux-ci à l’administration fiscale.
 
 ### Proposition n° 4 : Unifier les règles de déduction des frais professionnels sur les traitements et salaires pour le calcul des assiettes de l’impôt sur le revenu et des prélèvements sociaux.
 
@@ -2897,9 +2897,9 @@ Les rapporteurs recommandent de tirer les conséquences de la proposition n° 
 
 Les règles de déduction des charges nécessaires à l’acquisition des revenus diffèrent en apparence pour les entreprises relevant de l’IR et pour les traitements et salaires. En effet :
 
- les bénéfices non commerciaux sont nets des « dépenses nécessitées par l’exercice de la profession » ;
+◆ les bénéfices non commerciaux sont nets des « dépenses nécessitées par l’exercice de la profession » ;
 
- en revanche, les revenus salariaux et assimilés ne peuvent être minorés que de charges déterminées par la loi : cotisations à des régimes de protection sociale, CSG et frais professionnels125.
+◆ en revanche, les revenus salariaux et assimilés ne peuvent être minorés que de charges déterminées par la loi : cotisations à des régimes de protection sociale, CSG et frais professionnels125.
 
 In concreto toutefois, les différences entre règles de déduction applicables aux BNC et aux traitements et salaires pour des activités comparables apparaissent ténues. Par exemple, les règles de décompte des frais de repas, de double-résidence ou de formation sont le plus souvent proches. Les rapporteurs ont identifié peu de cas dans lesquels, en application de la doctrine administrative, des frais supportés par une personne exerçant une activité salariée ne seraient pas déductibles alors qu’ils pourraient être déduits si elle exerçait cette activité sous une forme libérale (cf. encadré 4 pour un exemple). In fine, la principale différence porte sur l’intensité du contrôle exercé par l’administration quant aux charges déduites, et le degré de présomption de rattachement des charges exposées à l’activité professionnelle.
 
@@ -3043,11 +3043,11 @@ Source : Art. 154 quinquies du code général des impôts ; rapporteurs.
 
 Les taux en vigueur sont le fruit de réformes successives de la CSG, en lien avec l’évolution parallèle des cotisations sociales (cf. tableau 16). À la création de la CSG en 1991, le taux était unique et fixé à 1,1 %. La CSG a par la suite crû de façon uniforme jusqu’en 1997. À partir de la LFSS 1998, dans une logique d’universalisation du financement de l’assurance-maladie, la CSG sur les revenus d’activité a augmenté pour l’ensemble des revenus, alors qu’en contrepartie les cotisations sociales de maladie sur les seuls salaires baissaient de 4,75 points. À cette occasion, une différenciation a été introduite entre :
 
- les revenus d’activité, sur lesquels la CSG augmentait à concurrence de cette baisse (+4,1 points) ;
+◆ les revenus d’activité, sur lesquels la CSG augmentait à concurrence de cette baisse (+4,1 points) ;
 
- les revenus de remplacement, dont le taux de CSG connaissait une moindre augmentation, mais sans compensation de baisses de cotisation par ailleurs (+2,8 points) ;
+◆ les revenus de remplacement, dont le taux de CSG connaissait une moindre augmentation, mais sans compensation de baisses de cotisation par ailleurs (+2,8 points) ;
 
- les revenus du patrimoine et des produits de placement, dont le taux de CSG augmentait autant que celle des revenus d’activité (+4,1 %points), sans non plus de cotisation à baisser en compensation.
+◆ les revenus du patrimoine et des produits de placement, dont le taux de CSG augmentait autant que celle des revenus d’activité (+4,1 %points), sans non plus de cotisation à baisser en compensation.
 
 La CSG sur les revenus du patrimoine, sur les pensions de retraites et sur les revenus d’activité a à nouveau augmenté en 2005 sans lien avec une baisse de cotisations par ailleurs. Puis, en 2018, parallèlement à une baisse de cotisations sociales136 et à l’instauration du PFU, la CSG sur les pensions a été rehaussée avec un taux porté à 8,3 % (+ 1,7 point) en même temps que les revenus d’activité (taux porté à 9,2 %, soit + 1,7 point aussi) et les revenus du capital (taux porté à 9,9 %, soit +1,7 point également), seuls les revenus de remplacement hors pensions n’étant pas concernés par la hausse. La hausse sur les revenus du capital a été atténuée en 2019 (-0,7 point pour ces seuls revenus).
 
@@ -3087,13 +3087,13 @@ Enfin, le traitement spécifique réservé aux pensions de retraite n’apparaî
 
 Par ailleurs, l’existence de telles différences de taux révèle plusieurs fragilités :
 
- elle est manifestement contraire au principe d’universalité et de rendement qui anime la CSG (cf. 3.1.1). Les réformes successives de la CSG traduisent une logique d’universalisation du financement, qui suit en parallèle celle de la protection sociale ;
+◆ elle est manifestement contraire au principe d’universalité et de rendement qui anime la CSG (cf. 3.1.1). Les réformes successives de la CSG traduisent une logique d’universalisation du financement, qui suit en parallèle celle de la protection sociale ;
 
- elle est à l’origine d’un coût important pour les finances publiques : la direction de la sécurité sociale (DSS) évalue le manque à gagner lié aux taux dérogatoires et réduits et aux exonérations à près de 8 Md€ en 2022 ;
+◆ elle est à l’origine d’un coût important pour les finances publiques : la direction de la sécurité sociale (DSS) évalue le manque à gagner lié aux taux dérogatoires et réduits et aux exonérations à près de 8 Md€ en 2022 ;
 
- l’objectif de prise en compte des ménages les plus modestes bénéficiant de revenus de remplacement est aujourd’hui assuré par l’introduction de taux réduits et d’exonérations ciblées, prenant en compte la situation des foyers fiscaux ;
+◆ l’objectif de prise en compte des ménages les plus modestes bénéficiant de revenus de remplacement est aujourd’hui assuré par l’introduction de taux réduits et d’exonérations ciblées, prenant en compte la situation des foyers fiscaux ;
 
- l’existence de taux dérogatoires n’a fait l’objet d’aucune évaluation récente. À titre d’information, le dispositif d’exonération et de taux réduit attaché aux indemnités journalières a été jugé inefficace par le rapport du comité d’évaluation des dépenses fiscales et des niches sociales138.
+◆ l’existence de taux dérogatoires n’a fait l’objet d’aucune évaluation récente. À titre d’information, le dispositif d’exonération et de taux réduit attaché aux indemnités journalières a été jugé inefficace par le rapport du comité d’évaluation des dépenses fiscales et des niches sociales138.
 
 [^137]: 137 Article L. 136-8 du CSS.
 
@@ -3234,23 +3234,23 @@ Proposition n° 6 : À titre principal, supprimer l’abattement de 10 % s
 
 Du fait d’un principe d’universalité, les assiettes des prélèvements sociaux (CSG, CRDS) n’admettent que peu d’exemptions (cf. 3.1). Ces dernières se limitent :
 
- aux rémunérations des apprentis et des stagiaires, qui sont exonérés de prélèvements sociaux mais aussi de cotisations salariales ;
+◆ aux rémunérations des apprentis et des stagiaires, qui sont exonérés de prélèvements sociaux mais aussi de cotisations salariales ;
 
- aux accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement (restauration, vacances, services à domicile). Ces revenus sont également exemptés de cotisations sociales et des autres prélèvements sociaux ;
+◆ aux accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement (restauration, vacances, services à domicile). Ces revenus sont également exemptés de cotisations sociales et des autres prélèvements sociaux ;
 
- aux revenus issus de l’actionnariat salarié par stock-options ou attributions d’actions gratuites. Il existe toutefois un prélèvement ad hoc valant cotisations sociales ;
+◆ aux revenus issus de l’actionnariat salarié par stock-options ou attributions d’actions gratuites. Il existe toutefois un prélèvement ad hoc valant cotisations sociales ;
 
- aux indemnités versées dans certains cas de rupture du contrat de travail (article L. 136-1-1 du CSS).
+◆ aux indemnités versées dans certains cas de rupture du contrat de travail (article L. 136-1-1 du CSS).
 
 Dans ce dernier cas, les exemptions portent sur les montants perçus lors :
 
- d’un plan de sauvegarde de l’emploi (exemption de CSG, CRDS, forfait social mais aussi de cotisations, dans la limite de plafonds) ;
+◆ d’un plan de sauvegarde de l’emploi (exemption de CSG, CRDS, forfait social mais aussi de cotisations, dans la limite de plafonds) ;
 
- d’un licenciement, dans la limite du montant légal (plancher du barème). Les montants restent cependant exonérés d’IR et de cotisations sociales (dans la limite de plafonds) ;
+◆ d’un licenciement, dans la limite du montant légal (plancher du barème). Les montants restent cependant exonérés d’IR et de cotisations sociales (dans la limite de plafonds) ;
 
- d’une rupture conventionnelle, avec des montants exonérés de prélèvements sociaux, dans la limite des montants de l’indemnité légale ou conventionnelle de licenciement. Les cotisations ne sont pas appliquées, dans la limite de deux fois le PASS mais un prélèvement employeur ad hoc de 30 % existe. Si les indemnités dépassent dix fois le PASS, l’intégralité de la somme est soumise à cotisations ;
+◆ d’une rupture conventionnelle, avec des montants exonérés de prélèvements sociaux, dans la limite des montants de l’indemnité légale ou conventionnelle de licenciement. Les cotisations ne sont pas appliquées, dans la limite de deux fois le PASS mais un prélèvement employeur ad hoc de 30 % existe. Si les indemnités dépassent dix fois le PASS, l’intégralité de la somme est soumise à cotisations ;
 
- d’une mise à la retraite : lorsqu’elle est d’office, les montants sont exonérés de CSG, de CRDS et de cotisations sociales (sous plafonds). Une contribution patronale de 30 % est maintenue143.
+◆ d’une mise à la retraite : lorsqu’elle est d’office, les montants sont exonérés de CSG, de CRDS et de cotisations sociales (sous plafonds). Une contribution patronale de 30 % est maintenue143.
 
 [^143]: 143 Article 4 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. Depuis le 1er septembre 2023, le régime social ne distingue plus selon que les salariés sont en droit ou non de bénéficier d’une retraite légale de base ni que l’indemnité versée est ou non exonérée d’impôt.
 
@@ -3284,11 +3284,11 @@ Les rapporteurs recommandent de réexaminer la pertinence d’un traitement diff
 
 ### Les rapporteurs ont identifié plusieurs différences de traitement portant sur des catégories de revenus de remplacement. Il en va ainsi de :
 
- l’exonération d’IR des IJSS servies au titre des affections longue durée (ALD), dépense fiscale dont le coût est évalué à 540 M€ en 2022 ;
+◆ l’exonération d’IR des IJSS servies au titre des affections longue durée (ALD), dépense fiscale dont le coût est évalué à 540 M€ en 2022 ;
 
- l’exonération d’IR des prestations et rentes viagères des victimes d’accidents du travail et de maladies professionnelles, dont le coût est évalué à 471 M€ en 2022 ;
+◆ l’exonération d’IR des prestations et rentes viagères des victimes d’accidents du travail et de maladies professionnelles, dont le coût est évalué à 471 M€ en 2022 ;
 
- du taux de CSG de 6,2 % sur les allocations chômage et sur les indemnités journalières de sécurité sociale (IJSS), qui constitue en droit une exception par rapport au taux de 9,2 % portant sur les revenus d’activité et de remplacement147.
+◆ du taux de CSG de 6,2 % sur les allocations chômage et sur les indemnités journalières de sécurité sociale (IJSS), qui constitue en droit une exception par rapport au taux de 9,2 % portant sur les revenus d’activité et de remplacement147.
 
 Ces mesures pourraient être justifiées par une volonté de prendre en compte, voire de compenser, la situation d’incapacité (plus ou moins temporaire) de travail des personnes concernées. Ce type de mesures correspondent au motif 4 identifié par les rapporteurs (cf. 6.1), à savoir des mesures visant à modifier la charge fiscale et sociale de certaines catégories de population.
 
@@ -3300,11 +3300,11 @@ La plupart des minima et prestations sociales font l’objet de mesures d’exon
 
 Cependant, bien que les prélèvements sociaux soient caractérisés par un principe commun d’universalité, l’assiette de la CRDS se démarque de celle de la CSG par son extension à certains revenus de remplacement. Ainsi, entrent dans l’assiette de la CRDS les minimas sociaux et prestations sociales suivants :
 
- les aides au logement et notamment les aides personnalisées au logement (APL), l’allocation de logement sociale (ALS) et l’allocation de logement familiale (ALF) ;
+◆ les aides au logement et notamment les aides personnalisées au logement (APL), l’allocation de logement sociale (ALS) et l’allocation de logement familiale (ALF) ;
 
- les prestations familiales comme les allocations familiales (AF), la PAJE, l’allocation de rentrée scolaire et aussi les prestations extralégales ;
+◆ les prestations familiales comme les allocations familiales (AF), la PAJE, l’allocation de rentrée scolaire et aussi les prestations extralégales ;
 
- la prime d’activité.
+◆ la prime d’activité.
 
 [^147]: 147 Article L. 136-8 du CSS.
 
@@ -3338,11 +3338,11 @@ Le commentaire aux Cahiers de cette même décision relevait que « d’une pa
 
 Ainsi, la jurisprudence du Conseil constitutionnel vise à éviter que le calcul de l’assiette de l’impôt conduise à taxer des plus-values résultant uniquement de l’érosion monétaire. Le caractère confiscatoire est apprécié en référence à l’enrichissement, et non simplement au revenu procuré par l’activité. Le Conseil constitutionnel laisse toutefois des marges de manœuvre au législateur quant à la façon dont doit être prise en compte cette érosion149 :
 
- selon ce même commentaire aux Cahiers, le législateur peut notamment prévoir à cette fin l’application au prix d’acquisition du bien d’un coefficient d’érosion, tel qu’une actualisation selon l’inflation, ou un mécanisme d’abattement pour durée de détention ;
+◆ selon ce même commentaire aux Cahiers, le législateur peut notamment prévoir à cette fin l’application au prix d’acquisition du bien d’un coefficient d’érosion, tel qu’une actualisation selon l’inflation, ou un mécanisme d’abattement pour durée de détention ;
 
- en période d’inflation faible, le Conseil constitutionnel a pu valider des dispositifs d’imposition de plus-values brutes150 ;
+◆ en période d’inflation faible, le Conseil constitutionnel a pu valider des dispositifs d’imposition de plus-values brutes150 ;
 
- enfin, le Conseil constitutionnel a pu valider des dispositifs de taxation des plus-values mobilières sans abattement pour durée de détention ni coefficient d’érosion, dès lors que les taux d’imposition étaient suffisamment faibles (validation d’une loi fixant un taux de prélèvements cumulés de 19 %151, mais réserve d’interprétation neutralisante sur une loi conduisant à un taux marginal d’imposition de 62 %152).
+◆ enfin, le Conseil constitutionnel a pu valider des dispositifs de taxation des plus-values mobilières sans abattement pour durée de détention ni coefficient d’érosion, dès lors que les taux d’imposition étaient suffisamment faibles (validation d’une loi fixant un taux de prélèvements cumulés de 19 %151, mais réserve d’interprétation neutralisante sur une loi conduisant à un taux marginal d’imposition de 62 %152).
 
 La jurisprudence du Conseil constitutionnel ne permet toutefois pas encore de connaître l’ensemble de la latitude dont dispose le législateur en cette matière. En particulier, la possibilité d’étendre aux plus-values immobilières une imposition sur une base brute à faible taux reste sujette à interprétation. Par ailleurs, les commentaires aux Cahiers des différentes décisions de censure insistent sur la nécessité, pour apprécier l’adéquation d’un régime de d’imposition des plus-values au principe d’égalité devant les charges publiques, de tenir compte de l’ensemble du dispositif (assiette, taux, mécanismes de report), ce qui rend difficile le raisonnement in abstracto.
 
@@ -3352,11 +3352,11 @@ Les rapporteurs observent toutefois des différences de traitement substantielle
 
 Plusieurs régimes d’impositions des plus-values reposent sur l’application d’abattements pour durée de détention. Ces régimes sont notamment :
 
- celui des plus-values personnelles sur biens immobiliers et sur sociétés à prépondérance immobilière, prévu par les articles 150 U à 150 VC du CGI pour l’impôt sur le revenu et L. 136-8 du code de la sécurité sociale pour les prélèvements sociaux. Une exonération spécifique est prévue pour les plus-values sur la résidence principale, afin de favoriser la mobilité géographique des travailleurs ;
+◆ celui des plus-values personnelles sur biens immobiliers et sur sociétés à prépondérance immobilière, prévu par les articles 150 U à 150 VC du CGI pour l’impôt sur le revenu et L. 136-8 du code de la sécurité sociale pour les prélèvements sociaux. Une exonération spécifique est prévue pour les plus-values sur la résidence principale, afin de favoriser la mobilité géographique des travailleurs ;
 
- celui des plus-values personnelles sur biens meubles, prévu par l’article 150 UA du CGI et l’article L. 136-7 du CSS ;
+◆ celui des plus-values personnelles sur biens meubles, prévu par l’article 150 UA du CGI et l’article L. 136-7 du CSS ;
 
- celui des plus-values professionnelles immobilières de long terme, prévu par l’article 151 septies B du CGI et L. 136-7 du CSS.
+◆ celui des plus-values professionnelles immobilières de long terme, prévu par l’article 151 septies B du CGI et L. 136-7 du CSS.
 
 [^149]: 149 La jurisprudence du Conseil constitutionnel en la matière est détaillée dans Lignereux (B.), op. cit., §413 à 418.
 
@@ -3390,11 +3390,11 @@ Source : Rapporteurs, d’après les articles 150 VC et 151 septies B du CGI
 
 En revanche, d’autres régimes d’imposition des plus-values ne prévoient aucun abattement pour durée de détention, notamment153 :
 
- l’imposition des plus-values mobilières professionnelles de long terme ;
+◆ l’imposition des plus-values mobilières professionnelles de long terme ;
 
- le régime des plus-values sur cession d’actifs numériques ;
+◆ le régime des plus-values sur cession d’actifs numériques ;
 
- le régime d’imposition des plus-values sur droits sociaux et valeurs mobilières acquises après 2018.
+◆ le régime d’imposition des plus-values sur droits sociaux et valeurs mobilières acquises après 2018.
 
 [^153]: 153 Par définition, le régime d’imposition des plus-values professionnelles de court terme ne comporte pas non plus de telle possibilité d’abattement.
 
@@ -3461,15 +3461,15 @@ Proposition n° 9 : Pour les plus-values de cessions immobilières, remplacer le
 
 Les articles 150-0 D et 150 VB du CGI établissent les règles de calcul de la plus-value brute de cession des valeurs mobilières, droits sociaux, biens meubles et biens immeubles, avant l’application des abattements pour durée de détention et règles spécifiques à chaque cédule. Dans chacun des cas, la valeur d’acquisition retenue est égale :
 
- en cas d’acquisition à titre onéreux, à la valeur d’acquisition ;
+◆ en cas d’acquisition à titre onéreux, à la valeur d’acquisition ;
 
- en cas d’acquisition à titre gratuit, à la valeur vénale, par ailleurs retenue pour le calcul des droits de mutation à titre gratuit.
+◆ en cas d’acquisition à titre gratuit, à la valeur vénale, par ailleurs retenue pour le calcul des droits de mutation à titre gratuit.
 
 Ainsi, lorsqu’un individu acquiert un bien pour une valeur x, le transmet ou le cède à titre gratuit à un second individu pour une valeur y > x, et que ce dernier le cède lui-même ultérieurement à titre onéreux pour un prix z > y, alors :
 
- le second individu est assujetti à l’impôt sur la plus-value de cession du bien, pour une valeur brute de z – y ;
+◆ le second individu est assujetti à l’impôt sur la plus-value de cession du bien, pour une valeur brute de z – y ;
 
- en revanche, l’assiette y – x n’est pas frappée par l’impôt, puisqu’elle ne l’est ni entre les mains du premier individu (qui n’a pas réalisé de plus-value), ni entre celles du second (en application des articles 150-0 D et 150 VB du CGI).
+◆ en revanche, l’assiette y – x n’est pas frappée par l’impôt, puisqu’elle ne l’est ni entre les mains du premier individu (qui n’a pas réalisé de plus-value), ni entre celles du second (en application des articles 150-0 D et 150 VB du CGI).
 
 L’application des dispositions du code général des impôts donne ainsi lieu à une imposition seulement partielle de la différence de valeur constatée sur un même bien lors de deux ventes successives, au motif qu’une cession est intervenue à titre gratuit entre celles-ci.
 
@@ -3487,9 +3487,9 @@ L’existence des droits de mutation à titre gratuit (DMTG), quant à elle, n
 
 ### Combinée avec les mécanismes de report et de sursis à l’imposition des plus-values, la purge des plus-values permet d’importantes optimisations fiscales (cf. encadré 6). Ainsi :
 
- l’article 150-0 B du CGI conduit à surseoir au calcul de la plus-value en cas d’échange de titres. La plus-value sur les titres reçus lors de l’échange est purgée à la donation ;
+◆ l’article 150-0 B du CGI conduit à surseoir au calcul de la plus-value en cas d’échange de titres. La plus-value sur les titres reçus lors de l’échange est purgée à la donation ;
 
- l’article 150-0 B ter, quant à lui, permet via la constitution de holdings patrimoniales interposées (« cash box »), de différer dans le temps l’imposition des plus-values de cession de droits sociaux, à condition que ces plus-values soient réinvesties dans une activité économique. En cas de donation des titres de la holding, la plus-value en report est purgée si ces titres sont conservés pendant au moins cinq ans.
+◆ l’article 150-0 B ter, quant à lui, permet via la constitution de holdings patrimoniales interposées (« cash box »), de différer dans le temps l’imposition des plus-values de cession de droits sociaux, à condition que ces plus-values soient réinvesties dans une activité économique. En cas de donation des titres de la holding, la plus-value en report est purgée si ces titres sont conservés pendant au moins cinq ans.
 
 Le Conseil d’État a ainsi pu juger qu’une donation-partage de titres placés en report d’imposition, suivie de la cession immédiate de ces titres par les donataires à une société civile familiale contrôlée par les donateurs, ne présentait pas un caractère fictif constitutif d'un abus de droit, alors même que l’acte de donation était assorti de clauses restrictives des droits des donataires, dès lors que l’intention libérale des donateurs n'était pas remise en cause par ces clauses et qu’il y a bien eu dépouillement immédiat et irrévocable des titres en faveur des donataires158.
 
@@ -3547,9 +3547,9 @@ Le Conseil constitutionnel a ainsi censuré une disposition de la troisième loi
 
 Supprimer le mécanisme de purge des plus-values apparaît donc particulièrement complexe au regard de la jurisprudence du Conseil constitutionnel, puisque :
 
- la plus-value latente ne peut être imposée avant la transmission, faute d’être disponible ;
+◆ la plus-value latente ne peut être imposée avant la transmission, faute d’être disponible ;
 
- la plus-value ne peut être imposée entre les mains du donataire, faute de lui être imputable.
+◆ la plus-value ne peut être imposée entre les mains du donataire, faute de lui être imputable.
 
 En outre, en sortant du cadre de l’IR, une majoration des droits de mutation à titre gratuit sur les biens transmis et grevés d’une plus-value latente serait vraisemblablement dépourvue de lien avec la finalité de cet impôt, de sorte que la différence de traitement entre biens grevés d’une plus-value latente et autres biens risquerait d’être censurée comme n’étant pas fondée sur un critère objectif et rationnel.
 
@@ -3557,11 +3557,11 @@ En outre, en sortant du cadre de l’IR, une majoration des droits de mutation �
 
 Si le principe constitutionnel d’égalité devant les charges publiques fait obstacle à l’imposition d’un revenu non disponible, il n’exclut pas celle d’un revenu illiquide. Plusieurs normes fiscales, dont la constitutionnalité n’est pas contestée, permettent d’imposer des plus-values sans que celles-ci se traduisent par un versement de trésorerie ; cette situation concerne par exemple :
 
- les plus-values latentes constatées lors des opérations d’échanges de titres qui ne rentrent pas dans le champ du sursis d’imposition prévu par l’article 150-0 B du CGI, en particulier celles impliquant une soulte supérieure à 10 % de la valeur nominale des titres reçus160 ;
+◆ les plus-values latentes constatées lors des opérations d’échanges de titres qui ne rentrent pas dans le champ du sursis d’imposition prévu par l’article 150-0 B du CGI, en particulier celles impliquant une soulte supérieure à 10 % de la valeur nominale des titres reçus160 ;
 
- les plus-values latentes constatées lors des opérations d’apport, prévues à l’article 150-0 B ter du CGI : pour celles-ci, l’imposition est liquidée au moment de l’apport, bien que le revenu soit illiquide, seul le règlement étant différé ;
+◆ les plus-values latentes constatées lors des opérations d’apport, prévues à l’article 150-0 B ter du CGI : pour celles-ci, l’imposition est liquidée au moment de l’apport, bien que le revenu soit illiquide, seul le règlement étant différé ;
 
- les plus-values latentes afférentes aux immobilisations d’une entreprise individuelle transmises, qui font de même uniquement l’objet d’un report, prévu à l’article 41 du CGI.
+◆ les plus-values latentes afférentes aux immobilisations d’une entreprise individuelle transmises, qui font de même uniquement l’objet d’un report, prévu à l’article 41 du CGI.
 
 [^159]: 159 CC, n° 2012-661 DC du 29 décembre 2012, Loi de finances rectificative pour 2012 (III), cons. 24.
 
@@ -3587,11 +3587,11 @@ Certains revenus du capital peuvent faire l’objet, au titre de l’IR, d’un 
 
 Le passage au PFU ne concerne que certaines catégories de revenus :
 
- les revenus mobiliers et notamment les dividendes issus d’actions et part sociales et les revenus fixes d’obligations, de titres de créance, de comptes de dépôt et de comptes à terme ;
+◆ les revenus mobiliers et notamment les dividendes issus d’actions et part sociales et les revenus fixes d’obligations, de titres de créance, de comptes de dépôt et de comptes à terme ;
 
- les plus-values de cession de valeurs mobilières ;
+◆ les plus-values de cession de valeurs mobilières ;
 
- les revenus des plans d’épargne logement (PEL) ou des comptes d’épargne logement (CEL).
+◆ les revenus des plans d’épargne logement (PEL) ou des comptes d’épargne logement (CEL).
 
 [^161]: 161 CC, n° 2019-775 QPC du 12 avril 2019, M. Joseph R. [Imposition au nom du donataire de la plus-value en report d’imposition].
 
@@ -3605,19 +3605,19 @@ En revanche, les régimes fiscaux de l’épargne salariale, des produits d’é
 
 La réforme de la fiscalité des revenus du capital a été alimentée par les débats portant sur les effets de l’imposition au barème de ces catégories de revenus, pratiquée en France entre 2013 et 2018163. D’un point de vue théorique, le passage à une imposition forfaitaire présente plusieurs avantages :
 
- en réduisant l’imposition des revenus (notamment des revenus issus du capital mobilier), il encourage l’investissement dans l’économie productive en élargissant le périmètre des projets d’investissement rentables ;
+◆ en réduisant l’imposition des revenus (notamment des revenus issus du capital mobilier), il encourage l’investissement dans l’économie productive en élargissant le périmètre des projets d’investissement rentables ;
 
- l’effet-signal de baisse de la fiscalité des capitaux, notamment des plus mobiles, contribue à réduire l’exil fiscal des contribuables concernés. Cela permet également à la France de se rapprocher d’un « modèle européen » en matière d’imposition forfaitaire, répandu dans plusieurs pays (Suède, Finlande, Espagne, Allemagne, Slovénie, Croatie, Grèce) ;
+◆ l’effet-signal de baisse de la fiscalité des capitaux, notamment des plus mobiles, contribue à réduire l’exil fiscal des contribuables concernés. Cela permet également à la France de se rapprocher d’un « modèle européen » en matière d’imposition forfaitaire, répandu dans plusieurs pays (Suède, Finlande, Espagne, Allemagne, Slovénie, Croatie, Grèce) ;
 
- en mettant fin au barème, il provoque une simplification de la fiscalité applicable à ces revenus en éliminant les aménagements et dérogations introduits, tout en consolidant l’assiette.
+◆ en mettant fin au barème, il provoque une simplification de la fiscalité applicable à ces revenus en éliminant les aménagements et dérogations introduits, tout en consolidant l’assiette.
 
 À l’inverse, toujours d’un point de vue théorique, le barème offre une égalité de traitement permettant notamment d’éviter les comportements d’optimisation entre travail et capital (redénomination des revenus) et d’encourager l’accumulation de capital humain. Cet effet du barème peut néanmoins être perturbé par l’existence d’une imposition des bénéfices des sociétés préalablement au versement des dividendes et qui, d’un point de vue économique, constitue une double-imposition que l’abattement de 40 % sur les dividendes prévu par le 2° du 3 de l’article 158 du CGI ne suffit pas entièrement à compenser.
 
 Conformément à la jurisprudence du Conseil constitutionnel, le contrôle de constitutionnalité exercé sur cette réforme n’a pas été l’occasion d’évaluer le bien-fondé socioéconomique du passage au PFU. En effet, le juge constitutionnel s’est limité à rappeler :
 
- l’absence de compétence du Conseil constitutionnel pour juger de l’opportunité de passer par le PFU plutôt que par un autre mécanisme pour atteindre les objectifs fixés par la loi ;
+◆ l’absence de compétence du Conseil constitutionnel pour juger de l’opportunité de passer par le PFU plutôt que par un autre mécanisme pour atteindre les objectifs fixés par la loi ;
 
- l’existence d’une différence de situation entre les revenus passés au PFU et les autres164.
+◆ l’existence d’une différence de situation entre les revenus passés au PFU et les autres164.
 
 Dans le cadre de la grille d’analyse proposée par le présent rapport (cf. 6.1), le PFU s’apparente à une différence de traitement visant à prendre en compte les caractéristiques socioéconomiques spécifiques de certains revenus du capital et des contribuables concernés dans un objectif d’adaptation de la politique fiscale (motif 2). La pertinence d’une telle dérogation s’analyse donc à partir des objectifs fixés et des résultats obtenus : pour le PFU, les effets d’incitation en matière d’investissement et d’attractivité doivent être évalués à court et moyen termes et mis en regard du coût éventuel de la mesure.
 
@@ -3637,9 +3637,9 @@ Au regard des effets attendus sur l’économie, les premières évaluations de 
 
 Face à ces premiers résultats, deux interprétations sont possibles :
 
- soit la réforme, en conduisant à une forte hausse des dividendes versés aux actionnaires (cf. infra), a pour effet de réduire la capacité d’autofinancement des entreprises et donc les investissements futurs dans l’économie réelle (dans le cas de l’évaluation par l’IPP du passage au barème des dividendes168, une hausse de la capacité d’autofinancement des entreprises avait été notée dans les années suivant la réforme, sans toutefois y voir un lien causal avec l’évolution du régime fiscal) ;
+◆ soit la réforme, en conduisant à une forte hausse des dividendes versés aux actionnaires (cf. infra), a pour effet de réduire la capacité d’autofinancement des entreprises et donc les investissements futurs dans l’économie réelle (dans le cas de l’évaluation par l’IPP du passage au barème des dividendes168, une hausse de la capacité d’autofinancement des entreprises avait été notée dans les années suivant la réforme, sans toutefois y voir un lien causal avec l’évolution du régime fiscal) ;
 
- soit les effets de la réforme du PFU sont plutôt attendus à moyen-terme, avec une hausse de l’attractivité des investissements en fonds propres provoquée par la stabilité de l’environnement fiscal et l’effet signal transmis aux investisseurs.
+◆ soit les effets de la réforme du PFU sont plutôt attendus à moyen-terme, avec une hausse de l’attractivité des investissements en fonds propres provoquée par la stabilité de l’environnement fiscal et l’effet signal transmis aux investisseurs.
 
 En matière de création d’entreprises, le comité d’évaluation estime que la réforme de 2018 dans sa globalité (PFU mais aussi IFI) a eu un effet positif pour certains secteurs profitables comme la finance ou l’immobilier.
 
@@ -3663,11 +3663,11 @@ Le coût statique de la réforme, évalué à 1 Md€ en 2018, pouvait être com
 
 À moyen-terme, certains risques pèsent néanmoins sur le bilan budgétaire de la réforme :
 
- la durée du phénomène de hausse des dividendes versés n’est pas garantie. La hausse observée pourrait correspondre à un apurement de la politique de rétention menée entre 2013 et 2017 et pourrait ralentir à l’avenir ;
+◆ la durée du phénomène de hausse des dividendes versés n’est pas garantie. La hausse observée pourrait correspondre à un apurement de la politique de rétention menée entre 2013 et 2017 et pourrait ralentir à l’avenir ;
 
- la hausse des dividendes versés peut conduire, à terme, à une moindre valorisation des entreprises concernées et donc à des pertes fiscales sur les plus-values qui seront réalisées à la vente des actions ;
+◆ la hausse des dividendes versés peut conduire, à terme, à une moindre valorisation des entreprises concernées et donc à des pertes fiscales sur les plus-values qui seront réalisées à la vente des actions ;
 
- le risque de redénomination des revenus au détriment des revenus du travail (et des recettes fiscales associées), n’est pas nul. Le comité d’évaluation ne relève pas d’effet de ce type à court-terme en dehors d’un effet marginal sur les dirigeants d’entreprises ayant été à l’ISF et ayant perçu des dividendes entre 2013 et 2017 (et étant imposé sur le revenu à une tranche de 30 % ou plus). La littérature empirique portant sur les réformes intervenues en Suède ou en Finlande montre néanmoins que ces effets sont possibles170. À moyen-terme, les anticipations sur la pérennité des nouvelles règles fiscales pourraient donner lieu à des stratégies plus massives.
+◆ le risque de redénomination des revenus au détriment des revenus du travail (et des recettes fiscales associées), n’est pas nul. Le comité d’évaluation ne relève pas d’effet de ce type à court-terme en dehors d’un effet marginal sur les dirigeants d’entreprises ayant été à l’ISF et ayant perçu des dividendes entre 2013 et 2017 (et étant imposé sur le revenu à une tranche de 30 % ou plus). La littérature empirique portant sur les réformes intervenues en Suède ou en Finlande montre néanmoins que ces effets sont possibles170. À moyen-terme, les anticipations sur la pérennité des nouvelles règles fiscales pourraient donner lieu à des stratégies plus massives.
 
 ## 8.3. La fiscalité du capital gagnerait à être stabilisée, mieux évaluée dans ses effets et corrigée de certaines différences de traitement
 
@@ -3717,23 +3717,23 @@ Sont exclus de cette cédule, et traités comme des bénéfices industriels et c
 
 Le revenu net peut être déterminé :
 
- selon les règles du régime micro-foncier si le revenu brut annuel n’excède pas 15 000 €. Le revenu net est alors égal à 70 % du revenu brut perçu par le contribuable ;
+◆ selon les règles du régime micro-foncier si le revenu brut annuel n’excède pas 15 000 €. Le revenu net est alors égal à 70 % du revenu brut perçu par le contribuable ;
 
- au réel dans les autres cas : il est alors égal à la différence entre le revenu brut et les charges admises en déduction.
+◆ au réel dans les autres cas : il est alors égal à la différence entre le revenu brut et les charges admises en déduction.
 
 Le revenu brut inclut :
 
- les recettes brutes perçues par le propriétaire (loyers au principal, droit d’affichage, droit de chasse, concession du droit d’exploitation pour les carrières, etc.), à l’exception des sommes versées par les locataires au titre des charges leur incombant ;
+◆ les recettes brutes perçues par le propriétaire (loyers au principal, droit d’affichage, droit de chasse, concession du droit d’exploitation pour les carrières, etc.), à l’exception des sommes versées par les locataires au titre des charges leur incombant ;
 
- les dépenses incombant au propriétaire et mises par convention à la charge des locataires ;
+◆ les dépenses incombant au propriétaire et mises par convention à la charge des locataires ;
 
- les subventions et indemnités destinées à financer des charges déductibles ;
+◆ les subventions et indemnités destinées à financer des charges déductibles ;
 
- lorsque le propriétaire se réserve la jouissance d’un immeuble à un usage autre que d’habitation, le montant du loyer qu’il pourrait produire s’il était donné en location. Plus généralement, lorsque le propriétaire met à disposition son immeuble gratuitement, il est réputé bénéficier des loyers qu’il aurait pu toucher.
+◆ lorsque le propriétaire se réserve la jouissance d’un immeuble à un usage autre que d’habitation, le montant du loyer qu’il pourrait produire s’il était donné en location. Plus généralement, lorsque le propriétaire met à disposition son immeuble gratuitement, il est réputé bénéficier des loyers qu’il aurait pu toucher.
 
 Les charges déductibles pour le régime réel sont principalement :
 
- les dépenses de réparation, d’entretien, les primes d’assurance ;
+◆ les dépenses de réparation, d’entretien, les primes d’assurance ;
 
 [^175]: 175 Douet (F.), Précis de droit fiscal de la famille, 17 avril 2024, éd. LexisNexis, 23e éd., ISBN 978-2-7110-4037-7.
 
@@ -3741,15 +3741,15 @@ Les charges déductibles pour le régime réel sont principalement :
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 113 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 113 - -->
 
- les dépenses d’amélioration afférentes aux locaux d’habitation, à l’exclusion des travaux de construction, aménagement ou agrandissement ;
+◆ les dépenses d’amélioration afférentes aux locaux d’habitation, à l’exclusion des travaux de construction, aménagement ou agrandissement ;
 
- les impositions supportées à raison des propriétés (notamment la taxe foncière) ;
+◆ les impositions supportées à raison des propriétés (notamment la taxe foncière) ;
 
- les frais de gestion, frais de rémunération des gardes et concierges ;
+◆ les frais de gestion, frais de rémunération des gardes et concierges ;
 
- les dépenses acquittées pour le compte du locataire et restant définitivement à la charge du propriétaire ;
+◆ les dépenses acquittées pour le compte du locataire et restant définitivement à la charge du propriétaire ;
 
- les intérêts de la dette constituée afin d’acquérir le logement.
+◆ les intérêts de la dette constituée afin d’acquérir le logement.
 
 En principe, la somme payée au principal pour l’acquisition de l’immeuble loué n’est pas amortissable pour le régime des revenus fonciers.
 
@@ -3757,9 +3757,9 @@ Les revenus fonciers font l’objet d’une imposition forfaitaire au taux de 
 
 Les règles d’imputation des éventuels déficits fonciers sont les suivantes :
 
- les déficits fonciers autres que les intérêts de la dette s’imputent dans la limite de 10 700 € sur le revenu net global. Lorsqu’un contribuable bénéficie de cette disposition, l’immeuble doit rester en location pour une durée de trois ans ;
+◆ les déficits fonciers autres que les intérêts de la dette s’imputent dans la limite de 10 700 € sur le revenu net global. Lorsqu’un contribuable bénéficie de cette disposition, l’immeuble doit rester en location pour une durée de trois ans ;
 
- les déficits excédant 10 700 € et ceux issus des intérêts de la dette sont imputables sur les seuls revenus fonciers des dix années suivantes.
+◆ les déficits excédant 10 700 € et ceux issus des intérêts de la dette sont imputables sur les seuls revenus fonciers des dix années suivantes.
 
 # 2. Bénéfices industriels et commerciaux (BIC)
 
@@ -3795,11 +3795,11 @@ Les produits et charges sont déterminés suivant les prescriptions du plan comp
 
 Par exception, plusieurs retraitements sont réalisés entre le résultat comptable et le résultat brut imposable. Il s’agit :
 
- de l’extourne des produits et charges générés par certains biens inscrits au bilan de l’entreprise non nécessaires à son activité. Ces produits et chargés extournés sont réintégrés aux revenus catégoriels pertinents pour la détermination du revenu net global du contribuable. Peuvent être cités, en particulier, les produits financiers de l’entreprise ;
+◆ de l’extourne des produits et charges générés par certains biens inscrits au bilan de l’entreprise non nécessaires à son activité. Ces produits et chargés extournés sont réintégrés aux revenus catégoriels pertinents pour la détermination du revenu net global du contribuable. Peuvent être cités, en particulier, les produits financiers de l’entreprise ;
 
- de la déduction des plus-values professionnelles, imposées selon des règles spécifiques (cf. infra), et de certains produits non imposables ;
+◆ de la déduction des plus-values professionnelles, imposées selon des règles spécifiques (cf. infra), et de certains produits non imposables ;
 
- de la réintégration de certaines charges non déductibles, notamment :  la rémunération du travail de l’exploitant et une partie de la rémunération de son conjoint ;  certaines charges et dépenses somptuaires (acquisition de yachts, frais de chasse, frais afférents à certains véhicules, etc.) ;  les avantages personnels non déductibles, les charges ne correspondant pas à l’intérêt de l’entreprise (certains frais de repas, de déplacement, de cadeaux, de réception, etc.). L’administration peut remettre en cause la déductibilité de certaines charges sur le fondement de la théorie de l’acte anormal de gestion ;  les amendes et pénalités.
+◆ de la réintégration de certaines charges non déductibles, notamment : • la rémunération du travail de l’exploitant et une partie de la rémunération de son conjoint ; • certaines charges et dépenses somptuaires (acquisition de yachts, frais de chasse, frais afférents à certains véhicules, etc.) ; • les avantages personnels non déductibles, les charges ne correspondant pas à l’intérêt de l’entreprise (certains frais de repas, de déplacement, de cadeaux, de réception, etc.). L’administration peut remettre en cause la déductibilité de certaines charges sur le fondement de la théorie de l’acte anormal de gestion ; • les amendes et pénalités.
 
 Les règles d’imputation des déficits dépendent du caractère professionnel ou non professionnel de l’activité en cause. Ainsi, les déficits sont imputables :
 
@@ -3809,9 +3809,9 @@ Les règles d’imputation des déficits dépendent du caractère professionnel 
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 115 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 115 - -->
 
- sur le revenu net global du foyer, sans limitation de montant, pour une activité industrielle et commerciale exercée à titre professionnel ;
+◆ sur le revenu net global du foyer, sans limitation de montant, pour une activité industrielle et commerciale exercée à titre professionnel ;
 
- sinon, uniquement sur les bénéfices de la même activité ou d’autres activités industrielles et commerciales exercées à titre non professionnel dans un délai de six ans.
+◆ sinon, uniquement sur les bénéfices de la même activité ou d’autres activités industrielles et commerciales exercées à titre non professionnel dans un délai de six ans.
 
 ### 2.2.2. Impositions des plus-values professionnelles
 
@@ -3819,25 +3819,25 @@ Les plus-values et moins-values professionnelles sont liquidées à la sortie d�
 
 Les plus-values et moins-values sont classifiées selon leur terme :
 
- long terme pour les plus-values sur :  l’ensemble des biens détenus depuis au moins deux ans ;  la partie des plus-values sur les biens amortissables détenus depuis moins de deux ans excédant les amortissements réalisés ;
+◆ long terme pour les plus-values sur : • l’ensemble des biens détenus depuis au moins deux ans ; • la partie des plus-values sur les biens amortissables détenus depuis moins de deux ans excédant les amortissements réalisés ;
 
- court terme pour les autres plus-values.
+◆ court terme pour les autres plus-values.
 
 Les plus-values et moins-values de court terme sont ajoutées au résultat de l’entreprise ; toutefois, les plus-values peuvent être étalées (en principe sur trois ans). Les plus-values et moins-values de long terme font en revanche l’objet d’une imposition particulière :
 
- les plus-values de long terme peuvent être compensées avec des déficits industriels et commerciaux ou des moins-values de long terme datant de moins de dix ans ;
+◆ les plus-values de long terme peuvent être compensées avec des déficits industriels et commerciaux ou des moins-values de long terme datant de moins de dix ans ;
 
- le surplus de plus-values de long terme fait l’objet d’une imposition au prélèvement forfaitaire unique (12,8 % d’impôt sur le revenu et 17,2 % de prélèvements sociaux) ;
+◆ le surplus de plus-values de long terme fait l’objet d’une imposition au prélèvement forfaitaire unique (12,8 % d’impôt sur le revenu et 17,2 % de prélèvements sociaux) ;
 
- les moins-values de long terme ne peuvent pas être imputées sur les BIC ni sur le revenu net global ; elles ne peuvent servir qu’à compenser d’éventuelles plus-values de long terme ultérieures.
+◆ les moins-values de long terme ne peuvent pas être imputées sur les BIC ni sur le revenu net global ; elles ne peuvent servir qu’à compenser d’éventuelles plus-values de long terme ultérieures.
 
 ### 2.2.3. Détermination de l’assiette des bénéfices imposables dans le cas d’une entreprise au régime micro-BIC
 
 Le régime micro-BIC peut être appliqué sur option aux entreprises dont le chiffre d’affaires hors-taxes n’excède pas :
 
- 188 700 € pour les entreprises de vente de marchandise et d’hôtellerie ;
+◆ 188 700 € pour les entreprises de vente de marchandise et d’hôtellerie ;
 
- 77 700 € pour les autres entreprises.
+◆ 77 700 € pour les autres entreprises.
 
 Pour ces micro-entreprises, l’assiette des BIC est égale à une fraction de leur chiffre d’affaires encaissé dans l’année. Cette fraction est fixée à respectivement 29 % et 50 %.
 
@@ -3849,9 +3849,9 @@ Pour ces micro-entreprises, l’assiette des BIC est égale à une fraction de l
 
 La rémunération des dirigeants est imposée comme suit :
 
- pour les sociétés relevant de l’impôt sur les sociétés :  s’agissant des sociétés anonymes et sociétés par actions simplifiées : les présidents de conseils d’administration, les directeurs généraux et directeurs généraux délégués et membres du directoire voient leur rémunération imposée comme en matière de traitements et salaires. Les jetons de présence des administrateurs sont imposés comme des dividendes, sans possibilité d’appliquer l’abattement de 40 % en cas d’option pour le barème ;  s’agissant des sociétés à responsabilité limitée (SARL) et assimilées, les rémunérations des dirigeants sont assimilées à des traitements et salaires ;
+◆ pour les sociétés relevant de l’impôt sur les sociétés : • s’agissant des sociétés anonymes et sociétés par actions simplifiées : les présidents de conseils d’administration, les directeurs généraux et directeurs généraux délégués et membres du directoire voient leur rémunération imposée comme en matière de traitements et salaires. Les jetons de présence des administrateurs sont imposés comme des dividendes, sans possibilité d’appliquer l’abattement de 40 % en cas d’option pour le barème ; • s’agissant des sociétés à responsabilité limitée (SARL) et assimilées, les rémunérations des dirigeants sont assimilées à des traitements et salaires ;
 
- pour les sociétés relevant de l’impôt sur le revenu, la rémunération des associés en rémunération de leur travail personnel n’est pas déductible du résultat imposable et est soumise à l’IR au nom de son bénéficiaire dans la catégorie d’imposition correspondant à la nature de l’activité de la société.
+◆ pour les sociétés relevant de l’impôt sur le revenu, la rémunération des associés en rémunération de leur travail personnel n’est pas déductible du résultat imposable et est soumise à l’IR au nom de son bénéficiaire dans la catégorie d’imposition correspondant à la nature de l’activité de la société.
 
 # 4. Bénéfices agricoles
 
@@ -3859,11 +3859,11 @@ Les bénéfices agricoles (BA) sont les revenus tirés d’une activité agricol
 
 L’assiette des BA est déterminée suivant des règles proches de celles valables pour les BIC. Les principales spécificités de cette cédule sont :
 
- des règles seuils et taux de déduction forfaitaire différents pour le régime micro. Le seuil est fixé à 91 900 € de CAHT ; l’assiette est alors de 13 % de ce CAHT encaissé ;
+◆ des règles seuils et taux de déduction forfaitaire différents pour le régime micro. Le seuil est fixé à 91 900 € de CAHT ; l’assiette est alors de 13 % de ce CAHT encaissé ;
 
- au régime réel, un lissage des revenus sur trois ans ;
+◆ au régime réel, un lissage des revenus sur trois ans ;
 
- une plus faible liberté d’affectation des biens entre patrimoine personnel et professionnel.
+◆ une plus faible liberté d’affectation des biens entre patrimoine personnel et professionnel.
 
 # 5. Traitements, salaires, pensions et rentes viagères
 
@@ -3879,23 +3879,23 @@ Sont imposables dans la catégorie des traitements et salaires les rémunératio
 
 L’assiette de l’impôt inclut :
 
- la rémunération principale, quel que soit son nom : salaire fixe, traitement indiciaire brut, etc. ;
+◆ la rémunération principale, quel que soit son nom : salaire fixe, traitement indiciaire brut, etc. ;
 
- toutes les commissions, participations aux bénéfices, gratifications, indemnités diverses ;
+◆ toutes les commissions, participations aux bénéfices, gratifications, indemnités diverses ;
 
- les avantages en nature ;
+◆ les avantages en nature ;
 
- en principe, et sauf exonération expresse, les indemnités versées par les régimes de protection sociale (indemnités journalières de sécurité sociale, versements d’assurance-chômage, etc.) ;
+◆ en principe, et sauf exonération expresse, les indemnités versées par les régimes de protection sociale (indemnités journalières de sécurité sociale, versements d’assurance-chômage, etc.) ;
 
- les indemnités de rupture de contrat de travail, exception faite de nombreuses exonérations (indemnités de licenciement, indemnités versées dans le cadre d’un plan de sauvegarde de l’emploi, etc.).
+◆ les indemnités de rupture de contrat de travail, exception faite de nombreuses exonérations (indemnités de licenciement, indemnités versées dans le cadre d’un plan de sauvegarde de l’emploi, etc.).
 
 Ces traitements et salaires sont pris en compte pour leur valeur nette, après déduction des cotisations à la charge du contribuable à des régimes de retraite et de prévoyance et à des régimes d’assurance-chômage, ainsi que d’une partie de la contribution sociale généralisée (CSG). Néanmoins, une fraction de la CSG n’est pas déductible, non plus que la contribution au remboursement de la dette sociale (CRDS). Cette valeur est qualifiée de net fiscal.
 
 Enfin, sont déductibles, pour former le revenu de la cédule, les autres charges nécessaires à l’acquisition des revenus. Il s’agit des intérêts d’emprunt constitués pour souscrire au capital de sociétés coopératives (SCOP), et des dépenses professionnelles des salariés. Pour ces dernières, deux possibilités sont ouvertes aux salarisé :
 
- soit une déduction forfaitaire de 10 % du revenu net fiscal, sous plafond de 14 171 € pour les revenus 2023178 ;
+◆ soit une déduction forfaitaire de 10 % du revenu net fiscal, sous plafond de 14 171 € pour les revenus 2023178 ;
 
- soit une déduction des frais réels, possible sur option. Peuvent être déduits les frais de déplacement et frais de repas non pris en charge par l’employeur, ainsi que des frais divers et frais spécifiques dont il peut être démontré qu’ils sont nécessaires à l’exercice de l’activité professionnelle. Ceux-ci peuvent relever d’une grande variété de situations, notamment :  certains frais de locaux professionnels rendus nécessaires par les conditions de l’exercice professionnel : loyer ou quote-part du loyer, intérêts d’emprunt ou quote-part de ces intérêts, dépenses d’entretien, de chauffage, d’agencements spécifiques, impôts locaux y afférents, etc. En revanche, le bien n’est pas amortissable et il n’est pas possible de déduire un loyer fictif ;  les frais spécifiques à certaines professions artistiques, tels que l’achat d’un instrument ou de matériel. Dans certaines situations, ce matériel peut être amorti ;  les frais de formation, de stage, de recherche d’emploi, de documentation ;  les dépenses liées à l’achat de tenus spécifiques liées à la profession (costume officiel, uniforme, combinaison de moniteur de ski) ;
+◆ soit une déduction des frais réels, possible sur option. Peuvent être déduits les frais de déplacement et frais de repas non pris en charge par l’employeur, ainsi que des frais divers et frais spécifiques dont il peut être démontré qu’ils sont nécessaires à l’exercice de l’activité professionnelle. Ceux-ci peuvent relever d’une grande variété de situations, notamment : • certains frais de locaux professionnels rendus nécessaires par les conditions de l’exercice professionnel : loyer ou quote-part du loyer, intérêts d’emprunt ou quote-part de ces intérêts, dépenses d’entretien, de chauffage, d’agencements spécifiques, impôts locaux y afférents, etc. En revanche, le bien n’est pas amortissable et il n’est pas possible de déduire un loyer fictif ; • les frais spécifiques à certaines professions artistiques, tels que l’achat d’un instrument ou de matériel. Dans certaines situations, ce matériel peut être amorti ; • les frais de formation, de stage, de recherche d’emploi, de documentation ; • les dépenses liées à l’achat de tenus spécifiques liées à la profession (costume officiel, uniforme, combinaison de moniteur de ski) ;
 
 [^178]: 178 Cette déduction est au minimum de 495 €.
 
@@ -3903,7 +3903,7 @@ Enfin, sont déductibles, pour former le revenu de la cédule, les autres charge
 <!-- entete-page: 118 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 118 - -->
 
- certains frais de réception, de relation avec la clientèle de vendeurs, représentants, et placiers ;  les frais liés à l’achat de prothèses pour les personnes en contact avec la clientèle ;  les remboursements versés à l’employeur (par exemple à la suite de déficits de caisse) ;  les frais de procès.
+• certains frais de réception, de relation avec la clientèle de vendeurs, représentants, et placiers ; • les frais liés à l’achat de prothèses pour les personnes en contact avec la clientèle ; • les remboursements versés à l’employeur (par exemple à la suite de déficits de caisse) ; • les frais de procès.
 
 ## 5.2. Pensions et rentes viagères
 
@@ -3911,11 +3911,11 @@ Sont imposées dans cette catégorie les pensions (alimentaires, de retraite, d�
 
 Les modalités de détermination du revenu imposable sont les suivantes :
 
- pour les pensions et rentes viagères constituées à titre gratuit, le revenu imposable brut est la pension versée, nette des cotisations sociales qui la frappent et de la CSG déductible. Peuvent également être déduits, pour leur montant réel et certaines dépenses engagées pour obtenir l’encaissement des arrérages, tels que les frais de certificat vie ou les frais de procès. Enfin, à ce montant est retranché un abattement de 10 %, plafonné à 4 123 € par foyer ;
+◆ pour les pensions et rentes viagères constituées à titre gratuit, le revenu imposable brut est la pension versée, nette des cotisations sociales qui la frappent et de la CSG déductible. Peuvent également être déduits, pour leur montant réel et certaines dépenses engagées pour obtenir l’encaissement des arrérages, tels que les frais de certificat vie ou les frais de procès. Enfin, à ce montant est retranché un abattement de 10 %, plafonné à 4 123 € par foyer ;
 
- pour les prestations de retraite servies sous forme de capital, le montant retenu est liquidé selon des modalités similaires (montant brut, déduction des cotisations de sécurité sociale et de la CSG déductible, application de l’abattement de 10 %). Sur option, les prestations de retraite peuvent être soumises à un prélèvement libératoire de 7,5 %, assis sur le montant du capital diminué d’un abattement de 10 % ;
+◆ pour les prestations de retraite servies sous forme de capital, le montant retenu est liquidé selon des modalités similaires (montant brut, déduction des cotisations de sécurité sociale et de la CSG déductible, application de l’abattement de 10 %). Sur option, les prestations de retraite peuvent être soumises à un prélèvement libératoire de 7,5 %, assis sur le montant du capital diminué d’un abattement de 10 % ;
 
- enfin, les rentes viagères constituées à titre onéreux sont prises en compte pour leur montant net de cotisations sociales et CSG déductible, auquel est ensuite abattu un abattement forfaitaire dépendant de l’âge qu’avait le crédirentier au moment de l’entrée en jouissance de la rente. Ce taux est fixé à 30 % pour un crédirentier âgé de strictement moins de 50 ans lors de l’entrée en jouissance de la rente, 50 % pour un âge compris entre 50 et 59 ans inclus, 60 % pour un âge compris entre 60 et 69 ans inclus et 70 % pour un âge de 70 ans ou plus.
+◆ enfin, les rentes viagères constituées à titre onéreux sont prises en compte pour leur montant net de cotisations sociales et CSG déductible, auquel est ensuite abattu un abattement forfaitaire dépendant de l’âge qu’avait le crédirentier au moment de l’entrée en jouissance de la rente. Ce taux est fixé à 30 % pour un crédirentier âgé de strictement moins de 50 ans lors de l’entrée en jouissance de la rente, 50 % pour un âge compris entre 50 et 59 ans inclus, 60 % pour un âge compris entre 60 et 69 ans inclus et 70 % pour un âge de 70 ans ou plus.
 
 # 6. Bénéfices des professions non commerciales (BNC)
 
@@ -3923,11 +3923,11 @@ Les modalités de détermination du revenu imposable sont les suivantes :
 
 Les bénéfices non commerciaux incluent, par nature :
 
- les bénéfices des professions libérales à proprement parler : médecins, avocats, experts-comptables, etc. La loi précise, pour certaines professions, la frontière entre BNC et traitements et salaires — par exemple, les commissions perçues par les agents d’assurance peuvent être optionnellement déclarées dans l’une ou l’autre des cédules ;
+◆ les bénéfices des professions libérales à proprement parler : médecins, avocats, experts-comptables, etc. La loi précise, pour certaines professions, la frontière entre BNC et traitements et salaires — par exemple, les commissions perçues par les agents d’assurance peuvent être optionnellement déclarées dans l’une ou l’autre des cédules ;
 
- les revenus des charges et offices des avocats aux conseils, greffiers de tribunaux de commerce, notaires et commissaires de justice ;
+◆ les revenus des charges et offices des avocats aux conseils, greffiers de tribunaux de commerce, notaires et commissaires de justice ;
 
- les revenus des charges et offices et bénéfices inclus dans cette catégorie par attraction.
+◆ les revenus des charges et offices et bénéfices inclus dans cette catégorie par attraction.
 
 <!-- p. 119 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 119 -->
@@ -3973,23 +3973,23 @@ Les revenus des capitaux mobiliers et les plus-values sur valeurs mobilières et
 
 En principe, depuis 2018, les revenus des capitaux mobiliers sont imposés au PFU. L’assiette de ce prélèvement forfaitaire libératoire de l’impôt sur le revenu inclut :
 
- les bénéfices distribués (dividendes). Les distributions sont imposées que celles-ci soient régulières ou irrégulières ; les distributions irrégulières sont toutefois majorées de 25 % ;
+◆ les bénéfices distribués (dividendes). Les distributions sont imposées que celles-ci soient régulières ou irrégulières ; les distributions irrégulières sont toutefois majorées de 25 % ;
 
- les produits de placement à revenus fixes, c’est-à-dire les coupons d’obligations, intérêts de créances, bons de caisse, etc. ;
+◆ les produits de placement à revenus fixes, c’est-à-dire les coupons d’obligations, intérêts de créances, bons de caisse, etc. ;
 
- les jetons de présence des administrateurs.
+◆ les jetons de présence des administrateurs.
 
 L’assiette retenue est brute ; elle ne permet pas la déduction des dépenses engagées pour l’acquisition ou la conservation des revenus, des déficits constatés dans la catégorie des revenus des capitaux mobiliers, ni de l’impôt sur les sociétés payé par l’entreprise avant la distribution des bénéfices. Peuvent toutefois être déduits :
 
- les pertes constatées lors de la cession des titres de créances auxquels sont rattachés les produits ;
+◆ les pertes constatées lors de la cession des titres de créances auxquels sont rattachés les produits ;
 
- les pertes en capital subies en cas de non remboursement de prêts participatifs ou de minibons ;
+◆ les pertes en capital subies en cas de non remboursement de prêts participatifs ou de minibons ;
 
- les primes de remboursement d’obligations ;
+◆ les primes de remboursement d’obligations ;
 
- les reversements de revenus de même nature ;
+◆ les reversements de revenus de même nature ;
 
- la compensation entre intérêts créditeurs et débiteurs des comptes de dépôts à vue.
+◆ la compensation entre intérêts créditeurs et débiteurs des comptes de dépôts à vue.
 
 La loi prévoit toutefois diverses exonérations (bénéfices réalisés dans le cadre d’un plan d’épargnes en action, livrets d’épargne réglementée, etc.) ainsi que des régimes spécifiques (cf. infra pour le régime spécifique des produits d’assurance-vie).
 
@@ -4013,9 +4013,9 @@ Les produits d’assurance-vie bénéficient de règles dérogatoires réformée
 
 Pour les produits des primes d’assurance-vie versées à partir du 27 septembre 2017, l’imposition est réalisée :
 
- pour les contrats d’une durée inférieure à huit ans, au taux de 12,8 % (PFU) ou au barème progressif de l’IR sur option ;
+◆ pour les contrats d’une durée inférieure à huit ans, au taux de 12,8 % (PFU) ou au barème progressif de l’IR sur option ;
 
- pour les contrats d’une durée supérieure à huit ans :  au taux de 7,5 % pour la fraction de l’encours ne dépassant pas 150 000 € ;  au taux de 12,8 % pour la fraction supérieure de l’encours ;  dans chaque cas après application d’un abattement de 4 600 € à 9 200 € selon la situation familiale du contribuable.
+◆ pour les contrats d’une durée supérieure à huit ans : • au taux de 7,5 % pour la fraction de l’encours ne dépassant pas 150 000 € ; • au taux de 12,8 % pour la fraction supérieure de l’encours ; • dans chaque cas après application d’un abattement de 4 600 € à 9 200 € selon la situation familiale du contribuable.
 
 [^179]: 179 À partir de l’année 2022, aucun contribuable ne touche de produits d’un contrat d’assurance-vie d’une durée inférieure à quatre ans et souscrit avant le 1er janvier 2018.
 
@@ -4033,9 +4033,9 @@ Est imposable la plus-value nette réalisée par un particulier lors de la cessi
 
 La plus-value immobilière brute est égale à la différence entre le prix de cession et le prix d’acquisition :
 
- le prix de cession est majoré des charges de cession et indemnités d’assurance éventuelles, et minoré des frais de cession à charge du cédant (frais d’intermédiation, de certification, d’architecte, d’éviction du locataire, etc.). En cas de cession à une société civile, le prix de cession est la valeur des droits sociaux remis en contrepartie ;
+◆ le prix de cession est majoré des charges de cession et indemnités d’assurance éventuelles, et minoré des frais de cession à charge du cédant (frais d’intermédiation, de certification, d’architecte, d’éviction du locataire, etc.). En cas de cession à une société civile, le prix de cession est la valeur des droits sociaux remis en contrepartie ;
 
- le prix d’acquisition est majoré des frais afférents à l’acquisition à titre onéreux : frais et coûts de contrats, droits d’enregistrement, frais de publicité foncière, etc. et pouvant être estimés forfaitairement à 7,5 % du prix de l’acquisition. Il est également majoré des dépenses de construction, reconstruction, amélioration ou agrandissement, à l’exclusion de toutes dépenses présentant le caractère de dépenses locatives et de celles déjà retenues en déduction des revenus fonciers. Ces dépenses sont valorisées au réel sur justificatif ou évaluées forfaitairement à 15 % du prix d’acquisition si la cession intervient plus de cinq ans après l’acquisition. Aucun amortissement des biens acquis n’est appliqué au prix d’acquisition. Enfin, en cas d’acquisition à titre gratuit, le prix d’acquisition est la valeur déterminée pour la liquidation des droits de mutation à titre gratuit, c’est-à-dire la valeur vénale au jour de la transmission.
+◆ le prix d’acquisition est majoré des frais afférents à l’acquisition à titre onéreux : frais et coûts de contrats, droits d’enregistrement, frais de publicité foncière, etc. et pouvant être estimés forfaitairement à 7,5 % du prix de l’acquisition. Il est également majoré des dépenses de construction, reconstruction, amélioration ou agrandissement, à l’exclusion de toutes dépenses présentant le caractère de dépenses locatives et de celles déjà retenues en déduction des revenus fonciers. Ces dépenses sont valorisées au réel sur justificatif ou évaluées forfaitairement à 15 % du prix d’acquisition si la cession intervient plus de cinq ans après l’acquisition. Aucun amortissement des biens acquis n’est appliqué au prix d’acquisition. Enfin, en cas d’acquisition à titre gratuit, le prix d’acquisition est la valeur déterminée pour la liquidation des droits de mutation à titre gratuit, c’est-à-dire la valeur vénale au jour de la transmission.
 
 À cette plus-value brute est appliqué un abattement pour durée de détention qui, s’agissant de l’IR, est de 6 % pour chaque année de détention au-delà de la cinquième et jusqu’à la vingt-et-unième, puis 4 % pour la vingt-deuxième. La plus-value est donc exonérée d’impôt sur le revenu au-delà d’un délai de détention de 22 ans.
 
@@ -4067,21 +4067,21 @@ Enfin, un abattement fixe de 500 000 € est accordé aux dirigeants parta
 
 Les plus-values réalisées sur la cession de bien meubles et droits rattachés sont évaluées comme pour les biens immobiliers, par la différence entre le prix d’acquisition et le prix de cession. Les principales différences sont :
 
- l’évaluation pour le montant réel des prix d’acquisition et prix de cession ;
+◆ l’évaluation pour le montant réel des prix d’acquisition et prix de cession ;
 
- la possibilité de majorer le prix d’acquisition des frais acquittés pour la restauration et la remise en état des biens ;
+◆ la possibilité de majorer le prix d’acquisition des frais acquittés pour la restauration et la remise en état des biens ;
 
- un barème d’abattements pour durée de détention différent. Celui-ci est de 5 % par an au-delà de la deuxième année.
+◆ un barème d’abattements pour durée de détention différent. Celui-ci est de 5 % par an au-delà de la deuxième année.
 
 Néanmoins, des régimes spécifiques sont prévus pour les métaux et objets précieux et les actifs numériques. Enfin, sauf s’il s’agit de métaux et objets précieux ou d’actifs numériques l’imposition n’est pas due sur :
 
- les cessions de meubles meublants ;
+◆ les cessions de meubles meublants ;
 
- les cessions d’appareils ménagers ;
+◆ les cessions d’appareils ménagers ;
 
- les cessions de voitures automobiles ;
+◆ les cessions de voitures automobiles ;
 
- les biens dont le prix de cession n’excède pas 5 000 €.
+◆ les biens dont le prix de cession n’excède pas 5 000 €.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
@@ -4093,9 +4093,9 @@ Compte tenu de ces exceptions, le régime général d’imposition des plus-valu
 
 Enfin, un régime spécifique d’imposition est prévu pour certains objets et métaux précieux :
 
- les plus-values réalisées sur la vente de métaux précieux sont exonérées d’impôt sur le revenu ; une taxe forfaitaire de 11 % du prix de cession est due en lieu et place, majorée de 0,5 % de CRDS ;
+◆ les plus-values réalisées sur la vente de métaux précieux sont exonérées d’impôt sur le revenu ; une taxe forfaitaire de 11 % du prix de cession est due en lieu et place, majorée de 0,5 % de CRDS ;
 
- les ventes de bijoux, objets d’art, de collection et d’antiquités peuvent être imposées, sur option du contribuable :  sur la plus-value, selon les règles applicables en matière de biens meubles (imposition au barème après abattement de 5 % par année de détention au-delà de la deuxième). Cette possibilité n’est ouverte qu’à condition que la date et le prix d’acquisition puissent être justifiés ;  sur le prix de la vente, au taux de 6 % sur le prix de cession, majoré de 0,5 % de CRDS. L’impôt n’est dû que si le prix de la vente excède 5 000 €.
+◆ les ventes de bijoux, objets d’art, de collection et d’antiquités peuvent être imposées, sur option du contribuable : • sur la plus-value, selon les règles applicables en matière de biens meubles (imposition au barème après abattement de 5 % par année de détention au-delà de la deuxième). Cette possibilité n’est ouverte qu’à condition que la date et le prix d’acquisition puissent être justifiés ; • sur le prix de la vente, au taux de 6 % sur le prix de cession, majoré de 0,5 % de CRDS. L’impôt n’est dû que si le prix de la vente excède 5 000 €.
 
 <!-- p. 125 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 125 -->
@@ -4105,23 +4105,23 @@ Enfin, un régime spécifique d’imposition est prévu pour certains objets et 
 
 Détail des sigles de l’annexe :
 
- CEHR : contribution exceptionnelle sur les hauts revenus ;
+◆ CEHR : contribution exceptionnelle sur les hauts revenus ;
 
- CRDS : contribution au remboursement de la dette sociale ;
+◆ CRDS : contribution au remboursement de la dette sociale ;
 
- CSG : contribution sociale généralisée ;
+◆ CSG : contribution sociale généralisée ;
 
- IR : impôt sur le revenu ;
+◆ IR : impôt sur le revenu ;
 
- IS : impôt sur les sociétés ;
+◆ IS : impôt sur les sociétés ;
 
- PFU : prélèvement forfaitaire unique ;
+◆ PFU : prélèvement forfaitaire unique ;
 
- PS : prélèvement de solidarité ;
+◆ PS : prélèvement de solidarité ;
 
- RGCP : réduction générale de cotisations patronales ;
+◆ RGCP : réduction générale de cotisations patronales ;
 
- SM : salaire moyen.
+◆ SM : salaire moyen.
 
 Les hypothèses justifiant les étapes de la détermination du taux d’imposition économique figurent en section 4.2 du rapport.
 

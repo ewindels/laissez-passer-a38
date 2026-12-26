@@ -115,8 +115,8 @@ Sénateur
     - 2. Assouplir les conditions d’accès aux ZFE-m grâce à une individualisation du système de vignettes Crit’air — p. 103
   - LISTE DES PROPOSITIONS — p. 107
   - TRAVAUX EN COMMISSION — p. 109
--  Création de la mission d’information et désignation d’un rapporteur (Mercredi 8 mars 2023) — p. 109
--  Examen du rapport d’information (Mercredi 14 juin 2023) — p. 111
+- • Création de la mission d’information et désignation d’un rapporteur (Mercredi 8 mars 2023) — p. 109
+- • Examen du rapport d’information (Mercredi 14 juin 2023) — p. 111
   - LISTE DES DÉPLACEMENTS — p. 135
   - LISTE DES PERSONNES ENTENDUES — p. 137
   - LISTE DES CONTRIBUTIONS ÉCRITES — p. 141
@@ -179,7 +179,7 @@ S’il est trop tôt pour dresser le bilan des ZFE-m mises en œuvre en France, 
 
 ## II. MISE EN ŒUVRE DES ZFE-M : DES COLLECTIVITÉS TERRITORIALES AU PIED DU MUR
 
-##  Les ZFE-m : des régimes pluriels et une mise en œuvre en ordre dispersé
+## • Les ZFE-m : des régimes pluriels et une mise en œuvre en ordre dispersé
 
 Héritières de dispositifs créés depuis 2010 (les ZAPA, puis les ZCR), les ZFE-m obéissent aujourd’hui à un cadre juridique complexe, principalement défini par la loi d’orientation des mobilités (LOM) de 2019, qui fait coexister des ZFE-m facultatives et des ZFE-m obligatoires, dans les zones où la qualité de l’air est dégradée.
 
@@ -203,7 +203,7 @@ Source : Ministère de la transition écologique
 
 Afin d’anticiper le déploiement à plus grande échelle du dispositif, une mise en œuvre concertée à l’échelle régionale doit être envisagée (proposition n° 2).
 
-##  Un accompagnement défaillant de l’État dans la mise en œuvre et le contrôle des ZFE-m
+## • Un accompagnement défaillant de l’État dans la mise en œuvre et le contrôle des ZFE-m
 
 Les ZFE-m sont un outil de santé publique – politique qui relève de la responsabilité de l’État ; leur déploiement par les collectivités territoriales devrait, en toute logique, pouvoir s’appuyer sur un réel accompagnement de l’État. Or, nombre d’agglomérations ont indiqué que ce soutien n’était pas au rendez-vous, les plaçant ainsi de fait en première ligne pour mettre en œuvre ce dispositif.
 
@@ -215,7 +215,7 @@ Les collectivités concernées regrettent notamment :
 
 -le retard pris par l’État dans le déploiement de la lecture automatisée des plaques d’immatriculation.
 
-##  Le déploiement des ZFE-m se heurte à des obstacles majeurs
+## • Le déploiement des ZFE-m se heurte à des obstacles majeurs
 
 À court terme, une part considérable des véhicules du parc automobile français est concernée par le schéma de restrictions de circulation concernant les véhicules légers prévu par la loi. Dans l’absolu, les interdictions de circulation devraient concerner environ 13 millions de véhicules particuliers du parc national en moins de deux ans.
 
@@ -236,7 +236,7 @@ Ce constat de terrain laisse donc à penser que les inquiétudes formulées par 
 
 Pour remédier à ces écueils, la commission, à l’initiative du rapporteur, appelle à prendre des mesures courageuses centrées sur trois axes.
 
-##  Axe n° 1 : Accélérer le verdissement du parc de véhicules
+## • Axe n° 1 : Accélérer le verdissement du parc de véhicules
 
 ## Renforcer les aides à l’acquisition de véhicules propres neufs
 
@@ -259,7 +259,7 @@ Nombre d’acteurs entendus par le rapporteur critiquent un système d’aides �
 
 France urbaine
 
-##  Axe n° 2 : Soutenir plus largement les alternatives à la voiture
+## • Axe n° 2 : Soutenir plus largement les alternatives à la voiture
 
 Au-delà du renouvellement du parc, les ZFE-m doivent être pensées dans le cadre d’une politique plus globale de mobilités des personnes et des marchandises.
 
@@ -268,7 +268,7 @@ Or, le développement d’une offre de solutions alternatives à la voiture sati
 <!-- p. 13 -->
 <!-- entete-page: - 13 - -->
 
-##  Axe n° 3 : Assouplir le calendrier de mise en œuvre des restrictions de circulation
+## • Axe n° 3 : Assouplir le calendrier de mise en œuvre des restrictions de circulation
 
 ## Desserrer les échéances d’entrée en vigueur des restrictions de circulation
 
@@ -372,7 +372,7 @@ Selon la commission d’enquête du Sénat de 2015 sur le coût économique et f
 
 b) Un encadrement strict au niveau national, dans le respect du cadre européen
 
-##  Les lignes directrices non contraignantes de l’Organisation mondiale de la santé (OMS)
+## • Les lignes directrices non contraignantes de l’Organisation mondiale de la santé (OMS)
 
 Compte tenu des effets négatifs de la pollution atmosphérique sur la santé humaine, l’OMS publie depuis la fin des années 1980 des lignes directrices relatives à la qualité de l’air.
 
@@ -389,7 +389,7 @@ Source : site internet de Santé publique France, à partir des données de l’
 
 Bien que dépourvues de portée contraignante, ces recommandations servent de cadre de référence aux politiques publiques menées à l’échelle nationale pour améliorer la qualité de l’air.
 
-##  Les directives européennes sur la qualité de l’air, un cadre prescrivant des objectifs
+## • Les directives européennes sur la qualité de l’air, un cadre prescrivant des objectifs
 
 Deux directives fondent essentiellement le socle de la politique européenne en matière de qualité de l’air.
 
@@ -432,7 +432,7 @@ Source : direction générale de l’énergie et du climat (DGEC)
 
 Le projet de directive révisée est actuellement en cours d’examen au Conseil de l’Union européenne et du Parlement européen.
 
-##  Le cadre national de la surveillance de la qualité de l’air, une transposition de la directive européenne
+## • Le cadre national de la surveillance de la qualité de l’air, une transposition de la directive européenne
 
 La directive 2008/50/CE sur la qualité de l’air a été transposée dans la partie législative2 et réglementaire3 du code de l’environnement.
 
@@ -458,7 +458,7 @@ L’État a confié la surveillance de la qualité de l’air aux associations a
 
 \2. Malgré une tendance à l’amélioration à long terme, de nombreuses agglomérations françaises connaissent des dépassements réguliers des normes de qualité de l’air.
 
- Depuis le début des années 2000, on observe une nette amélioration de la qualité de l’air en France, comme le montre le graphique ci-après présente (évolution des émissions de quelques polluants atmosphériques entre 2000 et 2021).
+• Depuis le début des années 2000, on observe une nette amélioration de la qualité de l’air en France, comme le montre le graphique ci-après présente (évolution des émissions de quelques polluants atmosphériques entre 2000 et 2021).
 
 [^1]: 1 Les oxydes d’azote (dioxyde d’azote et oxyde d’azote), les particules fines (PM 10 et PM2,5), le plomb, le dioxyde de soufre, l’ozone, le monoxyde de carbone, le benzène ainsi que des métaux lourds et hydrocarbures polycycliques (arsenic, cadmium, nickel et benzo (a) pyrène). 2 Article R. 221-1 du code de l’environnement. 3 On entend par là un « niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine de groupe particulièrement sensibles au sein de la population et qui rend nécessaires l’émission d’informations immédiates et adéquates à destination de ces groupes et des recommandations pour réduire certaines émissions ». 4 On entend par là un « niveau au-delà duquel une exposition de courte durée présente un risque pour la santé de l’ensemble de la population ou de dégradation de l’environnement, justifiant l’intervention de mesures d’urgence. » 5 Les missions de ces organes sont précisées par l’arrêté du 16 avril 2021 relatif au dispositif national de surveillance de la qualité de l’air ambiant.
 
@@ -471,7 +471,7 @@ Source : Santé publique France
 
 Entre 2000 et 2021, les émissions de PM2,5 ont ainsi été réduites de plus de 50 % au niveau national. Cette évolution s’observe également localement : selon Atmo France, l’association qui fédère l’ensemble des AASQA, l’Île-de-France a par exemple enregistré une baisse des émissions polluantes ces dix dernières années variant de 25 % à 40 % selon les localisations (loin ou à proximité du trafic) et les polluants considérés.
 
- Néanmoins, la France demeure confrontée à des dépassements récurrents des seuils réglementaires de qualité de l’air, à court terme (épisodes de pollution notamment) et à long terme, en particulier s’agissant du dioxyde d’azote (NO2), de l’ozone (O3) et des particules fines (PM10 et, dans une moindre mesure, les PM2,5 qui font l’objet d’une attention particulière du fait de leurs effets particulièrement néfastes sur la santé). Ces dépassements s’observent principalement dans les agglomérations, bien qu’ils soient également fréquents en zone rurale s’agissant de l’ozone.
+• Néanmoins, la France demeure confrontée à des dépassements récurrents des seuils réglementaires de qualité de l’air, à court terme (épisodes de pollution notamment) et à long terme, en particulier s’agissant du dioxyde d’azote (NO2), de l’ozone (O3) et des particules fines (PM10 et, dans une moindre mesure, les PM2,5 qui font l’objet d’une attention particulière du fait de leurs effets particulièrement néfastes sur la santé). Ces dépassements s’observent principalement dans les agglomérations, bien qu’ils soient également fréquents en zone rurale s’agissant de l’ozone.
 
 <!-- p. 22 -->
 <!-- entete-page: - 22 - -->
@@ -491,7 +491,7 @@ Source : MTE, Bilan de la qualité de l’air extérieur en France (2021)
 
 En 2020, la France était parmi les quatre pays européens concernés par des dépassements des seuils réglementaires de qualité de l’air pour les trois polluants les plus problématiques (PM10, NO2 et O3), avec l’Espagne, la Grèce et l’Italie.
 
- Ces dernières années, les dépassements des normes de qualité de l’air ont conduit à l’engagement de procédures contentieuses à l’encontre de l’État français, au niveau national et européen.
+• Ces dernières années, les dépassements des normes de qualité de l’air ont conduit à l’engagement de procédures contentieuses à l’encontre de l’État français, au niveau national et européen.
 
 D’une part, en juillet 20171, le Conseil d’État a ordonné à l’État de mettre en œuvre des mesures destinées à réduire les émissions de NO2 et de PM10 dans treize zones du territoire, afin de respecter les seuils limites prévus par la directive européenne sur la qualité de l’air. En juillet 2020, constatant que les valeurs limites étaient toujours dépassées dans huit zones, le Conseil d’État a ordonné au Gouvernement d’agir pour réduire la pollution de l’air sous peine d’une astreinte d’un montant de 10 millions d’euros par semestre de retard2 à compter de l’expiration d’un délai de six mois. En août 20213, considérant que les seuils limites étaient toujours dépassés dans plusieurs zones et que des actions demeuraient nécessaires, le Conseil d’État a liquidé l’astreinte prononcée en 2020 pour la période allant du 11 janvier au 11 juillet 2021. En 2022, le Conseil d’État4 a prononcé une nouvelle astreinte d’un montant de 20 millions d’euros pour le second semestre 2021 et le premier semestre 2022.
 
@@ -644,7 +644,7 @@ Le cas échéant, l’entrée en vigueur dans les prochaines années d’une nor
 
 b) Mise en œuvre des ZFE-m : quels bénéfices attendus en termes de santé publique ?
 
- Comme l’a rappelé Atmo France, la mise en œuvre d’une ZFE-m permet surtout d’agir sur les émissions d’oxydes d’azote – dont la source principale est le transport routier. Pour rappel, Santé publique France estime que, en moyenne, 7 000 décès par an ont été imputables à ces émissions sur la période 2016-2019. Les oxydes d’azote contribuent également, aux côtés d’autres polluants atmosphériques, au déclenchement ou à l’aggravation de certaines pathologies chroniques (cf. supra).
+• Comme l’a rappelé Atmo France, la mise en œuvre d’une ZFE-m permet surtout d’agir sur les émissions d’oxydes d’azote – dont la source principale est le transport routier. Pour rappel, Santé publique France estime que, en moyenne, 7 000 décès par an ont été imputables à ces émissions sur la période 2016-2019. Les oxydes d’azote contribuent également, aux côtés d’autres polluants atmosphériques, au déclenchement ou à l’aggravation de certaines pathologies chroniques (cf. supra).
 
 En revanche, les ZFE-m ne permettent d’agir sur les émissions de particules fines que de façon plus partielle. En effet, le transport routier n’est à l’origine « que » de 13 % (pour les PM10) à 15 % (PM2,5) de ces émissions, qui sont essentiellement issues du secteur résidentiel. Or, Santé publique France attribue en moyenne 40 000 décès par an aux émissions PM2,5 sur la période 2016-2019 dans notre pays. Les ZFE-m n’apportent donc qu’une réponse limitée à la problématique de l’exposition aux particules fines, qui constitue un enjeu sanitaire central.
 
@@ -657,7 +657,7 @@ De manière plus résiduelle, la mise en place d’une ZFE-m peut apporter des b
 <!-- p. 31 -->
 <!-- entete-page: - 31 - -->
 
- Néanmoins, il faut souligner que les bénéfices attendus des ZFE-m sont inégaux et dépendent fortement des contextes locaux (part du transport routier dans la pollution de l’air localement observée), mais aussi du périmètre de la ZFE-m et des restrictions mises en œuvre.
+• Néanmoins, il faut souligner que les bénéfices attendus des ZFE-m sont inégaux et dépendent fortement des contextes locaux (part du transport routier dans la pollution de l’air localement observée), mais aussi du périmètre de la ZFE-m et des restrictions mises en œuvre.
 
 À ce titre, l’étude réalisée par l’Ademe en 2020 sur les ZFE en Europe indique que ces dernières ont un effet limité sur les concentrations en oxydes d’azote (NOx) et/ou en dioxydes d’azote (NO2) lorsque le dispositif concerne les véhicules diesel jusqu’à la norme Euro 4, mais un effet bien plus important sur les concentrations en NOx et/ou en NO2 lorsque les ZFE concernent les véhicules diesel jusqu’à la norme Euro 5, comme c’est le cas de la ZFE instaurée dans le centre de Londres. L’étude conclut également à un effet significatif du dispositif sur les concentrations en particules fines lorsque les restrictions ont favorisé le renouvellement du parc diesel antérieur à la norme Euro 5. Si certaines ZFE semblent produire des résultats positifs, à l’image de Bruxelles et Stuttgart (cf. Annexe 2), l’étude de l’Ademe conclut à des résultats plus mitigés dans la ZFE de Milan.
 
@@ -965,47 +965,47 @@ Véhicules classés Crit’air 5 et non classés
 
 7 jours sur 7 et 24 heures sur 24
 
- Véhicules affectés aux associations agréées de sécurité civile
+• Véhicules affectés aux associations agréées de sécurité civile
 
- Véhicules « petits rouleurs » : autorisés à circulation au sein de la ZFE-m jusqu’à 52 jours par an
+• Véhicules « petits rouleurs » : autorisés à circulation au sein de la ZFE-m jusqu’à 52 jours par an
 
- Véhicules des associations de bienfaisance
+• Véhicules des associations de bienfaisance
 
- Véhicules utilisés pour l’approvisionnement des marchés alimentaires et des Amap, appartenant à des producteurs localisés dans un périmètre de 50 km.
+• Véhicules utilisés pour l’approvisionnement des marchés alimentaires et des Amap, appartenant à des producteurs localisés dans un périmètre de 50 km.
 
- Véhicules affectés à un service public, dans le cadre d’interventions ponctuelles
+• Véhicules affectés à un service public, dans le cadre d’interventions ponctuelles
 
- Véhicules des professionnels effectuant des opérations de déménagement
+• Véhicules des professionnels effectuant des opérations de déménagement
 
- Concernant les véhicules professionnels, dérogations applicables jusqu’au 31 décembre 2025 aux véhicules spéciaux Crit’air 3 suivants :
+• Concernant les véhicules professionnels, dérogations applicables jusqu’au 31 décembre 2025 aux véhicules spéciaux Crit’air 3 suivants :
 
- Véhicules utilisés dans le cadre d’événements ou de manifestations de voie publique de type festif, économique, sportif ou culturel
+• Véhicules utilisés dans le cadre d’événements ou de manifestations de voie publique de type festif, économique, sportif ou culturel
 
- Véhicules utilisés dans le cadre de tournages
+• Véhicules utilisés dans le cadre de tournages
 
 ○ Véhicules frigorifiques
 
 ○ Bétonnières
 
- Véhicules d’approvisionnement des marchés
+• Véhicules d’approvisionnement des marchés
 
 ○ Camions et camionnettes benne et benne amovible
 
- Véhicules frigorifiques
+• Véhicules frigorifiques
 
 ○ Camions et camionnettes porte-engins
 
- Véhicules citernes
+• Véhicules citernes
 
 ○ Camions et camionnettes citerne à eau
 
- Véhicules spécialisés non affectés au transport de marchandises (type VASP)
+• Véhicules spécialisés non affectés au transport de marchandises (type VASP)
 
- Convois exceptionnels munis d’une autorisation préfectorale
+• Convois exceptionnels munis d’une autorisation préfectorale
 
- Véhicules de collection
+• Véhicules de collection
 
- Véhicules de plus de 30 ans d’âge utilisés dans le cadre d’une activité commerciale à caractère touristique
+• Véhicules de plus de 30 ans d’âge utilisés dans le cadre d’une activité commerciale à caractère touristique
 
 <!-- p. 48 -->
 <!-- entete-page: - 48 - -->
@@ -1363,7 +1363,7 @@ b) Un degré de disponibilité de l’offre de véhicules inégal selon les cat�
 
 La disponibilité d’une offre des constructeurs en motorisations alternatives au gazole fossile et l’adéquation de cette offre avec les besoins des usagers, particuliers et professionnels, constitue une condition préalable indispensable au renouvellement du parc existant.
 
- Si l’offre électrique est existante pour les voitures – bien que la question du nombre de véhicules disponibles sur le marché se pose au regard de la proportion de véhicules concernés par les restrictions d’ici un an et demi –, le rapporteur attire l’attention sur deux points.
+• Si l’offre électrique est existante pour les voitures – bien que la question du nombre de véhicules disponibles sur le marché se pose au regard de la proportion de véhicules concernés par les restrictions d’ici un an et demi –, le rapporteur attire l’attention sur deux points.
 
 D’une part, certains secteurs d’activité rencontrant des besoins spécifiques ne peuvent compter sur une offre de véhicules propres suffisante à l’heure actuelle. C’est par exemple le cas des taxis, pour lesquels l’Union nationale des industries du taxi (UNIT) indique qu’ « il n’existe pas d’offre constructeur répondant aux contraints opérationnelles des taxis qui ont des tarifs réglementés et des obligations de prise en charge (confort, autonomie, prix) » et que l’offre constructeur actuelle ne permettrait pas de répondre à l’interdiction du diesel dans le Grand Paris sur tous les segments de véhicules, en particulier s’agissant des véhicules à six places et plus et des véhicules pour personnes à mobilité réduite.
 
@@ -1374,7 +1374,7 @@ D’autre part, le développement d’une offre de véhicules électriques fran�
 
 Source : Transport & environnement
 
- En revanche, la situation de l’offre de véhicules propres est bien plus contrastée s’agissant des VUL et des véhicules lourds.
+• En revanche, la situation de l’offre de véhicules propres est bien plus contrastée s’agissant des VUL et des véhicules lourds.
 
 S’agissant des VUL, la Confédération de l'Artisanat et des Petites Entreprises du Bâtiment (CAPEB) indique que les VUL électriques ne représentent, à l’heure actuelle, que 7,5 % des parts de marché, soit 2 094 nouveaux véhicules en avril 2023, alors que d’ici 5 ans, « on estime le renouvellement en véhicule propre pour l’artisanat du bâtiment à environ 300 000 véhicules » sur un parc estimé à environ 700 000 véhicules.
 
@@ -1391,7 +1391,7 @@ S’agissant de l’hydrogène, la FNTR estime que l’offre n’est pas disponi
 
 Enfin, s’agissant des carburants liquides bas carbone, la FNTR précise que cette technologie est actuellement utilisée sur le marché sans difficulté opérationnelle et que les carburants de synthèse (HVO et e-fuel) en particulier sont utilisables avec une motorisation thermique.
 
- Certains secteurs d’activités se heurtent à des obstacles de taille pour renouveler leur flotte, compte tenu de l’inadéquation de l’offre avec leurs besoins.
+• Certains secteurs d’activités se heurtent à des obstacles de taille pour renouveler leur flotte, compte tenu de l’inadéquation de l’offre avec leurs besoins.
 
 Les acteurs de la filière Béton ont par exemple fait part de leurs inquiétudes, indiquant que des développements étaient en cours pour les camions de type tracteur, mais que pour les camions de type porteur comme les camions « toupies », plusieurs années supplémentaires seraient nécessaires pour développer une offre alternative aux véhicules thermiques, compatible avec les besoins industriels de la filière (camions pouvant atteindre un PTAC de 32 tonnes).
 
@@ -1425,7 +1425,7 @@ Ainsi, l’Eurométropole de Strasbourg constate que, s’agissant des particuli
 
 Coût à l’acquisition des véhicules peu polluants
 
- Pour les particuliers
+→ Pour les particuliers
 
 Selon les données transmises par la Plateforme automobile (PFA), le prix de vente moyen d’une voiture électrique s’établit à l’heure actuelle à 23 900 euros, soit un montant supérieur de 45 % à 50 % au prix de vente moyen d’un véhicule thermique (15 100 euros).
 
@@ -1438,7 +1438,7 @@ Le rapporteur n’a pas pu recueillir de données précises concernant l’écar
 <!-- p. 69 -->
 <!-- entete-page: - 69 - -->
 
- Pour les professionnels
+→ Pour les professionnels
 
 S’agissant des véhicules utilitaires légers, la mission d’information du Sénat sur le transport de marchandises face aux impératifs environnementaux1 mise en place en 2021 estimait le surcoût engendré par l’achat d’un VUL électrique par rapport à un VUL à motorisation thermique à environ 15 et 25 000 euros, un montant qui varie toutefois selon la taille du véhicule.
 
@@ -1465,11 +1465,11 @@ Pour faciliter l’acquisition de véhicules propres, les particuliers et profes
 
 L’État a mis en place plusieurs dispositifs visant à soutenir financièrement l’acquisition de véhicules propres pour les particuliers et professionnels. On distingue en particulier des aides directes à l’achat et des aides à l’emprunt et outils fiscaux.
 
- S’agissant des aides à l’achat, les personnes morales et physiques peuvent recourir au bonus écologique1 et à la prime à la conversion2.
+→ S’agissant des aides à l’achat, les personnes morales et physiques peuvent recourir au bonus écologique1 et à la prime à la conversion2.
 
 Le bonus écologique et la prime à la conversion
 
- Le bonus écologique est réservé aux voitures particulières électriques, hydrogène ou hydrogène-électrique dont le coût d’acquisition est inférieur à 47 000 € et la masse inférieure à 2,4 tonnes, aux camionnettes électriques, hydrogène ou hydrogène-électrique et aux 2 ou 3 roues et quadricycles à moteur électrique ainsi qu’aux vélos avec ou sans assistance électrique.
+• Le bonus écologique est réservé aux voitures particulières électriques, hydrogène ou hydrogène-électrique dont le coût d’acquisition est inférieur à 47 000 € et la masse inférieure à 2,4 tonnes, aux camionnettes électriques, hydrogène ou hydrogène-électrique et aux 2 ou 3 roues et quadricycles à moteur électrique ainsi qu’aux vélos avec ou sans assistance électrique.
 
 Le montant de l’aide peut aller jusqu’à 5 000 € pour l’acquisition d’une voiture et 6 000 € pour une camionnette. Ces montants sont majorés de 2 000 € pour les ménages dont le revenu fiscal de référence par part est inférieur ou égal à 14 089 € (5e décile), soit une aide maximale de 7 000 € pour l’acquisition d’une voiture et 8 000 € pour une camionnette.
 
@@ -1477,7 +1477,7 @@ Par ailleurs, depuis le 1er janvier 2023, le bonus écologique permet à une per
 
 Selon la direction du budget, en 2022, le nombre de bonus attribués s’élève à 326 000 dont 71 % pour des véhicules électriques neufs (y compris véhicules à moteur à deux ou trois roues et quadricycles à moteur) et 8 % pour des véhicules électriques d’occasion et 21 % pour des véhicules hybrides rechargeables neufs. Cela représente une hausse de près de 20 % par rapport aux 270 000 bonus attribués en 2021.
 
- La prime à la conversion vise à aider les particuliers et professionnels à acheter un véhicule neuf ou d’occasion en échange de la mise au rebut d’un ancien véhicule Crit’air 3 ou plus.
+• La prime à la conversion vise à aider les particuliers et professionnels à acheter un véhicule neuf ou d’occasion en échange de la mise au rebut d’un ancien véhicule Crit’air 3 ou plus.
 
 La prime est accessible aux professionnels et, sur conditions de revenus, aux ménages dont le revenu fiscal de référence par part est inférieur ou égal à 22 983 € (8e décile). Le montant de la prime peut aller jusqu’à 6 000 € pour l’achat d’une voiture électrique, hydrogène ou hybride pour un ménage dont le revenu fiscal de référence est inférieur ou égal à 6 358 € (ou inférieur ou égal à 14 089 € pour les « gros rouleurs »3). Pour ces mêmes ménages, il peut aller jusqu’à 4 000 € pour l’achat d’un véhicule Crit’air 1.
 
@@ -1494,17 +1494,17 @@ La prime à la conversion peut être cumulée avec le bonus écologique.
 
 Selon la direction du budget, en 2022, 92 000 primes à la conversion ont été attribuées, dont 1 281 majorées (ZFE-m).
 
- S’agissant des aides à l’emprunt, deux dispositifs ont été mis en place afin de soutenir les usagers recourant à l’emprunt pour acquérir un véhicule peu polluant. Il s’agit du micro-crédit « véhicules propres » d’une part, qui s’adresse aux ménages  les plus modestes et, d’autre part, du prêt à taux zéro « ZFE-m » à destination des personnes physiques et morales domiciliées dans ou à proximité d’une ZFE-m.
+→ S’agissant des aides à l’emprunt, deux dispositifs ont été mis en place afin de soutenir les usagers recourant à l’emprunt pour acquérir un véhicule peu polluant. Il s’agit du micro-crédit « véhicules propres » d’une part, qui s’adresse aux ménages  les plus modestes et, d’autre part, du prêt à taux zéro « ZFE-m » à destination des personnes physiques et morales domiciliées dans ou à proximité d’une ZFE-m.
 
 Le micro-crédit « véhicules propres » et le prêt à taux zéro « ZFE-m »
 
 - Un micro-crédit « véhicules propres » a été instauré dans le cadre du Plan de relance en 2021 pour les particuliers confrontés à une difficulté d’accès aux prêts non réglementés distribués par les banques commerciales. Ce microcrédit est garanti à 50 % par l’État via le Fonds de cohésion sociale (FCS), dont le pilotage est assuré par BPI France. Il concerne l’achat, la location longue durée ou la location avec option d’achat d’un véhicule neuf ou d’occasion peu polluant :
 
- voiture particulière et camionnette électrique ou hybride rechargeable ;
+− voiture particulière et camionnette électrique ou hybride rechargeable ;
 
- voiture particulière et camionnette thermiques classées Crit’air 1, dont le taux d’émission de CO2 est inférieur ou égal à 132 g/km ;
+− voiture particulière et camionnette thermiques classées Crit’air 1, dont le taux d’émission de CO2 est inférieur ou égal à 132 g/km ;
 
- véhicule à deux ou trois roues et quadricycle à moteur électrique1.
+− véhicule à deux ou trois roues et quadricycle à moteur électrique1.
 
 Le montant du crédit est variable en fonction des revenus du bénéficiaire. Il peut atteindre 5 000 € et son remboursement peut être étalé sur une durée de cinq ans.
 
@@ -1523,7 +1523,7 @@ Sont éligibles à ce prêt les voitures et camionnettes de moins de 2,6 tonnes 
 
 Le montant de ce prêt ne peut pas excéder le coût d’acquisition du véhicule, aides publiques déduites, et est plafonné à 30 000 € dans le cas d’un achat et à 10 000 € dans le cas d’une location. Il est cumulable avec les aides à l’acquisition de véhicules peu polluants (bonus écologique et prime à la conversion). Sa durée totale de remboursement ne peut être supérieure à 84 mois (soit sept ans) ou, lorsque le véhicule fait l’objet d’une location de longue durée ou avec option d’achat d’une durée inférieure, à la durée du contrat de location.
 
- Enfin, pour les professionnels, le suramortissement vert pour les VUL et PL2 permet aux entreprises soumises à l’impôt sur les sociétés ou à l’impôt sur le revenu selon un régime réel d’imposition de déduire de leurs résultats imposables une somme égale à un pourcentage de la valeur d’origine des véhicules affectés à leur activité qui fonctionnent au gaz naturel, au biométhane carburant, au carburant ED95, à l’électricité, à l’hydrogène, au carburant B100 ou avec une combinaison gaz naturel et gazole nécessaire au fonctionnement d’une motorisation bicarburant de type 1A, selon les modalités suivantes :
+→ Enfin, pour les professionnels, le suramortissement vert pour les VUL et PL2 permet aux entreprises soumises à l’impôt sur les sociétés ou à l’impôt sur le revenu selon un régime réel d’imposition de déduire de leurs résultats imposables une somme égale à un pourcentage de la valeur d’origine des véhicules affectés à leur activité qui fonctionnent au gaz naturel, au biométhane carburant, au carburant ED95, à l’électricité, à l’hydrogène, au carburant B100 ou avec une combinaison gaz naturel et gazole nécessaire au fonctionnement d’une motorisation bicarburant de type 1A, selon les modalités suivantes :
 
 - 20 % pour les véhicules dont le poids total autorisé en charge (PTAC) est compris entre 2,6 et 3,5 tonnes ;
 
@@ -1548,7 +1548,7 @@ L’encadré ci-après présente les aides à l’acquisition mises en place par
 
 Focus sur les aides à l’acquisition de véhicules propres proposées au sein de quatre ZFE-m imposées par la LOM
 
- La métropole du Grand Paris (MGP)
+• La métropole du Grand Paris (MGP)
 
 La MGP a mis en place le dispositif « Métropole Roule Propre ! » dès 2016, qui permet à des particuliers résidant dans l’une des 131 communes de la métropole de bénéficier d’une aide pouvant aller jusqu’à 6 000 €, selon le revenu fiscal de référence, en cas de remplacement d’un ancien véhicule thermique par un véhicule propre (électrique, hydrogène, hybride ou GNV). Le système d’aides est progressif, afin d’accompagner plus fortement les ménages les plus modestes.
 
@@ -1556,7 +1556,7 @@ La MGP propose également une aide pouvant aller jusqu’à 1 400 € pour l’a
 
 La MGP indique qu’au 31 décembre 2022, 5 238 dossiers ont été déposés, dont 3 953 ont été considérés comme éligibles pour un volume d’aides qui atteint 18 millions d’euros, qui concernerait à 90 % les ménages les plus modestes.
 
- La métropole du Grand Lyon (MGL)
+• La métropole du Grand Lyon (MGL)
 
 Selon les éléments transmis au rapporteur, les aides mises en place par la MGL pour les professionnels ont été très peu sollicitées de l’automne 2019 à janvier 2022. Une révision du dispositif a depuis permis d’accélérer le rythme des attributions, notamment grâce à l’intégration des vélos-cargos dans les véhicules éligibles. Au total, sur les années 2020 à 2022, près de 1,1 million d’euros d’aides ont été versées pour environ 250 véhicules.
 
@@ -1564,11 +1564,11 @@ Les aides aux particuliers, en vigueur depuis le 1er septembre 2022 seulement, s
 
 La MGL indique que l’ouverture d’aides bonifiées, comme la « surprime ZFE-m », pour les entreprises et les habitants des territoires voisins de la ZFE-m, constituerait une amélioration majeure du dispositif. Elle supposerait néanmoins une participation des régions et les collectivités territoriales concernées.
 
- Toulouse Métropole
+• Toulouse Métropole
 
 Toulouse Métropole a adopté dès octobre 2020 un dispositif d’aides pour accompagner le changement de véhicules et l’acquisition de vélos, s’adressant aux particuliers et aux professionnels. Au printemps 2023, il a été étendu aux deux roues motorisés et au remplacement des véhicules Crit’air 3.
 
- Communauté urbaine du Grand Reims
+• Communauté urbaine du Grand Reims
 
 Le Grand Reims a notamment mis en place une aide ciblant les particuliers domiciliés au sein de la métropole et travaillant dans la ZFE-m, souhaitant délaisser un véhicule classé Crit’air 5, 4 ou 3 pour faire l’acquisition d’un véhicule électrique ou d’un véhicule classé Crit’air 1 ou 2, neuf ou d’occasion.
 
@@ -1583,7 +1583,7 @@ Les aides mises en place par les EPCI ayant institué une ZFE-m peuvent être co
 
 Les acteurs entendus par le rapporteur considèrent que les aides à l’acquisition déployées sont insuffisantes au regard du reste à charge trop élevé pour les usagers.
 
- S’agissant des particuliers, selon l’APVF, le reste à charge moyen des ménages pour l’acquisition d’un véhicule propre demeure supérieur à 20 000 € et peut atteindre 40 500 € en moyenne pour l’achat d’un véhicule hybride rechargeable neuf.
+• S’agissant des particuliers, selon l’APVF, le reste à charge moyen des ménages pour l’acquisition d’un véhicule propre demeure supérieur à 20 000 € et peut atteindre 40 500 € en moyenne pour l’achat d’un véhicule hybride rechargeable neuf.
 
 Les prix de vente des voitures électriques sont marqués par d’importantes disparités. Selon les données transmises par la DGEC, le prix des vingt véhicules ayant été les plus sollicités en 2022 à travers le recours au bonus écologique varie entre 19 000 € et 44 743 €. Pour rappel, le prix de vente moyen d’une voiture électrique s’établit selon la PFA à 23 900 €. Sur la base de ce prix moyen, il est possible de faire évaluer le reste à charge potentiel d’un particulier en fonction de son niveau de revenus :
 
@@ -1604,7 +1604,7 @@ Selon une étude du CSA réalisée pour l’Association éco-entretien sur les Z
 
 En outre, les seuils de revenus retenus pour le calcul de la prime à la conversion s’appuient sur le revenu fiscal de référence par part fiscale de 2021, et ne tient donc pas compte de l’inflation récente. Il serait pertinent d’effectuer une mise à jour de ces seuils au regard de la situation actuelle des ménages.
 
- S’agissant des professionnels, le reste à charge est également un obstacle à l’acquisition de véhicules peu polluants, en particulier pour les entreprises de petite taille.
+• S’agissant des professionnels, le reste à charge est également un obstacle à l’acquisition de véhicules peu polluants, en particulier pour les entreprises de petite taille.
 
 La Chambre des métiers et de l’artisanat d’Île-de-France a ainsi alerté sur le fait que le système d’aides à l’acquisition ne compensait que partiellement la différence de prix entre les VUL traditionnels et les VUL propres, et qu’il ne permettait pas de couvrir l’achat d’un nouveau véhicule pour des TPE dont la trésorerie est généralement limitée.
 
@@ -1665,7 +1665,7 @@ Extraits de réponses apportées à trois questions ouvertes dans le cadre de la
 
 consultation en ligne
 
- Question « Êtes-vous favorable aux ZFE-m ? »
+→ Question « Êtes-vous favorable aux ZFE-m ? »
 
 « Favorable aux ZFE, si seulement le réseau de transport en commun suit et qu’il existe des exceptions pour les entreprises effectuant des services dans ces zones. »
 
@@ -1677,7 +1677,7 @@ consultation en ligne
 
 « De plus les critères de classification Critair sont basés sur les émissions de Nox et de particules et non de CO2. Y-a-t-il un polluant meilleur que l’autre ? Pas clair quand on voit que le malus écologique est basé sur le CO2... Pertinence et cohérence de tout ça ? »
 
- Question « Quel est votre ressenti sur les ZFE-m ? »
+→ Question « Quel est votre ressenti sur les ZFE-m ? »
 
 « - Mise en place sans concertation, avec une offre de transports en commun non adaptée
 
@@ -1700,7 +1700,7 @@ consultation en ligne
 <!-- p. 79 -->
 <!-- entete-page: - 79 - -->
 
- Question « Quelles sont vos recommandations pour améliorer l’acceptabilité sociale des ZFE-m ? »
+→ Question « Quelles sont vos recommandations pour améliorer l’acceptabilité sociale des ZFE-m ? »
 
 « Il est nécessaire de repousser les dates des ZFE car cela n’est pas écologique de changer un véhicule qui fonctionne par une nouvelle voiture »
 
@@ -1765,9 +1765,9 @@ a)  Renforcer les aides à l’acquisition de véhicules propres pour les partic
 
 Les aides à l’acquisition de véhicules propres neufs ne permettent pas un soutien financier suffisamment robuste aux ménages qui seront les plus impactés par les mesures de restrictions de circulation.
 
- Le bonus écologique et l’aide à la conversion ne prennent pas suffisamment en compte les différences de situation entre les ménages, s’agissant des ressources et du lieu de résidence.
+• Le bonus écologique et l’aide à la conversion ne prennent pas suffisamment en compte les différences de situation entre les ménages, s’agissant des ressources et du lieu de résidence.
 
- S’agissant du bonus écologique, deux points sont à souligner.
+→ S’agissant du bonus écologique, deux points sont à souligner.
 
 Premièrement, cette aide ne tient pas suffisamment compte du niveau de revenus des bénéficiaires. D’une part, il est accessible à tous les ménages, y compris les plus aisés (9e et 10e déciles). De plus, hormis une majoration possible pour les ménages dont le revenu fiscal de référence par part est inférieur ou égal à 14 089 € (5e décile), cette aide repose sur un barème unique pour tous les bénéficiaires.
 
@@ -1790,7 +1790,7 @@ C’est pourquoi le rapporteur propose de modifier le bonus écologique sur plus
 
 -instituer un système de majoration de l’aide pour les personnes résidant en dehors de la ZFE-m,  mais y travaillant. Cette majoration reposerait sur un barème progressif, en fonction de la distance entre le lieu de résidence et le lieu de travail et pourrait varier entre 1 000 € et 3 000 €.
 
- S’agissant de la prime à la conversion, le barème actuel comporte plusieurs seuils en fonction du niveau de revenus, situés au niveau des 2e et 5e déciles. Les 9e et 10e déciles ne sont pas éligibles au dispositif. Une majoration est possible pour les personnes résidant en ZFE-m ou dont le lieu de travail y est implanté,  à hauteur de 1 000 €.
+→ S’agissant de la prime à la conversion, le barème actuel comporte plusieurs seuils en fonction du niveau de revenus, situés au niveau des 2e et 5e déciles. Les 9e et 10e déciles ne sont pas éligibles au dispositif. Une majoration est possible pour les personnes résidant en ZFE-m ou dont le lieu de travail y est implanté,  à hauteur de 1 000 €.
 
 <!-- p. 84 -->
 <!-- entete-page: - 84 - -->
@@ -1801,7 +1801,7 @@ Comme pour le bonus écologique, le rapporteur propose donc d’instaurer une ma
 
 En complément, afin d’aider plus amplement les ménages à acquérir des véhicules propres, le rapporteur appelle de ses vœux la mise en place d’un dispositif de « leasing social », conformément à l’engagement du Gouvernement de créer une « offre de location de véhicules propres à prix accessibles »1. Ce dispositif de location longue durée doit permettre de mettre à disposition des ménages les plus modestes un véhicule électrique, moyennant le paiement d’un faible loyer mensuel.
 
-##  Un prêt à taux zéro « véhicules propres » inopérant à l’heure actuelle
+## • Un prêt à taux zéro « véhicules propres » inopérant à l’heure actuelle
 
 Pour rappel, le prêt à taux zéro sur les véhicules propres avait été introduit par le Sénat lors de l’examen de la loi « Climat et résilience », à l’initiative du rapporteur Philippe Tabarot.
 
@@ -1870,7 +1870,7 @@ b) Encourager la conversion du parc de véhicules existants
 
 Au regard du grand nombre de véhicules concernés par les restrictions de circulation dans le cadre des ZFE-m et des capacités limitées de renouvellement, l’acquisition de véhicules neufs ne saurait être l’unique solution à la transition du parc. Il est donc nécessaire d’encourager le recours aux véhicules propres d’occasion et la conversion du stock de véhicules existants.
 
-##  Développer le marché de l’occasion pour les véhicules propres
+## • Développer le marché de l’occasion pour les véhicules propres
 
 Les particuliers comme les professionnels peuvent bénéficier d’aides à l’acquisition de véhicules d’occasion, qui ne répondent toutefois pas à l’ensemble des besoins identifiés en la matière.
 
@@ -1885,7 +1885,7 @@ Le coût d’acquisition élevé des véhicules propres justifie de favoriser l�
 
 La revalorisation du bonus écologique pour les véhicules d’occasion apparaît d’autant plus opportune que, comme le souligne Mobivia, entreprise spécialisée dans la réparation rapide, l’entretien et l’équipement automobile, plus de la moitié des automobilistes achètent leur véhicule d’occasion, et que l’offre de véhicules d’occasion éligibles à la vignette verte ou classés Crit’air 1 demeure très onéreuse et inabordable pour de nombreux ménages.
 
-##  Encourager le recours au rétrofit par des incitations financières
+## • Encourager le recours au rétrofit par des incitations financières
 
 Le rétrofit consiste à remplacer le moteur à essence ou diesel et le réservoir de carburant d’un véhicule thermique par un système de motorisation permettant de recourir à une énergie moins polluante (électricité, gaz, hydrogène, etc.).
 
@@ -2312,7 +2312,7 @@ En outre, et afin de recueillir le ressenti de nos concitoyens sur le déploieme
 
 Enfin, et alors que les modèles étrangers sont, en matière de ZFE-m, souvent présentés en exemple, j’ai souhaité recourir à une étude comparée afin d’explorer les modalités de mise en œuvre retenues par certains de nos pays voisins. Je remercie d’ailleurs la division de la législation comparée pour son travail remarquable.
 
-Avant toutes choses, je vous propose d’évoquer le contexte dans lequel les ZFE-m ont été instituées. Comme vous le savez, cet outil a été pensé pour lutter contre la pollution de l’air dans notre pays et les problèmes sanitaires qui en résultent : il est admis que la pollution atmosphérique déclenche ou aggrave de nombreuses pathologies  notamment respiratoires, cardiovasculaires et neurologiques  conduisant à réduire l’espérance de vie.
+Avant toutes choses, je vous propose d’évoquer le contexte dans lequel les ZFE-m ont été instituées. Comme vous le savez, cet outil a été pensé pour lutter contre la pollution de l’air dans notre pays et les problèmes sanitaires qui en résultent : il est admis que la pollution atmosphérique déclenche ou aggrave de nombreuses pathologies − notamment respiratoires, cardiovasculaires et neurologiques − conduisant à réduire l’espérance de vie.
 
 Les polluants les plus dangereux font l’objet d’une surveillance au niveau national, notamment les particules fines (PM10 et PM2,5) auxquelles on attribue 40  000 décès par an en France parmi les personnes âgées de plus de 30 ans et les oxydes d’azote (NOx), qu’on estime responsables de 7  000 morts par an.
 
@@ -3066,13 +3066,13 @@ La consultation a permis de mettre en lumière les principaux obstacles à l’a
 
 Le coût trop élevé d’acquisition des véhicules propres ressort nettement comme le premier obstacle au déploiement des ZFE-m, que les répondants soient des professionnels ou des particuliers et quelle que soit leur catégorie socioprofessionnelle.
 
-#  Particuliers
+# • Particuliers
 
 42 % des répondants particuliers ont un véhicule classé Vignette Crit’air 3, 4, 5 ou non classé et pourraient, à terme, être concernés par les restrictions de circulation dans certaines ZFE.
 
 8 % des répondants ignorent quant à eux le classement « Crit’air » de leur véhicule.
 
-#  Professionnels
+# • Professionnels
 
 41 % des répondants professionnels ont un véhicule classé Vignette Crit’air 3, 4, 5 ou non classé. 74 % des répondants professionnels sont amenés à circuler dans une métropole concernée par une ZFE plusieurs fois par semaine.
 
@@ -3206,7 +3206,7 @@ c) La ZFE et les autres restrictions de circulation en vigueur à Stuttgart
 
 La capitale du Land de Bade-Wurtemberg, Stuttgart, a introduit une ZFE en 2008. Le 1er mars 2010, une interdiction de transit pour les camions de plus de 3,5 tonnes (hors livraisons) est entrée en vigueur. En 2019, les règles de la ZFE ont été renforcées afin d’interdire la circulation aux véhicules diesel Euro 4 ou inférieurs, puis en 2020, aux véhicules Euro 5 uniquement dans la « petite ZFE » afin de réduire les niveaux de particules fines et de NO2.
 
-##  La ZFE
+## • La ZFE
 
 Mise en place le 1er janvier 2008, la ZFE couvre l’ensemble de la ville de Stuttgart (et non son agglomération), soit 207 km2, pour une population d’environ 630 000 habitants3.
 
@@ -3219,13 +3219,13 @@ La circulation sans vignette est passible d’une amende de 80 euros.
 <!-- p. 160 -->
 <!-- entete-page: - 160 - -->
 
-##  L’interdiction de circulation des véhicules diesel Euro 4
+## • L’interdiction de circulation des véhicules diesel Euro 4
 
 Depuis le 1er janvier 2019, les véhicules à moteur diesel (voiture et camions) de la classe d’émission Euro 4 ou inférieure sont interdits à la circulation dans l’ensemble de la ZFE de Stuttgart (zones orange et bleue sur la carte ci-après)1. Cette mesure à caractère permanent a été précédée d’une période de transition de trois mois pour les habitants.
 
 Le régime de dérogations et de sanctions et les modalités de contrôle sont identiques à ceux applicables à l’interdiction de circulation des véhicules à moteur diesel Euro 5 ou inférieurs.
 
-##  L’interdiction de circulation des véhicules diesel Euro 5
+## • L’interdiction de circulation des véhicules diesel Euro 5
 
 Depuis le 1er juillet 2020, une interdiction de circulation s’applique également aux véhicules à moteur diesel (voitures et camions) de la classe d’émission Euro 5 ou inférieure dans certains quartiers du centre et du nord de la ville (zone orange sur la carte, également appelée « petite ZFE »)2. Les véhicules à moteur diesel Euro 6 ne sont actuellement pas concernés par ces restrictions de circulation.
 
@@ -3441,7 +3441,7 @@ Capitale de la région de Lombardie, la ville de Milan compte 1,36 million d’h
 <!-- p. 172 -->
 <!-- entete-page: - 172 - -->
 
-##  La ZTL de la province de Milan (dispositif régional)
+## • La ZTL de la province de Milan (dispositif régional)
 
 La région de Lombardie a introduit en 2016 des mesures de restriction de circulation des véhicules afin de réduire les émissions de polluants dans l’air. Les restrictions varient selon la période de l’année, le type de véhicule et le classement de la commune en « niveau 1 » (fascia 1) ou « niveau 2 » (fascia 2). Les 69 communes de la province de Milan sont classées en niveau 21.
 
@@ -3502,7 +3502,7 @@ Les contrôles, effectués auparavant de façon entièrement manuelle par les ag
 
 La violation des mesures de restriction de circulation en vigueur en Lombardie est passible d’une amende administrative, d’un montant compris entre 75 euros et 450 euros.4
 
-##  La zone B (ville de Milan)
+## • La zone B (ville de Milan)
 
 Introduite en 2012, la ZTL de la zone B couvre toute la ville de Milan - en-dehors de la zone C qui correspond au centre historique - soit environ 136 km2. Les restrictions de circulation s’appliquent aux véhicules les plus polluants et aux camions de plus de douze mètres, toute l’année, du lundi au vendredi de 7 h 30 à 19 h 30 (hors jours fériés).
 
@@ -3597,7 +3597,7 @@ Source : urbanaccessregulations.eu et commune de Milan2
 <!-- p. 180 -->
 <!-- entete-page: - 180 - -->
 
-##  La zone C (ville de Milan)
+## • La zone C (ville de Milan)
 
 La ZTL de la zone C correspond au centre historique de la ville de Milan. Elle est délimitée par 43 portillons électroniques, équipés de caméras vidéo. Active du lundi au vendredi, de 7 h 30 à 19 h 30, elle prévoit à la fois des restrictions de circulation et un système de péage pour les véhicules autorisés.
 

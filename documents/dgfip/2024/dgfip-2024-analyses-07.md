@@ -210,7 +210,7 @@ Beaucoup de débats ont lieu autour des estimations de la fraude fiscale alors q
 
 :
 
-#### 
+#### •
 
 endante, la Commission
 
@@ -220,11 +220,11 @@ France à 10-15
 
 interpréter avec prudence (cf. partie 6). Elle englobe en outre dispositions les plus granulaires du code fiscal (taux spécifiques sur certains produits, exemptions de certains contribuables), qui ne peuvent être simulées avec des agrégats macroéconomiques.
 
- Le Conseil des prélèvements obligatoires (CPO) a donné en 2007 une fourchette de 7 à 12
+• Le Conseil des prélèvements obligatoires (CPO) a donné en 2007 une fourchette de 7 à 12
 
 extrapolant les redressements sans en contrôler le biais de sélection.
 
-#### 
+#### •
 
 à la TVA en corrigeant les données des contrôles fiscaux externes ciblés du biais de sélection ; le résultat,
 
@@ -260,21 +260,21 @@ contrôle fiscal sur pièces portant sur la TVA au titre de 2019 Note : Ce sché
 
 Un contrôle fiscal externe peut prendre plusieurs formes, en fonction des cas :
 
-#### 
+#### •
 
 : un contrôle à partir de la transmission des comptes de
 
 .
 
- La vérification générale : un contrôle sur site, par le service
+• La vérification générale : un contrôle sur site, par le service
 
 ise par
 
 les trois années non encore couvertes par la prescription.
 
- La vérification ponctuelle : une vérification sur des années spécifiques ou pour un seul impôt.
+• La vérification ponctuelle : une vérification sur des années spécifiques ou pour un seul impôt.
 
- La vérification simple : une procédure simplifiée utilisée pour les petites entreprises et les bénéfices non commerciaux.
+• La vérification simple : une procédure simplifiée utilisée pour les petites entreprises et les bénéfices non commerciaux.
 
 Cette étude fait
 
@@ -539,19 +539,19 @@ représentative des montants considérés.
 
 Plusieurs éléments rendent complexe xtrapolation des contrôles fiscaux pour estimer le manque à gagner.
 
- Il existe un biais de sélection : pour utiliser de manière optimale les moyens dont ils disposent, les services de la DGFIP ne sélectionnent pas les entreprises de façon aléatoire mais ciblent celles jugées
+• Il existe un biais de sélection : pour utiliser de manière optimale les moyens dont ils disposent, les services de la DGFIP ne sélectionnent pas les entreprises de façon aléatoire mais ciblent celles jugées
 
 A cause de ce biais de sélection
 
 risque de conduire à une surestimation de la fraude entreprises sont potentiellement aussi fraudeuses que celles ciblées par les contrôles).
 
-####  Il existe un biais de détection : la détection des
+#### • Il existe un biais de détection : la détection des
 
 informations externes et de la connaissance des notamment le cas pour les contrôles sur pièces, durant lesquels les services ont accès à moins
 
 . A cause de ce biais, une extrapolation des contrôles fiscaux conduit à une sous-estimation de la fraude.
 
- Enfin, les données sont plus ou moins exhaustives en fonction du type de dossier ; en particulier, les services de contrôle peuvent avoir tendance à ne pas renseigner les CSP sans irrégularités, pour gagner du temps.
+• Enfin, les données sont plus ou moins exhaustives en fonction du type de dossier ; en particulier, les services de contrôle peuvent avoir tendance à ne pas renseigner les CSP sans irrégularités, pour gagner du temps.
 
 afin de fournir un minorant de la fraude fiscale. Comme Quantin & Welter-Médée (2022), elle techniques
 

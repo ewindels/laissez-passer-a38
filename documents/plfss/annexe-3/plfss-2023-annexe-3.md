@@ -417,13 +417,13 @@ Tableau 6 ● Passif (en M€)
 
 L’actif du bilan s’établit au total à 179,2 Md€ à fin 2021 contre 177,0 Md€ à fin 2020 (+ 1,2%). Son évolution est marquée par l’augmentation de l’actif circulant (108,0 Md€ à fin 2021, soit + 6,4 Md€) qui reflète le niveau élevé des créances et produits à recevoir au titre des prélèvements sociaux, en lien avec le rebond de l’activité. A l’inverse, l’actif financier diminue (63,9 Md€ à fin 2021, soit - 4,2 Md€) du fait du recul des encours bancaires et des créances liées aux instruments financiers de la CADES. L’actif immobilisé, pour sa part, reste stable.
 
-######  Les immobilisations
+###### • Les immobilisations
 
 Les immobilisations non financières (5,2 Md€) sont constituées d’immeubles, de matériel de bureau et de logiciels acquis ou développés en interne. Elles sont amorties à hauteur de 60% environ de leur valeur brute.
 
 Les prêts et dépôts de garantie (1,3 Md€) comprennent pour l’essentiel des prêts à des structures collectives (établissements médico-sociaux, crèches…) dans le cadre de l’action sociale des caisses. Leur niveau est stable par rapport à 2020, de même que celui des avances et prêts accordés à des organismes de la sphère sociale (0,8 Md€) qui retracent principalement le financement par la CNAM des établissements de l’assurance maladie (UGECAM, 655 M€) et des unions immobilières (UIOSS, 84 M€).
 
-######  L’actif financier
+###### • L’actif financier
 
 Les actifs financiers s’élèvent à 63,9 Md€ fin 2021 et représentent environ 35% du total de l’actif. Ils sont constitués pour l’essentiel de valeurs mobilières et de titres de placement (39,1 Md€) et des encours de trésorerie disponibles (24,3 Md€). Leur diminution par rapport à 2020 (- 4,2 Md€ au global, soit - 6%) est notamment liée au niveau moins élevé d’encours bancaires de la CADES (- 2,9 Md€).
 
@@ -445,7 +445,7 @@ Enfin, les actifs financiers incluent des créances nettes au titre des instrume
 <!-- entete-page: Les comptes de l’exercice 2021 -->
 <!-- pied-page: 16 • PLFSS 2023 - Annexe 3 -->
 
-######  L’actif circulant
+###### • L’actif circulant
 
 Avec une valeur nette de 108,0 Md€ au 31 décembre 2021, l’actif circulant (voir tableau 7) représente 60% du total de l’actif, dont il explique l’essentiel de l’augmentation à fin 2021.
 
@@ -505,7 +505,7 @@ Dans un second temps, des versements à compter de 2021 ont vocation à financer
 
 Fin 2021, les montants transférés à la CADES depuis sa création, au titre de la reprise des déficits des régimes de sécurité sociale ou bien du financement de dotations de l’assurance maladie destinées aux établissements de santé (voir encadré 3), s’élevaient à 320,5 Md€, dont 205,3 Md€ ont été amortis à cette date.
 
-######  Les fonds propres
+###### • Les fonds propres
 
 Les fonds propres, négatifs à hauteur de 93,5 Md€ au 31 décembre 2021 (contre 86,7 Md€ à fin 2020), représentent le passif net des régimes de base. Ils retracent :
 
@@ -579,7 +579,7 @@ Source : DSS / MCP
 
 * Ce versement, qui réduit les fonds propres du FRR, est enregistré en produits dans les comptes de la CADES.
 
-######  Les provisions
+###### • Les provisions
 
 Les provisions (21,4 Md€) ont pour principal objet de rattacher au résultat de l’exercice les prestations sociales dues au titre de cet exercice. Leur évaluation fait l’objet d’une estimation statistique en l’absence de pièces justificatives ou d’éléments d’information suffisants, à la clôture de l’exercice, pour les enregistrer en dettes certaines. Elles concernent pour l’essentiel les prestations maladie (soins exécutés en N mais qui ne sont présentés au remboursement qu’en début d’année suivante) ainsi que les provisions visant à couvrir les risques liés aux contestations et réclamations portant sur l’activité de recouvrement.
 
@@ -589,7 +589,7 @@ Le poste est relativement stable par rapport à fin 2020 (+ 0,1 Md€ en retrait
 <!-- entete-page: Les comptes de l’exercice 2021 -->
 <!-- pied-page: PLFSS 2023 - Annexe 3 • 21 -->
 
-######  Le passif financier
+###### • Le passif financier
 
 Le passif financier s’élève à 179,2 Md€ au 31 décembre 2021, niveau proche de celui très élevé atteint fin 2020 (178,8 Md€, après une augmentation de 46,3 Md€, soit + 35%, entre 2019 et 2020).
 
@@ -601,7 +601,7 @@ L’endettement financier brut de l’ACOSS recule de 18,6 Md€ à fin 2021 (44
 
 L’endettement brut des régimes de base autres que le régime général ressort à 4,2 Md€ fin 2021, en diminution de 1,5 Md€ par rapport à 2020. Il se compose essentiellement d’une dette de 4,1 Md€ de la Caisse de réserve des employés de la Banque de France envers la Banque de France, qui constitue la contrepartie, au passif du bilan de la caisse, des actifs représentatifs de la réserve spéciale pour les retraites de la banque de France qui lui ont été transférés en 2018. Cette dette ressort en baisse de 1,2 Md€ en raison du prélèvement effectué en 2021 sur la réserve spéciale afin de financer le paiement des pensions réglementaires non couvertes par les revenus des portefeuilles titres (- 0,4 Md€, en contrepartie la caisse a constaté un produit de contribution publique au compte de résultat de l’exercice 2021) ainsi que du remboursement d’une partie de l’avance accordée par la Banque de France (- 0,7 Md€).
 
-######  Le passif circulant
+###### • Le passif circulant
 
 Le passif circulant (voir tableau 7) s’élève à 72,0 Md€ (+ 7,9 Md€ par rapport à fin 2020). Il représente 40% du passif.
 
@@ -3134,13 +3134,13 @@ Source : ACOSS/DSS
 
 En plus du régime général, l’article 14 du projet de loi prévoit d’autoriser quatre régimes obligatoires de base à recourir à des ressources non permanentes en 2023 :
 
- la Caisse centrale de la mutualité sociale agricole (CCMSA) qui gère les régimes des exploitants et des salariés agricoles ;
+− la Caisse centrale de la mutualité sociale agricole (CCMSA) qui gère les régimes des exploitants et des salariés agricoles ;
 
- la Caisse autonome de sécurité sociale dans les mines (CANSSM) ;
+− la Caisse autonome de sécurité sociale dans les mines (CANSSM) ;
 
- la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) qui concerne le régime spécial du personnel de la société nationale ;
+− la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) qui concerne le régime spécial du personnel de la société nationale ;
 
- la Caisse nationale de retraites des agents des collectivités locales (CNRACL) qui gère le régime spécial de retraite des agents des collectivités locales et des agents de la fonction publique hospitalière.
+− la Caisse nationale de retraites des agents des collectivités locales (CNRACL) qui gère le régime spécial de retraite des agents des collectivités locales et des agents de la fonction publique hospitalière.
 
 Le montant cumulé des autorisations d’emprunt octroyées à ces cinq régimes est de 8,85 Md€ pour 2023 contre 5,9 Md€ pour 2022 pour des plafonds compris entre 350 M€ et 7 500 M€.
 

@@ -674,15 +674,15 @@ Tableau n° 5 :  évolution de certaines dépenses de fonctionnement (en M€)
 
 |  |  | 2023 | 2024 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Déplacements | 1,3 | 1,2 | - 3 % |  |
-| › Programme 164 | Enquêtes, études12 | 0,3 | 0,7 | \+ 140 % |  |
+|  | Déplacements | 1,3 | 1,2 | - 3 % | ↘ |
+| › Programme 164 | Enquêtes, études12 | 0,3 | 0,7 | \+ 140 % | ↗ |
 |  | Systèmes d’information | 0,8 | 0,8 | = | = |
-|  | Frais de justice | 12,0 | 13,0 | \+ 8% |  |
-| › Programme 165 | Déplacements | 2,1 | 2,3 | \+ 11 % |  |
-|  | Systèmes d’information | 2,2 | 2,5 | \+ 14 % |  |
-|  | Déplacements | 1,9 | 1,2 | - 58 % |  |
-| › Programme 126 | Participation citoyenne | 3,8 | 1,1 | - 71 % |  |
-|  | Restauration | 1,3 | 1,0 | - 23 % |  |
+|  | Frais de justice | 12,0 | 13,0 | \+ 8% | ↗ |
+| › Programme 165 | Déplacements | 2,1 | 2,3 | \+ 11 % | ↗ |
+|  | Systèmes d’information | 2,2 | 2,5 | \+ 14 % | ↗ |
+|  | Déplacements | 1,9 | 1,2 | - 58 % | ↘ |
+| › Programme 126 | Participation citoyenne | 3,8 | 1,1 | - 71 % | ↘ |
+|  | Restauration | 1,3 | 1,0 | - 23 % | ↘ |
 <!-- /tableau -->
 
 <!-- p. 28 -->

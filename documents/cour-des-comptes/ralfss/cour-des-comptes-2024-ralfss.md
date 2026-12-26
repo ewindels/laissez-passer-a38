@@ -1404,7 +1404,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes pour la plupart des autres régimes et pour le FSV52).
 
-
+⁂
 
 En application de l’article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2023 établis par la DSS, qui seront soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité et sociale pour l’année 2023.
 
@@ -1434,7 +1434,7 @@ Cette opinion affecte l’appréciation qui peut être portée sur la ligne « f
 
 Dans ses opinions sur les comptes des autres branches du régime général de sécurité sociale, la Cour a constaté des anomalies comptables de moindre importance, ainsi que des insuffisances d’éléments probants à l’appui des montants comptabilisés dues à l’insuffisante capacité des dispositifs de contrôle interne à prévenir ou à détecter les erreurs d’attribution et de calcul des prestations sociales.
 
-
+⁂
 
 [^53]: 53 Voir Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2023, mai 2024.
 
@@ -1640,7 +1640,7 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
 
-
+⁂
 
 En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau de situation patrimoniale au 31 décembre 2023 établi par la DSS, qui figurera dans le rapport soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité sociale pour 2023, ainsi que sur les éléments d’information qui lui ont été transmis.
 

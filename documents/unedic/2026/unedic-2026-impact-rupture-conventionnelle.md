@@ -89,11 +89,11 @@ ACCOMPAGNEMENT
 
 Comme pour l’ensemble des demandeurs d’emploi inscrit à France Travail, dans les 30 jours suivants l'inscription, un contrat d’engagement est signé entre France Travail (ou autre organisme référent) et l’allocataire.
 
- Au plus tard à 4 mois d’indemnisation, France Travail identifie les demandeurs d'emploi ayant besoin d'une remobilisation (ex. : peu d’actes de recherche d’emploi, manque d’assiduité aux différents entretiens et ateliers proposés par l’opérateur).
+➢ Au plus tard à 4 mois d’indemnisation, France Travail identifie les demandeurs d'emploi ayant besoin d'une remobilisation (ex. : peu d’actes de recherche d’emploi, manque d’assiduité aux différents entretiens et ateliers proposés par l’opérateur).
 
-Au besoin, un entretien est réalisé avec le conseiller recherche d’emploi pour mettre en place des actions de remobilisation, en vue de relancer sa recherche d’emploi.
+➔Au besoin, un entretien est réalisé avec le conseiller recherche d’emploi pour mettre en place des actions de remobilisation, en vue de relancer sa recherche d’emploi.
 
- Au plus tard à 7 mois d’indemnisation, un premier bilan sur les avancées du demandeur d’emploi est effectué afin d’adapter si nécessaire les modalités d’accompagnement.
+➢ Au plus tard à 7 mois d’indemnisation, un premier bilan sur les avancées du demandeur d’emploi est effectué afin d’adapter si nécessaire les modalités d’accompagnement.
 
 4 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
@@ -108,19 +108,19 @@ Pour les allocataires âgés de 55 ans ou plus (au moment de la fin de contrat d
 
 Une prolongation de la durée d’indemnisation est possible, sous certaines conditions, et permet d’atteindre la durée de droit maximale sans application du plafond.
 
-L’allocataire est informé de cette possibilité par courrier 60 jours avant l’atteinte du plafond.
+▪L’allocataire est informé de cette possibilité par courrier 60 jours avant l’atteinte du plafond.
 
-L’allocataire dépose sa demande à compter de l’information donnée jusqu’à 30 jours après l’atteinte du
+▪L’allocataire dépose sa demande à compter de l’information donnée jusqu’à 30 jours après l’atteinte du
 
 plafond.
 
 ## Le conseiller France Travail en charge de l’accompagnement examine la demande de prolongation.
 
-Il apprécie les démarches effectives réalisées par le demandeur d’emploi pour retrouver un emploi.
+▪Il apprécie les démarches effectives réalisées par le demandeur d’emploi pour retrouver un emploi.
 
 En cas de refus par France Travail, l’allocataire a la possibilité de saisir l’instance paritaire dans les 30 jours à compter de la notification de refus de France Travail.
 
-L’instance paritaire prendra notamment en compte les éléments attestant des démarches de reprise d’activité,
+▪L’instance paritaire prendra notamment en compte les éléments attestant des démarches de reprise d’activité,
 
 les éventuelles périodes d’emploi et actions de formation ainsi que les obstacles rencontrés dans la mise en œuvre du projet professionnel.
 
@@ -145,9 +145,9 @@ Les estimations sont ensuite recalées sur les prévisions financières de juin 
 
 Des hypothèses sur le recours à la possibilité de prolongement seniors sont nécessaires pour estimer l’impact de la mesure. Il dépendra en effet du recours plus ou moins important des séniors au prolongement de droit qui est possible sous certaines conditions et qui ne peut pas être anticipé à ce stade. C’est pourquoi nous formulons deux hypothèses :
 
-- Hypothèse d’aucun prolongement seniors (impact maximal)  borne « haute »
+- Hypothèse d’aucun prolongement seniors (impact maximal) → borne « haute »
 
-- Hypothèse de recours total au prolongement seniors (impact minimal)  borne « basse »
+- Hypothèse de recours total au prolongement seniors (impact minimal) → borne « basse »
 
 D’où la présentation des résultats à l’aide d’intervalles de confiance.
 
@@ -166,7 +166,7 @@ Le simulateur, permet d’estimer les effets de changements simultanés, c’est
 
 LA SIMULATION AVEC TELEMAC
 
-Pour en savoir plus sur le simulateur : Unédic.org
+→Pour en savoir plus sur le simulateur : Unédic.org
 
 7 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
@@ -179,9 +179,9 @@ PROFILS CONCERNÉS
 
 Les personnes impactées par la réduction de la durée des droits sont les allocataires indemnisés après une rupture conventionnelle à la suite d’un contrat long et qui ont consommé une part importante de leur droit (plus de 15 mois pour les moins de 55 ans).
 
-##  Environ la moitié des personnes qui ouvrent un droit à la suite d’une rupture conventionnelle seraient impactées via une diminution du nombre de jours indemnisés dans les 5 ans qui suivent. Pour plus de la moitié d’entre eux, la diminution du nombre de jours indemnisés est de 3 mois.
+## → Environ la moitié des personnes qui ouvrent un droit à la suite d’une rupture conventionnelle seraient impactées via une diminution du nombre de jours indemnisés dans les 5 ans qui suivent. Pour plus de la moitié d’entre eux, la diminution du nombre de jours indemnisés est de 3 mois.
 
-##  Cela représente un peu moins de 10 % de l’ensemble des allocataires qui ouvriront un droit à l’assurance chômage.
+## → Cela représente un peu moins de 10 % de l’ensemble des allocataires qui ouvriront un droit à l’assurance chômage.
 
 S’agissant des seniors, l’impact sur eux dépend du recours  au prolongement et donc de la part de droits prolongés ou non à la suite de l’examen prévu au 12e mois.
 
@@ -225,11 +225,11 @@ L’impact financier dépendra des modalités du recours au prolongement des sé
 
 Effets de la mesure
 
-En régime de croisière, entre 35 000 à 45 000 allocataires seraient indemnisés en moins chaque mois soit une diminution de 7 % à
+▪En régime de croisière, entre 35 000 à 45 000 allocataires seraient indemnisés en moins chaque mois soit une diminution de 7 % à
 
 9 % du nombre d’allocataires indemnisés en RCI.
 
-Le régime de croisière serait atteint la 5e année avec des effets significatifs à partir de 2028.
+▪Le régime de croisière serait atteint la 5e année avec des effets significatifs à partir de 2028.
 
 TABLEAU 3 - ESTIMATION DES EFFETS FINANCIERS ET DE LEUR MONTÉE EN CHARGE, HORS EFFETS DE COMPORTEMENT AUTRES QUE LE RECOURS AU
 
@@ -238,8 +238,8 @@ PROLONGEMENT, EN MILLIONS D’EUROS
 
 | Année | 2026 (à compter du 1er septembre) | 2027 | 2028 | 2029 | Régime de croisière |
 | --- | --- | --- | --- | --- | --- |
-| Hypothèse d’aucun prolongement seniors  borne haute (impact maximal) | < 5 M€ | - 50 M€ | - 500 M€ | - 830 M€ | - 900 M€ |
-| › Hypothèse de recours total au prolongement seniors  borne basse (impact minimal) | < 5 M€ | - 50 M€ | - 450 M€ | - 670 M€ | - 730 M€ |
+| Hypothèse d’aucun prolongement seniors → borne haute (impact maximal) | < 5 M€ | - 50 M€ | - 500 M€ | - 830 M€ | - 900 M€ |
+| › Hypothèse de recours total au prolongement seniors → borne basse (impact minimal) | < 5 M€ | - 50 M€ | - 450 M€ | - 670 M€ | - 730 M€ |
 <!-- /tableau -->
 
 Source : Unédic, TELEMAC Champ : allocataires de l'Assurance chômage, France entière hors Mayotte, hors intermittents du spectacle
@@ -255,13 +255,13 @@ EFFET EMPLOI ?
 
 # Pas de consensus économique sur l’effet emploi total
 
-## Il existe un consensus scientifique dans la littérature internationale sur le fait que la baisse de la durée de droit se traduit par une réduction de la durée passée au chômage des personnes concernées.
+## ▪Il existe un consensus scientifique dans la littérature internationale sur le fait que la baisse de la durée de droit se traduit par une réduction de la durée passée au chômage des personnes concernées.
 
 - Les résultats sont cependant très variés selon les pays et les méthodes utilisées par les chercheurs : pour la France, les élasticités de la durée du droit sur la durée de chômage indemnisé, estimées sur des données d’avant 2012, sont comprises entre 0,1 et 0,6.
 
-L’effet sur la qualité de l’emploi repris ne fait en revanche pas consensus dans la littérature économique.
+▪L’effet sur la qualité de l’emploi repris ne fait en revanche pas consensus dans la littérature économique.
 
-L’effet sur l’emploi total ne fait pas non plus consensus.
+▪L’effet sur l’emploi total ne fait pas non plus consensus.
 
 Que certains allocataires restent moins longtemps indemnisés ne signifie pas nécessairement une augmentation du nombre total de personnes en emploi. Il peut exister des effets de « congestion » i.e. une réduction de la durée passée au chômage des impactés peut traduire un simple effet « file d’attente » (les personnes impactées reprennent un emploi à la place d’autres demandeurs d’emploi) ou une création nette d’emploi (les personnes impactées accèdent à des emplois qui n’auraient pas été pourvus sinon). Ces effets sont difficilement estimables.
 

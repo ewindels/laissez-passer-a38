@@ -1539,7 +1539,7 @@ Cette opinion affecte l’appréciation qui peut être portée sur la ligne « f
 
 Dans ses opinions sur les comptes des autres branches du régime général de sécurité sociale, la Cour a constaté des anomalies comptables de moindre importance, ainsi que des insuffisances d’éléments probants à l’appui des montants comptabilisés dues à l’insuffisante capacité des dispositifs de contrôle interne à prévenir ou à détecter les erreurs d’attribution et de calcul des prestations sociales.
 
-
+⁂
 
 ###### La certification des comptes
 

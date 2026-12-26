@@ -1140,33 +1140,33 @@ ER
 
 ### Article 1er
 
-# 
+# 1
 
 ### I. – Le code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° L’article L. 123-9-1 est abrogé ;
 
-# 
+# 3
 
 ### 2° Au chapitre III du titre II du livre Ier, il est ajouté une quatrième section ainsi rédigée :
 
-#  
+# 4 5
 
 ### « Section 4
 
 ### « Des formalités administratives des entreprises
 
-# 
+# 6
 
 « Art. L. 123-32. – Les dispositions de la présente section sont applicables aux relations entre, d’une part, les entreprises et, d’autre part, les administrations de l’État, les établissements publics de l’État à caractère administratif, les collectivités locales, leurs groupements et leurs établissements publics à caractère administratif, les personnes privées chargées d’un service public administratif, les organismes gérant des régimes de protection sociale relevant du code de la sécurité sociale et du code rural et de la pêche maritime ou mentionnés aux articles L. 3141-32 et L. 5427-1 du code du travail et les organismes chargés de la tenue d’un registre de publicité légale, y compris les greffes.
 
-# 
+# 7
 
 ### « Toutefois, elles ne sont pas applicables aux relations entre les entreprises et les ordres professionnels, sauf pour l’application du dernier alinéa de l’article L. 123-33.
 
-# 
+# 8
 
 « Art. L. 123-33. – À l’exception des procédures et formalités nécessaires à l’accès aux activités réglementées et à l’exercice de celles-ci, toute entreprise se conforme à l’obligation de déclarer sa création, la modification de sa situation ou la cessation de ses activités auprès d’une administration, d’une personne ou d’un organisme mentionnés à l’article
 
@@ -1175,43 +1175,43 @@ ER
 
 ### L. 123-32 par le dépôt d’un seul dossier comportant les déclarations qu’elle est tenue d’effectuer.
 
-# 
+# 9
 
 « Ce dossier est déposé par voie électronique auprès d’un organisme unique désigné à cet effet. Ce dépôt vaut déclaration dès lors qu’il est régulier et complet au regard des règles applicables aux formalités à accomplir auprès des destinataires concernés.
 
-# 
+# 10
 
 « Tout prestataire de services entrant dans le champ d’application de la directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur peut accomplir par voie électronique l’ensemble des procédures et formalités nécessaires à l’accès à son activité et à l’exercice de celle-ci auprès de l’organisme unique mentionné au deuxième alinéa.
 
-# 
+# 11
 
 « Un décret en Conseil d’État désigne l’organisme unique mentionné ci-dessus, définit les conditions du dépôt du dossier et précise les modalités de vérification de ce dernier ainsi que les conditions d’application de l’alinéa précédent.
 
-# 
+# 12
 
 « Art. L. 123-34. – Dans ses relations avec les administrations, personnes ou organismes mentionnés à l’article L. 123-32, une entreprise ne peut être tenue d’indiquer un numéro d’identification autre que le numéro unique attribué dans des conditions fixées par décret. Un identifiant spécifique peut être utilisé à titre complémentaire, notamment pour certaines activités soumises à déclaration ou autorisation préalables, dans des conditions fixées par décret.
 
-# 
+# 13
 
 ### « L’entreprise ne peut être tenue de mentionner un autre numéro dans ses papiers d’affaires tels que factures, notes de commandes, tarifs, documents publicitaires et récépissés concernant ses activités.
 
-# 
+# 14
 
 ### « Art. L. 123-35. – Lorsqu’ils sont transmis par voie électronique, les documents comptables sont déposés selon des modalités fixées par décret en Conseil d’État. » ;
 
-# 
+# 15
 
 ### 3° À l’article L. 711-3 :
 
-# 
+# 16
 
 ### a) Le 1° est abrogé ;
 
-# 
+# 17
 
 ### b) Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 18
 
 ### « Dans des conditions fixées par décret en Conseil d’État, les chambres de commerce et d’industrie territoriales et départementales d’Ile-de-France
 
@@ -1220,39 +1220,39 @@ ER
 
 reçoivent de l’organisme unique mentionné au deuxième alinéa de l’article L. 123-33 les informations nécessaires à l’exercice de leurs missions et permettant notamment d’identifier et d’entrer en contact avec les entreprises de leur circonscription. Les chambres de commerce et d’industrie territoriales et départementales d’Ile-de-France peuvent communiquer à tout intéressé, à titre gratuit ou onéreux, des listes d’entreprises d’un même type ou d’un même secteur d’activité. Toutefois, elles ne peuvent communiquer à titre gratuit ou onéreux des informations individuelles portant sur ces entreprises. »
 
-# 
+# 19
 
 ### II. – Le livre des procédures fiscales est ainsi modifié :
 
-# 
+# 20
 
 1° Au deuxième alinéa de l’article L. 16-0 BA, les mots : « un centre de formalité des entreprises ou au greffe du tribunal de commerce » sont remplacés par les mots : « l’organisme mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce » ;
 
-# 
+# 21
 
 2° Au deuxième alinéa des articles L. 169, L. 174 et L. 176, les mots : « un centre de formalités des entreprises ou au greffe du tribunal de commerce » sont remplacés par les mots : « l’organisme mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce ».
 
-# 
+# 22
 
 ### III. – Le code rural et de la pêche maritime est ainsi modifié :
 
-# 
+# 23
 
 ### 1° À l’article L. 214-6-2 :
 
-# 
+# 24
 
 a) Au I, les mots : « s’immatriculer dans les conditions prévues à l’article L. 311-2-1 et de se conformer » sont remplacés par les mots : « se conformer à l’obligation de déclaration mentionnée au premier alinéa de l’article L. 123-33 du code de commerce et » ;
 
-# 
+# 25
 
 ### b) Au III, les mots : « l’immatriculation prévue au premier alinéa du présent article » sont remplacés par les mots : « l’obligation mentionnée au I » ;
 
-# 
+# 26
 
 2° Au quatrième alinéa de l’article L. 214-8-1, les mots : » le numéro d’immatriculation prévu au I de l’article L. 214-6-2 et à l’article L. 214-6-3 » sont remplacés par les mots : « le numéro d’identification mentionné à l’article L. 123-34 du code de commerce » ;
 
-# 
+# 27
 
 ### 3° Au troisième alinéa de l’article L. 215-10, les mots : « à l’immatriculation prévue aux articles L. 214-6-2 et L. 214-6-3 » sont remplacés par les mots : « aux formalités de déclaration mentionnées à
 
@@ -1261,55 +1261,55 @@ a) Au I, les mots : « s’immatriculer dans les conditions prévues à l’arti
 
 l’article L. 214-6-2 et d’immatriculation mentionnées à l’article L. 214-6-3 » ;
 
-# 
+# 28
 
 ### 4° À l’article L. 311-2 :
 
-# 
+# 29
 
 a) Au quatrième alinéa, les mots : « les centres de formalités des entreprises des chambres d’agriculture » sont remplacés par les mots : « l’organisme unique mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce » et la quatrième phrase est supprimée ;
 
-# 
+# 30
 
 ### b) Au septième alinéa, les mots : « du centre de formalités des entreprises » sont supprimés ;
 
-# 
+# 31
 
 ### 4° L’article L. 311-2-1 est abrogé ;
 
-# 
+# 32
 
 ### 5° Au premier alinéa de l’article L. 311-3, les mots : « au centre de formalités des entreprises de » sont remplacés par le mot : « à » ;
 
-# 
+# 33
 
 ### 6° Au premier alinéa de l’article L. 331-5, les mots : « dans les centres de formalités des entreprises tenus par les chambres d’agriculture, » sont supprimés ;
 
-# 
+# 34
 
 ### 7° Le 2° de l’article L. 511-4 est remplacé par les dispositions suivantes :
 
-# 
+# 35
 
 ### « 2° Assure une mission d’appui, d’accompagnement et de conseil auprès des personnes exerçant des activités agricoles ; ».
 
-# 
+# 36
 
 ### IV. – Le code de la sécurité intérieure est ainsi modifié :
 
-# 
+# 37
 
 ### 1° À l’article L. 622-1 :
 
-# 
+# 38
 
 a) Au 1°, les mots : « immatriculées auprès de l’organisme mentionné par le deuxième alinéa de l’article 2 de la loi n° 94-126 du 11 février 1994 relative à l’initiative et à l’entreprise individuelle » sont remplacés par les mots : « ayant satisfait à l’obligation de déclarer la création de leur activité mentionnée au premier alinéa de l’article L. 123-33 du code de commerce » ;
 
-# 
+# 39
 
 ### b) Au 2°, les mots : « non immatriculées auprès de l’organisme mentionné par le deuxième alinéa de l’article 2 de la loi n° 94-126 du 11 février 1994 précitée, » sont supprimés ;
 
-# 
+# 40
 
 ### 2° Au 1° de l’article L. 624-1, les mots : « être immatriculé auprès de l’organisme mentionné au deuxième alinéa de l’article 2 de la loi n° 94-126
 
@@ -1318,41 +1318,41 @@ a) Au 1°, les mots : « immatriculées auprès de l’organisme mentionné par 
 
 du 11 février 1994 relative à l’initiative ou à l’entreprise individuelle » sont remplacés par les mots : « avoir satisfait à l’obligation de déclarer la création de son activité mentionnée au premier alinéa de l’article L. 123-33 du code de commerce ».
 
-# 
+# 41
 
 ### V. – Le code de la sécurité sociale est ainsi modifié :
 
-# 
+# 42
 
 1° Au cinquième alinéa de l’article L. 381-1, les mots : « la radiation du travailleur non salarié du centre de formalités des entreprises dont il relève » sont remplacés par les mots : « la déclaration de la cessation d’activité auprès de l’organisme unique mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce ou à la radiation prévue à l’article L. 613-4 » ;
 
-# 
+# 43
 
 ### 2° Le V de l’article L. 613-5 est abrogé ;
 
-# 
+# 44
 
 3° Au premier alinéa de l’article L. 613-6, les mots : « du centre de formalités des entreprises compétent conformément aux dispositions du code de commerce » sont remplacés par les mots : « de l’organisme unique mentionné au deuxième alinéa de l’article L. 123-33 du code de commerce ».
 
 ### VI. – Le titre Ier de la loi n° 94-126 du 11 février 1994 relative à l’initiative et à l’entreprise individuelle est abrogé.
 
-# 
+# 45
 
-# 
+# 46
 
 ### VII. – L’article 19-1 de la loi n° 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l’artisanat est abrogé.
 
-# 
+# 47
 
 ### VIII. – Le présent article entre en vigueur le 1er janvier 2021.
 
 ### Article 2
 
-# 
+# 1
 
 I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé, à des fins de simplification des démarches des entreprises, de réduction des coûts et d’amélioration de l’accès aux informations relatives à la vie des affaires, à prendre par ordonnance dans un délai de vingt-quatre mois à compter de la publication de la présente loi les dispositions relevant du domaine de la loi permettant :
 
-# 
+# 2
 
 1° De créer un registre général dématérialisé des entreprises ayant pour objet la centralisation et la diffusion des informations concernant ces entreprises et de déterminer le régime juridique applicable à ce registre. Celui-ci se substitue à tout ou partie des répertoires et registres nationaux
 
@@ -1361,461 +1361,461 @@ I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gou
 
 ### d’entreprises existants, sans remettre en cause les attributions des officiers publics et ministériels ;
 
-# 
+# 3
 
 2° De simplifier les obligations déclaratives des personnes immatriculées dans les registres et répertoires existants et les modalités de contrôle des informations déclarées ;
 
-# 
+# 4
 
 3° D’apporter les modifications, clarifications et mises en cohérence liées aux mesures prises aux 1° et 2° dans les codes et lois, notamment dans le code de commerce, le code de la propriété intellectuelle et la loi n° 96-603 du 5 juillet 1996 relative à la promotion du commerce et de l’artisanat ;
 
-# 
+# 5
 
 4° De rendre applicables en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, avec les adaptations nécessaires, les articles du code de commerce, du code de la propriété intellectuelle et, le cas échéant, d’autres codes et lois, dans leur rédaction résultant des dispositions prévues aux 1° à 3°, pour ceux qui relèvent de la compétence de l’État dans ces collectivités, et procéder aux adaptations nécessaires de ces articles en ce qui concerne les départements de Moselle, du Haut-Rhin, du Bas-Rhin et de Mayotte ainsi que les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 6
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 ### Article 3
 
-# 
+# 1
 
 I. – La loi n° 55-4 du 4 janvier 1955 concernant les annonces judiciaires et légales est modifiée conformément aux II à V ci-après.
 
-# 
+# 2
 
 ### II. – L’article 1er est ainsi modifié :
 
-# 
+# 3
 
 1° Au premier alinéa, les mots : « l’un des journaux » sont remplacés par les mots : « une publication de presse ou un service de presse en ligne, au sens de l’article 1er de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse » ;
 
-# 
+# 4
 
 2° Au second alinéa, les mots : « À compter du 1er janvier 2013, l’impression » sont remplacés par les mots : « L’insertion », le mot : « publiées » est supprimé et le mot : « journaux » est remplacé par les mots : « publications de presse ou les services de presse en ligne ».
 
 <!-- p. 87 -->
 <!-- entete-page: – 87 – -->
 
-# 
+# 5
 
 ### III. – L’article 2 est ainsi modifié :
 
-# 
+# 6
 
 1° Au premier alinéa, les mots : « Tous les journaux » sont remplacés par les mots : «  Les publications de presse et services de presse en ligne » et les mots : « , inscrits à la commission paritaire des publications et agences de presse, et ne consacrant pas en conséquence à la publicité plus des deux tiers de leur surface et justifiant une vente effective par abonnements, dépositaires ou vendeurs, » sont supprimés ;
 
-# 
+# 7
 
 ### 2° Avant le 1°, sont insérés deux alinéas ainsi rédigés :
 
-# 
+# 8
 
 ### « 1° Être inscrits à la commission paritaire des publications et agences de presse ;
 
-# 
+# 9
 
 ### « 2° Ne pas avoir pour objet principal la diffusion de messages publicitaires ou d’annonces. Un décret précise les conditions dans lesquelles ce critère est apprécié ; »
 
-# 
+# 10
 
 ### 3° Au 1°, devenu le 3°, le mot : « Paraître » est remplacé par les mots : « Être édité » et les mots : « au moins une fois par semaine » sont supprimés ;
 
-# 
+# 11
 
 4° Au 2°, devenu le 4°, les mots : « Être publiés dans le département ou comporter pour le département une édition » sont remplacés par les mots : « Comporter un volume substantiel d’informations originales dédiées au département et renouvelées sur une base » ;
 
-# 
+# 12
 
 ### 5° Au 3°, devenu le 5°, avant le mot : « Justifier » sont insérés les mots : « Pour les publications imprimées : » et les mots : « ou de ses arrondissements » sont supprimés ;
 
-# 
+# 13
 
 ### 6° Après le 3°, devenu le 5°, il est inséré un 6° ainsi rédigé :
 
-# 
+# 14
 
 ### « 6° Pour les services de presse en ligne : justifier d’une audience atteignant le minimum fixé par décret, en fonction de l’importance de la population du département ; »
 
-# 
+# 15
 
 7° Au cinquième alinéa, devenu le huitième alinéa, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » et les mots : « soit dans tout le département, soit dans un ou plusieurs de ses arrondissements » sont remplacés par les mots : « dans le département » ;
 
 <!-- p. 88 -->
 <!-- entete-page: – 88 – -->
 
-# 
+# 16
 
 ### 8° Au sixième alinéa, devenu le neuvième alinéa, les mots : « Les journaux et publications doivent s’engager, dans leur demande, à publier » sont remplacés par les mots : « Ils publient ».
 
-# 
+# 17
 
 ### IV. – L’article 3 est ainsi modifié :
 
-# 
+# 18
 
 ### 1° À la première phrase du premier alinéa, les mots : « prix de la ligne d’annonces » sont remplacés par les mots : « tarif des annonces, forfaitaire ou calculé en fonction du nombre de caractères ou de lignes, » ;
 
-# 
+# 19
 
 2° À la seconde phrase du premier alinéa, le mot : « prix » est remplacé par les mots : «  tarif, commun aux publications de presse et aux services de presse en ligne », les mots : «  de publication » sont remplacés par le mot : « pertinents », après mot : « tend » est inséré le mot : « progressivement », le mot : « progressivement » est supprimé et la fin de la phrase est complétée par les mots : « et intégrer les économies rendues possibles par la numérisation » ;
 
-# 
+# 20
 
 ### 3° Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 21
 
 « Les ministres chargés de la communication et de l’économie, pour l’application du présent article, peuvent recueillir toute donnée utile auprès des entreprises éditrices de publications habilitées à publier des annonces judiciaires et légales ou des organisations professionnelles les représentant ». ;
 
-# 
+# 22
 
 ### 4° La dernière phrase du deuxième alinéa est complétée par les dispositions suivantes :
 
-# 
+# 23
 
 ### « ou par rapport au tarif forfaitaire, le cas échéant ».
 
-# 
+# 24
 
 ### V. – L’article 6 est ainsi modifié :
 
-# 
+# 25
 
 ### 1° Le I est ainsi modifié :
 
-# 
+# 26
 
 ### a) Au premier alinéa, après les mots : « de la présente loi » sont insérés les mots : « dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 27
 
 ### b) Le deuxième alinéa est complété par les dispositions suivantes :
 
-# 
+# 28
 
 ### « dans sa rédaction résultant de la loi n° du » ;
 
-# 
+# 29
 
 ### 2° Le II est ainsi modifié :
 
 <!-- p. 89 -->
 <!-- entete-page: – 89 – -->
 
-# 
+# 30
 
 a) Au 2°, les mots : « Au premier alinéa » sont remplacés par la référence : « Le 1° » et les mots : « , les mots : “inscrits à la commission paritaire des publications et agences de presse et” et “en conséquence” sont supprimés » sont remplacés par les mots : « est supprimé » ;
 
-# 
+# 31
 
 ### b) Au 3°, la référence : « 3° » est remplacée par les références : « 5° et au 6° » ;
 
-# 
+# 32
 
 ### 3° Le III est ainsi modifié :
 
-# 
+# 33
 
 ### a) Au 1°, avant les mots : « Les références » sont insérés les mots : « Aux articles 1er et 2 » et les mots : « et à ses arrondissements » sont supprimés ;
 
-# 
+# 34
 
 ### b) Le 2° est ainsi rédigé :
 
-# 
+# 35
 
 ### « 2° Le 1° de l’article 2 est supprimé » ;
 
-# 
+# 36
 
 ### 4° Le IV est ainsi modifié :
 
-# 
+# 37
 
 a) Au 1°, les mots : « “dans le département”, » sont supprimés, les mots : « pour le » sont remplacés par le mot : « au », la deuxième occurrence des mots : « “dans les îles de Wallis et Futuna” » sont supprimés et les mots : « pour les » sont remplacés par les mots : « aux » ;
 
 ### b) Au 2°, après les mots : « À l’article 1er, » sont insérés les mots : « après la première occurrence des mots : “lois et décrets”, sont insérés les mots : “et la réglementation locale” et » ;
 
-# 
+# 38
 
-# 
+# 39
 
 ### c) Le 3° est ainsi modifié :
 
-# 
+# 40
 
 ### – le a est supprimé ;
 
-# 
+# 41
 
 ### – au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
 
-# 
+# 42
 
 ### 5° Le V est ainsi modifié :
 
-# 
+# 43
 
 a) Au 1°, les mots : « “dans le département” et » sont supprimés, les mots : « pour le » sont remplacés par le mot : « au », avant les mots : « sont respectivement » sont insérés les mots : « et “du département” », les mots : « “en Polynésie française” et » sont remplacés par le mot : « , », les mots : « pour la » sont remplacés par les mots : « à la » et la fin de l’alinéa est complétée par les mots : « et “de la Polynésie française” ; »
 
 <!-- p. 90 -->
 <!-- entete-page: – 90 – -->
 
-# 
+# 44
 
 ### b) Le 3° est ainsi modifié :
 
-# 
+# 45
 
 ### – le a est supprimé ;
 
-# 
+# 46
 
 ### – au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
 
-# 
+# 47
 
 ### 6° Le VI est ainsi modifié :
 
-# 
+# 48
 
 a) Au 1°, les mots : « “dans le département” et » sont remplacés par le mot : « , », les mots : « pour le » sont remplacés par le mot : « au », avant les mots : « sont respectivement » la virgule est remplacée par les mots : « et “du département” », les mots : « “en Nouvelle-Calédonie” et » sont remplacés par le mot : « , », les mots : « pour la » sont remplacés par les mots : « à la » et la fin de l’alinéa est complétée par les mots : « et “de la Nouvelle-Calédonie” » ;
 
-# 
+# 49
 
 ### b) Le 3° est ainsi modifié :
 
-# 
+# 50
 
 ### – le a est supprimé ;
 
-# 
+# 51
 
 - au c, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » et les mots : « , soit en Nouvelle-Calédonie soit dans une ou plusieurs provinces, » sont supprimés ;
 
-# 
+# 52
 
 ### 7° Le VII est ainsi modifié :
 
-# 
+# 53
 
 ### a) Au 1°, les mots : « “dans le département”, » sont supprimés, les mots : « pour le » sont remplacés par le mot : « au » et les mots : « , “pour Saint-Barthélemy” » sont supprimés ;
 
-# 
+# 54
 
 ### b) Le 4° est ainsi modifié :
 
-# 
+# 55
 
 ### – les dispositions du a sont remplacées par les dispositions suivantes :
 
-# 
+# 56
 
 ### « le 1° est supprimé » ;
 
-# 
+# 57
 
 ### – au début du b, sont insérés les références : « Aux 5° et 6° » ;
 
-# 
+# 58
 
 ### – au g, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
-# 
+# 59
 
 ### 8° Le VIII est ainsi modifié :
 
 <!-- p. 91 -->
 <!-- entete-page: – 91 – -->
 
-# 
+# 60
 
 ### a) Au 1°, les mots : « “dans le département”, » sont supprimés, les mots : « pour le » sont remplacés par le mot : « au » et les mots : « , “Pour Saint-Martin” » sont supprimés ;
 
-# 
+# 61
 
 ### b) Le 4° est ainsi modifié :
 
-# 
+# 62
 
 ### – au début du a sont insérés les références : « Aux 5° et 6° » ;
 
-# 
+# 63
 
 ### – le b est supprimé ;
 
-# 
+# 64
 
 ### – au f, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
-# 
+# 65
 
 ### 9° Le IX est ainsi modifié :
 
-# 
+# 66
 
 ### a) Au 1°, les mots : « “dans le département”, » sont supprimés, les mots : « pour le » sont remplacés par le mot : « au » et les mots : « , “pour Saint-Pierre-et-Miquelon” » sont supprimés ;
 
-# 
+# 67
 
 ### b) Le 4° est ainsi modifié :
 
-# 
+# 68
 
 ### – au début du a, sont insérés les références : « Aux 5° et 6° » ;
 
-# 
+# 69
 
 ### – le b est supprimé ;
 
-# 
+# 70
 
 ### – au e, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
-# 
+# 71
 
 ### 10° Il est ajouté un X ainsi rédigé :
 
-# 
+# 72
 
 ### « X. - Pour l’application de la présente loi en Guyane et en Martinique, aux articles 1er et 2, les références au département sont remplacées par les références à la collectivité de Guyane et à la collectivité de Martinique ».
 
-# 
+# 73
 
 VI. – 1° Au troisième alinéa de l’article 1397 du code civil, les mots : « dans un journal habilité à recevoir les annonces légales dans l’arrondissement ou le département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 74
 
 ### 2° Le code de commerce est ainsi modifié :
 
-# 
+# 75
 
 ### a) À l’article L. 141-12 et au quatrième alinéa de l’article L. 143-6, les mots : « dans un journal habilité à recevoir les annonces judiciaires et légales dans l’arrondissement ou le département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
 <!-- p. 92 -->
 <!-- entete-page: – 92 – -->
 
-# 
+# 76
 
 ### b) À l’article L. 141-18, les mots : « dans un journal habilité à recevoir les annonces judiciaires et légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 77
 
 c) Au premier alinéa de l’article L. 141-21, les mots : « dans les journaux habilités à recevoir les annonces judiciaires et légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 78
 
 ### d) Au second alinéa de l’article L. 144-6 et au troisième alinéa de l’article L. 146-1, les mots : « dans un journal » sont remplacés par les mots : « sur un support » ;
 
-# 
+# 79
 
 ### e) Au troisième alinéa de l’article L. 526-2, les mots : « journal d’annonces légales du département » sont remplacés par les mots : « support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 80
 
 ### 3° Au 2° de l’article L. 122-15 du code de l’aviation civile, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 81
 
 ### 4° Le code de la construction et de l’habitation est modifié comme suit :
 
-# 
+# 82
 
 ### a) Au troisième alinéa de l’article L. 202-5, les mots : « dans un des journaux d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 83
 
 ### b) Au troisième alinéa de l’article L. 212-4, les mots : « dans un des journaux d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 84
 
 ### c) Au septième alinéa de l’article L. 212-15, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 85
 
 ### 5° Au deuxième alinéa de l’article L. 331-19 du code forestier, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
 <!-- p. 93 -->
 <!-- entete-page: – 93 – -->
 
-# 
+# 86
 
 ### 6° Au quatrième alinéa du 1 de l’article 201 du code général des impôts, les mots : « dans un journal » sont remplacés par les mots : « sur un support » et le mot : « les » est remplacé par le mot : « des » ;
 
-# 
+# 87
 
 ### 7° Le code général des collectivités territoriales est modifié comme suit :
 
-# 
+# 88
 
 ### a) Au premier alinéa du I de l’article L. 1425-1, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 89
 
 ### b) Au deuxième alinéa de l’article L. 2411-12-2, les mots : « dans un journal » sont remplacés par les mots : « sur un support » ;
 
-# 
+# 90
 
 ### 8° Au 1° de l’article L. 135-3 du code rural et de la pêche maritime, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 91
 
 ### 9° La loi du 21 juin 1865 relative aux associations syndicales est ainsi modifiée :
 
-# 
+# 92
 
 ### a) À l’article 6, les mots : « dans un journal d’annonces légales de l’arrondissement » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 93
 
 ### b) À l’article 7, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 94
 
 ### 10° La loi du 7 mai 1917 ayant pour objet l’organisation du crédit aux sociétés coopératives de consommation est ainsi modifiée :
 
-# 
+# 95
 
 ### a) Au sixième alinéa de l’article 4, les mots : « dans un journal d’annonces légales du département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 96
 
 ### b) Au deuxième alinéa de l’article 17, les mots : « dans un journal d’annonces légales du département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 97
 
 ### 11° Au quatrième alinéa de l’article 10 de la loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, les mots : « aux journaux destinés à recevoir les annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
 <!-- p. 94 -->
 <!-- entete-page: – 94 – -->
 
-# 
+# 98
 
 12° Au cinquième alinéa de l’article 8 de la loi du 1er juin 1924 portant introduction des lois commerciales françaises dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle, les mots : « aux autres journaux destinés à recevoir les annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 99
 
 13° Au premier alinéa de l’article 3 de la loi du 23 janvier 1929 sur les parts de fondateur émises par les sociétés, les mots : « dans un journal habilité à recevoir les annonces légales pour le département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 1100
 
 14° Au troisième alinéa de l’article 18 de la loi n° 46-942 du 7 mai 1946 instituant l’Ordre des géomètres experts, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales » ;
 
-# 
+# 1101
 
 15° À l’article 19 de la loi n° 47-520 du 21 mars 1947 relative à diverses dispositions d’ordre financier, les mots : « dans un journal d’annonces légales du département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 1102
 
 16° Au quatrième alinéa de l’article 6 de la loi n° 48-975 du 16 juin 1948 relative aux sociétés coopératives de reconstruction et aux associations syndicales de reconstruction, les mots : « dans l’un des journaux désignés pour recevoir les annonces légales de l’arrondissement » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 1103
 
 17° Au quatrième alinéa de l’article 2 de la loi n° 57-18 du 9 janvier 1957 tendant à protéger les intérêts des médecins et chirurgiens-dentistes rappelés sous les drapeaux, les mots : « dans un journal des annonces légales du département » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 1104
 
 18° Au quatrième alinéa de l’article 2 de la loi n° 57-1422 du 31 décembre 1957 tendant à protéger les intérêts des docteurs vétérinaires et vétérinaires rappelés ou maintenus provisoirement sous les drapeaux, les mots : « dans un journal d’annonces légales du département »
 
@@ -1824,82 +1824,82 @@ c) Au premier alinéa de l’article L. 141-21, les mots : « dans les journaux 
 
 ### sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales dans le département » ;
 
-# 
+# 1105
 
 19° À l’article 20 de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse, les mots : « dans un journal d’annonces légales » sont remplacés par les mots : « sur un support habilité à recevoir des annonces légales ».
 
 ### Article 4
 
-# 
+# 1
 
 ### I. – L’article 2 de la loi n° 82-1091 du 23 décembre 1982 relative à la formation professionnelle des artisans et l’article 118 de la loi n° 83-1179 du 29 décembre 1983 de finances pour 1984 sont abrogés.
 
-# 
+# 2
 
 II. – L’article 59 de la loi n° 73-1193 du 27 décembre 1973 d’orientation du commerce et de l’artisanat est ainsi modifié :
 
-# 
+# 3
 
 1° Au deuxième alinéa le mot : « fixera » est remplacé par le mot : « fixe », les mots : « seront tenues d’organiser » sont remplacés par le mot : « proposent », les mots : « de délivrer » sont remplacés par le mot : « délivrent » et le mot : « pourront » est remplacé par le mot : « peuvent » ;
 
-# 
+# 4
 
 ### 2° Sont ajoutés deux alinéas ainsi rédigés :
 
-# 
+# 5
 
 ### « Le stage d’initiation à la gestion est dénommé stage de préparation à l’installation lorsqu’il est organisé par le réseau des chambres de métiers et de l’artisanat.
 
-# 
+# 6
 
 « À défaut d’être déjà financé par un organisme de financement de la formation professionnelle continue des professions salariées ou des demandeurs d’emploi, le stage de préparation à l’installation mentionné au troisième alinéa du présent article peut être financé par la contribution prévue au a du 2° de l’article L. 6331-48 du code du travail et par la partie de la contribution prévue à l’avant-dernier alinéa de cet article qui est versée dans les conditions fixées par le a du 2° de ce même article. »
 
 ### Article 5
 
-# 
+# 1
 
 ### Après l’article 23 de la loi n° 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l’artisanat, il est inséré un article 23-1 ainsi rédigé :
 
 <!-- p. 96 -->
 <!-- entete-page: – 96 – -->
 
-# 
+# 2
 
 « Art. 23-1 – I. – Les organisations professionnelles d’employeurs reconnues représentatives au niveau national et interprofessionnel en application de l’article L. 2152-6 du code du travail sont habilitées à conclure un accord entre elles pour mettre en œuvre des actions collectives de communication et de promotion à caractère national en faveur de l’artisanat et des entreprises artisanales définies à l’article 19. Cet accord est conclu entre au moins deux de ces organisations professionnelles.
 
-# 
+# 3
 
 ### « Les actions collectives de communication et de promotion ont pour objet :
 
-# 
+# 4
 
 ### « 1° De maintenir et développer le potentiel économique du secteur de l’artisanat et concourir à la valorisation de ses savoir-faire auprès du public ;
 
-# 
+# 5
 
 ### « 2° De promouvoir les métiers de l’artisanat auprès des jeunes, de leurs parents, des professionnels de l’éducation, de l’orientation et de l’emploi.
 
-# 
+# 6
 
 ### « II. – L’accord mentionné au I :
 
-# 
+# 7
 
 ### « 1° Détermine les actions collectives de communication et de promotion à caractère national en faveur de l’artisanat et des entreprises artisanales ;
 
-# 
+# 8
 
 ### « 2° Désigne l’entité de droit privé, mentionnée au V, chargée de mettre en œuvre les actions collectives de communication et de promotion ;
 
-# 
+# 9
 
 « 3° Peut prévoir une contribution destinée à financer les dépenses des actions collectives de communication et de promotion et les dépenses de fonctionnement de l’entité de droit privé mentionnée au V, chargée de mettre en œuvre ces actions. L’accord détermine le montant forfaitaire par entreprise de cette contribution et ses modalités de perception.
 
-# 
+# 10
 
 « L’accord précise la durée pour laquelle il est conclu. Il cesse, en tout état de cause, de produire ses effets le 1er janvier de l’année suivant celle de la publication de l’arrêté prévu à l’article L. 2152-6 du code du travail fixant la liste des organisations professionnelles d’employeurs reconnues représentatives au niveau national et interprofessionnel.
 
-# 
+# 11
 
 « III. – L’accord, ses avenants ou annexes n’entrent en vigueur et n’acquièrent un caractère obligatoire pour les entreprises artisanales assujetties aux a et b de l’article 1601 du code général des impôts qu’à compter de leur approbation par arrêté du ministre chargé de l’artisanat,
 
@@ -1908,38 +1908,38 @@ II. – L’article 59 de la loi n° 73-1193 du 27 décembre 1973 d’orientatio
 
 ### pour une durée que cet arrêté fixe. La contribution perçue, nonobstant son caractère obligatoire, demeure une créance de droit privé.
 
-# 
+# 12
 
 « Cette approbation doit être sollicitée conjointement par les organisations professionnelles d’employeurs signataires de l’accord. Pour pouvoir faire l’objet d’un arrêté d’approbation, l’accord, ses avenants ou annexes, répondant aux conditions fixées au II, ne doivent pas avoir fait l’objet, dans un délai d’un mois à compter de la publication par arrêté du ministre chargé de l’artisanat d’un avis au Journal officiel de la République française, de l’opposition écrite et motivée d’une ou de plusieurs organisations professionnelles d’employeurs mentionnées au premier alinéa du I du présent article.
 
-# 
+# 13
 
 « Les conditions d’approbation des accords, avenants ou annexes ainsi que le droit d’opposition sont précisées par décret. Le ministre chargé de l’économie vérifie, en particulier, qu’aucun motif d’intérêt général ne s’oppose à la mise en œuvre de l’accord et que la contribution prévue n’est ni excessive ni disproportionnée.
 
-# 
+# 14
 
 « IV. – L’accord peut être dénoncé par une des organisations professionnelles d’employeurs signataires. La dénonciation est portée à la connaissance du ministre chargé de l’artisanat qui procède à l’abrogation de l’arrêté d’approbation.
 
-# 
+# 15
 
 « V. – Les actions collectives de communication et de promotion à caractère national en faveur de l’artisanat et des entreprises artisanales et la gestion de la contribution due par les entreprises artisanales sont mises en œuvre par une association, administrée par un conseil d’administration composé de représentants des organisations professionnelles d’employeurs signataires. Les statuts de l’association peuvent prévoir que des représentants de l’Assemblée permanente des chambres de métiers et de l’artisanat ou des personnalités qualifiées participent avec voix consultative au conseil d’administration.
 
-# 
+# 16
 
 « VI. – L’association mentionnée au V, chargée de la mise en œuvre des actions collectives de communication et de promotion et de la gestion de la contribution due par les entreprises artisanales, fournit chaque année au ministre chargé de l’artisanat et rend publics :
 
-# 
+# 17
 
 ### « 1° Un bilan d’application de l’accord approuvé ;
 
-# 
+# 18
 
 ### « 2° Le compte financier, un rapport d’activité et le compte rendu des conseils d’administration et des assemblées générales de l’association ;
 
 <!-- p. 98 -->
 <!-- entete-page: – 98 – -->
 
-# 
+# 19
 
 ### « Elle procure au ministre chargé de l’artisanat tous documents dont la communication est demandée par celui-ci pour l’exercice de ses pouvoirs de contrôle. »
 
@@ -1949,218 +1949,218 @@ II. – L’article 59 de la loi n° 73-1193 du 27 décembre 1973 d’orientatio
 
 ### Article 6
 
-# 
+# 1
 
 ### I. – Le code de la sécurité sociale est ainsi modifié :
 
 ### 1° Au titre III du livre Ier, il est inséré un chapitre préliminaire ainsi rédigé :
 
-# 
+# 2
 
-#  
+# 3 4
 
 ### « CHAPITRE PRÉLIMINAIRE
 
 ### « Décompte et déclaration des effectifs
 
-# 
+# 5
 
 « Art. L. 130-1. – I. – Au sens des dispositions du présent code, l’effectif salarié annuel de l’employeur, y compris lorsqu’il s’agit d’une personne morale comportant plusieurs établissements, correspond à la moyenne du nombre de personnes employées au cours de chacun des mois de l’année civile précédente.
 
-# 
+# 6
 
 ### « Par dérogation, pour l’application de la tarification au titre du risque “accidents du travail et maladies professionnelles”, l’effectif pris en compte est celui de la dernière année connue.
 
-# 
+# 7
 
 « L’effectif à prendre en compte pour l’année de création du premier emploi salarié titulaire d’un contrat de travail dans l’entreprise correspond à l’effectif présent le dernier jour du mois au cours duquel a été réalisée cette première embauche.
 
-# 
+# 8
 
 ### « Un décret en Conseil d’État définit les catégories de personnes incluses dans l’effectif et les modalités de leur décompte.
 
-# 
+# 9
 
 ### « II. – Le franchissement à la hausse d’un seuil d’effectif salarié est pris en compte lorsque ce seuil a été atteint ou dépassé pendant cinq années civiles consécutives.
 
-# 
+# 10
 
 ### « Le franchissement à la baisse d’un seuil d’effectif sur une année a pour effet de faire à nouveau courir la règle énoncée à l’alinéa précédent. » ;
 
 <!-- p. 99 -->
 <!-- entete-page: – 99 – -->
 
-# 
+# 11
 
 ### 2° Au premier alinéa du II de l’article L. 131-4-2, les mots : « plus de cinquante salariés » sont remplacés par les mots : « au moins cinquante salariés » ;
 
-# 
+# 12
 
 ### 3° À l’article L. 133-5-6 :
 
-# 
+# 13
 
 ### a) Au 1°, les mots : « , qui emploient moins de vingt salariés » sont supprimés ;
 
-# 
+# 14
 
 ### b) Au 2°, les mots : « Lorsqu’elles emploient moins de vingt salariés, » et « quel que soit le nombre de leurs salariés, » sont supprimés ;
 
-# 
+# 15
 
 ### 4° Le dernier alinéa de l’article L. 137-15 est supprimé ;
 
-# 
+# 16
 
 ### 5° Le V bis de l’article L. 241-18 est abrogé ;
 
-# 
+# 17
 
 ### 6° À l’article L. 834-1 :
 
-# 
+# 18
 
 ### a) Au 1°, le mot : « vingt » est remplacé par le mot : « cinquante » ;
 
-# 
+# 19
 
 ### b) Le dernier alinéa est supprimé.
 
-# 
+# 20
 
 ### II. – L’article 19 de la loi n° 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l’artisanat est ainsi modifié :
 
-# 
+# 21
 
 ### 1° Au deuxième alinéa, les mots : « n’emploient pas plus de dix » sont remplacés par les mots : « emploient moins de onze » ;
 
-# 
+# 22
 
 ### 2° Au troisième alinéa, les mots : « n’emploient pas plus de dix » sont remplacés par les mots : « emploient moins de onze » ;
 
-# 
+# 23
 
 ### 3° Au cinquième alinéa, les mots : « plus de dix » sont remplacés par les mots : « au moins onze » ;
 
-# 
+# 24
 
 ### 4° Le sixième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 25
 
 « Pour l’application des alinéas précédents, le seuil de onze salariés est déterminé selon les modalités prévues au I de l’article L. 130-1 du code de la sécurité sociale. Le seuil de cinquante salariés, et le franchissement de ce seuil, sont déterminés selon les modalités prévues aux I et II du même article. »
 
-# 
+# 26
 
 ### III. – Le code de commerce est ainsi modifié :
 
 <!-- p. 100 -->
 <!-- entete-page: – 100 – -->
 
-# 
+# 27
 
 ### 1° Au premier alinéa du II de l’article L. 121-4, les mots : « répondant à des conditions de seuils fixées par décret en Conseil d’État » sont supprimés ;
 
-# 
+# 28
 
 ### 2° Au 4° de l’article L. 225-115, les mots : « deux cents » sont remplacés par les mots : « deux-cent-cinquante » .
 
-# 
+# 29
 
 ### IV. – Le code du tourisme est ainsi modifié :
 
-# 
+# 30
 
 ### 1° L’article L. 411-1 est complété par un alinéa ainsi rédigé :
 
-# 
+# 31
 
 ### « Pour l’application du premier alinéa, l’effectif salarié et le franchissement du seuil de cinquante salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 32
 
 ### 2° L’article L. 411-9 est complété par un alinéa ainsi rédigé :
 
-# 
+# 33
 
 ### « Pour l’application du premier alinéa, l’effectif salarié et le franchissement du seuil de cinquante salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. »
 
-# 
+# 34
 
 ### V. – Le code général des collectivités territoriales est ainsi modifié :
 
-# 
+# 35
 
 ### 1° À l’article L. 2333-64, le cinquième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 36
 
 « Pour l’application du présent I, l’effectif salarié employé dans chacune des zones où est institué le versement de transport et le franchissement du seuil de onze salariés sont décomptés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 37
 
 ### 2° À l’article L. 2531-2, le deuxième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 38
 
 « Pour l’application du présent I, l’effectif salarié employé dans chacune des zones où est institué le versement de transport et le franchissement du seuil de onze salariés sont décomptés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. »
 
-# 
+# 39
 
 ### VI. – Le code du travail est ainsi modifié :
 
-# 
+# 40
 
 ### 1° Au chapitre Ier du titre III du livre II de la première partie, après l’article L. 1231-6, il est inséré un article ainsi rédigé :
 
 <!-- p. 101 -->
 <!-- entete-page: – 101 – -->
 
-# 
+# 41
 
 « Art. L. 1231-7. – Par dérogation aux dispositions des articles L. 1111-2 et L. 1111-3, pour l’application de la section 2 du chapitre IV du titre III du livre II de la première partie du présent code, un décret en Conseil d’État fixe les conditions dans lesquelles l’effectif salarié et les règles de franchissement des seuils d’effectif sont déterminés. » ;
 
-# 
+# 42
 
 ### 2° Le premier alinéa de l’article L. 1311-2 est remplacé par les dispositions suivantes :
 
-# 
+# 43
 
 ### « L’établissement d’un règlement intérieur est obligatoire dans les entreprises ou établissements employant au moins cinquante salariés.
 
-# 
+# 44
 
 ### « L’obligation prévue au premier alinéa s’applique au terme d’un délai de douze mois à compter de la date à laquelle le seuil de cinquante salariés a été atteint, conformément aux dispositions de l’article L. 2312-2. » ;
 
-# 
+# 45
 
 ### 3° À l’article L. 2142-8, les mots : « deux cents » sont remplacés par les mots : « deux cent cinquante » ;
 
-# 
+# 46
 
 ### 4° L’article L. 3121-38 est complété par un alinéa ainsi rédigé :
 
-# 
+# 47
 
 ### « Pour l’application du premier alinéa, l’effectif salarié et le franchissement du seuil de vingt salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 48
 
 ### 5° Au deuxième alinéa de l’article L. 3262-2, les mots : « lorsque l’effectif n’excède pas vingt-cinq salariés » sont supprimés ;
 
-# 
+# 49
 
 ### 6° Au chapitre VIII du titre II du livre II de la quatrième partie, il est inséré un article L. 4228-1 ainsi rédigé :
 
-# 
+# 50
 
 « Art. L. 4228-1. – Par dérogation aux dispositions des articles L. 1111-2 et L. 1111-3, pour l’application de la section 2 du chapitre VIII du titre II du livre II de la quatrième partie du présent code, un décret en Conseil d’État fixe les conditions dans lesquelles l’effectif salarié et les règles de franchissement des seuils d’effectif sont déterminés. »
 
 ### 7° Au chapitre Ier du titre VI du livre IV de la quatrième partie, il est inséré un article L. 4461-1 ainsi rédigé :
 
-# 
+# 51
 
-# 
+# 52
 
 ### « Art. L. 4461-1. – Par dérogation aux dispositions des articles L. 1111-2 et L. 1111-3, pour l’application de la section 2 du chapitre I du titre IV du livre VI de la quatrième partie du présent code, un décret en
 
@@ -2169,194 +2169,194 @@ II. – L’article 59 de la loi n° 73-1193 du 27 décembre 1973 d’orientatio
 
 ### Conseil d’État fixe les conditions dans lesquelles l’effectif salarié et les règles de franchissement des seuils d’effectif sont déterminés. »
 
-# 
+# 53
 
 ### 8° Au chapitre Ier du titre II du livre VI de la quatrième partie, après l’article L. 4621-1, il est inséré un article L. 4621-2 ainsi rédigé :
 
-# 
+# 54
 
 « Art. L. 4621-2. – Par dérogation aux dispositions des articles L. 1111-2 et L. 1111-3, pour l’application du paragraphe 3 de la sous-section 2 de la section 1 du chapitre III du titre II du livre VI de la quatrième partie du présent code, un décret en Conseil d’État fixe les conditions dans lesquelles l’effectif salarié et les règles de franchissement des seuils d’effectif sont déterminés. »
 
-# 
+# 55
 
 ### 9° L’article L. 5212-1 est complété par un alinéa ainsi rédigé :
 
-# 
+# 56
 
 « Pour l’application des dispositions du présent chapitre, l’effectif salarié et le nombre de bénéficiaires de l’obligation d’emploi sont déterminés selon les modalités prévues au I de l’article L. 130-1 du code de la sécurité sociale. Le franchissement des seuils inférieurs ou égaux à cinquante salariés est déterminé selon les modalités prévues au II de ce même article du code de la sécurité sociale. » ;
 
-# 
+# 57
 
 ### 10° À l’article L. 5212-4, les mots : « ou en raison de l’accroissement de son effectif » sont supprimés ;
 
-# 
+# 58
 
 ### 11° À l’article L. 5212-5-1 :
 
-# 
+# 59
 
 ### a) Au 1°, la référence : « L. 1111-2 » est remplacée par les mots : « L. 130-1 du code de la sécurité sociale » ;
 
-# 
+# 60
 
 ### b) Au 4°, après le mot : « articles », sont insérés les mots : « L. 5212-1 et » ;
 
-# 
+# 61
 
 ### 12° L’article L. 5212-14 est abrogé ;
 
-# 
+# 62
 
 ### 13° Au II de l’article L. 6243-2 :
 
-# 
+# 63
 
 ### a) Les mots : « au 31 décembre précédant la date de conclusion du contrat, non compris les apprentis » sont supprimés ;
 
-# 
+# 64
 
 ### b) Il est ajouté une phrase ainsi rédigée : « L’effectif salarié et le franchissement du seuil de onze salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 65
 
 ### 14° L’article L. 6315-1 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 103 -->
 <!-- entete-page: – 103 – -->
 
-# 
+# 66
 
 ### « Pour l’application du présent article, l’effectif salarié et le franchissement du seuil de cinquante salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 67
 
 ### 15° L’article L. 6323-13 est complété par un alinéa ainsi rédigé :
 
-# 
+# 68
 
 ### « Pour l’application du premier alinéa, l’effectif salarié et le franchissement du seuil de cinquante salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. »
 
-# 
+# 69
 
 ### VII. – L’article L. 561-3 du code de l’environnement est complété par un III ainsi rédigé :
 
-# 
+# 70
 
 ### « III. – Pour l’application du présent article, l’effectif salarié et le franchissement du seuil de vingt salariés sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. »
 
-# 
+# 71
 
 ### VIII. – Le code de la construction et de l’habitat est ainsi modifié :
 
-# 
+# 72
 
 ### 1° À l’article L. 313-1 :
 
-# 
+# 73
 
 ### a) Au premier alinéa, le mot : « vingt » est remplacé par le mot : « cinquante » ;
 
-# 
+# 74
 
 ### b) Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 75
 
 « Pour l’application du présent article, l’effectif salarié et le franchissement du seuil de cinquante salariés mentionné au premier alinéa sont déterminés selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 76
 
 ### 2° À l’article L. 313-2 :
 
-# 
+# 77
 
 ### a) Les deux premières phrases du premier alinéa sont supprimées ;
 
-# 
+# 78
 
 ### b) Les deuxième et troisième alinéas sont supprimés.
 
-# 
+# 79
 
 IX. – Le cinquième alinéa de l’article L. 2333-64 du code général des collectivités territoriales, le deuxième alinéa de l’article L. 2531-2 du même code, le dernier alinéa de l’article L. 137-15 du code de la sécurité sociale, le V bis de l’article L. 241-18 du même code, dans leur rédaction antérieure au présent article, continuent à s’appliquer aux entreprises bénéficiaires de ces dispositions au 31 décembre 2018.
 
 <!-- p. 104 -->
 <!-- entete-page: – 104 – -->
 
-# 
+# 80
 
 Le dernier alinéa de l’article L. 834-1 du même code et l’article L. 313-2 du code de la construction et de l’habitation, dans leur rédaction antérieure au présent article, continuent à s’appliquer aux entreprises comptant au moins cinquante salariés au 31 décembre 2018 et bénéficiaires de ces dispositions à la même date.
 
-# 
+# 81
 
 Le premier alinéa de l’article L. 2142-8 du code du travail, dans sa rédaction antérieure au présent article, continue à s’appliquer, pendant une durée de cinq années à compter de l’entrée en vigueur de la présente loi, pour les entreprises ou établissements de moins de deux–cent-cinquante salariés déjà soumis, en vertu de ces dispositions, avant le 1er janvier 2019, à l’obligation de mettre à la disposition des sections syndicales un local commun convenant à l’exercice de la mission de leurs délégués.
 
-# 
+# 82
 
 ### L’article L. 5212-4 du code du travail, dans sa rédaction antérieure au présent article, continue à s’appliquer aux entreprises bénéficiaires de ces dispositions au 31 décembre 2019.
 
-# 
+# 83
 
 ### X. – Le II de l’article L. 130-1 du code de la sécurité sociale ne s’applique pas :
 
-# 
+# 84
 
 1° Lorsque l’effectif de l’entreprise est, au 1er janvier 2019, supérieur ou égal à un seuil et que cette entreprise était soumise, au titre de l’année 2018, aux dispositions applicables dans le cas d’un effectif supérieur ou égal à ce seuil ou, pour le seuil mentionné à l’article L. 5212-1 du code du travail, lorsque l’effectif de l’entreprise est, au 1er janvier 2020, supérieur ou égal à ce seuil et que cette entreprise était soumise, au titre de l’année 2019, à l’obligation prévue à l’article L. 5212-2 du même code ;
 
-# 
+# 85
 
 ### 2° Lorsque l’entreprise est bénéficiaire, au 1er janvier 2019, des dispositions prévues au IX du présent article.
 
-# 
+# 86
 
 ### XI. – Sous réserve des dispositions des IX et X, les dispositions du présent article entrent en vigueur le 1er janvier 2019, à l’exception de celles mentionnées du 9° au 12° du VI, qui entrent en vigueur le 1er janvier 2020.
 
 ### Article 7
 
-# 
+# 1
 
 ### Les 1° et 4° du II de l’article 50 de la loi n° 2003-721 du 1er août 2003 pour l’initiative économique modifiée sont abrogés.
 
 <!-- p. 105 -->
 <!-- entete-page: – 105 – -->
 
-# 
+# 2
 
 ### Le présent article entre en vigueur à la date d’entrée en vigueur du décret nécessaire à son application et au plus tard trois mois à compter de la publication de la présente loi.
 
 ### Article 8
 
-# 
+# 1
 
 ### I. – Les deux premiers alinéas du I de l’article L. 310-3 du code de commerce sont remplacés par les dispositions suivantes :
 
-# 
+# 2
 
 ### « Sont considérées comme soldes les ventes qui sont accompagnées ou précédées de publicité et sont annoncées comme tendant, par une réduction de prix, à l’écoulement accéléré de marchandises en stock.
 
-# 
+# 3
 
 « Les soldes ont lieu, pour l’année civile, durant deux périodes d’une durée minimale de trois semaines et d’une durée maximale de six semaines chacune, dont les dates et les heures de début et de fin sont fixées par un arrêté du ministre chargé de l’économie. Cet arrêté peut prévoir, pour ces deux périodes, et pour les ventes autres que celles mentionnées à l’article L. 121-16 du code de la consommation, des dates différentes dans certains départements pour tenir compte d’une forte saisonnalité des ventes ou d’opérations commerciales menées dans des régions frontalières. »
 
-# 
+# 4
 
 ### II. – Le présent article entre en vigueur à compter du premier jour du sixième mois suivant celui de la date de publication de la présente loi.
 
 ### Article 9
 
-# 
+# 1
 
 ### Le code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au second alinéa de l’article L. 225-7 les mots : « , désigne un ou plusieurs commissaires aux comptes » et les mots : « et par les commissaires aux comptes » sont supprimés ;
 
-# 
+# 3
 
 ### 2° À l’article L. 225-16, les mots : « et les premiers commissaires aux comptes » sont supprimés ;
 
-# 
+# 4
 
 3° À l’article L. 225-26, au deuxième alinéa de l’article L. 225-40, à l’article L. 225-73, au deuxième alinéa de l’article L. 225-88, à l’article L. 225-100, aux 2°, 4° et 5° de l’article L. 225-115, au premier alinéa de l’article L. 225-177, au deuxième alinéa de l’article L. 225-204, au quatorzième alinéa de l’article L. 225-209-2, au dernier alinéa de l’article L. 225-231, à l’article L. 225-235 et au troisième alinéa des articles
 
@@ -2365,198 +2365,198 @@ Le premier alinéa de l’article L. 2142-8 du code du travail, dans sa rédacti
 
 ### L. 226-9 et L. 226-10-1, après les mots : « commissaires aux comptes », sont insérés les mots : « , s’il en existe, » ;
 
-# 
+# 5
 
 4° Aux articles L. 225-40-1, L. 225-88-1 et L. 225-135, ainsi qu’au deuxième alinéa du I de l’article L. 225-138, au deuxième alinéa de l’article L. 225-146, au dernier alinéa de l’article L. 225-231, au premier alinéa de l’article L. 232-3 et au troisième alinéa de l’article L. 232-19, après les mots : « commissaire aux comptes » sont insérés les mots : « , s’il en existe, » ;
 
-# 
+# 6
 
 ### 5° Au troisième alinéa des articles L. 225-40 et L. 225-88, après les mots : « Les commissaires aux comptes », sont insérés les mots : « , ou, s’il n’en a pas été désigné, le président du conseil d’administration, » ;
 
-# 
+# 7
 
 ### 6° Au troisième alinéa des articles L. 225-42 et L. 225-90, après les mots : « des commissaires aux comptes », sont insérés les mots : « ou, s’il n’en a pas été désigné, du président du conseil d’administration » ;
 
-# 
+# 8
 
 7° Au 2° de l’article L. 225-136 et au II de l’article L. 225-138, après les mots : » commissaire aux comptes » sont insérés les mots : « de la société, ou, s’il n’en a pas été désigné, d’un commissaire aux comptes désigné à cet effet selon les modalités prévues à l’article L. 225-228 » ;
 
-# 
+# 9
 
 8° Au quatrième alinéa de l’article L. 225-177, au premier alinéa de l’article L. 225-197-1 et au onzième alinéa de l’article L. 225-209-2, après les mots : « commissaires aux comptes » sont insérés les mots : « de la société, ou, s’il n’en a pas été désigné, d’un commissaire aux comptes désigné à cet effet selon les modalités prévues à l’article L. 225-228 » ;
 
-# 
+# 10
 
 ### 9° L’article L. 225-218 est remplacé par les dispositions suivantes :
 
-# 
+# 11
 
 ### « Art. L. 225-218. – L’assemblée générale ordinaire peut désigner un ou plusieurs commissaires aux comptes dans les conditions prévues à l’article L. 225-228.
 
-# 
+# 12
 
 « Sont tenues de désigner au moins un commissaire aux comptes les sociétés qui dépassent, à la clôture d’un exercice social, les seuils fixés par décret en Conseil d’État pour deux des trois critères suivants : le total de leur bilan, le montant de leur chiffre d’affaires hors taxe ou le nombre moyen de leurs salariés au cours de l’exercice.
 
-# 
+# 13
 
 ### « Même si ces seuils ne sont pas atteints, la nomination d’un commissaire aux comptes peut être demandée en justice par un ou plusieurs actionnaires représentant au moins le dixième du capital. »
 
 <!-- p. 107 -->
 <!-- entete-page: – 107 – -->
 
-# 
+# 14
 
 ### 10° Le premier alinéa de l’article L. 225-231 et l’article L. 225-232 sont complétés par les mots : « , s’il en existe » ;
 
-# 
+# 15
 
 ### 11° À l’article L. 225-244, après les mots : « commissaires aux comptes de la société », sont insérés les mots : « , s’il en existe » ;
 
-# 
+# 16
 
 ### 12° L’article L. 226-6 est remplacé par les dispositions suivantes :
 
-# 
+# 17
 
 ### « Art. L. 226-6. – L’assemblée générale ordinaire peut désigner un ou plusieurs commissaires aux comptes.
 
-# 
+# 18
 
 « Sont tenues de désigner au moins un commissaire aux comptes les sociétés qui dépassent, à la clôture d’un exercice social, les seuils fixés par décret en Conseil d’État pour deux des trois critères suivants : le total de leur bilan, le montant de leur chiffre d’affaires hors taxe ou le nombre moyen de leurs salariés au cours de l’exercice.
 
-# 
+# 19
 
 ### « Même si ces seuils ne sont pas atteints, la nomination d’un commissaire aux comptes peut être demandée en justice par un ou plusieurs associés représentant au moins le dixième du capital. » ;
 
-# 
+# 20
 
 ### 13° À l’article L. 227-9-1 :
 
-# 
+# 21
 
 ### a) Le troisième alinéa est supprimé ;
 
-# 
+# 22
 
 ### b) Au quatrième alinéa, qui devient le troisième, les mots : « aux deux alinéas précédents » sont remplacés par les mots : « à l’alinéa précédent » ;
 
-# 
+# 23
 
 ### 14° À l’article L. 228-19, après les mots : « commissaires aux comptes de la société », sont insérés les mots : «, s’il en existe, » ;
 
-# 
+# 24
 
 ### 15° Au 1° du I de l’article L. 232-23, après les mots : « le rapport des commissaires aux comptes sur les comptes annuels », sont insérés les mots : « le cas échéant, » ;
 
-# 
+# 25
 
 ### 16° Après l’article L. 823-2, sont insérés deux articles ainsi rédigés :
 
-# 
+# 26
 
 « Art. L. 823-2-1. – Les personnes et entités qui contrôlent une ou plusieurs sociétés au sens de l’article L. 233-3 désignent au moins un commissaire aux comptes lorsque l’ensemble qu’elles forment avec les sociétés qu’elles contrôlent dépasse les seuils fixés par décret en Conseil d’État pour deux des trois critères suivants : le total cumulé de leur bilan, le montant cumulé hors taxes de leur chiffres d’affaires ou le nombre moyen cumulé de leurs salariés au cours d’un exercice.
 
 <!-- p. 108 -->
 <!-- entete-page: – 108 – -->
 
-# 
+# 27
 
 « Les dispositions qui précèdent ne s’appliquent pas lorsque la personne ou entité qui contrôle une ou plusieurs sociétés est elle-même contrôlée par une personne ou une entité qui a désigné un commissaire aux comptes.
 
-# 
+# 28
 
 ### « Art. L. 823-2-2. – Les entités d’intérêt public nomment au moins un commissaire aux comptes. » ;
 
-# 
+# 29
 
 ### 17° L’article L. 823-12-1 est remplacé par les dispositions suivantes :
 
-# 
+# 30
 
 « Art. L. 823-12-1. – Une norme d’exercice professionnel homologuée par arrêté du garde des sceaux, ministre de la justice détermine les diligences à accomplir par le commissaire aux comptes, lorsque celui-ci est désigné en application de l’article L. 823-2-1, pour lui permettre de s’assurer de la régularité et de la sincérité de ses comptes. » ;
 
-# 
+# 31
 
 18° Les dispositions du présent article s’appliquent à compter du premier exercice ouvert postérieurement à la publication du décret mentionné aux 9°, 12° et 16° du présent article, et au plus tard le 1er janvier 2019.
 
-# 
+# 32
 
 ### Toutefois, les mandats de commissaires aux comptes en cours à cette date se poursuivent jusqu’à leur date d’expiration dans les conditions prévues à l’article L. 823-3 du code de commerce.
 
 ### Article 10
 
-# 
+# 1
 
 I. – Sont constitués dans les limites territoriales des régions issues des regroupements prévus au II de l’article L. 4111-1 du code général des collectivités territoriales, de nouveaux conseils régionaux de l’ordre des experts-comptables qui se substituent aux conseils régionaux existants selon des modalités et à une date définies par l’arrêté du ministre chargé de l’économie prévu à l’article 28 de l’ordonnance n° 45-2138 du 19 septembre 1945 portant institution de l’ordre des experts-comptables et réglementant le titre et la profession d’expert-comptable.
 
-# 
+# 2
 
 Les biens meubles et immeubles, droits et obligations des conseils régionaux dans les régions devant se regrouper dans les conditions mentionnées à l’alinéa précédent, dissouts de plein droit, sont transférés aux nouveaux conseils régionaux à la date de leur création. Les conseils régionaux existants conservent leur capacité juridique, pour les besoins de leur dissolution, jusqu’à cette date. Ce transfert est effectué à titre gratuit.
 
 <!-- p. 109 -->
 <!-- entete-page: – 109 – -->
 
-# 
+# 3
 
 ### II. – L’ordonnance du 19 septembre 1945 mentionnée ci-dessus est ainsi modifiée :
 
-# 
+# 4
 
 ### 1° À l’article 28 :
 
-# 
+# 5
 
 ### a) Les deuxième et quatrième alinéas sont supprimés ;
 
-# 
+# 6
 
 b) Au troisième alinéa, qui devient le deuxième, les mots : « par les membres de l’ordre de leurs catégories professionnelles respectives inscrits au tableau de la région, personnellement établis dans cette région et à jour de leurs cotisations professionnelles. Les membres de l’ordre ne peuvent voter que dans une seule région » sont supprimés.
 
-# 
+# 7
 
 ### 2° À l’article 29 :
 
-# 
+# 8
 
 ### a) Le mot : « Les » est remplacé par les mots : « La composition, les » ;
 
-# 
+# 9
 
 ### b) Le mot : « seront » est remplacé par le mot : « sont » ;
 
-# 
+# 10
 
 ### c) Après les mots : « un décret », sont ajoutés les mots : « en Conseil d’État » ;
 
-# 
+# 11
 
 ### 3° À l’article 33 :
 
-# 
+# 12
 
 ### a) Le premier alinéa est complété par les mots : « au scrutin secret de liste » ;
 
-# 
+# 13
 
 ### b) Les deuxième et troisième alinéas sont supprimés ;
 
-# 
+# 14
 
 ### 4° À l’article 34 :
 
-# 
+# 15
 
 ### a) Le mot : « Les » est remplacé par les mots : « La composition, les » ;
 
-# 
+# 16
 
 ### b) Le mot : « seront » est remplacé par le mot : « sont » ;
 
-# 
+# 17
 
 ### c) Après les mots : « un décret » sont ajoutés les mots : « en Conseil d’État ».
 
-# 
+# 18
 
 ### III. – Le présent article entre en vigueur à la date d’entrée en vigueur des décrets en Conseil d’État pris pour son application et au plus tard le 1er juillet 2019.
 
@@ -2565,41 +2565,41 @@ b) Au troisième alinéa, qui devient le deuxième, les mots : « par les membre
 
 ### Article 11
 
-# 
+# 1
 
 ### I. – L’article L. 613-4 du code de la sécurité sociale est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 « Art. L. 613-4. – Lorsqu’un travailleur indépendant n’a pas déclaré de chiffre d’affaires, de recettes ou de revenus au cours d’une période de deux années civiles consécutives, il est présumé ne plus exercer d’activité professionnelle justifiant son affiliation à la sécurité sociale. Dans ce cas, sa radiation peut être décidée par l’organisme de sécurité sociale dont il relève après que l’intéressé a été informé de cette éventualité, sauf opposition de sa part dans un délai fixé par décret. Elle prend effet au terme de la dernière année au titre de laquelle le revenu ou le chiffre d’affaires est connu. En outre :
 
-# 
+# 3
 
 « a) Si le travailleur indépendant est entrepreneur individuel, la radiation prononcée au premier alinéa emporte de plein droit celle des fichiers, registres ou répertoires tenus par les autres administrations, personnes et organismes destinataires des informations relatives à la cessation d’activité prévues à l’article L. 123-33 du code de commerce ;
 
-# 
+# 4
 
 ### « b) S’il n’est pas un entrepreneur individuel, l’organisme qui prononce cette radiation en informe les administrations, personnes et organismes mentionnés à l’alinéa précédent ;
 
-# 
+# 5
 
 ### « c) S’il est inscrit à un ordre professionnel, l’organisme qui prononce cette radiation informe l’ordre concerné.
 
-# 
+# 6
 
 ### « Un décret en Conseil d’État détermine les conditions d’application du présent article. »
 
-# 
+# 7
 
 ### II. – Les dispositions du I entrent en vigueur à une date fixée par décret et au plus tard le 1er juillet 2019.
 
 ### Article 12
 
-# 
+# 1
 
 ### L’article L. 613-10 du code de la sécurité sociale est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 « Art. L. 613-10. – Les travailleurs indépendants mentionnés à l’article L. 613-7 sont tenus de dédier un compte ouvert dans un des établissements mentionnés à l’article L. 123-24 du code de commerce à l’exercice de l’ensemble des transactions financières liées à leur activité professionnelle
 
@@ -2610,86 +2610,86 @@ b) Au troisième alinéa, qui devient le deuxième, les mots : « par les membre
 
 ### Article 13
 
-# 
+# 1
 
 ### Le code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° À l’article L. 710-1 :
 
-# 
+# 3
 
 ### a) Au deuxième alinéa, les mots : « nécessaires à l’accomplissement de ces missions » sont remplacés par les mots : « directement utiles à l’accomplissement de ses missions » ;
 
-# 
+# 4
 
 ### b) Au troisième alinéa, après le mot : « assurer » sont insérés les mots : « , par tous moyens, y compris par des prestations de services numériques, et » ;
 
-# 
+# 5
 
 ### c) Au 6°, le mot : « marchande » est remplacé par le mot : « concurrentielle », et le mot : « nécessaires » est remplacé par les mots : « directement utiles » ;
 
-# 
+# 6
 
 ### d) Après le douzième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 7
 
 « CCI France, les chambres de commerce et d’industrie de région et, par délégation, les chambres de commerce et d’industrie territoriales, peuvent recruter des personnels de droit privé pour l’exercice de leurs missions. » ;
 
-# 
+# 8
 
 ### e) Au dix-neuvième alinéa, les mots : « communautaires et n’ont pas financé des activités marchandes » sont remplacés par les mots : « européennes » ;
 
-# 
+# 9
 
 ### 2° À l’article L. 711-3 :
 
-# 
+# 10
 
 ### a) Le 4° devient le 3° bis et dans cet alinéa, les mots : « agents de droit public sous statut » sont remplacés par le mot : « personnels » ;
 
-# 
+# 11
 
 ### b) La dernière phrase du 3° bis constitue un 4°.
 
-# 
+# 12
 
 ### 3° À l’article L. 711-7, la dernière phrase du 4° est supprimée ;
 
-# 
+# 13
 
 ### 4° Au 5° de l’article L. 711-8, après les mots : « les personnels » sont insérés les mots : « de droit privé ou » ;
 
-# 
+# 14
 
 ### 5° À l’article L. 711-16 :
 
 <!-- p. 112 -->
 <!-- entete-page: – 112 – -->
 
-# 
+# 15
 
 ### a) Au début du 3°, il est inséré une phrase ainsi rédigée :
 
-# 
+# 16
 
 ### « Elle développe une offre nationale de services mise en œuvre, éventuellement avec des adaptations locales, par chaque chambre de commerce et d’industrie de région. » ;
 
-# 
+# 17
 
 ### b) Au 6°, après les mots : « des personnels de chambres, » sont insérés les mots : « met en place une gestion prévisionnelle des emplois et des compétences au niveau national, » ;
 
-# 
+# 18
 
 ### 6° À l’article L. 712-6, les mots : « de réseau » sont remplacés par les mots : « publics du réseau » ;
 
-# 
+# 19
 
 7° Au dernier alinéa de l’article L. 713-15, après le mot : « région » sont insérés les mots : « est exercé par voie électronique. Le droit de vote aux élections des membres des chambres de commerce et d’industrie, en dehors du renouvellement général » ;
 
-# 
+# 20
 
 8° Au premier alinéa de l’article L. 713-17, après la deuxième occurrence du mot : « région » sont insérés les mots : « pour les élections des membres des chambres de commerce et d’industrie et, pour l’élection des délégués consulaires, par les chambres de commerce et d’industrie et ».
 
@@ -2699,322 +2699,322 @@ b) Au troisième alinéa, qui devient le deuxième, les mots : « par les membre
 
 ### Article 14
 
-# 
+# 1
 
 ### I. – Le premier alinéa de l’article L. 631-11 est remplacé par un alinéa ainsi rédigé :
 
-# 
+# 2
 
 « La rémunération afférente aux fonctions exercées par le débiteur s’il est une personne physique ou les dirigeants de la personne morale est maintenue en l’état, au jour de l’ouverture de la procédure, sauf décision contraire du juge-commissaire saisi sur demande de l’administrateur judiciaire ou du ministère public. Lorsqu’aucun administrateur n’a été désigné, le juge-commissaire peut également être saisi par le mandataire judiciaire. »
 
-# 
+# 3
 
 ### II. – Le premier alinéa de l’article L. 641-11 est ainsi modifié :
 
-# 
+# 4
 
 ### 1° Après la référence : « L. 623-2 », les mots : « et L. 631-11 » sont supprimés ;
 
 <!-- p. 113 -->
 <!-- entete-page: – 113 – -->
 
-# 
+# 5
 
 ### 2° Après la première phrase, est insérée la phrase suivante :
 
-# 
+# 6
 
 « Il fixe la rémunération afférente aux fonctions exercées par le débiteur s’il est une personne physique ou les dirigeants de la personne morale et exerce les compétences qui lui sont dévolues par le second alinéa de l’article L. 631-11. »
 
 ### Article 15
 
-# 
+# 1
 
 ### I. – Le code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Le troisième alinéa de l’article L. 626-27 est complété ainsi qu’il suit :
 
-# 
+# 3
 
 « Avant de statuer, le tribunal examine si la situation du débiteur répond aux conditions posées aux articles L. 645-1 et L. 645-2, et ouvre le cas échéant, avec son accord, une procédure de rétablissement professionnel. » ;
 
-# 
+# 4
 
 ### 2° L’article L. 631-7 est complété par un alinéa ainsi rédigé :
 
-# 
+# 5
 
 « Avant de statuer, le tribunal examine si la situation du débiteur répond aux conditions posées aux articles L. 645-1 et L. 645-2, et ouvre le cas échéant, avec son accord, une procédure de rétablissement professionnel. » ;
 
-# 
+# 6
 
 ### 3° L’article L. 631-20-1 est ainsi complété :
 
-# 
+# 7
 
 « Avant de statuer, le tribunal examine si la situation du débiteur répond aux conditions posées aux articles L. 645-1 et L. 645-2, et ouvre le cas échéant, avec son accord, une procédure de rétablissement professionnel. » ;
 
-# 
+# 8
 
 ### 4° Le I de l’article L. 641-1 est complété d’un alinéa ainsi rédigé :
 
-# 
+# 9
 
 « Avant de statuer, le tribunal examine si la situation du débiteur répond aux conditions posées aux articles L. 645-1 et L. 645-2, et ouvre le cas échéant, avec son accord, une procédure de rétablissement professionnel. » ;
 
-# 
+# 10
 
 ### 5° À l’article L. 645-1, les mots : « qui ne fait l’objet d’aucune procédure collective en cours, » sont supprimés ;
 
-# 
+# 11
 
 ### 6° Le premier alinéa de l’article L. 645-3 est supprimé ;
 
 <!-- p. 114 -->
 <!-- entete-page: – 114 – -->
 
-# 
+# 12
 
 7° Au premier alinéa de l’article L. 645-9, les mots : « demandées simultanément à celle-ci, » sont remplacés par les mots : « sur laquelle il a été sursis à statuer » et les mots : « qui en a sollicité le bénéfice » sont supprimés ;
 
-# 
+# 13
 
 ### 8° L’article L. 641-2-1 est abrogé ;
 
-# 
+# 14
 
 ### 9° À l’article L. 644-2, les mots : « ou de l’article L. 641-2-1 » sont supprimés ;
 
-# 
+# 15
 
 ### 10° Le premier alinéa de l’article L. 644-5 est ainsi rédigé :
 
-# 
+# 16
 
 « Le tribunal prononce la clôture de la liquidation judiciaire au plus tard dans le délai de six mois à compter de la décision ayant ordonné ou décidé l’application de la procédure simplifiée, le débiteur entendu ou dûment appelé. Ce délai est porté à un an lorsque le nombre des salariés du débiteur ainsi que son chiffre d’affaires hors taxes sont supérieurs à des seuils fixés par décret. »
 
-# 
+# 17
 
 ### II. – Les dispositions du présent article ne sont pas applicables aux procédures en cours au jour de la publication de la présente loi.
 
 ### Article 16
 
-# 
+# 1
 
 I. – Dans les conditions prévues par l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance dans un délai de 24 mois à compter de la publication de la présente loi les mesures, relevant du domaine de la loi, nécessaires pour simplifier le droit des sûretés et renforcer son efficacité, tout en assurant un équilibre entre les intérêts des créanciers, titulaires ou non de sûretés, et ceux des débiteurs et des garants et à cette fin :
 
-# 
+# 2
 
 ### 1° Réformer le droit du cautionnement, afin de rendre son régime plus lisible et d’en améliorer l’efficacité, tout en assurant la protection de la caution personne physique ;
 
-# 
+# 3
 
 ### 2° Moderniser les règles du code civil relatives aux privilèges mobiliers et supprimer les privilèges devenus obsolètes ;
 
-# 
+# 4
 
 3° Préciser les règles du code civil relatives au gage de meubles corporels qui soulèvent des difficultés d’application, notamment en prévoyant que le gage peut porter sur des biens meubles immobilisés pas destination ; en précisant l’articulation des règles relatives au gage avec les règles prévues dans le code des procédures civiles d’exécution ; en clarifiant les droits du constituant sur la chose gagée et la sanction du gage de la chose d’autrui ; en assouplissant les règles de réalisation du gage constitué à des fins professionnelles ;
 
 <!-- p. 115 -->
 <!-- entete-page: – 115 – -->
 
-# 
+# 5
 
 ### 4° Abroger les sûretés mobilières spéciales tombées en désuétude ou inutiles, pour les soumettre au droit commun du gage, afin d’améliorer la lisibilité du droit des sûretés ;
 
-# 
+# 6
 
 ### 5° Simplifier et moderniser les règles relatives aux sûretés mobilières spéciales dans le code civil, le code de commerce et le code monétaire et financier ;
 
-# 
+# 7
 
 ### 6° Harmoniser et simplifier les règles de publicité des sûretés mobilières ;
 
-# 
+# 8
 
 ### 7° Préciser les règles du code civil relatives au nantissement de créance, en particulier sur le sort des sommes payées par le débiteur de la créance nantie et sur le droit au paiement du créancier nanti ;
 
-# 
+# 9
 
 ### 8° Compléter les règles du code civil relatives à la réserve de propriété, notamment quant à son extinction et quant aux exceptions pouvant être opposées par le sous-acquéreur ;
 
-# 
+# 10
 
 ### 9° Consacrer dans le code civil la possibilité de céder une créance à titre de garantie ;
 
-# 
+# 11
 
 ### 10° Assouplir les règles relatives à la constitution et à la réalisation de la fiducie-sûreté ;
 
-# 
+# 12
 
 11° Améliorer les règles relatives aux sûretés réelles immobilières, notamment en remplaçant les privilèges immobiliers spéciaux soumis à publicité par des hypothèques légales, en élargissant les dérogations à la prohibition des hypothèques de biens à venir et en étendant le maintien de la couverture hypothécaire en cas de subrogation à l’ensemble des accessoires ;
 
-# 
+# 13
 
 12° Simplifier, clarifier et moderniser les règles relatives aux sûretés et aux créanciers titulaires de sûretés dans le livre VI du code de commerce, en particulier dans les différentes procédures collectives et notamment en adaptant les règles relatives aux sûretés au regard de la nullité de certains actes prévue au chapitre II du titre III du livre VI du code de commerce ;
 
 <!-- p. 116 -->
 <!-- entete-page: – 116 – -->
 
-# 
+# 14
 
 ### 13° Aménager et modifier toutes dispositions de nature législative permettant d’assurer la mise en œuvre et de tirer les conséquences des modifications apportées en application des alinéas 1 à 13 du II ;
 
-# 
+# 15
 
 ### 14° Rendre applicables avec les adaptations nécessaires :
 
-# 
+# 16
 
 a) En Nouvelle-Calédonie et en Polynésie française, les dispositions législatives modifiant le code monétaire et financier résultant des dispositions du présent I et celles résultant du 13°, pour celles qui relèvent de la compétence de l’État ;
 
-# 
+# 17
 
 ### b) Dans les îles Wallis et Futuna, les dispositions législatives résultant du présent I ;
 
-# 
+# 18
 
 ### 15° Procéder aux adaptations nécessaires des dispositions résultant du présent I en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 19
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de quatre mois à compter de la publication de l’ordonnance mentionnée au I.
 
 ### Article 17
 
-# 
+# 1
 
 ### I. – L’article 1929 quater du code général des impôts est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Le 3 est remplacé par les dispositions suivantes :
 
-# 
+# 3
 
 ### « 3. L’inscription ne peut être faite qu’à compter, selon la nature de la créance, de l’émission du titre exécutoire ou de la date à laquelle le redevable a encouru une majoration pour défaut de paiement. » ;
 
-# 
+# 4
 
 ### 2° Au 4 :
 
-# 
+# 5
 
 ### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 6
 
 « La publicité est obligatoire lorsque le montant des sommes dues par un redevable à un même poste comptable ou service assimilé et susceptibles d’être publiées dépasse, au terme d’un semestre civil, un seuil fixé par décret. » ;
 
-# 
+# 7
 
 ### b) Le second alinéa est remplacé par les trois alinéas suivants :
 
 <!-- p. 117 -->
 <!-- entete-page: – 117 – -->
 
-# 
+# 8
 
 ### « Il n’est pas procédé à l’inscription des sommes mentionnées au premier alinéa lorsque le débiteur :
 
-# 
+# 9
 
 ### « 1° Respecte un plan d’apurement échelonné de sa dette ainsi que ses obligations fiscales courantes. Lorsque le plan est dénoncé, le comptable public procède à l’inscription dans un délai de deux mois ;
 
-# 
+# 10
 
 « 2° A déposé, dans les conditions prévues par les articles L. 196 et L. 197 du livre des procédures fiscales, une réclamation d’assiette recevable assortie d’une demande expresse de sursis de paiement prévue à l’article L. 277 du même livre. Dès l’expiration du délai dont dispose le redevable pour saisir le tribunal compétent après notification de la décision de l’administration, ou, en cas de poursuite du litige, dès la notification du jugement de la juridiction saisie, le comptable public procède à l’inscription dans un délai de deux mois. »
 
-# 
+# 11
 
 ### II. – Le code des douanes est ainsi modifié :
 
-# 
+# 12
 
 ### 1° Au 1 ter de l’article 114 et au 4 de l’article 120, les termes : « non contestée » sont supprimés ;
 
-# 
+# 13
 
 ### 2° Au 4 de l’article 379 bis :
 
-# 
+# 14
 
 ### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 15
 
 « La publicité est obligatoire lorsque le montant des sommes dues par un redevable à un même poste comptable ou service assimilé et susceptibles d’être publiées dépasse, au terme d’un semestre civil, un seuil fixé par décret. » ;
 
-# 
+# 16
 
 ### b) Le second alinéa est remplacé par les trois alinéas suivants :
 
-# 
+# 17
 
 ### « Il n’est pas procédé à l’inscription des sommes mentionnées au premier alinéa lorsque le débiteur :
 
-# 
+# 18
 
 ### « 1° Respecte un plan d’apurement échelonné de sa dette. Lorsque le plan est dénoncé, le comptable public procède à l’inscription dans un délai de deux mois.
 
-# 
+# 19
 
 « 2° A déposé une contestation d’un avis de mise en recouvrement assortie d’une demande expresse de sursis de paiement à laquelle il a été fait droit. Lorsque le sursis de paiement prend fin, le comptable public procède à l’inscription dans un délai de deux mois. »
 
 <!-- p. 118 -->
 <!-- entete-page: – 118 – -->
 
-# 
+# 20
 
 ### III. – Les dispositions du présent article s’appliquent aux créances exigibles à compter d’une date fixée par décret et au plus tard du 1er janvier 2020.
 
 ### Article 18
 
-# 
+# 1
 
 ### I. – Le quatrième alinéa de l’article L. 622-24 du code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° La sixième phrase est ainsi modifiée :
 
-# 
+# 3
 
 ### a) Les mots : « si une procédure administrative d’établissement de l’impôt a été mise en œuvre » sont remplacés par les mots : « si une procédure de contrôle ou de rectification de l’impôt a été engagée » ;
 
-# 
+# 4
 
 ### b) Après les mots : « doit être », le mot : « effectué » est remplacé par le mot : « réalisé » ;
 
-# 
+# 5
 
 ### 2° Après la sixième phrase du quatrième alinéa de l’article L. 622-24, il est inséré une phrase ainsi rédigée :
 
-# 
+# 6
 
 « Dans le cas de la détermination de l’assiette et du calcul de l’impôt, en dehors des procédures de contrôle ou de rectification de l’impôt, l’établissement définitif des créances admises à titre provisionnel doit être effectué par l’émission du titre exécutoire dans un délai de douze mois à compter de la date de publication au Bulletin officiel des annonces civiles et commerciales, à l’exception des procédures de liquidation judiciaire et de liquidation judiciaire simplifiée pour lesquelles le délai prévu par l’article L. 624-1 s’applique. »
 
-# 
+# 7
 
 ### II. – Les dispositions du présent article s’appliquent aux procédures collectives ouvertes à compter du 1er janvier de l’année suivant l’entrée en vigueur de la présente loi.
 
 ### Article 19
 
-# 
+# 1
 
 ### I. – Le troisième alinéa de l’article L. 642-7 du code de commerce est ainsi complété :
 
-# 
+# 2
 
 ### « Par dérogation, toute clause imposant au cessionnaire d’un bail des dispositions solidaires avec le cédant est réputée non écrite. »
 
 <!-- p. 119 -->
 <!-- entete-page: – 119 – -->
 
-# 
+# 3
 
 ### II. – Les dispositions du I du présent article ne sont pas applicables aux procédures en cours au jour de la publication de la présente loi.
 
@@ -3032,399 +3032,399 @@ a) En Nouvelle-Calédonie et en Polynésie française, les dispositions législa
 
 ### Article 20
 
-# 
+# 1
 
 ### I. – Le titre II du livre II du code monétaire et financier est complété par un chapitre IV ainsi rédigé :
 
-#  
+# 2 3
 
 ### « CHAPITRE IV
 
 ### « Plans d’épargne retraite
 
-#  
+# 4 5
 
 ### « Section 1
 
 ### « Dispositions communes
 
-#  
+# 6 7
 
 ### « Sous-section 1
 
 ### « Définition
 
-# 
+# 8
 
 « Art. L. 224-1. – Les personnes physiques peuvent verser des sommes dans un plan d’épargne retraite. Le plan a pour objet l’acquisition et la jouissance de droits viagers personnels ou le versement d’un capital, payables au titulaire à compter, au plus tôt, de la date de liquidation de sa pension dans un régime obligatoire d’assurance vieillesse ou de l’âge fixé en application de l’article L. 351-1 du code de la sécurité sociale.
 
-# 
+# 9
 
 « Le plan donne lieu à ouverture d’un compte-titres ou, pour les plans ouverts auprès d’une entreprise d’assurance, d’une mutuelle ou union, d’une institution de prévoyance ou union ou d’un organisme de retraite professionnelle supplémentaire, à l’adhésion à un contrat d’assurance de groupe dont l’exécution est liée à la cessation d’activité professionnelle.
 
 <!-- p. 120 -->
 <!-- entete-page: – 120 – -->
 
-# 
+# 10
 
 ### « Le plan prévoit la possibilité pour le titulaire d’acquérir une rente viagère à la date prévue au premier alinéa, ainsi qu’une option de réversion de cette rente au profit d’un bénéficiaire en cas de décès du titulaire.
 
-# 
+# 11
 
 ### « Sous-section 2
 
-# 
+# 12
 
 ### « Composition et gestion
 
-# 
+# 13
 
 ### « Art. L. 224-2. – Les sommes versées dans un plan d’épargne retraite peuvent provenir :
 
-# 
+# 14
 
 ### « 1° De versements volontaires du titulaire ;
 
-# 
+# 15
 
 « 2° De sommes versées au titre de la participation aux résultats de l’entreprise mentionnée au titre II du livre III de la troisième partie du code du travail ou de l’intéressement mentionné au titre Ier du même livre III, ou de versements des entreprises mentionnés au titre III du même livre III, ainsi que des droits inscrits au compte épargne-temps ou, en l’absence de compte épargne-temps dans l’entreprise et dans des limites fixées par décret, des sommes correspondant à des jours de repos non pris, s’agissant des plans d’épargne retraite d’entreprise ;
 
-# 
+# 16
 
 ### « 3° De versements obligatoires du salarié ou de l’employeur, s’agissant des plans d’épargne retraite d’entreprise auxquels le salarié est affilié à titre obligatoire.
 
-# 
+# 17
 
 « Art. L. 224-3. – Les versements dans un plan d’épargne retraite ayant donné lieu à l’ouverture d’un compte-titres sont affectés à l’acquisition de titres financiers offrant une protection suffisante de l’épargne investie et figurant sur une liste fixée par voie réglementaire, en prenant en considération les modalités de gestion financière du plan.
 
-# 
+# 18
 
 « Les versements dans un plan d’épargne retraite ayant donné lieu à l’adhésion à un contrat d’assurance de groupe dont l’exécution est liée à la cessation d’activité professionnelle sont affectés à l’acquisition de droit exprimés en euros, de droits exprimés en parts de provision de diversification ou de droits exprimés en unités de compte constituées des titres financiers mentionnés à l’alinéa précédent, sous réserve de l’article L. 131-1 du code des assurances.
 
-# 
+# 19
 
 ### « Sauf décision contraire et expresse du titulaire, les versements sont affectés selon une allocation de l’épargne permettant de réduire progressivement les risques financiers pour le titulaire, dans des conditions fixées par décret. Il est également proposé au titulaire au moins une autre allocation d’actifs correspondant à un profil d’investissement différent.
 
 <!-- p. 121 -->
 <!-- entete-page: – 121 – -->
 
-# 
+# 20
 
 ### « Sous-section 3
 
-# 
+# 21
 
 ### « Disponibilité de l’épargne
 
-# 
+# 22
 
 « Art. L. 224-4. – I. – Les droits constitués dans le cadre du plan d’épargne retraite peuvent être, à la demande du titulaire, liquidés ou rachetés avant la date mentionnée à l’article L. 224-1 dans les seuls cas suivants :
 
-# 
+# 23
 
 ### « 1° Le décès du conjoint du titulaire ou de son partenaire lié par un pacte civil de solidarité ;
 
-# 
+# 24
 
 ### « 2° L’invalidité du titulaire, de ses enfants, de son conjoint ou de son partenaire lié par un pacte civil de solidarité. Cette invalidité s’apprécie au sens des 2° et 3° de l’article L. 341-4 du code de sécurité sociale ;
 
-# 
+# 25
 
 ### « 3° La situation de surendettement du titulaire, définie à l’article L. 711-1 du code de la consommation ;
 
-# 
+# 26
 
 « 4° L’expiration des droits à l’assurance chômage du titulaire, ou le fait pour le titulaire d’un plan qui a exercé des fonctions d’administrateur, de membre du directoire ou de membre de conseil de surveillance et n’a pas liquidé sa pension dans un régime obligatoire d’assurance vieillesse de ne pas être titulaire d’un contrat de travail ou d’un mandat social depuis deux ans au moins à compter du non-renouvellement de son mandat social ou de sa révocation ;
 
-# 
+# 27
 
 « 5° La cessation d’activité non salariée du titulaire à la suite d’un jugement de liquidation judiciaire en application du livre VI du code de commerce ou toute situation justifiant ce retrait ou ce rachat selon le président du tribunal de commerce auprès duquel est instituée une procédure de conciliation mentionnée à l’article L. 611-4 du même code, qui en effectue la demande avec l’accord du titulaire ;
 
-# 
+# 28
 
 « 6° L’affectation des sommes épargnées à l’acquisition de la résidence principale. Les droits correspondants aux sommes mentionnées au 3° de l’article L. 224-2 ne peuvent être liquidés ou rachetés pour ce motif.
 
-# 
+# 29
 
 ### « II. – Le décès du titulaire avant la date mentionnée à l’article L. 224-1 entraîne la clôture du plan.
 
 <!-- p. 122 -->
 <!-- entete-page: – 122 – -->
 
-# 
+# 30
 
 ### « Art. L. 224-5. – À la date mentionnée à l’article L. 224-1 :
 
-# 
+# 31
 
 ### « 1° Les droits correspondant aux sommes mentionnées au 3° de l’article L. 224-2 sont délivrés sous la forme d’une rente viagère ;
 
-# 
+# 32
 
 « 2° Les droits correspondant aux autres versements sont délivrés, au choix du titulaire, sous la forme d’un capital, libéré en une fois ou de manière fractionnée, ou d’une rente viagère, sauf lorsque le titulaire a opté expressément et irrévocablement pour liquider tout ou partie de ses droits par l’acquisition d’une rente viagère lors de l’ouverture du plan.
 
-# 
+# 33
 
 « Art. L. 224-6. – Les droits individuels en cours de constitution sont transférables vers tout autre plan d’épargne retraite. Le transfert des droits n’emporte pas modification des conditions de leur rachat ou de leur liquidation mentionnées à la présente sous-section.
 
-# 
+# 34
 
 « Les frais encourus à l’occasion d’un tel transfert ne peuvent excéder 3 % des droits acquis. Ils sont nuls à l’issue d’une période de cinq ans à compter du premier versement dans le plan, ou lorsque le transfert intervient à compter de la date mentionnée à l’article L. 224-1.
 
-# 
+# 35
 
 ### « Les droits individuels relatifs aux plans d’épargne retraite d’entreprise auxquels le salarié est affilié à titre obligatoire ne sont transférables que lorsque le titulaire n’est plus tenu d’y adhérer.
 
-# 
+# 36
 
 « Lorsque le plan d’épargne retraite donne lieu à l’adhésion à un contrat d’assurance de groupe dont l’exécution est liée à la cessation d’activité professionnelle, le contrat peut prévoir de réduire la valeur de transfert dans des conditions et limites fixées par voie réglementaire, dans le cas où le droit de transfert des provisions mathématiques excède la quote-part de l’actif qui les représente.
 
-# 
+# 37
 
 ### « Sous-section 4
 
-# 
+# 38
 
 ### « Information des titulaires
 
-# 
+# 39
 
 « Art. L. 224-7. – Les titulaires bénéficient d’une information régulière sur leurs droits, dans des conditions fixées par voie réglementaire, s’agissant notamment de la valeur des droits en cours de constitution et des modalités de leur transfert vers un autre plan d’épargne retraite.
 
 <!-- p. 123 -->
 <!-- entete-page: – 123 – -->
 
-# 
+# 40
 
 ### « Sous-section 5
 
-# 
+# 41
 
 ### « Modalités d’application
 
-# 
+# 42
 
 « Art. L. 224-8. – Sauf disposition contraire, les modalités d’application du présent chapitre sont précisées par décret en Conseil d’État. »
 
-# 
+# 43
 
 ### II. – Les trois derniers alinéas de l’article L. 137-16 du code de la sécurité sociale sont remplacés par un alinéa ainsi rédigé :
 
-# 
+# 44
 
 « Le taux de la contribution mentionnée à l’article L. 137-15 est fixé à 16 % pour les versements par l’employeur des sommes mentionnées aux 2° et 3° de l’article L. 224-2 du code monétaire et financier, lorsque le plan d’épargne retraite d’entreprise prévoit que l’allocation de l’épargne mentionnée au dernier alinéa de l’article L. 224-3 du même code est affectée, selon des modalités fixées par décret, à l’acquisition de parts de fonds comportant au moins 10 % de titres susceptibles d’être employés dans un plan d’épargne en actions destiné au financement des petites et moyennes entreprises et des entreprises de taille intermédiaire, dans les conditions prévues à l’article L. 221-32-2 du même code. »
 
-# 
+# 45
 
 ### III. – Les I et II entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2020.
 
-# 
+# 46
 
 IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois à compter de la publication de la présente loi, les mesures relevant du domaine de la loi afin :
 
-# 
+# 47
 
 1° D’instituer un régime juridique harmonisé de l’épargne constituée en vue de la cessation d’activité professionnelle, en complétant le chapitre IV du titre II du livre II du code monétaire et financier afin de rénover les règles applicables aux contrats mentionnés au deuxième alinéa de l’article L. 132-23 du code des assurances, aux contrats régis par l’article L. 141-1 du même code, aux contrats mentionnés au deuxième alinéa de l’article L. 223-22 du code de la mutualité, aux opérations mentionnées à l’article L. 932-23 du code de la sécurité sociale qui sont liées à la cessation d’activité professionnelle et aux plans d’épargne pour la retraite collectifs mentionnés à l’article L. 3334-1 du code du travail, en définissant :
 
 <!-- p. 124 -->
 <!-- entete-page: – 124 – -->
 
-# 
+# 48
 
 ### a) Les règles applicables aux produits d’épargne retraite proposés dans un cadre collectif, notamment :
 
-# 
+# 49
 
 - les règles de gouvernance et les modalités d’association des salariés de l’entreprise aux prises de décision concernant la gestion de l’épargne résultant des versements prévus à l’article L. 224-2 du code monétaire et financier ;
 
-# 
+# 50
 
 ### – les règles de mise en place de ces produits au sein de l’entreprise, ainsi que les obligations d’information et de conseil applicables dans ce cadre ;
 
-# 
+# 51
 
 ### – les modalités de gestion des droits des salariés en cas de modification de la situation juridique de l’entreprise ;
 
-# 
+# 52
 
 - le régime juridique applicable à un produit d’épargne retraite ayant, sauf exception fondée sur l’ancienneté dans l’entreprise des intéressés, vocation à bénéficier à l’ensemble des salariés de l’entreprise, en particulier l’origine des sommes pouvant alimenter cette épargne et les actifs éligibles ;
 
-# 
+# 53
 
 - le régime juridique applicable à un produit d’épargne retraite à affiliation obligatoire pouvant ne couvrir qu’une ou plusieurs catégories de salariés placés dans une situation identique au regard des garanties offertes, en particulier les titulaires de ce produit, l’origine des sommes ayant vocation à alimenter cette épargne et les actifs éligibles ;
 
-# 
+# 54
 
 b) Les règles applicables aux produits d’épargne retraite individuels, notamment les conditions dans lesquelles ces produits doivent être souscrits ou gouvernés par une association et les obligations d’information et de conseil ;
 
-# 
+# 55
 
 ### 2° De modifier le code des assurances pour établir le régime juridique des contrats d’assurance de groupe dont l’exécution est liée à la cessation d’activité professionnelle, en précisant notamment :
 
-# 
+# 56
 
 a) Les conditions dans lesquelles les entreprises d’assurance et les autres entités juridiques autorisées doivent établir une comptabilité auxiliaire d’affectation pour les engagements concernés, afin de protéger les droits des épargnants s’agissant de l’affectation de la participation aux bénéfices techniques et financiers ou en cas de défaillance du prestataire ;
 
-# 
+# 57
 
 ### b) La nature des garanties complémentaires à un plan d’épargne retraite pouvant figurer dans les contrats concernés ;
 
 <!-- p. 125 -->
 <!-- entete-page: – 125 – -->
 
-# 
+# 58
 
 ### c) Les conditions de fixation des tarifs pratiqués au titre de ces contrats ;
 
-# 
+# 59
 
 ### 3° De procéder aux adaptations et harmonisations des codes et lois pour tenir compte des dispositions du I et de celles prises en application des 1° et 2° ;
 
-# 
+# 60
 
 4° De définir les conditions dans lesquelles les dispositions du I et celles prises en application des 1° et 2° du présent IV sont applicables, en tout ou partie, aux produits d’épargne retraite existants et aux contrats en cours.
 
-# 
+# 61
 
 ### Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 ### Article 21
 
-# 
+# 1
 
 ### I. – Le code des assurances est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au premier alinéa de l’article L. 113-3, après les mots : « est payable » sont insérés les mots : « en numéraire » ;
 
-# 
+# 3
 
 ### 2° Au 2° de l’article L. 131-1 :
 
-# 
+# 4
 
 ### a) Le premier alinéa est complété par les dispositions suivantes :
 
-# 
+# 5
 
 ### « Dans ce cas, cette option est réputée s’appliquer aussi au bénéficiaire, sauf mention expresse contraire. » ;
 
-# 
+# 6
 
 ### b) Au troisième alinéa :
 
-# 
+# 7
 
 ### i) Après les mots : « son conjoint » sont insérés les mots : « ou partenaire lié par un pacte civil de solidarité » ;
 
-# 
+# 8
 
 ### ii) Après les mots : « leurs descendants ou » le mot : « leurs » est remplacé par le mot : « ses » ;
 
-# 
+# 9
 
 ### iii) Après le mot : « détenu » sont insérés les mots : « ensemble ou séparément » ;
 
-# 
+# 10
 
 ### iv) Après les mots : « précédant le paiement, » sont insérés les mots : « plus de 10 % » ;
 
-# 
+# 11
 
 ### 3° Après l’article L. 131-1, il est inséré un article L. 131-1-1 ainsi rédigé :
 
 <!-- p. 126 -->
 <!-- entete-page: – 126 – -->
 
-# 
+# 12
 
 « Art. L. 131-1-1. – Les unités de compte mentionnées au deuxième alinéa de l’article L. 131-1 peuvent être constituées de parts de fonds d’investissement alternatifs ouverts à des investisseurs professionnels, relevant de la sous-section 3 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier, dans le respect de conditions tenant notamment à la situation financière, aux connaissances ou à l’expérience en matière financière du contractant. Un décret en Conseil d’État fixe ces conditions et les fonds concernés. » ;
 
-# 
+# 13
 
 ### 4° Le deuxième alinéa de l’article L. 132-21-1 est remplacé par les dispositions suivantes :
 
-# 
+# 14
 
 « La valeur de rachat ou de transfert des engagements mentionnés au 1° de l’article L. 134-1 inclut le montant de la conversion des droits exprimés en parts de la provision de diversification mentionnée à ce même article.
 
-# 
+# 15
 
 « La valeur de rachat ou de transfert des engagements mentionnés au 2° de l’article L. 134-1 correspond à la valeur liquidative des parts de provision de diversification. À l’échéance, la valeur de rachat ne peut être inférieure au montant de la garantie exprimée en euros.
 
-# 
+# 16
 
 ### « Les modalités de détermination de la valeur de rachat ou de transfert mentionnée aux deux alinéas précédents sont précisées par un décret en Conseil d’État. » ;
 
-# 
+# 17
 
 ### 5° À l’article L. 134-1 :
 
-# 
+# 18
 
 ### a) La dernière phrase du deuxième alinéa est remplacée par les mots : « Ces engagements peuvent être exprimés selon l’une ou l’autre des deux modalités suivantes : » ;
 
-# 
+# 19
 
 ### b) Après le deuxième alinéa sont insérés trois alinéas ainsi rédigés :
 
-# 
+# 20
 
 ### « 1° La rente ou le capital garantis sont exprimés en euros et en parts de provisions de diversification ;
 
-# 
+# 21
 
 ### « 2° La rente ou le capital garantis sont exprimés uniquement en parts de provisions de diversification avant l’échéance et donnent lieu à une garantie à l’échéance exprimée en euros.
 
-# 
+# 22
 
 ### « Les engagements contractés dans la modalité définie au 1° peuvent, avec l’accord des parties, être transformés en engagements définis au 2°. » ;
 
 <!-- p. 127 -->
 <!-- entete-page: – 127 – -->
 
-# 
+# 23
 
 ### 6° L’article L. 134-2 est complété par un alinéa ainsi rédigé :
 
-# 
+# 24
 
 ### « Les engagements mentionnés aux 1° et 2° de l’article L. 134-1 peuvent être regroupés dans une même comptabilité auxiliaire d’affectation. » ;
 
-# 
+# 25
 
 ### 7° À l’article L. 134-3 :
 
-# 
+# 26
 
 ### a) Au premier alinéa :
 
-# 
+# 27
 
 i) Les mots : « faisant l’objet d’une comptabilité auxiliaire d’affectation mentionnée à l’article L. 134-2 » sont remplacés par les mots : « mentionnés au 1° de l’article L. 134-1 » ;
 
-# 
+# 28
 
 ### ii) Les mots : « de ses engagements faisant l’objet d’une comptabilité auxiliaire d’affectation » sont remplacés par les mots : « de la provision de diversification des engagements mentionnés au 1° de l’article L. 134-1 » ;
 
-# 
+# 29
 
 ### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 30
 
 « Pour les engagements mentionnés au 2° de l’article L. 134-1, s’il apparaît que la valeur des actifs en représentation de ces engagements n’est pas suffisante pour assurer la garantie à l’échéance, l’entreprise d’assurance constitue une provision pour garantie à terme. L’entreprise d’assurance assure la représentation de cette provision par un apport d’actifs équivalent. Lorsque le niveau de la représentation de cette provision le permet, l’entreprise d’assurance réaffecte des actifs de celle-ci à la représentation d’autres réserves ou provisions. » ;
 
-# 
+# 31
 
 ### II. – Le I de l’article 125-0 A du code général des impôts est ainsi modifié :
 
-# 
+# 32
 
 ### 1° Après le dixième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 33
 
 « c) La transformation partielle ou totale d’un bon ou contrat mentionné au 1° du présent I, dont les primes versées sont affectées à l’acquisition de droits mentionnés au 1° de l’article L. 134-1 du code des assurances, en un bon ou contrat mentionné au 1° du présent I dont une part ou l’intégralité des primes sont affectées à l’acquisition de droits mentionnés au 2° de l’article L. 134-1 du codes des assurances. Si le contrat a fait l’objet, au cours des six mois précédant la transformation, de conversions d’engagements autres que ceux exprimés en unités de compte ou donnant lieu à la constitution d’une provision de diversification en engagements exprimés en unités de compte, seuls les engagements autres
 
@@ -3433,288 +3433,288 @@ i) Les mots : « faisant l’objet d’une comptabilité auxiliaire d’affectat
 
 ### que ceux exprimés en unités de compte ou donnant lieu à la constitution d’une provision de diversification peuvent faire l’objet de la conversion mentionnée au dernier alinéa du présent 2°. » ;
 
-# 
+# 34
 
 ### 2° Le début du onzième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 35
 
 ### « Le cas échéant, le premier alinéa, le a et le c du présent 2° (le reste sans changement) ».
 
-# 
+# 36
 
 ### III. – Le code de la mutualité est ainsi modifié :
 
-# 
+# 37
 
 ### 1° À l’article L. 223-2 :
 
-# 
+# 38
 
 a) Au deuxième alinéa, les mots : « il peut cependant opter pour la remise de titres ou de parts lorsque ceux-ci sont négociables et ne confèrent pas directement le droit de vote à l’assemblée générale des actionnaires d’une société inscrite à la cote officielle d’un marché réglementé de valeurs mobilières. » sont remplacés par les mots : « cependant, la remise de titres ou de parts, dans le respect des actifs éligibles en représentation des engagements en unités de compte, est possible dans le respect des conditions suivantes : » ;
 
-# 
+# 39
 
 ### b) Après le deuxième alinéa, sont insérés cinq alinéas ainsi rédigés :
 
-# 
+# 40
 
 « 1° Le membre participant ou le bénéficiaire peut opter pour la remise de titres ou de parts lorsque ceux-ci sont négociés sur un marché réglementé, à l’exception des titres ou des parts qui confèrent directement le droit de vote à l’assemblée générale des actionnaires d’une société inscrite à la cote officielle d’une bourse de valeurs. Dans le cas où un organisme de placement collectif en valeurs mobilières ou un placement collectif relevant des paragraphes 1er et 2, du sous-paragraphe 2 du paragraphe 5 et du paragraphe 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1er du paragraphe 1er de la sous-section 3 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier a été scindé en application des articles L. 214-7-4, L. 214-24-33, L. 214-8-7 ou L. 214-24-41 du même code, la mutuelle ou l’union propose au membre participant ou au bénéficiaire le règlement correspondant aux actions ou parts de l’organisme issu de la scission et qui a reçu les actifs dont la cession n’aurait pas été conforme à l’intérêt des actionnaires ou des porteurs de parts, sous forme de remise des actions ou parts de cet organisme ;
 
 <!-- p. 129 -->
 <!-- entete-page: – 129 – -->
 
-# 
+# 41
 
 « 2° Le membre participant peut opter irrévocablement à tout moment, avec l’accord de la mutuelle ou de l’union, pour la remise de titres ou de parts non négociés sur un marché réglementé, notamment de parts de fonds communs de placement à risques ou non négociables, au moment du rachat des engagements exprimés en unité de compte d’un contrat. Dans ce cas, cette option est réputée s’appliquer aussi au bénéficiaire, sauf mention expresse contraire.
 
-# 
+# 42
 
 « Un bénéficiaire désigné par le contrat peut également, dans des conditions définies par décret en Conseil d’État, opter irrévocablement pour la remise de tels titres ou parts en cas d’exercice de la clause bénéficiaire. L’exercice de cette option par le bénéficiaire n’entraîne pas acceptation du bénéfice du contrat, au sens de l’article L. 132-9 du présent code.
 
-# 
+# 43
 
 « Ce paiement en titres ou en parts non négociables ou non négociés sur un marché réglementé ne peut s’opérer qu’avec des titres ou des parts qui ne confèrent pas de droit de vote et qu’à la condition que le membre participant, son conjoint ou partenaire lié par un pacte civil de solidarité, leurs ascendants, leurs descendants ou ses frères et sœurs n’aient pas détenu, ensemble ou séparément, directement ou indirectement, au cours des cinq années précédant le paiement, plus de 10 % des titres ou des parts de la même entité que ceux remis par la mutuelle ou l’union ;
 
-# 
+# 44
 
 « 3° Le membre participant ou un bénéficiaire désigné par le contrat peut également opter irrévocablement pour la remise des parts ou actions de fonds d’investissements alternatifs mentionnées au 1° dans les conditions prévues au 2° » ;
 
-# 
+# 45
 
 ### 2° Après l’article L. 223-2, il est inséré un article L. 223-2-1 ainsi rédigé :
 
-# 
+# 46
 
 « Art. L. 223-2-1. – Les unités de compte définies à l’article L. 223-2 peuvent être constituées de parts de fonds d’investissement alternatifs ouverts à des investisseurs professionnels, relevant de la sous-section 3 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier, dans le respect de conditions tenant notamment à la situation financière, aux connaissances ou à l’expérience en matière financière du membre participant. Un décret en Conseil d’État fixe ces conditions et les fonds concernés. » ;
 
 <!-- p. 130 -->
 <!-- entete-page: – 130 – -->
 
-# 
+# 47
 
 ### 3° Au deuxième alinéa de l’article L. 223-25-4, les mots : « donnant lieu à la constitution d’une provision de diversification » sont remplacés par les mots : « mentionnés à l’article L. 134-1 du code des assurances ».
 
-# 
+# 48
 
 ### IV. – Le iv du b du 2° du II s’applique aux demandes de rachats présentées à compter de l’entrée en vigueur de la présente loi.
 
 ### Article 22
 
-# 
+# 1
 
 ### I. – Le code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au 1 du I de l’article L. 411-2, les mots : « ou à un montant et une quotité du capital de l’émetteur fixés par le règlement général » sont supprimés ;
 
-# 
+# 3
 
 ### 2° L’article L. 412-1 est complété par un III ainsi rédigé :
 
-# 
+# 4
 
 « III. – Les personnes ou les entités qui procèdent à une offre de titres financiers mentionnée au 1 du I de l’article L. 411-2 ou à une autre offre définie à cet article et proposée par l’intermédiaire d’un prestataire de services d’investissement ou d’un conseiller en investissements participatifs au moyen d’un site internet remplissant les caractéristiques fixées par le règlement général de l’Autorité des marchés financiers doivent, au préalable, publier et tenir à la disposition de toute personne intéressée un document synthétique destiné à l’information du public et présentant les caractéristiques de l’opération et de l’émetteur, dans les cas et modalités précisés par le règlement général de l’Autorité des marchés financiers.
 
-# 
+# 5
 
 ### « Ce règlement général détermine les cas et modalités de dépôt à l’Autorité des marchés financiers préalablement à sa diffusion du document établi lors d’une offre mentionnée au 1 du I de l’article L. 411-2. » ;
 
-# 
+# 6
 
 ### 3° À l’article L. 433-4, les II à V sont remplacés par les dispositions suivantes :
 
-# 
+# 7
 
 « II. – 1. Le règlement général de l’Autorité des marchés financiers fixe les modalités selon lesquelles, à l’issue de toute offre publique et dans un délai de trois mois à l’issue de la clôture de cette offre, les titres non présentés par les actionnaires minoritaires, dès lors qu’ils représentent moins de 10 % du capital et des droits de vote, sont transférés aux actionnaires majoritaires à leur demande, et les détenteurs indemnisés ;
 
 <!-- p. 131 -->
 <!-- entete-page: – 131 – -->
 
-# 
+# 8
 
 « 2. Selon les modalités fixées par le règlement général de l’Autorité des marchés financiers, l’indemnisation est égale, par titre, au prix proposé lors de la dernière offre ou, le cas échéant, au résultat de l’évaluation effectuée selon les méthodes objectives pratiquées en cas de cession d’actifs et tient compte, selon une pondération appropriée à chaque cas, de la valeur des actifs, des bénéfices réalisés, de la valeur boursière, de l’existence de filiales et des perspectives d’activité ;
 
-# 
+# 9
 
 « 3. Lorsque la première offre publique a eu lieu en tout ou partie sous forme d’échange de titres, l’indemnisation peut consister en un règlement en titres, à condition qu’un règlement en numéraire soit proposé à titre d’option, selon des modalités fixées par le règlement général de l’Autorité des marchés financiers ;
 
-# 
+# 10
 
 « 4. Le montant de l’indemnisation revenant aux détenteurs non identifiés est consigné. En outre, lorsque les détenteurs de titres mentionnés au 3 ne sont pas identifiés, l’indemnisation est effectuée en numéraire et son montant consigné. Les modalités de consignation sont fixées par le règlement général de l’Autorité des marchés financiers.
 
-# 
+# 11
 
 « III. – Le règlement général de l’Autorité des marchés financiers fixe également les modalités d’application de la procédure prévue au II aux titres donnant ou pouvant donner accès au capital, lorsque les titres de capital susceptibles d’être créés notamment par conversion, souscription, échange ou remboursement des titres donnant ou pouvant donner accès au capital non présentés, une fois additionnés avec les titres de capital existants non présentés, représentent moins de 10 % de la somme des titres de capital existants et susceptibles d’être créés.
 
-# 
+# 12
 
 « IV. – Le 1° du I et les II et III sont également applicables, selon des modalités fixées par le règlement général de l’Autorité des marchés financiers, aux instruments financiers négociés sur tout marché d’instruments financiers ne constituant pas un marché réglementé d’un État membre de l’Union européenne ou d’un autre État partie à l’accord sur l’Espace économique européen, lorsque la personne qui gère ce marché en fait la demande auprès de cette Autorité. » ;
 
-# 
+# 13
 
 ### 4° Au I de l’article L. 621-7, après les mots : « lorsqu’ils procèdent à une offre au public » sont ajoutés les mots : « , à une offre mentionnée au 1 du I de l’article L. 411-2 » ;
 
-# 
+# 14
 
 ### 5° À l’article L. 621-8 :
 
 <!-- p. 132 -->
 <!-- entete-page: – 132 – -->
 
-# 
+# 15
 
 ### a) Au I, les mots : « à l’article L. 412-1 » sont remplacés par les mots : « aux I et II de l’article L. 412-1 » ;
 
-# 
+# 16
 
 ### b) Après le VIII, il est inséré un VIII bis ainsi rédigé :
 
-# 
+# 17
 
 « VIII bis. – Tout fait nouveau ou toute erreur ou inexactitude concernant les informations contenues dans le document synthétique mentionné au III de l’article L. 412-1, qui est susceptible d’avoir une influence significative sur l’évaluation des instruments financiers et survient ou est constaté entre le début de l’offre et la clôture définitive de l’opération, est mentionné dans une note complémentaire dans des conditions fixées par le règlement général de l’Autorité des marchés financiers. » ;
 
-# 
+# 18
 
 ### 6° Au premier alinéa du II de l’article L. 621-8-1, le mot « l’opération » est remplacé par les mots : « toute opération mentionnée à l’article L. 412-1 » ;
 
-# 
+# 19
 
 ### 7° Au premier alinéa de l’article L. 621-8-2, après les mots : « les opérations d’offre au public de titres financiers » sont ajoutés les mots : « , d’offre relevant du 1 du I de l’article L. 411-2 » ;
 
-# 
+# 20
 
 ### 8° Le I de l’article L. 621-9 est remplacé par les dispositions suivantes :
 
-# 
+# 21
 
 ### « I. – Afin d’assurer l’exécution de sa mission, l’Autorité des marchés financiers réalise des contrôles et des enquêtes.
 
-# 
+# 22
 
 ### « Elle veille à la régularité des offres et opérations suivantes :
 
-# 
+# 23
 
 « 1° Les opérations effectuées sur des instruments financiers lorsqu’ils sont offerts au public et sur des instruments financiers, unités mentionnées à l’article L. 229-7 du code de l’environnement et actifs mentionnés au II de l’article L. 421-1 du présent code admis aux négociations sur une plate-forme de négociation ou pour lesquels une demande d’admission à la négociation sur une telle plate-forme a été présentée ;
 
-# 
+# 24
 
 « 2° Les offres au public de parts sociales mentionnées au quatrième alinéa de l’article L. 512-1 du présent code ou des offres au public de certificats mutualistes mentionnées au premier alinéa du II de l’article L. 322-26-8 du code des assurances ;
 
-# 
+# 25
 
 ### « 3° Les offres mentionnées au 1 du I de l’article L. 411-2 ;
 
 <!-- p. 133 -->
 <!-- entete-page: – 133 – -->
 
-# 
+# 26
 
 « 4° Les offres ne donnant pas lieu à la publication du document d’information mentionné au premier alinéa du I de l’article L. 412-1 et réalisées par l’intermédiaire d’un prestataire de services d’investissement ou d’un conseiller en investissements participatifs au moyen de son site internet, ainsi que les offres de minibons mentionnés à l’article L. 223-6 et les offres de jetons mentionnées à l’article L. 552-3 ;
 
-# 
+# 27
 
 ### « 5° Les opérations effectuées sur des contrats commerciaux relatifs à des matières premières, liés à un ou plusieurs instruments financiers ou unités mentionnées à l’article L. 229-7 du code de l’environnement.
 
-# 
+# 28
 
 « Ne sont pas soumis au contrôle de l’Autorité des marchés financiers les marchés d’instruments créés en représentation des opérations de banque qui, en application de l’article L. 214-20 du présent code, ne peuvent pas être détenus par des OPCVM. » ;
 
-# 
+# 29
 
 ### 9° Au e) du II de l’article L. 621-15 :
 
-# 
+# 30
 
 ### a) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 31
 
 ### « – d’une offre de titres financiers définie au 1 du I de l’article L. 411-2 ; »
 
-# 
+# 32
 
 ### b) Au troisième alinéa, la première occurrence du mot : « ou » est supprimée ;
 
-# 
+# 33
 
 ### c) Au quatrième alinéa, le mot : « ou » est supprimé.
 
-# 
+# 34
 
 II. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est habilité à prendre par ordonnances, dans un délai de douze mois à compter de la publication de la présente loi, toute mesure relevant du domaine de la loi pour :
 
-# 
+# 35
 
 1° Regrouper, au sein d’une division dédiée, les dispositions du code de commerce propres aux sociétés cotées et procéder aux mesures de coordination, d’harmonisation et de simplification nécessaires, en adaptant, le cas échéant, les règles applicables aux sociétés en fonction des catégories de titres cotés et des types de plateformes de négociation sur lesquels les titres sont cotés ;
 
-# 
+# 36
 
 ### 2° Transférer du code de commerce au code monétaire et financier tout ou partie des dispositions relatives aux matières régies par les livres II et IV du code monétaire et financier, notamment les dispositions relatives au statut de l’intermédiaire inscrit, aux obligations de déclaration des franchissements de seuils et aux offres publiques ;
 
 <!-- p. 134 -->
 <!-- entete-page: – 134 – -->
 
-# 
+# 37
 
 3° Moderniser le régime des offres au public de titres financiers, notamment dans l’objectif d’assurer sa cohérence avec le règlement 2017/1129 du Parlement européen et du Conseil du 14 juin 2017 concernant le prospectus à publier en cas d’offre au public de valeurs mobilières ou en vue de l’admission de valeurs mobilières à la négociation sur un marché réglementé et abrogeant la directive 2003/71/CE, ainsi que ses règlements d’application, d’une part, mettre en cohérence les régimes d’offres au public, que celles-ci relèvent ou non du champ d’application du règlement 2017/1129, d’autre part, et prendre toutes les mesures de coordination et de simplification nécessaires ;
 
-# 
+# 38
 
 4° Réformer le régime du démarchage défini à l’article L. 341-1 du code monétaire et financier, notamment dans l’objectif d’assurer sa cohérence avec le régime des offres de titres financiers exemptées de prospectus défini au chapitre II du titre V du livre V du même code dans sa rédaction résultant de la présente loi, compléter ce régime par l’encadrement des sollicitations à l’initiative du client, conformément à la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et le règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers, et prendre toutes les mesures de coordination et de simplification nécessaires ;
 
-# 
+# 39
 
 5° Rendre applicables en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, avec les adaptations nécessaires, les articles du code de commerce et du code monétaire et financier et, le cas échéant, d’autres codes et lois, dans leur rédaction résultant des dispositions prévues aux 1° à 4°, pour ceux qui relèvent de la compétence de l’État dans ces collectivités, et procéder aux adaptations nécessaires de ces articles en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 40
 
 ### Un projet de loi de ratification est déposé devant le Parlement dans un délai de quatre mois à compter de la publication de l’ordonnance.
 
 ### Article 23
 
-# 
+# 1
 
 ### I. – Le code monétaire et financier est ainsi modifié :
 
 <!-- p. 135 -->
 <!-- entete-page: – 135 – -->
 
-# 
+# 2
 
 ### 1° L’article L. 211-40 est complété par un alinéa ainsi rédigé :
 
-# 
+# 3
 
 « L’article 1343-2 du code civil ne fait pas obstacle à ce que la capitalisation des intérêts dus en application d’une convention ou d’une convention-cadre mentionnée à l’article L. 211-36-1 soit prévue par celles-ci. » ;
 
-# 
+# 4
 
 2° Au 1° du I de l’article L. 211-36, après les mots : « sur instruments financiers », sont insérés les mots : « ou sur des unités mentionnées à l’article L. 229-7 du code de l’environnement, d’opérations de change au comptant ou d’opérations de vente, d’achat ou de livraison d’or, d’argent, de platine, de palladium ou d’autres métaux précieux » ;
 
-# 
+# 5
 
 ### 3° À l’article L. 213-1, les mots : « un marché réglementé » sont remplacés par les mots : « une plate-forme de négociation mentionnée à l’article L. 420-1 » ;
 
-# 
+# 6
 
 4° Au deuxième alinéa des articles L. 214-7-4 et L. 214-24-33, les mots : « ces actifs » sont remplacés par les mots : « les autres actifs » et les phrases : « La SICAV créée ne peut émettre de nouvelles actions. Ses actions sont amorties au fur et à mesure de la cession de ses actifs. » sont remplacées par la phrase : « L’ancienne SICAV est mise en liquidation dès que le transfert des actifs a été effectué. » ;
 
-# 
+# 7
 
 5° Au deuxième alinéa des articles L. 214-8-7 et L. 214-24-41, les mots : « ces actifs » sont remplacés par les mots : « les autres actifs » et les phrases : « Le fonds créé ne peut émettre de nouvelles parts. Ses parts sont amorties au fur et à mesure de la cession de ses actifs. » sont remplacées par la phrase : « L’ancien fonds est mis en liquidation dès que le transfert des actifs a été effectué. » ;
 
-# 
+# 8
 
 6° Au septième alinéa du V de l’article L. 214-164, les mots : « ou de FIA mentionné au b ci-dessus » sont remplacés par les mots : « , de FIA mentionné au b ci-dessus ou d’organisme de placement collectif immobilier mentionné au paragraphe 3 de la sous-section 2 de la section 2 du chapitre IV du titre Ier du livre II » ;
 
-# 
+# 9
 
 ### 7° Les trois premiers alinéas de l’article L. 214-172 sont remplacés par les dispositions suivantes :
 
-# 
+# 10
 
 ### « Lorsque des créances, autres que des instruments financiers, sont transférées à l’organisme de financement, leur recouvrement continue d’être assuré par le cédant ou par l’entité qui en était chargée avant leur
 
@@ -3723,144 +3723,144 @@ II. – Dans les conditions prévues à l’article 38 de la Constitution, le Go
 
 transfert dans des conditions définies soit par une convention passée avec la société de gestion de l’organisme, soit par l’acte dont résultent les créances transférées lorsque l’organisme devient partie à cet acte du fait du transfert desdites créances. Toutefois, à tout moment, tout ou partie du recouvrement de ces créances peut être assuré directement par la société de gestion en tant que représentant légal de l’organisme ou confié par elle, par voie de convention, à une autre entité désignée à cet effet.
 
-# 
+# 11
 
 « La société de gestion, en tant que représentant légal de l’organisme, peut également recouvrer directement toute créance résultant d’un prêt consenti par lui ou en confier, à tout moment, tout ou partie du recouvrement par voie de convention à une autre entité désignée à cet effet.
 
-# 
+# 12
 
 « En cas de changement de toute entité chargée du recouvrement en application des deux alinéas précédents, chaque débiteur concerné est informé de ce changement par tout moyen, y compris par acte judiciaire ou extrajudiciaire.
 
-# 
+# 13
 
 « De la même manière, la société de gestion peut confier par voie de convention à toute entité désignée à cet effet la gestion et le recouvrement de tout élément d’actif autre que les créances et les prêts mentionnés aux alinéas précédents ou s’en charger directement.
 
-# 
+# 14
 
 ### « Les créances qui constituent des instruments financiers sont gérées et recouvrées conformément aux règles applicables aux instruments financiers concernés.
 
-# 
+# 15
 
 « Par dérogation au premier alinéa du I de l’article L. 214-183, dans tous les cas où tout ou partie de la gestion ou du recouvrement de tout élément d’actif n’est pas effectué directement par la société de gestion mais par une entité tierce en application du présent article, cette entité peut représenter directement l’organisme dans toutes les actions en justice liées à la gestion et au recouvrement de l’actif, y compris toute déclaration de créance et toute mesure d’exécution, sans qu’il soit besoin qu’elle obtienne un mandat spécial à cet effet ni qu’elle mentionne la société de gestion dans les actes. La société de gestion, en sa qualité de représentant légal de l’organisme, conserve la faculté d’agir au nom et pour le compte de l’organisme, en demande ou en défense, au titre de ces actions ou d’accomplir tout acte ou de signer tout document avec tout tiers, y compris les débiteurs ou les emprunteurs, en relation avec la gestion ou le recouvrement sans qu’il soit nécessaire de résilier ou de dénoncer au préalable le mandat de gestion ou de recouvrement ou d’en informer quelque tiers que ce soit. » ;
 
 <!-- p. 137 -->
 <!-- entete-page: – 137 – -->
 
-# 
+# 16
 
 ### 8° Au VI de l’article L. 214-175-1 après les mots : « de garanties ou de sous-participation en risque », sont insérés les mots : « ou en trésorerie » ;
 
-# 
+# 17
 
 ### 9° L’article L. 214-190-2 est complété par un alinéa ainsi rédigé :
 
-# 
+# 18
 
 « Pour l’établissement de leurs comptes annuels, les sociétés de financement spécialisé sont exemptées des dispositions prévues aux articles L. 123-12 à L. 123-21 du code de commerce. Leurs comptes annuels sont établis selon un règlement de l’Autorité des Normes Comptables. » ;
 
-# 
+# 19
 
 ### 10° Au 4 de l’article L. 411-3, les mots : « de la sous-section 3 et de la sous-section 4 » sont remplacés par les mots : « des sous-sections 3 et 4 et du paragraphe 4 de la sous-section 5 » ;
 
-# 
+# 20
 
 ### 11° Le deuxième alinéa du IV de l’article L. 420-11 est remplacé par les dispositions suivantes :
 
-# 
+# 21
 
 « Le président de l’Autorité des marchés financiers ou le représentant qu’il désigne peut réviser les limites de position en cas de modification significative de la quantité livrable, des positions ouvertes ou de tout autre changement significatif sur le marché, en s’appuyant sur la détermination par cette autorité de la quantité livrable et des positions ouvertes. » ;
 
-# 
+# 22
 
 ### 12° Le I de l’article L. 421-7-3 est complété par un alinéa ainsi rédigé :
 
-# 
+# 23
 
 « Lorsqu’une entreprise de marché est contrôlée, directement ou indirectement, au sens de l’article L. 233-3 du code de commerce, par une autre entreprise de marché, l’Autorité des marchés financiers peut accorder une dérogation aux dispositions du premier alinéa. » ;
 
-# 
+# 24
 
 ### 13° Aux premier et second alinéas du I de l’article L. 421-16, les mots : « un marché réglementé » sont remplacés par les mots : « une plateforme de négociation » ;
 
-# 
+# 25
 
 ### 14° Le premier alinéa de l’article L. 511-84 est remplacé par les dispositions suivantes :
 
-# 
+# 26
 
 « Par dérogation à l’article L. 1331-2 du code du travail, le montant total de la rémunération variable peut, en tout ou partie, être réduit ou donner lieu à restitution lorsque la personne concernée a méconnu les règles édictées par l’établissement en matière de prise de risque, notamment en raison de sa responsabilité dans des agissements ayant entraîné des pertes significatives pour l’établissement ou en cas de manquement aux obligations d’honorabilité et de compétence. » ;
 
 <!-- p. 138 -->
 <!-- entete-page: – 138 – -->
 
-# 
+# 27
 
 ### 15° Après l’article L. 511-84, il est inséré un article L. 511-84-1 ainsi rédigé :
 
-# 
+# 28
 
 « Art. L. 511-84-1. – Pour l’application des articles L. 1226-15, L. 1234-9, L. 1235-3, L. 1235-3-1, L. 1235-11 et L. 1235-16 du code du travail, la détermination de l’indemnité à la charge de l’employeur ne prend pas en compte, pour les preneurs de risques au sens des articles 3 et 4 du règlement délégué (UE) n° 604/2014 de la Commission du 4 mars 2014 complétant la directive 2013/36/UE du Parlement européen et du Conseil par des normes techniques de réglementation en ce qui concerne les critères qualitatifs et quantitatifs appropriés permettant de recenser les catégories de personnel dont les activités professionnelles ont une incidence significative sur le profil de risque d’un établissement, la partie de la part variable de la rémunération dont le versement peut être réduit ou donner lieu à restitution en application de l’article L. 511-84. » ;
 
-# 
+# 29
 
 ### 16° Le I de l’article L. 532-48 est remplacé par les dispositions suivantes :
 
-# 
+# 30
 
 « I. – Une entreprise de pays tiers établit une succursale pour pouvoir fournir, sur le territoire de la France métropolitaine, de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion, de Mayotte et de Saint-Martin, des services d’investissement mentionnés à l’article L. 321-1, ainsi que, le cas échéant, des services connexes mentionnés à l’article L. 321-2, à :
 
-# 
+# 31
 
 ### « 1° Des clients non professionnels ;
 
-# 
+# 32
 
 ### « 2° Des clients qui ont demandé à être traités comme des clients professionnels ;
 
-# 
+# 33
 
 « 3° Des clients professionnels et contreparties éligibles, en l’absence d’une décision d’équivalence de la Commission européenne prévue à l’article 47, paragraphe 1, du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014, ou si cette décision n’est plus en vigueur. » ;
 
-# 
+# 34
 
 ### 17° Les II et III de l’article L. 532-50 sont remplacés par les dispositions suivantes :
 
-# 
+# 35
 
 « II. – Les articles L. 420-1 à L. 420-18, L. 421-10, L. 424-3, L. 424-1 à L. 424-8, L. 425-3, L. 425-1 à L. 425-8, L. 533-2, L. 533-9, L. 533-10, L. 533-10-1, L. 533-10-3 à L. 533-10-8, L. 533-11 à L. 533-16, L. 533-18 à L. 533-20, L. 533-22-3, L. 533-24, L. 533-24-1 et L. 533-25 à L. 533-31, ainsi que les articles 3 à 26 du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers, s’appliquent aux succursales agréées conformément au I.
 
 <!-- p. 139 -->
 <!-- entete-page: – 139 – -->
 
-# 
+# 36
 
 ### « III. – Les articles L. 511-41-3 à L. 511-41-5, L. 533-2-2 à L. 533-3 s’appliquent aux succursales agréées conformément au I.
 
-# 
+# 37
 
 « L’article L. 511-41, le V de l’article L. 613-62 et l’article L. 613-62-1 s’appliquent aux succursales agréées conformément au I dans les conditions prévues pour les succursales d’établissement de crédit mentionnées au I de l’article L. 511-10.
 
-# 
+# 38
 
 « IV. – Les articles L. 211-36 à L. 211-40, L. 213-3, L. 341-1 à L. 341-7, L. 440-6 à L. 440-10, L. 500-1, L. 511-37, L. 511-38, L. 531-8, L. 531-12, L. 533-5, L. 533-23, L. 542-1, L. 561-2, L. 561-10-3, le III de l’article L. 561-32, les articles L. 561-36-1, L. 573-1-1 et L. 573-2-1 à L. 573-6 s’appliquent aux succursales agréées conformément au I.
 
-# 
+# 39
 
 « Le 1° du II de l’article L. 330-1, le deuxième alinéa de l’article L. 440-2, ainsi que les articles L. 511-35 et L. 511-39, s’appliquent aux succursales agréées conformément au I dans les conditions prévues pour les succursales d’établissement de crédit mentionnées au I de l’article L. 511-10. » ;
 
-# 
+# 40
 
 ### 18° L’article L. 532-52 est complété par un alinéa ainsi rédigé :
 
-# 
+# 41
 
 « La radiation d’une succursale d’entreprise d’investissement peut être prononcée par l’Autorité de contrôle prudentiel et de résolution à titre de sanction disciplinaire. En outre, lorsque l’entreprise de pays tiers dont dépend la succursale fait l’objet d’une mesure de liquidation dans le pays où est établi son siège social, l’Autorité de contrôle prudentiel et de résolution prononce la radiation de la succursale. La radiation entraîne la liquidation du bilan et du hors-bilan de la succursale. » ;
 
-# 
+# 42
 
 ### 19° L’article L. 533-22-2 est complété par un IV ainsi rédigé :
 
-# 
+# 43
 
 « IV. – La politique et les pratiques de rémunération mentionnées au présent article peuvent, par dérogation à l’article L. 1331-2 du code du travail, prévoir que le montant total de la rémunération variable peut, en tout ou partie, être réduit ou donner lieu à restitution lorsque la personne concernée a méconnu les règles édictées par la société en matière de prise de risque, notamment en raison de sa responsabilité dans des agissements
 
@@ -3869,88 +3869,88 @@ transfert dans des conditions définies soit par une convention passée avec la 
 
 ### ayant entraîné des pertes significatives pour la société ou en cas de manquement aux obligations d’honorabilité et de compétence. » ;
 
-# 
+# 44
 
 ### 20° La sous-section 2 de la section 5 du chapitre III du titre III du livre V est complétée par un article L. 533-22-2-3 ainsi rédigé :
 
-# 
+# 45
 
 « Art. L. 533-22-2-3. – Pour l’application des articles L. 1226-15, L. 1234-9, L. 1235-3, L. 1235-3-1, L. 1235-11 et L. 1235-16 du code du travail, la détermination de l’indemnité à la charge de l’employeur ne prend pas en compte, en application de l’article L. 533-22-2 du présent code et pour les personnes mentionnées à ce même article L. 533-22-2, la partie de la part variable de la rémunération dont le versement peut être réduit ou donner lieu à restitution. » ;
 
-# 
+# 46
 
 ### 21° Au premier alinéa de l’article L. 611-3, après les mots : « aux entreprises de marché, » sont insérés les mots : « aux succursales d’entreprise d’investissement mentionnées à l’article L. 532-48, » ;
 
-# 
+# 47
 
 ### 22° Au a) du 2° du A du I de l’article L. 612-2, après les mots : « Les entreprises d’investissement » sont insérés les mots : « et les succursales d’entreprise d’investissement mentionnées à l’article L. 532-48 » ;
 
-# 
+# 48
 
 ### 23° Au 2° du I de l’article L. 613-34, après les mots : « au sens de l’article L. 531-4 » sont insérés les mots : « et les succursales d’entreprise d’investissement mentionnées à l’article L. 532-48 » ;
 
-# 
+# 49
 
 ### 24° Au sein de la sous-section 7 de la section 4 du chapitre unique du titre II du livre VI, il est inséré après l’article L. 621-20-6 un article L. 621-20-7 ainsi rédigé :
 
-# 
+# 50
 
 « Art. L. 621-20-7. - L’Autorité des marchés financiers est l’autorité compétente, au sens du paragraphe 1 de l’article 67 de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers, pour l’application des dispositions du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers, sous réserve des pouvoirs de l’Autorité de contrôle prudentiel et de résolution concernant les dépôts structurés au titre des articles 42 et suivants du même règlement et conformément à l’article L. 511-105. » ;
 
-# 
+# 51
 
 ### 25° À l’article L. 621-21-1 :
 
-# 
+# 52
 
 ### a) Au premier alinéa, après les mots : « marchés agricoles physiques », le mot : « , désignées » est inséré ;
 
 <!-- p. 141 -->
 <!-- entete-page: – 141 – -->
 
-# 
+# 53
 
 ### b) Le second alinéa est complété par phrase ainsi rédigée :
 
-# 
+# 54
 
 ### « À cette fin, ces instances peuvent communiquer à l’Autorité des marchés financiers des informations couvertes par le secret professionnel. »
 
-# 
+# 55
 
 ### II. – Le chapitre VII du titre VI du livre VII du code de la sécurité sociale est complété par une section 2 ainsi rédigé :
 
-#  
+# 56 57
 
 ### « Section 2
 
 ### « Dispositions concernant l’impatriation
 
-# 
+# 58
 
 « Art. L. 767-2. - Par dérogation aux dispositions de l’article L. 111-2-2, peuvent demander, sur démarche conjointe avec leur employeur, à ne pas être affiliés auprès des régimes obligatoires de sécurité sociale français en matière d’assurance vieillesse de base et complémentaire, les salariés appelés de l’étranger à occuper un emploi en France, à condition :
 
-# 
+# 59
 
 ### « 1° De justifier d’une contribution minimale versée par ailleurs au titre de leur assurance vieillesse ;
 
-# 
+# 60
 
 « 2° De ne pas avoir été affiliés, au cours des cinq années précédant la demande, à un régime français obligatoire d’assurance vieillesse, sauf pour des activités accessoires, de caractère saisonnier ou liées à leur présence en France pour y suivre des études.
 
-# 
+# 61
 
 ### « L’exemption est accordée par le directeur de l’union de recouvrement des cotisations de sécurité sociale et d’allocations familiales compétente.
 
-# 
+# 62
 
 ### « Elle n’est accordée qu’une seule fois pour le même salarié pour une durée de trois ans, renouvelable une fois.
 
-# 
+# 63
 
 ### « La période couverte par cette exemption n’ouvre droit à aucune prestation d’un régime français d’assurance vieillesse.
 
-# 
+# 64
 
 « La méconnaissance des conditions d’exemption énoncées ci-dessus, dûment constatée par les agents mentionnés à l’article L. 243-7, entraîne l’annulation de l’exemption et le versement, par l’employeur ou le responsable de l’entreprise d’accueil, à l’union de recouvrement des cotisations de sécurité sociale et d’allocations familiales et aux autres organismes collecteurs concernés, d’une somme égale à une fois et demie
 
@@ -3959,168 +3959,168 @@ transfert dans des conditions définies soit par une convention passée avec la 
 
 ### le montant des contributions et cotisations qui auraient été dues si le salarié n’avait pas bénéficié de l’exemption.
 
-# 
+# 65
 
 ### « Un décret précise les conditions d’application du présent article, notamment la contribution minimale prévue au 1°. »
 
-# 
+# 66
 
 ### III. – Le deuxième alinéa de l’article L. 3334-12 du code du travail est ainsi modifié :
 
-# 
+# 67
 
 ### 1° À ses deux occurrences, le pourcentage : « 5 % » est remplacé par le pourcentage : « 10 % » ;
 
-# 
+# 68
 
 ### 2° Après les mots : « de placements collectifs relevant des paragraphes 1, 2 » est insérée la référence : « , 3 ».
 
 ### Article 24
 
-# 
+# 1
 
 ### Après l’article L. 621-10-1 du code monétaire et financier, il est inséré un article L. 621-10-2 ainsi rédigé :
 
-# 
+# 2
 
 « Art. L. 621-10-2. – Pour la recherche des abus de marché définis par le règlement (UE) n° 596/2014 du Parlement européen et du Conseil du 16 avril 2014, les enquêteurs peuvent se faire communiquer les données conservées et traitées par les opérateurs de télécommunication, dans les conditions et sous les limites prévues à l’article L. 34-1 du code des postes et des communications électroniques, et par les prestataires mentionnés aux 1 et 2 du I de l’article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique.
 
-# 
+# 3
 
 ### « La communication des données mentionnées au premier alinéa fait l’objet d’une autorisation préalable par un contrôleur des demandes de données de connexion.
 
-# 
+# 4
 
 « Le contrôleur des demandes de données de connexion est nommé par décret parmi les membres du Conseil d’État ou parmi les magistrats de la Cour de cassation, en activité ou honoraire, pour une durée de trois ans renouvelable une fois. Un suppléant est désigné dans les mêmes conditions.
 
-# 
+# 5
 
 « Il ne peut être mis fin aux fonctions du contrôleur des demandes de données de connexion que sur sa demande ou en cas d’empêchement constaté selon le cas par le vice-président du Conseil d’État ou par le premier président de la Cour de cassation ou le procureur général près ladite Cour, sur saisine du ministre chargé de l’économie.
 
 <!-- p. 143 -->
 <!-- entete-page: – 143 – -->
 
-# 
+# 6
 
 « Le contrôleur des demandes de données de connexion ne peut recevoir ou solliciter aucune instruction de l’Autorité des marchés financiers ni d’aucune autre autorité dans l’exercice de sa mission. Il est tenu au secret professionnel dans les conditions prévues à l’article L. 621-4.
 
-# 
+# 7
 
 ### « Il est saisi par demande motivée du secrétaire général ou du secrétaire général adjoint de l’Autorité des marchés financiers. Cette demande comporte les éléments de nature à en justifier le bien-fondé.
 
-# 
+# 8
 
 ### « L’autorisation est versée au dossier d’enquête.
 
-# 
+# 9
 
 « Les enquêteurs utilisent les données communiquées par les opérateurs de télécommunication et les prestataires mentionnés au premier alinéa exclusivement dans le cadre de l’enquête au titre de laquelle ils ont reçu l’autorisation.
 
-# 
+# 10
 
 « Les données de connexion relatives aux faits faisant l’objet de notifications de griefs par le collège de l’Autorité des marchés financiers sont détruites à l’expiration d’un délai de six mois à compter de la décision définitive de la commission des sanctions ou des juridictions de recours. En cas de composition administrative, le délai de six mois court à compter de l’exécution de l’accord.
 
-# 
+# 11
 
 « Les données de connexion relatives à des faits n’ayant pas fait l’objet d’une notification de griefs par le collège de l’Autorité des marchés financiers sont détruites à l’expiration d’un délai d’un mois à compter de la décision du collège.
 
-# 
+# 12
 
 « En cas de transmission du rapport d’enquête au procureur de la République financier ou en cas de mise en mouvement de l’action publique par le procureur de la République financier en application des III et IV de l’article L. 465-3-6, les données de connexion sont remises au procureur de la République financier et ne sont pas conservées par l’Autorité des marchés financiers.
 
-# 
+# 13
 
 ### « Les modalités d’application du présent article sont fixées par décret en Conseil d’État. »
 
 ### Article 25
 
-# 
+# 1
 
 ### Le code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° À l’article L. 330-1 :
 
 <!-- p. 144 -->
 <!-- entete-page: – 144 – -->
 
-# 
+# 3
 
 ### a) Au deuxième alinéa du I, après les mots : « systèmes bénéficiant des articles L. 330-1 et L. 330-2 » sont insérés les mots : « régis par le droit français » ;
 
-# 
+# 4
 
 ### b) Après le deuxième alinéa du I sont insérés trois alinéas ainsi rédigés :
 
-# 
+# 5
 
 ### « Constitue un système :
 
-# 
+# 6
 
 « a) Tout système désigné en tant que système et notifié à l’Autorité européenne des marchés financiers par l’État membre dont la législation est applicable, conformément à la directive 98/26/CE du Parlement européen et du Conseil du 19 mai 1998 concernant le caractère définitif du règlement dans les systèmes de paiement et de règlement des opérations sur titres ;
 
-# 
+# 7
 
 « b) Tout système destiné à régler des opérations de change en mode paiement contre paiement et en monnaie de banque centrale, auquel une personne régie par le droit français mentionnée au II est participant direct, homologué par arrêté du ministre chargé de l’économie. » ;
 
-# 
+# 8
 
 ### c) Après le 9° du II, il est inséré un 10° ainsi rédigé :
 
-# 
+# 9
 
 « 10° Les organismes et entreprises, autres que les personnes mentionnées aux 1° à 9°, supervisés par l’Autorité des marchés financiers, l’Autorité de contrôle prudentiel et de résolution ou une autorité homologue d’un autre État membre de l’Union européenne ou partie à l’accord sur l’Espace économique européen, à condition, d’une part, que leur participation soit justifiée au regard du risque systémique et, d’autre part, qu’au moins trois participants au système concerné entrent dans les catégories des établissements de crédit, des entreprises d’investissement, des organismes publics ou des entreprises contrôlées opérant sous garantie de l’État. Ces conditions sont précisées par décret. » ;
 
-# 
+# 10
 
 d) Au treizième alinéa du II, les mots : « Espace économique européen » sont remplacés, à leur première occurrence, par les mots : « mentionné au a ou au b du I » et les mots : «, sous réserve que cette loi soit celle d’un État partie à l’accord sur l’Espace économique européen » sont supprimés ;
 
-# 
+# 11
 
 ### e) Au quatorzième alinéa du II, les mots : « du 1° à 9° » sont remplacés par les mots : « aux 1° à 10° » ;
 
-# 
+# 12
 
 ### 2° À l’article L. 440-1 :
 
 <!-- p. 145 -->
 <!-- entete-page: – 145 – -->
 
-# 
+# 13
 
 ### a) Au deuxième alinéa, les mots : « en tant qu’établissement de crédit » et les mots « la Banque centrale européenne, sur proposition de » sont supprimés ;
 
-# 
+# 14
 
 ### b) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 15
 
 « Lorsque la nature, le volume ou la complexité de leurs activités le justifie, l’Autorité de contrôle prudentiel et de résolution, après consultation de l’Autorité des marchés financiers et de la Banque de France, peut exiger, dans les conditions précisées par décret, que les chambres de compensation soient soumises à l’agrément de la Banque centrale européenne en tant qu’établissement de crédit au sens de l’article 4 du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013. » ;
 
-# 
+# 16
 
 ### 3° À l’article L. 440-2 :
 
-# 
+# 17
 
 ### a) Après le septième alinéa, il est inséré un 7 ainsi rédigé :
 
-# 
+# 18
 
 « 7. Les organismes ou entreprises, qui ne sont pas des personnes mentionnées aux 1 à 6, supervisés par l’Autorité des marchés financiers ou l’Autorité de contrôle prudentiel et de résolution ou par des autorités homologues d’un autre État membre de l’Union européenne ou partie à l’accord sur l’Espace économique européen, à condition, d’une part, que leur adhésion soit justifiée au regard du risque systémique et, d’autre part, qu’au moins trois participants à la chambre de compensation concernée entrent dans les catégories des établissements de crédit, des entreprises d’investissement, des organismes publics ou des entreprises contrôlées opérant sous garantie de l’État. Ces conditions sont précisées par décret. Ces organismes ou entreprises ne bénéficient pas de la qualité de participant au sens du 3° du II de l’article L. 330-1 pour d’autres systèmes que celui géré par la chambre de compensation à laquelle ils adhèrent. » ;
 
-# 
+# 19
 
 ### b) Au huitième alinéa, après les mots : « Les personnes mentionnées aux 1 à 4 » sont insérés les mots : « et au 7 » ;
 
-# 
+# 20
 
 ### 4° Le 2° du A du I de l’article L. 612-2 est complété par un e ainsi rédigé :
 
-# 
+# 21
 
 ### « e) Les chambres de compensation ».
 
@@ -4129,155 +4129,155 @@ d) Au treizième alinéa du II, les mots : « Espace économique européen » so
 
 ### Article 26
 
-# 
+# 1
 
 ### Le code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au 4° de l’article L. 341-1, au 2° du I de l’article L. 500-1 et au 4° du I de l’article L. 541-1, la référence à l’article L. 550-1 est remplacée par la référence à l’article L. 551-1 ;
 
-# 
+# 3
 
 ### 2° L’intitulé du titre V du livre V est complété par les mots : « et émetteurs de jetons » ;
 
 3° Au titre V du livre V, il est créé un chapitre Ier intitulé » Intermédiaires en biens divers » comprenant les articles L. 550-1 à L. 550-5 et ceux-ci deviennent les articles L. 551-1 à L. 551-5 ;
 
-# 
+# 4
 
-# 
+# 5
 
 ### 4° Au V de l’article L. 550-1, qui devient l’article L. 551-1 :
 
-# 
+# 6
 
 ### a) Au premier alinéa, la référence aux articles L. 550-2, L. 550-3, L. 550-4 et L. 550-5 est remplacée par la référence aux articles L. 551-2, L. 551-3, L. 551-4 et L. 551-5 ;
 
-# 
+# 7
 
 ### b) Au second alinéa, la référence à l’article L. 550-3 est remplacée par la référence à l’article L. 551-3 ;
 
-# 
+# 8
 
 ### 5° À l’article L. 550-2, qui devient l’article L. 551-2, la référence à l’article L. 550-1 est remplacée par la référence à l’article L. 551-1 ;
 
-# 
+# 9
 
 ### 6° Au sixième alinéa de l’article L. 550-3, qui devient l’article L. 551-3, la référence à l’article L. 550-1 est remplacée par la référence à l’article L. 551-1 ;
 
-# 
+# 10
 
 ### 7° Le titre V du livre V est complété par un chapitre II ainsi rédigé :
 
-#  
+# 11 12
 
 ### « CHAPITRE II
 
 ### « Émetteurs de jetons
 
-# 
+# 13
 
 « Art. L. 552-1. – Est soumis aux obligations du présent chapitre tout émetteur qui procède à une offre au public de jetons et qui sollicite un visa de l’Autorité des marchés financiers dans les conditions prévues aux articles L. 552-4 et suivants.
 
-# 
+# 14
 
 ### « Les dispositions du présent chapitre s’appliquent à toute offre de jetons qui n’est pas régie par les livres Ier à IV, le chapitre VIII du titre IV du présent livre ou le chapitre Ier du présent titre.
 
 <!-- p. 147 -->
 <!-- entete-page: – 147 – -->
 
-# 
+# 15
 
 « Art. L. 552-2. – Aux fins du présent chapitre, constitue un jeton tout bien incorporel représentant, sous forme numérique, un ou plusieurs droits, pouvant être émis, inscrits, conservés ou transférés au moyen d’un dispositif d’enregistrement électronique partagé permettant d’identifier, directement ou indirectement, le propriétaire dudit bien.
 
-# 
+# 16
 
 ### « Art. L. 552-3. – Une offre au public de jetons consiste à proposer au public, sous quelque forme que ce soit, de souscrire à ces jetons.
 
-# 
+# 17
 
 « Ne constitue pas une offre au public de jetons l’offre de jetons ouverte à la souscription par un nombre limité de personnes, fixé par le règlement général de l’Autorité des marchés financiers, agissant pour compte propre.
 
-# 
+# 18
 
 ### « Art. L. 552-4. – Préalablement à toute offre au public de jetons, les émetteurs peuvent solliciter un visa de l’Autorité des marchés financiers.
 
-# 
+# 19
 
 ### « Les émetteurs établissent un document destiné à donner toute information utile au public sur l’offre proposée et sur l’émetteur.
 
-# 
+# 20
 
 ### « Ce document d’information et les communications à caractère promotionnel relatives à l’offre au public présentent un contenu exact, clair et non trompeur et permettent de comprendre les risques afférents à l’offre.
 
-# 
+# 21
 
 ### « Les modalités de la demande de visa préalable, les pièces nécessaires à l’instruction du dossier et le contenu du document d’information sont précisés par le règlement général de l’Autorité des marchés financiers.
 
-# 
+# 22
 
 ### « Art. L. 552-5. – L’Autorité des marchés financiers vérifie si l’offre envisagée présente les garanties exigées d’une offre destinée au public et notamment que l’émetteur des jetons :
 
-# 
+# 23
 
 ### « – est constitué sous la forme d’une personne morale établie ou immatriculée en France ;
 
-# 
+# 24
 
 ### « – met en place tout moyen permettant le suivi et la sauvegarde des actifs recueillis dans le cadre de l’offre.
 
-# 
+# 25
 
 « L’Autorité des marchés financiers examine le document d’information, les projets de communications à caractère promotionnel destinées au public postérieurement à la délivrance du visa et les pièces justificatives des garanties apportées. Elle appose son visa sur le document d’information selon les modalités et dans le délai fixés par son règlement général.
 
 <!-- p. 148 -->
 <!-- entete-page: – 148 – -->
 
-# 
+# 26
 
 « Art. L. 552-6. – Si, après avoir apposé son visa, l’Autorité des marchés financiers constate que l’offre proposée au public n’est plus conforme au contenu du document d’information ou ne présente plus les garanties prévues à l’article précédent, elle peut ordonner qu’il soit mis fin à toute nouvelle souscription ou émission, ainsi qu’à toute communication à caractère promotionnel concernant l’offre, et retirer son visa dans les conditions précisées par son règlement général.
 
-# 
+# 27
 
 « Art. L. 552-7. – Les souscripteurs sont informés des résultats de l’offre et, le cas échéant, de l’organisation d’un marché secondaire des jetons selon des modalités précisées par le règlement général de l’Autorité des marchés financiers. » ;
 
-# 
+# 28
 
 ### 8° À l’article L. 573-8 :
 
-# 
+# 29
 
 ### a) Au premier alinéa, la référence aux articles L. 550-3 et L. 550-4 est remplacée par la référence aux articles L. 551-3 et L. 551-4 ;
 
-# 
+# 30
 
 ### b) Au deuxième alinéa, la référence à l’article L. 550-5 est remplacée par la référence à l’article L. 551-5 ;
 
-# 
+# 31
 
 ### c) Au troisième alinéa, la référence à l’article L. 550-4 est remplacée par la référence à l’article L. 551-4 ;
 
-# 
+# 32
 
 ### 9° Au 7° du I de l’article L. 621-5-3, la référence aux articles L. 550-1 à L. 550-5 est remplacée par la référence aux articles L. 551-1 à L. 551-5 ;
 
-# 
+# 33
 
 ### 10° Après le I de l’article L. 621-7, il est inséré un I bis ainsi rédigé :
 
-# 
+# 34
 
 ### « I bis. – Les règles qui s’imposent aux émetteurs de jetons, au sens du chapitre II du titre V du livre V du présent code. » ;
 
-# 
+# 35
 
 ### 11° Au 8° du II de l’article L. 621-9, la référence à l’article L. 550-1 est remplacée par la référence à l’article L. 551-1 ;
 
-# 
+# 36
 
 ### 12° Le e du II de l’article L. 621-15 est complété par un alinéa ainsi rédigé :
 
-# 
+# 37
 
 ### « – d’une offre de jetons pour laquelle l’émetteur a sollicité le visa prévu à l’article L. 552-4. »
 
@@ -4286,129 +4286,129 @@ d) Au treizième alinéa du II, les mots : « Espace économique européen » so
 
 ### Article 27
 
-# 
+# 1
 
 ### Le 1 de l’article L. 221-32-2 du code monétaire et financier est complété par deux alinéas ainsi rédigés :
 
-# 
+# 2
 
 « d) Titres participatifs et obligations à taux fixe, lorsqu’ils font ou ont fait l’objet d’une offre proposée par l’intermédiaire d’un prestataire de services d’investissement ou d’un conseiller en investissements participatifs, au moyen d’un site internet remplissant les caractéristiques fixées par le règlement général de l’Autorité des marchés financiers ;
 
-# 
+# 3
 
 ### « e) Minibons mentionnés à l’article L. 223-6. »
 
 ### Article 28
 
-# 
+# 1
 
 ### I. – Le code de commerce est ainsi modifié :
 
-# 
+# 2
 
 ### 1° À l’article L. 228-11 :
 
-# 
+# 3
 
 a) Au premier alinéa, les mots : « des articles L. 225-10 et L. 225-122 à L. 225-125 » sont remplacés par les mots : « de l’article L. 225-10 et, s’agissant des sociétés dont les actions sont admises aux négociations sur un marché réglementé ou sur un système multilatéral de négociation, des dispositions des articles L. 225-122 à L. 225-125. » ;
 
-# 
+# 4
 
 ### b) Au dernier alinéa, les mots : « sans droit de vote à l’émission » sont supprimés ;
 
-# 
+# 5
 
 2° Au premier alinéa de l’article L. 228-15, les mots : « d’un ou plusieurs actionnaires nommément désignés » sont remplacés par les mots : « d’une ou plusieurs personnes, actionnaires ou non, nommément désignées » ;
 
-# 
+# 6
 
 ### 3° Le troisième alinéa de l’article L. 228-98 est supprimé.
 
-# 
+# 7
 
 ### II. – Le présent article est applicable aux actions de préférence émises à compter de l’entrée en vigueur de la présente loi.
 
 ### Article 29
 
-# 
+# 1
 
 ### I. – L’article 2 de la loi n° 2014-856 du 31 juillet 2014 relative à l’économie sociale et solidaire est ainsi modifié :
 
 <!-- p. 150 -->
 <!-- entete-page: – 150 – -->
 
-# 
+# 2
 
 ### 1° Au premier alinéa, le mot : « trois » est remplacé par le mot : « quatre » ;
 
-# 
+# 3
 
 2° Au 1°, les mots : « de leur état de santé ou de leurs besoins en matière d’accompagnement social ou médico-social » sont remplacés par les mots : « de leurs besoins en matière d’accompagnement social, médico-social ou sanitaire, ou de contribuer à la lutte contre leur exclusion » ;
 
-# 
+# 4
 
 ### 3° Au 2°, les mots : « à la lutte contre les exclusions et les inégalités sanitaires, sociales, économiques et culturelles, à l’éducation à la citoyenneté, notamment par l’éducation populaire, » sont supprimés ;
 
-# 
+# 5
 
 ### 4° Le 3° est remplacé par les dispositions suivantes :
 
-# 
+# 6
 
 « 3° Elles ont pour objectif de contribuer à l’éducation à la citoyenneté, notamment par l’éducation populaire et par la mise en œuvre de modes de participation impliquant, sur les territoires concernés, les bénéficiaires de ces activités. » ;
 
-# 
+# 7
 
 ### 5° Après le 3°, il est inséré un 4° ainsi rédigé :
 
-# 
+# 8
 
 ### « 4° Elles concourent au développement durable, à la transition énergétique, à la promotion culturelle ou à la solidarité internationale, dès lors que leur activité est liée à l’un au moins des objectifs suivants :
 
-# 
+# 9
 
 ### « a) Un soutien à des personnes en situation de fragilité au sens du 1° ;
 
-# 
+# 10
 
 ### « b) Le maintien ou le renforcement d’une cohésion territoriale au sens du 2° ;
 
-# 
+# 11
 
 ### « c) Une contribution à l’éducation à la citoyenneté au sens du 3°»
 
-# 
+# 12
 
 ### II. – L’article L. 3332-17-1 du code du travail est ainsi modifié :
 
-# 
+# 13
 
 ### 1° Au I :
 
-# 
+# 14
 
 ### a) Le 2° est remplacé par les dispositions suivantes :
 
-# 
+# 15
 
 ### « 2° La charge induite par ses activités d’utilité sociale a un impact significatif sur son compte de résultat ; »
 
-# 
+# 16
 
 ### b) Le 5° est remplacé par les dispositions suivantes :
 
-# 
+# 17
 
 ### « 5° La condition mentionnée au 1° figure dans les statuts. »
 
 <!-- p. 151 -->
 <!-- entete-page: – 151 – -->
 
-# 
+# 18
 
 ### 2° Au premier alinéa du II, les mots : « et à la condition fixée au 4° du I » sont remplacés par les mots : « et aux conditions fixées au 3° et au 4° du I ».
 
-# 
+# 19
 
 III. – Les entreprises bénéficiant, à la date d’entrée en vigueur de la présente loi, de l’agrément prévu à l’article L. 3332-17-1 du code du travail, dans sa rédaction antérieure à la présente loi, continuent d’en bénéficier jusqu’à son terme.
 
@@ -4418,309 +4418,309 @@ III. – Les entreprises bénéficiant, à la date d’entrée en vigueur de la 
 
 ### Article 30
 
-# 
+# 1
 
 ### L’article L. 518-4 du code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au 1°, le mot : « trois » est remplacé par le mot : « deux » ;
 
-# 
+# 3
 
 ### 2° Les 2°, 3°, 4° et 5° sont remplacés par trois alinéas ainsi rédigés :
 
-# 
+# 4
 
 ### « 2° D’un membre de la commission de l’Assemblée nationale chargée des affaires économiques, élu par cette assemblée ;
 
-# 
+# 5
 
 ### « 3° D’un membre de la commission du Sénat chargée des finances, élu par cette assemblée ;
 
-# 
+# 6
 
 ### « 4° D’un membre de la commission du Sénat chargée des affaires économiques, élu par cette assemblée ; »
 
-# 
+# 7
 
 ### 3° Les 6°, 7° et 8° deviennent, respectivement, les 5°, 6° et 7° ;
 
-# 
+# 8
 
 ### 4° Au 6°, qui devient le 5° :
 
-# 
+# 9
 
 ### a) Le mot : « Du » est remplacé par les mots : « D’un représentant de l’État, en la personne du » ;
 
-# 
+# 10
 
 b) Après les mots : « directeur général du Trésor », les mots : « et de la politique économique au ministère chargé de l’économie, ou de son représentant » sont remplacés par les mots : « qui peut lui-même se faire représenter » ;
 
-# 
+# 11
 
 ### 5° Après le 8°, qui devient le 7°, sont insérés trois alinéas ainsi rédigés :
 
 <!-- p. 152 -->
 <!-- entete-page: – 152 – -->
 
-# 
+# 12
 
 « 8° De quatre membres nommés par décret pris sur le rapport du ministre chargé de l’économie et choisis en raison de leurs compétences dans les domaines financier, comptable, économique ou juridique ou dans celui de la gestion ;
 
-# 
+# 13
 
 « 9° De deux membres représentant le personnel de la Caisse des dépôts et consignations et de ses filiales, élus pour trois ans par les membres représentant les personnels au sein du comité mixte d’information et de concertation prévu à l’article 34 de la loi n° 96-452 du 28 mai 1996 portant diverses mesures d’ordre sanitaire, social et statutaires et parmi ces membres, selon des modalités fixées par décret en Conseil d’État. Le mode de désignation des candidats respecte la parité entre hommes et femmes.
 
-# 
+# 14
 
 « La proportion des commissaires surveillants de chaque sexe ne peut être inférieure à 40 %. Toute nomination conduisant à la méconnaissance de cette disposition ou n’ayant pas pour effet de remédier à une telle méconnaissance est nulle. Cette nullité n’entraine pas celle des délibérations auxquelles a pris part le commissaire surveillant irrégulièrement nommé. »
 
 ### Article 31
 
-# 
+# 1
 
 ### I. – L’article L. 518-7 du même code est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Les trois premiers alinéas sont remplacés par un alinéa ainsi rédigé :
 
-# 
+# 3
 
 « La commission de surveillance assure le contrôle permanent de la gestion de la Caisse des dépôts et consignations par le directeur général. Elle peut déléguer une partie de ses pouvoirs au directeur général, qui lui rend compte des décisions qu’il a prises en vertu de cette délégation. » ;
 
-# 
+# 4
 
 2° Au quatrième alinéa, qui devient le deuxième, les mots : « est notamment saisie pour avis, au moins une fois par an, des » sont remplacés par les mots : « délibère au moins quatre fois par an sur convocation de son président sur les » ;
 
-# 
+# 5
 
 ### 3° Au 1°, après les mots : « ses filiales » sont ajoutés les mots : « y compris le plan de moyen terme » ;
 
-# 
+# 6
 
 4° Au 3°, après les mots : « ses filiales » sont ajoutés les mots : « et les opérations individuelles et les programmes d’investissement ou de désinvestissement à partir de seuils et selon des modalités définis dans son règlement intérieur » ;
 
 <!-- p. 153 -->
 <!-- entete-page: – 153 – -->
 
-# 
+# 7
 
 ### 5° Le 4°, le 5° et l’avant-dernier alinéa sont remplacés par trois alinéas ainsi rédigés ;
 
-# 
+# 8
 
 « La commission de surveillance adopte, sur proposition du directeur général, le budget de l’établissement public et ses modifications successives, qui sont soumis à l’approbation du ministre chargé de l’économie. Elle approuve les comptes sociaux et consolidés et leurs annexes préalablement arrêtés par le directeur général, et examine les comptes prévisionnels qu’il élabore. Elle délibère sur la stratégie et l’appétence en matière de risques. Elle fixe le besoin de fonds propres et de liquidité adaptés au risque, en se référant à un modèle prudentiel qu’elle détermine. Elle approuve des limites globales d’exposition au risque, et en assure la surveillance. Elle approuve en particulier le programme d’émission de titres de créance de l’établissement et leur encours maximal annuel. Elle approuve l’organisation générale et les orientations du dispositif de contrôle interne du groupe proposées par le directeur général.
 
-# 
+# 9
 
 ### « Elle délibère sur la politique de la Caisse des dépôts et consignations en matière d’égalité professionnelle et salariale entre tous les salariés et entre les hommes et les femmes.
 
-# 
+# 10
 
 « Elle examine toute question inscrite à son ordre du jour par son président ou par la commission de surveillance statuant à la majorité simple. Elle se réunit, en outre, sur demande émanant du tiers au moins de ses membres. » ;
 
-# 
+# 11
 
 ### 6° Au dernier alinéa, après le mot : « fonctionnement » sont ajoutés les mots : «, notamment les modalités de la consultation écrite ou à distance de ses membres par le président en cas de délibération urgente » ;
 
-# 
+# 12
 
 ### 7° Après le dernier alinéa, il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 13
 
 ### « Les membres de la commission de surveillance mentionnés aux 6° à 8° de l’article L. 518-4, perçoivent des indemnités dont le régime est fixé dans son règlement intérieur. »
 
-# 
+# 14
 
 ### II. – L’article L. 518-8 du même code est ainsi modifié :
 
-# 
+# 15
 
 ### 1° Les deux premiers alinéas sont remplacés par un alinéa ainsi rédigé :
 
-# 
+# 16
 
 ### « La commission de surveillance dispose en son sein d’un comité des investissements et d’un ou plusieurs autres comités spécialisés dont la liste et les attributions sont fixées dans son règlement intérieur. » ;
 
 <!-- p. 154 -->
 <!-- entete-page: – 154 – -->
 
-# 
+# 17
 
 ### 2° Le dernier alinéa est complété par une phrase ainsi rédigée :
 
-# 
+# 18
 
 ### « Il peut se voir déléguer le pouvoir d’approuver, selon des modalités définies dans le règlement intérieur de la commission de surveillance, les opérations d’investissement et de désinvestissement. »
 
-# 
+# 19
 
 ### III. – L’article L. 518-9 du même code est remplacé par les dispositions suivantes :
 
-# 
+# 20
 
 « Art. L. 518-9. – Pour l’accomplissement de sa mission, la commission de surveillance opère les vérifications et les contrôles et se fait communiquer tous les documents qu’elle estime nécessaires. Elle peut adresser au directeur général des observations et avis sur toutes les questions intéressant la bonne marche de l’établissement. La commission de surveillance peut décider de rendre publics ses observations et avis. »
 
-# 
+# 21
 
 ### IV. – L’article L. 518-10 du même code est ainsi modifié :
 
-# 
+# 22
 
 ### 1° Au premier alinéa, les mots : « au Parlement » sont remplacés par les mots : « aux commissions de l’Assemblée nationale et du Sénat chargées des finances et des affaires économiques » ;
 
-# 
+# 23
 
 ### 2° Le second alinéa est supprimé.
 
 ### Article 32
 
-# 
+# 1
 
 ### I. – L’article L. 518-11 du même code est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Au premier alinéa, les mots : « et administrée » sont supprimés ;
 
-# 
+# 3
 
 ### 2° Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 4
 
 ### « Le directeur général peut désigner un ou plusieurs directeurs délégués, à qui il peut déléguer une partie de ses pouvoirs, pour l’assister dans ses fonctions de direction. »
 
-# 
+# 5
 
 ### II. – À l’article L. 518-12 du même code, le second alinéa est remplacé par deux alinéas ainsi rédigés :
 
-# 
+# 6
 
 ### « Il met en œuvre les orientations approuvées par la commission de surveillance notamment en matière de contrôle interne et de gestion des risques.
 
 <!-- p. 155 -->
 <!-- entete-page: – 155 – -->
 
-# 
+# 7
 
 « Au moins une fois dans l’année civile, il est entendu sur la politique d’intervention de la Caisse des dépôts et consignations par les deux commissions permanentes réunies de chaque assemblée chargées des finances et des affaires économiques. Il peut être entendu, chaque fois que nécessaire, dans les mêmes conditions sur sa demande ou celle du président de la commission de surveillance. »
 
 ### Article 33
 
-# 
+# 1
 
 ### I. – Le paragraphe 2 de la sous-section 2 de la section 2 du chapitre VIII du titre Ier du livre V du même code est remplacé par les dispositions suivantes :
 
-#  
+# 2 3
 
 ### « Paragraphe 2
 
 ### « Gestion comptable
 
-# 
+# 4
 
 ### « Art. L. 518-13. – La Caisse des dépôts et consignations est soumise, pour sa gestion comptable, aux règles applicables en matière commerciale ».
 
-# 
+# 5
 
 ### II. – Le paragraphe 4 de la même sous-section est abrogé.
 
-# 
+# 6
 
 III. – Les paragraphes 5 et 6 de la même sous-section deviennent, respectivement, les paragraphes 4 et 5. Les articles L. 518-15-1, L. 518-15-2 et L. 518-15-3 deviennent, respectivement, les articles L. 518-15, L. 518-15-1 et L. 518-15-2.
 
 ### Article 34
 
-# 
+# 1
 
 ### L’article L. 518-15-1 du même code, qui devient l’article L. 518-15, est ainsi modifié :
 
-# 
+# 2
 
 ### 1° À la première phrase :
 
-# 
+# 3
 
 ### a) Après les mots : « chargées des finances » sont ajoutés les mots : « et des affaires économiques » ;
 
-# 
+# 4
 
 ### b) Après les mots : « commissaires aux comptes » sont ajoutés les mots : « dans les conditions définies au livre VIII du code de commerce » ;
 
-# 
+# 5
 
 ### 2° Il est ajouté un alinéa ainsi rédigé :
 
 <!-- p. 156 -->
 <!-- entete-page: – 156 – -->
 
-# 
+# 6
 
 ### « Les commissaires aux comptes sont convoqués à toutes les réunions de la commission de surveillance au cours desquelles sont examinés les comptes annuels ou intermédiaires. »
 
 ### Article 35
 
-# 
+# 1
 
 ### I. – L’article L. 518-15-2 du même code, qui devient l’article L. 518-15-1, est ainsi modifié :
 
-# 
+# 2
 
 1° Au premier alinéa, les mots : « , des articles L. 511-55 et L. 511-56 et du I de l’article L. 511-57 » sont remplacés par les mots : « et de la section 8 du chapitre Ier du titre Ier du livre V à l’exception de l’article L. 511-58 » ;
 
-# 
+# 3
 
 ### 2° Le troisième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 4
 
 ### « Il prend en compte les spécificités du modèle économique de l’établissement et est pris après avis de la commission de surveillance. » ;
 
-# 
+# 5
 
 ### II. – L’article L. 518-15-3 du même code, qui devient l’article L. 518-15-2, est ainsi modifié :
 
-# 
+# 6
 
 ### 1° Le premier alinéa est remplacé par un alinéa ainsi rédigé :
 
-# 
+# 7
 
 « L’Autorité de contrôle prudentiel et de résolution contrôle, dans les conditions prévues aux articles L. 612-17, L. 612-23 à L. 612-27 et L. 612-44, que les activités bancaires et financières exercées par la Caisse des dépôts et consignations, dont celles mentionnées à l’article L. 312-20 du présent code, à l’article L. 132-27-2 du code des assurances et à l’article L. 223-25-4 du code de la mutualité, respectent les règles mentionnées à l’article L. 518-15-1. » ;
 
-# 
+# 8
 
 ### 2° Les deuxième et troisième alinéas sont remplacés par trois alinéas ainsi rédigés :
 
-# 
+# 9
 
 « Elle peut adresser à la Caisse des dépôts et consignations des recommandations ou des injonctions mentionnées au I et II de l’article L. 511-41-3, adaptées aux règles qui lui sont applicables mentionnées à l’article L. 518-15-1.
 
-# 
+# 10
 
 « Elle peut prononcer à son encontre les mises en demeure prévues à l’article L. 612-31 et les sanctions prévues aux 1° et 2° de l’article L. 612-39. Elle peut également prononcer, à la place ou en sus des sanctions prévues aux 1° et 2° de l’article L. 612-39, compte tenu de la gravité des manquements, une sanction pécuniaire au plus égale à cent millions d’euros ou à 10 % du chiffre d’affaires annuel net. Les sommes correspondantes sont recouvrées par le Trésor public et versées au budget de l’État.
 
 <!-- p. 157 -->
 <!-- entete-page: – 157 – -->
 
-# 
+# 11
 
 « Lorsqu’elle adresse des recommandations, injonctions ou mises en demeure à la Caisse des dépôts et consignations ou prononce des sanctions à son encontre, l’Autorité de contrôle prudentiel et de résolution en informe préalablement la commission de surveillance et recueille, le cas échéant, son avis. Dans le cas d’une sanction, cette information intervient préalablement à la décision du collège de supervision d’ouvrir une procédure disciplinaire ainsi que, le cas échéant, avant le prononcé de la sanction par la commission des sanctions. » ;
 
-# 
+# 12
 
 ### 3° Au quatrième alinéa, qui devient le cinquième :
 
-# 
+# 13
 
 ### a) Les mots : « par la commission de surveillance » sont supprimés ;
 
-# 
+# 14
 
 b) Les mots : « conventionnellement par l’Autorité de contrôle prudentiel et de résolution et la Caisse des dépôts et consignations, après avis de sa commission de surveillance » sont remplacés par les mots : « selon des modalités fixées par arrêté du ministre chargé de l’économie, pris sur avis de la commission de surveillance ».
 
@@ -4730,17 +4730,17 @@ b) Les mots : « conventionnellement par l’Autorité de contrôle prudentiel e
 
 ### Article 37
 
-# 
+# 1
 
 ### Après le paragraphe 3 de la sous-section 4 de la section 2 du chapitre VIII du titre Ier du livre V du code monétaire et financier, il est inséré un paragraphe 4 ainsi rédigé :
 
-#  
+# 2 3
 
 ### « Paragraphe 4
 
 ### « Les mandats de gestion
 
-# 
+# 4
 
 ### « Art. L. 518-24-1. – La Caisse des dépôts et consignations, dans le cadre des missions mentionnées à l’article L. 518-2, peut, après autorisation
 
@@ -4749,46 +4749,46 @@ b) Les mots : « conventionnellement par l’Autorité de contrôle prudentiel e
 
 des ministres chargés de l’économie et du budget et par convention écrite, se voir confier mandat par l’État, ses établissements publics, les groupements d’intérêt public et les autorités publiques indépendantes, d’encaisser des recettes ou de payer des dépenses et d’agir en justice au nom et pour le compte du mandant. La convention de mandat prévoit une reddition au moins annuelle des comptes. Les conditions d’application du présent alinéa sont définies par décret.
 
-# 
+# 5
 
 « La Caisse des dépôts et consignations peut se voir confier les opérations mentionnées au II de l’article L. 1611-7 du code général des collectivités territoriales. En outre, dans les conditions prévues par les articles L. 1611-7 et L. 1611-7-1 du même code, elle peut se voir confier le paiement de dépenses et l’encaissement de recettes pour les besoins de la gestion des fonds qui, à la date de publication de la loi n°       du relative à la croissance et la transformation des entreprises, lui ont été confiés, par les collectivités territoriales et leurs établissements publics, en application de l’article L. 518-2.
 
-# 
+# 6
 
 « La gestion des fonds qui donnent lieu à l’encaissement de recettes ou au paiement de dépenses est rendue conforme, selon le cas, aux dispositions du premier ou du deuxième alinéa du présent article, lors du renouvellement des conventions de gestion et au plus tard au 31 décembre 2022. »
 
 ### Article 38
 
-# 
+# 1
 
 ### I. – À l’article L. 111-3 du code des juridictions financières, les mots : « et sous réserve des dispositions de l’article L. 131-3 » sont supprimés.
 
-# 
+# 2
 
 ### II. – Au chapitre Ier du titre III du livre Ier du même code :
 
-# 
+# 3
 
 ### 1° La section 2 est abrogée ;
 
-# 
+# 4
 
 ### 2° L’article L. 131-2-1 devient l’article L. 131-3 ;
 
-# 
+# 5
 
 ### 3° Les sections 3 et 4 deviennent, respectivement, les sections 2 et 3.
 
 ### Article 39
 
-# 
+# 1
 
 ### I. – Les dispositions des articles 33 et 38 sont applicables à compter du 1er janvier 2020.
 
 <!-- p. 159 -->
 <!-- entete-page: – 159 – -->
 
-# 
+# 2
 
 II. – Les dispositions de l’article 30, à l’exception du troisième alinéa (9°) du 5°, sont applicables à compter du 1er janvier 2020. Les membres de la commission de surveillance mentionnés aux 3° et 4° de l’article L. 518-4 du code monétaire et financier dans sa rédaction antérieure à la présente loi en fonction à cette date demeurent en fonction jusqu’à la désignation des personnalités qualifiées mentionnées au 8° du même article dans sa rédaction issue de la présente loi. Les membres de la commission de surveillance mentionnés au 1° et 2° de l’article L. 518-4 dans sa rédaction antérieure à la présente loi demeurent en fonction jusqu’au terme de leur mandat de trois ans.
 
@@ -4802,54 +4802,54 @@ II. – Les dispositions de l’article 30, à l’exception du troisième alin�
 
 ### Article 40
 
-# 
+# 1
 
 ### I. – Le code de la propriété intellectuelle est ainsi modifié :
 
-# 
+# 2
 
 ### 1° L’article L. 611-2 est ainsi modifié :
 
-# 
+# 3
 
 ### a) Au 2°, le mot : « six » est remplacé par le mot : « dix » ;
 
-# 
+# 4
 
 ### b) À la première phrase du dernier alinéa, les mots : « aux articles L. 612-14, L. 612-15 » sont remplacés par les mots : « à l’article L. 612-14, au premier alinéa de l’article L. 612-15 » ;
 
-# 
+# 5
 
 ### 2° Au premier alinéa de l’article L. 612-14, les mots : « à l’article L. 612-15 » sont remplacés par les mots : « au premier alinéa de l’article L. 612-15 » ;
 
-# 
+# 6
 
 ### 3° L’article L. 612-15 est complété par un alinéa ainsi rédigé :
 
-# 
+# 7
 
 ### « Le demandeur peut transformer sa demande de certificat d’utilité en demande de brevet, dans un délai et selon une procédure précisés par voie réglementaire. » ;
 
-# 
+# 8
 
 ### 4° Après l’article L. 515-1, il est rétabli un article L. 515-2 ainsi rédigé :
 
 <!-- p. 160 -->
 <!-- entete-page: – 160 – -->
 
-# 
+# 9
 
 ### « La formule exécutoire prévue au paragraphe 2 de l’article 71 du règlement mentionné à l’article L. 515-1 est apposée par l’Institut national de la propriété industrielle. » ;
 
-# 
+# 10
 
 ### 5° L’article L. 811-1-1 est ainsi modifié :
 
-# 
+# 11
 
 ### Dans le tableau du a du 2°, les lignes :
 
-# 
+# 12
 
 <!-- tableau id=p160-t182 pages=160 -->
 |  |  |
@@ -4863,11 +4863,11 @@ II. – Les dispositions de l’article 30, à l’exception du troisième alin�
 
 ### »
 
-# 
+# 13
 
 ### sont remplacées par les lignes suivantes :
 
-# 
+# 14
 
 <!-- tableau id=p160-t284 pages=160 -->
 |  |  |
@@ -4883,21 +4883,21 @@ II. – Les dispositions de l’article 30, à l’exception du troisième alin�
 
 ### »
 
-# 
+# 15
 
 II. – Les articles L. 611-2, L. 612-14 et L. 612-15 du code de la propriété intellectuelle, dans leur rédaction résultant du présent article, entrent en vigueur à la date de publication du texte réglementaire prévu au deuxième alinéa de l’article L. 612-15, et au plus tard à l’expiration du douzième mois suivant la publication de la présente loi.
 
 ### Article 41
 
-# 
+# 1
 
 ### Le titre III du livre V du code de la recherche est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Le premier alinéa de l’article L. 531-1 est remplacé par les dispositions suivantes :
 
-# 
+# 3
 
 ### « Les fonctionnaires civils des services publics et entreprises publiques définis à l’article L. 112-2 peuvent être autorisés à participer à titre personnel, en qualité d’associé ou de dirigeant, à la création d’une
 
@@ -4906,223 +4906,223 @@ II. – Les articles L. 611-2, L. 612-14 et L. 612-15 du code de la propriété 
 
 entreprise dont l’objet est d’assurer, en exécution d’un contrat conclu avec une personne publique, une entreprise publique ou une personne morale mandatée par ces dernières, la valorisation des travaux de recherche qu’ils ont réalisés dans l’exercice de leurs fonctions. » ;
 
-# 
+# 4
 
 ### 2° L’article L. 531-3 est abrogé ;
 
-# 
+# 5
 
 ### 3° L’article L. 531-4 est remplacé par les dispositions suivantes :
 
-# 
+# 6
 
 ### « Art. L. 531-4. – À compter de la date d’effet de l’autorisation, le fonctionnaire est soit détaché dans l’entreprise, soit mis à disposition de celle-ci.
 
-# 
+# 7
 
 « L’autorisation fixe la quotité de temps de travail et la nature des fonctions que l’intéressé peut éventuellement conserver dans l’administration ou l’établissement où il est affecté. » ;
 
-# 
+# 8
 
 ### 4° L’article L. 531-5 est remplacé par les dispositions suivantes :
 
-# 
+# 9
 
 « Art. L. 531-5. – L’autorité dont relève le fonctionnaire est tenue informée des revenus qu’il perçoit à raison de sa participation au capital de l’entreprise, des cessions de titres auxquelles il procède ainsi que, le cas échéant, des compléments de rémunération, dans la limite d’un plafond fixé par voie réglementaire.
 
-# 
+# 10
 
 « Lorsque le fonctionnaire mis à disposition dans l’entreprise poursuit ses fonctions publiques, il ne peut participer ni à l’élaboration ni à la passation de contrats et conventions conclus entre l’entreprise et le service public de la recherche.
 
-# 
+# 11
 
 « Le fonctionnaire, détaché dans l’entreprise ou mis à disposition de celle-ci, peut prétendre au bénéfice d’un avancement de grade dans son corps ou cadre d’emplois d’origine, à la suite de la réussite à un concours ou à un examen professionnel ou au titre de la promotion au choix, sans qu’il soit mis fin à sa mise à disposition ou à son détachement. Il peut prétendre, dans les mêmes conditions, au bénéfice d’une nomination dans un autre corps lorsque cette dernière n’est pas conditionnée à l’accomplissement d’une période de formation ou de stage préalable. » ;
 
-# 
+# 12
 
 ### 5° Les articles L. 531-6 et L. 531-7 sont abrogés ;
 
-# 
+# 13
 
 ### 6° L’article L. 531-8 est ainsi modifié :
 
-# 
+# 14
 
 ### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
 <!-- p. 162 -->
 <!-- entete-page: – 162 – -->
 
-# 
+# 15
 
 « Les fonctionnaires mentionnés à l’article L. 531-1 peuvent être autorisés à apporter leur concours scientifique à une entreprise qui assure, en exécution d’un contrat conclu avec une personne publique, une entreprise publique ou une personne morale mandatée par ces dernières, la valorisation des travaux de recherche qu’ils ont réalisés dans l’exercice de leurs fonctions. » ;
 
-# 
+# 16
 
 ### b) Le troisième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 17
 
 « Les conditions dans lesquelles le fonctionnaire intéressé apporte son concours scientifique à l’entreprise sont définies par une convention conclue entre l’entreprise et la personne publique mentionnée au premier alinéa. Celle-ci fixe notamment la quotité de temps de travail que l’intéressé peut consacrer à son activité dans l’entreprise, dans la limite d’une quotité fixée par voie réglementaire. Lorsque la collaboration avec l’entreprise n’est pas compatible avec l’exercice d’un temps plein dans les fonctions publiques exercées par l’intéressé, celui-ci est mis à disposition de l’entreprise. » ;
 
-# 
+# 18
 
 ### 7° L’article L. 531-9 est ainsi modifié :
 
-# 
+# 19
 
 a) Au premier alinéa, les mots : « dans la limite de 49 % du capital donnant droit au maximum à 49 % des droits de vote, sous réserve qu’au cours des cinq années précédentes il n’ait pas, en qualité de fonctionnaire ou d’agent public, exercé un contrôle sur cette entreprise ou participé à l’élaboration ou à la passation de contrats et conventions conclus entre l’entreprise et le service public de la recherche. » sont supprimés ;
 
-# 
+# 20
 
 b) Au deuxième alinéa, les mots : « Il ne peut, au sein de l’entreprise, ni exercer des fonctions de dirigeant ni être placé dans une situation hiérarchique » sont remplacés par les mots : « Il peut exercer toute fonction au sein de l’entreprise à l’exception d’une fonction de dirigeant. » ;
 
-# 
+# 21
 
 ### c) Au troisième alinéa, les mots : « au deuxième alinéa » sont remplacés par les mots : « au troisième alinéa de l’article L. 531-8 » ;
 
-# 
+# 22
 
 ### 8° Les articles L. 531-10 et L. 531-11 sont abrogés ;
 
-# 
+# 23
 
 9° Dans l’intitulé de la section 3, qui comporte les articles L. 531-12 et L. 531-13, les mots : « au conseil d’administration ou au conseil de surveillance » sont remplacés par les mots : « aux organes de direction » et le mot : « anonyme » est remplacé par les mots : « commerciale » ;
 
 <!-- p. 163 -->
 <!-- entete-page: – 163 – -->
 
-# 
+# 24
 
 ### 10° Les premier et deuxième alinéas de l’article L. 531-12 sont remplacés par les dispositions suivantes :
 
-# 
+# 25
 
 « Les fonctionnaires mentionnés à l’article L. 531-1 peuvent, à titre personnel, être autorisés à être membres des organes de direction d’une société commerciale, afin de favoriser la diffusion des résultats de la recherche publique.
 
-# 
+# 26
 
 « Leur participation dans le capital social de l’entreprise ne peut excéder 20 % de celui-ci ni donner droit à plus de 20 % des droits de vote. Ils ne peuvent percevoir de l’entreprise d’autre rémunération que celles prévues aux articles L. 225-45 et L. 225-83 du code de commerce, dans la limite d’un plafond fixé par décret. » ;
 
-# 
+# 27
 
 ### 11° L’article L. 531-13 est abrogé.
 
-# 
+# 28
 
 ### 12° La section 4, qui comporte les articles L. 531-14 à L. 531-16, est ainsi rédigée :
 
-#  
+# 29 30
 
 ### « Section 4
 
 ### « Dispositions générales
 
-# 
+# 31
 
 « Art. L 531-14. – Les autorisations mentionnées aux articles L. 531-1, L. 531-8 et L. 531-12 ainsi que leur renouvellement sont accordés par l’autorité dont relève le fonctionnaire dans les conditions prévues par la présente section, pour une période de temps limitée fixée par voie réglementaire.
 
-# 
+# 32
 
 ### « L’autorisation est refusée :
 
-# 
+# 33
 
 ### « 1° Si elle est préjudiciable au fonctionnement normal du service public ;
 
-# 
+# 34
 
 « 2° Si, par nature ou par ses conditions et modalités et eu égard aux fonctions précédemment exercées par le fonctionnaire, la participation de ce dernier porte atteinte à la dignité de ces fonctions ou risque de compromettre ou mettre en cause l’indépendance ou la neutralité du service ;
 
-# 
+# 35
 
 « 3° Si la prise d’intérêts dans l’entreprise est de nature à porter atteinte aux intérêts matériels et moraux du service public de la recherche ou à remettre en cause les conditions d’exercice de la mission d’expertise qu’il exerce auprès des pouvoirs publics.
 
 <!-- p. 164 -->
 <!-- entete-page: – 164 – -->
 
-# 
+# 36
 
 « Dans les cas prévus aux articles L. 531-8 et L. 531-12, le fonctionnaire peut être autorisé à détenir une participation au capital social de l’entreprise, sous réserve qu’au cours des trois années précédentes il n’ait pas, en qualité de fonctionnaire ou d’agent public, exercé un contrôle sur cette entreprise ou participé à l’élaboration ou à la passation de contrats et conventions conclus entre l’entreprise et le service public de la recherche.
 
-# 
+# 37
 
 « L’autorité peut, préalablement à sa décision, demander l’avis de la commission de déontologie de la fonction publique mentionnée à l’article 25 octies de la loi n° 83-634 du 13 juillet 1983 relative aux droits et obligations des fonctionnaires.
 
-# 
+# 38
 
 ### « La mise à disposition, prévue aux articles L. 531-4 et L. 531-8, donne lieu à remboursement, par l’entreprise, dans les conditions prévues par voie réglementaire.
 
-# 
+# 39
 
 « Art. L 531-14-1. – I. – Au terme de l’autorisation mentionnée aux articles L. 531-1 et L. 531-8, en cas de fin anticipée de celle-ci convenue entre le fonctionnaire et l’autorité dont il relève ou de non-renouvellement, le fonctionnaire peut conserver une participation au capital de l’entreprise dans la limite de 49 % de son montant. Il informe cette autorité du montant conservé et des modifications ultérieures de sa participation.
 
-# 
+# 40
 
 « Lorsque l’autorité dont relève le fonctionnaire estime ne pas pouvoir apprécier si le fonctionnaire se trouve en situation de conflit d’intérêts, elle saisit la commission de déontologie, dans les conditions prévues à l’article L. 531-14.
 
-# 
+# 41
 
 « II. – Au terme d’une autorisation accordée sur le fondement des dispositions régissant un des dispositifs prévus aux articles L. 531-1, L. 531-8 et L. 531-12, le fonctionnaire peut également bénéficier d’une autorisation accordée sur le fondement d’un autre de ces dispositifs, s’il remplit les conditions fixées à l’article L. 531-14.
 
-# 
+# 42
 
 « Art. L. 531-15. – L’autorisation est abrogée ou son renouvellement est refusé si les conditions qui avaient permis sa délivrance ne sont plus réunies ou si le fonctionnaire méconnaît les dispositions du présent chapitre. Il ne peut alors poursuivre son activité dans l’entreprise que dans les conditions prévues à l’article 25 octies de la loi n° 83-634 du 13 juillet 1983 relative aux droits et obligations des fonctionnaires et ne peut plus conserver directement ou indirectement un intérêt financier quelconque dans l’entreprise.
 
 <!-- p. 165 -->
 <!-- entete-page: – 165 – -->
 
-# 
+# 43
 
 « Art. L. 531 -16. – Les conditions dans lesquelles des agents non fonctionnaires peuvent, sous réserve des adaptations nécessaires, bénéficier des dispositions prévues aux sections 1 et 2 du présent chapitre sont fixées par décret en Conseil d’État. » ;
 
-# 
+# 44
 
 ### 13° L’article L. 533-1 est ainsi modifié :
 
-# 
+# 45
 
 ### a) Le V est remplacé par les dispositions suivantes :
 
-# 
+# 46
 
 « V. – En cas de copropriété entre personnes publiques investies d’une mission de recherche, un mandataire unique est désigné. Un décret définit les modalités de désignation, les missions et les pouvoirs de ce mandataire. » ;
 
-# 
+# 47
 
 ### b) Le VI est abrogé ;
 
-# 
+# 48
 
 ### 14° Chacun des articles L. 545-1, L. 546-1 et L. L. 547-1 est ainsi modifié :
 
-# 
+# 49
 
 ### a) Au premier alinéa, les mots : « L. 531-1 à L. 531-16 » sont supprimés ;
 
-# 
+# 50
 
 ### b) Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
 
 ### « Le chapitre Ier du titre III est applicable dans sa rédaction résultant de la loi n° du ».
 
-# 
+# 51
 
 ### Article 42
 
-# 
+# 1
 
 I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de neuf mois à compter de la publication de la présente loi, les mesures relevant du domaine de la loi, nécessaires pour :
 
-# 
+# 2
 
 1° Créer un droit d’opposition aux brevets d’invention délivrés par l’Institut national de la propriété industrielle afin de permettre aux tiers de demander par voie administrative la révocation ou la modification d’un brevet ;
 
-# 
+# 3
 
 ### 2° Prévoir les règles de recours applicables aux décisions naissant de l’exercice de ce droit ;
 
-# 
+# 4
 
 ### 3° Permettre d’une part, de rendre applicables en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, avec les adaptations
 
@@ -5131,7 +5131,7 @@ I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gou
 
 nécessaires, les articles du code de la propriété intellectuelle et, le cas échéant, d’autres codes et lois, dans leur rédaction résultant des mesures prévues au 1° pour celles qui relèvent de la compétence de l’État, et, d’autre part, de procéder aux adaptations nécessaires de ces articles en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 5
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de six mois à compter de la publication de l’ordonnance.
 
@@ -5141,50 +5141,50 @@ nécessaires, les articles du code de la propriété intellectuelle et, le cas �
 
 ### Article 43
 
-# 
+# 1
 
 ### I. – L’ordonnance n° 2016-1057 du 3 août 2016 est ainsi modifiée :
 
-# 
+# 2
 
 ### 1° L’article 1er est remplacé par les dispositions suivantes :
 
-# 
+# 3
 
 « Art. 1er. – La circulation sur la voie publique à des fins expérimentales de véhicules à délégation partielle ou totale de conduite est subordonnée à la délivrance d’une autorisation destinée à assurer la sécurité du déroulement de l’expérimentation.
 
-# 
+# 4
 
 « La délivrance de l’autorisation est subordonnée à la condition que le système de délégation de conduite puisse être à tout moment neutralisé ou désactivé par le conducteur. En l’absence de conducteur à bord, le demandeur fournit les éléments de nature à attester qu’un conducteur situé à l’extérieur du véhicule sera prêt à tout moment à prendre le contrôle du véhicule et sera en mesure de le faire » ;
 
-# 
+# 5
 
 ### 2° Il est inséré, après l’article 1er, un article 1-1 ainsi rédigé :
 
-# 
+# 6
 
 « Art. 1-1. – La circulation à des fins expérimentales de véhicules à délégation partielle ou totale de conduite ne peut être autorisée sur les voies réservées aux transports collectifs que pour des véhicules utilisés pour effectuer ou mettre en place un service de transport public de personnes. » ;
 
-# 
+# 7
 
 ### 3° Il est inséré, après l’article 2, deux articles 2-1 et 2-2 ainsi rédigés :
 
-# 
+# 8
 
 ### « Art. 2-1. – Les dispositions du premier alinéa de l’article L. 121-1 du code de la route ne sont pas applicables au conducteur pendant les périodes où le système de délégation de conduite, qu’il a activé conformément à ses conditions d’utilisation, est en fonctionnement et l’informe être en état d’observer les conditions de circulation et d’exécuter sans délai toute manœuvre en ses lieux et place.
 
 <!-- p. 167 -->
 <!-- entete-page: – 167 – -->
 
-# 
+# 9
 
 « Ces dispositions sont à nouveau applicables dès que le système de délégation de conduite demande au conducteur de reprendre le contrôle du véhicule. Il en va de même lorsque le conducteur a ignoré la circonstance évidente que les conditions d’utilisation du système de délégation de conduite, définies pour l’expérimentation, n’étaient pas ou plus remplies.
 
-# 
+# 10
 
 « Art. 2-2. – Si la conduite du véhicule, dont le système de délégation de conduite a été activé et fonctionne dans les conditions prévues au premier alinéa de l’article 2-1, contrevient à des règles dont le non-respect constitue une contravention, le titulaire de l’autorisation est pécuniairement responsable du paiement des amendes. Si cette conduite a provoqué un accident entraînant un dommage corporel, ce titulaire est pénalement responsable du délit d’atteinte involontaire à la vie ou à l’intégrité de la personne prévus par les articles 221-6-1, 222-19-1 et 222-20-1 du code pénal lorsqu’il est établi une faute au sens de l’article 121-3 de ce code dans la mise en œuvre du système de délégation de conduite. »
 
-# 
+# 11
 
 ### II. – La dernière phrase du premier alinéa du IX de l’article 37 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte est supprimée.
 
@@ -5198,209 +5198,209 @@ nécessaires, les articles du code de la propriété intellectuelle et, le cas �
 
 ### Article 44
 
-# 
+# 1
 
 ### Après l’article L. 6323-2 du code des transports, il est inséré un article L. 6323-2-1 ainsi rédigé :
 
-# 
+# 2
 
 « Art. L. 6323-2-1. – I. – La mission dont est chargée Aéroports de Paris par l’article L. 6323-2 cesse, sous réserve des dispositions du II et du III ci-dessous, soixante-dix ans après l’entrée en vigueur du présent article.
 
 <!-- p. 168 -->
 <!-- entete-page: – 168 – -->
 
-# 
+# 3
 
 « Les biens attribués à Aéroports de Paris en application de l’article 2 de la loi n° 2005-357 du 20 avril 2005 relative aux aéroports, de même que les biens meubles ou immeubles acquis ou réalisés par elle et exploités en Ile-de-France entre le 22 juillet 2005 et la date de fin d’exploitation mentionnée au premier alinéa sont transférés en pleine propriété à l’État à cette date. Ces biens comprennent les titres de capital ou donnant accès au capital des entreprises exerçant tout ou partie de leur activité en Ile-de-France. La valeur comptable de ces biens au bilan de la société n’est pas modifiée à la date d’entrée en vigueur du présent article.
 
-# 
+# 4
 
 ### « L’indemnité accordée à Aéroports de Paris au titre du transfert des biens mentionné au deuxième alinéa est composée des deux éléments suivants :
 
-# 
+# 5
 
 ### « a) Un montant forfaitaire et non révisable, calculé à partir des données publiques disponibles, correspondant :
 
-# 
+# 6
 
 « – à la somme des flux de trésorerie disponibles, pris après impôts, générés par les biens mentionnés au deuxième alinéa pour la période débutant à la date de fin d’exploitation mentionnée au premier alinéa, actualisés au coût moyen pondéré du capital d’Aéroports de Paris tel que déterminé à la date de transfert au secteur privé de la majorité du capital d’Aéroports de Paris selon le modèle d’évaluation des actifs financiers ;
 
-# 
+# 7
 
 « – déduction faite d’une estimation de la valeur nette comptable des mêmes biens à la fin de l’exploitation mentionnée au premier alinéa actualisée au coût moyen pondéré du capital mentionné à l’alinéa précédent.
 
-# 
+# 8
 
 « Ce montant est arrêté, sur avis conforme de la Commission des participations et des transferts, par le ministre chargé de l’économie, et versé par l’État à Aéroports de Paris à la date de transfert au secteur privé de la majorité du capital d’Aéroports de Paris. La Commission des participations et des transferts rend son avis après consultation d’une commission composée de trois personnalités désignées conjointement, en raison de leurs compétences en matière financière, par le premier président de la Cour des comptes, le président de l’Autorité des marchés financiers et le président du Conseil supérieur de l’ordre des experts-comptables. Cette commission rend un avis à la Commission des participations et des transferts sur le projet d’arrêté qui lui est soumis par le ministre chargé de l’économie.
 
 <!-- p. 169 -->
 <!-- entete-page: – 169 – -->
 
-# 
+# 9
 
 « b) Un montant égal à la valeur nette comptable des actifs mentionnés au deuxième alinéa figurant à la date de fin d’exploitation mentionnée au premier alinéa dans les comptes sociaux de la société, telle que définie par le règlement de l’Autorité des normes comptables n° 2014-03 dans sa version au premier janvier 2017, exclusion faite de toute réévaluation libre, telle que mentionnée à l’article L. 123-18 du code de commerce, des éléments d’actifs immobilisés à laquelle la société aurait procédé à compter de la date de l’entrée en vigueur du présent article.
 
-# 
+# 10
 
 ### « Ce montant est arrêté par le ministre chargé de l’économie et versé par l’État à Aéroports de Paris au plus tard à la date de transfert de propriété des actifs à l’État.
 
-# 
+# 11
 
 « II. – L’État peut, par arrêté conjoint des ministres chargés de l’aviation civile, de l’économie et du budget, mettre fin intégralement ou partiellement à la mission confiée à Aéroports de Paris par l’article L. 6323-2 si, en dehors d’un cas de force majeure, et après mise en demeure restée infructueuse, nonobstant l’application éventuelle des sanctions prévues à son cahier des charges :
 
-# 
+# 12
 
 ### « – Aéroports de Paris interrompt, de manière durable ou répétée, l’exploitation d’un aérodrome ;
 
-# 
+# 13
 
 ### « – Aéroports de Paris atteint, à deux reprises sur quatre exercices successifs, le plafond annuel de pénalités prévu à l’article L. 6323-4 ;
 
-# 
+# 14
 
 ### « – Aéroports de Paris commet tout autre manquement d’une particulière gravité à ses obligations légales et réglementaires ;
 
-# 
+# 15
 
 « – Aéroports de Paris est susceptible de ne plus pouvoir assurer la bonne exécution du service public du fait qu’elle ou son actionnaire de contrôle, au sens de l’article L. 233-3 du code de commerce, fait l’objet d’une procédure collective régie par le livre VI du code de commerce ou de toute autre procédure équivalente ;
 
-# 
+# 16
 
 ### « – une modification dans le contrôle, au sens de l’article L. 233-3 du code de commerce, d’Aéroports de Paris intervient en méconnaissance des dispositions de son cahier des charges.
 
-# 
+# 17
 
 « Dans ce cas, et nonobstant toute disposition contraire du livre VI du code de commerce, Aéroports de Paris perçoit pour seule indemnité, au titre du transfert consécutif de la propriété des actifs concernés à l’État, un montant forfaitaire et définitif égal à la valeur nette comptable, au sens du dernier alinéa du I, des actifs concernés par la mesure de fin anticipée, mentionnés au deuxième alinéa du I ; ce montant est déterminé et versé au plus tard à la date de prise d’effet de l’arrêté prévu au premier alinéa du présent II.
 
 <!-- p. 170 -->
 <!-- entete-page: – 170 – -->
 
-# 
+# 18
 
 « III. – À la fin normale ou anticipée de l’exploitation, Aéroports de Paris remet à l’État les biens mentionnés au deuxième alinéa du I en bon état d’entretien. Les modalités de ces remises sont précisées par le cahier des charges d’Aéroports de Paris. Celui-ci précise également les modalités selon lesquelles l’État peut décider de ne pas reprendre, en fin d’exploitation normale ou anticipée, tout ou partie des biens qui ne seraient pas nécessaires ou utiles au fonctionnement du service public à cette date. Les biens sont remis libres de toute sûreté autre qu’une sureté existant à la date de promulgation des présentes dispositions ou autorisée postérieurement par l’État en application de l’article L. 6323-6. »
 
 ### Article 45
 
-# 
+# 1
 
 ### I. – L’article L. 6323-2 du même code est ainsi modifié :
 
-# 
+# 2
 
 1° À la première phrase, les mots : « dont la liste est fixée par décret » sont remplacés par les mots : « suivants : Chavenay-Villepreux, Chelles-Le Pin, Coulommiers-Voisins, Etampes-Mondésir, Lognes-Emerainville, Meaux-Esbly, Paris-Issy-les-Moulineaux, Persan-Beaumont, Pontoise-Cormeilles-en-Vexin, Saint-Cyr-l’Ecole et Toussus-le-Noble » ;
 
-# 
+# 3
 
 ### 2° La deuxième phrase est complétée par les mots : » et dans le respect du cahier des charges mentionné à l’article L. 6323-4. »
 
-# 
+# 4
 
 ### II. – L’article L. 6323-4 du même code est ainsi modifié :
 
-# 
+# 5
 
 ### 1° Le deuxième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 6
 
 ### « Ce cahier des charges précise les modalités d’application des articles L. 6323-2-1, L. 6323-4, L. 6323-6 et L. 6325-2. En outre, il définit les modalités : » ;
 
-# 
+# 7
 
 ### 2° Après le 5°, sont insérés les 6° à 21° ainsi rédigés :
 
-# 
+# 8
 
 « 6° Selon lesquelles l’État, en l’absence d’accord avec Aéroports de Paris, dans l’intérêt du service public et au regard des meilleurs standards internationaux, peut fixer les conditions dans lesquelles le service public aéroportuaire doit être assuré, les niveaux de performance à atteindre, les sanctions appliquées lorsque ces niveau ne sont pas atteints et les orientations sur le développement des aérodromes ainsi que, lorsque les circonstances le justifient, imposer la réalisation d’investissements nécessaires au respect des obligations de service public d’Aéroports de Paris ;
 
 <!-- p. 171 -->
 <!-- entete-page: – 171 – -->
 
-# 
+# 9
 
 « 7° Selon lesquelles un commissaire du gouvernement, nommé par arrêté du ministre chargé de l’aviation civile et représentant l’État au conseil d’administration d’Aéroports de Paris, ou son suppléant, est associé, sans voix délibérative, à l’ensemble des travaux de ce conseil et se voit remettre toute information utile à sa mission ;
 
-# 
+# 10
 
 « 8° Selon lesquelles les dirigeants d’Aéroports de Paris chargés des principales fonctions opérationnelles relatives à l’exploitation aéroportuaire, à la sûreté, à la sécurité et à la maîtrise d’ouvrage aéroportuaire sont agréés par l’État sur la base de critères objectifs relatifs à leur probité et à leur compétence ;
 
-# 
+# 11
 
 « 9° Selon lesquelles, par exception, Aéroports de Paris peut rechercher la responsabilité sans faute de l’État du fait des décisions normatives ou d’organisation des services dont il a la charge, lorsqu’elles affectent spécifiquement, significativement et durablement l’activité d’Aéroports de Paris en Ile-de-France ou du fait des décisions de l’État, prises en application de ses dispositions, lorsqu’elles bouleversent, dans la durée, les conditions économiques dans lesquelles l’exploitant opère ses activités de service public en Ile-de-France ;
 
-# 
+# 12
 
 ### « 10° Selon lesquelles l’État donne son accord préalable à toute opération conduisant à un changement de contrôle direct ou indirect d’Aéroports de Paris au sens de l’article L. 233-3 du code de commerce ;
 
-# 
+# 13
 
 « 11° Selon lesquelles, par dérogation aux articles 19 et 20 de l’ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics ou aux articles 18 et 19 de l’ordonnance n° 2016-65 du 29 janvier 2016 relative aux contrats de concession, Aéroports de Paris respecte les obligations de publicité et de mise en concurrence prévues par ces textes et leurs décrets d’application pour conclure des marchés publics et des concessions portant sur des travaux et des services connexes avec une entreprise liée ou une coentreprise ;
 
-# 
+# 14
 
 ### « 12° D’encadrement de la durée des actes d’Aéroports de Paris pour tenir compte de la fin de sa mission dans les conditions indiquées à l’article L. 6323-2-1 et d’autorisation préalable par l’État de tout acte autre qu’un contrat de travail lorsque sa durée excède de plus de dix-huit mois la date prévue au premier alinéa du I de l’article L. 6323-2-1 ;
 
 <!-- p. 172 -->
 <!-- entete-page: – 172 – -->
 
-# 
+# 15
 
 « 13° D’encadrement et d’autorisation par l’État, à peine de nullité, pour tenir compte de la fin de la mission d’Aéroports de Paris dans les conditions indiquées à l’article L. 6323-2-1, des décisions ou contrats conférant des droits réels aux occupants des biens d’Aéroports de Paris ;
 
-# 
+# 16
 
 « 14° Selon lesquelles l’État encadre et autorise les opérations qui, indépendamment d’un lien direct avec le service public aéroportuaire, dépassent un montant ou une superficie substantielle, que ses dispositions définissent, ou sont susceptibles d’avoir une incidence sur l’exécution du service public aéroportuaire ou des missions dont l’État est chargé ;
 
-# 
+# 17
 
 « 15° Selon lesquelles, sans préjudice des conditions de gratuité prévues à la date d’entrée en vigueur de la loi, Aéroports de Paris met à disposition de certains services et établissements publics de l’État les terrains, locaux, aménagements et places de stationnement et assure les prestations de service connexes en retenant, sur le montant des loyers et des prix, les taux d’abattement par type d’immeubles et de prestations pratiqués le cas échéant à la date d’entrée en vigueur de l’article 44 de la loi n° du         ;
 
-# 
+# 18
 
 ### « 16° D’encadrement et d’autorisation par l’État des modifications substantielles, permanentes ou provisoires, apportées aux capacités des installations aéroportuaires ;
 
-# 
+# 19
 
 « 17° D’encadrement et d’autorisation par l’État de certains travaux dérogeant à des normes ou objectifs mentionnés dans ses dispositions ou susceptibles d’affecter l’exécution du service public aéroportuaire ou l’exercice des missions des services de l’État ;
 
-# 
+# 20
 
 ### « 18° De règlement amiable des différends entre l’État et Aéroports de Paris avant saisine des juridictions ou autorités compétentes ;
 
-# 
+# 21
 
 ### « 19° Selon lesquelles le ministre chargé de l’aviation civile peut exiger qu’il soit mis fin à tout décision ou contrat d’Aéroports de Paris pris en méconnaissance de ses dispositions, à ses frais exclusifs ;
 
-# 
+# 22
 
 « 20° Selon lesquelles Aéroports de Paris informe annuellement l’État de tout élément de sa gestion financière de nature à obérer sa capacité à assurer ses obligations de service public et selon lesquelles Aéroports de Paris dispose en permanence d’une notation de long terme de sa dette chirographaire et non subordonnée établie par au moins une agence de notation de crédit de réputation mondiale, enregistrée conformément au règlement (CE) 1060/2009 du Parlement européen et du Conseil du 16 septembre 2009, cette notation devant être supérieure à un niveau qu’il précise ;
 
 <!-- p. 173 -->
 <!-- entete-page: – 173 – -->
 
-# 
+# 23
 
 « 21° Selon lesquelles Aéroports de Paris informe l’État d’une requête visant à l’ouverture d’une procédure de mandat ad hoc ou de conciliation respectivement prévues aux articles L. 611-3 et L. 611-6 du code de commerce et le tient informé du déroulement de la procédure. » ;
 
-# 
+# 24
 
 ### 3° Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 25
 
 « L’autorité administrative peut prononcer une sanction pécuniaire dont le montant est proportionné à la gravité du manquement, à l’ampleur du dommage, aux avantages tirés du manquement ainsi qu’à leur caractère éventuellement répété, sans pouvoir excéder 2 % du chiffre d’affaires hors taxes du dernier exercice clos d’Aéroports de Paris par manquement. Le plafond de pénalités encourues sur une année civile est de 10 % du chiffre d’affaires hors taxes du dernier exercice clos d’Aéroports de Paris. »
 
 ### Article 46
 
-# 
+# 1
 
 ### L’article L. 6323-6 du même code est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 « Art. L. 6323-6. – I. – Aéroports de Paris soumet à l’État tout projet d’opération conduisant à la cession, à l’apport, sous quelque forme que ce soit, ou la création d’une sûreté relativement à l’un des biens et titres de participation dont la propriété doit être transférée à l’État en application du point I, II ou III de l’article L. 6323-2-1. L’État autorise l’opération dès lors qu’elle n’est pas de nature, le cas échéant sous réserve de respecter des conditions que l’État précise, à porter atteinte à la bonne exécution du service public aéroportuaire ou à ses développements possibles à court ou moyen termes et, dans le cas des sûretés, à condition que ces dernières soient consenties au titre du financement des missions d’Aéroports de Paris portant sur ses aérodromes en Ile-de-France.
 
-# 
+# 3
 
 « Lorsque ces biens sont des ouvrages ou terrains appartenant à Aéroports de Paris et sont nécessaires à la bonne exécution par la société de ses missions de service public ou au développement de celles-ci, ils ne peuvent faire l’objet d’aucune saisie et le régime des baux commerciaux ne
 
@@ -5409,58 +5409,58 @@ nécessaires, les articles du code de la propriété intellectuelle et, le cas �
 
 ### leur est pas applicable. Le cahier des charges d’Aéroports de Paris précise les catégories de biens en cause.
 
-# 
+# 4
 
 ### « II. – Est nul de plein droit tout acte de cession, apport ou création de sûreté autorisé par l’État ou réalisé en méconnaissance de son opposition ou des conditions fixées à la réalisation de l’opération.
 
-# 
+# 5
 
 ### « III. – Lorsque Aéroports de Paris est autorisée à céder ou apporter l’un de ses biens ou lorsqu’elle perd la propriété de l’un de ses biens du fait de la réalisation d’une sureté, la société verse à l’État :
 
-# 
+# 6
 
 « a) Lorsque le bien a été apporté à Aéroports de Paris en application de la loi n° 2005-357 du 20 avril 2005 relative aux aéroports, 70 % de la différence nette d’impôts existant entre, d’une part, la valeur vénale des biens à leur date de transfert de propriété et, d’autre part, la valeur nette comptable figurant dans les comptes sociaux de la société à la date du transfert de propriété de l’actif ;
 
-# 
+# 7
 
 « b) Lorsque les biens ont été acquis ou réalisés par la société postérieurement à l’entrée en vigueur de la loi n° 2005-357 du 20 avril 2005 mentionnée ci-dessus, et dans la mesure où ces biens ont une durée de vie allant au-delà du terme de la période d’exploitation prévue au I de l’article L. 6323-2-1, une part de la plus-value calculée suivant la même méthode qu’à l’alinéa précédent, et correspondant à la quote-part qui serait revenue à l’État à la date de fin d’exploitation ; cette quote-part est définie par l’État et la société lors du transfert de propriété de ces biens. S’agissant des cessions de titres compris dans le périmètre mentionné au deuxième alinéa du I de l’article L. 6323-2-1, le même dispositif s’applique à la différence positive entre le prix de cession des titres, d’une part, et leur valeur comptable, d’autre part, à la date du transfert des titres.
 
-# 
+# 8
 
 « IV. – Lorsqu’il fait partie du domaine public, le terrain d’assiette des aérodromes exploités par Aéroports de Paris en application de l’article L. 6323-2 peut faire l’objet d’un transfert de gestion au profit de l’État sur décision du préfet territorialement compétent. »
 
 ### Article 47
 
-# 
+# 1
 
 ### Après l’article L. 6323-4 du même code, il est inséré un article L. 6323-4-1 ainsi rédigé :
 
-# 
+# 2
 
 ### « Art. L. 6323-4-1. – Les tarifs des redevances mentionnées prévues à l’article L. 6325-1 sont établis de manière à assurer une juste rémunération d’Aéroports de Paris au regard du coût moyen pondéré du capital sur un périmètre d’activités, précisé par décret, et :
 
 <!-- p. 175 -->
 <!-- entete-page: – 175 – -->
 
-# 
+# 3
 
 « – comprenant nécessairement les services mentionnés au premier alinéa de l’article L. 6325-1 et les activités foncières et immobilières relatives aux activités d’assistance en escale, au stockage et à la distribution de carburants d’aviation, à la maintenance des aéronefs, aux activités liées au fret aérien, à l’aviation générale et d’affaires, au stationnement automobile public et par abonnements ainsi qu’aux transports publics ;
 
-# 
+# 4
 
 « – excluant nécessairement les activités commerciales et de services, notamment celles relatives aux boutiques, à la restauration, aux services bancaires et de change, à l’hôtellerie, à la location d’automobiles et à la publicité ainsi que les activités foncières et immobilières hors aérogares autres que celles mentionnées au deuxième alinéa. »
 
 ### Article 48
 
-# 
+# 1
 
 ### L’article L. 6325-2 du même code est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 « Art. L. 6325-2. – Pour Aéroports de Paris et pour les autres exploitants d’aérodromes civils relevant de la compétence de l’État, des contrats pluriannuels d’une durée maximale de cinq ans conclus avec l’État déterminent les conditions de l’évolution des tarifs des redevances aéroportuaires, qui tiennent compte des prévisions de coûts et de recettes ainsi que des investissements et d’objectifs de qualité des services publics rendus par l’exploitant d’aérodrome. Dans le cas d’Aéroports de Paris, ces objectifs sont fixés par accord entre les parties ou, en l’absence d’accord, par le ministre chargé de l’aviation civile selon les modalités fixées par le cahier des charges prévu à l’article L. 6323-4. Pour les exploitants concernés, ces contrats s’incorporent aux contrats de concession d’aérodrome conclus par l’État.
 
-# 
+# 3
 
 « En l’absence d’un contrat pluriannuel déterminant les conditions de l’évolution des tarifs des redevances aéroportuaires, ces tarifs sont déterminés sur une base annuelle dans des conditions fixées par voie réglementaire. Dans le cas d’Aéroport de Paris, le cahier des charges de la société précise les conditions dans lesquelles le ministre chargé de l’aviation civile peut fixer les tarifs, après proposition d’Aéroports de Paris. »
 
@@ -5469,44 +5469,44 @@ nécessaires, les articles du code de la propriété intellectuelle et, le cas �
 
 ### Article 49
 
-# 
+# 1
 
 ### I. – Le transfert au secteur privé de la majorité du capital de la société Aéroports de Paris est autorisé.
 
-# 
+# 2
 
 ### II. – L’article 191 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques est complété par un V ainsi rédigé :
 
-# 
+# 3
 
 « V. – Dans le cadre de la procédure de transfert au secteur privé de la majorité du capital de la société Aéroports de Paris, les ministres chargés de l’aviation civile et de l’économie rappellent aux candidats à l’acquisition des actions détenues par l’État les obligations de service public pesant sur la société. Ils fixent, en tant que de besoin dans un cahier des charges, les conditions liées à l’acquisition et à la détention des actions, notamment celles relatives à la stabilité de l’actionnariat.
 
-# 
+# 4
 
 ### « Les dispositions du II du présent article ne sont pas applicables au transfert au secteur privé de la majorité du capital de la société Aéroports de Paris mentionné au V. »
 
 ### Article 50
 
-# 
+# 1
 
 ### I. – Il est ajouté, après l’article L. 6323-6 du code des transports, un article L. 6323-7 ainsi rédigé :
 
-# 
+# 2
 
 « Art. L. 6323-7. – Aéroports de Paris est assimilée à un délégataire de service public au sens et pour l’application de l’article L. 111-11 du code des juridictions financières et produit à cet effet tout élément utile à l’instruction de la Cour des comptes. L’État se voit remettre une copie de tout élément communiqué à ce titre. »
 
-# 
+# 3
 
 ### II. – Les articles 44 à 49 et le I de l’article 50 entrent en vigueur à la date de transfert au secteur privé de la majorité du capital d’Aéroports de Paris.
 
-# 
+# 4
 
 Le décret en Conseil d’État approuvant le cahier des charges d’Aéroports de Paris conformément aux dispositions de l’article L. 6323-4 du code des transports tel que modifié par le II de l’article 45, ainsi que le décret mentionné à l’article L. 6323-4-1 du même code créé par l’article 47 entrent en vigueur à la date de transfert au secteur privé de la majorité du capital d’Aéroports de Paris.
 
 <!-- p. 177 -->
 <!-- entete-page: – 177 – -->
 
-# 
+# 5
 
 ### III. – Le dernier alinéa de l’article L. 6323-1 du code des transports est supprimé.
 
@@ -5516,31 +5516,31 @@ Le décret en Conseil d’État approuvant le cahier des charges d’Aéroports 
 
 ### Article 51
 
-# 
+# 1
 
 I. – L’exploitation des jeux de loterie commercialisés en réseau physique de distribution et en ligne ainsi que des jeux de pronostics sportifs commercialisés en réseau physique de distribution sont confiés pour une durée limitée à une personne morale unique faisant l’objet d’un contrôle étroit de l’État.
 
-# 
+# 2
 
 ### II. – La société La Française des jeux est désignée comme la personne morale unique mentionnée à l’alinéa précédent à compter de la publication de la présente loi.
 
-# 
+# 3
 
 III. – Le transfert au secteur privé de la majorité du capital de la société La Française des jeux est autorisé. Le décret décidant le transfert au secteur privé de la majorité du capital de la société La Française des jeux entre en vigueur après l’entrée en vigueur de l’ordonnance mentionnée au IV.
 
-# 
+# 4
 
 IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est habilité à prendre par ordonnance, dans un délai de six mois à compter de la publication de la présente loi, toute mesure relevant du domaine de la loi ayant pour objet :
 
-# 
+# 5
 
 ### 1° De préciser le périmètre des droits exclusifs mentionnés au I et les contreparties dues par la personne morale unique mentionnée au I au titre de leur octroi ;
 
-# 
+# 6
 
 ### 2° De définir les conditions dans lesquelles sont exercés les droits exclusifs mentionnés au I, notamment la durée limitée d’exercice de ces droits, qui ne pourra excéder vingt-cinq ans ;
 
-# 
+# 7
 
 3° De définir les conditions d’organisation et d’exploitation des droits exclusifs mentionnés au I ainsi que les modalités du contrôle étroit sur la personne morale unique mentionnée au I en prévoyant, le cas échéant, la conclusion d’une convention entre l’État et la personne morale unique
 
@@ -5549,27 +5549,27 @@ IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Go
 
 ### mentionnée au I ou le respect par cette même personne d’un cahier des charges défini par l’État ;
 
-# 
+# 8
 
 ### 4° De définir les modalités de l’agrément de l’État requis en cas de franchissement de seuils du capital ou des droits de vote de la société mentionnée au II ;
 
-# 
+# 9
 
 5° De redéfinir et préciser les modalités d’exercice du pouvoir de contrôle et de police administrative de l’État sur l’ensemble du secteur des jeux d’argent et de hasard ainsi que les modalités de régulation de ce secteur, notamment les dispositions applicables à l’autorité mentionnée à l’article 34 de la loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne ;
 
-# 
+# 10
 
 ### 6° De modifier ou renforcer les sanctions administratives et pénales existantes et prévoir de nouvelles sanctions en cas de méconnaissance des règles applicables au secteur des jeux d’argent et de hasard ;
 
-# 
+# 11
 
 7° De rendre applicables en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et dans les Terres australes et antarctiques françaises, avec les adaptations nécessaires, les les dispositions résultant des 1° à 6°, pour celles qui relèvent de la compétence de l’État, d’une part, et de procéder aux adaptations nécessaires de ces dispositions en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon, d’autre part ;
 
-# 
+# 12
 
 8° D’abroger les dispositions obsolètes, inadaptées ou devenues sans objet et apporter aux autres dispositions législatives en vigueur toutes autres modifications rendues nécessaires pour la mise en œuvre des dispositions prévues aux 1° à 7°.
 
-# 
+# 13
 
 ### Un projet de loi de ratification est déposé devant le Parlement au plus tard trois mois suivant la publication de l’ordonnance.
 
@@ -5579,18 +5579,18 @@ IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Go
 
 ### Article 52
 
-# 
+# 1
 
 ### Le code de l’énergie est ainsi modifié :
 
 <!-- p. 179 -->
 <!-- entete-page: – 179 – -->
 
-# 
+# 2
 
 ### 1° À l’article L. 111-49, les mots : « ne peut être détenu que par GDF-Suez, » sont remplacés par les mots : « doit être majoritairement détenu par GDF-Suez, » ;
 
-# 
+# 3
 
 ### 2° L’article L. 111-68 est abrogé.
 
@@ -5600,31 +5600,31 @@ IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Go
 
 ### Article 53
 
-# 
+# 1
 
 ### I. – Au 2° de l’article 2 de l’ordonnance n° 2005-722 du 29 juin 2005 relative à la Banque publique d’investissement, le mot : « cinq » est remplacé par le mot : « six ».
 
-# 
+# 2
 
 ### II. – L’article 4 de la même ordonnance est ainsi modifié :
 
-# 
+# 3
 
 ### 1° Le sixième alinéa est remplacé par un alinéa ainsi rédigé :
 
-# 
+# 4
 
 ### « 5° Le produit financier des résultats du placement de ses fonds ; »
 
-# 
+# 5
 
 ### 2° Il est ajouté un septième alinéa ainsi rédigé :
 
-# 
+# 6
 
 ### « 6° Toutes autres recettes autorisées par les lois et règlements. »
 
-# 
+# 7
 
 III. – Les résultats mentionnés au 5° de l’article 4 de l’ordonnance n° 2005-722 du 29 juin 2005 relative à la Banque publique d’investissement dans sa rédaction résultant du II du présent article, lorsque ceux-ci sont des intérêts, sont calculés à compter de la date de placement des fonds par Bpifrance sur un compte rémunéré.
 
@@ -5634,30 +5634,30 @@ III. – Les résultats mentionnés au 5° de l’article 4 de l’ordonnance n�
 
 ### Article 54
 
-# 
+# 1
 
 L’article 10 de la loi n° 90-568 du 2 juillet 1990 relative à l’organisation du service public de la poste et à France Télécom est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 ### « Art. 10. – Le conseil d’administration de La Poste comprend entre douze et vingt-quatre membres.
 
 <!-- p. 180 -->
 <!-- entete-page: – 180 – -->
 
-# 
+# 3
 
 ### « Par dérogation aux dispositions de l’ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique, il est composé :
 
-# 
+# 4
 
 ### « – pour un tiers, de représentants des salariés élus dans les conditions prévues à l’article 12 ;
 
-# 
+# 5
 
 « – pour deux tiers, d’une part, de représentants nommés par l’assemblée générale des actionnaires de manière à leur assurer une représentation reflétant leur détention du capital et leur permettant de détenir ensemble la majorité des droits de vote au sein du conseil d’administration sous réserve, d’autre part, d’un représentant de l’État nommé dans les conditions prévues à l’article 4 de l’ordonnance du 20 août 2014 mentionnée ci-dessus, d’un représentant des communes et de leurs groupements et d’un représentant des usagers qui peuvent être nommés par décret.
 
-# 
+# 6
 
 « Pour les besoins du présent article, la nomination des administrateurs représentant les actionnaires tels que visés ci-dessus est soumise, s’ils sont nommés sur proposition de l’État, aux dispositions de l’ordonnance du 20 août 2014 mentionnée ci-dessus, notamment son article 6. »
 
@@ -5667,193 +5667,193 @@ L’article 10 de la loi n° 90-568 du 2 juillet 1990 relative à l’organisati
 
 ### Article 55
 
-# 
+# 1
 
 ### Le code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° À l’article L. 151-3 :
 
-# 
+# 3
 
 ### a) Le dernier alinéa du I est complété par les mots : « et des investissements soumis à autorisation » ;
 
-# 
+# 4
 
 ### b) Le III est abrogé.
 
-# 
+# 5
 
 ### 2° Après l’article L. 151-3 sont insérés deux articles ainsi rédigés :
 
-# 
+# 6
 
 « Art. L. 151-3-1. – I. – Si un investissement étranger a été réalisé sans autorisation préalable, le ministre chargé de l’économie peut enjoindre à l’investisseur de déposer une demande d’autorisation, de faire rétablir à ses frais la situation antérieure ou de modifier l’investissement.
 
 <!-- p. 181 -->
 <!-- entete-page: – 181 – -->
 
-# 
+# 7
 
 « Cette injonction peut être assortie d’une astreinte dont elle fixe le montant et la date d’effet. Un décret en Conseil d’État fixe le montant journalier maximum de l’astreinte et les modalités selon lesquelles, en cas d’inexécution totale ou partielle ou de retard d’exécution, il est procédé à sa liquidation.
 
-# 
+# 8
 
 « Le ministre chargé de l’économie peut également, si la protection des intérêts nationaux mentionnés au I de l’article L. 151-3 est compromise ou susceptible de l’être, prendre les mesures conservatoires qui lui apparaissent nécessaires. Il peut à ce titre :
 
-# 
+# 9
 
 ### « 1° Prononcer la suspension des droits de vote attachés à la fraction des actions ou des parts sociales dont la détention par l’investisseur aurait dû faire l’objet d’une autorisation préalable ;
 
-# 
+# 10
 
 ### « 2° Interdire ou limiter la distribution des dividendes ou des rémunérations attachés aux actions ou aux parts sociales dont la détention par l’investisseur aurait dû faire l’objet d’une autorisation préalable ;
 
-# 
+# 11
 
 ### « 3° Suspendre, restreindre ou interdire temporairement la libre disposition de tout ou partie des actifs liés aux activités définies au I de l’article L. 151-3 ;
 
-# 
+# 12
 
 « 4° Désigner un mandataire chargé de veiller, au sein de l’entreprise dont relève l’activité mentionnée au I de l’article L. 153-1, à la protection des intérêts nationaux. Ce mandataire peut faire obstacle à toute décision des organes sociaux de nature à porter atteinte à ces intérêts. Sa rémunération est fixée par le ministre chargé de l’économie ; elle est prise en charge, ainsi que les frais engagés par le mandataire, par l’entreprise auprès de laquelle il est désigné.
 
-# 
+# 13
 
 ### « II. – Si le ministre estime que les conditions dont est assortie son autorisation en application du II de l’article L. 151-3 ont été méconnues, il peut :
 
-# 
+# 14
 
 ### « 1° Retirer l’autorisation. À moins de revenir à l’état antérieur à l’investissement, l’investisseur étranger doit solliciter de nouveau l’autorisation d’investissement prévue à l’article L. 151-3 ;
 
-# 
+# 15
 
 ### « 2° Enjoindre à l’investisseur auquel incombait l’obligation non exécutée de respecter dans un délai qu’il fixe les conditions figurant dans l’autorisation ;
 
 <!-- p. 182 -->
 <!-- entete-page: – 182 – -->
 
-# 
+# 16
 
 « 3° Enjoindre à l’investisseur auquel incombait l’obligation non exécutée d’exécuter dans un délai qu’il fixe des prescriptions en substitution de l’obligation non exécutée, y compris le rétablissement de la situation antérieure au non-respect de cette obligation ou la cession de tout ou partie des activités définies au I de l’article L. 151-3.
 
-# 
+# 17
 
 ### « Ces injonctions peuvent être assorties d’une astreinte selon les modalités prévues au I du présent article.
 
-# 
+# 18
 
 ### « Le ministre chargé de l’économie peut également prendre les mesures conservatoires nécessaires, dans les conditions et selon les modalités prévues au I du présent article.
 
-# 
+# 19
 
 « III. – Les décisions ou injonctions prises sur le fondement du présent article ne peuvent intervenir qu’après l’envoi d’une mise en demeure de présenter des observations dans un délai de quinze jours, sauf en cas d’urgence, de circonstances exceptionnelles ou d’atteinte imminente à l’ordre public, la sécurité publique ou la défense nationale.
 
-# 
+# 20
 
 ### « IV. – Ces décisions sont susceptibles d’un recours de plein contentieux.
 
-# 
+# 21
 
 ### « V. – Un décret en Conseil d’État détermine les modalités d’application du présent article.
 
-# 
+# 22
 
 « Art. L. 151-3-2. – En cas de réalisation d’un investissement sans autorisation préalable, d’obtention par fraude d’une autorisation préalable, de méconnaissance des prescriptions du II de l’article L. 151-3, d’inexécution totale ou partielle des décisions ou injonctions prises sur le fondement de l’article L. 151-3-1, le ministre chargé de l’économie peut, après avoir mis l’investisseur à même de présenter ses observations sur les faits qui lui sont reprochés dans un délai minimum de quinze jours, lui infliger une sanction pécuniaire dont le montant s’élève au maximum à la plus élevée des sommes suivantes : le double du montant de l’investissement irrégulier, 10 % du chiffre d’affaires annuel hors taxes de l’entreprise qui exerce les activités définies au I de l’article L. 151-3, cinq millions d’euros pour les personnes morales et un million d’euros pour les personnes physiques.
 
-# 
+# 23
 
 ### « Le montant de la sanction pécuniaire est proportionné à la gravité des manquements commis. Le montant de la sanction est recouvré comme les créances de l’État étrangères à l’impôt et au domaine. »
 
 <!-- p. 183 -->
 <!-- entete-page: – 183 – -->
 
-# 
+# 24
 
 ### 3° À l’article L. 151-4, le mot : « préalable » est supprimé et les mots : « du c du 1 de l’article L. 151-2 » sont remplacés par les mots : « de l’article L. 151-3 ».
 
 ### Article 56
 
-# 
+# 1
 
 ### L’article 31-1 de l’ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique est ainsi modifié :
 
-# 
+# 2
 
 ### 1° Le premier alinéa du I est remplacé par six alinéas ainsi rédigés :
 
-# 
+# 3
 
 ### « Les dispositions du présent article s’appliquent aux sociétés dont une activité relève de celles mentionnées au I de l’article L. 151-3 du code monétaire et financier et qui satisfont une des conditions suivantes :
 
-# 
+# 4
 
 « a) La société est mentionnée à l’annexe du décret n° 2004-963 du 9 septembre 2004 portant création du service à compétence nationale Agence des participations de l’État dans sa version en vigueur au 1er janvier 2018 ;
 
-# 
+# 5
 
 « b) Ses titres sont admis aux négociations sur un marché réglementé et une participation d’au moins 5 % de son capital est détenue, directement ou indirectement, au 1er janvier 2018, par la société anonyme Bpifrance ou ses filiales directes ou indirectes ou par un fonds d’investissement géré et souscrit majoritairement par elles.
 
-# 
+# 6
 
 « Si la protection des intérêts essentiels du pays en matière d’ordre public, de santé publique, de sécurité publique, ou de défense nationale exige qu’une action ordinaire soit transformée en une action spécifique assortie de tout ou partie des droits définis aux 1° à 4° du présent I, un décret en Conseil d’État prononce cette transformation et en précise les effets.
 
-# 
+# 7
 
 ### « Dans le cas mentionné au b, l’État acquiert une action ordinaire préalablement à sa transformation en action spécifique.
 
-# 
+# 8
 
 « S’agissant des sociétés mentionnées aux a ou b et qui n’auraient pas leur siège social en France, les dispositions du présent article s’appliquent à leurs filiales ayant leur siège social en France, après que l’État a acquis une de leurs actions. » ;
 
-# 
+# 9
 
 ### 2° Le 3° du I est remplacé par les dispositions suivantes :
 
 <!-- p. 184 -->
 <!-- entete-page: – 184 – -->
 
-# 
+# 10
 
 « 3° Le pouvoir de s’opposer, dans des conditions fixées par voie réglementaire, aux décisions qui seraient de nature à porter atteinte aux intérêts essentiels du pays, ayant pour effet, directement ou indirectement, de :
 
-# 
+# 11
 
 ### « – céder, apporter ou transmettre, sous quelque forme que ce soit, y compris par dissolution ou fusion, des actifs ou types d’actifs de la société ou de ses filiales ;
 
-# 
+# 12
 
 ### « – modifier les conditions d’exploitation des actifs ou types d’actifs ou d’en changer la destination ;
 
-# 
+# 13
 
 ### « – affecter ces actifs ou types d’actifs à titre de sureté ou garantie ; »
 
-# 
+# 14
 
 ### 3° Après le 3° du I, il est inséré un 4° ainsi rédigé :
 
-# 
+# 15
 
 « 4° La communication au ministre chargé de l’économie des informations nécessaires à l’exercice des droits prévus aux 1° et 3°, notamment les informations relatives à l’intégrité, à la pérennité et au maintien sur le territoire national des actifs ou types d’actifs visés au 3°. » ;
 
-# 
+# 16
 
 ### 4° La dernière phrase du I est supprimée ;
 
-# 
+# 17
 
 ### 5° Les III et IV sont remplacés par les dispositions suivantes :
 
-# 
+# 18
 
 « III. – Aussi souvent que nécessaire et au moins tous les cinq ans, l’État apprécie si les droits attachés à l’action spécifique sont nécessaires, adéquats et proportionnés à l’objectif de protection des intérêts essentiels du pays mentionnés au quatrième alinéa du I.
 
-# 
+# 19
 
 « Au terme de cette appréciation, les droits attachés à l’action spécifique peuvent être modifiés par décret en Conseil d’État et le cas échéant excéder les droits qui préexistaient. Hormis les cas où l’indépendance nationale est en cause, l’action spécifique peut également être transformée en action ordinaire.
 
-# 
+# 20
 
 « IV. – Lorsqu’une société dans laquelle a été instituée une action spécifique fait l’objet d’une scission ou d’une fusion ou cède, apporte ou transmet sous quelque forme que ce soit tout ou partie d’un actif de la société ou de ses filiales mentionné au 3° du I, une action spécifique peut être instituée, nonobstant les dispositions des trois premiers alinéas du I, dans toute société qui, à l’issue de l’opération, exerce l’activité ou détient les actifs au titre desquels la protection a été prévue. »
 
@@ -5870,115 +5870,115 @@ L’article 10 de la loi n° 90-568 du 2 juillet 1990 relative à l’organisati
 
 ### Article 57
 
-# 
+# 1
 
 ### I. – Les troisième et quatrième alinéas de l’article L. 137-16 du code de la sécurité sociale sont remplacés par les dispositions suivantes :
 
-# 
+# 2
 
 « Le taux de la contribution mentionnée à l’article L. 137-15 est fixé à 10 % pour les versements des entreprises prévues à l’article L. 3332-11 lorsque l’entreprise majore la contribution versée par le salarié ou la personne mentionnée à l’article L. 3332-2 à l’acquisition d’actions ou de certificats d’investissement émis par l’entreprise ou par une entreprise incluse dans le même périmètre de consolidation ou de combinaison des comptes au sens de l’article L. 3344-1, dans les conditions prévues à l’article L. 3332-11 du code du travail.
 
-# 
+# 3
 
 « Les entreprises qui ne sont pas soumises à l’obligation de mettre en place un dispositif de participation des salariés aux résultats de l’entreprise prévue à l’article L. 3322-2 du code du travail sont exonérées de cette contribution sur les sommes versées au titre de la participation aux résultats de l’entreprise mentionnée au titre II du livre III de la troisième partie du même code et au titre de l’intéressement mentionné au titre Ier du même livre III ainsi que sur les versements des entreprises mentionnés au titre III du même livre III quel que soit le support sur lequel ces sommes sont investies.
 
-# 
+# 4
 
 « Les entreprises qui emploient au moins cinquante salariés et moins de deux-cent cinquante salariés sont exonérées de cette contribution sur les sommes versées au titre de l’intéressement mentionné au titre Ier du même livre III du même code. »
 
-# 
+# 5
 
 ### II. – Le code du travail est ainsi modifié :
 
-# 
+# 6
 
 ### 1° À l’article L. 3311-1, il est inséré, avant le dernier alinéa, un alinéa ainsi rédigé :
 
 <!-- p. 186 -->
 <!-- entete-page: – 186 – -->
 
-# 
+# 7
 
 ### « Lorsque dans le présent titre, il est fait référence à l’effectif salarié, cet effectif est déterminé selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 8
 
 ### 2° À l’article L. 3312-2, il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 9
 
 « Lorsqu’une modification survenue dans la situation juridique de l’entreprise, notamment par fusion, cession ou scission, nécessite la mise en place de nouvelles institutions de représentation du personnel, l’accord d’intéressement se poursuit ou peut être renouvelé selon l’une des modalités prévues à l’article L. 3312-5. » ;
 
-# 
+# 10
 
 ### 3° L’article L. 3312-9 est abrogé ;
 
-# 
+# 11
 
 ### 4° L’article L. 3314-6 est complété par un alinéa ainsi rédigé :
 
-# 
+# 12
 
 « Toutefois si l’accord le prévoit, pour les personnes mentionnées au 3° du même article, la répartition proportionnelle aux salaires peut retenir un montant qui ne peut excéder le quart du plafond annuel de sécurité sociale, prévu à l’article L. 241-3 du code de la sécurité sociale. » ;
 
-# 
+# 13
 
 ### 5° À l’article L. 3321-1, il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 14
 
 « Lorsque dans le présent titre, il est fait référence à l’effectif salarié, cet effectif est déterminé au niveau de l’entreprise ou de l’unité économique et sociale selon les modalités prévues à l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 15
 
 6° Au troisième alinéa de l’article L. 3322-1, il est ajouté la phrase suivante : « L’obligation s’applique à compter du premier exercice ouvert postérieurement à la période des cinq années civiles consécutives mentionnées au dernier alinéa de l’article L. 130-1 du code de la sécurité sociale. » ;
 
-# 
+# 16
 
 ### 7° Le premier alinéa de l’article L. 3322-2 est ainsi rédigé :
 
-# 
+# 17
 
 « Les entreprises employant au moins cinquante salariés garantissent le droit de leurs salariés à participer aux résultats de l’entreprise. Il en va de même pour les entreprises constituant une unité économique et sociale d’au moins cinquante salariés reconnue dans les conditions prévues à l’article L. 2322-4. » ;
 
-# 
+# 18
 
 ### 8° L’article L. 3322-9 est abrogé ;
 
 <!-- p. 187 -->
 <!-- entete-page: – 187 – -->
 
-# 
+# 19
 
 9° Au 3° de l’article L. 3312-3, au deuxième alinéa de l’article L. 3323-6, au troisième alinéa de l’article L. 3324-2 ainsi qu’au 3° de l’article L. 3332-2, après le mot : « conjoint », sont ajoutés les mots : « ou le partenaire lié par un pacte civil de solidarité ».
 
-# 
+# 20
 
 III. – Un régime d’intéressement, de participation ou de plan d’épargne salariale établi selon les modalités prévues aux articles L. 3312-1, L. 3322-1, L. 3333-2 et L. 3334-2 du code du travail, est négocié par branche, au plus tard le 31 décembre 2020. Il est adapté aux spécificités des entreprises employant moins de cinquante salariés au sein de la branche conformément aux dispositions de l’article L. 2232-10-1 du même code.
 
-# 
+# 21
 
 Les entreprises de la branche peuvent opter pour l’application de l’accord ainsi négocié. À défaut d’initiative de la partie patronale au plus tard le 31 décembre 2019, la négociation s’engage dans les quinze jours suivant la demande d’une organisation de salariés représentative dans la branche.
 
-# 
+# 22
 
 ### IV. – Le I et les 1°, 5°, 6° et 7° du II du présent article entrent en vigueur le 1er janvier 2019.
 
 ### Article 58
 
-# 
+# 1
 
 ### I. – L’article L. 3334-5 du code du travail est abrogé.
 
-# 
+# 2
 
 ### II. – À la sous-section 3 de la section 1 du chapitre II du titre III du livre III de la troisième partie du même code, il est ajouté un article L. 3332-7-1 ainsi rédigé :
 
-# 
+# 3
 
 « Art. L. 3332-7-1. – Tout bénéficiaire d’un plan d’épargne d’entreprise reçoit un relevé annuel de situation établi par la personne chargée de la tenue du registre des comptes administratifs comportant l’ensemble de ses versements et choix d’affectation de son épargne au sein du plan, ainsi que le montant de ses valeurs mobilières estimé au 31 décembre de l’année précédente.
 
-# 
+# 4
 
 ### « Un décret détermine les mentions devant figurer au sein du relevé annuel de situation transmis au salarié ainsi que la date à laquelle ce relevé est au plus tard édité. »
 
@@ -5987,39 +5987,39 @@ Les entreprises de la branche peuvent opter pour l’application de l’accord a
 
 ### Article 59
 
-# 
+# 1
 
 I. – L’article L. 227-2 du code du commerce est complété par les mots : « et aux offres adressées aux dirigeants ou aux salariés, et le cas échéant aux anciens salariés, par leur employeur ou par une société liée, dans les conditions fixées par le règlement général de l’Autorité des marchés financiers. »
 
-# 
+# 2
 
 II. – Au premier alinéa du I de l’article L. 227-2-1 du même code, après les mots : « code monétaire et financier », sont insérés les mots : « ou une offre adressée aux dirigeants ou aux salariés, et le cas échéant aux anciens salariés, par leur employeur ou par une société liée : ».
 
-# 
+# 3
 
 ### III. – À l’article L. 3332-11 du code du travail :
 
-# 
+# 4
 
 1° Au second alinéa, les mots : « liée à celle-ci au sens de l’article L. 225-80 du code de commerce » sont remplacés par les mots : « incluse dans le même périmètre de consolidation ou de combinaison des comptes au sens du deuxième alinéa de l’article L. 3344-1, » ;
 
-# 
+# 5
 
 ### 2° Il est ajouté les alinéas ainsi rédigés :
 
-# 
+# 6
 
 « En outre, si le règlement du plan le prévoit, les entreprises peuvent, même en l’absence de contribution du salarié, effectuer des versements sur ce plan, sous réserve d’une attribution uniforme à l’ensemble des salariés, pour l’acquisition d’actions ou de certificats d’investissement émis par l’entreprise ou par une entreprise incluse dans le même périmètre de consolidation ou de combinaison des comptes au sens du deuxième alinéa de l’article L. 3344-1.
 
-# 
+# 7
 
 ### « Les actions ou certificats d’investissement ainsi acquis par le salarié ne sont disponibles qu’à l’expiration d’un délai minimum de cinq ans à compter de ce versement.
 
-# 
+# 8
 
 ### « Les plafonds de versement annuel ainsi que les modalités de versement sont fixés par décret.
 
-# 
+# 9
 
 ### « Ces versements sont soumis au même régime social et fiscal que les versements des entreprises mentionnés au premier alinéa. »
 
@@ -6028,58 +6028,58 @@ II. – Au premier alinéa du I de l’article L. 227-2-1 du même code, après 
 
 ### Article 60
 
-# 
+# 1
 
 ### L’article 31-2 de l’ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique est remplacé par les dispositions suivantes :
 
-# 
+# 2
 
 « Art. 31-2. – I. – En cas de cession par l’État, au secteur privé, d’une participation significative au capital d’une société dont il détient plus de 10 % du capital, 10 % des titres cédés sont proposés aux salariés de l’entreprise, à ceux des filiales dans lesquelles elle détient, directement ou indirectement, la majorité du capital, ainsi qu’aux anciens salariés s’ils justifient d’un contrat ou d’une activité rémunérée d’une durée accomplie d’au moins cinq ans avec l’entreprise ou ses filiales. Les titres sont proposés dans le cadre du plan d’épargne de l’entreprise.
 
-# 
+# 3
 
 ### « La participation cédée est significative au sens de l’alinéa précédent si elle est supérieure à des seuils exprimés à la fois en pourcentages du capital de la société et en montants.
 
-# 
+# 4
 
 ### « Si la capacité de souscription des personnes éligibles est insuffisante au regard du nombre de titres proposés, ce nombre peut être réduit.
 
-# 
+# 5
 
 ### « Un décret en Conseil d’État fixe les conditions d’application du présent I, notamment les seuils mentionnés au deuxième alinéa.
 
-# 
+# 6
 
 « II. – Les titres proposés par l’État sont cédés directement aux personnes mentionnées au I ou, avec l’accord de celle-ci, à l’entreprise dont les titres sont cédés, à charge pour elle de les rétrocéder à ces mêmes personnes selon l’une des modalités suivantes :
 
-# 
+# 7
 
 « a) Soit l’entreprise acquiert auprès de l’État le nombre de titres déterminé en application du I et les rétrocède dans un délai d’un an. Durant ce délai, ces titres ne sont pas pris en compte pour déterminer le plafond de 10 % prévu à l’article L. 225-210 du code de commerce et les droits de vote ainsi détenus par la société sont suspendus ;
 
-# 
+# 8
 
 « b) Soit l’entreprise, après avoir proposé aux personnes mentionnées au I les titres qui leur sont destinés et recensé le nombre de titres qu’elles ont réservés, acquiert auprès de l’État les titres correspondants et les rétrocède sans délai. L’État peut prendre en charge une partie des coûts supportés par l’entreprise au titre de ces opérations, dans des conditions fixées par décret.
 
 <!-- p. 190 -->
 <!-- entete-page: – 190 – -->
 
-# 
+# 9
 
 « III. – Dans le cadre d’une cession par l’entreprise, le prix de cession et, le cas échéant, les rabais applicables sont fixés conformément aux dispositions de la section 4 du chapitre II du titre III du livre III de la troisième partie du code du travail.
 
-# 
+# 10
 
 « IV. – Tout rabais sur le prix de cession ou tout autre avantage consenti aux salariés est supporté par l’entreprise. Par exception, lorsque la cession a pour effet de transférer au secteur privé la majorité du capital de la société, un rabais peut être pris en charge par l’État, dans la limite de 20 % et dans le respect des dispositions de l’article 29. Si un rabais a été consenti par l’État, les titres acquis ne peuvent être cédés avant deux ans, ni avant paiement intégral.
 
-# 
+# 11
 
 ### « À l’exception du rabais pris en charge par l’État, les avantages consentis sont fixés par le conseil d’administration, le directoire ou l’organe délibérant en tenant lieu.
 
-# 
+# 12
 
 « V. – La Commission des participations et des transferts est saisie de l’offre directe de titres par l’État ou de leur cession à l’entreprise si celles-ci interviennent en dehors de la durée de validité, prévue à l’article 29, de l’avis relatif à la cession par l’État de sa participation.
 
-# 
+# 13
 
 « VI. – Un arrêté du ministre chargé de l’économie précise à l’occasion de chaque cession mentionnée au I le nombre de titres proposés aux personnes éligibles ainsi que le prix de cession à ces dernières ou à l’entreprise et, le cas échéant, la durée de l’offre, les modalités d’ajustement de l’offre si la demande est supérieure à l’offre, le rabais et la partie des coûts pris en charge par l’État en application du b du II. »
 
@@ -6089,177 +6089,177 @@ II. – Au premier alinéa du I de l’article L. 227-2-1 du même code, après 
 
 ### Article 61
 
-# 
+# 1
 
 ### I. – Le code civil est ainsi modifié :
 
-# 
+# 2
 
 ### 1° L’article 1833 est complété par un alinéa ainsi rédigé :
 
-# 
+# 3
 
 ### « La société est gérée dans son intérêt social et en prenant en considération les enjeux sociaux et environnementaux de son activité. » ;
 
-# 
+# 4
 
 ### 2° L’article 1835 est complété d’une phrase ainsi rédigée :
 
 <!-- p. 191 -->
 <!-- entete-page: – 191 – -->
 
-# 
+# 5
 
 ### « Les statuts peuvent préciser la raison d’être dont la société entend se doter dans la réalisation de son activité. » ;
 
-# 
+# 6
 
 ### 3° À l’article 1844-10, les mots : « et 1833» sont remplacés par les mots : « , et le premier alinéa de l’article 1833, ».
 
-# 
+# 7
 
 ### II. – Le code de commerce est ainsi modifié :
 
-# 
+# 8
 
 ### 1° Le premier alinéa de l’article L. 225-35 est ainsi modifié :
 
-# 
+# 9
 
 ### a) À la première phrase, après les mots : « de la société » sont insérés les mots : « , conformément à son intérêt social et en prenant en considération ses enjeux sociaux et environnementaux, » ;
 
-# 
+# 10
 
 ### b) Après la première phrase, est insérée une phrase ainsi rédigée :
 
-# 
+# 11
 
 ### « Il prend également en considération la raison d’être de la société, lorsque celle-ci est définie dans les statuts en application de l’article 1835 du code civil. » ;
 
-# 
+# 12
 
 ### 2° Le premier alinéa de l’article L. 225-64 est complété par deux phrases ainsi rédigées :
 
-# 
+# 13
 
 « Le directoire détermine les orientations de l’activité de la société conformément à son intérêt social et en prenant en considération ses enjeux sociaux et environnementaux. Il prend également en considération la raison d’être de la société, lorsque celle-ci est définie dans les statuts en application de l’article 1835 du code civil. »
 
 ### Article 62
 
-# 
+# 1
 
 I. – A. – Au premier alinéa du II de l’article L. 225-27-1 du code de commerce et au premier alinéa du II de l’article L. 225-79-2 du même code, le mot : « douze » est remplacé par le mot : « huit » lors de ses deux occurrences.
 
-# 
+# 2
 
 B. – Pour l’application des dispositions du A, l’entrée en fonction des administrateurs et des membres du conseil de surveillance représentant les salariés intervient au plus tard six mois après l’assemblée générale portant les modifications statutaires nécessaires à leur élection ou à leur désignation. Ces modifications statutaires sont proposées à la plus prochaine assemblée générale après l’entrée en vigueur de la présente loi.
 
-# 
+# 3
 
 ### II. – Le code de la mutualité est ainsi modifié :
 
 <!-- p. 192 -->
 <!-- entete-page: – 192 – -->
 
-# 
+# 4
 
 ### 1° Le dernier alinéa de l’article L. 114-16 est supprimé ;
 
-# 
+# 5
 
 ### 2° Après l’article L. 114-16-1, il est inséré un article L. 114-16-2 ainsi rédigé :
 
-# 
+# 6
 
 « Art. L. 114-16-2. – I. – Dans les mutuelles, unions et fédérations employant entre cinquante et neuf cent quatre-vingt-dix-neuf salariés, deux représentants de ceux-ci, élus dans les conditions fixées par les statuts, assistent avec voix consultative aux séances du conseil d’administration.
 
-# 
+# 7
 
 ### « Toutefois, leurs statuts peuvent prévoir que ces deux représentants assistent avec voix délibérative aux séances du conseil d’administration.
 
-# 
+# 8
 
 « II. – Dans les mutuelles, unions et fédérations employant, à la clôture de deux exercices consécutifs, au moins mille salariés permanents, les statuts prévoient que le conseil d’administration comprend, outre les administrateurs prévus à l’article L. 114-16, des représentants des salariés, qui assistent avec voix délibérative aux séances du conseil d’administration. Le nombre de ces représentants est au moins égal à deux.
 
-# 
+# 9
 
 « Les statuts sont modifiés dans les douze mois suivant la clôture du second des deux exercices mentionnés au premier alinéa du présent II. L’élection des représentants des salariés intervient dans les neuf mois suivant la modification des statuts.
 
-# 
+# 10
 
 « Par dérogation à l’alinéa précédent, dans les mutuelles, unions ou fédérations ayant mis en œuvre le deuxième alinéa du I, l’entrée en fonction des représentants des salariés mentionnés au premier alinéa du II intervient au plus tard à la date du terme des mandats exercés par les représentants mentionnés à ce même alinéa.
 
-# 
+# 11
 
 ### « III. – Pour l’application des I et II, tous les salariés de la mutuelle, l’union ou la fédération dont le contrat de travail est antérieur de trois mois à la date de l’élection sont électeurs. Le vote est secret.
 
-# 
+# 12
 
 « L’élection a lieu au scrutin de liste à la représentation proportionnelle au plus fort reste et sans panachage. Chaque liste comporte un nombre de candidats double de celui des sièges à pourvoir et être composée alternativement d’un candidat de chaque sexe. Sur chacune des listes, l’écart entre le nombre des candidats de chaque sexe ne peut être supérieur à un.
 
 <!-- p. 193 -->
 <!-- entete-page: – 193 – -->
 
-# 
+# 13
 
 ### « En cas d’égalité des voix, les candidats dont le contrat de travail est le plus ancien sont déclarés élus.
 
-# 
+# 14
 
 « Les autres modalités de l’élection, et notamment les modalités selon lesquelles les sièges peuvent être pourvus, en dehors d’une assemblée générale, en cas de vacance d’un poste par décès, démission, révocation, rupture du contrat de travail ou pour toute autre cause que ce soit, ainsi que la durée de leur mandat qui ne peut être supérieure à six ans, sont fixées par les statuts.
 
-# 
+# 15
 
 « Les représentants élus par les salariés doivent être titulaires d’un contrat de travail avec la mutuelle, l’union ou la fédération antérieur d’une année au moins à leur nomination et correspondant à un emploi effectif. Toutefois, la condition d’ancienneté n’est pas requise lorsqu’au jour de la nomination la mutuelle, l’union ou la fédération est constituée depuis moins d’un an.
 
-# 
+# 16
 
 « Les représentants élus par les salariés ne sont pas pris en compte pour la détermination du nombre minimal d’administrateurs prévus à l’article L. 114-16 ni pour l’application des dispositions prévues à l’article L. 114-22.
 
-# 
+# 17
 
 « Le mandat de représentant élu par les salariés est incompatible avec tout mandat de délégué syndical ou de membre du comité social et économique de la mutuelle, union ou fédération. Il est également incompatible avec l’exercice de fonctions clés ou de dirigeant opérationnel.
 
-# 
+# 18
 
 « Le représentant élu par les salariés qui, lors de son élection est titulaire d’un ou de plusieurs de ces mandats doit s’en démettre dans les huit jours. À défaut, il est réputé démissionnaire de son mandat de représentant élu par les salariés.
 
-# 
+# 19
 
 « Les représentants élus par les salariés disposent du temps nécessaire pour exercer utilement leur mandat, dans les mêmes conditions que celles définies à l’article L. 225-30-1 du code de commerce pour les administrateurs salariés.
 
-# 
+# 20
 
 « Ils bénéficient à leur demande, lors de leur première année d’exercice, d’une formation à la gestion adaptée à l’exercice de leur mandat, à la charge de la mutuelle, de l’union ou de la fédération. Ce temps de formation, dont la durée ne peut être inférieure à vingt heures par an, n’est pas imputable sur le crédit d’heures prévu au précédent alinéa.
 
 <!-- p. 194 -->
 <!-- entete-page: – 194 – -->
 
-# 
+# 21
 
 ### « Les représentants élus par les salariés ne perdent pas le bénéfice de leur contrat de travail. Leur rémunération en tant que salariés ne peut être réduite du fait de l’exercice de leur mandat.
 
-# 
+# 22
 
 « Les mutuelles, unions et fédérations peuvent rembourser aux représentants élus les frais de garde d’enfants, de déplacement et de séjour qu’ils engagent pour participer aux séances du conseil d’administration dans les mêmes limites que celles fixées pour les administrateurs.
 
-# 
+# 23
 
 ### « La rupture du contrat de travail met fin au mandat de représentant élu par les salariés.
 
-# 
+# 24
 
 « Les représentants élus par les salariés ne peuvent être révoqués que pour faute dans l’exercice de leur mandat, par décision du président du tribunal de grande instance, rendue en la forme des référés, à la demande de la majorité des membres du conseil d’administration. La décision est exécutoire par provision.
 
-# 
+# 25
 
 ### « Toute élection ou nomination intervenue en violation du présent article est nulle. Cette nullité n’entraîne pas celle des délibérations auxquelles a pris part le représentant élu irrégulièrement nommé. »
 
-# 
+# 26
 
 ### III. – Les dispositions du I de l’article L. 114-16-2 du code de la mutualité entrent en vigueur le 1er janvier 2022.
 
-# 
+# 27
 
 La modification des statuts mentionnée au II de l’article L. 114-16-2 a lieu au plus tard dans les douze mois suivant la clôture de l’exercice 2022 pour les mutuelles, unions et fédérations qui emploient, à la clôture des deux exercices consécutifs précédents, plus de mille salariés permanents. Jusqu’à cette modification des statuts, les mutuelles, unions et fédérations concernées restent régies par les dispositions du dernier alinéa de l’article L. 114-16 dans sa rédaction antérieure à la date de publication de la présente loi.
 
@@ -6269,7 +6269,7 @@ La modification des statuts mentionnée au II de l’article L. 114-16-2 a lieu 
 
 ### Article 63
 
-# 
+# 1
 
 ### Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de six
 
@@ -6278,113 +6278,113 @@ La modification des statuts mentionnée au II de l’article L. 114-16-2 a lieu 
 
 mois à compter de la promulgation de la présente loi, toute mesure relevant du domaine de la loi nécessaire, d’une part, à la transposition de la directive 2014/55/UE du 16 avril 2014 relative à la facturation électronique dans le cadre des marchés publics et, d’autre part, à l’adaptation des règles relatives à l’obligation de transmission et de réception dématérialisées des factures émises en exécution des contrats de la commande publique et à l’application de ces règles aux contrats en cours.
 
-# 
+# 2
 
 Cette ordonnance peut comporter les dispositions nécessaires à l’extension et, le cas échéant, l’adaptation des mesures mentionnées au premier alinéa en Nouvelle-Calédonie, en Polynésie française et à Wallis et Futuna, pour celles qui relèvent de la compétence de l’État dans ces collectivités, et procéder aux adaptations nécessaires de ces mesures en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 3
 
 ### Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 ### Article 64
 
-# 
+# 1
 
 I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de 24 mois à compter de la publication de la présente loi, dans des conditions favorisant la poursuite de l’activité, la sauvegarde de l’emploi, l’apurement du passif et le rebond des entrepreneurs honnêtes, et permettant la réduction des coûts et des délais des procédures, les mesures relevant du domaine de la loi nécessaires pour rendre compatibles les dispositions des livres IV et VIII du code de commerce avec le droit de l’Union européenne, notamment :
 
-# 
+# 2
 
 1° En remplaçant les dispositions relatives à l’adoption des plans de sauvegarde en présence de comités de créanciers par des dispositions relatives à une procédure d’adoption de ces plans par des classes de créanciers ;
 
-# 
+# 3
 
 ### 2° En introduisant la possibilité pour le tribunal d’arrêter un plan malgré l’opposition d’une ou plusieurs classes de créanciers ;
 
-# 
+# 4
 
 ### 3° En précisant les garanties et conditions nécessaires à la mise en œuvre des deux alinéas précédents, relatives notamment à la protection des intérêts du débiteur, des créanciers et des personnes concernées par les plans de sauvegarde ;
 
 <!-- p. 196 -->
 <!-- entete-page: – 196 – -->
 
-# 
+# 5
 
 ### 4° En imposant le respect des accords de subordination conclus avant l’ouverture de la procédure de sauvegarde ;
 
-# 
+# 6
 
 ### 5° En aménageant les règles relatives à la suspension des poursuites ;
 
-# 
+# 7
 
 ### 6° En développant les mesures destinées à favoriser le rebond de l’entrepreneur individuel en procédures de liquidation judiciaire et de rétablissement professionnel ;
 
-# 
+# 8
 
 ### 7° En modifiant les procédures de sauvegardes et de redressement judiciaire afin de les mettre en cohérence avec les modifications apportées en application du I ;
 
-# 
+# 9
 
 ### 8° En modifiant en conséquence les dispositions de nature législative permettant d’assurer la mise en œuvre et de tirer les conséquences des modifications apportées en application du I ;
 
-# 
+# 10
 
 ### 9° En rendant applicables dans les îles Wallis et Futuna, avec les adaptations nécessaires, les dispositions législatives prises en application du présent I pour celles qui relèvent de la compétence de l’État.
 
-# 
+# 11
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de quatre mois à compter de la publication de l’ordonnance mentionnée au I.
 
 ### Article 65
 
-# 
+# 1
 
 ### I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de six mois à compter de la promulgation de la présente loi :
 
-# 
+# 2
 
 1° Les mesures relevant du domaine de la loi propres à transposer la directive 2014/50/UE du Parlement européen et du Conseil du 16 avril 2014 relative aux prescriptions minimales visant à accroître la mobilité des travailleurs entre les États membres en améliorant l’acquisition et la préservation des droits à pension complémentaire visant à :
 
-# 
+# 3
 
 ### a) Établir l’interdiction de conditionner l’acquisition définitive des droits à retraite supplémentaire dans le cadre de ces régimes à une présence des bénéficiaires dans l’entreprise au-delà d’une période de trois ans, dans le respect des droits en cours de constitution antérieurement à l’entrée en vigueur de l’ordonnance ;
 
 <!-- p. 197 -->
 <!-- entete-page: – 197 – -->
 
-# 
+# 4
 
 ### b) Prendre les dispositions transitoires pour les régimes de retraites à prestations définies existants qui conditionnent la constitution de droits à prestations à l’achèvement de la carrière du bénéficiaire dans l’entreprise ;
 
-# 
+# 5
 
 ### c) Établir les dispositions garantissant l’information des bénéficiaires sur leurs droits et sur les conséquences de leurs choix de carrière sur ceux-ci ;
 
-# 
+# 6
 
 2° Les mesures relevant du domaine de la loi nécessaires à la modernisation du cadre juridique des régimes de retraite à prestation définies financés par les entreprises et autorisant la constitution de droit à retraite supplémentaire, visant à :
 
-# 
+# 7
 
 a) Adapter le régime social applicable aux versements des employeurs en cohérence avec celui applicable aux autres dispositifs de retraite supplémentaire et, pour les bénéficiaires, le régime fiscal et social applicable aux rentes versées et aux versements des employeurs dans le cadre de ces régimes ;
 
-# 
+# 8
 
 b) Déterminer les plafonds d’acquisition des droits à retraite supplémentaire, versés sous forme de rentes viagères, sans possibilité d’acquisition rétroactive, conditionnant l’application du régime fiscal et du régime social mentionnés à l’alinéa précédent ;
 
-# 
+# 9
 
 ### c) Fixer les conditions dans lesquelles la mise en place de ces régimes est subordonnée à l’existence ou à la mise en place de régime de retraite supplémentaire bénéficiant à l’ensemble des salariés ;
 
-# 
+# 10
 
 d) Définir les modalités selon lesquelles le bénéfice des droits à prestations peut être subordonné au respect de conditions liées aux performances professionnelles du bénéficiaire, ou à tout autre critère individualisable ;
 
-# 
+# 11
 
 3° Toute mesure de coordination au sein du code des assurances, du code de la sécurité sociale, du code de la mutualité, du code du travail, du code de commerce et du code général des impôts découlant du présent article.
 
-# 
+# 12
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance prévue au présent article.
 
@@ -6393,78 +6393,78 @@ d) Définir les modalités selon lesquelles le bénéfice des droits à prestati
 
 ### Article 66
 
-# 
+# 1
 
 ### I. – Le code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 ### 1° L’article L. 533-22 est ainsi rédigé :
 
-# 
+# 3
 
 « Art. L. 533-22. – I. – Les sociétés de gestion de portefeuille mentionnées à l’article L. 532-9, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167, des FIA relevant du IV de l’article L. 532-9, des FIA relevant du second alinéa du III de l’article L. 532-9 ou des autres placements collectifs mentionnés à l’article L. 214-191, élaborent et publient une politique d’engagement actionnarial décrivant la manière dont elles intègrent leur rôle d’actionnaire dans leur stratégie d’investissement. Chaque année, elles publient un compte rendu de la mise en œuvre de cette politique.
 
-# 
+# 4
 
 ### « Le contenu et les modalités de publicité de cette politique et de son compte rendu sont fixés par décret en Conseil d’État.
 
-# 
+# 5
 
 ### « Les personnes mentionnées au premier alinéa peuvent ne pas respecter une ou plusieurs des exigences prévues au présent article si elles en précisent publiquement les raisons sur leur site internet.
 
-# 
+# 6
 
 « II. – Lorsque une entreprise mentionnée au 1° de l’article L. 310-1 du code des assurances, une entreprise mentionnée au 1° du III de l’article L. 310-1-1 du même code qui réassure des engagements mentionnés au 1° de l’article L. 310-1 de ce code, un fond de retraite professionnelle supplémentaire mentionné à l’article L. 385-7-1 du même code, une mutuelle ou une union de retraite professionnelle supplémentaire mentionnée à l’article L. 214-1 du code de la mutualité ou une institution de retraite professionnelle supplémentaire mentionnée à l’article L. 942-1 du code de la sécurité sociale contracte, sur la base d’un mandat de gestion de portefeuille ou de souscription à un placement collectif mentionné à l’article L. 214-1 du présent code, avec une société de gestion de portefeuille mentionnée au premier alinéa du I, cette dernière lui communique des informations sur la manière dont sa stratégie d’investissement et sa mise en œuvre respectent ce contrat et contribue aux performances à moyen et long terme des actifs de l’investisseur cocontractant ou du placement collectif.
 
-# 
+# 7
 
 ### « Le contenu et les modalités de publicité de cette communication sont prévus par décret en Conseil d’État.
 
 <!-- p. 199 -->
 <!-- entete-page: – 199 – -->
 
-# 
+# 8
 
 « III. – Lorsqu’une personne soumise au présent article n’en respecte pas une ou plusieurs des dispositions, toute personne intéressée peut demander au président du tribunal statuant en référé de lui enjoindre, le cas échéant sous astreinte, de les respecter. » ;
 
-# 
+# 9
 
 ### 2° La section 5 du chapitre III du titre III du livre V est complétée par une sous-section 4 ainsi rédigée :
 
-#  
+# 10 11
 
 ### « Sous-section 4
 
 ### « Dispositions particulières applicables aux entreprises d’investissement
 
-# 
+# 12
 
 « Art. L. 533-22-4. – Les entreprises d’investissement qui fournissent les services d’investissement mentionnés au 4° de l’article L. 321-1 sont soumises aux dispositions de l’article L. 533-22 au même titre que les sociétés de gestion de portefeuille qui y sont mentionnées. » ;
 
-# 
+# 13
 
 ### 3° L’intitulé du chapitre IV du titre IV du livre V est ainsi rédigé :
 
-# 
+# 14
 
 ### « Services de recherche en investissement, d’analyse financière, de notation de crédit ou de conseil en vote » ;
 
-# 
+# 15
 
 ### 4° Le chapitre IV du titre IV du livre V est complété par une section 3 ainsi rédigée :
 
-#  
+# 16 17
 
 ### « Section 3
 
 ### « Service de conseil en vote
 
-# 
+# 18
 
 « Art. L. 544-7. – I. – Effectue un service de conseil en vote une personne morale qui analyse, sur une base professionnelle et commerciale, les document sociaux ou tout autre information de sociétés dont les actions sont admises aux négociations sur un marché réglementé, dans le but d’éclairer les décisions de vote des actionnaires de ces sociétés par la fourniture de recherches, de conseils ou par la formulation de recommandations de vote.
 
-# 
+# 19
 
 « II. – La présente section s’applique aux conseillers en vote dont le siège social est situé en France, à ceux dont le siège social n’est pas situé dans un État membre de l’Union européenne mais dont l’administration centrale est située en France, et à ceux dont ni le siège social ni l’administration centrale ne sont situés dans un État membre de l’Union européenne mais qui possèdent une succursale en France, s’ils fournissent des services de conseil en vote à des actionnaires de sociétés qui ont leur
 
@@ -6473,284 +6473,284 @@ d) Définir les modalités selon lesquelles le bénéfice des droits à prestati
 
 ### siège social dans un État membre de l’Union européenne et dont les actions sont admises aux négociations sur un marché réglementé établi ou opérant dans un État membre de l’Union européenne.
 
-# 
+# 20
 
 ### « Art. L. 544-8. – I. – Les conseillers en vote rendent public le code de conduite auquel ils se réfèrent et rendent compte de son application.
 
-# 
+# 21
 
 « Lorsqu’un conseiller en vote ne se réfère pas à un code de conduite ou lorsque, se référant à un tel code, il s’écarte de l’une ou de plusieurs de ses dispositions, il en précise les raisons ainsi que, le cas échéant, les mesures adoptées à la place de celles dont il s’est écarté.
 
-# 
+# 22
 
 ### « Les modalités de publicité de ces informations sont prévues par décret en Conseil d’État.
 
-# 
+# 23
 
 « II. – Afin d’informer leurs clients sur la teneur exacte et la fiabilité de leurs activités, les conseillers en vote rendent publiques, au moins chaque année, les informations concernant la préparation de leurs recherches, conseils et recommandations de vote, selon des modalités prévues par décret en Conseil d’État.
 
-# 
+# 24
 
 « III. – Les conseillers en vote préviennent, gèrent et communiquent immédiatement à leurs clients tout conflit d’intérêts ou toute relation commerciale pouvant influencer la préparation de leurs recherches, conseils ou recommandations de vote, ainsi que les mesures prises pour les prévenir et les gérer.
 
-# 
+# 25
 
 « Art. L. 544-9. – Lorsque le site internet du conseiller en vote ne comprend pas une ou plusieurs des informations prévues à l’article L. 544-8, toute personne intéressée peut demander au président du tribunal d’enjoindre, le cas échéant sous astreinte, au conseiller en vote de communiquer ces informations. »
 
-# 
+# 26
 
 ### II. – Le code des assurances est ainsi modifié :
 
-# 
+# 27
 
 ### 1° Après l’article L. 310-1-1-1, il est inséré un article L. 310-1-1-2 ainsi rédigé :
 
-# 
+# 28
 
 « Art. L. 310-1-1-2. – I. – Les entreprises mentionnées au 1° de l’article L. 310-1 et celles mentionnées au 1° du III de l’article L. 310-1-1 lorsqu’elles réassurent des engagements mentionnés au 1° de l’article L. 310-1 sont soumises aux dispositions du I de l’article L. 533-22 du code monétaire et financier, dans la mesure où elles investissent dans des actions admises aux négociations sur un marché réglementé, directement ou par l’intermédiaire soit d’une société de gestion de portefeuille mentionnée à l’article L. 532-9 du même code, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167 du même code, des FIA relevant du IV de l’article L. 532-9 du même code, des FIA relevant du second alinéa du III de l’article L. 532-9 du même code ou des autres placements collectifs mentionnés à l’article L. 214-191 du même code, soit d’une entreprise d’investissement qui fournit les services d’investissement mentionnés au 4° de l’article L. 321-1 du même code.
 
 <!-- p. 201 -->
 <!-- entete-page: – 201 – -->
 
-# 
+# 29
 
 « Lorsque la politique d’engagement actionnarial mentionnée au I de l’article L. 533-22 du code monétaire et financier est mise en œuvre, y compris en matière de vote, par une société de gestion de portefeuille mentionnée à l’article L. 532-9 du même code, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167 du même code, ou par une entreprise d’investissement qui fournit les services d’investissement mentionnés au 4° de l’article L. 321-1 du même code, pour le compte d’une personne mentionnée au I du présent article, cette dernière indique sur son site internet l’endroit où la société de gestion de portefeuille ou l’entreprise d’investissement a publié les informations en matière de vote.
 
-# 
+# 30
 
 « II. – Les entreprises mentionnées au premier alinéa du I publient la manière dont les principaux éléments de leur stratégie d’investissement en actions sont compatibles avec le profil et la durée de leurs passifs, en particulier de leurs passifs de long terme, et la manière dont ils contribuent aux performances de leurs actifs à moyen et à long terme.
 
-# 
+# 31
 
 « Lorsqu’elles investissent sur la base d’un mandat de gestion de portefeuille ou de souscription à un placement collectif mentionné à l’article L. 214-1 du code monétaire et financier, par l’intermédiaire soit d’une société de gestion de portefeuille mentionnée à l’article L. 532-9 du même code, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167 du même code, des FIA relevant du IV de l’article L. 532-9 du même code, des FIA relevant du second alinéa du III de l’article L. 532-9 du même code ou des autres placements collectifs mentionnés à l’article L. 214-191 du même code, soit d’une entreprise d’investissement fournissant des services mentionnés au 4° de l’article L. 321-1 du même code, ces entreprises publient les informations relatives à ce contrat.
 
-# 
+# 32
 
 ### « Le contenu et les modalités de publicité des informations mentionnées à l’alinéa précédent sont fixés par décret en Conseil d’État.
 
 <!-- p. 202 -->
 <!-- entete-page: – 202 – -->
 
-# 
+# 33
 
 « III. – Lorsqu’une personne soumise au présent article n’en respecte pas une ou plusieurs des dispositions, toute personne intéressée peut demander au président du tribunal de lui enjoindre, le cas échéant sous astreinte, de les respecter. » ;
 
-# 
+# 34
 
 ### 2° Après l’article L. 385-7, il est inséré un article L. 385-7-1 ainsi rédigé :
 
-# 
+# 35
 
 « Art. L. 385-7-1. – I. – Les dispositions du I de l’article L. 533-22 du code monétaire et financier sont applicables aux fonds de retraite professionnelle supplémentaire, dans la mesure où ils investissent dans des actions admises aux négociations sur un marché réglementé, directement ou par l’intermédiaire soit d’une société de gestion de portefeuille mentionnée à l’article L. 532-9 du même code, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167 du même code, des FIA relevant du IV de l’article L. 532-9 du même code, des FIA relevant du second alinéa du III de l’article L. 532-9 du même code ou des autres placements collectifs mentionnés à l’article L. 214-191 du même code, soit d’une entreprise d’investissement qui fournit les services d’investissement mentionnés au 4° de l’article L. 321-1 du même code.
 
-# 
+# 36
 
 « Lorsque la politique d’engagement actionnarial mentionnée au I de l’article L. 533-22 du code monétaire et financier est mise en œuvre, y compris en matière de vote, soit par une société de gestion de portefeuille mentionnée à l’article L. 532-9 du même code, à l’exception de celles qui gèrent exclusivement des FIA relevant du I de l’article L. 214-167 du même code, des FIA relevant du IV de l’article L. 532-9 du même code, des FIA relevant du second alinéa du III de l’article L. 532-9 du même code ou des autres placements collectifs mentionnés à l’article L. 214-191 du même code, soit par une entreprise d’investissement qui fournit les services d’investissement mentionnés au 4° de l’article L. 321-1 du même code, pour le compte d’une personne mentionnée au I du présent article, cette dernière indique sur son site internet l’endroit où la société de gestion de portefeuille ou l’entreprise d’investissement a publié les informations en matière de vote.
 
-# 
+# 37
 
 ### « II. – Les II et III de l’article L. 310-1-1-2 sont applicables aux fonds de retraite professionnelle supplémentaire. »
 
-# 
+# 38
 
 ### III. – Le code de commerce est ainsi modifié :
 
-# 
+# 39
 
 ### 1° À l’article L. 225-37-4 :
 
 <!-- p. 203 -->
 <!-- entete-page: – 203 – -->
 
-# 
+# 40
 
 ### a) Au 2° les mots : « dont la première possède directement ou indirectement plus de la moitié du capital » sont remplacés par les mots : « contrôlée par la première au sens de l’article L. 233-3 » ;
 
-# 
+# 41
 
 ### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 42
 
 « Lorsque le rapport prévu au dernier alinéa de l’article L. 225-37 ne comporte pas les informations prévues au 2°, toute personne intéressée peut demander au président du tribunal statuant en référé d’enjoindre, le cas échéant sous astreinte, au conseil d’administration ou au directoire, selon le cas, de communiquer ces informations. » ;
 
-# 
+# 43
 
 ### 2° À l’article L. 225-40 :
 
-# 
+# 44
 
 ### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 45
 
 « La personne directement ou indirectement intéressée à la convention est tenue d’informer le conseil dès qu’elle a connaissance d’une convention à laquelle l’article L. 225-38 est applicable. Elle ne peut prendre part ni aux délibérations ni au vote sur l’autorisation sollicitée. » ;
 
-# 
+# 46
 
 ### b) Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 47
 
 ### « La personne directement ou indirectement intéressée à la convention ne peut pas prendre part au vote. Ses actions ne sont pas prises en compte pour le calcul de la majorité. » ;
 
-# 
+# 48
 
 ### 3° Après l’article L. 225-40-1, il est inséré un article L. 225-40-2 ainsi rédigé :
 
-# 
+# 49
 
 « Art. L. 225-40-2. – Dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé, des informations sur les conventions mentionnées à l’article L. 225-38 sont publiées sur le site internet de la société au plus tard au moment de la conclusion de la convention.
 
-# 
+# 50
 
 ### « Toute personne intéressée peut demander au président du tribunal statuant en référé d’enjoindre, le cas échéant sous astreinte, au conseil d’administration de publier ces informations.
 
-# 
+# 51
 
 ### « La liste de ces informations est fixée par décret en Conseil d’État. » ;
 
-# 
+# 52
 
 ### 4° À l’article L. 225-88 :
 
-# 
+# 53
 
 ### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
 <!-- p. 204 -->
 <!-- entete-page: – 204 – -->
 
-# 
+# 54
 
 « La personne directement ou indirectement intéressée à la convention est tenue d’informer le conseil de surveillance dès qu’elle a connaissance d’une convention à laquelle l’article L. 225-86 est applicable. Si elle siège au conseil de surveillance, elle ne peut prendre part ni aux délibérations ni au vote sur l’autorisation sollicitée. » ;
 
-# 
+# 55
 
 ### b) Le dernier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 56
 
 ### « La personne directement ou indirectement intéressée à la convention ne peut pas prendre part au vote. Ses actions ne sont pas prises en compte pour le calcul de la majorité. » ;
 
-# 
+# 57
 
 ### 5° Après l’article L. 225-88-1, il est inséré un article L. 225-88-2 ainsi rédigé :
 
-# 
+# 58
 
 « Art. L. 225-88-2. – Dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé, des informations sur les conventions mentionnées à l’article L. 225-86 sont publiées sur le site internet de la société au plus tard au moment de la conclusion de la convention.
 
-# 
+# 59
 
 ### « Toute personne intéressée peut demander au président du tribunal statuant en référé d’enjoindre, le cas échéant sous astreinte, au directoire de publier ces informations.
 
-# 
+# 60
 
 ### « La liste de ces informations est fixée par décret en Conseil d’État. » ;
 
-# 
+# 61
 
 ### 6° À l’article L. 225-115, il est rétabli un 6° ainsi rédigé :
 
-# 
+# 62
 
 ### « 6° De la liste des conventions portant sur des opérations courantes conclues à des conditions normales établies conformément aux articles L. 225-39 et L. 225-87. » ;
 
-# 
+# 63
 
 ### 7° Le septième alinéa de l’article L. 228-1 est ainsi rédigé :
 
-# 
+# 64
 
 « Toutefois, lorsque des titres de capital ou des obligations de la société ont été admis aux négociations sur un ou plusieurs marchés réglementés ou systèmes multilatéraux de négociation agréés en France ou dans un autre État membre de l’Union européenne ou partie à l’accord sur l’Espace économique européen, ou sur un marché considéré comme équivalent à un marché réglementé par la Commission européenne en application du a du 4 de l’article 25 de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers, et que leur propriétaire n’a pas son domicile sur le territoire français au sens de l’article 102 du code civil, tout intermédiaire peut être inscrit pour le compte de ce propriétaire. Lorsque des titres de capital ou des obligations de la société ont été admis aux négociations uniquement sur un ou plusieurs marchés considérés comme équivalent à un marché réglementé par la Commission européenne en application du a du 4 de l’article 25 de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 précitée , cette inscription peut être faite pour le compte de tout propriétaire. L’inscription de l’intermédiaire peut être faite sous la forme d’un compte collectif ou en plusieurs comptes individuels correspondant chacun à un propriétaire. » ;
 
 <!-- p. 205 -->
 <!-- entete-page: – 205 – -->
 
-# 
+# 65
 
 ### 8° L’article L. 228-2 est remplacé par les dispositions suivantes :
 
-# 
+# 66
 
 « Art. L. 228-2. – I. – En vue de l’identification des propriétaires des titres au porteur, les statuts peuvent prévoir que la société émettrice ou son mandataire est en droit de demander, à tout moment et contre rémunération à sa charge, soit au dépositaire central qui assure la tenue du compte émission de ses titres, soit directement à un ou plusieurs intermédiaires mentionnés à l’article L. 211-3 du code monétaire et financier, les informations concernant les propriétaires de ses actions et des titres conférant immédiatement ou à terme le droit de vote dans ses propres assemblées d’actionnaires. Dans les sociétés dont des actions sont admises aux négociations sur un marché réglementé, cette faculté est de droit, toute clause statutaire contraire étant réputée non écrite.
 
-# 
+# 67
 
 « Lorsque la demande est adressée au dépositaire central, celui-ci recueille les informations auprès des teneurs de comptes qui lui sont affiliés. Lorsque la demande est directement adressée à un intermédiaire mentionné à l’article L. 211-3 du code monétaire et financier, celle-ci est limitée aux informations concernant les propriétaires des titres inscrits dans un compte-titres tenu par l’intermédiaire interrogé.
 
-# 
+# 68
 
 « II. – Lorsqu’un teneur de compte identifie dans la liste qu’il est chargé d’établir, à la suite de la demande prévue au I, un intermédiaire mentionné au septième alinéa de l’article L. 228-1 inscrit pour le compte d’un ou plusieurs tiers propriétaires, il lui transmet cette demande, sauf opposition expresse de la société émettrice ou de son mandataire lors de la demande. L’intermédiaire inscrit interrogé est tenu de transmettre les informations au teneur de compte, à charge pour ce dernier de les communiquer, selon le cas, à la société émettrice ou son mandataire ou au dépositaire central mentionné au I.
 
 <!-- p. 206 -->
 <!-- entete-page: – 206 – -->
 
-# 
+# 69
 
 ### « III. – Les délais de transmission des demandes d’informations et de communication des réponses à ces demandes ainsi que la liste des informations mentionnés aux I et II sont fixés par décret en Conseil d’État.
 
-# 
+# 70
 
 « Lorsque ces délais ne sont pas respectés ou lorsque les informations fournies sont incomplètes ou erronées, le dépositaire central mentionné au I, la société émettrice ou son mandataire ou le teneur de compte peut demander l’exécution de l’obligation de communication, sous astreinte, au président du tribunal statuant en référé.
 
-# 
+# 71
 
 « IV. – Sauf clause contraire du contrat d’émission et nonobstant le silence des statuts, toute personne morale émettrice d’obligations, autre que les personnes morales de droit public, a la faculté de demander l’identification des porteurs de ces titres dans les conditions et suivant les modalités prévues aux I à III.
 
-# 
+# 72
 
 « V. – Les frais éventuels appliqués au titre des services mentionnés au présent article sont non discriminatoires et proportionnés aux coûts engagés pour fournir ces services. Toute différence de frais résultant du caractère transfrontalier du service n’est autorisée que si elle fait l’objet d’une explication et correspond à la différence des coûts engagés pour fournir ce service. Les frais sont rendus publics, dans des conditions fixées par décret en Conseil d’État, de manière séparée pour chaque service mentionné au présent article.
 
-# 
+# 73
 
 « VI. – Les informations obtenues par la société en application du présent article ne peuvent être cédées par celle-ci, même à titre gratuit. Toute violation de cette disposition est punie des peines prévues à l’article 226-13 du code pénal. » ;
 
-# 
+# 74
 
 ### 9° L’article L. 228-3 est remplacé par les dispositions suivantes :
 
-# 
+# 75
 
 « Art. L. 228-3. – S’il s’agit de titres de forme nominative, constitués par des obligations ou des titres donnant immédiatement ou à terme accès au capital, l’intermédiaire inscrit dans les conditions prévues à l’article L. 228-1 est tenu de communiquer les informations concernant les propriétaires de ces titres sur demande de la société émettrice ou de son mandataire, laquelle peut être présentée à tout moment.
 
-# 
+# 76
 
 ### « Les délais de communication et la liste des informations sont fixés par décret en Conseil d’État.
 
 <!-- p. 207 -->
 <!-- entete-page: – 207 – -->
 
-# 
+# 77
 
 « Lorsque les délais ne sont pas respectés ou lorsque les informations fournies sont incomplètes ou erronées, la société émettrice ou son mandataire peut demander l’exécution de l’obligation de communication, sous astreinte, au président du tribunal statuant en référé.
 
-# 
+# 78
 
 « Les droits spéciaux attachés aux actions nominatives, notamment ceux prévus aux articles L. 225-123 et L. 232-14, ne peuvent être exercés par un intermédiaire inscrit dans les conditions prévues à l’article L. 228-1 que si les informations qu’il fournit permettent le contrôle des conditions requises pour l’exercice de ces droits. » ;
 
-# 
+# 79
 
 ### 10° Le I de l’article L. 228-3-1 est remplacé par les dispositions suivantes :
 
-# 
+# 80
 
 « I. – Aussi longtemps que la société émettrice estime que certains détenteurs dont l’identité lui a été communiquée le sont pour le compte de tiers propriétaires des titres, elle est en droit de demander à ces détenteurs de communiquer les informations concernant les propriétaires de ces titres, soit directement soit par l’intermédiaire du dépositaire central ou du teneur de compte dans les conditions prévues au II de l’article L. 228-2 pour les titres au porteur, soit dans les conditions prévues au premier alinéa de l’article L. 228-3 pour les titres nominatifs. » ;
 
-# 
+# 81
 
 ### 11° Le premier alinéa de l’article L. 228-3-3 est remplacé par les dispositions suivantes :
 
-# 
+# 82
 
 « Lorsque le destinataire de la demande de communication des informations faite conformément aux articles L. 228-2 à L. 228-3-1 n’a pas transmis ces informations dans les délais fixés en application de ces articles ou a transmis des informations incomplètes ou erronées, les actions, les obligations ou les titres donnant accès immédiatement ou à terme au capital pour lesquels cette personne a été inscrite en compte sont privés des droits de vote pour toute assemblée d’actionnaires ou d’obligataires qui se tiendrait jusqu’à la date de régularisation de l’identification, et le paiement du dividende correspondant est différé jusqu’à cette date. » ;
 
-# 
+# 83
 
 ### 12° L’article L. 228-3-4 est remplacé par les dispositions suivantes :
 
-# 
+# 84
 
 « Art. L. 228-3-4. – Toute personne employée par l’une des personnes mentionnées aux articles L. 228-2 à L. 228-3-1 ou participant à un titre quelconque à sa direction ou à sa gestion et ayant dans le cadre de son activité professionnelle connaissance des informations mentionnées aux articles L. 228-1 à L. 228-3-2 est tenue au secret professionnel dans les
 
@@ -6759,68 +6759,68 @@ d) Définir les modalités selon lesquelles le bénéfice des droits à prestati
 
 ### conditions et sous les peines prévues aux articles 226-13 et 226-14 du code pénal. Le secret professionnel ne peut être opposé ni à l’autorité judiciaire, ni à l’Autorité des marchés financiers. » ;
 
-# 
+# 85
 
 ### 13° Après l’article L. 228-3-4 sont insérés deux articles L. 228-3-5 et L. 228-3-6 ainsi rédigés :
 
-# 
+# 86
 
 ### « Art. L. 228-3-5. – Toute stipulation contractuelle ayant pour objet ou pour effet de limiter la communication des informations en application des articles L. 228-2 à L. 228-3-1 est réputée non écrite.
 
-# 
+# 87
 
 « Art. L. 228-3-6. – I. – Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L. 228-3-1 selon les modalités définies à ces articles font l’objet d’un traitement automatisé mis en œuvre par la société émettrice aux fins d’identification des propriétaires de ses titres et de communication avec ceux-ci pour faciliter leur participation aux assemblées générales, leur accès à toute information intéressant l’activité de la société et, de façon générale, l’exercice de leurs droits.
 
-# 
+# 88
 
 « II. – Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L. 228-3-1 selon les modalités prévues par ces articles et par la société émettrice en application du I ne peuvent être conservées que douze mois après que ces responsables de traitement ont eu connaissance que la personne dont les données à caractère personnel ont été enregistrées n’était plus propriétaire des titres.
 
-# 
+# 89
 
 « Durant la même période, lorsque le propriétaire des titres est une personne morale, celle-ci a le droit d’obtenir, dans les meilleurs délais, de toute personne traitant les informations recueillies selon les modalités prévues aux articles L. 228-2 à L. 228-3-1 la rectification des informations inexactes la concernant et que les informations incomplètes soient complétées, y compris en fournissant une déclaration complémentaire. »
 
-# 
+# 90
 
 ### IV. – Les I à III entrent en vigueur à une date fixée par décret et au plus tard le 10 juin 2019.
 
-# 
+# 91
 
 V. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois à compter de la publication de la présente loi, les mesures relevant du domaine de la loi permettant :
 
 <!-- p. 209 -->
 <!-- entete-page: – 209 – -->
 
-# 
+# 92
 
 ### 1° De transposer la directive (UE) 2017/828 du Parlement européen et du Conseil du 17 mai 2017 modifiant la directive 2007/36/CE en vue de promouvoir l’engagement à long terme des actionnaires ;
 
-# 
+# 93
 
 2° De créer un dispositif unifié et contraignant encadrant la rémunération des dirigeants des sociétés cotées, en adaptant les dispositions correspondantes du livre II du code de commerce dans le cadre de la transposition des articles 9 bis et 9 ter de la directive 2007/36/CE du Parlement européen et du Conseil du 11 juillet 2007 concernant l’exercice de certains droits des actionnaires de sociétés cotées, dans leur rédaction issue de la directive (UE) 2017/828 du Parlement européen et du Conseil du 17 mai 2017 précitée ;
 
-# 
+# 94
 
 ### 3° De procéder aux adaptations et harmonisations des codes et lois pour tenir compte des dispositions des I à III et de celles prises en application des 1° et 2° du présent V ;
 
-# 
+# 95
 
 4° De rendre applicables dans les îles Wallis et Futuna, en Nouvelle-Calédonie et en Polynésie Française, avec les adaptations nécessaires, les dispositions prises en application des 1° et 2° du présent V, pour celles qui relèvent de la compétence de l’État, et de procéder aux adaptations de ces dispositions en ce qui concerne les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon.
 
-# 
+# 96
 
 ### Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 ### Article 67
 
-# 
+# 1
 
 Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois à compter de la publication de la présente loi, les mesures relevant du domaine de la loi :
 
-# 
+# 2
 
 ### 1° Nécessaires à la transposition de la directive (UE) 2016/2341 du Parlement européen et du Conseil du 14 décembre 2016 concernant les activités et la surveillance des institutions de retraite professionnelle (IRP) ;
 
-# 
+# 3
 
 2° Aménageant les règles applicables aux organismes de retraite professionnelle mentionnés à l’article L. 381-1 du code des assurances, à l’article L. 214-1 du code de la mutualité et à l’article L. 942-1 du code de la sécurité sociale, afin de renforcer l’attractivité de ces organismes, de simplifier les règles qui leur sont applicables, d’étendre le champ des
 
@@ -6829,103 +6829,103 @@ Dans les conditions prévues à l’article 38 de la Constitution, le Gouverneme
 
 ### risques qu’ils couvrent et de favoriser les transferts de portefeuille vers les organismes nouvellement créés ;
 
-# 
+# 4
 
 3° Permettant de renforcer la compétitivité et l’attractivité des activités menées par les personnes morales et les institutions de retraite professionnelle collective mentionnées à l’article 8 de l’ordonnance n° 2006-344 du 23 mars 2006 relative aux retraites professionnelles supplémentaires, en les autorisant à exercer toute activité prévue par la directive (UE) 2016/2341 précitée, et en définissant les règles applicables à ces personnes morales, en particulier leur forme juridique, leurs modalités d’agrément, de surveillance et d’organisation, ainsi que les conditions dans lesquelles elles assurent la gestion financière et technique de leurs activités ;
 
-# 
+# 5
 
 ### 4° Procédant aux adaptations et harmonisations des codes et lois pour tenir compte des dispositions prises en application des 1° à 3°.
 
-# 
+# 6
 
 ### Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 ### Article 68
 
-# 
+# 1
 
 ### I. – L’article L. 613-30-3 du code monétaire et financier est ainsi modifié :
 
-# 
+# 2
 
 1° Au dernier alinéa du 4° du I, le mot : « prévoie » est remplacé par les mots : « et, le cas échéant, leur prospectus au sens du règlement (UE) 2017/1129 du Parlement européen et du Conseil du 14 juin 2017 concernant le prospectus à publier en cas d’offre au public de valeurs mobilières ou en vue de l’admission de valeurs mobilières à la négociation sur un marché réglementé prévoient » ;
 
-# 
+# 3
 
 ### 2° Après le I est inséré un I bis ainsi rédigé :
 
-# 
+# 4
 
 « I bis. – Concourent aux répartitions dans la proportion de leurs créances admises après les créanciers titulaires d’un privilège, d’un gage, d’un nantissement ou d’une hypothèque, mais avant les créanciers titulaires de titres subordonnés, en premier lieu les créanciers mentionnés au 3° du I et en second lieu les créanciers mentionnés au 4° du I, dans le cas où une procédure de liquidation judiciaire est ouverte dans le cadre du livre VI du code de commerce à l’encontre de l’une des personnes suivantes :
 
 <!-- p. 211 -->
 <!-- entete-page: – 211 – -->
 
-# 
+# 5
 
 « 1° Les entreprises d’investissement au sens de l’article L. 531-4, à l’exception de celles qui fournissent exclusivement un ou plusieurs des services d’investissement mentionnés aux 1, 2, 4 ou 5 de l’article L. 321-1 et qui ne sont pas habilitées à fournir le service connexe de tenue de compte-conservation d’instruments financiers mentionné au 1 de l’article L. 321-2 ;
 
-# 
+# 6
 
 « 2° Les établissements financiers au sens du 4 de l’article L. 511-21 qui sont des filiales d’un établissement de crédit, d’une entreprise d’investissement ou d’une compagnie mentionnée aux 3° à 5° du présent I bis et auxquels s’applique la surveillance sur une base consolidée de leur entreprise mère, sur le fondement des articles 6 à 17 du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 concernant les exigences prudentielles applicables aux établissements de crédit et aux entreprises d’investissement ;
 
-# 
+# 7
 
 ### « 3° Les compagnies financières holding et les compagnies financières holding mères dans un État membre ou dans l’Union, au sens du 1 de l’article 4 du règlement (UE) n° 575/2013 précité ;
 
-# 
+# 8
 
 ### « 4° Les compagnies financières holding mixtes et les compagnies financières holding mixtes mères dans un État membre ou dans l’Union, au sens du 1 de l’article 4 du règlement (UE) n° 575/2013 précité ;
 
-# 
+# 9
 
 ### « 5° Les compagnies holding mixtes, au sens du 1 de l’article 4 du règlement (UE) n° 575/2013 précité. »
 
-# 
+# 10
 
 II. – A. – Les titres, créances, instruments ou droits rattachés au rang mentionné au 4° du I de l’article L. 613-30-3 du code monétaire et financier avant l’entrée en vigueur de la présente loi occupent le même rang que ceux qui sont émis ou souscrits après l’entrée en vigueur de cette même loi.
 
-# 
+# 11
 
 ### B. – Le 2° du I est applicable aux procédures de liquidation ouvertes à l’encontre des personnes qui y sont mentionnées à compter de l’entrée en vigueur de la présente loi.
 
 ### Article 69
 
-# 
+# 1
 
 I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de six mois à compter de la publication de la présente loi, les mesures relevant du domaine de la loi :
 
 <!-- p. 212 -->
 <!-- entete-page: – 212 – -->
 
-# 
+# 2
 
 1° Nécessaires à la transposition de la directive (UE) 2015/2436 du Parlement européen et du Conseil du 16 décembre 2015 rapprochant les législations des États membres sur les marques, ainsi que les mesures d’adaptation de la législation nationale liées à cette transposition ;
 
-# 
+# 3
 
 2° Nécessaires pour assurer la compatibilité de la législation relative aux marques avec le règlement (UE) 2017/1001 du Parlement européen et du Conseil du 14 juin 2017 sur la marque de l’Union européenne, ainsi que les mesures d’adaptation de la législation nationale liées à cette application ;
 
-# 
+# 4
 
 3° Permettant d’une part, de rendre applicables en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, avec les adaptations nécessaires, les articles du code de la propriété intellectuelle et, le cas échéant, d’autres codes et lois, dans leur rédaction résultant des mesures prévues au 1° pour celles qui relèvent de la compétence de l’État, et, d’autre part, de procéder aux adaptations nécessaires de ces articles en ce qui concerne les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon.
 
-# 
+# 5
 
 ### II. – Un projet de loi de ratification est déposé devant le Parlement dans un délai de six mois à compter de la publication de l’ordonnance.
 
 ### Article 70
 
-# 
+# 1
 
 Les immobilisations corporelles des grands ports maritimes mentionnés au 1° de l’article L. 5311-1 du code des transports et des ports autonomes de Paris et de Strasbourg peuvent faire l’objet d’une réévaluation comptable libre à leur valeur actuelle à la date de clôture des comptes de l’exercice 2017, y compris dans le cas où les comptes de cet exercice auraient été arrêtés et approuvés à la date d’entrée en vigueur de la présente loi. La contrepartie est inscrite au sein de leurs fonds propres.
 
-# 
+# 2
 
 La version ainsi modifiée des comptes annuels de l’exercice 2017 et, le cas échéant, la version ainsi modifiée des comptes consolidés de ces établissements est présentée à l’organe délibérant avant le 31 mai 2019. Lorsque ces comptes doivent être certifiés par des commissaires aux comptes, ils font l’objet d’une nouvelle certification par les commissaires aux comptes en exercice.
 
-# 
+# 3
 
 ### La version révisée du compte financier est transmise au juge des comptes avant le 30 juin 2019.
 
@@ -6934,614 +6934,614 @@ La version ainsi modifiée des comptes annuels de l’exercice 2017 et, le cas �
 
 ### Article 71
 
-# 
+# 1
 
 I. – L’ordonnance n° 2014-696 du 26 juin 2014 favorisant la contribution de l’assurance vie au financement de l’économie est ratifiée.
 
-# 
+# 2
 
 II. – L’ordonnance n° 2015-558 du 21 mai 2015 relative aux succursales établies sur le territoire français d’établissements de crédit ayant leur siège social dans un État qui n’est pas membre de l’Union européenne ni partie à l’accord sur l’Espace économique européen est ratifiée.
 
-# 
+# 3
 
 ### III. – L’ordonnance n° 2016-312 du 17 mars 2016 modifiant le cadre juridique de la gestion d’actifs est ratifiée.
 
-# 
+# 4
 
 ### IV. – L’ordonnance n° 2016-520 du 28 avril 2016 relative aux bons de caisse est ratifiée.
 
-# 
+# 5
 
 ### V. – L’ordonnance n° 2016-827 du 23 juin 2016 relative aux marchés d’instruments financiers est ratifiée.
 
-# 
+# 6
 
 ### VI. – A. – L’ordonnance n° 2016-1575 du 24 novembre 2016 portant réforme du dispositif de gel des avoirs est ratifiée.
 
-# 
+# 7
 
 B. – Au deuxième alinéa de l’article L. 562-3 du code monétaire et financier, dans sa rédaction résultant de cette ordonnance, après les mots : « de l’article 29 du traité sur l’Union européenne » sont ajoutés les mots : « ou de l’article 75 du traité sur le fonctionnement de l’Union européenne ».
 
-# 
+# 8
 
 VII. – A. – L’ordonnance n° 2016-1635 du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme est ratifiée.
 
-# 
+# 9
 
 ### B. – Le livre V du code monétaire et financier, dans sa rédaction résultant de cette ordonnance, est ainsi modifié :
 
-# 
+# 10
 
 1° Au premier alinéa du II de l’article L. 524-6, les mots : « II de l’article L. 612-41 » sont remplacés par les mots : « V de l’article L. 561-36-1 » ;
 
-# 
+# 11
 
 ### 2° Au 9° de l’article L. 561-2, les mots : « de l’article L. 321-1 et L. 321-3 » sont remplacés par les mots : « des articles L. 321-1 et L. 321-3 » ;
 
 <!-- p. 214 -->
 <!-- entete-page: – 214 – -->
 
-# 
+# 12
 
 ### 3° Au second alinéa du B du VI de l’article L. 561-3, avant le mot : « informations » sont insérés les mots : « aux communications d’ » ;
 
-# 
+# 13
 
 ### 4° Au premier alinéa de l’article L. 561-7, les mots : « des articles L. 561-5 et L. 561-6 » sont supprimés ;
 
-# 
+# 14
 
 ### 5° Aux I et II de l’article L. 561-8, les mots : « aux obligations » sont remplacés par les mots : « à une des obligations » ;
 
-# 
+# 15
 
 ### 6° Au sixième alinéa de l’article L. 561-10, les mots : « au 1° et 2° » sont remplacés par les mots : « aux 1° et 2° » et les mots : « du même 2° » par les mots : « au même 2° » ;
 
-# 
+# 16
 
 7° Au premier alinéa de l’article L. 561-21, les mots : « au 1° bis, 1 ter et 1 quater » sont remplacés par les mots : « aux 1° bis, 1°ter et 1° quater » ;
 
-# 
+# 17
 
 ### 8° Au premier alinéa du VI de l’article L. 561-22, les mots : « du 2° de l’article L. 561-29-1 » sont remplacés par les mots : « du 2° de l’article L. 561-26 » ;
 
-# 
+# 18
 
 9° Au premier alinéa de l’article L. 561-25, le mot : « communiquées » est remplacé par le mot : « communiqués » et les mots : « dans les conditions prévues à l’article L. 561-29 » sont remplacés par les mots : « dans les conditions prévues à l’article L. 561-29-1 » ;
 
-# 
+# 19
 
 ### 10° Au 5° de l’article L. 561-31, les mots : « Aux services spécialisés de lutte contre la corruption » sont remplacés par les mots : « À l’Agence française anticorruption » ;
 
-# 
+# 20
 
 ### 11° Au III de l’article L. 561-32, la deuxième phrase est remplacée par les dispositions suivantes :
 
-# 
+# 21
 
 « En outre, pour les personnes mentionnées aux 1° à 7° de l’article L. 561-2, des arrêtés du ministre chargé de l’économie ou, pour celles de ces personnes mentionnées au 2° du I de l’article L. 561-36, le règlement général de l’Autorité des marchés financiers, précisent en tant que de besoin la nature et la portée des procédures internes prévues ci-dessus. » ;
 
-# 
+# 22
 
 ### 12° Le 15° du I de l’article L. 561-36 est abrogé ;
 
-# 
+# 23
 
 ### 13° Au troisième alinéa du VII de l’article L. 561-36-1, le mot : « consignation » est remplacé par le mot : « consignations » ;
 
 <!-- p. 215 -->
 <!-- entete-page: – 215 – -->
 
-# 
+# 24
 
 ### 14° Au I de l’article L. 561-36-2, après la référence : « 9° », est insérée la référence : « , 11° » ;
 
-# 
+# 25
 
 ### 15° À l’article L. 561-46, les mots : « la cellule de renseignement financier nationale mentionnée à l’article L. 521-23 » sont remplacés par les mots : « le service mentionné à l’article L. 561-23 ».
 
-# 
+# 26
 
 ### C. – L’article 8-2 de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d’exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce est ainsi modifié :
 
-# 
+# 27
 
 ### 1° Au premier alinéa :
 
-# 
+# 28
 
 ### a) Les mots : « et 8° » sont remplacés par les mots : « , 8° et 9° » ;
 
-# 
+# 29
 
 ### b) Les mots : « , à l’exclusion de l’échange, la location ou la sous-location saisonnière ou non, en nu ou en meublé, » sont supprimés ;
 
-# 
+# 30
 
 ### 2° Au second alinéa, les mots : « en charge de l’inspection » sont supprimés et les mots : « II de l’article L. 561-36 » sont remplacés par les mots : « I de l’article L. 561-36-2 ».
 
-# 
+# 31
 
 ### D. – Le livre des procédures fiscales est ainsi modifié :
 
-# 
+# 32
 
 ### 1° À l’article L. 228 A, les mots : « de la deuxième phrase du troisième alinéa du II de l’article L. 561-29 » sont remplacés par les mots : « du troisième alinéa de l’article L. 561-31 » ;
 
-# 
+# 33
 
 ### 2° À l’article L. 84 D, la référence à l’article L. 561-30 est remplacée par la référence au II de l’article L. 561-28.
 
-# 
+# 34
 
 E. – À l’article 1649 AB du code général des impôts, les mots : « La cellule de renseignement financier nationale mentionnée à l’article L. 521-123 » sont remplacés par les mots : « Le service mentionné à l’article L. 561-23 ».
 
-# 
+# 35
 
 F. – Au e du 2° du I de l’article L. 824-3 du code de commerce, les mots : « est possible » sont remplacés par les mots : « n’est pas possible » et les mots : « 1 millions euros » sont remplacés par les mots : « un million d’euros ».
 
-# 
+# 36
 
 VIII. – L’ordonnance n° 2016-1809 du 22 décembre 2016 relative à la reconnaissance des qualifications professionnelles de professions réglementées est ratifiée.
 
 <!-- p. 216 -->
 <!-- entete-page: – 216 – -->
 
-# 
+# 37
 
 IX. – L’ordonnance n° 2017-80 du 26 janvier 2017 relative à l’autorisation environnementale est ratifiée.
 
-# 
+# 38
 
 X. – A. – L’ordonnance n° 2017-484 du 6 avril 2017 relative à la création d’organismes dédiés à l’exercice de l’activité de retraite professionnelle supplémentaire et à l’adaptation des régimes de retraite supplémentaire en unités de rente est ratifiée.
 
-# 
+# 39
 
 ### B. – Le chapitre III du titre II du livre IV du code des assurances, dans sa rédaction résultant de cette ordonnance, est ainsi modifié :
 
-# 
+# 40
 
 ### 1° À l’article L. 423-1 :
 
-# 
+# 41
 
 ### a) Au a, après le mot : « entreprise » sont insérés les mots : « ou du fonds de retraite professionnelle supplémentaire » ;
 
-# 
+# 42
 
 ### b) Au d, après le mot : « assurance » sont insérés les mots : « ou le fonds de retraite professionnelle supplémentaire » ;
 
-# 
+# 43
 
 ### 2° À l’article L. 423-2 :
 
-# 
+# 44
 
 ### a) Au premier alinéa du I, les mots : « entreprise mentionnée à l’article L. 423-1 du présent code » sont remplacés par les mots : « personne mentionnée au premier alinéa de l’article L. 423-1 » ;
 
-# 
+# 45
 
 ### b) À la première phrase du dernier alinéa du même I, le mot : « concernée » est remplacé par les mots : « ou au fonds de retraite professionnelle supplémentaire concerné » ;
 
-# 
+# 46
 
 ### c) La première phrase du V est complétée par les mots : « ou du fonds de retraite professionnelle supplémentaire défaillant » ;
 
-# 
+# 47
 
 ### 3° À l’article L. 423-4 :
 
-# 
+# 48
 
 a) Au quatrième alinéa, les mots : « les entreprises adhérentes » sont remplacés par les mots : « les entreprises ou fonds de retraite professionnelle supplémentaire adhérents », à sa deuxième occurrence, le mot : « entreprises » est remplacé par le mot : « adhérents » et, après les mots : « d’entreprises d’assurance soumises au présent code » sont insérés les mots : « et des fonds de retraite professionnelle supplémentaire » ;
 
-# 
+# 49
 
 ### b) À la deuxième phrase du cinquième alinéa, après le mot : « entreprises » sont insérés les mots : « ou des fonds de retraite professionnelle supplémentaire » ;
 
 <!-- p. 217 -->
 <!-- entete-page: – 217 – -->
 
-# 
+# 50
 
 ### c) Après le mot : « entreprises », la fin de la deuxième phrase du sixième alinéa est ainsi rédigée : « ou des fonds de retraite professionnelle supplémentaire adhérents, ni recevoir de rétribution de l’un d’eux. » ;
 
-# 
+# 51
 
 ### d) Au huitième alinéa, les mots : « pour laquelle » sont remplacés les mots : « ou un fonds de retraite professionnelle supplémentaire pour lequel » ;
 
-# 
+# 52
 
 ### 4° À l’article L. 423-5 :
 
-# 
+# 53
 
 ### a) Au deuxième alinéa, après le mot : « défaillante » sont insérés les mots : « ou du fonds de retraite professionnelle supplémentaire défaillant » ;
 
-# 
+# 54
 
 ### b) À la première phrase du dernier alinéa, après le mot : « assurance » sont insérés les mots : « ou du fonds de retraite professionnelle supplémentaire » ;
 
-# 
+# 55
 
 ### 5° Au premier alinéa de l’article L. 423-7, les mots : « établissements adhérant » et les mots : « entreprises adhérentes » sont remplacés par le mot : « adhérents » ;
 
-# 
+# 56
 
 ### 6° À l’article L. 423-8 :
 
-# 
+# 57
 
 ### a) Le troisième alinéa est complété par les mots : « ou du fonds de retraite professionnelle supplémentaire défaillant » ;
 
-# 
+# 58
 
 ### b) Au cinquième alinéa, les mots : « entreprises adhérentes » sont remplacés par le mot : « adhérents ».
 
-# 
+# 59
 
 ### C. – Le chapitre Ier du titre III du livre IV du code de la mutualité est ainsi modifié :
 
-# 
+# 60
 
 ### 1° À l’article L. 431-1 :
 
-# 
+# 61
 
 a) Au a, les mots : « ou de l’union » sont remplacés à chacune des deux occurrences par les mots : « , de l’union ou de la mutuelle ou union de retraite professionnelle supplémentaire » et les mots : « ou union » sont remplacés par les mots : « , union ou mutuelle ou union de retraite professionnelle supplémentaire » ;
 
-# 
+# 62
 
 ### b) Au c, après le mot : « unions, », sont insérés les mots : « mutuelles ou unions de retraite professionnelle supplémentaire, » ;
 
-# 
+# 63
 
 ### 2° À l’article L. 431-2 :
 
 <!-- p. 218 -->
 <!-- entete-page: – 218 – -->
 
-# 
+# 64
 
 ### a) Après le mot : « mutuelle », la fin de la première phrase du dernier alinéa du I est ainsi rédigée : « , l’union ou la mutuelle ou union de retraite professionnelle supplémentaire concernée » ;
 
-# 
+# 65
 
 ### b) À la première phrase du V, les mots : « ou de l’union » sont remplacés par les mots : « , de l’union ou de la mutuelle ou union de retraite professionnelle supplémentaire » ;
 
-# 
+# 66
 
 ### 3° À l’article L. 431-4 :
 
-# 
+# 67
 
 ### a) À la deuxième phrase du sixième alinéa, les mots : « ou d’unions » sont remplacés par les mots : « , d’unions ou de mutuelles ou unions de retraite professionnelle supplémentaire » ;
 
-# 
+# 68
 
 ### b) Au huitième alinéa, les mots : « ou une union » sont remplacés par les mots : « , une union ou une mutuelle ou union de retraite professionnelle supplémentaire » ;
 
-# 
+# 69
 
 ### 4° À la première phrase du dernier alinéa de l’article L. 431-5, les mots : « ou de l’union » sont remplacés par les mots : « , de l’union ou de la mutuelle ou union de retraite professionnelle supplémentaire » ;
 
-# 
+# 70
 
 ### 5° Au premier alinéa de l’article L. 431-7, les mots : « mutuelles et unions » sont remplacés par le mot : « organismes » ;
 
-# 
+# 71
 
 ### 6° Au 4° de l’article L. 431-8, les mots : « mutuelles et unions » sont remplacés par le mot : « organismes ».
 
-# 
+# 72
 
 ### D. – Le livre IX du code de la sécurité sociale est ainsi modifié :
 
-# 
+# 73
 
 ### 1° À l’article L. 931-37 :
 
-# 
+# 74
 
 a) La première phrase du premier alinéa est complétée par les mots : « , de leurs unions ou d’institutions de retraite professionnelle supplémentaire » ;
 
-# 
+# 75
 
 b) Au troisième alinéa, les mots : « ou d’une union d’institutions de prévoyance » sont remplacés par les mots : « , d’une union d’institutions de prévoyance ou d’une institution de retraite professionnelle supplémentaire » ;
 
-# 
+# 76
 
 ### 2° Au 3° de l’article L. 931-38, les mots : « et unions » sont remplacés par les mots : « , unions et institutions de retraite professionnelle supplémentaire » ;
 
 <!-- p. 219 -->
 <!-- entete-page: – 219 – -->
 
-# 
+# 77
 
 ### 3° À la première phrase du dernier alinéa de l’article L. 931-39, les mots : « ou de l’union » sont remplacés par les mots : « , de l’union ou de l’institution de retraite professionnelle supplémentaire » ;
 
-# 
+# 78
 
 ### 4° À l’article L. 931-41 :
 
-# 
+# 79
 
 a) Au premier alinéa, les mots : « et unions » sont remplacés par les mots : « , unions et institutions de retraite professionnelle supplémentaire » ;
 
-# 
+# 80
 
 b) Au deuxième alinéa, les mots : « ou unions » sont remplacés par les mots : « , unions ou institutions de retraite professionnelle supplémentaire » ;
 
-# 
+# 81
 
 ### 5° Au 1° de l’article L. 931-42, les mots : « ou unions » sont remplacés par les mots : « , unions ou institutions de retraite professionnelle supplémentaire » ;
 
-# 
+# 82
 
 6° À la première phrase du premier alinéa du I de l’article L. 951-2, les mots : « ou d’une union d’institutions de prévoyance » sont remplacés par les mots : « , d’une union ou d’une institution de retraite professionnelle supplémentaire » ;
 
-# 
+# 83
 
 7° Au premier alinéa de l’article L. 951-11, les mots : « ou d’une société de groupe assurantiel de protection sociale ou d’une union d’institution de prévoyance » sont remplacés par les mots : « , d’une institution de retraite professionnelle supplémentaire ou d’une société de groupe assurantiel de protection sociale, ».
 
-# 
+# 84
 
 ### XI. – L’ordonnance n° 2017-734 du 4 mai 2017 portant modification des dispositions relatives aux organismes mutualistes est ratifiée.
 
-# 
+# 85
 
 ### XII. – A. – L’ordonnance n° 2017-748 du 4 mai 2017 relative à l’agent des sûretés est ratifiée.
 
-# 
+# 86
 
 B. – Au deuxième alinéa de l’article 2488-10 et au premier alinéa de l’article 2488-11 du code civil, les mots : « ou de rétablissement professionnel » sont remplacés par les mots : «, de rétablissement professionnel, de surendettement ou de résolution bancaire ».
 
-# 
+# 87
 
 ### L’alinéa précédent est applicable dans les îles Wallis et Futuna.
 
-# 
+# 88
 
 ### XIII. – A. – L’ordonnance n° 2017-970 du 10 mai 2017 tendant à favoriser le développement des émissions obligataires est ratifiée.
 
 <!-- p. 220 -->
 <!-- entete-page: – 220 – -->
 
-# 
+# 89
 
 ### B. – L’article 82 de la loi n° 46-2914 du 23 décembre 1946 portant ouverture de crédits provisoires est abrogé.
 
-# 
+# 90
 
 ### XIV. – L’ordonnance n° 2017-1090 du 1er juin 2017 relative aux offres de prêt immobilier conditionnées à la domiciliation des salaires ou revenus assimilés de l’emprunteur sur un compte de paiement est ratifiée.
 
-# 
+# 91
 
 XV. – A. – L’ordonnance n° 2017-1107 du 22 juin 2017 relative aux marchés d’instruments financiers et à la séparation du régime juridique des sociétés de gestion de portefeuille de celui des entreprises d’investissement est ratifiée.
 
-# 
+# 92
 
 ### B. – Le code monétaire et financier, dans sa rédaction résultant de cette ordonnance, est ainsi modifié :
 
-# 
+# 93
 
 ### 1° Au dernier alinéa de l’article L. 532-20-1, les références aux articles L. 533-22-3 A, L. 533-22-3 B, L. 533-22-3 C et L. 533-22-3 D sont remplacées par les références aux articles L. 533-22-2-1 et L. 533-22-2-2 ;
 
-# 
+# 94
 
 ### 2° Au II de l’article L. 532-21-3, la référence à l’article L. 533-22-3 A est remplacée par une référence au premier alinéa de l’article L. 533-22-2-1 ;
 
-# 
+# 95
 
 3° Au premier alinéa de l’article L. 612-35-1, les mots : « pour sanctionner des » sont remplacés par les mots : « en relation avec des » et les mots : « les personnes sanctionnées » sont remplacés par les mots : « les personnes faisant l’objet des mesures de police » ;
 
-# 
+# 96
 
 ### 4° Le premier alinéa de l’article L. 621-31 est remplacé par un alinéa ainsi rédigé :
 
-# 
+# 97
 
 « Conformément au dernier alinéa du troisième paragraphe de l’article 20 du règlement (UE) n° 596/2014 du Parlement européen et du Conseil du 16 avril 2014, ne sont pas soumis aux dispositions du règlement délégué (UE) 2016/958 de la Commission du 9 mars 2016 : ».
 
-# 
+# 98
 
 XVI. – L’ordonnance n° 2017-1142 du 7 juillet 2017 portant simplification des obligations de dépôt des documents sociaux pour les sociétés établissant un document de référence est ratifiée.
 
-# 
+# 99
 
 ### XVII. – A. – L’ordonnance n° 2017-1162 du 12 juillet 2017 portant diverses mesures de simplification et de clarification des obligations d’information à la charge des sociétés est ratifiée.
 
 <!-- p. 221 -->
 <!-- entete-page: – 221 – -->
 
-# 
+# 1100
 
 ### B. – Au second alinéa du II de l’article L. 225-100 du code de commerce dans sa rédaction résultant de cette ordonnance, les mots : « au dixième alinéa », sont remplacés par les mots : « à l’alinéa précédent ».
 
-# 
+# 1101
 
 XVIII. – A. – 1° L’ordonnance n° 2017-1432 du 4 octobre 2017 portant modernisation du cadre juridique de la gestion d’actifs et du financement par la dette est ratifiée.
 
-# 
+# 1102
 
 ### 2° L’article 5 de l’ordonnance mentionnée au 1° est ainsi modifié :
 
 ### a) Au II, les mots : « 1er janvier 2019 » sont remplacés par les mots : « 1er janvier 2020 » ;
 
-# 
+# 1103
 
-# 
+# 1104
 
 ### b) Au III, le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 1105
 
 « Par dérogation aux dispositions des articles L. 214-175-2 à L. 214-175-8, tout organisme de titrisation constitué avant le 1er janvier 2020 demeure soumis aux dispositions de l’article L. 214-178, du deuxième alinéa de l’article L. 214-181 et du II de l’article L. 214-183 dans leur rédaction applicable avant le 3 janvier 2018, tant que l’organisme, s’il est constitué entre le 3 janvier 2018 et le 1er janvier 2020, ne procède pas à l’acquisition de nouveaux actifs après le 1er janvier 2020, et tant qu’aucune des modifications suivantes n’est apportée à ses statuts ou règlements, à moins que cette modification soit nécessaire à l’organisme pour recouvrer les sommes qui lui sont dues ou ait pour seul objectif de limiter les pertes qui pourraient ainsi en résulter :
 
-# 
+# 1106
 
 ### « – désignation d’un dépositaire de substitution ;
 
-# 
+# 1107
 
 ### « – création d’un nouveau compartiment ;
 
-# 
+# 1108
 
 ### « – modification des caractéristiques des actifs éligibles à l’organisme ;
 
-# 
+# 1109
 
 ### « – modification du montant, du nombre ou de la maturité des parts, actions, titres de créances ou emprunts émis ou contractés par l’organisme ».
 
-# 
+# 1110
 
 ### B. – Le code monétaire et financier, dans sa rédaction résultant de cette ordonnance, est ainsi modifié :
 
-# 
+# 1111
 
 ### 1° L’article L. 214-154 est complété par un alinéa ainsi rédigé :
 
-# 
+# 1112
 
 ### « Les fonds professionnels spécialisés peuvent consentir des avances en compte courant aux sociétés dans lesquelles ils détiennent une participation pour la durée de l’investissement réalisé dans ces sociétés. » ;
 
 <!-- p. 222 -->
 <!-- entete-page: – 222 – -->
 
-# 
+# 1113
 
 ### 2° Au deuxième alinéa de l’article L. 214-165-1, le mot : « afférant » est remplacé par le mot : « afférents » ;
 
-# 
+# 1114
 
 ### 3° Au quatrième alinéa du VI de l’article L. 214-169, le mot : « effectués » est remplacé par le mot : « reçus » et le mot : « contrats » est remplacé par le mot : « paiements » ;
 
-# 
+# 1115
 
 4° À l’article L. 214-170, les mots : « ou sont admis à la négociation sur un marché réglementé » sont remplacés par les mots : « au sens du règlement (UE) 2017/1129 et que ledit règlement impose l’établissement d’un prospectus à raison de cette offre au public », et les mots : « Ce document est annexé à celui mentionné au premier alinéa du I de l’article L. 412-1 et communiqué aux souscripteurs de parts ou d’actions et, le cas échéant, de titres de créance. » sont supprimés ;
 
-# 
+# 1116
 
 ### 5° À l’article L. 214-175-1 :
 
-# 
+# 1117
 
 ### a) Au I, il est ajouté un troisième alinéa ainsi rédigé :
 
-# 
+# 1118
 
 ### « Les parts, actions et titres de créance que l’organisme est appelé à émettre ne peuvent faire l’objet de démarchage sauf auprès d’investisseurs qualifiés mentionnés au II de l’article L. 411-2. » ;
 
-# 
+# 1119
 
 ### b) Au V, les mots : « les rachats de parts ou actions et » sont supprimés et le mot : « font » est remplacé par le mot : « fait » ;
 
-# 
+# 1120
 
 XIX. – A. – L’ordonnance n° 2017-1608 du 27 novembre 2017 relative à la création d’un régime de résolution pour le secteur de l’assurance est ratifiée.
 
-# 
+# 1121
 
 ### B. – Le code des assurances, dans sa rédaction résultant de cette ordonnance, est ainsi modifié :
 
-# 
+# 1122
 
 ### 1° Au début de l’article L. 311-11, la mention : « I. – » est supprimée ;
 
-# 
+# 1123
 
 2° Au premier alinéa de l’article L. 311-16, après les mots : « code de la sécurité sociale, » sont insérés les mots : « et des catégories de personnel dont les activités professionnelles ont une incidence significative sur le profil de risque de l’organisme ou du groupe, y compris les preneurs de risques, les personnes exerçant une fonction de contrôle ainsi que tout salarié qui, au vu de ses revenus globaux, se trouve dans la même tranche de rémunération, » ;
 
-# 
+# 1124
 
 ### 3° Au début de l’article L. 311-30, la mention : « I. – » est supprimée ;
 
 <!-- p. 223 -->
 <!-- entete-page: – 223 – -->
 
-# 
+# 1125
 
 ### 4° À l’article L. 311-53, la mention : « III. – » est remplacée par la mention : « II. – » ;
 
-# 
+# 1126
 
 ### 5° Au premier alinéa de l’article L. 326-12, avant la référence : « L. 326-2 » sont insérés les mots : « L. 326-1 ou » ;
 
-# 
+# 1127
 
 ### 6° Au premier alinéa de l’article L. 326-13, après les mots : « entraînant la dissolution d’une entreprise », sont insérés les mots : « mentionnée au 1° et au dernier alinéa de l’article L. 310-1 » ;
 
-# 
+# 1128
 
 7° Au troisième alinéa du I de l’article L. 421-9, dans sa rédaction résultant de l’ordonnance n° 2017-1609 du 27 novembre 2017, après le mot : « Toutefois, » sont insérés les mots : « sans préjudice des dispositions de l’article L. 311-31, ».
 
-# 
+# 1129
 
 ### C. – Aux premier et second alinéas de l’article L. 222-9 du code de la mutualité, la référence : « L. 326-2 » est remplacée par la référence : « L. 326-1 ».
 
-# 
+# 1130
 
 ### D. – Aux premier et second alinéas de l’article L. 932-46 du code de la sécurité sociale, la référence : « L. 326-2 » est remplacée par la référence : « L. 326-1 ».
 
-# 
+# 1131
 
 ### XX. – L’ordonnance n° 2017-1609 du 27 novembre 2017 relative à la prise en charge des dommages en cas de retrait d’agrément d’une entreprise d’assurance est ratifiée.
 
-# 
+# 1132
 
 ### XXI. – L’ordonnance n° 2017-1674 du 8 décembre 2017 relative à l’utilisation d’un dispositif d’enregistrement électronique partagé pour la représentation et la transmission de titres financiers est ratifiée.
 
-# 
+# 1133
 
 XXII. – L’ordonnance n° 2017-1717 du 20 décembre 2017 portant transposition de la directive (UE) 2015/2302 du Parlement européen et du Conseil du 25 novembre 2015 relative aux voyages à forfait et aux prestations de voyage liées est ratifiée.
 
-# 
+# 1134
 
 XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extension en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, de diverses dispositions en matière bancaire et financière est ratifiée.
 
 ### Article 72
 
-# 
+# 1
 
 ### Le livre VII du code monétaire et financier est ainsi modifié :
 
 <!-- p. 224 -->
 <!-- entete-page: – 224 – -->
 
-# 
+# 2
 
 1° Au premier alinéa de l’article L. 711-21 ainsi qu’au VI de l’article L. 725-3, les mots : « des troisième et quatrième alinéas du II de l’article L. 561-29 » sont remplacés par les mots : « du troisième alinéa de l’article L. 561-31 » ;
 
-# 
+# 3
 
 ### 2° Au VII de l’article L. 713-4, le mot : « préjudices » est remplacé par le mot : » préjudice » ;
 
-# 
+# 4
 
 ### 3° Au a du III de l’article L. 713-6, la référence : « L. 561 5 » est remplacée par la référence : « L. 561-5 » ;
 
-# 
+# 5
 
 ### 4° Au deuxième alinéa de l’article L. 713-7, le mot : « admissible » est remplacé par le mot : « admissibles » ;
 
-# 
+# 6
 
 ### 5° Au deuxième alinéa du II de l’article L. 713-9, le mot : « manquant » est remplacé par le mot : « manquantes » ;
 
-# 
+# 7
 
 ### 6° Le chapitre IV du titre Ier est abrogé ;
 
-# 
+# 8
 
 ### 7° a) L’article L. 741-3 est remplacé par les dispositions suivantes :
 
-# 
+# 9
 
 « L. 741-3. – I. – Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 10
 
 <!-- tableau id=p224-t387 pages=224 -->
 | Article applicable | Dans sa rédaction résultant de |
@@ -7556,34 +7556,34 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 ### »
 
-# 
+# 11
 
 ### « II. – Pour l’application du I :
 
-# 
+# 12
 
 ### « 1° Les références au code des douanes sont remplacées par les références aux dispositions applicables localement ayant le même objet ;
 
-# 
+# 13
 
 ### « 2° Des décrets pris sur le rapport du ministre chargé de l’outre-mer et du ministre chargé de l’économie fixent les conditions d’application de l’article L. 151-2 ;
 
 <!-- p. 225 -->
 <!-- entete-page: – 225 – -->
 
-# 
+# 14
 
 ### « 3° Les valeurs monétaires exprimées en euros sont remplacées par leur contre-valeur en francs CFP. » ;
 
-# 
+# 15
 
 ### b) L’article L. 751-3 est remplacé par les dispositions suivantes :
 
-# 
+# 16
 
 « Art. L. 751-3.- I. – Sont applicables en Polynésie française, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 17
 
 ### «
 
@@ -7598,34 +7598,34 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 ### »
 
-# 
+# 18
 
 ### « II. – Pour l’application du I :
 
-# 
+# 19
 
 ### « 1° Les références au code des douanes sont remplacées par les références aux dispositions applicables localement ayant le même objet ;
 
-# 
+# 20
 
 ### « 2° Des décrets pris sur le rapport du ministre chargé de l’outre-mer et du ministre chargé de l’économie fixent les conditions d’application de l’article L. 151-2 ;
 
-# 
+# 21
 
 ### « 3° Les valeurs monétaires exprimées en euros sont remplacées par leur contre-valeur en francs CFP. » ;
 
-# 
+# 22
 
 ### c) L’article L. 761-3 est remplacé par les dispositions suivantes :
 
-# 
+# 23
 
 « Art. L. 761-3. –  I. – Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 <!-- p. 226 -->
 <!-- entete-page: – 226 – -->
 
-# 
+# 24
 
 <!-- tableau id=p226-t094 pages=226 -->
 | Article applicable | Dans sa rédaction résultant de |
@@ -7640,94 +7640,94 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 ### »
 
-# 
+# 25
 
 ### « II. – Pour l’application du I :
 
-# 
+# 26
 
 ### « 1° Les références au code des douanes sont remplacées par les références aux dispositions applicables localement ayant le même objet ;
 
-# 
+# 27
 
 ### « 2° Des décrets pris sur le rapport du ministre chargé de l’outre-mer et du ministre chargé de l’économie fixent les conditions d’application de l’article L. 151-2 ;
 
-# 
+# 28
 
 ### « 3° Les valeurs monétaires exprimées en euros sont remplacées par leur contre-valeur en francs CFP. » ;
 
-# 
+# 29
 
 ### 8° a) À l’article L. 742-1 :
 
-# 
+# 30
 
 ### – le I est complété par un alinéa ainsi rédigé :
 
-# 
+# 31
 
 ### « L’article L. 211-40 est applicable dans sa rédaction résultant de la loi n° du » ;
 
-# 
+# 32
 
 ### – le II est complété par un alinéa ainsi rédigé :
 
-# 
+# 33
 
 ### « 2° Pour l’application de l’article L. 211-40, les références au code civil sont remplacées par les références aux dispositions applicables localement ayant le même objet. » ;
 
-# 
+# 34
 
 ### b) À l’article L. 752-1 :
 
-# 
+# 35
 
 ### – le I est complété par un alinéa ainsi rédigé :
 
-# 
+# 36
 
 ### « L’article L. 211-40 est applicable dans sa rédaction résultant de la loi n° du » ;
 
-# 
+# 37
 
 ### – au 3° du II, les mots : « et à l’article L. 211-35 » sont remplacés par les mots : « et aux articles L. 211-35 et L. 211-40 » ;
 
-# 
+# 38
 
 ### c) À l’article L. 762-1 :
 
 <!-- p. 227 -->
 <!-- entete-page: – 227 – -->
 
-# 
+# 39
 
 ### – le I est complété par un alinéa ainsi rédigé :
 
-# 
+# 40
 
 ### « L’article L. 211-40 est applicable dans sa rédaction résultant de la loi n° du » ;
 
-# 
+# 41
 
 ### – les 2° et 3° du II sont supprimés ;
 
-# 
+# 42
 
 9° La troisième ligne du tableau du I de chacun des articles L. 742-3, L. 752-3 et L. 762-3, dans leur rédaction résultant de l’ordonnance n° 2017-1674 du 8 décembre 2017, est remplacée par la ligne suivante :
 
-# 
+# 43
 
 «  L. 213-1 La loi n°          du »
 
-# 
+# 44
 
 ### 10° Dans le tableau du I de chacun des articles L. 742-6, L. 752-6 et L. 762-6 :
 
-# 
+# 45
 
 ### a) La douzième ligne est remplacée par les lignes suivantes :
 
-# 
+# 46
 
 <!-- tableau id=p227-t320 pages=227 -->
 |  |  |
@@ -7740,26 +7740,26 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 ### »
 
-# 
+# 47
 
 ### b) La quinzième ligne est remplacée par la ligne suivante :
 
-# 
+# 48
 
 « L. 214-24-41 Résultant de la loi n°         du »
 
-# 
+# 49
 
 c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique » sont remplacés par les mots : « la loi n°      du     » ;
 
-# 
+# 50
 
 ### d) La quarantième ligne est remplacée par les lignes suivantes :
 
 <!-- p. 228 -->
 <!-- entete-page: – 228 – -->
 
-# 
+# 51
 
 <!-- tableau id=p228-t094 pages=228 -->
 |  |  |
@@ -7777,11 +7777,11 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 52
 
 ### e) La quarante-sixième ligne est remplacée par les lignes suivantes :
 
-# 
+# 53
 
 <!-- tableau id=p228-t290 pages=228 -->
 |  |  |
@@ -7795,74 +7795,74 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 54
 
 ### 11° a) Au II des articles L. 743-2 et L. 753-2 :
 
-# 
+# 55
 
 ### – l’alinéa suivant est ajouté après le 1° :
 
-# 
+# 56
 
 ### « 1° bis Pour l’application du V de l’article L. 312-1-1, les mots : “au titre III du livre VII du code de la consommation” sont remplacés par les mots : “des dispositions applicables localement ayant le même objet” » ;
 
-# 
+# 57
 
 ### – au 3°, les mots : « L. 312-1 et L. 312-1-1 » sont remplacés par les mots : « L. 312-1, L. 312-1-1 et L. 312-1-3 » ;
 
-# 
+# 58
 
 ### b) La deuxième phrase du 2° du II de chacun des articles L. 743-2, et L. 753-2, et L. 763-2 est remplacée par la phrase suivante :
 
-# 
+# 59
 
 « À cette fin, au V, après les mots : “un autre État membre de l’Union européenne”, sont ajoutés les mots : “, en Polynésie française, à Saint-Barthélemy, à Wallis et Futuna, à Saint-Martin, à Saint-Pierre-et-Miquelon, en Guyane, en Martinique, en Guadeloupe, à La Réunion, à Mayotte ou en métropole” » ;
 
 <!-- p. 229 -->
 <!-- entete-page: – 229 – -->
 
-# 
+# 60
 
 ### 12° Aux articles L. 743-9, L. 753-9 et L. 763-9 :
 
-# 
+# 61
 
 ### a) À la deuxième ligne du tableau du I, les mots : « l’ordonnance n° 2015-1686 du 17 décembre 2015 » sont remplacés par les mots : « la loi n° du 2018 » ;
 
-# 
+# 62
 
 ### b) le 4° du II est remplacé par les dispositions suivantes :
 
-# 
+# 63
 
 ### « 4° Pour l’application de l’article L. 330-1 :
 
-# 
+# 64
 
 ### « a) Le a du I n’est pas applicable ;
 
-# 
+# 65
 
 ### « b) Au 10° du II, les mots : “ou par des autorités homologues de l’Union européenne et de l’Espace économique européen” sont supprimés. » ;
 
-# 
+# 66
 
 ### 13° A. – Aux articles L. 743-10, L. 753-10 et L. 763-10 :
 
-# 
+# 67
 
 ### 1° Le tableau du I est ainsi modifié :
 
-# 
+# 68
 
 ### a) Les mots : « la loi n° 2013-544 » sont remplacés par les mots : « l’ordonnance n° 2013-544 » ;
 
-# 
+# 69
 
 ### b) Il est ajouté les lignes suivantes :
 
-# 
+# 70
 
 <!-- tableau id=p229-t369 pages=229 -->
 |  |  |
@@ -7878,34 +7878,34 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 71
 
 ### 2° Le II est complété par l’alinéa suivant :
 
-# 
+# 72
 
 ### « 4° Pour l’application des articles L. 351-1 et L. 353-1, les valeurs exprimées en euros sont remplacées par leur contre-valeur en francs CFP ».
 
-# 
+# 73
 
 ### B. – Au 2° du II de chacun des articles L. 743-10 et L. 753-10, les mots : « À l’article L. 341-2 » sont remplacés par les mots : « Aux articles L. 341-2 et L. 341-12 » ;
 
-# 
+# 74
 
 ### 14° a) À l’article L. 744-1 :
 
-# 
+# 75
 
 ### – le premier alinéa est remplacé par les dispositions suivantes :
 
 <!-- p. 230 -->
 <!-- entete-page: – 230 – -->
 
-# 
+# 76
 
 « I. – Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 77
 
 ### «
 
@@ -7919,23 +7919,23 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 »
 
-# 
+# 78
 
 ### – au début du deuxième alinéa, la mention : « 1° » est remplacée par la mention : « II. - 1° » ;
 
-# 
+# 79
 
 ### b) À l’article L. 754-1 :
 
-# 
+# 80
 
 ### – le premier alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 81
 
 « I. – Sont applicables en Polynésie française, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci -après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 82
 
 ### «
 
@@ -7949,22 +7949,22 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 »
 
-# 
+# 83
 
 ### – au début du deuxième alinéa, la référence : « 1° » est remplacée par la référence : « II. - 1° » ;
 
-# 
+# 84
 
 ### c) Le premier alinéa de l’article L. 764-1 est remplacé par les dispositions suivantes :
 
-# 
+# 85
 
 « I. – Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositions d’adaptation prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 <!-- p. 231 -->
 <!-- entete-page: – 231 – -->
 
-# 
+# 86
 
 ### «
 
@@ -7978,15 +7978,15 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 87
 
 ### 15° a) L’article L. 744-2 est remplacé par les dispositions suivantes :
 
-# 
+# 88
 
 « Art. L. 744-2. – I. – Sont applicables en Nouvelle-Calédonie, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 89
 
 ### «
 
@@ -7999,15 +7999,15 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 »
 
-# 
+# 90
 
 ### b) L’article L. 754-2 est remplacé par les dispositions suivantes :
 
-# 
+# 91
 
 « Art. L. 754-2. – I. – Sont applicables en Polynésie française, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-# 
+# 92
 
 ### «
 
@@ -8020,18 +8020,18 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 93
 
 ### c) L’article L. 764-2 est remplacé par les dispositions suivantes :
 
-# 
+# 94
 
 « Art. L. 764-2. – I. – Sont applicables dans les îles Wallis et Futuna, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 <!-- p. 232 -->
 <!-- entete-page: – 232 – -->
 
-# 
+# 95
 
 <!-- tableau id=p232-t094 pages=232 -->
 | Article applicable | Dans sa rédaction résultant de |
@@ -8044,82 +8044,82 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 96
 
 ### 16° Au I des articles L. 744-3, L. 754-3 et L. 764-3 :
 
-# 
+# 97
 
 ### a) L’alinéa suivant est inséré après le troisième alinéa :
 
-# 
+# 98
 
 ### « Les articles L. 420-11, L. 421- 7-3 et L. 421-16 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 99
 
 ### b) Au quatrième alinéa :
 
-# 
+# 1100
 
 ### – les mots : « L. 421-12 à L. 421-17 » sont remplacés par les mots : « L. 421-12 à L. 421-15, L. 421-17 » ;
 
-# 
+# 1101
 
 ### – les mots : « L. 424-4 à L. 421-7-5 » sont remplacés par les mots : « L. 421-4 à L. 421-7-2, L. 421-7-4, L. 421-7-5, » ;
 
-# 
+# 1102
 
 17° À la septième ligne du tableau du I de chacun des articles L. 744-10, L. 754-10 et L. 764-10, les mots : « n° 2010-1249 du 22 octobre 2010 » sont remplacés par les mots : « n°         du       » ;
 
-# 
+# 1103
 
 ### 18° Aux articles L. 744-11, L. 754-11 et L. 764-11 :
 
-# 
+# 1104
 
 ### a) Le deuxième alinéa du I est remplacé par les dispositions suivantes :
 
-# 
+# 1105
 
 « L’article L. 440-1 à l’exception de son quatrième alinéa, et l’article L. 440-2 sont applicables dans leur rédaction résultant de la loi n°     du      2018. » ;
 
-# 
+# 1106
 
 ### b) Le a du II est remplacé par les dispositions suivantes :
 
-# 
+# 1107
 
 « a) Aux deuxième et troisième alinéas, après les mots : « marchés financiers », sont insérés les mots : ", de l’Institut d’émission d’outre-mer" et au troisième alinéa, les mots : “la banque centrale européenne, sur proposition de” sont supprimés ; »
 
-# 
+# 1108
 
 ### c) Au b du II, le mot : « quatrième » est remplacé par le mot : « cinquième » ;
 
-# 
+# 1109
 
 ### d) Le III est complété par un alinéa ainsi rédigé :
 
 <!-- p. 233 -->
 <!-- entete-page: – 233 – -->
 
-# 
+# 1110
 
 ### « 4° Au 7, les mots : “ou par des autorités homologues de l’Union européenne et de l’Espace économique européen” sont supprimés. » ;
 
-# 
+# 1111
 
 ### 19° Aux articles L. 745-6-1, L. 755-6-1 et L. 765-6-1 :
 
-# 
+# 1112
 
 ### a) Dans le tableau du I :
 
-# 
+# 1113
 
 ### – les cinquième, sixième, septième et huitième lignes sont remplacées par les lignes suivantes :
 
-# 
+# 1114
 
 <!-- tableau id=p233-t204 pages=233 -->
 |  |  |
@@ -8133,187 +8133,187 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 ### »
 
-# 
+# 1115
 
 ### – la dixième ligne est supprimée ;
 
-# 
+# 1116
 
 ### – les lignes allant de la onzième ligne à la quatorzième ligne sont remplacées par la ligne :
 
-# 
+# 1117
 
 « L. 518-15 à L. 518-16 Résultant de la loi n°        du »
 
-# 
+# 1118
 
 ### – après la dix-neuvième ligne, la ligne suivante est ajoutée :
 
-# 
+# 1119
 
 « L. 518-24-1, à l’exception
 
 de son deuxième alinéa Résultant de la loi n°         du »
 
-# 
+# 1120
 
 ### b) Au II, le 2° devient le 3° et il est inséré après le 1° un nouvel alinéa ainsi rédigé :
 
-# 
+# 1121
 
 ### « 2° Pour l’application de l’article L. 518-15-3, les références aux code des assurances et de la mutualité ne sont pas applicables et les références à la Banque centrale européenne ne sont pas applicables. » ;
 
-# 
+# 1122
 
 ### 20° Les articles L. 745-8-3, L. 755-8-3 et L. 765-8-3 sont complétés par un alinéa ainsi rédigé :
 
-# 
+# 1123
 
 ### « L’article L. 524-6 est applicable dans sa rédaction résultant de la loi n° » ;
 
-# 
+# 1124
 
 ### 21° a) Aux articles L. 745-10, L. 755-10 et L. 765-10 :
 
 <!-- p. 234 -->
 <!-- entete-page: – 234 – -->
 
-# 
+# 1125
 
 ### – au deuxième alinéa du I, les mots : « L. 532-12, L. 532-48 et L. 532-50 » sont remplacés par les mots : « et L. 532-12 » ;
 
-# 
+# 1126
 
 ### – le I est complété par un alinéa ainsi rédigé :
 
-# 
+# 1127
 
 ### « Les articles L. 532-48, L. 532-50 et L. 532-52 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 1128
 
 ### – après le 4° du II, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 1129
 
 ### « 5° Pour l’application de l’article L. 532-50, au premier alinéa, la référence : “L. 420-18” est remplacée par la référence : “L. 420-17” ;
 
-# 
+# 1130
 
 ### b) Au II de l’article L. 755-10, le 5° devient le 6°.
 
-# 
+# 1131
 
 ### 22° Aux articles L. 745-11, L. 755-11 et L. 765-11 :
 
-# 
+# 1132
 
 ### a) Le I est complété par les dispositions suivantes :
 
-# 
+# 1133
 
 ### « L’article L. 533-22 à l’exception de son II ainsi que les articles L. 533-22-2 et L. 533-22-4 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 1134
 
 ### b) Le II est complété par un alinéa ainsi rédigé :
 
-# 
+# 1135
 
 ### « 7° Au IV de l’article L. 533-22-2, les mots : “, nonobstant l’article L. 1331-2 du code du travail,” sont supprimés. » ;
 
-# 
+# 1136
 
 ### 23° Aux articles L. 745-11-3, L. 755-11-3 et L. 765-11-3 :
 
-# 
+# 1137
 
 ### a) Le tableau du I est complété par une ligne ainsi rédigée :
 
-# 
+# 1138
 
 « L. 544-7 à L. 544-9 Résultant de la loi n°      du       2018 »
 
-# 
+# 1139
 
 ### b) Au II :
 
-# 
+# 1140
 
 ### – le deuxième alinéa est précédé de la référence : « 1° » ;
 
-# 
+# 1141
 
 ### – après le 1°, il est inséré un alinéa ainsi rédigé :
 
-# 
+# 1142
 
 ### « 2° Pour l’application du II de l’article L. 544-7, toutes les occurrences des mots : “dans un État membre de l’Union européenne” sont remplacées par les mots : “en France” » ;
 
-# 
+# 1143
 
 ### 24° Aux articles L. 745-12 et L. 755-12 :
 
 <!-- p. 235 -->
 <!-- entete-page: – 235 – -->
 
-# 
+# 1144
 
 ### a) Au troisième alinéa, la référence à l’article L. 550-1 est remplacée par la référence à l’article L. 551-1 ;
 
-# 
+# 1145
 
 ### b) Au cinquième alinéa, la référence à l’article L. 550-5 est remplacée par la référence à l’article L. 551-5 ;
 
-# 
+# 1146
 
 ### 25° Aux articles L. 745-12, L. 755-12 et L. 765-12 :
 
-# 
+# 1147
 
 ### a)° Le deuxième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 1148
 
 ### « Les articles L. 551-1 et L. 551-3 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 1149
 
 ### b) Il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 1150
 
 ### « Les articles L. 552-1 à L. 552-7 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 1151
 
 ### 26° a) Aux articles L. 745-13, L. 755-13 et L. 765-13 :
 
-# 
+# 1152
 
 - à la deuxième ligne de chacun des articles L. 745-13 et L. 765-13 et à la septième ligne de l’article L. 765-13, les mots : « L. 562-1 à L. 562-14 » sont remplacés par les mots : » L. 562-1, L. 562-2, L. 562-4 à L. 562-15 » ;
 
-# 
+# 1153
 
 ### – au a du 1° du III, les mots : «, à l’exclusion de l’échange, de la location ou de la sous-location, saisonnière ou non, en nu ou en meublé, » sont supprimés ;
 
-# 
+# 1154
 
 ### b) Après la deuxième ligne de chacun des articles L. 745-13, L. 755-13 ainsi qu’après la septième ligne de l’article L. 765-13, les dispositions suivantes sont ajoutées :
 
-# 
+# 1155
 
 ### « L’article L. 562-3 est applicable dans sa rédaction résultant de la loi n° du » ;
 
-# 
+# 1156
 
 ### 27° Au I de l’article L. 765-13 :
 
-# 
+# 1157
 
 ### a) Le deuxième alinéa est remplacé par deux alinéas ainsi rédigés :
 
-# 
+# 1158
 
 « Les articles L. 561-2, L. 561-3, L. 561-7, L. 561-8, L. 561-10, L. 561-21, L. 561-22, L. 561-25, L. 561-31, L. 561-32, L. 561-36 à L. 561-36-2, L. 561-46 sont applicables dans leur rédaction résultant de la loi n° du ratifiant l’ordonnance n° 2016-1635
 
@@ -8322,226 +8322,226 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 ### du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme.
 
-# 
+# 1159
 
 « Les articles L. 561-2-1 à L. 561-2-2, L. 561-4-1 à L. 561-6, L. 561-8, L. 561-9-1, L. 561-10-1 à L. 561-13, L. 561-14-1 à L. 561-16, L. 561-18 à L. 561-20, L. 561-23, L. 561-24, L. 561-25-1 à L. 561-29-1, L. 561-30 à L. 561-30-2, L. 561-31-1, L. 561-33, L. 561-34, L. 561-36-3 à L. 561-41, L. 561-47 à L. 561-50 sont applicables dans leur rédaction résultant de l’ordonnance n° 2016-1635 du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme » ;
 
-# 
+# 1160
 
 ### b) Au quatrième alinéa, la référence : « L. 561-2 » est supprimée ;
 
-# 
+# 1161
 
 ### c) Le sixième alinéa est supprimé.
 
-# 
+# 1162
 
 ### 28° Aux articles L. 746-1, L. 756-1 et L. 766-1, le deuxième alinéa est remplacé par les dispositions suivantes :
 
-# 
+# 1163
 
 ### « L’article L. 611-3 est applicable dans sa rédaction résultant de la loi n° du .
 
-# 
+# 1164
 
 ### « L’article L. 611-4 est applicable dans sa rédaction résultant de l’ordonnance de l’ordonnance n° 2017-1107 du 22 juin 2017 » ;
 
-# 
+# 1165
 
 ### 29° Au I des articles L. 746-2, L. 756-2 et L. 766-2 :
 
-# 
+# 1166
 
 ### a) Au troisième alinéa, les mots : « Les articles L. 612-2 et L. 612-21 sont applicables dans leur » sont remplacés par les mots : « L’article L. 612-21 est applicable dans sa » ;
 
-# 
+# 1167
 
 ### b) Au quatrième alinéa, la référence : « L. 612-35-1 » est supprimée ;
 
-# 
+# 1168
 
 ### c) Il est ajouté un sixième alinéa ainsi rédigé :
 
-# 
+# 1169
 
 ### « Les articles L. 612-2 et L. 612-35-1 sont applicables dans leur rédaction résultant de la loi n°….. » ;
 
-# 
+# 1170
 
 ### 30° Aux articles L. 746-3, L. 756-3 et L. 766-3 :
 
-# 
+# 1171
 
 ### a) Au deuxième alinéa, les mots : « L. 613-30-3, » sont supprimés ;
 
-# 
+# 1172
 
 ### b) L’alinéa suivant est inséré après le deuxième alinéa :
 
-# 
+# 1173
 
 ### « Les articles L. 613-30-3 et L. 613-34 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
 <!-- p. 237 -->
 <!-- entete-page: – 237 – -->
 
-# 
+# 1174
 
 ### c) Au troisième alinéa, les mots : « Les articles L. 613-33-4 et L. 613-34 sont applicables dans leur » sont remplacés par les mots : « l’article L. 613-33-4 est applicable dans sa » ;
 
-# 
+# 1175
 
 ### d) Au douzième alinéa, les mots : « de l’article L. 613-34-1 » sont remplacés par les mots : « des articles L. 613-30-3 et L. 613-34-1 » ;
 
-# 
+# 1176
 
 ### 31° a)Aux articles L. 746-5, L. 756-5 et L. 766-5 :
 
-# 
+# 1177
 
 ### – au premier alinéa, les mots : « les I, II, III, IV, VII, VIII, IX de l’article L. 621-8, » sont remplacés par les mots : « L. 621-8 à l’exception de son V et de son VI, » ;
 
-# 
+# 1178
 
 ### – au troisième alinéa, les références : « L. 621-7, » et : « L. 621-9, » sont supprimées ;
 
-# 
+# 1179
 
 ### – l’alinéa suivant est inséré après le quatrième alinéa :
 
-# 
+# 1180
 
 ### « Les articles L. 621-7, L. 621-8, L. 621-8-1, L. 621-8-2, L. 621-9, L. 621-10 et L. 621-15 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 1181
 
 ### – le sixième alinéa est supprimé ;
 
-# 
+# 1182
 
 ### b) Le 3° du III des articles L. 746-5 et L. 756-5 est complété par un alinéa ainsi rédigé :
 
-# 
+# 1183
 
 ### « d) Les références aux certificats mutualistes mentionnées au premier alinéa du II de l’article L. 322-26-8 du code des assurances, ne sont pas applicables. »
 
 ### Article 73
 
-# 
+# 1
 
 ### I. – L’article L. 921-3 du code de commerce est ainsi rétabli :
 
-# 
+# 2
 
 « Art. L. 921-3. – Pour l’application de l’article L. 123-32, les mots : “les organismes gérant des régimes de protection sociale relevant du code de la sécurité sociale et du code rural et de la pêche maritime” sont remplacés par les mots : “les organismes gérant des régimes de protection sociale à Mayotte".
 
-# 
+# 3
 
 ### II. – Le I de l’article L. 950-1 du même code est ainsi modifié :
 
-# 
+# 4
 
 ### 1° Le 1° est complété par un alinéa ainsi rédigé :
 
 <!-- p. 238 -->
 <!-- entete-page: – 238 – -->
 
-# 
+# 5
 
 ### « Les articles L. 141-12, L. 141-18, L. 141-21 et L. 143-6 et L. 144-6 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 6
 
 ### 2° Au 2° :
 
-# 
+# 7
 
 ### a) Au premier alinéa, après les mots : « des articles » sont insérées les références : « L. 225-27-1, L. 225-79-2, » et après la référence : « L. 225-245-1, » sont insérées les références : « L.227-2, L.227-2-1, » ;
 
-# 
+# 8
 
 ### b) Les troisième et cinquième alinéas sont supprimés ;
 
-# 
+# 9
 
 c) Au sixième alinéa, les références : « L. 225-37-2 à L. 225-37-5 » sont remplacées par les références : « L. 225-37-2, L. 225-37-3, L. 225-37-5 », et les références : « L. 225-235, L. 226-10-1 » sont supprimées ;
 
-# 
+# 10
 
 ### d) Après le huitième alinéa, il est ajouté un alinéa ainsi rédigé :
 
-# 
+# 11
 
 « Les articles L. 225-7, L. 225-16, L. 225-26, L. 225-35, , L. 225-40 à L. 225-40-2, L. 225-42, L. 225-64, L. 225-73, L. 225-88 à L. 225-88-2, L. 225-90, L. 225-100, L. 225-115, L. 225-135, L. 225-136, L. 225-138, L. 225-146, L. 225-177, L. 225-197-1, L. 225-204, L. 225-209-2, L. 225-218, L. 225-231, L. 225-232, L. 225-235, L. 225-244, L. 226-6, L. 226-9, L. 226-10-1, L. 227-1, L. 227-2-1, L. 227-9-1, L. 228-1 à L. 228-6, L. 228-11, L. 228-15, L. 228-19, L. 228-98, L. 232-3, L. 232-19, L. 232-23 sont applicables dans leur rédaction résultant de la loi n° du        ; »
 
-# 
+# 12
 
 ### 3° Au 6° :
 
-# 
+# 13
 
 ### a) Le b est complété par un alinéa ainsi rédigé :
 
-# 
+# 14
 
 ### « Les articles L. 622-24 et L. 626-27 sont applicables dans leur rédaction résultant de la loi n° du ; »
 
-# 
+# 15
 
 ### b) Le c est complété par un alinéa ainsi rédigé :
 
-# 
+# 16
 
 ### « Les articles L. 631-7, L. 631-11 et L. 631-20-1 sont applicables dans leur rédaction résultant de la loi n° du » ;
 
-# 
+# 17
 
 ### c) Le d est remplacé par les dispositions suivantes :
 
-# 
+# 18
 
 ### « d) Au titre IV :
 
-# 
+# 19
 
 ### « – le chapitre préliminaire ;
 
 <!-- p. 239 -->
 <!-- entete-page: – 239 – -->
 
-# 
+# 20
 
 ### « – le chapitre Ier, à l’exclusion de la dernière phrase du premier alinéa du II de l’article L. 641-1 qui est applicable dans sa rédaction résultant de la loi n° du ;
 
-# 
+# 21
 
 ### « – le chapitre II, à l’exclusion de l’article L. 642-7 qui est applicable dans sa rédaction résultant de la loi n° du ;
 
-# 
+# 22
 
 ### « – le chapitre III ;
 
-# 
+# 23
 
 ### « – le chapitre IV, à l’exclusion des articles L. 644-2 et L. 644-5 qui sont applicables dans leur rédaction résultant de la loi n° du ;
 
-# 
+# 24
 
 « – le chapitre V dans sa rédaction résultant de l’ordonnance n° 2014-1088 du 26 septembre 2014 complétant l’ordonnance n° 2014-326 du 12 mars 2014 portant réforme de la prévention des difficultés des entreprises et des procédures collectives, à l’exception de l’article L. 645-4 qui est applicable dans sa rédaction résultant de l’ordonnance n° 2016-727 du 2 juin 2016 relative à la désignation en justice, à titre habituel, des huissiers de justice et des commissaires-priseurs judiciaires en qualité de liquidateur ou d’assistant du juge commis dans certaines procédures prévues au titre IV du livre VI du code de commerce, des articles L. 645-1, L. 645-3 et L. 645-9 qui sont applicables dans leur rédaction issue de la loi n°        du         et de l’article L. 645-11 qui est applicable dans sa rédaction résultant de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle ; ».
 
-# 
+# 25
 
 ### III. – Dans le tableau du 2° du II du même article L. 950-1 :
 
-# 
+# 26
 
 ### 1° Au chapitre III :
 
-# 
+# 27
 
 ### a) La deuxième ligne est remplacée par trois lignes ainsi rédigées :
 
-# 
+# 28
 
 ### «
 
@@ -8555,14 +8555,14 @@ c) Au sixième alinéa, les références : « L. 225-37-2 à L. 225-37-5 » sont
 
 ### »
 
-# 
+# 29
 
 ### b) La sixième ligne est remplacée par trois lignes ainsi rédigées :
 
 <!-- p. 240 -->
 <!-- entete-page: – 240 – -->
 
-# 
+# 30
 
 ### «
 
@@ -8576,15 +8576,15 @@ c) Au sixième alinéa, les références : « L. 225-37-2 à L. 225-37-5 » sont
 
 ### »
 
-# 
+# 31
 
 ### 2° Au chapitre IV :
 
-# 
+# 32
 
 ### a) La première ligne est remplacée par deux lignes ainsi rédigées :
 
-# 
+# 33
 
 ### «
 
@@ -8596,11 +8596,11 @@ c) Au sixième alinéa, les références : « L. 225-37-2 à L. 225-37-5 » sont
 
 ### »
 
-# 
+# 34
 
 ### b) La septième ligne est remplacée par deux lignes ainsi rédigées :
 
-# 
+# 35
 
 ### «
 
@@ -8613,7 +8613,7 @@ c) Au sixième alinéa, les références : « L. 225-37-2 à L. 225-37-5 » sont
 
 ### »
 
-# 
+# 36
 
 ### IV. – Les dispositions du XXXII de l’article 9 et du II des articles 15, 18 et 19 de la présente loi sont applicables dans les îles Wallis et Futuna.
 

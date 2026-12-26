@@ -56,7 +56,7 @@ errata: []
 
 ###### Principaux opérateurs :
 
- Musée du Louvre  Opéra national de Paris  Centre national d’art et de culture – Georges Pompidou
+• Musée du Louvre • Opéra national de Paris • Centre national d’art et de culture – Georges Pompidou
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
@@ -98,11 +98,11 @@ Ainsi, à périmètre courant, le total des crédits budgétaires en CP (SCSP + 
 
 Plusieurs projets d’aménagement méritent une attention particulière en raison des investissements significatifs qu’ils nécessiteront à court terme. Pour ne citer que les plus représentatifs d’entre eux :
 
-######  Le déménagement des bureaux et réserves du Centre National des Arts
+###### • Le déménagement des bureaux et réserves du Centre National des Arts
 
 Plastiques (CNAP) sur un site unique à Pantin (P-131), dont la réalisation est prévue pour 2017-2022, fait actuellement l’objet d’études. Le coût global de l’opération, estimé à 56,9 M€1, comprend l’acquisition du foncier pour 13,5 M€ TTC. Les crédits restant à mobiliser après 2017 s’élèvent à 43,45 M€ en AE et en CP.
 
- La reconversion des ateliers Berthier en cité du théâtre (P-131), dont la
+• La reconversion des ateliers Berthier en cité du théâtre (P-131), dont la
 
 réalisation est prévue pour 2017-2022, fait actuellement l’objet d’études. Le coût global de l’opération est estimé à 86 M€2. Les crédits restant à mobiliser après 2017 s’élèvent à 84,4 M€ en AE et 85 M€ en CP.
 
@@ -117,19 +117,19 @@ Le projet de loi de finances pour 2018 prévoit 27 M€ en AE et 7 M€ en CP n�
 
 Le projet Ateliers Berthier / Bastille, en tant qu’offre culturelle nouvelle, est sans doute davantage susceptible de connaître des dérapages financiers que les opérations qui consistent à remettre à niveau des équipements existants. Il devra donc faire l’objet d’une attention particulière.
 
- La phase II du schéma directeur de rénovation de l’établissement public
+• La phase II du schéma directeur de rénovation de l’établissement public
 
 du château de Fontainebleau (P-175), dont la réalisation est prévue pour 2015-2023, fait actuellement l’objet d’études. Le coût global de l’opération est estimé à 88,10 M€3. Les crédits restant à mobiliser après 2017 s’élèvent à 59,2 M€ en AE et 62,26 M€ en CP4.
 
- Le schéma directeur immobilier de l’EP de Versailles (phase 2 sur 2011-
+• Le schéma directeur immobilier de l’EP de Versailles (phase 2 sur 2011-
 
 2021, puis phase 3 – P-175), dont la réalisation est prévue pour 2011-2024, fait également l’objet d’études. Le coût global de l’opération est estimé à 192 M€5. Les crédits restant à mobiliser après 2017 s’élèvent à 71,86 M€ en AE et 79,93 M€ en CP.
 
-######  La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
+###### • La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
 
 de France (BnF) (P-334/175), dont la réalisation est prévue pour 2007-2021) est en cours de chantier. Le coût global de l’opération est estimé à 233,21 M€6. Les crédits restant à mobiliser après 2017 s’élèvent à 168,35 M€ en AE et 166,84 M€ en CP.
 
-######  Le schéma directeur de restauration et d’aménagement (SDRA) du
+###### • Le schéma directeur de restauration et d’aménagement (SDRA) du
 
 Grand-Palais (P-175/186), dont la réalisation est prévue pour 2020-2024, est en cours de chantier. Le coût global de l’opération est désormais estimé à 488 M€7. Nouveau grand chantier culturel, la restauration et le réaménagement du Grand Palais des Champs-Élysées n’en restent pas moins assujettis aux risques qui pèsent sur ce type d’opération (dérives des coûts et des délais) et qui appellent une vigilance rigoureuse des parties prenantes aux fins d’éviter qu’en soit affecté l’équilibre économique général, ce dont l’État aurait en dernier ressort à supporter les conséquences.
 
@@ -170,15 +170,15 @@ En 2017, aucun complément de trésorerie n’a été versé à l’INRAP. Cepen
 <!-- p. 11 -->
 <!-- entete-page: MISSION CULTURE 11 -->
 
- une SCSP de 79 M€ (88 M€ en 2016) : une subvention de
+• une SCSP de 79 M€ (88 M€ en 2016) : une subvention de
 
 fonctionnement notifiée initialement à hauteur de 76,5 M€ + un complément en gestion de 2,5 M€ pour couvrir des missions nouvelles (conservation du mobilier archéologique de l’État et intervention en milieu maritime) ;
 
- une dotation en fonds propres de 18 M€ (1,5 M€ en 2016) : à la dotation
+• une dotation en fonds propres de 18 M€ (1,5 M€ en 2016) : à la dotation
 
 initiale de 1,5 M€ se sont ajoutés en cours de gestion 16,5 M€ destinés à apurer intégralement la dette que l’INRAP avait contractée auprès de l’Agence France Trésor (AFT)
 
- des crédits d’intervention à hauteur de 33 M€ (idem en 2016, au titre de
+• des crédits d’intervention à hauteur de 33 M€ (idem en 2016, au titre de
 
 la subvention au FNAP).
 
@@ -481,15 +481,15 @@ Concernant la seconde réserve, le CBCM relève que la méthode retenue pour la 
 
 Sur le programme 175 – Patrimoines, les réserves résultaient des risques d’impasse évoqués par le RPROG, à hauteur de 27,35 M€ en AE=CP :
 
- la compensation des pertes de recettes liées à la baisse de fréquentation
+• la compensation des pertes de recettes liées à la baisse de fréquentation
 
 des musées et monuments, chiffrée au premier trimestre à 25 000 000 € ;
 
- le surcoût de 350 000 € pour la contribution du P-175 au fonctionnement
+• le surcoût de 350 000 € pour la contribution du P-175 au fonctionnement
 
 du groupement d’intérêt public relatif à la commémoration de la première guerre mondiale ;
 
- une provision de 2 000 000 € en prévision d’une cérémonie de
+• une provision de 2 000 000 € en prévision d’une cérémonie de
 
 panthéonisation.
 
@@ -568,11 +568,11 @@ Source : MC – Retraitement Cour des comptes
 
 La réserve de précaution du programme 131, d’un montant de 46,84 M€ en AE et de 45,36 M€ en CP, se décomposait de la manière suivante :
 
-######  7 246 520 € en AE et 7 502 520 € en CP constituaient la réserve de
+###### • 7 246 520 € en AE et 7 502 520 € en CP constituaient la réserve de
 
 précaution relative aux opérateurs du programme ; le gel par opérateur avait été calculé conformément aux dispositions de la circulaire du 23 décembre 2016 (NOR : ECFB1634396C), qui prévoyait un taux pondéré prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 8 % pour le reste de la subvention) ; comme en 2016, la subvention de l’Opéra national de Paris a été exclue de l’assiette de calcul du gel du programme ;
 
-######  39 596 978 € en AE et 37 855 650 € en CP portaient sur les crédits hors
+###### • 39 596 978 € en AE et 37 855 650 € en CP portaient sur les crédits hors
 
 opérateurs ; le taux de mise en réserve appliqué de manière homogène était le taux réglementaire de 8%.
 
@@ -591,11 +591,11 @@ Conformément à la pratique observée les années précédentes, l’Opéra nat
 
 La réserve de précaution du programme 175, d’un montant de 60,44 M€ en AE et 55,19 M€ en CP, se décomposait de la manière suivante :
 
-######  22 443 239 € en AE et 20 855 624 € en CP portaient sur les opérateurs ;
+###### • 22 443 239 € en AE et 20 855 624 € en CP portaient sur les opérateurs ;
 
 le gel par opérateur a été calculé conformément aux dispositions de la circulaire du 23 décembre 2016 (NOR : ECFB1634396C), qui prévoyait un taux pondéré prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 8 % pour le reste de la subvention) ;
 
-######  37 993 659 € en AE et 34 339 385 € en CP portaient sur les crédits hors
+###### • 37 993 659 € en AE et 34 339 385 € en CP portaient sur les crédits hors
 
 opérateurs ; le taux de mise en réserve appliqué de manière homogène était le taux réglementaire de 8%.
 
@@ -616,11 +616,11 @@ La réserve résiduelle du programme 175 était de 0 € en fin de gestion.
 
 La réserve de précaution du programme 224, d’un montant de 41,16 M€ en AE et 38,54 M€ en CP, se répartissait de la manière suivante :
 
- 37,68 M€ en AE et 35,06 M€ en CP pour les crédits hors titre 2, dont
+• 37,68 M€ en AE et 35,06 M€ en CP pour les crédits hors titre 2, dont
 
 5,9 M€ en AE=CP pour la réserve de précaution des opérateurs du programme. 31,78 M€ en AE et 29,16 M€ en CP constituaient la réserve de précaution hors crédits opérateurs ;
 
- 3,48 M€ en AE=CP sur le titre 2, dont 1,06 M€ de contributions au CAS
+• 3,48 M€ en AE=CP sur le titre 2, dont 1,06 M€ de contributions au CAS
 
 « Pensions ».
 
@@ -737,14 +737,14 @@ Selon le ministère de la culture et de la communication, pour les programmes 17
 
 3 877 € en AE=CP ont été annulés sur la mission Culture en loi de finances rectificative de fin d’année, qui se répartissent de la façon suivante selon les programmes :
 
- 17 215 € ouverts sur le programme 131 Création ;
+• 17 215 € ouverts sur le programme 131 Création ;
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION CULTURE 37 -->
 
- 16 908 € ouverts sur le programme Patrimoine ;
+• 16 908 € ouverts sur le programme Patrimoine ;
 
- -38 000 € annulés sur le programme Transmission des savoirs et
+• -38 000 € annulés sur le programme Transmission des savoirs et
 
 démocratisation culturelle.
 
@@ -756,18 +756,18 @@ Sous réserve des corrections qui pourraient encore être apportées, les report
 
 Sur le programme 131 - Création, les reports de 2017 vers 2018 s’élèvent, à ce stade et à titre prévisionnel, à 11,86 M€ en AE et 162 028 € en CP et se décomposent de la manière suivante :
 
- 9,6 M€ en AE et 162 028 en CP au titre de reports frictionnels non totalement stabilisés ;  2,25 M€ en AE au titre des reports d’AENE.
+• 9,6 M€ en AE et 162 028 en CP au titre de reports frictionnels non totalement stabilisés ; • 2,25 M€ en AE au titre des reports d’AENE.
 
 Sur le programme 175 – Patrimoines, les reports de 2017 vers 2018 s’élèvent, à ce stade et à titre prévisionnel, à 63,35 M€ en AE et 12,96 M€ en CP et se décomposent de la manière suivante :
 
- 8,06 M€ en AE et 12,05 M€ en CP au titre de reports de fonds de concours reçus mais non versés en 2017 ;  54,21 M€ en AE au titre des reports d’AENE ;  1 895 € en AE=CP au titre des attributions de produits ouverts en 2017 mais non versés en 2016 ;  1,08 M€ en AE et 890 897 € en CP au titre de reports frictionnels non totalement stabilisés
+• 8,06 M€ en AE et 12,05 M€ en CP au titre de reports de fonds de concours reçus mais non versés en 2017 ; • 54,21 M€ en AE au titre des reports d’AENE ; • 1 895 € en AE=CP au titre des attributions de produits ouverts en 2017 mais non versés en 2016 ; • 1,08 M€ en AE et 890 897 € en CP au titre de reports frictionnels non totalement stabilisés
 
 Sur le programme 224 – Transmission des savoirs et démocratisation de la culture, les reports de 2017 vers 2018 s’élèvent, à ce stade et à titre prévisionnel, à 2,42 M€ en AE et 2,8 M€ en CP et se décomposent de la manière suivante :
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
- 1,12 M€ en AE=CP au titre de reports de fonds de concours reçus mais non versés en 2017 ;  567 799 € en AE au titre des reports d’AENE ;  12 871 € en AE=CP au titre des attributions de produits ouverts en 2017 mais non versés en 2016 ;  726 743 € en AE et 1,68 M€ en CP au titre de reports frictionnels non totalement stabilisés
+• 1,12 M€ en AE=CP au titre de reports de fonds de concours reçus mais non versés en 2017 ; • 567 799 € en AE au titre des reports d’AENE ; • 12 871 € en AE=CP au titre des attributions de produits ouverts en 2017 mais non versés en 2016 ; • 726 743 € en AE et 1,68 M€ en CP au titre de reports frictionnels non totalement stabilisés
 
 ### 1.3 L’évolution de la dépense
 
@@ -946,15 +946,15 @@ L’immense majorité des RAP (85,13 % en 2017 ; 84,18 % en 2016, 81 % en 2015) 
 
 D’après le PAP 2018, la prévision de consommation de CP en 2018 sur AE engagées antérieurement s’élève à 227,78 M€, soit 25 % des CP demandées en PLF 2018, dont notamment :
 
- 155 M€ (68 %) afin de financer des opérations d’investissement menées
+• 155 M€ (68 %) afin de financer des opérations d’investissement menées
 
 en DRAC au bénéfice des monuments historiques, des musées territoriaux ou du patrimoine archivistique et archéologique ;
 
- 44,77 M€ (20 %) sont consacrés aux crédits centraux alloués notamment
+• 44,77 M€ (20 %) sont consacrés aux crédits centraux alloués notamment
 
 à la restauration des monuments historiques (23 M€) et aux grands projets d’investissement engagés sur le programme Patrimoines, tels que la plate-forme d’archivage électronique VITAM (1,2 M€), le projet Cluny IV (3,2 M€) et le site des archives nationales de Paris (2,9 M€) ;
 
- 28 M€ (12 %) sont consacrés notamment aux schémas directeurs de
+• 28 M€ (12 %) sont consacrés notamment aux schémas directeurs de
 
 Versailles (6,9 M€), du Grand Palais (5,3 M€) et de Fontainebleau (2,8 M€).
 
@@ -1042,7 +1042,7 @@ Le ministère précise qu’à la différence de la LFI 2016 (construite à part
 
 Au sein de la mission Culture, les mesures nouvelles figurant en LFI 2017 se décomposent de la manière suivante :
 
-######  + 121 M€ (contre + 23 M€ en 2016) sur le P-224, dont :
+###### • + 121 M€ (contre + 23 M€ en 2016) sur le P-224, dont :
 
 - 55 M€ portés au titre du fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) ;
 
@@ -1050,7 +1050,7 @@ Au sein de la mission Culture, les mesures nouvelles figurant en LFI 2017 se dé
 
 - Le reliquat de mesures nouvelles concerne principalement des opérations ou des dispositifs en matière d’investissement non prévus dans la trajectoire triennale (ex : plan de rénovation des logements de fonction, investissements en matière de systèmes d’information, etc.).
 
-######  + 47 M€ en CP (contre + 15 M€ en 2016) sur le P-131, dont :
+###### • + 47 M€ en CP (contre + 15 M€ en 2016) sur le P-131, dont :
 
 - 25 M€ pour le plan en faveur du spectacle vivant (émergence de la jeune création, de nouvelles esthétiques et de « tiers lieux », consolidation des marges artistiques des structures labellisées et des opérateurs du spectacle vivant) ;
 
@@ -1060,7 +1060,7 @@ Au sein de la mission Culture, les mesures nouvelles figurant en LFI 2017 se dé
 
 - 6 M€ au titre de la mise en œuvre du plan de rénovation des structures de la création réparties sur le territoire.
 
-######  + 35 M€ (contre + 8 M€ en 2016) sur le P-175, dont :
+###### • + 35 M€ (contre + 8 M€ en 2016) sur le P-175, dont :
 
 - 5 M€ finançant le lancement d’investissements améliorant les équipements archivistiques ;
 
@@ -1193,15 +1193,15 @@ L’écart entre schéma d’emploi prévisionnel (0 ETP valorisé à + 40 ETPT)
 
 ###### Le schéma d’emplois prévu en LFI 2017 s’établit à un solde nul de 0 ETP (valorisé à + 40 ETPT) :
 
- 15 créations d’ETP d’enseignants chercheurs (auxquels s’ajoutent
+• 15 créations d’ETP d’enseignants chercheurs (auxquels s’ajoutent
 
 +15 ETP par transfert du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche) ;
 
- 7 emplois créés au musée Picasso-Paris pour renforcer les moyens de
+• 7 emplois créés au musée Picasso-Paris pour renforcer les moyens de
 
 surveillance ;
 
- 22 emplois administratifs supprimés au titre de l’effort de maîtrise des
+• 22 emplois administratifs supprimés au titre de l’effort de maîtrise des
 
 effectifs dans la fonction publique.
 
@@ -1404,11 +1404,11 @@ Source : CHORUS INF-BUD 40 – Retraitement Cour des comptes
 
 Plusieurs projets d’aménagement méritent une attention particulière en raison des investissements significatifs qu’ils nécessiteront à court terme. Pour ne citer que quelques un d’entre eux :
 
-######  Le déménagement des bureaux et réserves du Centre National des Arts
+###### • Le déménagement des bureaux et réserves du Centre National des Arts
 
 Plastiques (CNAP) sur un site unique à Pantin (P-131), dont la réalisation est prévue pour 2017-2022, fait actuellement l’objet d’études. Le coût global de l’opération, estimé à 56,9 M€23, comprend l’acquisition du foncier pour 13,5 M€ TTC. Les crédits restant à mobiliser après 2017 s’élèvent à 43,45 M€ en AE et en CP.
 
- La reconversion des ateliers Berthier en cité du théâtre (P-131), dont la
+• La reconversion des ateliers Berthier en cité du théâtre (P-131), dont la
 
 réalisation est prévue pour 2017-2022, fait actuellement l’objet d’études. Le coût global de l’opération est estimé à 86 M€24. Les crédits restant à mobiliser après 2017 s’élèvent à 84,4 M€ en AE et 85 M€ en CP.
 
@@ -1418,7 +1418,7 @@ Le projet de loi de finances pour 2018 prévoit 27 M€ en AE et 7 M€ en CP n�
 
 Le projet Ateliers Berthier / Bastille, en tant qu’offre culturelle nouvelle, est sans doute davantage susceptible de connaître des dérapages financiers que les opérations qui consistent à remettre à niveau des équipements existants. Il devra donc faire l’objet d’une attention particulière.
 
- La phase II du schéma directeur de rénovation de l’établissement public
+• La phase II du schéma directeur de rénovation de l’établissement public
 
 du château de Fontainebleau (P-175), dont la réalisation est prévue pour 2015-2023, fait actuellement l’objet d’études. Le coût global de l’opération est estimé à 88,10 M€25. Les crédits restant à mobiliser après 2017 s’élèvent à 59,2 M€ en AE et 62,26 M€ en CP26.
 
@@ -1427,33 +1427,33 @@ du château de Fontainebleau (P-175), dont la réalisation est prévue pour 2015
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
- Le schéma directeur immobilier de l’EP de Versailles (phase 2 sur 2011-
+• Le schéma directeur immobilier de l’EP de Versailles (phase 2 sur 2011-
 
 2021, puis phase 3 – P-175), dont la réalisation est prévue pour 2011-2024, fait également l’objet d’études. Le coût global de l’opération est estimé à 192 M€27. Les crédits restant à mobiliser après 2017 s’élèvent à 71,86 M€ en AE et 79,93 M€ en CP.
 
-######  La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
+###### • La réhabilitation du Quadrilatère Richelieu de la Bibliothèque nationale
 
 de France (BnF) (P-334/175), dont la réalisation est prévue pour 2007-2021) est en cours de chantier. Le coût global de l’opération est estimé à 233,21 M€28. Les crédits restant à mobiliser après 2017 s’élèvent à 168,35 M€ en AE et 166,84 M€ en CP.
 
-######  Le schéma directeur de restauration et d’aménagement (SDRA) du
+###### • Le schéma directeur de restauration et d’aménagement (SDRA) du
 
 Grand-Palais (P-175/186), dont la réalisation est prévue pour 2020-2024, est en cours de chantier. Le coût global de l’opération est désormais estimé à 488 M€29.
 
 À la suite de la conférence de presse tenue par la ministre de la Culture, le 12 février 2018, l’estimation du projet de restauration et de réaménagement intégral du Grand Palais, s’élève à 488 M€. Les détails du montage financier sont les suivants :
 
- Subventions du ministère de la Culture : 128 M€
+• Subventions du ministère de la Culture : 128 M€
 
- Subvention du Grand Plan d’investissement (PIA 3) : 160 M€
+• Subvention du Grand Plan d’investissement (PIA 3) : 160 M€
 
- Emprunt de la RMN-GP, garanti par l’État : 150 M€
+• Emprunt de la RMN-GP, garanti par l’État : 150 M€
 
- Mécénat de Chanel : 25 M€
+• Mécénat de Chanel : 25 M€
 
- Subvention du ministère de l’Intérieur (travaux de rénovation du
+• Subvention du ministère de l’Intérieur (travaux de rénovation du
 
 commissariat) : 22 M€
 
-######  Partenariats pour la nouvelle muséographie d’Universcience : 3 M€
+###### • Partenariats pour la nouvelle muséographie d’Universcience : 3 M€
 
 [^25]: 25 Part MC (hors part EP) : 88,1 M€ 26 Pour mémoire, les travaux de la phase I ont déjà été engagés et doivent s’achever en 2018. 27 Part MC (hors part EP) : 107,96 M€ 28 Part MC (hors part EP) : 183,74 M€ 29 Part MC (hors part EP) : 128 M€
 
@@ -1566,44 +1566,44 @@ Source : MC – Retraitement Cour des Comptes
 
 « La redevance d'archéologie préventive, affectée à l'INRAP jusqu'en 2015 a été rebudgétisée à l'occasion du PLF 2016. De fait, le tableau à périmètre constant est retraité :
 
- en 2017 de la SCSP (79 M€), de la dotation en fonds propres
+• en 2017 de la SCSP (79 M€), de la dotation en fonds propres
 
 (18 M€) et des crédits d'intervention (33 M€) versés à l'INRAP ;
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
- en 2016 de la SCSP (88 M€) et de la dotation en fonds propres
+• en 2016 de la SCSP (88 M€) et de la dotation en fonds propres
 
 (1,5 M€) versées à l'INRAP;
 
- en 2015 de la taxe affectée collecté par l'INRAP (75 M€).
+• en 2015 de la taxe affectée collecté par l'INRAP (75 M€).
 
 L'ouverture de la Cité de la Musique-Philharmonie de Paris en 2015 a engendré un rebasage de la SCSP à partir de 2016, ainsi qu'une fluctuation de la dotation en fonds propres. Le tableau à périmètre constant est en conséquence retraité :
 
- en 2017 de la SCSP versée (33,6 M€) et de la dotation en fonds propres
+• en 2017 de la SCSP versée (33,6 M€) et de la dotation en fonds propres
 
 (4,1 M€) ;
 
- en 2016 de la SCSP versée (34,2 M€) et de la dotation en fonds propres
+• en 2016 de la SCSP versée (34,2 M€) et de la dotation en fonds propres
 
 (3,8 M€) ;
 
- en 2015 de la SCSP versée (23,5 M€) et de la dotation en fonds propres
+• en 2015 de la SCSP versée (23,5 M€) et de la dotation en fonds propres
 
 (6,2 M€).
 
 Les travaux de l'Opéra-Comique intervenus courant 2016 ont engendré une diminution ponctuelle de la SCSP cette année, ainsi qu'une fluctuation de la dotation en fonds propres. Dès lors, le tableau à périmètre constant est retraité :
 
- en 2017 de la SCSP versée (11,7 M€) et de la dotation en fonds propres
+• en 2017 de la SCSP versée (11,7 M€) et de la dotation en fonds propres
 
 (3 M€) ;
 
- en 2016 de la SCSP versée (6,6 M€) et de la dotation en fonds propres
+• en 2016 de la SCSP versée (6,6 M€) et de la dotation en fonds propres
 
 (10,1 M€) ;
 
- en 2015 de la SCSP versée (10,6 M€) et de la dotation en fonds propres
+• en 2015 de la SCSP versée (10,6 M€) et de la dotation en fonds propres
 
 (5,3 M€). »
 
@@ -1630,15 +1630,15 @@ Depuis 2016, la redevance d’archéologie préventive (RAP) est entièrement re
 
 En 2017, aucun complément de trésorerie n’a été versé à l’INRAP. Cependant, ce dernier a bénéficié de 130 M€ de subventions du ministère de la Culture (contre 122 M€ en 2016), décomposées comme suit :
 
- une SCSP de 79 M€ (88 M€ en 2016) : une subvention de
+• une SCSP de 79 M€ (88 M€ en 2016) : une subvention de
 
 fonctionnement notifiée initialement à hauteur de 76,5 M€ + un complément en gestion de 2,5 M€ pour couvrir des missions nouvelles (conservation du mobilier archéologique de l’État et intervention en milieu maritime) ;
 
- une dotation en fonds propres de 18 M€ (1,5 M€ en 2016) : à la dotation
+• une dotation en fonds propres de 18 M€ (1,5 M€ en 2016) : à la dotation
 
 initiale de 1,5 M€ se sont ajoutés en cours de gestion 16,5 M€ destinés à apurer intégralement la dette que l’INRAP avait contractée auprès de l’Agence France Trésor (AFT)
 
- des crédits d’intervention à hauteur de 33 M€ (idem en 2016, au titre de
+• des crédits d’intervention à hauteur de 33 M€ (idem en 2016, au titre de
 
 la subvention au FNAP).
 
@@ -1649,11 +1649,11 @@ En plus des subventions du MC mentionnées ci-dessus, l’encaissement du crédi
 
 Selon le ministère de la Culture, en 2018, l’INRAP bénéficiera de 79,7 M€ de subvention de fonctionnement en notification initiale, ventilée comme suit :
 
- 72 M€ en remplacement de l’affectation du produit de la redevance d’archéologie préventive (RAP), budgétisée en 2016. Elle est destinée à la réalisation de l’ensemble des activités non concurrentielles de l’établissement et, en priorité, à la réalisation des diagnostics ;
+• 72 M€ en remplacement de l’affectation du produit de la redevance d’archéologie préventive (RAP), budgétisée en 2016. Elle est destinée à la réalisation de l’ensemble des activités non concurrentielles de l’établissement et, en priorité, à la réalisation des diagnostics ;
 
- 7,2 M€ au titre de la compensation des charges de service public qui incombent à l’établissement dans le secteur concurrentiel ;
+• 7,2 M€ au titre de la compensation des charges de service public qui incombent à l’établissement dans le secteur concurrentiel ;
 
- 0,5 M€ de subvention de fonctionnement à des fins de recherche.
+• 0,5 M€ de subvention de fonctionnement à des fins de recherche.
 
 S’y ajoutera une subvention d’investissement courant, à hauteur de 1,5 M€.
 
@@ -1916,7 +1916,7 @@ Sur les six recommandations formulées au titre de la gestion 2016, cinq n’ont
 
 Pour mémoire, le 19 juillet 2017, le Premier président de la Cour des comptes a adressé au ministre de l’action et des comptes publics un référé 2017-2207 relatif aux recommandations des notes d’exécution budgétaire, susceptibles d’être mises en œuvre dans la prochaine loi de finances, reprenant 50 recommandations issues des NEB, dont quatre relevant de la mission Culture. La réponse du ministre, en date du 27 octobre 2017, et l’analyse de la Cour sont décrites ci-dessous.
 
- Cesser la pratique consistant à appliquer la réserve de précaution sur les
+• Cesser la pratique consistant à appliquer la réserve de précaution sur les
 
 bourses sur critères sociaux ainsi que sur les loyers budgétaires, dépenses inéluctables. La Cour relève que, sur ce sujet, depuis au moins quatre exercices, ni ses recommandations, ni les observations du CBCM, ne sont suivies d’effet.
 
@@ -1924,7 +1924,7 @@ Réponse du ministre : L’imputation de la réserve de précaution du ministèr
 
 Analyse de la Cour : La baisse du taux de mise en réserve de 8 % à 3 % des crédits hors dépenses de personnel est sans lien avec l’objet du gel correspondant à une dépense obligatoire. La recommandation (dont l’année de première publication est 2013) de ne pas faire porter le gel sur des dépenses obligatoires reste pertinente.
 
- Consolider la programmation pluriannuelle des investissements du
+• Consolider la programmation pluriannuelle des investissements du
 
 ministère et les plans de financement qui leur sont associés et, dans ce cadre :
 
@@ -1941,7 +1941,7 @@ Analyse de la Cour : La réponse ne peut être considérée comme satisfaisante,
 
 Cette recommandation, dont l’année de première publication est 2014, doit être réexaminée dans le cadre de la NEB 2017.
 
- Ajuster le plafond d’emplois opérateurs autorisé au plafond réellement
+• Ajuster le plafond d’emplois opérateurs autorisé au plafond réellement
 
 exécuté.
 
@@ -1951,7 +1951,7 @@ Analyse de la Cour : Le plafond d’emplois n’est donc pas ajusté. La recomma
 
 Année de première publication : 2015
 
- Doter le secrétaire général d’outils de pilotage des effectifs et de la masse
+• Doter le secrétaire général d’outils de pilotage des effectifs et de la masse
 
 salariale des opérateurs, lui permettant de disposer d’un reporting régulier.
 
@@ -2138,36 +2138,36 @@ Les crédits consacrés aux opérateurs nationaux du spectacle vivant (catégori
 
 Cette augmentation globale des subventions pour charges de service public par rapport à 2016 permet de :
 
- financer la mise en œuvre des mesures de sécurité renforcées prises à la
+• financer la mise en œuvre des mesures de sécurité renforcées prises à la
 
 suite des attentats de novembre 2015 ;
 
- soutenir la réouverture de l’Opéra-Comique à l’issue de l’important
+• soutenir la réouverture de l’Opéra-Comique à l’issue de l’important
 
 programme de rénovation dont il a fait l’objet (rebasage de sa subvention à hauteur de 4 M€ et octroi de 0,2 M€ supplémentaire pour l’allongement de la durée de la saison et l’augmentation du nombre de représentations) ;
 
- soutenir la consolidation des marges artistiques des opérateurs tels que
+• soutenir la consolidation des marges artistiques des opérateurs tels que
 
 l’Odéon, le CNV et l’ONP, qui font face à un accroissement structurel de leurs charges.
 
 Les crédits d’investissement (titre 5), d’un montant de 22 M€ en AE et 15,05 M€ en CP, sont destinés à la poursuite de chantiers engagés et le lancement d’opérations prioritaires :
 
- 1,6 M€ en AE et 3,07 M€ financent la clôture de l’opération de grande
+• 1,6 M€ en AE et 3,07 M€ financent la clôture de l’opération de grande
 
 envergure pour la rénovation et la modernisation du Théâtre national de Chaillot (rénovation des salles Villars et Gémier, amélioration de l’accessibilité du public et des personnels, réalisation d’une nouvelle desserte pour les décors) ;
 
- 5 M€ en AE et 2 M€ en CP sont mobilisés pour permettre le lancement
+• 5 M€ en AE et 2 M€ en CP sont mobilisés pour permettre le lancement
 
 des différentes études relatives au Projet Berthier visant à la création d’une Cité du théâtre sur le site de la ZAC de Clichy-Batignolles, et regroupant des acteurs clefs du secteur dont la Comédie-Française, le Théâtre national de l’Odéon et le Conservatoire national supérieur d’art dramatique ;
 
 <!-- p. 93 -->
 <!-- entete-page: MISSION CULTURE 93 -->
 
- 7,8 M€ en AE et 5 M€ en CP sont destinés à la poursuite des travaux
+• 7,8 M€ en AE et 5 M€ en CP sont destinés à la poursuite des travaux
 
 relatifs à la mise aux normes d’accessibilité, de sécurité et de fonctionnalité des bâtiments du spectacle vivant relevant de la responsabilité de l’État ; il convient de préciser que 3 M€ en AE et 1,3 M€ en CP sont dédiés à la première tranche des travaux de rénovation des façades du CND, et que 1,35 M€ en AE et 0,42 M€ en CP sont consacrés à la participation du programme « création » aux travaux de désamiantage de l’IRCAM.
 
- enfin, l’entretien des autres bâtiments (notamment le désamiantage et
+• enfin, l’entretien des autres bâtiments (notamment le désamiantage et
 
 l’extension des ateliers de la Comédie Française à Sarcelles, les équipements scéniques et de sécurité de l’Odéon et du TNS, ou encore l’aménagement du grand plateau du Théâtre national de la Colline) mobilise 3,22 M€ en AE et 3,26 M€ en CP.
 
@@ -2214,26 +2214,26 @@ L’impulsion donnée par le gouvernement aux politiques de démocratisation cul
 
 Les crédits consacrés au soutien aux établissements d’enseignement supérieur et à l’insertion professionnelle (action 1) s’élèvent en PLF 2017 à 265 M€ en AE et 276 M€ en CP, soit une évolution de -14 M€ en AE et +13 M€ en CP par rapport à la loi de finances pour 2016. La baisse en AE découle de l’avancement des échéanciers d’investissement (inscription en PLF 2016 de 25 M€ en AE destinés à l’école d’architecture de Marseille). Les crédits supplémentaires obtenus en 2017 permettent de :
 
- contribuer à la réforme du statut d’enseignant chercheur dans les écoles
+• contribuer à la réforme du statut d’enseignant chercheur dans les écoles
 
 nationales supérieures d’architecture ;
 
- financer les bourses et aides y compris les nouvelles aides destinées aux
+• financer les bourses et aides y compris les nouvelles aides destinées aux
 
 élèves des classes préparatoire à l’enseignement supérieur « Culture » ;
 
- soutenir l’insertion professionnelle.
+• soutenir l’insertion professionnelle.
 
 Les crédits dédiés au soutien à la démocratisation et à l’éducation artistique et culturelle (action 2) s’élèvent en PLF 2017 à 111 M€ en AE=CP, en forte progression (+13%) reflétant la priorité ministérielle accordée à l’EAC :
 
 <!-- p. 97 -->
 <!-- entete-page: MISSION CULTURE 97 -->
 
- 3 M€ supplémentaires sont consacrés aux conservatoires afin
+• 3 M€ supplémentaires sont consacrés aux conservatoires afin
 
 d’encourager des actions en faveur de la jeunesse, de la diversité artistique et culturelle et de l’égalité des territoires ;
 
- 6 M€ supplémentaires financent la mise en œuvre d’actions d’EAC, qui
+• 6 M€ supplémentaires financent la mise en œuvre d’actions d’EAC, qui
 
 contribueront à compenser les inégalités géographiques d’accès à la culture et à renforcer l’attractivité des territoires ainsi que la cohésion sociale.
 
@@ -2243,19 +2243,19 @@ Les crédits de l’action 7 « fonctions de soutien du ministère » se décomp
 
 Dans le cadre de la modernisation de l’action publique (MAP), le ministère s’est engagé dans des travaux de simplification et de modernisation. À ce titre, les objectifs prioritaires sont l’optimisation des crédits dédiés aux fonctions de soutien et la maîtrise de la masse salariale. À cette fin, plusieurs démarches sont engagées :
 
- la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI)
+• la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI)
 
 de l’administration centrale ;
 
- la rationalisation des systèmes d’information, avec l’établissement d’un
+• la rationalisation des systèmes d’information, avec l’établissement d’un
 
 schéma directeur 2016-2018 ;
 
- le renforcement de la fonction achats et la mise en œuvre du plan
+• le renforcement de la fonction achats et la mise en œuvre du plan
 
 d’action ministériel prévu par la circulaire du 16 février 2015 relative à l’optimisation et à la mutualisation de la gestion du parc automobile de l’État et de ses opérateurs ;
 
- l’adoption d’une stratégie ministérielle de responsabilité sociétale,
+• l’adoption d’une stratégie ministérielle de responsabilité sociétale,
 
 sociale et environnementale.
 
@@ -2454,15 +2454,15 @@ Source : Ministère de la Culture et de la communication
 
 Selon le ministère, « le Centre national de la chanson, des variétés et du Jazz (CNV) a un triple rôle :
 
- contribuer à sauvegarder et promouvoir la diversité culturelle et
+• contribuer à sauvegarder et promouvoir la diversité culturelle et
 
 artistique, notamment par l'attribution d'aides sélectives ;
 
- être un outil au service de la croissance et de l'emploi, notamment par le
+• être un outil au service de la croissance et de l'emploi, notamment par le
 
 droit de tirage alloué aux entreprises de spectacles ;
 
- depuis 2015, contribuer au financement d’interventions pour la sécurité
+• depuis 2015, contribuer au financement d’interventions pour la sécurité
 
 et la prise en compte du risque économique lié à des événements imprévisibles dans le spectacle vivant dans le cadre du fonds d’intervention ad hoc créé par la loi de finances rectificative pour 2015 (Fonds d’urgence pour le spectacle vivant).
 

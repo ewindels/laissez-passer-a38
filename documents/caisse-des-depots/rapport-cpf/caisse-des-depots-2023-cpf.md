@@ -2109,9 +2109,9 @@ Pour l’année 2023, la quote-part de maintenance partagée qui s’impute sur 
 
 Tous les investissements SI sont refacturés au réel par le mécanisme comptable des amortissements de la CDC.
 
-Les investissements de l’année N sont donc refacturés en N+1 selon le principe des dotations calculées. 2 durées sont appliquées, 3 ans et 7 ans : 3 ans pour la maintenance évolutive et les projets de front office (ex : site internet relation
+Les investissements de l’année N sont donc refacturés en N+1 selon le principe des dotations calculées. 2 durées sont appliquées, 3 ans et 7 ans : ⇨3 ans pour la maintenance évolutive et les projets de front office (ex : site internet relation
 
-client) ; 7 ans pour les projets de back office.
+client) ; ⇨7 ans pour les projets de back office.
 
 Ainsi les engagements financiers des mandants résultant de ces amortissements se poursuivent au-delà de la durée de la COP.
 

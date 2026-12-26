@@ -121,7 +121,7 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-
+⁂
 
 Le présent rapport est issu d’une enquête conduite par la cinquième chambre de la Cour des comptes sur le fondement de l’article L.143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -148,7 +148,7 @@ Le comité du rapport public et des programmes de la Cour des
 
 comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Charpy, Mmes Camby et Démier, M. Bertucci, Mme Hamayon M. Meddah et Mme Mercereau, présidentes et présidents de chambre, M. Lejeune, Mme Daussin-Charpantier, présidentes et présidents de chambre régionale des comptes et M. Gautier, Procureur général, a été consulté sur le rapport le 2 février 2024. Le Premier président en a approuvé la publication le 25 mars 2024.
 
-
+⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

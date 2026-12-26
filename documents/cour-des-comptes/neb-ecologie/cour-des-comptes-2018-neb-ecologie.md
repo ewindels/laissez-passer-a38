@@ -451,7 +451,7 @@ La fongibilité infra annuelle entre fonds de concours et crédits budgétaires 
 <!-- p. 23 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 23 -->
 
-
+⁂
 
 En conclusion, si le bilan de la gestion infra-annuelle des crédits de la mission apparaît plutôt positif en 2018, quelques améliorations pourraient encore être apportées.
 
@@ -1410,11 +1410,11 @@ L’examen du PLF 2019 indique une prise en compte pour les exonérations non-EN
 
 Les articles 135 et 137 de la loi n°2017-1837 du 30 décembre 2017 de finances pour 2018 ont institué, à compter de 2018, un nouveau circuit de financement entre les agences de l’eau et certains opérateurs de l’eau et de la biodiversité (Agence française pour la biodiversité – AFB–, Office national de la chasse et de la faune sauvage – ONCFS –, parcs nationaux). Ainsi, il est prévu que les agences de l’eau versent :
 
-À l’AFB, une contribution annuelle comprise entre 240 et 260 M€
+•À l’AFB, une contribution annuelle comprise entre 240 et 260 M€
 
 (243,32 M€ en 2018)
 
-À l’ONCFS, une contribution annuelle comprise entre 30 et 37 M€
+•À l’ONCFS, une contribution annuelle comprise entre 30 et 37 M€
 
 (36,95 M€ en 2018)
 
@@ -2319,11 +2319,11 @@ Les dépenses de personnel 2017 ont fait l’objet de deux principaux retraiteme
 
 - Les mesures de transfert et de périmètre 2018 impactant le retraitement de l’exécution 2017, pour 9,25 M€, qui recouvrent :
 
-• la mise en œuvre de la troisième vague de décroisement des
+•• la mise en œuvre de la troisième vague de décroisement des
 
 effectifs œuvrant sur les politiques environnementales qui relevaient précédemment du ministère de l’agriculture et de l’alimentation,
 
-• le transfert au profit ministère de l’agriculture et de l’alimentation
+•• le transfert au profit ministère de l’agriculture et de l’alimentation
 
 des dépenses de personnel et des effectifs correspondants à la direction des pêches maritimes et de l’aquaculture.
 

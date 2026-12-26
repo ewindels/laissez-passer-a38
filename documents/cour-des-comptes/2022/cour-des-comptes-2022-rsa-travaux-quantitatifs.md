@@ -105,27 +105,27 @@ Formation commune à la Cour et aux chambres régionales des comptes relative à
 
 Ce rapport restitue les principales observations tirées des travaux quantitatifs réalisés à partir de l’exploitation des bases de données nationales mises à la disposition des juridictions financières par la DREES, l’INSEE, la DARES, Pole Emploi et la CNAF dans le cadre de l’évaluation du RSA. Les bases de données mobilisées, décrites en annexe 1, sont les suivantes :
 
- ENIACRAMS (DREES)
+• ENIACRAMS (DREES)
 
- SRCV (INSEE)
+• SRCV (INSEE)
 
- ERFS (INSEE)
+• ERFS (INSEE)
 
- FH-DPAE (Pôle emploi)
+• FH-DPAE (Pôle emploi)
 
- SISP (Pôle emploi)
+• SISP (Pôle emploi)
 
- Enquête sur les sortants des listes de Pôle emploi (Dares / Pôle emploi)
+• Enquête sur les sortants des listes de Pôle emploi (Dares / Pôle emploi)
 
 L’évaluation, qui prend en compte l’ensemble des dispositifs d’aides susceptibles d’être mobilisés par les bénéficiaires du RSA, qu’il s’agisse de la prime d’activité, des droits connexes locaux ou des mesures d’accompagnement mises en œuvre en complément des aides monétaires, vise à répondre à quatre questions évaluatives :
 
- le RSA bénéficie-t-il aux personnes auxquelles il est destiné ?
+• le RSA bénéficie-t-il aux personnes auxquelles il est destiné ?
 
- dans quelle mesure le RSA permet-il de sortir de la pauvreté ?
+• dans quelle mesure le RSA permet-il de sortir de la pauvreté ?
 
- dans quelle mesure le RSA facilite-t-il l’accès à l’emploi ?
+• dans quelle mesure le RSA facilite-t-il l’accès à l’emploi ?
 
- l’accompagnement dont bénéficient les allocataires du RSA est-il réel et efficace ?
+• l’accompagnement dont bénéficient les allocataires du RSA est-il réel et efficace ?
 
 L’exploitation des données produites au plan national a permis d’apporter des éléments de réponse aux trois premières questions. Concernant la quatrième, elles fournissent des éléments d’analyse relatifs à l’accompagnement professionnel quand il est assuré par Pôle Emploi. Les éléments quantitatifs relatifs à l’accompagnement social pris en charge par les Départements ou leurs délégataires procèdent de l’analyse des bases de données départementales et des travaux menés par les juridictions financières sur des échantillons de contrats d’engagements réciproques : ils figurent dans les neuf cahiers territoriaux et dans leurs annexes.
 
@@ -776,13 +776,13 @@ Ce profil type est exactement constitué des bénéficiaires du panel ayant un d
 
 À partir des caractéristiques des groupes définis précédemment et des profils types qui s’en dégagent, un certain nombre de caractéristiques susceptibles de constituer des variables explicatives significatives dans les trajectoires des bénéficiaires ont été isolées :
 
- les femmes seules avec enfants (25 % des BRSA) ;  les étrangers (11 %) ;  les bénéficiaires avec un faible niveau de diplômes (54 %) ;  les personnes résidant en zone rurale (21 %) ;
+• les femmes seules avec enfants (25 % des BRSA) ; • les étrangers (11 %) ; • les bénéficiaires avec un faible niveau de diplômes (54 %) ; • les personnes résidant en zone rurale (21 %) ;
 
 <!-- p. 16 -->
 <!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 <!-- pied-page: 16 -->
 
- les bénéficiaires de moins de 25 ans (3 %) ;  les bénéficiaires entre 25-29 ans (12 %) ;  les bénéficiaires de plus de 60 ans (8 %) ;  les bénéficiaires du RSA depuis au moins cinq ans et moins de 10 ans (23 %) ;  les bénéficiaires du RSA depuis plus de 10 dix ans (16 %).
+• les bénéficiaires de moins de 25 ans (3 %) ; • les bénéficiaires entre 25-29 ans (12 %) ; • les bénéficiaires de plus de 60 ans (8 %) ; • les bénéficiaires du RSA depuis au moins cinq ans et moins de 10 ans (23 %) ; • les bénéficiaires du RSA depuis plus de 10 dix ans (16 %).
 
 Graphique n° 6 :  Nombre de BRSA pour chaque critère d’intérêt (au 31/12/2017)
 
@@ -1529,15 +1529,15 @@ Note de lecture : Sur chacun des graphiques représentés, appelés tapis, il y 
 
 Cette analyse permet d’identifier trois groupes de trajectoires :
 
- groupe 1 : pas de pauvreté monétaire, 91 % de l’échantillon. Cet ensemble regroupe des
+• groupe 1 : pas de pauvreté monétaire, 91 % de l’échantillon. Cet ensemble regroupe des
 
 individus qui ne sont globalement pas touchés par la pauvreté monétaire sur la période d’étude ;
 
- groupe 2 : alternance de pauvreté monétaire et d’absence de pauvreté monétaire, 6 % de
+• groupe 2 : alternance de pauvreté monétaire et d’absence de pauvreté monétaire, 6 % de
 
 l’échantillon. Ce groupe est composés d’individus qui connaissent les deux états au cours de la période ;
 
- groupe 3 : pérennité dans la pauvreté monétaire, 3 % de l’échantillon. À l’inverse des
+• groupe 3 : pérennité dans la pauvreté monétaire, 3 % de l’échantillon. À l’inverse des
 
 individus du groupe 2, ceux qui composent le groupe 3 ne sortent pas de la pauvreté monétaire sur les 4 années étudiées.
 
@@ -1581,37 +1581,37 @@ En propos liminaire, il faut préciser que plus de la moitié des bénéficiaire
 
 Pour le reste, et si on considère l’ensemble des personnes de l’échantillon en retirant le filtre permettant de cibler les bénéficiaires du RSA, une série de constats apparaît :
 
- les moins de 30 ans et dans une moindre mesure les 30-45 ans sont surreprésentés dans la
+• les moins de 30 ans et dans une moindre mesure les 30-45 ans sont surreprésentés dans la
 
 catégorie des individus alternant des phases de pauvreté monétaires et des phases de sorties de pauvreté monétaire ;
 
- les inactifs (10 %) et les individus au chômage (14 %) sont surreprésentés au sein du groupe
+• les inactifs (10 %) et les individus au chômage (14 %) sont surreprésentés au sein du groupe
 
 des individus restant en situation de pauvreté monétaire ;
 
- la situation des familles monoparentales est plus précaire que les autres types de familles.
+• la situation des familles monoparentales est plus précaire que les autres types de familles.
 
 7 % de ces familles demeurent en situation de pauvreté monétaire tout au long de la période d’observation et 19 % alternent avec des phases de sortie (soit presque toujours au moins deux fois plus que pour les autres catégories) ;
 
- la présence de plus d’un enfant au sein des familles augmente la probabilité de vivre un
+• la présence de plus d’un enfant au sein des familles augmente la probabilité de vivre un
 
 épisode de pauvreté monétaire. À titre d’exemple, les familles composées de 2 ou 3 enfants et plus sont 10 % à se situer dans le deuxième groupe et donc à connaitre des cycles de pauvreté monétaire.
 
 Afin de pouvoir resserrer l’analyse sur la population des bénéficiaires du RSA, une étude de trajectoire complémentaire a été réalisée en croisant les situations de bénéficiaire du RSA et de pauvreté monétaire. Quatre états ont été identifiés par le modèle :
 
- ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) ET ne pas
+• ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) ET ne pas
 
 être en situation de pauvreté monétaire – En bleu, dans le graphique ci-dessous ;
 
- être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) MAIS ne pas être
+• être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) MAIS ne pas être
 
 en situation de pauvreté monétaire – En orange, dans le graphique ci-dessous ;
 
- ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) MAIS être
+• ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) MAIS être
 
 en situation de pauvreté monétaire – En violet, dans le graphique ci-dessous ;
 
- être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) ET être en situation
+• être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) ET être en situation
 
 de pauvreté monétaire – En rouge, dans le graphique ci-dessous.
 
@@ -1627,19 +1627,19 @@ Note de lecture : Sur chacun des graphiques représentés, appelés tapis, il y 
 
 Cette analyse permet d’identifier quatre groupes de trajectoires :
 
- groupe 1 : cet ensemble regroupe des individus qui ne sont globalement pas bénéficiaires du
+• groupe 1 : cet ensemble regroupe des individus qui ne sont globalement pas bénéficiaires du
 
 RSA et pas touchés par la pauvreté monétaire sur la période d’étude - 79 % de l’échantillon
 
- groupe 2 : cet ensemble regroupe des individus alternant situation de pauvreté monétaire et
+• groupe 2 : cet ensemble regroupe des individus alternant situation de pauvreté monétaire et
 
 de non pauvreté monétaire - 12 % de l’échantillon. ;
 
- groupe 3 : cet ensemble regroupe des individus non bénéficiaires du RSA mais en situation
+• groupe 3 : cet ensemble regroupe des individus non bénéficiaires du RSA mais en situation
 
 de pauvreté monétaire de manière pérenne - 6 % de l’échantillon. A l’inverse des individus du groupe 1, ceux qui composent le groupe 3 ne sortent pas de la pauvreté monétaire sur les quatre années étudiées.
 
- groupe 4 : cet ensemble regroupe des individus qui restent dans le dispositif RSA et qui sont
+• groupe 4 : cet ensemble regroupe des individus qui restent dans le dispositif RSA et qui sont
 
 souvent en situation de pauvreté monétaire - 2 % de l’échantillon.
 
@@ -1873,11 +1873,11 @@ Pour compléter les analyses présentées supra, des trajectoires dans la pauvre
 
 Deux états sont définis :
 
- être en situation de pauvreté en conditions de vie (cocher au moins 8 privations sur les 27
+• être en situation de pauvreté en conditions de vie (cocher au moins 8 privations sur les 27
 
 items proposés dans le questionnaire SRCV) – En orange, dans le graphique ci-dessous ;
 
- ne pas être en situation de pauvreté en conditions de vie (cocher moins de 8 privations sur
+• ne pas être en situation de pauvreté en conditions de vie (cocher moins de 8 privations sur
 
 27) – En vert, dans le graphique ci-dessous.
 
@@ -1889,7 +1889,7 @@ Note de lecture : Sur chacun des graphiques représentés, appelés tapis, il y 
 
 Les travaux effectués permettent d’identifier trois trajectoires types au sein de l’échantillon.
 
- Le premier groupe représente 79 % des personnes suivies, il comporte exclusivement des
+• Le premier groupe représente 79 % des personnes suivies, il comporte exclusivement des
 
 personnes n’ayant connu aucun épisode de pauvreté en conditions de vie entre 2014 et 2018.
 
@@ -1899,11 +1899,11 @@ personnes n’ayant connu aucun épisode de pauvreté en conditions de vie entre
 <!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 <!-- pied-page: 39 -->
 
- Le deuxième groupe est composé majoritairement de personnes demeurant dans une situation
+• Le deuxième groupe est composé majoritairement de personnes demeurant dans une situation
 
 de pauvreté en conditions de vie, avec quelques sorties ponctuelles de la pauvreté. A minima, ils ont été au moins trois années sur les cinq observées en situation de pauvreté. Ce groupe représente 7 % de l’échantillon. Une légère hausse des sorties est observée sur les années 2017 et 2018.
 
- Le poids du troisième groupe est de 15 %, il correspond aux personnes ayant été en situation
+• Le poids du troisième groupe est de 15 %, il correspond aux personnes ayant été en situation
 
 de pauvreté en conditions de vie au moins une fois sur la période.
 
@@ -1956,19 +1956,19 @@ Les familles monoparentales, les personnes seules, les individus sans diplômes 
 
 Quatre états sont définis :
 
- ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) ET ne pas
+• ne pas être dans le dispositif RSA, ne pas bénéficier de la PPA (ex RSA Activité) ET ne pas
 
 être en situation de pauvreté en conditions de vie– En vert, dans le graphique ci-dessous ;
 
- être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) MAIS ne pas être
+• être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) MAIS ne pas être
 
 en situation de pauvreté en conditions de vie– En orange, dans le graphique ci-dessous ;
 
- ne pas être dans le dispositif RSA, ne bénéficier de la PPA (ex RSA Activité) MAIS être en
+• ne pas être dans le dispositif RSA, ne bénéficier de la PPA (ex RSA Activité) MAIS être en
 
 situation de pauvreté en conditions de vie– En violet, dans le graphique ci-dessous ;
 
- être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) ET être en situation
+• être dans le dispositif RSA et/ou bénéficier de la PPA (ex RSA Activité) ET être en situation
 
 de pauvreté en conditions de vie– En rouge, dans le graphique ci-dessous.
 
@@ -1984,15 +1984,15 @@ L’analyse permet de constituer trois groupes :
 <!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 <!-- pied-page: 41 -->
 
- Le premier groupe concentre 88 % des personnes suivies. Il est majoritairement constitué
+• Le premier groupe concentre 88 % des personnes suivies. Il est majoritairement constitué
 
 d’individus non bénéficiaires du RSA et non pauvres en conditions de vie.
 
- Le deuxième groupe représente 8 % des personnes de l’échantillon, il est caractérisé par une
+• Le deuxième groupe représente 8 % des personnes de l’échantillon, il est caractérisé par une
 
 forte proportion d’individus en situation de pauvreté en conditions de vie, avec pour environ un quart des sorties rapides de la pauvreté. Il y a très peu de BRSA au sein de ce groupe.
 
- Le troisième groupe, 3 % de l’échantillon, comportent des personnes qui connaissent au
+• Le troisième groupe, 3 % de l’échantillon, comportent des personnes qui connaissent au
 
 moins une fois un épisode de pauvreté en conditions de vie sur la période 2014-2018. Ils sont majoritairement bénéficiaires du RSA.
 
@@ -2050,11 +2050,11 @@ Note de lecture : les pourcentages sont en ligne. Les hommes de notre échantill
 
 L’analyse des caractéristiques sociodémographiques des trois groupes constitués par l’analyse de séquence permet de dresser les constats suivants :
 
- une surreprésentation des moins de 40 ans dans le groupe 3 (alternance RSA / RSA- PCV) ;
+• une surreprésentation des moins de 40 ans dans le groupe 3 (alternance RSA / RSA- PCV) ;
 
 les 50 ans et plus sont 90,5 % à être dans le 1er groupe (absence de RSA, peu de situation de pauvreté en conditions de vie).
 
- la situation vis-à-vis de l’emploi est déterminante :
+• la situation vis-à-vis de l’emploi est déterminante :
 
 - 23,3 % des chômeurs et 10,8 % des inactifs sont dans le groupe des plus précaires c’est-à- dire le groupe 3 (RSA/PCV) qui ne concerne que 3 % de l’échantillon ;
 
@@ -2062,11 +2062,11 @@ les 50 ans et plus sont 90,5 % à être dans le 1er groupe (absence de RSA, peu 
 
 - très logiquement, très peu de retraités figurent dans le groupe 3 car le cumul pension de retraite et RSA ne peut en effet excéder le montant maximal de ce dernier.
 
- les individus n’ayant pas d’enfant sont sous-représentés dans le 3e groupe (1,6 %). En
+• les individus n’ayant pas d’enfant sont sous-représentés dans le 3e groupe (1,6 %). En
 
 revanche, dès qu’ils ont 3 enfants ou plus, ils sont surreprésentés au sein de ce même groupe (11,2 %). Le cas de figure des parents ayant deux enfants est atypique, car cette situation est quant à elle surreprésentée dans le 1er groupe, qui comprend des individus éloignés à la fois du RSA et de la pauvreté en conditions de vie.
 
- la situation des familles monoparentales est particulièrement dégradée, 62,9 % sont dans le
+• la situation des familles monoparentales est particulièrement dégradée, 62,9 % sont dans le
 
 groupe 1, 21,2 % dans le groupe 2 et 15,8 % dans le groupe 3.
 
@@ -2076,13 +2076,13 @@ Au-delà des études de trajectoires, le nombre de privations liées aux conditi
 
 Les trois profils analysés sont :
 
- les personnes ayant été une année au RSA précédés d’une année sans y être ;
+• les personnes ayant été une année au RSA précédés d’une année sans y être ;
 
- les personnes ayant été un à trois ans au RSA, après une période d’une année au moins sans
+• les personnes ayant été un à trois ans au RSA, après une période d’une année au moins sans
 
 être au RSA ;
 
- les personnes ayant été au moins trois ans de suite au RSA précédés d’au moins un an sans
+• les personnes ayant été au moins trois ans de suite au RSA précédés d’au moins un an sans
 
 être au RSA
 
@@ -2361,7 +2361,7 @@ Note de lecture : Il faut faire attention à la lecture de ce graphique car seul
 
 Dans toute cette partie 3.2, l’emploi englobe dans son périmètre l’emploi salarié et l’emploi non salarié. Sont retenues les définitions suivantes :
 
- « Emploi » : signifie être en emploi au 31/12 de l’année N ;  « Emploi durable » : signifie être en emploi au 31/12 de l’année N depuis au moins 6
+• « Emploi » : signifie être en emploi au 31/12 de l’année N ; • « Emploi durable » : signifie être en emploi au 31/12 de l’année N depuis au moins 6
 
 mois.
 
@@ -2421,15 +2421,15 @@ Note de lecture : chacun des graphiques est constitué d’un empilement de lign
 
 L’analyse de séquence permet d’identifier cinq trajectoires-types au sein de la cohorte.
 
- La classe 1 représente 31 % de l’échantillon. Elle est caractérisée en grande majorité par des
+• La classe 1 représente 31 % de l’échantillon. Elle est caractérisée en grande majorité par des
 
 individus demeurant bénéficiaires du RSA dans les 8 années suivant leur entrée dans le dispositif. Une petite partie d’entre eux ont connu une brève sortie (maximum une année).
 
- La classe 2, qui représente 11,5 % des individus, est composée de bénéficiaires faisant un ou
+• La classe 2, qui représente 11,5 % des individus, est composée de bénéficiaires faisant un ou
 
 plusieurs allers-retours entre RSA et sortie du RSA, sur une durée moyenne de deux ans et demi.
 
- Les individus des classes 3, 4 et 5 ont pour point commun de ne plus être bénéficiaires du
+• Les individus des classes 3, 4 et 5 ont pour point commun de ne plus être bénéficiaires du
 
 RSA à terme. Seule la « rapidité » de la sortie diffère entre ces classes :
 
@@ -2449,23 +2449,23 @@ Note de lecture : Sur chacun des graphiques, les ordonnées représentent la pro
 
 On observe :
 
- Une très faible proportion de non bénéficiaires du RSA au sein de la classe 1, puisque cette
+• Une très faible proportion de non bénéficiaires du RSA au sein de la classe 1, puisque cette
 
 classe est par définition constituée des personnes restant en grande majorité au RSA pendant les huit années d’observation ;
 
-  Une proportion de bénéficiaires du RSA en « dent de scie » dans la classe 2 : une diminution
+•  Une proportion de bénéficiaires du RSA en « dent de scie » dans la classe 2 : une diminution
 
 des BRSA au cours des trois premières années de suivi identifiée, puis une tendance à la hausse sur la fin de période;
 
- Près de la totalité des individus de la troisième classe ne sont plus bénéficiaires du RSA dès la
+• Près de la totalité des individus de la troisième classe ne sont plus bénéficiaires du RSA dès la
 
 deuxième année ;
 
- Près de la moitié des individus de la 4ème classe ne sont plus bénéficiaires du RSA au cours
+• Près de la moitié des individus de la 4ème classe ne sont plus bénéficiaires du RSA au cours
 
 de la troisième année de suivi. Ce taux s’accroît fortement au fil des années. Au terme des huit années de suivi de cette cohorte, aucun individu de cette classe ne perçoit le RSA ;
 
- Au sein de la classe 5, la proportion de bénéficiaires du RSA diminue faiblement en début
+• Au sein de la classe 5, la proportion de bénéficiaires du RSA diminue faiblement en début
 
 d’observation. Mais à partir de la 6ème année, la tendance se renverse, 55% des individus ne bénéficient plus de cette allocation, et 100% des individus de cette classe ne bénéficient plus du RSA lors de la 7ème année de suivi.
 
@@ -2572,17 +2572,17 @@ Une analyse de trajectoire complémentaire est réalisée afin d’observer deux
 <!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 <!-- pied-page: 53 -->
 
- Être bénéficiaire du RSA uniquement (en rouge ci-dessous) ;
+• Être bénéficiaire du RSA uniquement (en rouge ci-dessous) ;
 
- Cumuler le RSA et la prime d’activité (ex-RSA activité) (en violet) ;
+• Cumuler le RSA et la prime d’activité (ex-RSA activité) (en violet) ;
 
-  Être bénéficiaire de la prime d’activité (ex-RSA activité) uniquement (en bleu) ;
+•  Être bénéficiaire de la prime d’activité (ex-RSA activité) uniquement (en bleu) ;
 
- Ne plus être bénéficiaire ni du RSA, ni de la prime d’activité (ex-RSA activité) et être en
+• Ne plus être bénéficiaire ni du RSA, ni de la prime d’activité (ex-RSA activité) et être en
 
 emploi salarié ou non salarié (en jaune).
 
- Ne plus être bénéficiaire ni du RSA, ni de la prime d’activité (ex-RSA activité) et ne pas être
+• Ne plus être bénéficiaire ni du RSA, ni de la prime d’activité (ex-RSA activité) et ne pas être
 
 en emploi (en vert).
 
@@ -2700,27 +2700,27 @@ Note 1 de lecture : PPA = Prime d’activité (ou RSA Activité avant 2016), RSA
 
 Six trajectoires types peuvent être mises en évidence grâce aux méthodes d’analyse de séquences :
 
- Le classe 1 regroupe 35 % de l’échantillon, elle est composée de personnes demeurant
+• Le classe 1 regroupe 35 % de l’échantillon, elle est composée de personnes demeurant
 
 ###### bénéficiaire du RSA seul tout au long de la période observée.
 
- La deuxième classe concentre 19 % et regroupe les individus sortant rapidement du
+• La deuxième classe concentre 19 % et regroupe les individus sortant rapidement du
 
 ###### dispositif (au bout d’un ou deux ans) sans retrouver d’emploi.
 
- La classe 3 (15 % de l’échantillon) est caractérisée par des individus sortant plus lentement
+• La classe 3 (15 % de l’échantillon) est caractérisée par des individus sortant plus lentement
 
 ###### du RSA (au bout de 5-7 ans) pour aller très majoritairement vers des situations sans emploi.
 
- La classe 4 rassemble 15 % de l’échantillon. Elle est composée d’individus sortant du RSA
+• La classe 4 rassemble 15 % de l’échantillon. Elle est composée d’individus sortant du RSA
 
 ###### vers l’emploi, en un ou deux ans, sans passage par la prime d’activité seule.
 
- Le profil des individus de la 5ème classe (10 % de l’échantillon) correspond aux personnes
+• Le profil des individus de la 5ème classe (10 % de l’échantillon) correspond aux personnes
 
 ###### qui, après une courte période au RSA (1 ou 2 ans), évoluent vers la prime d’activité seule.
 
- La sixième classe, 6 % de l’échantillon, est caractérisée par des individus cumulant RSA
+• La sixième classe, 6 % de l’échantillon, est caractérisée par des individus cumulant RSA
 
 ###### et prime d’activité ou par des individus initialement au RSA et évoluant vers un cumul avec la prime d’activité.
 
@@ -3556,15 +3556,15 @@ Note 1 de lecture : la catégorie Sans emploi (violet) correspond aux personnes 
 
 Les méthodes d’appariement optimal permettent d’aboutir à la constitution de quatre classes :
 
-######  Classe 1 (34 % des individus de l’échantillon) : ne retrouvent pas d’emploi en sortant du
+###### • Classe 1 (34 % des individus de l’échantillon) : ne retrouvent pas d’emploi en sortant du
 
 RSA et restent sans emploi pendant toute la durée du suivi. L’importance de cette catégorie met en évidence l’existence d’un phénomène massif de sortie durable du RSA vers une forme d’inactivité qui n’est pas complètement expliquée par l’entrée dans l’AAH ;
 
-######  Classe 2 (28 % des individus de l’échantillon) : il s’agit des personnes qui retrouvent un
+###### • Classe 2 (28 % des individus de l’échantillon) : il s’agit des personnes qui retrouvent un
 
 emploi et restent en emploi pendant la quasi-totalité de la période suivant leur sortie du RSA ;
 
-######  Classes 3, 4 et 5 (38 % des personnes suivies) : ces personnes alternent emploi et non
+###### • Classes 3, 4 et 5 (38 % des personnes suivies) : ces personnes alternent emploi et non
 
 emploi :
 
@@ -3680,15 +3680,15 @@ Précisions méthodologiques : le comparatif entre BRSA et non BRSA au sein des 
 
 Ces caractéristiques des BRSA sont relativement stables dans le temps, en particulier la répartition par sexe et la situation familiale. En revanche, trois évolutions peuvent être soulignées :
 
- La part croissante des personnes de moins de 30 ans, qui passe de 5 % à plus de 20 % entre
+• La part croissante des personnes de moins de 30 ans, qui passe de 5 % à plus de 20 % entre
 
 2014 et 2019 ;
 
- L’augmentation de la part des personnes les plus diplômées : les niveaux I à III représentent
+• L’augmentation de la part des personnes les plus diplômées : les niveaux I à III représentent
 
 un peu plus de 15 % des effectifs en 2014 contre 20 % en 2019. Corrélativement, les niveaux Vbis et VI sont de moins en moins nombreux ;
 
- Sur les modalités d’accompagnement, la diminution du « suivi » au bénéfice du « guidé » ;
+• Sur les modalités d’accompagnement, la diminution du « suivi » au bénéfice du « guidé » ;
 
 l’apparition du « global » corrélativement à la baisse du « renforcé » à due concurrence.
 
@@ -3809,15 +3809,15 @@ On étudie ici les trajectoires des bénéficiaires du RSA qui s’inscrivent po
 
 Grâce à une analyse de séquences, sept grands types de trajectoires, représentés sur les graphiques ci-dessous, sont identifiés. Ils se différencient essentiellement par la rapidité de la sortie des listes de Pôle emploi et par le type d’accompagnement.
 
- Les trois premiers groupes de trajectoires (62 % des effectifs) correspondent à des sorties
+• Les trois premiers groupes de trajectoires (62 % des effectifs) correspondent à des sorties
 
 plutôt rapides. Dans la classe 1, représentant 16 % des effectifs, les BRSA sont majoritairement accompagnés en « renforcé », dans la classe 2 (13 % des effectifs) en « suivi » et dans la classe 3 (33 % des effectifs) en « guidé ».
 
- La classe 4 correspond à des bénéficiaires du RSA qui connaissent des allers-retours entre
+• La classe 4 correspond à des bénéficiaires du RSA qui connaissent des allers-retours entre
 
 ###### l’inscription chez Pôle emploi et des sorties. Ils sont essentiellement en accompagnement « guidé » et représentent 10 % des effectifs.
 
- Les groupes 5, 6 et 7 correspondent à des sorties plus lentes (28 % des effectifs). Dans la
+• Les groupes 5, 6 et 7 correspondent à des sorties plus lentes (28 % des effectifs). Dans la
 
 classe 5 (12 % de la cohorte), les bénéficiaires du RSA sont surtout en « guidé » et dans la classe 7 en « renforcé » (10 % des effectifs). Dans la classe 6 (6 % des effectifs), ils bénéficient essentiellement d’un accompagnement « suivi », pour certains précédé d’un accompagnement de type « guidé ».
 
@@ -3948,15 +3948,15 @@ Concernant d’abord la première année d’inscription (2014), on retrouve les
 
 Au-delà de ce constat, on peut observer que, de façon prévisible, les actions d’accompagnement sont plus rares pour les sorties rapides (classes 1 à 3) et plus nombreuses pour les sorties lentes (classes 4 à 7). Mais plusieurs points peuvent être notés :
 
- Les actions dont bénéficie la classe 1 (renforcé, sortie rapide) sont plus fréquentes.
+• Les actions dont bénéficie la classe 1 (renforcé, sortie rapide) sont plus fréquentes.
 
 Notamment, la fréquence des prestations reçues se rapproche davantage de celle des sorties lentes en « guidé » (classe 5) ;
 
- À l’inverse, les actions dont bénéficient la classe 6 (suivi, sortie lente) sont peu fréquentes, et
+• À l’inverse, les actions dont bénéficient la classe 6 (suivi, sortie lente) sont peu fréquentes, et
 
 se rapprochent davantage, par leur faible intensité, de celles des sorties rapides en « guidé » (classe 3) ;
 
- Les actions les plus différenciées selon la rapidité de la sortie et les modalités d’accompagnement
+• Les actions les plus différenciées selon la rapidité de la sortie et les modalités d’accompagnement
 
 sont les prestations (hors formations). Ainsi, seuls 43 % des effectifs de la classe 2 (suivi, sortie rapide) ont eu une prestation en 2014, contre 88 % de la classe 7 (renforcé, sortie lente).
 
@@ -4101,19 +4101,19 @@ Est étudiée ici la situation dans l’emploi au moment de la dernière sortie 
 
 Les sorties vers l’emploi sont plus fréquentes :
 
- Pour les jeunes : parmi les personnes sortant vers l’emploi, 21 % ont moins de 25 ans et 9 %
+• Pour les jeunes : parmi les personnes sortant vers l’emploi, 21 % ont moins de 25 ans et 9 %
 
 ont 50 ans ou plus, contre 19 % et 11 % globalement.
 
-######  Pour les diplômés : les personnes avec un niveau Bac ou plus sont fortement
+###### • Pour les diplômés : les personnes avec un niveau Bac ou plus sont fortement
 
 surreprésentées parmi les sortants en emploi et les personnes sans formation ou avec un niveau VI-VBis sont fortement sous-représentées.
 
- Pour les célibataires sans enfant : ils sont surreprésentés parmi les personnes sortant vers
+• Pour les célibataires sans enfant : ils sont surreprésentés parmi les personnes sortant vers
 
 l’emploi, représentant 47 % de cette catégorie, contre 43 % de l’échantillon.
 
-######  Pour les personnes accompagnées par Pôle emploi en « suivi » : elles sont surreprésentées
+###### • Pour les personnes accompagnées par Pôle emploi en « suivi » : elles sont surreprésentées
 
 parmi les sortants en emploi. (Accompagnement où on retrouve le plus de diplômé).
 
@@ -4174,19 +4174,19 @@ Source : juridictions financières, d’après FH et SISP
 
 Sont maintenant observées les actions d’accompagnement dont ont bénéficié les personnes avant leur sortie des listes de Pôle emploi. On observe ainsi que, parmi les sortants :
 
- Les personnes sorties en emploi ont plus souvent reçu une formation que celles sorties sans
+• Les personnes sorties en emploi ont plus souvent reçu une formation que celles sorties sans
 
 emploi, sans que la différence ne soit très importante ;
 
- Les personnes qui n’ont jamais eu d’entretiens avec Pôle emploi sont sous-représentées parmi
+• Les personnes qui n’ont jamais eu d’entretiens avec Pôle emploi sont sous-représentées parmi
 
 les sortants vers l’emploi, en effet 1,6 % des personnes sortant vers l’emploi n’ont jamais eu d’entretien, contre 3,0 % de celles sortant sans emploi.
 
-######  Le fait d’être mis en relation est un facteur marquant sur la sortie vers l’emploi. En
+###### • Le fait d’être mis en relation est un facteur marquant sur la sortie vers l’emploi. En
 
 effet, 83 % des sortant vers l’emploi ont été mis en relation au moins une fois, contre 71 % des personnes sortant sans emploi.
 
- Le fait d’avoir eu une proposition de prestation distingue peu le type de sortie, avec ou sans
+• Le fait d’avoir eu une proposition de prestation distingue peu le type de sortie, avec ou sans
 
 emploi. En revanche, les sorties sont plus différenciées avec les prestations réalisées : 66 % des individus sortant en emploi ont réalisé au moins une action, contre 60 % ses sortants sans emploi.
 
@@ -4941,29 +4941,29 @@ L’analyse factorielle est une technique descriptive visant à résumer l’inf
 
 Selon le type des variables étudiées, les techniques d’analyse factorielle divergent, les plus courantes sont :
 
- L’analyse en composante principale (ACP) pour des variables quantitatives,
+• L’analyse en composante principale (ACP) pour des variables quantitatives,
 
- L’analyse factorielle des correspondances (AFC) lorsqu’il y a deux variables qualitatives
+• L’analyse factorielle des correspondances (AFC) lorsqu’il y a deux variables qualitatives
 
- L’analyse des correspondances multiples (ACM) en présence de plusieurs variables
+• L’analyse des correspondances multiples (ACM) en présence de plusieurs variables
 
 qualitatives
 
- L’analyse factorielle avec données mixtes pour des variables à la fois quantitatives et
+• L’analyse factorielle avec données mixtes pour des variables à la fois quantitatives et
 
 qualitatives.
 
 A partir de la base ENIACRAMS 2017, l’étude porte sur cinq variables qui sont à la fois des variables qualitatives et quantitatives, à savoir :
 
- Le sexe (variable qualitative)
+• Le sexe (variable qualitative)
 
- L’âge (variable quantitative)
+• L’âge (variable quantitative)
 
- La situation familiale (variable qualitative)
+• La situation familiale (variable qualitative)
 
- La situation maritale (variable qualitative)
+• La situation maritale (variable qualitative)
 
- Le niveau d’étude (variable qualitative)
+• Le niveau d’étude (variable qualitative)
 
 Une analyse factorielle avec données mixtes a donc été réalisée. Concrètement, un changement de systèmes de coordonnées a été opéré. Les individus sont projetés et représentés sur un nouveau système d’axe. Ce dernier est construit en transformant des variables liées entre elles en nouvelles variables décorrélées les unes des autres en deux « axes principaux », nommés également « composantes principales ». Cette transformation va permettre de réduire le nombre de variables et de rendre l'information moins redondante.
 
@@ -5197,21 +5197,21 @@ Le modèle estimé est le suivant :
 
 La variable dépendante y correspond à la probabilité de sortir selon un motif donné. On tente de capter les effets αi de différentes variables xi sur cette probabilité. Les variables explicatives mobilisées dans les régressions sont :
 
- Le sexe : variable indicatrice valant 0 pour les hommes, 1 pour les femmes (variable sexe).  L’ancienneté sur liste des demandeurs d’emploi, sous forme de trois variables
+• Le sexe : variable indicatrice valant 0 pour les hommes, 1 pour les femmes (variable sexe). • L’ancienneté sur liste des demandeurs d’emploi, sous forme de trois variables
 
 indicatrices :
 
-o Ancienneté inférieure à 6 mois (modalité de référence) o Ancienneté de 6 à 12 mois (variable anci2) o Ancienneté de 12 mois et plus (variable anci3)  BRSA : indicatrice valant 1 si l’individu est BRSA, 0 sinon (variable BRSA).  Travailleur handicapé : indicatrice valant 1 si l’individu est travailleur handicapé, 0 sinon (variable th_indic).  Zone d’habitation : indicatrice valant 1 si l’individu habite en métropole, 0 s’il habite en outre-mer (variable habitat).  L’appartenance à quartier prioritaire de la politique de la ville : indicatrice valant 1 si l’individu vie dans une QPV, 0 sinon (variable zus_indic).  Le niveau de formation, sous forme de 3 variables indicatrices, qui valent 1 si le niveau
+o Ancienneté inférieure à 6 mois (modalité de référence) o Ancienneté de 6 à 12 mois (variable anci2) o Ancienneté de 12 mois et plus (variable anci3) • BRSA : indicatrice valant 1 si l’individu est BRSA, 0 sinon (variable BRSA). • Travailleur handicapé : indicatrice valant 1 si l’individu est travailleur handicapé, 0 sinon (variable th_indic). • Zone d’habitation : indicatrice valant 1 si l’individu habite en métropole, 0 s’il habite en outre-mer (variable habitat). • L’appartenance à quartier prioritaire de la politique de la ville : indicatrice valant 1 si l’individu vie dans une QPV, 0 sinon (variable zus_indic). • Le niveau de formation, sous forme de 3 variables indicatrices, qui valent 1 si le niveau
 
 de formation correspond à celui de l’individu, 0 sinon :
 
 o Niveau 1 : niveau bac + 2 ou plus (variable formation_niv1) o Niveau 2 : niveau bac/BTN/BT/BP (variable formation_niv2) o Niveau 3 : BEP/CAP (variable formation_niv3) o Niveau 4 : niveau BIS/CEP/SES/BEPC ou 1er cycle 2e degré (modalité de
 
-référence)  La classe d’âge, sous forme de trois variables indicatrices, qui valent 1 si l’individu
+référence) • La classe d’âge, sous forme de trois variables indicatrices, qui valent 1 si l’individu
 
 appartient à la classe d’âge, 0 sinon :
 
-o Classe 1 : -25 ans (modalité de référence) o Classe 2 : 25-49 ans (variable classe_age2) o Classe 3 : 50 ans et + (variable classe_age3)  Le niveau de qualification : variable indicatrice valant 1 si l’employé est qualifié, 0
+o Classe 1 : -25 ans (modalité de référence) o Classe 2 : 25-49 ans (variable classe_age2) o Classe 3 : 50 ans et + (variable classe_age3) • Le niveau de qualification : variable indicatrice valant 1 si l’employé est qualifié, 0
 
 sinon (variable qualif_indic).
 

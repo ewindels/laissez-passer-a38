@@ -43,17 +43,17 @@ Le régime 40391 est le régime cadre des aides d’État françaises à la rech
 
 Un plan d’évaluation du régime a ainsi été défini. Validé par la Commission européenne, celui-ci prévoyait la création d’un comité de pilotage (Copil) afin d’organiser l’évaluation du régime. Constitué d’une douzaine d’administrations et présidé par Jean-Michel Charpin, ancien directeur général de l’Insee, le Copil a défini six projets d’évaluations à mener afin de couvrir l’ensemble des dispositifs du régime :
 
- l’évaluation des aides à l’innovation de Bpifrance,
+• l’évaluation des aides à l’innovation de Bpifrance,
 
- l’évaluation des aides aux projets de R & D,
+• l’évaluation des aides aux projets de R & D,
 
- l’évaluation du dispositif Jeunes entreprises innovantes (JEI),
+• l’évaluation du dispositif Jeunes entreprises innovantes (JEI),
 
- l’évaluation des Instituts de recherche technologique (IRT) et des Instituts pour la transition énergétique (ITE),
+• l’évaluation des Instituts de recherche technologique (IRT) et des Instituts pour la transition énergétique (ITE),
 
- l’évaluation des Convention industrielles de formation par la recherche (Cifre),
+• l’évaluation des Convention industrielles de formation par la recherche (Cifre),
 
- une évaluation transverse de l’ensemble des aides françaises à la RDI.
+• une évaluation transverse de l’ensemble des aides françaises à la RDI.
 
 Chaque « brique » d’évaluation regroupe un certain nombre de dispositifs proches par leurs objectifs, leurs cibles de bénéficiaires ou leurs modalités administratives. Ces évaluations ont été confiées à des experts indépendants spécialistes de l’évaluation quantitative de politiques publiques. Des experts académiques ont été mandatés afin de s’assurer de la qualité méthodologique des travaux menés.
 
@@ -160,29 +160,29 @@ Un Copil a été constitué afin de piloter le plan d’évaluation du régime, 
 
 Le Copil était composé de membres des corps de contrôle et d’inspection de l’État, de membres des administrations et opérateurs en charge des mesures couvertes par le régime et de membres de l’Insee. Plusieurs institutions ont été invitées à participer au Copil :
 
- l’Agence nationale de la recherche (ANR),
+• l’Agence nationale de la recherche (ANR),
 
- l’Association nationale de la recherche et de la technologie (ANRT),
+• l’Association nationale de la recherche et de la technologie (ANRT),
 
- Bpifrance,
+• Bpifrance,
 
- le Commissariat général à l'égalité des territoires (CGET),
+• le Commissariat général à l'égalité des territoires (CGET),
 
- la Direction générale des collectivités locales (DGCL),
+• la Direction générale des collectivités locales (DGCL),
 
- la Direction générale des Entreprises (DGE),
+• la Direction générale des Entreprises (DGE),
 
- la Direction générale de la recherche et de l'innovation (DGRI),
+• la Direction générale de la recherche et de l'innovation (DGRI),
 
- la Direction générale du Trésor (DG Trésor),
+• la Direction générale du Trésor (DG Trésor),
 
- France Stratégie,
+• France Stratégie,
 
- l’Inspection générale des finances (IGF),
+• l’Inspection générale des finances (IGF),
 
- l’Institut national de la statistique et des études économiques (Insee),
+• l’Institut national de la statistique et des études économiques (Insee),
 
- le Secrétariat général pour l’investissement (SGPI). À la suite du rapprochement avec le régime d’aide dont elle est responsable, l’Ademe a également participé aux réunions du Copil (encadré 1).
+• le Secrétariat général pour l’investissement (SGPI). À la suite du rapprochement avec le régime d’aide dont elle est responsable, l’Ademe a également participé aux réunions du Copil (encadré 1).
 
 [^15]: 15 Décision C (2015) 4445 de la Commission européenne du 1er juillet 2015. 16 Document de travail des services de la Commission européenne sur la méthodologie commune pour l’évaluation des aides d’État, Document SWD (2014) 179 final du 28 mai 2014.
 
@@ -193,36 +193,36 @@ Le Copil était composé de membres des corps de contrôle et d’inspection de 
 
 L’Ademe, qui pilote des aides à la RDI et à la protection de l’environnement, a notifié plusieurs régimes d’aide, donc celui portant sur les aides de l’Ademe financées par le Programme d’investissements d’avenir (PIA). Ce régime étant de grande ampleur, il a fait l’objet d’un plan d’évaluation. Dans un premier temps, une évaluation intermédiaire du régime a été menée17, mais celle-ci s’est heurtée à des difficultés méthodologiques. Notamment, l’échantillon était de taille trop faible pour parvenir à des groupes témoin et de contrôle comparables avec des tendances similaires. Dès lors, un rapprochement de l’évaluation des aides de l’Ademe et de celle du Régime a semblé pertinent. D’une part, il permettait, pour l’évaluation des aides de l’Ademe, d’étendre les échantillons d’entreprises bénéficiaires à des dispositifs similaires, gagnant ainsi en pouvoir statistique, mais également de comparer les différents dispositifs entre eux, à la fois en termes de ciblage et d’impact. D’autre part, pour le Régime, il permettait de compléter la vision du paysage français de soutiens à la RDI et, plus particulièrement pour l’évaluation des aides aux projets de R & D, permettait d’enrichir l’information sur les aides reçues par les entreprises afin d’identifier clairement les traitements potentiels. Ainsi, les aides de l’Ademe financées par le PIA ont été prises en compte dans l’une des briques d’évaluation du Régime, celle portant sur les aides aux projets de R & D. Ces travaux ont pu produire des résultats pour l’ensemble de cette famille de dispositifs, mais aussi pour les dispositifs pris isolément en contrôlant des autres dispositifs. L’Ademe a par ailleurs transmis à la Commission européenne le rapport final d’évaluation de son régime, qui incluait des résultats issus de plusieurs démarches d’évaluation. Le présent rapport ne revient pas sur les résultats spécifiques aux aides de l’Ademe. Par ailleurs, plusieurs experts ont été invités à participer au Copil, afin de partager leur expérience de l’évaluation des politiques publiques :
 
- Emmanuel Duguet, professeur à l'Université Paris Est Créteil ;
+• Emmanuel Duguet, professeur à l'Université Paris Est Créteil ;
 
- Maria Guadalupe, professeure à l’Insead ;
+• Maria Guadalupe, professeure à l’Insead ;
 
- Dominique Guellec, conseiller scientifique à l’Observatoire des sciences et techniques ;
+• Dominique Guellec, conseiller scientifique à l’Observatoire des sciences et techniques ;
 
- Emeric Henry, associate professor à Sciences Po ;
+• Emeric Henry, associate professor à Sciences Po ;
 
- Xavier Jaravel, associate professor à LSE ;
+• Xavier Jaravel, associate professor à LSE ;
 
- Stéphane Lhuillery, professeur à Neoma Business School ;
+• Stéphane Lhuillery, professeur à Neoma Business School ;
 
- Luis Miotti, chef de pôle méthodes et développement à l’Observatoire des sciences et techniques ;
+• Luis Miotti, chef de pôle méthodes et développement à l’Observatoire des sciences et techniques ;
 
- Pierre Mohnen, professeur à l’Université de Maastricht ;
+• Pierre Mohnen, professeur à l’Université de Maastricht ;
 
- Pierpaolo Parrotta, professeur à IÉSEG. La composition du Copil a été présentée par les autorités françaises à la Commission européenne au moment du lancement du plan d’évaluation18. L’installation du Copil et le lancement du plan d’évaluation ont fait l’objet d’une annonce publique sur le site de la DGE.
+• Pierpaolo Parrotta, professeur à IÉSEG. La composition du Copil a été présentée par les autorités françaises à la Commission européenne au moment du lancement du plan d’évaluation18. L’installation du Copil et le lancement du plan d’évaluation ont fait l’objet d’une annonce publique sur le site de la DGE.
 
 Le Copil s’est réuni trois fois. Lors de sa première réunion, en novembre 2018, il a lancé les divers projets d’évaluation constituant le plan d’évaluation. Le Régime consistant en un ensemble relativement disparate de dispositifs, le Copil a défini différentes « briques » d’évaluation sur lesquelles les travaux ont été menés. Chaque brique d’évaluation peut regrouper plusieurs dispositifs distincts à évaluer. La répartition des dispositifs du régime dans chaque brique d’évaluation a tenu compte :
 
- des similarités intrinsèques entre dispositifs ;
+• des similarités intrinsèques entre dispositifs ;
 
- de la classification européenne des aides à la RDI ;
+• de la classification européenne des aides à la RDI ;
 
 [^17]: 17 Évaluation intermédiaire des aides « Programme d’investissements d’avenir » de l’Ademe, Sophie Cottet, Fanny Henriet, Katrin Millock, Marion Monnet et Lucile Romanello, rapport IPP n°17, septembre 2017. 18 Note des autorités françaises d’octobre 2018.
 
 <!-- p. 12 -->
 <!-- pied-page: Régime cadre 40391 d’aide d’État à la RDI 12 -->
 
- des synergies possibles en termes d’évaluation (bases de données communes, évaluations déjà menées conjointement sur plusieurs dispositifs, etc.).
+• des synergies possibles en termes d’évaluation (bases de données communes, évaluations déjà menées conjointement sur plusieurs dispositifs, etc.).
 
 La définition de ces briques s’est accompagnée d’une réflexion sur le cadre méthodologique adapté à chacune d’entre elles. Cette réflexion a pris en compte les spécificités des dispositifs concernés, les données disponibles, les éventuelles évaluations en cours ou passées ainsi que les recommandations de la Commission en matière d’évaluation. Le cadre méthodologique de chaque brique d’évaluation a ainsi été validé à son lancement, mais il a pu évoluer en fonction des éventuelles contraintes rencontrées par les évaluateurs au cours de leurs travaux. Chaque brique a par la suite fait l’objet de modalités de suivi propres, avec la mise en place d’un comité de suivi dédié se réunissant de manière périodique. Ces réunions de suivi ont permis d’échanger avec les évaluateurs sur le cadre méthodologique adapté et de s’assurer que toutes les contraintes techniques à la réalisation des évaluations (disponibilité des données, temps imparti, ressources affectées…) étaient anticipées. Un système de relecture a aussi été mis en place : le Copil a associé au suivi de chaque brique un expert, qui a été appelé à rédiger deux avis sur le travail mené, aux moments du rapport intermédiaire et du rapport final.
 
@@ -279,18 +279,18 @@ La RDI est aujourd’hui reconnue comme un facteur essentiel au développement �
 
 Les activités de RDI sont cependant entravées par des défaillances de marché, qui les empêchent d’atteindre leur volume optimal26 :
 
- les entreprises ne prennent pas en compte les effets bénéfiques de leurs activités sur l’ensemble de la société, liés en particulier à la diffusion de connaissance ;
+• les entreprises ne prennent pas en compte les effets bénéfiques de leurs activités sur l’ensemble de la société, liés en particulier à la diffusion de connaissance ;
 
 [^25]: 25 Voir Increasing returns and long-run growth, Paul M. Romer, Journal of political economy, 1986, ou Endogenous growth theory, Philippe Aghion et Peter Howitt, MIT press, 1998. 26 Encadrement communautaire des aides d'État à la recherche, au développement et à l'innovation, JO C 323 du 30.12.2006, Commission européenne.
 
 <!-- p. 15 -->
 <!-- pied-page: Régime cadre 40391 d’aide d’État à la RDI 15 -->
 
- les entreprises peuvent être réticentes à créer de la connaissance qui peut être utilisée par d’autres entreprises, en particulier pour la recherche fondamentale, qui est rarement couverte par les outils de propriété intellectuelle ;
+• les entreprises peuvent être réticentes à créer de la connaissance qui peut être utilisée par d’autres entreprises, en particulier pour la recherche fondamentale, qui est rarement couverte par les outils de propriété intellectuelle ;
 
- une information imparfaite et asymétrique, liée à l’incertitude inhérente aux activités de RDI, peut retenir les investisseurs de financer certains projets ;
+• une information imparfaite et asymétrique, liée à l’incertitude inhérente aux activités de RDI, peut retenir les investisseurs de financer certains projets ;
 
- les entreprises peuvent avoir des difficultés à se coordonner lors de la réalisation de projets de RDI communs. Les aides d’État sont un moyen de répondre à ces défaillances de marché et de stimuler les activités de RDI, et c’est pourquoi les aides à la RDI ont été incluses parmi les catégories d’aides exemptées de notification. Selon la Commission européenne27, « les aides à la recherche et au développement et les aides à l'innovation peuvent contribuer à une croissance économique durable, renforcer la compétitivité et stimuler l'emploi ».
+• les entreprises peuvent avoir des difficultés à se coordonner lors de la réalisation de projets de RDI communs. Les aides d’État sont un moyen de répondre à ces défaillances de marché et de stimuler les activités de RDI, et c’est pourquoi les aides à la RDI ont été incluses parmi les catégories d’aides exemptées de notification. Selon la Commission européenne27, « les aides à la recherche et au développement et les aides à l'innovation peuvent contribuer à une croissance économique durable, renforcer la compétitivité et stimuler l'emploi ».
 
 Les aides à la RDI peuvent prendre diverses formes, cibler différents types d’acteurs et avoir des objectifs variés. Les dispositifs du Régime peuvent être classés en trois catégories : les aides à la recherche et au développement, les aides à l’innovation et les aides aux pôles d’innovation, sans que ces catégories soient complètement disjointes. Les dispositifs du régime sont présentés ici de façon succincte. Le lecteur peut se référer aux rapports d’évaluation en annexe pour une description plus détaillée.
 
@@ -1219,12 +1219,12 @@ Les travaux réalisés répondent à un double objectif : décrire d’une part
 
 Les aides individuelles à l’innovation regroupent l’ensemble des dispositifs destinés à financer les projets de RDI portés individuellement par des entreprises ou adressant des besoins de financement d’un montant de taille faible à modérée (typiquement, de l’ordre de 30 k€ à 200 k€). Sur la période 2014-2018, ces aident correspondent à environ 600 M€ de soutien par an, pour environ 3 500 bénéficiaires distincts. Elles sont composées de sept dispositifs couvrant des besoins complémentaires :
 
- les aides individuelles à la RDI distribuées de façon décentralisée par le réseau Bpifrance constituent le dispositif le plus volumineux de cet ensemble : elles correspondent à 400 millions d’euros d’engagements et 2 600 bénéficiaires annuels en moyenne sur les dix dernières années. Il s’agit du dispositif historique de distribution des aides individuelles à l’innovation de Bpifrance, adressant l’ensemble des TPE-PME et ETI porteuses d’un projet d’innovation ;  les Bourses French Tech (BFT) ciblent les projets de création d'entreprise à fort potentiel de croissance découlant d’une innovation (environ 15 millions d’euros engagés annuellement) ;  le Concours mondial d’innovation (CMI) et son dispositif successeur, le Concours innovation (CI), sont des dispositifs de financement de projets de R & D de rupture articulés autour de plusieurs thématiques (ou « Ambitions ») initialement définies par la Commission Innovation 2030 (environ 35 millions d’euros engagés annuellement) ;  le Fonds pour la société numérique (FSN-SAR) regroupe de multiples appels à projets et appels à manifestation d’intérêt hétérogènes ayant visé à soutenir les innovations portant sur les usages, services et contenus numériques innovants, et ayant ciblé selon les cas des projets mono-partenaires ou collaboratifs (environ 100 millions d’euros engagés annuellement) ;  le dispositif i-Lab est un concours annuel dont le déploiement date de plus de vingt ans et ayant pour objectif de détecter et d’initier le développement de projets de création d’entreprises issus de technologies innovantes (environ 15 millions d’euros engagés annuellement) ;
+• les aides individuelles à la RDI distribuées de façon décentralisée par le réseau Bpifrance constituent le dispositif le plus volumineux de cet ensemble : elles correspondent à 400 millions d’euros d’engagements et 2 600 bénéficiaires annuels en moyenne sur les dix dernières années. Il s’agit du dispositif historique de distribution des aides individuelles à l’innovation de Bpifrance, adressant l’ensemble des TPE-PME et ETI porteuses d’un projet d’innovation ; • les Bourses French Tech (BFT) ciblent les projets de création d'entreprise à fort potentiel de croissance découlant d’une innovation (environ 15 millions d’euros engagés annuellement) ; • le Concours mondial d’innovation (CMI) et son dispositif successeur, le Concours innovation (CI), sont des dispositifs de financement de projets de R & D de rupture articulés autour de plusieurs thématiques (ou « Ambitions ») initialement définies par la Commission Innovation 2030 (environ 35 millions d’euros engagés annuellement) ; • le Fonds pour la société numérique (FSN-SAR) regroupe de multiples appels à projets et appels à manifestation d’intérêt hétérogènes ayant visé à soutenir les innovations portant sur les usages, services et contenus numériques innovants, et ayant ciblé selon les cas des projets mono-partenaires ou collaboratifs (environ 100 millions d’euros engagés annuellement) ; • le dispositif i-Lab est un concours annuel dont le déploiement date de plus de vingt ans et ayant pour objectif de détecter et d’initier le développement de projets de création d’entreprises issus de technologies innovantes (environ 15 millions d’euros engagés annuellement) ;
 
 <!-- p. 59 -->
 <!-- pied-page: Synthèses – Régime cadre 40391 d’aide d’État à la RDI 11 -->
 
- les Partenariats régionaux d’innovation (PRI) ont été déployés à compter de 2014 dans plusieurs régions pilotes avec comme objectif de soutenir les projets d’innovation des entreprises au sein des territoires, notamment non technologiques (environ 20 millions d’euros engagés annuellement) ;  le Fonds d’innovation sociale (Fiso) a été lancé en 2015 dans six régions partenaires dans le but de contribuer à l’amorçage et au financement de projets d’innovation sociale dans les territoires (environ 5 millions d’euros engagés annuellement).
+• les Partenariats régionaux d’innovation (PRI) ont été déployés à compter de 2014 dans plusieurs régions pilotes avec comme objectif de soutenir les projets d’innovation des entreprises au sein des territoires, notamment non technologiques (environ 20 millions d’euros engagés annuellement) ; • le Fonds d’innovation sociale (Fiso) a été lancé en 2015 dans six régions partenaires dans le but de contribuer à l’amorçage et au financement de projets d’innovation sociale dans les territoires (environ 5 millions d’euros engagés annuellement).
 
 Sur la période 2005-2016 et tous dispositifs confondus, 89 % des bénéficiaires des aides individuelles à l’innovation Bpifrance sont des PME (dont environ la moitié de moins de dix salariés). L’analyse de la typologie des bénéficiaires confirme en outre que les dispositifs ont bien atteint leur cible initiale et que ceux-ci sont complémentaires : les aides individuelles distribuées par le réseau d’agences Bpifrance adressent ainsi un large public de bénéficiaires principalement constitué de TPE-PME opérant dans tous les territoires, et historiquement tournées vers l’industrie, le numérique et services aux entreprises. Le concours i-Lab cible les projets de création d’entreprises innovantes localisés dans l’ensemble des territoires, tandis que les BFT ciblent un public de start-up opérant dans le numérique et a priori plutôt localisées aux abords des grandes métropoles. Le CMI, le CI et le FSN-SAR touchent quant à eux des TPE-PME et des ETI présentes dans des secteurs d’activité variés (numérique notamment pour le FSN-SAR) et plutôt situées en Île-de-France. Enfin les PRI et le Fiso ciblent quasi exclusivement des TPE-PME localisées hors Île-de-France, conformément à leur objectif.
 

@@ -208,11 +208,11 @@ Un Plan d’investissement dans les compétences (PIC) a été lancé en 2018 af
 
 Ces deux blocs se déclinent au sein d’un volet national et d’un volet régional du plan. Le volet national permet de financer notamment :
 
- le nouveau dispositif d’« aller vers » (défini à l’article 7 de la loi pour le plein emploi) pour le repérage et la remobilisation des personnes les plus éloignées de l’emploi, en tirant les enseignements des crises récentes qui ont révélé la nécessité d’intensifier l’accompagnement vers la formation ;
+• le nouveau dispositif d’« aller vers » (défini à l’article 7 de la loi pour le plein emploi) pour le repérage et la remobilisation des personnes les plus éloignées de l’emploi, en tirant les enseignements des crises récentes qui ont révélé la nécessité d’intensifier l’accompagnement vers la formation ;
 
- des dispositifs d’insertion et de qualification dédiés à des publics salariés rencontrant des difficultés d’insertion ;
+• des dispositifs d’insertion et de qualification dédiés à des publics salariés rencontrant des difficultés d’insertion ;
 
- des actions diverses déployées par France Travail et par l’Agence nationale pour la formation professionnelle des adultes (AFPA). Le volet régional vient compléter le financement apporté par les régions – cheffes de file en matière de formation professionnelle – pour former en priorité les demandeurs d’emploi aux métiers qui recrutent ou en tension, via la contractualisation de Pactes régionaux d’investissement dans les compétences (PRIC). La nouvelle contractualisation avec les régions s’articule autour des principes directeurs suivants : un élargissement du public cible, un rééquilibrage des efforts financiers respectif, dans le respect des compétences des régions sur la formation des demandeurs d’emploi, des modalités de pilotage renforcées, et une augmentation de la part des demandeurs d’emploi prioritaires dans les entrées en formation.
+• des actions diverses déployées par France Travail et par l’Agence nationale pour la formation professionnelle des adultes (AFPA). Le volet régional vient compléter le financement apporté par les régions – cheffes de file en matière de formation professionnelle – pour former en priorité les demandeurs d’emploi aux métiers qui recrutent ou en tension, via la contractualisation de Pactes régionaux d’investissement dans les compétences (PRIC). La nouvelle contractualisation avec les régions s’articule autour des principes directeurs suivants : un élargissement du public cible, un rééquilibrage des efforts financiers respectif, dans le respect des compétences des régions sur la formation des demandeurs d’emploi, des modalités de pilotage renforcées, et une augmentation de la part des demandeurs d’emploi prioritaires dans les entrées en formation.
 
 Au niveau national, un nouveau cycle de financement du PIC, couvrant la période 2024-2027, a été lancé afin de prolonger la dynamique tout en recentrant l’intervention sur les dispositifs les plus efficaces et inclusifs. L’enjeu pour 2026 est de déployer ces nouveaux axes tout en veillant à la bonne coordination entre l’échelon national (programmes pilotés par l’État) et l’échelon régional (PRIC renouvelés).
 
@@ -290,7 +290,7 @@ Depuis le 1er janvier 2022, les URSSAF et la MSA collectent mensuellement la con
 
 Les sommes collectées par les URSSAF et la MSA sont ensuite reversées :
 
- à France compétences qui les répartit entre les opérateurs, en fonction de leurs missions, des conditions d’utilisation des ressources allouées, des effectifs et des catégories de public ;  à la Caisse des dépôts pour les versements libératoires du solde de la taxe d’apprentissage, correspondant aux dépenses réellement exposées afin de favoriser le développement des formations initiales technologiques et professionnelles, hors apprentissage, et l’insertion professionnelle.
+• à France compétences qui les répartit entre les opérateurs, en fonction de leurs missions, des conditions d’utilisation des ressources allouées, des effectifs et des catégories de public ; • à la Caisse des dépôts pour les versements libératoires du solde de la taxe d’apprentissage, correspondant aux dépenses réellement exposées afin de favoriser le développement des formations initiales technologiques et professionnelles, hors apprentissage, et l’insertion professionnelle.
 
 <!-- p. 19 -->
 
@@ -1382,7 +1382,7 @@ Le budget initial pour 2025 est celui adopté par le conseil d’administration 
 
 De nouvelles mesures de régulation et d’économie ont été prises en 2025,
 
- Concernant l’apprentissage : des mesures applicables à partir du 1er juillet
+• Concernant l’apprentissage : des mesures applicables à partir du 1er juillet
 
 (décrets du 27 juin 2025) :
 
@@ -1392,7 +1392,7 @@ De nouvelles mesures de régulation et d’économie ont été prises en 2025,
 
 - les formations dispensées au moins à 80 % à distance voient leur niveau de prise en charge minoré de 20 % ;
 
-- les employeurs doivent s’acquitter d’une participation obligatoire de 750 € pour tout contrat d’apprentissage, pour les formations à partir de Bac+3 (niveaux 6 et 7).  Concernant le financement du CPF : les formations dans le cadre de l’aide à la création ou à la reprise d’entreprise (ACRE) ne sont plus prises en charge dans la cadre du CPF ;  En outre, d’autres mesures d’économies pour un montant de 40 M€ en 2025 qui concernent la prise en charge du bilan de compétences dans le cadre du compte personnel e formation, le blocage automatique du CPF des retraités et dans le cas de mobilité entre fonction publique et secteur privé, la réduction de l’enveloppe des opérateurs de compétences au titre du plan de développement des compétences dans les entreprises de moins de 50 salariés Le budget de fonctionnement
+- les employeurs doivent s’acquitter d’une participation obligatoire de 750 € pour tout contrat d’apprentissage, pour les formations à partir de Bac+3 (niveaux 6 et 7). • Concernant le financement du CPF : les formations dans le cadre de l’aide à la création ou à la reprise d’entreprise (ACRE) ne sont plus prises en charge dans la cadre du CPF ; • En outre, d’autres mesures d’économies pour un montant de 40 M€ en 2025 qui concernent la prise en charge du bilan de compétences dans le cadre du compte personnel e formation, le blocage automatique du CPF des retraités et dans le cas de mobilité entre fonction publique et secteur privé, la réduction de l’enveloppe des opérateurs de compétences au titre du plan de développement des compétences dans les entreprises de moins de 50 salariés Le budget de fonctionnement
 
 <!-- p. 68 -->
 
@@ -1441,39 +1441,39 @@ Dans le cadre de la réforme de 2018, les branches professionnelles ont constitu
 
 <!-- p. 70 -->
 
- AFDAS est l’opérateur de compétences des secteurs de la culture, des industries
+− AFDAS est l’opérateur de compétences des secteurs de la culture, des industries
 
 créatives, des médias, de la communication, des télécommunications, du sport, du tourisme, des loisirs et du divertissement. 31 branches constituent l’AFDAS.
 
-Le fonds d’assurance formation est aussi l’opérateur de compétences des intermittents du spectacle et également fonds d’assurance formation pour les artistes auteurs (cf. fiche FAF de non-salariés).  AKTO est l’opérateur de compétences des entreprises à forte intensité de main
+Le fonds d’assurance formation est aussi l’opérateur de compétences des intermittents du spectacle et également fonds d’assurance formation pour les artistes auteurs (cf. fiche FAF de non-salariés). − AKTO est l’opérateur de compétences des entreprises à forte intensité de main
 
 d’œuvre et les 21 branches qui le constituent regroupent principalement les secteurs d’activité économique divers du déchet, de la propreté et services, des autoroutes, du commerce de gros, du travail temporaire, de l’hôtellerie- restauration ou encore de la prévention et de la sécurité.
 
- ATLAS est l’opérateur de compétences des services financiers, banques,
+− ATLAS est l’opérateur de compétences des services financiers, banques,
 
 assurances et du conseil. 13 branches constituent l’Opérateur.
 
- Constructys est l’opérateur de compétences des secteurs de la construction. Trois
+− Constructys est l’opérateur de compétences des secteurs de la construction. Trois
 
 branches composent l’opérateur.
 
- L’Opcommerce est l’opérateur de compétences des entreprises du commerce de
+− L’Opcommerce est l’opérateur de compétences des entreprises du commerce de
 
 détail. 20 branches professionnelles composent l’opérateur.
 
- OCAPIAT est l'opérateur de compétences pour la coopération agricole,
+− OCAPIAT est l'opérateur de compétences pour la coopération agricole,
 
 l'agriculture, la pêche, l'industrie agroalimentaire et les territoires. 50 branches composent cet OPCO.
 
-OCAPIAT accueille également en son sein le fonds d’assurance formation des dirigeants et indépendants du secteur de la pêche et des cultures marines (Cf. fiche FAF de non-salariés).  OPCO 2i est l’opérateur de compétences interindustriel. 29 branches composent
+OCAPIAT accueille également en son sein le fonds d’assurance formation des dirigeants et indépendants du secteur de la pêche et des cultures marines (Cf. fiche FAF de non-salariés). − OPCO 2i est l’opérateur de compétences interindustriel. 29 branches composent
 
 cet OPCO.
 
- L’OPCO des entreprises de proximité (EP) recouvre les secteurs divers de la
+− L’OPCO des entreprises de proximité (EP) recouvre les secteurs divers de la
 
 boulangerie-pâtisserie, de la boucherie-charcuterie, des personnels des cabinets d’avocat des cabinets médicaux ou dentaires, des gardiens et concierge d’immeuble, des particuliers employeurs et aides à domicile.
 
-La branche des particuliers employeurs et des assistants maternels, comme la loi en donne la possibilité, a créé un organisme, l’Association Paritaire Nationale Interbranche, au sein de l’OPCO qui gère les fonds issus de la contribution spécifique des particuliers employeurs. Opco EP soutient les 54 branches professionnelles et l’interprofession de son champ de compétences en matière de gestion prévisionnelle des emplois et des compétences, et de certification professionnelle des métiers : artisanat, professions libérales, et services de proximité.  L’OPCO Mobilités est l’opérateur de compétences des métiers de la mobilité,
+La branche des particuliers employeurs et des assistants maternels, comme la loi en donne la possibilité, a créé un organisme, l’Association Paritaire Nationale Interbranche, au sein de l’OPCO qui gère les fonds issus de la contribution spécifique des particuliers employeurs. Opco EP soutient les 54 branches professionnelles et l’interprofession de son champ de compétences en matière de gestion prévisionnelle des emplois et des compétences, et de certification professionnelle des métiers : artisanat, professions libérales, et services de proximité. − L’OPCO Mobilités est l’opérateur de compétences des métiers de la mobilité,
 
 <!-- p. 71 -->
 
@@ -1481,11 +1481,11 @@ notamment des transports ferroviaires, transports maritimes, transports publics 
 
 17 branches pour mettre en œuvre et décliner leurs politiques de formation.
 
- L’OPCO Santé est l'opérateur de compétences du secteur privé de la santé
+− L’OPCO Santé est l'opérateur de compétences du secteur privé de la santé
 
 regroupant les activités du sanitaire, médico-social et social privé. L’OPCO Santé soutient 3 branches professionnelles du secteur privé de la santé, du social et du médico-social dans le développement et la sécurisation des parcours professionnels.
 
- Uniformation est l’OPCO de la cohésion sociale. 16 branches
+− Uniformation est l’OPCO de la cohésion sociale. 16 branches
 
 professionnelles composent cet OPCO.
 
@@ -1514,11 +1514,11 @@ professionnelles composent cet OPCO.
 
 Les dépenses des OPCO se répartissent en trois sections financières principales :
 
- la section « Financement de l’alternance », qui représente environ 76 % des charges de formation en 2024 ;
+• la section « Financement de l’alternance », qui représente environ 76 % des charges de formation en 2024 ;
 
- la section « Développement des compétences des entreprises de moins de 50 salariés », qui représente environ 5 % ;
+• la section « Développement des compétences des entreprises de moins de 50 salariés », qui représente environ 5 % ;
 
- et les sections dites « complémentaires » (contributions conventionnelles, versements volontaires), qui couvrent environ 18 % des charges de formation en 2024.
+• et les sections dites « complémentaires » (contributions conventionnelles, versements volontaires), qui couvrent environ 18 % des charges de formation en 2024.
 
 <!-- p. 72 -->
 
@@ -1553,9 +1553,9 @@ Les opérateurs de compétences ont pris en charge financièrement les contrats 
 
 <!-- p. 74 -->
 
- lorsque l’apprenti est reconnu comme travailleur handicapé ;
+• lorsque l’apprenti est reconnu comme travailleur handicapé ;
 
- pour tenir compte des spécificités territoriales et sociales dans les départements et régions d’Outre-mer. Concrètement, la prise en charge financière est conditionnée au contrôle d’éligibilité du contrat. Elle est opérée selon un modèle d’avances versées aux CFA, sur la base des factures transmises à l’OPCO. 3. L’activité des OPCO au titre du PDC des entreprises de moins de 50 salaries
+• pour tenir compte des spécificités territoriales et sociales dans les départements et régions d’Outre-mer. Concrètement, la prise en charge financière est conditionnée au contrôle d’éligibilité du contrat. Elle est opérée selon un modèle d’avances versées aux CFA, sur la base des factures transmises à l’OPCO. 3. L’activité des OPCO au titre du PDC des entreprises de moins de 50 salaries
 
 ### En M€
 
@@ -1646,9 +1646,9 @@ Collecte des contributions conventionnelles par les OPCO
 
 Le montant total des contributions conventionnelles collectées en 2024 s’élève à 667,5 M€, soit environ 8 % des fonds gérés par les OPCO. Deux opérateurs concentrent à eux seuls près de la moitié de cette collecte :
 
- UNIFORMATION, avec 130,9 M€, soit 20 % des contributions collectées et 33 % de ses fonds gérés ;
+• UNIFORMATION, avec 130,9 M€, soit 20 % des contributions collectées et 33 % de ses fonds gérés ;
 
- OPCO Santé, avec 95,2 M€, soit 14 % de la collecte et 18 % de ses fonds gérés. À l’inverse, L’OPCOMMERCE et OPCO 2i recourent très faiblement à ce mode de financement, représentant chacun moins de 1 % de leurs fonds. Cette hétérogénéité s’explique par la décision propre à chaque branche d’instaurer (ou non) une contribution conventionnelle, ainsi que par la nature des besoins sectoriels, notamment lorsqu’il s’agit de formations obligatoires spécifiques non éligibles au financement du plan de développement des compétences des entreprises de moins de 50 salariés.
+• OPCO Santé, avec 95,2 M€, soit 14 % de la collecte et 18 % de ses fonds gérés. À l’inverse, L’OPCOMMERCE et OPCO 2i recourent très faiblement à ce mode de financement, représentant chacun moins de 1 % de leurs fonds. Cette hétérogénéité s’explique par la décision propre à chaque branche d’instaurer (ou non) une contribution conventionnelle, ainsi que par la nature des besoins sectoriels, notamment lorsqu’il s’agit de formations obligatoires spécifiques non éligibles au financement du plan de développement des compétences des entreprises de moins de 50 salariés.
 
 <!-- p. 77 -->
 
@@ -1693,13 +1693,13 @@ Les charges de formation prises en charge sur la section « versements volontair
 
 Les dépenses engagées sur cette section sont affectées aux :
 
- plans de développement des compétences (hors champ légal ou conventionnel),
+• plans de développement des compétences (hors champ légal ou conventionnel),
 
- actions de VAE (validation des acquis de l’expérience),
+• actions de VAE (validation des acquis de l’expérience),
 
- formations à destination des demandeurs d’emploi,
+• formations à destination des demandeurs d’emploi,
 
- actions de reconversion ou de promotion via l’alternance (Pro-A). L’année 2024 est marquée par une contraction généralisée des contributions volontaires, avec des baisses particulièrement fortes pour OCAPIAT (-63 %), CONSTRUCTYS (-68 %), ou encore L’OPCOMMERCE (-76 %). Seuls OPCO SANTÉ (+9 %) et dans une moindre mesure OPCO 2i (-1 %) maintiennent un niveau élevé d'activité sur cette section. 6. Conventions d’objectifs et de moyens : bilan 2023-2025 et préparation des futures COM
+• actions de reconversion ou de promotion via l’alternance (Pro-A). L’année 2024 est marquée par une contraction généralisée des contributions volontaires, avec des baisses particulièrement fortes pour OCAPIAT (-63 %), CONSTRUCTYS (-68 %), ou encore L’OPCOMMERCE (-76 %). Seuls OPCO SANTÉ (+9 %) et dans une moindre mesure OPCO 2i (-1 %) maintiennent un niveau élevé d'activité sur cette section. 6. Conventions d’objectifs et de moyens : bilan 2023-2025 et préparation des futures COM
 
 Dans la perspective du renouvellement des conventions d’objectifs et de moyens (COM) pour la période 2026-2028, un travail de bilan a été engagé par la DGEFP afin d’évaluer l’exécution des COM 2023-2025, arrivant à leur terme. Ces conventions, signées entre les OPCO et le ministère du Travail, de la Santé et des Solidarités en 2023, ont défini un cadre stratégique et opérationnel visant à renforcer le soutien à la formation professionnelle et à l’alternance, tout en intégrant des enjeux tels que la transition écologique, l’inclusion sociale et l’égalité professionnelle. Cinq objectifs communs avaient été fixés. Le premier portait sur le soutien financier aux projets de formation et de recrutement par alternance, en lien avec la gestion des contrats d’apprentissage et de professionnalisation. Le deuxième visait à améliorer l’accès à la formation pour les entreprises de moins de 50 salariés, en suivant un indicateur de taux de pénétration. Le troisième concernait la diversification des sources de financement des OPCO, à travers le recours à des cofinancements externes. Le quatrième objectif portait sur la qualité de gestion administrative, mesurée notamment par les délais de traitement et le coût de gestion par dossier. Enfin, le cinquième objectif portait sur l’accompagnement des entreprises dans leur transition écologique, introduit par la loi Climat et Résilience du 22 août 2021. Parallèlement à ces objectifs communs, chaque OPCO a défini cinq objectifs spécifiques reflétant les priorités sectorielles et territoriales de ses branches adhérentes. Certains OPCO ont ainsi intégré des indicateurs liés à la satisfaction des bénéficiaires (AKTO, OPCO 2i, AFDAS, OPCOMMERCE, OPCO SANTÉ), aux territoires ultramarins (AKTO, OPCO Mobilités, OPCOMMERCE, OPCO EP, Uniformation), ou encore à des thématiques ciblées comme l’égalité professionnelle (Mobilités, ATLAS), la transition énergétique (Constructys), la formation des demandeurs d’emploi (AFDAS, Constructys), ou la lutte contre l’illettrisme (Uniformation, ATLAS). Les COM 2023-2025 fixaient également une trajectoire de plafonnement des frais de gestion et de mission, notamment sur la section financière « alternance », stabilisée au niveau des dépenses constatées en 2022. Ces frais sont encadrés par l’article R. 6332-17 du Code du travail. Ce cadre financier visait à maîtriser les coûts de fonctionnement tout en garantissant l’efficience des opérateurs.
 
@@ -1741,11 +1741,11 @@ Les AT Pro prennent en charge les coûts pédagogiques, la rémunération et, le
 
 Les ressources dont disposent les AT Pro pour l’accomplissement de leurs missions au titre du projet de transition professionnelle sont attribuées par décision du conseil d’administration de France compétences. Les AT Pro perçoivent également des aides de l’État, des collectivités ou du Fonds social européen. L’établissement des frais de gestion qui leur sont affectés dans ce cadre fait l’objet d’une convention signée avec la D(R)EETS de leur territoire. Ces frais de gestion s’expriment en pourcentage de la dotation attribuée par France compétences. Par ailleurs, deux dotations spécifiques sont financées par la branche ATMP de la sécurité sociale, et acceptées par France compétences :
 
- Une dotation permet la prise en charge des PTP relevant du fonds d’investissement pour la prévention de l’usure professionnelle. Elle vise
+• Une dotation permet la prise en charge des PTP relevant du fonds d’investissement pour la prévention de l’usure professionnelle. Elle vise
 
 notamment les salariés concernés par les risques professionnels ergonomiques.
 
- Une dotation permet la prise en charge des demandes relatives au dispositif « Prévention usure – Reconversion » (PUR). Tout salarié qui respecte les conditions d’éligibilité et de financement du dispositif (droits inscrits au C2P) a droit au financement de sa formation. En 2023, les AT Pro avaient perçu 530,2 M€ destinés à l’accomplissement de leurs missions. En 2024, ce montant s’élève à 426,1 M€, soit une baisse de 19,6 %. En moyenne, en métropole, le taux de frais de gestion des AT Pro représente 10,8 % de la dotation reçue (contre 10 % en 2023). Les frais de gestion de l’ensemble des AT Pro s’établissent à 46,1 M€, stables en valeur absolue, mais rapportés à une dotation en baisse. L’effectif global est de 450 ETP, en diminution par rapport à 2023 (473 ETP). Tableau de synthèse des frais de gestion des Transitions pro en 2024
+• Une dotation permet la prise en charge des demandes relatives au dispositif « Prévention usure – Reconversion » (PUR). Tout salarié qui respecte les conditions d’éligibilité et de financement du dispositif (droits inscrits au C2P) a droit au financement de sa formation. En 2023, les AT Pro avaient perçu 530,2 M€ destinés à l’accomplissement de leurs missions. En 2024, ce montant s’élève à 426,1 M€, soit une baisse de 19,6 %. En moyenne, en métropole, le taux de frais de gestion des AT Pro représente 10,8 % de la dotation reçue (contre 10 % en 2023). Les frais de gestion de l’ensemble des AT Pro s’établissent à 46,1 M€, stables en valeur absolue, mais rapportés à une dotation en baisse. L’effectif global est de 450 ETP, en diminution par rapport à 2023 (473 ETP). Tableau de synthèse des frais de gestion des Transitions pro en 2024
 
 <!-- p. 82 -->
 
@@ -1793,19 +1793,19 @@ Les FAF sont habilités par le ministère chargé de la formation professionnell
 
 L’organisation de ces FAF repose sur le principe d’un FAF unique pour l’ensemble d’une catégorie professionnelle sur le territoire français. Les FAF ont comptabilisé en 2024 des contributions à hauteur de près de 335 M€. (En raison de règles de comptabilisation au niveau des FAF, certains versements de France compétences peuvent « basculer » des comptes d’un exercice à un autre, les montants comptabilisés par France compétences et par les FAF peuvent ainsi ne pas être identiques.) Ces fonds d'assurance formation sont au nombre de sept :
 
- Association de gestion du financement de la formation des chefs d’entreprise (Agefice) ;
+• Association de gestion du financement de la formation des chefs d’entreprise (Agefice) ;
 
- Fonds d’assurance formation de la profession médicale (FAF-PM) ;
+• Fonds d’assurance formation de la profession médicale (FAF-PM) ;
 
- Fonds interprofessionnel des professionnels libéraux (FIF-PL) ;
+• Fonds interprofessionnel des professionnels libéraux (FIF-PL) ;
 
- Fonds d’assurance formation des chefs d’entreprise artisanale (Fafcea) ;
+• Fonds d’assurance formation des chefs d’entreprise artisanale (Fafcea) ;
 
- Fonds pour la formation des entrepreneurs du vivant (Vivea). Deux d’entre eux sont rattachés aux opérateurs de compétences régissant leur champ d’intervention :
+• Fonds pour la formation des entrepreneurs du vivant (Vivea). Deux d’entre eux sont rattachés aux opérateurs de compétences régissant leur champ d’intervention :
 
- La section professionnelle paritaire (SPP) pêche et cultures marines de l’OPCO Ocapiat ;
+• La section professionnelle paritaire (SPP) pêche et cultures marines de l’OPCO Ocapiat ;
 
- Le Fonds d'assurance formation des artistes auteurs au sein de l’OPCO Afdas.
+• Le Fonds d'assurance formation des artistes auteurs au sein de l’OPCO Afdas.
 
 ### Caractéristiques des FAF
 
@@ -2636,27 +2636,27 @@ Site internet : https://www.francetravail.fr/
 
 France Travail intervient à travers un panel de dispositifs de formation et d’accompagnement :
 
- Les actions de formation conventionnées (AFC, AFC FOAD) : formations
+• Les actions de formation conventionnées (AFC, AFC FOAD) : formations
 
 achetées sur appel d’offres, souvent en lien avec les besoins sectoriels ou territoriaux.
 
- Les préparations opérationnelles à l’emploi (POEI, POEC) : formations adaptées
+• Les préparations opérationnelles à l’emploi (POEI, POEC) : formations adaptées
 
 à un poste précis, souvent en lien direct avec une promesse d’embauche.
 
- Les aides individuelles à la formation (AIF) : financement de projets de
+• Les aides individuelles à la formation (AIF) : financement de projets de
 
 formation personnalisés portés par les demandeurs d’emploi.
 
- Les formations ouvertes et à distance (FOAD), actions de formation en situation
+• Les formations ouvertes et à distance (FOAD), actions de formation en situation
 
 de travail (AFEST) : modalités pédagogiques innovantes.
 
- Les abondements CPF : France Travail peut compléter les droits CPF d’un
+• Les abondements CPF : France Travail peut compléter les droits CPF d’un
 
 demandeur d’emploi si le coût de la formation dépasse son crédit disponible.
 
- Les rémunérations stagiaires (RFF, RFFT) : pour soutenir les parcours de
+• Les rémunérations stagiaires (RFF, RFFT) : pour soutenir les parcours de
 
 formation des personnes sans revenu de remplacement.
 
@@ -2688,15 +2688,15 @@ d’information pour suivre l'évolution des formations et l'insertion professio
 
 ## sont de :
 
- contribuer à la réussite du nouveau cycle PIC (Plan d’Investissement dans les
+⇨ contribuer à la réussite du nouveau cycle PIC (Plan d’Investissement dans les
 
 Compétences) dans les Régions et au niveau national en garantissant efficience et performance et simplifier l’accès à la formation ;
 
- installer et outiller, la démarche/le réflexe « Former pour Recruter » au cœur
+⇨ installer et outiller, la démarche/le réflexe « Former pour Recruter » au cœur
 
 de France Travail et du réseau Pour l’Emploi (RPE) au bénéfice des demandeurs d’emploi et des entreprises ;
 
- contribuer à la simplification et à l’optimisation des systèmes d’information
+⇨ contribuer à la simplification et à l’optimisation des systèmes d’information
 
 de l’écosystème formation et du partage des données en lien avec et pour tous les acteurs.
 
@@ -3472,13 +3472,13 @@ S’agissant du volet « Transco-congé de mobilité », les frais pédagogiques
 
 En 2024, Transitions collectives demeure un dispositif à faible volumétrie, malgré des ajustements successifs et une volonté politique de renforcer son ancrage territorial. Sur l’ensemble de l’année :
 
- 352 dossiers ont été déposés, contre 292 en 2023 (+20 %) ;
+• 352 dossiers ont été déposés, contre 292 en 2023 (+20 %) ;
 
- 335 ont été pris en charge, soit un taux de validation de 95 %, en légère hausse par rapport à l’an passé ;
+• 335 ont été pris en charge, soit un taux de validation de 95 %, en légère hausse par rapport à l’an passé ;
 
- Le montant total engagé, après annulations, s’élève à 6,95 M€ ;
+• Le montant total engagé, après annulations, s’élève à 6,95 M€ ;
 
- Le coût moyen par dossier pris en charge est de 27 804 €, en augmentation par rapport à 2023 (25 800 € environ).
+• Le coût moyen par dossier pris en charge est de 27 804 €, en augmentation par rapport à 2023 (25 800 € environ).
 
 La région Hauts-de-France concentre toujours la majorité des dossiers avec 216 demandes (dont 211 acceptées), pour un engagement de 3,29 M€, soit près de la moitié des montants engagés au niveau national. Ce dynamisme s'explique notamment par une forte mobilisation des partenaires territoriaux et une implication soutenue des Transitions Pro locales.
 
@@ -3488,19 +3488,19 @@ D’autres régions telles que le Centre-Val de Loire, l’Île-de-France, ou l�
 
 Malgré une légère progression du nombre de dossiers, Transco peine encore à s’imposer comme un levier structurant de reconversion collective. Le dispositif reste difficile à mobiliser pour de nombreuses entreprises, notamment en raison de :
 
- La complexité administrative et du manque de lisibilité de l’ingénierie de parcours ;
+• La complexité administrative et du manque de lisibilité de l’ingénierie de parcours ;
 
- Une articulation peu fluide avec les autres dispositifs de reconversion (PTP, RCC) ;
+• Une articulation peu fluide avec les autres dispositifs de reconversion (PTP, RCC) ;
 
- Une mobilisation inégale des acteurs régionaux.
+• Une mobilisation inégale des acteurs régionaux.
 
 Pour autant, plusieurs actions ont été engagées pour faciliter son déploiement, notamment à travers :
 
- L’amélioration des outils d’information à destination des entreprises ;
+• L’amélioration des outils d’information à destination des entreprises ;
 
- Le renforcement du rôle des CEP pour détecter les salariés concernés ;
+• Le renforcement du rôle des CEP pour détecter les salariés concernés ;
 
- Le soutien renforcé aux Transitions Pro dans leur mission d’animation territoriale.
+• Le soutien renforcé aux Transitions Pro dans leur mission d’animation territoriale.
 
 En 2025, le positionnement du dispositif pourrait évoluer dans le cadre d’une réflexion plus large sur l’accompagnement des transitions professionnelles, en lien avec les travaux autour de la convention État-France compétences et de la réforme de la reconversion.
 
@@ -3572,11 +3572,11 @@ Source : états statistiques et financiers 2024 des AT Pro L’essentiel des dé
 
 Les PTP financent le plus souvent des actions de formation de longue durée. Comme en 2023, 81 % des parcours de formation financés en 2024 ont une durée supérieure à 500 heures. La proportion de formations supérieures à 800 heures reste stable, à environ 65 % des formations financées. Certains secteurs sont particulièrement concernés par ces parcours longs, notamment le secteur médico-social, la durée d’une formation au diplôme d’État d’infirmier restant de trois ans. Les bénéficiaires des PTP sont en 2024 majoritairement des employés (60 %) et des ouvriers (20 %). L’analyse des niveaux de formation des bénéficiaires avant et après formation indique que :
 
- les PTP permettent aux personnes peu qualifiées d’améliorer sensiblement leur niveau de qualification ;
+• les PTP permettent aux personnes peu qualifiées d’améliorer sensiblement leur niveau de qualification ;
 
- les parcours visent majoritairement les niveaux de formation 3 à 5 (CAP à BTS/DUT) ;
+• les parcours visent majoritairement les niveaux de formation 3 à 5 (CAP à BTS/DUT) ;
 
- les personnes dont le niveau de formation avant parcours est élevé tendent parfois à cibler des certifications de niveau inférieur à leur niveau d’origine, lorsqu’elles visent des reconversions dans des secteurs spécifiques (ex. métiers manuels ou médico-sociaux).
+• les personnes dont le niveau de formation avant parcours est élevé tendent parfois à cibler des certifications de niveau inférieur à leur niveau d’origine, lorsqu’elles visent des reconversions dans des secteurs spécifiques (ex. métiers manuels ou médico-sociaux).
 
 <!-- p. 165 -->
 
@@ -4539,25 +4539,25 @@ Les travailleurs non-salariés (TNS) bénéficient d’un droit à la formation 
 
 Les formations suivies par les travailleurs non-salariés présentent des caractéristiques proches de celles observées les années précédentes :
 
- 91 % des actions de formation ont une durée inférieure à 60 heures, avec une moyenne de 20 heures par action ;
+• 91 % des actions de formation ont une durée inférieure à 60 heures, avec une moyenne de 20 heures par action ;
 
- 36 % des formations durent moins de 10 heures, illustrant la prépondérance des formats courts, souvent mobilisés pour des remises à niveau ou l’actualisation de compétences réglementaires ;
+• 36 % des formations durent moins de 10 heures, illustrant la prépondérance des formats courts, souvent mobilisés pour des remises à niveau ou l’actualisation de compétences réglementaires ;
 
 <!-- p. 210 -->
 
- 85 % des actions ne donnent pas lieu à certification, les TNS mobilisant prioritairement des formations non diplômantes mais opérationnelles, souvent centrées sur la gestion, les évolutions réglementaires ou techniques.
+• 85 % des actions ne donnent pas lieu à certification, les TNS mobilisant prioritairement des formations non diplômantes mais opérationnelles, souvent centrées sur la gestion, les évolutions réglementaires ou techniques.
 
 ## Une mobilisation différenciée selon les secteurs
 
 La montée en charge des FAF varie selon les secteurs professionnels :
 
- Le FIF PL demeure le premier fonds en nombre de bénéficiaires, avec plus de 165 000 professionnels libéraux formés, en lien avec l’effort de digitalisation et les évolutions des référentiels professionnels.
+• Le FIF PL demeure le premier fonds en nombre de bénéficiaires, avec plus de 165 000 professionnels libéraux formés, en lien avec l’effort de digitalisation et les évolutions des référentiels professionnels.
 
- Le FAFCEA poursuit sa dynamique, en soutenant près de 70 000 artisans, pour un volume de 2  millions d’heures-stagiaires, en hausse de 9 %.
+• Le FAFCEA poursuit sa dynamique, en soutenant près de 70 000 artisans, pour un volume de 2  millions d’heures-stagiaires, en hausse de 9 %.
 
- Le VIVEA conforte sa place avec près de 146 000 exploitants agricoles formés, un chiffre stable, mais des volumes d’heures en légère hausse.
+• Le VIVEA conforte sa place avec près de 146 000 exploitants agricoles formés, un chiffre stable, mais des volumes d’heures en légère hausse.
 
- En revanche, la formation des professions médicales (FAF PM) et des artistes auteurs (AFDAS) reste plus modeste en volume, bien qu’en hausse.
+• En revanche, la formation des professions médicales (FAF PM) et des artistes auteurs (AFDAS) reste plus modeste en volume, bien qu’en hausse.
 
 <!-- p. 211 -->
 
@@ -4812,25 +4812,25 @@ Le catalogue FOAD propose également des formations de préparation à la qualif
 
 Pour cette fin d’année 2025, France Travail vient d’attribuer 3 nouveaux lots à son marché FOAD :
 
- Métiers du développement informatique,
+• Métiers du développement informatique,
 
- FLE (Français Langue Etrangère) à visée professionnelle (BTP, Service à la
+• FLE (Français Langue Etrangère) à visée professionnelle (BTP, Service à la
 
 personne, Hôtellerie- restauration et Logistique)
 
- Entrepreneuriat et gestion d’entreprise.
+• Entrepreneuriat et gestion d’entreprise.
 
 ### 4 - Poursuite du portage de plusieurs dispositifs du PIC par la direction générale de France Travail :
 
- Convention financière État/France Travail pour les POEC et accord-cadre
+• Convention financière État/France Travail pour les POEC et accord-cadre
 
 pluriannuel avec les OPCO,
 
- Convention financière État/France Travail pour amplifier le recours aux POEI
+• Convention financière État/France Travail pour amplifier le recours aux POEI
 
 dans le cadre du droit d’usage mis en œuvre dans les nouveaux PRIC),
 
- Poursuite du marché AFEST mise en œuvre par France Travail depuis fin 2022.
+• Poursuite du marché AFEST mise en œuvre par France Travail depuis fin 2022.
 
 ### 5 - Extension de OuiForm aux conseillers France Travail en 2025 :
 
@@ -5083,7 +5083,7 @@ Par ailleurs, l’Onisep développe de nombreux partenariats, notamment avec les
 
 Enfin, l’Onisep est pilote du programme « Avenir(s) », en lien avec ses ministères de tutelle et un consortium de 10 partenaires. D’une durée de 10 ans et financé à hauteur de 30 M€ dans le cadre de France 2030, il est coordonné par l’Onisep. Il articule 3 projets :
 
- une plateforme numérique d’éducation à l’orientation et d’accompagnement à la construction des projets d’avenir, interopérable avec les outils d’affectation (Affelnet-lycée et Parcoursup) qui a été mise à disposition des élèves de la cinquième à la terminale et de leurs accompagnateurs dès la fin 2024 ;  deux portfolios de compétences permettant aux jeunes de conserver les acquis de leurs compétences (enseignement scolaire et enseignement supérieur) ;  un outil de conscientisation et de développement des compétences du XXIème siècle, permettant de prendre conscience de leur importance dans une trajectoire d’orientation réussie.
+• une plateforme numérique d’éducation à l’orientation et d’accompagnement à la construction des projets d’avenir, interopérable avec les outils d’affectation (Affelnet-lycée et Parcoursup) qui a été mise à disposition des élèves de la cinquième à la terminale et de leurs accompagnateurs dès la fin 2024 ; • deux portfolios de compétences permettant aux jeunes de conserver les acquis de leurs compétences (enseignement scolaire et enseignement supérieur) ; • un outil de conscientisation et de développement des compétences du XXIème siècle, permettant de prendre conscience de leur importance dans une trajectoire d’orientation réussie.
 
 Le programme Avenir(s) est au cœur du plan Avenir présenté par la ministre de l’Éducation nationale, de l’Enseignement supérieur et de la recherche le 5 juin 2025. Il constitue le socle pédagogique de l’éducation à l’orientation dans tous les établissements scolaires du second degré.
 
@@ -5105,7 +5105,7 @@ La direction de l’évaluation, de la prospective et de la performance (DEPP) d
 
 Dans le cadre du plan « Avenir », mis en œuvre dans les établissements scolaires du second degré à compter de la rentrée 2025, une charte nationale entre l’État et les Régions renforce leur alliance en précisant les rôles de chacun :
 
- l’État assure l’éducation à l’orientation à travers un projet pluriannuel défini et mis en œuvre dans chaque établissement scolaire. Ce projet prévoit notamment l’organisation de quatre demi-journées dédiées à la découverte des métiers et des formations de la classe de 5e à la classe de terminale ; il s’appuie sur la plateforme « Avenir(s) » développée par l’Onisep ;  les régions mettent en relation les établissements avec les entreprises et déploient une offre de services d’information sur les métiers et les formations pour les établissements scolaires, universitaires et les CFA de leur territoire. Cette offre de services est valorisée auprès des équipes éducatives et des élèves dans la plateforme Avenir(s).
+• l’État assure l’éducation à l’orientation à travers un projet pluriannuel défini et mis en œuvre dans chaque établissement scolaire. Ce projet prévoit notamment l’organisation de quatre demi-journées dédiées à la découverte des métiers et des formations de la classe de 5e à la classe de terminale ; il s’appuie sur la plateforme « Avenir(s) » développée par l’Onisep ; • les régions mettent en relation les établissements avec les entreprises et déploient une offre de services d’information sur les métiers et les formations pour les établissements scolaires, universitaires et les CFA de leur territoire. Cette offre de services est valorisée auprès des équipes éducatives et des élèves dans la plateforme Avenir(s).
 
 Par ailleurs, les efforts d’orientation, réalisés par les différents acteurs, s’inscrivent pleinement dans la mise en œuvre d’une obligation de formation pour les 16 à 18 ans, depuis 2020. Ainsi, plusieurs dispositifs issus de la réforme de la voie professionnelle sont mis en œuvre afin de prévenir le décrochage scolaire et sécuriser l’insertion professionnelle des jeunes.
 
@@ -5776,7 +5776,7 @@ L’Afpa met également en œuvre des programmes visant à la qualification de p
 
 En qualité d’organisme de formation, l’Afpa dispense des formations ouvertes aux demandeurs d’emploi et aux salariés pour favoriser l’accès à un premier emploi, le retour à l’emploi et le développement des compétences tout au long de la vie. Bilan 2024
 
- Entrées en formation et heures de formation dispensées : Le nombre de demandeurs d’emploi entrés en formation a diminué de 25% en 2024, passant de 49 830 entrées en 2023 à 37 475 entrées en 2024. Le nombre de salariés entrés en formation a lui aussi diminué dans une ampleur moindre (-3%).
+• Entrées en formation et heures de formation dispensées : Le nombre de demandeurs d’emploi entrés en formation a diminué de 25% en 2024, passant de 49 830 entrées en 2023 à 37 475 entrées en 2024. Le nombre de salariés entrés en formation a lui aussi diminué dans une ampleur moindre (-3%).
 
 <!-- tableau id=p260-t576 pages=260 -->
 | Entrées stagiaires | 2022 | 2023 | 2024 | Var. 2023/2022 | Var. 2024/2023 |
@@ -5895,9 +5895,9 @@ Les formations sont entièrement en ligne, sur une plateforme d’apprentissage 
 
 Les formations professionnelles du Cned sont finançables via plusieurs dispositifs :
 
- Compte Personnel de Formation (CPF) : le Cned est référencé sur la plateforme MonCompteFormation permettant de financer une formation éligible ;
+• Compte Personnel de Formation (CPF) : le Cned est référencé sur la plateforme MonCompteFormation permettant de financer une formation éligible ;
 
- Autres financeurs : selon le statut, d’autres dispositifs sont possibles : OPCO (financement par la branche professionnelle), Transition Pro (ex-FONGECIF), France Travail, fonds d’assurance formation pour les indépendants, collectivités, entreprises, etc. Le Cned étant certifié Qualiopi, ces formations sont éligibles aux financements publics et mutualisés, tels que le CPF ou d’autres dispositifs de prise en charge. Cela garantit également que les dispositifs proposés répondent aux exigences des financeurs publics en matière d’acquisition de compétences et d’accompagnement, confortant ainsi le
+• Autres financeurs : selon le statut, d’autres dispositifs sont possibles : OPCO (financement par la branche professionnelle), Transition Pro (ex-FONGECIF), France Travail, fonds d’assurance formation pour les indépendants, collectivités, entreprises, etc. Le Cned étant certifié Qualiopi, ces formations sont éligibles aux financements publics et mutualisés, tels que le CPF ou d’autres dispositifs de prise en charge. Cela garantit également que les dispositifs proposés répondent aux exigences des financeurs publics en matière d’acquisition de compétences et d’accompagnement, confortant ainsi le
 
 <!-- p. 268 -->
 <!-- entete-page: PLF 2025 266 -->
@@ -5914,11 +5914,11 @@ En 2024, l’activité du Cned liée au Compte Personnel de Formation (CPF) a co
 
 Les formations du Cned les plus sollicitées via le CPF en 2024 sont :
 
- la formation de secrétaire médicale et médico-sociale (S2MS) ;
+• la formation de secrétaire médicale et médico-sociale (S2MS) ;
 
- le CAP Accompagnant éducatif petite enfance (AEPE) ;
+• le CAP Accompagnant éducatif petite enfance (AEPE) ;
 
- les certifications en anglais. Le Cned continue d’enrichir son catalogue avec des formations certifiantes et diplômantes, reconnues par l’État et adaptées aux besoins du marché du travail, tout en poursuivant sa démarche d’amélioration continue de la qualité des parcours proposés. Par exemple, en 2024, l’établissement, dans le cadre de l’AMI-CMA porté par le Campus Cyber, a conçu une nouvelle formation d’assistant en cybersécurité de niveau 4/5 à destination des TPE/PME et collectivités, au catalogue depuis le printemps
+• les certifications en anglais. Le Cned continue d’enrichir son catalogue avec des formations certifiantes et diplômantes, reconnues par l’État et adaptées aux besoins du marché du travail, tout en poursuivant sa démarche d’amélioration continue de la qualité des parcours proposés. Par exemple, en 2024, l’établissement, dans le cadre de l’AMI-CMA porté par le Campus Cyber, a conçu une nouvelle formation d’assistant en cybersécurité de niveau 4/5 à destination des TPE/PME et collectivités, au catalogue depuis le printemps
 
 2025.
 
@@ -6253,7 +6253,7 @@ La certification Qualiopi atteste de la conformité des organismes de formation 
 
 Les organismes sont audités à partir de sept critères :
 
- Les conditions d’information du public sur les prestations proposées, les délais pour y accéder et les résultats obtenus ;  L’identification précise des objectifs des prestations proposées et l’adaptation de ces prestations aux publics bénéficiaires, lors de la conception des prestations ;  L’adaptation aux publics bénéficiaires des prestations et des modalités d’accueil, d’accompagnement, de suivi et d’évaluation mises en œuvre ;  L’adéquation des moyens pédagogiques, techniques et d’encadrement aux prestations mises en œuvre ;  La qualification et le développement des connaissances et compétences des personnels chargés de mettre en œuvre les prestations ;  L’inscription et l’investissement du prestataire dans son environnement professionnel ;  Le recueil et la prise en compte des appréciations et des réclamations formulées
+• Les conditions d’information du public sur les prestations proposées, les délais pour y accéder et les résultats obtenus ; • L’identification précise des objectifs des prestations proposées et l’adaptation de ces prestations aux publics bénéficiaires, lors de la conception des prestations ; • L’adaptation aux publics bénéficiaires des prestations et des modalités d’accueil, d’accompagnement, de suivi et d’évaluation mises en œuvre ; • L’adéquation des moyens pédagogiques, techniques et d’encadrement aux prestations mises en œuvre ; • La qualification et le développement des connaissances et compétences des personnels chargés de mettre en œuvre les prestations ; • L’inscription et l’investissement du prestataire dans son environnement professionnel ; • Le recueil et la prise en compte des appréciations et des réclamations formulées
 
 par les parties prenantes aux prestations délivrées. Ces sept critères sont reliés à 22 indicateurs qui s’appliquent à l’ensemble des prestataires auxquels s’ajoutent 10 indicateurs spécifiques à l’apprentissage ou aux formations certifiantes.
 
@@ -6328,14 +6328,14 @@ En M€
 
 Source : France compétences, montants collectés par les caisses de la MSA et montants dus aux Urssaf déduction faite d’un taux de non-recouvrement de 0, 8 % et avant frais de recouvrement URSSAF. Depuis le 1er janvier 2022, les URSSAF et Caisses de la Mutualité sociale agricole recouvrent les contributions légales de formation professionnelle et de l’alternance. La contribution unique de formation professionnelle et de l’alternance – CUFPA - (10,6 Md€) : La CUFPA est composée de la contribution de formation professionnelle et de la part principale de la taxe d’apprentissage. Le montant total de la CUFPA (contribution de formation professionnelle + part principale de la taxe d’apprentissage) s’est élevé à 10,66 Md€ en 2024, en progression de +4,5 % par rapport à 2023 (10,2 Md€).
 
- Contribution à la formation professionnelle (CFP) : La CFP atteint 6,8 Md€, contre 6,5 Md€ en 2023, soit une hausse de +4,6 %. Elle repose sur un taux de 0,55 % pour les entreprises de moins de 11 salariés et 1 % pour celles de 11 salariés et plus.
+• Contribution à la formation professionnelle (CFP) : La CFP atteint 6,8 Md€, contre 6,5 Md€ en 2023, soit une hausse de +4,6 %. Elle repose sur un taux de 0,55 % pour les entreprises de moins de 11 salariés et 1 % pour celles de 11 salariés et plus.
 
 <!-- p. 286 -->
 <!-- entete-page: PLF 2025 284 -->
 
 Formation professionnelle
 
- Part principale de la taxe d’apprentissage : Le produit collecté s’établit à 3,86 Md€ en 2024, contre 3,7 Md€ en 2023, soit une hausse de +4,3 %. La Taxe d’apprentissage est constituée de deux fractions avec :
+• Part principale de la taxe d’apprentissage : Le produit collecté s’établit à 3,86 Md€ en 2024, contre 3,7 Md€ en 2023, soit une hausse de +4,3 %. La Taxe d’apprentissage est constituée de deux fractions avec :
 
 - la part principale de la taxe au taux de 0,59 %. L’employeur peut déduire de cette fraction des montants plafonnés en cas de dépenses réalisées par l’entreprise pour un centre de formation d’apprentis interne ou pour le développement d’offres nouvelles de formation, dès lors que cela concerne des apprentis de l’entreprise.
 
@@ -6523,7 +6523,7 @@ Depuis novembre 2019, les personnes ayant acquis des droits sur leur compte pers
 
 La gestion du Compte personnel de formation s'effectue via un système d’information géré par la Caisse des Dépôts et des Consignations. Ce système d'information permet de collecter :
 
- Des données personnelles relatives au titulaire du CPF ;  Les données relatives aux heures comptabilisées (heures acquises au titre du DIF, heures inscrites sur le CPF, abondements…)  ;  Des données concernant le dossier de formation (formations éligibles, informations diverses sur la formation retenue, statut de l’intéressé, coordonnées de son employeur, le cas échéant) ;  Des données relatives au passeport d’orientation, de formation et de compétences.
+• Des données personnelles relatives au titulaire du CPF ; • Les données relatives aux heures comptabilisées (heures acquises au titre du DIF, heures inscrites sur le CPF, abondements…)  ; • Des données concernant le dossier de formation (formations éligibles, informations diverses sur la formation retenue, statut de l’intéressé, coordonnées de son employeur, le cas échéant) ; • Des données relatives au passeport d’orientation, de formation et de compétences.
 
 ## L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier (BPF)
 

@@ -1674,7 +1674,7 @@ Ce passage à six centres constitue la dernière étape des reconfigurations env
 
 Le réseau des CGR est complété depuis 2018 par des centres service retraite (CSR), auparavant situés à Bordeaux et Rennes et désormais regroupés à Laval sur un seul centre. Ce CSR a vocation à centraliser les contacts avec l’ensemble des pensionnés et à leur apporter une réponse de premier niveau. S’il n’est pas en mesure d’apporter une réponse ou si le niveau d’expertise requis l’exige, les sollicitations sont ensuite dirigées vers le SRE ou vers les CGR.
 
-###### 
+###### ⁂
 
 Les recommandations formulées en 2015 par la Cour ont globalement été suivies. Quatre d’entre elles ont ainsi été mises en œuvre, au moins partiellement, contribuant à achever au plan technique et organisationnel la réforme engagée en 2007-2009 et à améliorer la performance du SRE. Pour autant, des redéploiements d’effectifs restent à opérer parmi les principaux employeurs de l’État. En revanche, la connaissance et la transparence des coûts de gestion du régime n’ont que marginalement progressé et restent des enjeux à traiter
 
@@ -1776,7 +1776,7 @@ La numérisation croissante des services publics rend sans doute moins pertinent
 
 Enfin, en réponse à la troisième recommandation de la Cour visant à réduire les prix pratiqués dans le cadre du monopole, des efforts ont été entrepris par IN Groupe, notamment la restructuration profonde de son site industriel dans le cadre du plan Douai 2.0. Il reste cependant des progrès à faire dans la mise en œuvre de cette recommandation, en particulier en améliorant la lisibilité des modalités d’allocation des charges entre activités pour mieux étayer la politique tarifaire pratiquée par le groupe et d’éventuelles économies possibles. Le secrétariat général du ministère de l’intérieur défend pour cela la réalisation périodique d’un audit externe permettant de justifier les coûts de production associés aux prestations réalisées.
 
-###### 
+###### ⁂
 
 Les neuf recommandations formulées par la Cour en 2015 ont été largement suivies d’effet. Sept ont été totalement ou partiellement mises en œuvre, parfois en adaptant les moyens pour répondre au mieux aux objectifs définis par la Cour. Leur mise en œuvre a accompagné le développement et les transformations de l’Imprimerie nationale.
 
@@ -2569,7 +2569,7 @@ Dans ce nouveau cadre, le CNAPS ne jouera qu’un rôle très second en apportan
 
 Cet ensemble de constatations a conduit la Cour à réitérer quatre des recommandations qu’elle avait formulées en 2018 et qui n’ont pas depuis lors été mises en œuvre.
 
-###### 
+###### ⁂
 
 ###### Recommandations de 2018 reconduites
 
@@ -2685,7 +2685,7 @@ Aussi, les pistes de développement entrouvertes par Ladom pour trouver de nouve
 
 Cette situation conduit l’agence à accélérer sa réflexion sur l’ajustement, non seulement de son offre de services mais aussi de son organisation et de ses moyens, notamment financiers. Ladom reconnaît que « le contrôle de la Cour (…) reflète très bien la période de métamorphose qui s’est ouverte pour Ladom [qui est] pleinement consciente de l’évolution du champ de la continuité territoriale [et] a initié un processus de consultation visant à réinterroger ses missions au regard de l’évolution des modes de travail, des interactions sociales, de la technologie, de la mobilité sociale, de la situation climatique et bien sûr de la situation économique et sociales des territoires ». Cette réflexion devrait être en principe formalisée dans le projet stratégique « Ladom 2024 ». L’urgence en est soulignée par les tutelles ministérielles, tandis que la délégation générale à l’emploi et la formation professionnelle insiste sur la nécessité de procéder rapidement à un bilan collectif de la mise en œuvre de l’accord-cadre avec Pôle emploi et d’en tirer toutes les conclusions.
 
-###### 
+###### ⁂
 
 62  La Foad est « une « formation ouverte et/ou à distance » correspondant à un dispositif souple de formation organisé en fonction de besoins individuels ou collectifs (individus, entreprises, territoires). Elle comporte des apprentissages individualisés et l’accès à des ressources et compétences locales ou à distance. » (cf. circulaire DGEFP n° 2001-22 du 20 juillet 2001). 63  De 35 870 à 53 540 formations réalisées (source : Pôle emploi-25 octobre 2022). 64  Institut de formation aux carrières administratives, sanitaires et sociales, établissement public situé à Dieppe, également placé sous la tutelle du ministère des outre-mer. 65  Centre de formation du Service militaire adapté de Périgueux (116 actions de formation prévues en 2022) et Institut de formation aux carrières administratives sanitaires et sociales (256 actions en 2022).
 
@@ -2950,13 +2950,13 @@ Source : Cour des comptes
 
 ###### Auparavant, des comptes insincères et partiels. → Aujourd’hui, une activité enfin décrite comptablement.
 
-###### Produits d’exploitation : 89 919 616 €*
+###### ●Produits d’exploitation : 89 919 616 €*
 
 0 10 20 30 40 50
 
-###### Charges d’exploitation : 88 726 010 €*
+###### ●Charges d’exploitation : 88 726 010 €*
 
-###### Résultat net : 2 199 304 €*
+###### ●Résultat net : 2 199 304 €*
 
 1 2 3
 

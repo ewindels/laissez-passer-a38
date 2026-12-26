@@ -1630,13 +1630,13 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### Amendements Assemblée nationale :
 
-1) numéro II-10 – Plan de retour à l’équilibre des finances publiques :  −40 693 781 € en AE et CP  +173 500 € en AE et CP au titre de la réserve parlementaire à titre non reconductible et conformément au souhait de la commission des finances.
+1) numéro II-10 – Plan de retour à l’équilibre des finances publiques : • −40 693 781 € en AE et CP • +173 500 € en AE et CP au titre de la réserve parlementaire à titre non reconductible et conformément au souhait de la commission des finances.
 
-2) numéro II-24 – ACNUSA :  −17 248 € en AE et CP
+2) numéro II-24 – ACNUSA : • −17 248 € en AE et CP
 
 Cette minoration a, en fait, été imputée sur les crédits de l’action 14 « Soutien, régulation et contrôle dans les domaines fluviaux, maritimes et aériens ».
 
-3) numéro II-291 – Plan de retour à l’équilibre des finances publiques :  −58 000 000 € en AE et CP
+3) numéro II-291 – Plan de retour à l’équilibre des finances publiques : • −58 000 000 € en AE et CP
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 51 -->
@@ -1645,13 +1645,13 @@ Cette minoration a, en fait, été imputée sur les crédits de l’action 14 «
 
 1) numéro II-176 – Transfert de compétence et de service aux collectivités territoriales : crédits minorés au titre de la réforme de la tarification ferroviaire :
 
- −985 910 € en AE et CP
+• −985 910 € en AE et CP
 
 Cette réforme a été mise en place dans le but de rapprocher la structure des redevances de celle des coûts. Les accroissements de charges résultant de la mise en œuvre de cette réforme ont été compensés aux  régions, compétentes en matière d’organisation des services ferroviaires régionaux de voyageurs. Cette compensation a été initialement calculée sur la base de données provisoires (estimation du trafic 2009). Les données définitives conduisent à une actualisation du droit à compensation des régions et des crédits inscrits à ce titre sur le budget général de l’État.
 
 2) à titre non reconductible :
 
-####  7 000 € en AE et CP au titre de la réserve parlementaire
+#### • 7 000 € en AE et CP au titre de la réserve parlementaire
 
 Le tableau ci-dessous présente la répartition par action et titre du passage du PLF à la LFI 2012 :
 
@@ -5375,11 +5375,11 @@ Les taux d’actifs mesurés chaque année résultent d’une enquête annuelle 
 
 Les résultats de 2012 ne peuvent donc se comparer que de deux façons suivantes à ceux des années précédentes :
 
- - en ne prenant en compte que les élèves issus des LPM, comparaison qui fait l’objet de l’analyse ci-dessus ;
+• - en ne prenant en compte que les élèves issus des LPM, comparaison qui fait l’objet de l’analyse ci-dessus ;
 
- - en reprenant pour l’ENSM, les données de l’année précédente, qui permet de calculer la valeur globale de l’indicateur global (*), mais dont l’analyse, en l’absence complète de données, ne paraît pas opportune.
+• - en reprenant pour l’ENSM, les données de l’année précédente, qui permet de calculer la valeur globale de l’indicateur global (*), mais dont l’analyse, en l’absence complète de données, ne paraît pas opportune.
 
-
+•
 
 Source des données : direction des affaires maritimes.
 

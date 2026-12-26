@@ -140,13 +140,13 @@ Ce phénomène demeure malaisé à évaluer, d’une part en raison des difficul
 
 ### Il existe deux approches permettant d’évaluer la fraude à la TVA :
 
- l’une fondée sur l’extrapolation des contrôles fiscaux (approche directe ou microéconomique) ;
+◆ l’une fondée sur l’extrapolation des contrôles fiscaux (approche directe ou microéconomique) ;
 
- l’autre fondée sur des données issues de la comptabilité nationale (approche indirecte ou macroéconomique). Ces méthodes d’évaluation ne correspondent toutefois pas à une évaluation de la fraude stricto sensu mais plutôt à une estimation :
+◆ l’autre fondée sur des données issues de la comptabilité nationale (approche indirecte ou macroéconomique). Ces méthodes d’évaluation ne correspondent toutefois pas à une évaluation de la fraude stricto sensu mais plutôt à une estimation :
 
- soit d’un « manque à gagner », lui-même étant la résultante de multiples facteurs7 dont la fraude n’est qu’une composante ;
+◆ soit d’un « manque à gagner », lui-même étant la résultante de multiples facteurs7 dont la fraude n’est qu’une composante ;
 
- soit d’une « TVA éludée », volontairement ou non par les assujettis.
+◆ soit d’une « TVA éludée », volontairement ou non par les assujettis.
 
 Ces techniques font actuellement l’objet d’un débat d’experts sur la pertinence relative de chacune d’elle. Sans trancher ce débat, le présent rapport expose les points forts et points faibles de chacune d’elle.
 
@@ -246,9 +246,9 @@ La gestion de la TVA est partagée entre la direction générale des finances pu
 
 Actuellement, la répartition des compétences peut être résumée de la manière suivante :
 
- la « TVA intérieure » (correspondant aux échanges effectués en France) et la TVA intracommunautaire sont gérées par la DGFiP, mais la DGDDI collecte l’ensemble des informations sur les échanges intracommunautaires ;
+◆ la « TVA intérieure » (correspondant aux échanges effectués en France) et la TVA intracommunautaire sont gérées par la DGFiP, mais la DGDDI collecte l’ensemble des informations sur les échanges intracommunautaires ;
 
- la TVA sur les importations et la TVA sur les opérations de mise à la consommation de produits énergétiques relèvent de la DGDDI.
+◆ la TVA sur les importations et la TVA sur les opérations de mise à la consommation de produits énergétiques relèvent de la DGDDI.
 
 Il résulte de ce choix que les deux administrations exercent des compétences souvent imbriquées notamment en matière de recouvrement où coexistent deux réseaux comptables en fonction des différents types de TVA ce qui peut être source de complexité pour les entreprises.
 
@@ -266,9 +266,9 @@ Les opérations d’assiette et de liquidation sont principalement assurées par
 
 Au niveau du SIE, les fonctions de contrôle de l’assiette et du recouvrement sont séparées :
 
- l’IFU assure le suivi des fichiers des assujettis, effectue en premier niveau un contrôle de l’assiette et instruit les demandes de remboursement de crédits jusqu’à un certain seuil (variable) ;
+◆ l’IFU assure le suivi des fichiers des assujettis, effectue en premier niveau un contrôle de l’assiette et instruit les demandes de remboursement de crédits jusqu’à un certain seuil (variable) ;
 
- le pôle de recouvrement enregistre les déclarations et encaisse les paiements spontanés.
+◆ le pôle de recouvrement enregistre les déclarations et encaisse les paiements spontanés.
 
 Au niveau des directions départementales des finances publiques (DDFIP, qui regroupent plusieurs SIE), les pôles de contrôles et d’expertise (PCE) et les brigades de contrôle départementales effectuent des contrôles sur pièces (cas des PCE) depuis le bureau, et des contrôles externes, dans les entreprises (cas des brigades). Les DDFIP instruisent les demandes de remboursement de crédits, établissent les programmes de contrôle fiscaux départementaux, fournissent des propositions de contrôles aux services de vérification à compétence nationale (DVNI, DNEF) ou interrégionale (DIRCOFI).
 
@@ -294,17 +294,17 @@ Le paiement fractionné et l’externalisation partielle du recouvrement de la T
 
 Le coût de gestion global par impôt peut être réparti en trois catégories :
 
- les coûts de constatation de l’assiette et de traitement contentieux ;
+◆ les coûts de constatation de l’assiette et de traitement contentieux ;
 
- les coûts liés au contrôle ;
+◆ les coûts liés au contrôle ;
 
- les coûts liés au recouvrement.
+◆ les coûts liés au recouvrement.
 
 Or la TVA présente deux caractéristiques qui impactent directement ses coûts de gestion :
 
- l’absence d’émission de rôle et la liquidation de l’impôt par les assujettis, notamment les entreprises ;
+◆ l’absence d’émission de rôle et la liquidation de l’impôt par les assujettis, notamment les entreprises ;
 
- un système de déduction fiscale en cascade qui encourage les assujettis à contrôler eux-mêmes le mécanisme : les entreprises sont incitées à collecter la taxe sur leurs livraisons et prestations de services pour pouvoir déduire la TVA sur les achats supportés en amont.
+◆ un système de déduction fiscale en cascade qui encourage les assujettis à contrôler eux-mêmes le mécanisme : les entreprises sont incitées à collecter la taxe sur leurs livraisons et prestations de services pour pouvoir déduire la TVA sur les achats supportés en amont.
 
 Une large partie des coûts de gestion est donc externalisée ce qui explique qu’ils présentent une typologie par catégorie différente de celle des autres grands impôts15. Ainsi, en 2012, les opérations d’assiette et de contentieux représentent 36 % des coûts totaux exposés pour la TVA, alors que ce pourcentage est de 48 % pour l’impôt sur le revenu et de 38 % pour l’impôt sur les sociétés (cf. tableau 1).
 
@@ -324,9 +324,9 @@ Source : DGFiP, sous-direction SPIB 1.
 
 L’activité contentieuse comprend, au niveau fiscal, deux phases :
 
- une phase pré-juridictionnelle, lorsqu’un recours est introduit auprès de l’administration fiscale et qu’il n’a pas fait l’objet d’une décision ;
+◆ une phase pré-juridictionnelle, lorsqu’un recours est introduit auprès de l’administration fiscale et qu’il n’a pas fait l’objet d’une décision ;
 
- une phase juridictionnelle, lorsqu’un recours a été introduit auprès de l’administration fiscale par un contribuable, qu’il a fait l’objet d’un rejet partiel ou total par elle, et que cette décision est contestée auprès des juridictions administratives16. En 2014, l’analyse de l’activité contentieuse par grande catégorie d’impôt atteste d’une faible activité contentieuse relative aux taxes sur le chiffre d’affaires et assimilées (dont l’essentiel est relative à la TVA) comparativement à l’activité contentieuse enregistrée en matière d’impôt sur le revenu17. En effet, quel que soit le niveau de recours juridictionnel, les taxes sur le chiffre d’affaires représentent moins du quart de l’activité contentieuse alors que l’impôt sur le revenu représente lui plus de 40 % de cette dernière (cf. tableau 2). Le niveau contentieux en TVA se situe à un niveau comparable à celui de l’IS, avec respectivement 12 et 13 % de l’activité devant les TA et 24 et 20 % au niveau de celle devant les CAA.
+◆ une phase juridictionnelle, lorsqu’un recours a été introduit auprès de l’administration fiscale par un contribuable, qu’il a fait l’objet d’un rejet partiel ou total par elle, et que cette décision est contestée auprès des juridictions administratives16. En 2014, l’analyse de l’activité contentieuse par grande catégorie d’impôt atteste d’une faible activité contentieuse relative aux taxes sur le chiffre d’affaires et assimilées (dont l’essentiel est relative à la TVA) comparativement à l’activité contentieuse enregistrée en matière d’impôt sur le revenu17. En effet, quel que soit le niveau de recours juridictionnel, les taxes sur le chiffre d’affaires représentent moins du quart de l’activité contentieuse alors que l’impôt sur le revenu représente lui plus de 40 % de cette dernière (cf. tableau 2). Le niveau contentieux en TVA se situe à un niveau comparable à celui de l’IS, avec respectivement 12 et 13 % de l’activité devant les TA et 24 et 20 % au niveau de celle devant les CAA.
 
 [^15]: 15 Impôt sur le revenu (IR), impôt sur les sociétés (IS).
 
@@ -423,11 +423,11 @@ Ces données d’ensemble, tous impôts confondus, situent la France derrière l
 
 ### Ces comparaisons apparaissent toutefois peu pertinentes car :
 
- elles dépendent de la qualité des informations fournies par les administrations nationales. Or celle-ci demeure très inégale en fonction des pays et les données transmises peuvent évoluer. Ainsi, pour l’Allemagne, le ratio 2009 communiqués par l’OCDE dans son rapport paru en mars 201120, soit 0,79 % diffère sensiblement de celui communiqué dans son rapport de 201321, soit 1,46 % ;
+◆ elles dépendent de la qualité des informations fournies par les administrations nationales. Or celle-ci demeure très inégale en fonction des pays et les données transmises peuvent évoluer. Ainsi, pour l’Allemagne, le ratio 2009 communiqués par l’OCDE dans son rapport paru en mars 201120, soit 0,79 % diffère sensiblement de celui communiqué dans son rapport de 201321, soit 1,46 % ;
 
- le ratio employé ne corrige pas les biais liés aux différences d’organisation territoriale et administrative. La DGFiP estime que le ratio français est mécaniquement dégradé par le fait que l’État collecte des impôts pour le compte d’autres administrations (par exemple, les collectivités locales), contrairement à certains États fédéraux qui ne communiquent à l’OCDE que des informations portant sur les impôts nationaux ;
+◆ le ratio employé ne corrige pas les biais liés aux différences d’organisation territoriale et administrative. La DGFiP estime que le ratio français est mécaniquement dégradé par le fait que l’État collecte des impôts pour le compte d’autres administrations (par exemple, les collectivités locales), contrairement à certains États fédéraux qui ne communiquent à l’OCDE que des informations portant sur les impôts nationaux ;
 
- enfin, le mode de calcul du taux d’intervention (« coûts administratifs / recettes nettes perçues ») n’est pas identique pour tous les pays.
+◆ enfin, le mode de calcul du taux d’intervention (« coûts administratifs / recettes nettes perçues ») n’est pas identique pour tous les pays.
 
 [^19]: 19 OCDE, Tax administration 2013 : comparative information on OECD and Other advanced and Emerging Economies, OECD Publishing. p. 182.
 
@@ -473,9 +473,9 @@ Un rapport de mars 2012 sur l’avenir des moyens de paiement en France23 préco
 
 En effet, les nouveaux moyens de paiement présentent généralement deux atouts importants pour les acteurs publics collectant les prélèvements :
 
- d’une part ils permettent une meilleure sécurisation des paiements, en termes de fiabilité et de lutte contre les impayés ;
+◆ d’une part ils permettent une meilleure sécurisation des paiements, en termes de fiabilité et de lutte contre les impayés ;
 
- d’autre part, leurs coûts de traitement sont moindres.
+◆ d’autre part, leurs coûts de traitement sont moindres.
 
 [^22]: 22 Article 1649 quater B quater du code général des impôts modifié par l’article 53 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011.
 
@@ -487,19 +487,19 @@ En effet, les nouveaux moyens de paiement présentent généralement deux atouts
 
 À ce titre, la gestion d’une caisse au sein d’un réseau, par exemple au sein des services des impôts des entreprises à la DGFiP, génère des coûts de gestions significatifs :
 
- charge de manipulation des espèces par les agents ;
+◆ charge de manipulation des espèces par les agents ;
 
- coûts de dégagement des espèces encaissées ;
+◆ coûts de dégagement des espèces encaissées ;
 
- nécessité de sécuriser les lieux.
+◆ nécessité de sécuriser les lieux.
 
 De même la collecte de prélèvements par chèques constitue une source non négligeable de coûts. Le rapport précité indiquait un coût de traitement moyen allant de 0,35 à 0,80 € par chèque encaissé (frais de remise et services associés)24.
 
 Pour les professionnels, les avantages sont également nombreux :
 
- la transmission des données et le règlement sont sécurisés, l’usager a l’assurance de leur bonne réception par l’administration ;
+◆ la transmission des données et le règlement sont sécurisés, l’usager a l’assurance de leur bonne réception par l’administration ;
 
- l’outil conserve l’historique de certains éléments antérieurs, ce qui facilite la déclaration (par exemple pour les reports créditeurs de la déclaration précédente). Le système contrôle en temps réel les montants de TVA en appliquant les différents taux aux bases déclarées.
+◆ l’outil conserve l’historique de certains éléments antérieurs, ce qui facilite la déclaration (par exemple pour les reports créditeurs de la déclaration précédente). Le système contrôle en temps réel les montants de TVA en appliquant les différents taux aux bases déclarées.
 
 Dès 2009, un sondage commandé par la DGFiP et réalisé par l’institut BVA montrait que 90 % des entreprises utilisatrices des téléprocédures estimaient que ces dernières avaient simplifié leurs démarches25.
 
@@ -659,9 +659,9 @@ En outre cette évaluation se révèle sensible aux ratios retenus pour ventiler
 
 Les performances de l’administration en matière de gestion de la TVA peuvent s’appréhender de deux manières :
 
- d’une part, selon le niveau absolu des coûts et leur évolution dans le temps ;
+◆ d’une part, selon le niveau absolu des coûts et leur évolution dans le temps ;
 
- d’autre part en fonction du taux d’intervention qui rapporte le coût de gestion de l’impôt à sa recette (brute ou nette).
+◆ d’autre part en fonction du taux d’intervention qui rapporte le coût de gestion de l’impôt à sa recette (brute ou nette).
 
 C’est ce second indicateur31 que la DGFiP utilise, notamment dans les annexes au projet de loi de finances32, pour communiquer sur l’efficience de sa gestion.
 
@@ -886,13 +886,13 @@ En conformité avec les dispositions de l’article 281 de la directive n° 2006
 
 Il existe ainsi quatre principaux régimes d’imposition à la TVA :
 
- le régime réel normal qui concerne près de 1,3 million d’entreprises en 2013 ;
+◆ le régime réel normal qui concerne près de 1,3 million d’entreprises en 2013 ;
 
- le régime réel simplifié (RSI) qui concerne près de 1,7 million d’entreprises en 2013 ;
+◆ le régime réel simplifié (RSI) qui concerne près de 1,7 million d’entreprises en 2013 ;
 
- le régime simplifié agricole qui concerne près de 433 000 entreprises en 2013 ;
+◆ le régime simplifié agricole qui concerne près de 433 000 entreprises en 2013 ;
 
- le régime de la franchise en base qui concerne plus de 1,6 million d’entreprises en 2013.
+◆ le régime de la franchise en base qui concerne plus de 1,6 million d’entreprises en 2013.
 
 Près des trois quarts des entreprises sont donc aujourd’hui soumise, en matière de TVA, à un régime particulier d’imposition.
 
@@ -900,15 +900,15 @@ La mise en place de ces régimes particuliers de TVA répond au double souci d�
 
 Ces régimes particuliers soulèvent cependant des difficultés. En particulier, le régime simplifié d’imposition (RSI), dans sa version antérieure au 1er janvier 2015, présentait plusieurs faiblesses :
 
- les modalités pratiques de mise en œuvre, et notamment le mécanisme d’acomptes prévisionnels et de régularisation annuelle, étaient souvent peu maîtrisées par les entreprises, ce qui occasionnait un surcroît de charge pour l’administration en matière de gestion ;
+◆ les modalités pratiques de mise en œuvre, et notamment le mécanisme d’acomptes prévisionnels et de régularisation annuelle, étaient souvent peu maîtrisées par les entreprises, ce qui occasionnait un surcroît de charge pour l’administration en matière de gestion ;
 
- en termes de fraude, ce régime est souvent utilisé par des entreprises éphémères qui réalisent, sur une courte période, un important volume de chiffre d’affaires et différent le paiement de la TVA ce qui leur permet de disparaître avant de devoir acquitter la taxe.
+◆ en termes de fraude, ce régime est souvent utilisé par des entreprises éphémères qui réalisent, sur une courte période, un important volume de chiffre d’affaires et différent le paiement de la TVA ce qui leur permet de disparaître avant de devoir acquitter la taxe.
 
 Le champ d’application de ce régime et ses modalités de mise en œuvre ont donc fait l’objet de plusieurs aménagements applicables à compter du 1er janvier 2015 notamment pour :
 
- simplifier le régime : la fréquence des acomptes est devenue semestrielle (en juillet et décembre) en lieu et place d’acomptes trimestriels ;
+◆ simplifier le régime : la fréquence des acomptes est devenue semestrielle (en juillet et décembre) en lieu et place d’acomptes trimestriels ;
 
- prévenir la fraude : les entreprises qui s’acquittent de plus de 15 000 € par an de TVA ont été exclues du RSI de même que les nouvelles entreprises dans le secteur du bâtiment.
+◆ prévenir la fraude : les entreprises qui s’acquittent de plus de 15 000 € par an de TVA ont été exclues du RSI de même que les nouvelles entreprises dans le secteur du bâtiment.
 
 L’observation, sur la période 2010-2013, de l’évolution du nombre d’entreprises par catégorie de régime ne fait toutefois pas apparaître une quelconque désaffection pour l’un d’eux (cf. tableau 12). En particulier, le régime de la franchise en base continue à bénéficier de l’accroissement du nombre d’auto-entrepreneurs.
 
@@ -1067,15 +1067,15 @@ La Cour de justice des de l’Union européenne a souligné que la notion d’é
 
 Au sens strict, la fraude correspond au délit défini à l’article 1741 du code général des impôts et qui est constitué en cas :
 
- de soustraction ou de tentative de soustraction frauduleuse à l’établissement ou au paiement de tout ou partie de l’impôt ;
+◆ de soustraction ou de tentative de soustraction frauduleuse à l’établissement ou au paiement de tout ou partie de l’impôt ;
 
- d’omission volontaire d’accomplissement d’un acte déclaratif dans les délais prescrits ;
+◆ d’omission volontaire d’accomplissement d’un acte déclaratif dans les délais prescrits ;
 
- de dissimulation volontaire d’une part des sommes sujettes à l’impôt ;
+◆ de dissimulation volontaire d’une part des sommes sujettes à l’impôt ;
 
- d’organisation de l’insolvabilité ou de mise en place d’obstacle par d’autres manœuvres au recouvrement de l’impôt ;
+◆ d’organisation de l’insolvabilité ou de mise en place d’obstacle par d’autres manœuvres au recouvrement de l’impôt ;
 
- ou de tout autre agissement frauduleux.
+◆ ou de tout autre agissement frauduleux.
 
 La référence aux agissements « de toute manière frauduleuse » assure une conception extensive du délit, même si le caractère intentionnel doit être prouvé, comme pour toute infraction pénale.
 
@@ -1133,9 +1133,9 @@ Les modèles économiques traditionnels61 supposent que l’agent prend la déci
 
 Dès lors, deux niveaux d’analyse, qui s’enrichissent mutuellement, permettent de dresser une typologie des motifs de fraude, ils reposent sur :
 
- des éléments de rationalité économique pure ;
+◆ des éléments de rationalité économique pure ;
 
- l’intégration dans les modèles économiques traditionnels de facteurs psychologiques et sociologiques.
+◆ l’intégration dans les modèles économiques traditionnels de facteurs psychologiques et sociologiques.
 
 ### 2.1.2.1. L’analyse des ressorts économiques de la fraude montre un contexte favorable à une augmentation du phénomène
 
@@ -1159,9 +1159,9 @@ Or, la France a connu, sur la période 2010-2013, un accroissement de plus de de
 
 Pour y remédier, seule la mise en place d’une politique de sanctions, pécuniaires et même pénales, est un facteur qui incite les contribuables à respecter leurs obligations fiscales. Le contrôle des opérations par les administrations joue ainsi un double rôle :
 
- vis-à-vis des auteurs de la fraude, un rôle répressif et de récupération des sommes normalement dues ;
+◆ vis-à-vis des auteurs de la fraude, un rôle répressif et de récupération des sommes normalement dues ;
 
- vis-à-vis de l’ensemble des contribuables, un rôle dissuasif.
+◆ vis-à-vis de l’ensemble des contribuables, un rôle dissuasif.
 
 En l’espèce, les principaux durcissements de la législation visant à accroître le caractère répressif des contrôles sont trop récents pour avoir un impact mesurable (cf. paragraphe 3.3).
 
@@ -1205,9 +1205,9 @@ Le refus de l’administration fiscale de communiquer régulièrement sur une es
 
 L’acceptation de l’impôt par les contribuables repose sur leur perception de l’action de l’administration au sens large dont les deux socles sont :
 
- l’équité de traitement des contribuables ;
+◆ l’équité de traitement des contribuables ;
 
- l’efficacité des politiques publiques menées.
+◆ l’efficacité des politiques publiques menées.
 
 En 2002, le Conseil des impôts67 rappelait les relations parfois difficiles entre les contribuables et l’administration fiscales. Le Conseil indiquait ainsi que : « la situation de l’administration fiscale vis-à-vis des citoyens est particulière. À l’inverse d’autres administrations, elle n’intervient pas au bénéfice de personnes individuellement identifiées, mais de la collectivité dans son ensemble. C’est pourquoi l’impôt n’est jamais ressenti comme une réalité agréable. Dès lors, ceux qui ont la charge de l’administrer sont souvent placés face à des rapports difficiles à gérer, allant même parfois à la limite du conflit ouvert. Par nature, l’administration fiscale ne saurait donc être la plus populaire. Tout au moins doit-elle être respectée et sa légitimité reconnue ».
 
@@ -1247,9 +1247,9 @@ L’application du taux réduit aux travaux réalisés dans les logements de plu
 
 Les objectifs mis en exergue pour justifier l’application d’un taux réduit aux SFIMO sont au nombre de deux :
 
- la lutte contre le chômage ;
+◆ la lutte contre le chômage ;
 
- la lutte contre l’économie souterraine.
+◆ la lutte contre l’économie souterraine.
 
 Ce dernier objectif induit, en principe, un regain de l’activité déclarée et donc une diminution de la TVA éludée par les activités occultes des entreprises.
 
@@ -1263,9 +1263,9 @@ Ce dernier objectif induit, en principe, un regain de l’activité déclarée e
 
 L’évaluation de ce dispositif, au regard des objectifs assignés fait ressortir les éléments suivants70 :
 
- selon une démarche d’évaluation ex-ante, le taux réduit dans l’entretien et l’amélioration du logement aurait créé entre 30 000 et 50 000 emplois. Les chiffrages réalisés n’évaluent que les créations nettes d’emploi et ne se prononcent pas sur la baisse du travail au noir ;
+◆ selon une démarche d’évaluation ex-ante, le taux réduit dans l’entretien et l’amélioration du logement aurait créé entre 30 000 et 50 000 emplois. Les chiffrages réalisés n’évaluent que les créations nettes d’emploi et ne se prononcent pas sur la baisse du travail au noir ;
 
- l’impact sur le travail dissimulé apparaît difficile à évaluer.
+◆ l’impact sur le travail dissimulé apparaît difficile à évaluer.
 
 En conséquence, si un lien semble pouvoir être établi entre l’application d’un taux réduit et la création d’emploi, en revanche, aucune étude ne permet d’établir une baisse de l’activité dissimulée car les créations nettes d’emploi peuvent résulter du surcroît d’activité engendré par la baisse des prix.
 
@@ -1359,17 +1359,17 @@ Une présentation exhaustive des fraudes à la TVA apparaît impossible à réal
 
 Les fraudes détectées par l’administration fiscale fournissent néanmoins une photographie intéressante à partir de laquelle de nombreux enseignements peuvent être tirés :
 
- la fraude à la TVA concerne aussi bien les relations entre assujettis (dîtes : « B to B75 ») que celles entre assujettis et consommateurs finaux (dîtes « B to C76 ») ;
+◆ la fraude à la TVA concerne aussi bien les relations entre assujettis (dîtes : « B to B75 ») que celles entre assujettis et consommateurs finaux (dîtes « B to C76 ») ;
 
- la fraude est présente dans tous les secteurs de l’économie ;
+◆ la fraude est présente dans tous les secteurs de l’économie ;
 
- certaines fraudes pourtant déjà connues, comme les carrousels de TVA, continuent à grever les recettes de l’État ;
+◆ certaines fraudes pourtant déjà connues, comme les carrousels de TVA, continuent à grever les recettes de l’État ;
 
- les fraudeurs utilisent des moyens techniques de plus en plus sophistiqués pour masquer leurs opérations aux yeux de l’administration ;
+◆ les fraudeurs utilisent des moyens techniques de plus en plus sophistiqués pour masquer leurs opérations aux yeux de l’administration ;
 
- le développement de l’économie numérique offre aujourd’hui de grandes potentialités de fraude ;
+◆ le développement de l’économie numérique offre aujourd’hui de grandes potentialités de fraude ;
 
- il existe une interpénétration entre la délinquance économique et financière et le banditisme de droit commun.
+◆ il existe une interpénétration entre la délinquance économique et financière et le banditisme de droit commun.
 
 L’objet de ce paragraphe est de présenter quelques illustrations des caractéristiques variées et complexes des fraudes auxquelles les services de contrôle sont confrontés.
 
@@ -1385,7 +1385,7 @@ Ainsi, bien que le procédé soit connu par l’administration et qu’il fasse 
 
 Cette fraude, complexe à démanteler, s’avère assez basique dans ses modalités de mise en œuvre puisqu’elle :
 
- repose sur un principe juridique simple d’exonération à la TVA des livraisons intracommunautaires dans le pays de départ des marchandises avec corrélativement une autoliquidation de la taxe par l’acquéreur dans le pays d’arrivée ;
+◆ repose sur un principe juridique simple d’exonération à la TVA des livraisons intracommunautaires dans le pays de départ des marchandises avec corrélativement une autoliquidation de la taxe par l’acquéreur dans le pays d’arrivée ;
 
 [^75]: 75 Sigle utilisé pour les relations business to business.
 
@@ -1397,17 +1397,17 @@ Cette fraude, complexe à démanteler, s’avère assez basique dans ses modalit
 <!-- entete-page: 45 -->
 <!-- pied-page: 45 -->
 
- peut n’impliquer qu’un nombre réduit d’acteurs (au moins trois opérateurs économiques) basés dans seulement deux États membres.
+◆ peut n’impliquer qu’un nombre réduit d’acteurs (au moins trois opérateurs économiques) basés dans seulement deux États membres.
 
 Ainsi, dans sa forme la plus simple, le processus de fraude se décompose de la façon suivante (cf. graphique 4) :
 
- une vente intracommunautaire de marchandises entre assujettis ;
+◆ une vente intracommunautaire de marchandises entre assujettis ;
 
- l’interposition d’une société (société B) entre le vendeur (société A) et l’acheteur final (société C), qualifiée de « taxi » chargée d’acquérir, fictivement ou non, les marchandises, d’autoliquider la TVA relative à cette acquisition intracommunautaire, puis de facturer les biens à l’acquéreur final en appliquant la TVA ;
+◆ l’interposition d’une société (société B) entre le vendeur (société A) et l’acheteur final (société C), qualifiée de « taxi » chargée d’acquérir, fictivement ou non, les marchandises, d’autoliquider la TVA relative à cette acquisition intracommunautaire, puis de facturer les biens à l’acquéreur final en appliquant la TVA ;
 
- un non reversement de la TVA facturée par la société taxi, elle devient alors défaillante au regard de ces obligations de paiement ;
+◆ un non reversement de la TVA facturée par la société taxi, elle devient alors défaillante au regard de ces obligations de paiement ;
 
- une déduction par l’acheteur final (société C) de la TVA facturée par la société taxi.
+◆ une déduction par l’acheteur final (société C) de la TVA facturée par la société taxi.
 
 L’impact budgétaire pour l’État intervient au moment de la déduction par l’acheteur final de la TVA facturée mais non reversée par la société taxi.
 
@@ -1415,19 +1415,19 @@ Outre cette perte nette pour l’État, le gain réalisé par l’acheteur final
 
 Par ailleurs, le processus peut faire l’objet de plusieurs « boucles » qui démultiplient l’effet de la fraude ou de l’interposition d’une ou plusieurs sociétés intermédiaires, complices ou non, afin d’opacifier le schéma. Sur ce point, la DNEF confirme une complexification des mécanismes de fraude à plusieurs niveaux :
 
- les sociétés « taxi » ont une durée de vie de plus en plus courte ;
+◆ les sociétés « taxi » ont une durée de vie de plus en plus courte ;
 
- les sociétés « taxi » ont recours de manière croissante à des comptes bancaires à l’étranger ;
+◆ les sociétés « taxi » ont recours de manière croissante à des comptes bancaires à l’étranger ;
 
- les fraudeurs interposent une multitude de sociétés écran ce qui rend la détection des intervenants et la preuve de leur implication plus complexe du fait de l’allongement des réseaux et de l’établissement de ces entités dans plusieurs États membre de l’Union européenne.
+◆ les fraudeurs interposent une multitude de sociétés écran ce qui rend la détection des intervenants et la preuve de leur implication plus complexe du fait de l’allongement des réseaux et de l’établissement de ces entités dans plusieurs États membre de l’Union européenne.
 
 Autrefois concentrés dans certains secteurs spécifiques (comme la téléphonie ou les composants électroniques), les carrousels visent désormais potentiellement tous les secteurs d’activité (métaux, ustensiles, ameublement, etc.).
 
 L’importance de la perte fiscale pour l’État a trouvé une illustration forte en 2009 avec la fraude aux quotas carbone de CO₂ qui, selon la Cour des comptes78, a coûté à la France environ 1,6 Md€ (cf. encadré 11). Cette fraude, facilitée par un défaut de régulation du marché, avait également mis en exergue plusieurs fragilités dans le système de contrôle français de l’époque :
 
- un cloisonnement entre les services de l’État ;
+◆ un cloisonnement entre les services de l’État ;
 
- une inadaptation des méthodes de contrôle habituelles. Pour lutter contre ces schémas, la généralisation de l’autoliquidation a été écartée et la mise en place d’une déclaration électronique des achats a été évoquée mais n’a pas encore fait l’objet d’une évaluation approfondie (cf. encadré 12).
+◆ une inadaptation des méthodes de contrôle habituelles. Pour lutter contre ces schémas, la généralisation de l’autoliquidation a été écartée et la mise en place d’une déclaration électronique des achats a été évoquée mais n’a pas encore fait l’objet d’une évaluation approfondie (cf. encadré 12).
 
 [^78]: 78 Cf. rapport de la Cour des comptes relatif à la gestion de la TVA sur la gestion et le contrôle de la TVA de février 2012.
 
@@ -1531,9 +1531,9 @@ Dans son rapport de janvier 2015 sur l’action de la Douane dans la lutte contr
 
 Ce régime (cf. encadré 13), conçu à l’origine pour simplifier les opérations des importateurs, donne lieu à plusieurs types de fraude :
 
- soit la marchandise demeure et est éventuellement commercialisée dans l’État de première importation sans que la TVA soit acquittée ;
+◆ soit la marchandise demeure et est éventuellement commercialisée dans l’État de première importation sans que la TVA soit acquittée ;
 
- soit la marchandise est effectivement envoyée vers le pays de destination mais la TVA n’est pas localement réglée.
+◆ soit la marchandise est effectivement envoyée vers le pays de destination mais la TVA n’est pas localement réglée.
 
 Encadré 13 : Description du régime douanier 42
 
@@ -1549,11 +1549,11 @@ Dès lors, la Cour des comptes européenne avait formulé plusieurs propositions
 
 Les propositions et travaux en cours devraient permettre de :
 
- mieux contrôler le régime ;
+◆ mieux contrôler le régime ;
 
- mieux coordonner la lutte contre cette fraude au niveau européen ;
+◆ mieux coordonner la lutte contre cette fraude au niveau européen ;
 
- améliorer la circulation des informations relatives à ces opérations entre les différentes administrations douanières.
+◆ améliorer la circulation des informations relatives à ces opérations entre les différentes administrations douanières.
 
 [^80]: 80 Cf. p. 37 du rapport précité.
 
@@ -1656,13 +1656,13 @@ Il est d’ailleurs intéressant de relever que ces chiffres sont nettement sup�
 
 Or, la dématérialisation facilite la mise en relation de clients avec des revendeurs ou des prestataires, parfois domiciliés à l’étranger, et peut générer plusieurs types de fraude comme :
 
- les activités occultes d’achat-revente en ligne, notamment de particuliers qui exercent en réalité une activité non déclarée de commerçant ;
+◆ les activités occultes d’achat-revente en ligne, notamment de particuliers qui exercent en réalité une activité non déclarée de commerçant ;
 
- le non-respect, par des opérateurs européens, des seuils de TVA applicables au sein de l’Union européenne en matière de ventes à distance91 ;
+◆ le non-respect, par des opérateurs européens, des seuils de TVA applicables au sein de l’Union européenne en matière de ventes à distance91 ;
 
- le non-respect, par des opérateurs, des règles de territorialité en matière de prestation de services ;
+◆ le non-respect, par des opérateurs, des règles de territorialité en matière de prestation de services ;
 
- la non-déclaration, par des opérateurs situés hors de l’Union européenne, des opérations réalisées sur le territoire national.
+◆ la non-déclaration, par des opérateurs situés hors de l’Union européenne, des opérations réalisées sur le territoire national.
 
 Si l’entrée en vigueur au 1er janvier 2015 de nouvelles règles de territorialité de la TVA, visant à taxer les prestations réalisées en B to C au lieu de consommation et non plus au lieu d’établissement du prestataire, constitue une avancée importante (cf. supra), elle laisse subsister des risques de fraude significatifs aggravés, dans le cas d’achats de biens auprès d’opérateurs domiciliés à l’étranger, par les difficultés de contrôle liées aux modalités pratiques de la transaction (cf. encadré 20).
 
@@ -1750,9 +1750,9 @@ Ce constat d’une interpénétration entre la délinquance économique et finan
 
 L’administration fiscale est désormais susceptible d’être confrontée à des réseaux criminels ce qui complexifie d’autant le démantèlement des fraudes. À titre d’exemple, lorsque ces derniers mettent en place des schémas de fraude de type carrousel :
 
- ils s’appuient couramment sur des sociétés dirigées par des « prête-noms » non connus par les services fiscaux ce qui rend plus difficile la détection du réseau ;
+◆ ils s’appuient couramment sur des sociétés dirigées par des « prête-noms » non connus par les services fiscaux ce qui rend plus difficile la détection du réseau ;
 
- ils utilisent des mécanismes sophistiqués de blanchiment d’argent ce qui complexifie la récupération ultérieure des sommes éludées.
+◆ ils utilisent des mécanismes sophistiqués de blanchiment d’argent ce qui complexifie la récupération ultérieure des sommes éludées.
 
 Ce type de fraude ne peut être combattue qu’en optimisant l’échange d’informations et implique une amplification de la collaboration de l’ensemble des services de contrôle tant au niveau national qu’au niveau européen (cf. paragraphe 3.2.5).
 
@@ -1788,11 +1788,11 @@ La DGFiP et la délégation nationale de lutte contre la fraude ont conduit pour
 
 La DGFiP n’a pas souhaité communiquer publiquement les résultats de ces travaux. Ces derniers sont indispensables car, outre la nécessité de disposer d’une évaluation pour éviter que n’importe quel chiffre puisse être avancé dans le débat public, risquant par la même de surestimer ou au contraire de banaliser le phénomène, une évaluation robuste de la fraude permettra de :
 
- mieux connaître le phénomène et en mesurer l’ampleur ;
+◆ mieux connaître le phénomène et en mesurer l’ampleur ;
 
- évaluer les stratégies mises en œuvre pour lutter contre ce phénomène ;
+◆ évaluer les stratégies mises en œuvre pour lutter contre ce phénomène ;
 
- mieux définir les stratégies futures pour la contrer. Conscient de la nécessité de mieux mesurer le phénomène, le Parlement a d’ailleurs souhaité compléter, à compter de 2015, l’information qui lui est transmise en matière de fraude à la TVA avec la présentation annuelle, par le Gouvernement, d’un rapport relatif à l’écart entre le montant des recettes réellement perçues et le montant théoriquement attendu en matière de TVA98.
+◆ mieux définir les stratégies futures pour la contrer. Conscient de la nécessité de mieux mesurer le phénomène, le Parlement a d’ailleurs souhaité compléter, à compter de 2015, l’information qui lui est transmise en matière de fraude à la TVA avec la présentation annuelle, par le Gouvernement, d’un rapport relatif à l’écart entre le montant des recettes réellement perçues et le montant théoriquement attendu en matière de TVA98.
 
 Dans l’attente de ce document, il n’existe actuellement pas d’analyse de l’écart TVA constaté afin d’isoler la part correspondante à la TVA éludée aux moyens de procédés frauduleux. De même, aucune cartographie précise des zones géographiques sensibles ou évaluation détaillée du poids respectif des grands processus de fraude n’est disponible. Ces éléments sont pourtant essentiels pour définir une stratégie performante de lutte contre la fraude.
 
@@ -1802,9 +1802,9 @@ De façon générale, les méthodes d’estimation utilisées en matière d’é
 
 En matière d’évaluation de la fraude à la TVA, il existe deux techniques d’évaluation :
 
- soit au moyen d’une extrapolation du résultat des contrôles fiscaux (utilisée par la DGFiP) ;
+◆ soit au moyen d’une extrapolation du résultat des contrôles fiscaux (utilisée par la DGFiP) ;
 
- soit en utilisant les données issues de la comptabilité nationale (utilisée par l’INSEE et la Commission européenne).
+◆ soit en utilisant les données issues de la comptabilité nationale (utilisée par l’INSEE et la Commission européenne).
 
 ### Il existe actuellement un débat sur la pertinence respective de chacune de ces méthodes.
 
@@ -1862,7 +1862,7 @@ En France, l’INSEE a recours à cette méthodologie pour mesurer l’économie
 
 Les sources statistiques utilisées par les comptes nationaux sont diverses mais la plus grande part s’appuie sur les déclarations fiscales des entreprises. Ces sources doivent donc être corrigées de l’économie non observée pour avoir une estimation exhaustive de l’activité économique. À l’inverse, certaines sources ne nécessitent pas de correction car elles s’appuient sur des déclarations de consommateurs, des parcs de logement, le recensement agricole, etc. Dans le détail, l’estimation par l’INSEE de l’économie inobservée dans les comptes nationaux se décompose en cinq parties :
 
- l’estimation de l’activité dissimulée des entreprises ayant une existence juridique s’appuie sur une étude102, exploitant les résultats des contrôles fiscaux effectués par la direction générale des finances publiques (DGFiP) en regroupant trois campagnes successives menées en 2004, 2005 et 2006. En se fondant sur les rectifications opérées par les services fiscaux sur les entreprises contrôlées et en prenant en compte le fait que les contrôles fiscaux sont ciblés sur les entreprises ayant la plus forte probabilité de frauder, ces rectifications sont extrapolées à l’ensemble des entreprises. D’une année à l’autre, cette estimation de l’activité dissimulée varie uniquement en fonction de la structure de l’économie, les taux de fraude par activité et taille d’entreprise restant identiques ;
+◆ l’estimation de l’activité dissimulée des entreprises ayant une existence juridique s’appuie sur une étude102, exploitant les résultats des contrôles fiscaux effectués par la direction générale des finances publiques (DGFiP) en regroupant trois campagnes successives menées en 2004, 2005 et 2006. En se fondant sur les rectifications opérées par les services fiscaux sur les entreprises contrôlées et en prenant en compte le fait que les contrôles fiscaux sont ciblés sur les entreprises ayant la plus forte probabilité de frauder, ces rectifications sont extrapolées à l’ensemble des entreprises. D’une année à l’autre, cette estimation de l’activité dissimulée varie uniquement en fonction de la structure de l’économie, les taux de fraude par activité et taille d’entreprise restant identiques ;
 
 [^101]: 101 Ce chiffrage n’incluait pas les rappels de taxe opérés par la Douane.
 
@@ -1872,23 +1872,23 @@ Les sources statistiques utilisées par les comptes nationaux sont diverses mais
 <!-- entete-page: 60 -->
 <!-- pied-page: 60 -->
 
- l’estimation de l’activité des entreprises n’ayant pas d’existence juridique est principalement déterminée à dire d’experts, et affectée de manière sélective à des activités supposées être des niches de travail clandestin103. De la même manière que pour l’activité dissimulée, cette estimation varie uniquement en fonction de la structure de l’économie, les taux de fraude par activité et taille d’entreprise restant identiques d’une année à l’autre ;
+◆ l’estimation de l’activité des entreprises n’ayant pas d’existence juridique est principalement déterminée à dire d’experts, et affectée de manière sélective à des activités supposées être des niches de travail clandestin103. De la même manière que pour l’activité dissimulée, cette estimation varie uniquement en fonction de la structure de l’économie, les taux de fraude par activité et taille d’entreprise restant identiques d’une année à l’autre ;
 
- l’estimation de la contrebande de tabac est fondée sur le rapport sur l’observation du marché illicite de tabac en France rédigé conjointement par l’Office français des drogues et des toxicomanies (OFDT) et par l’Institut national des hautes études de la sécurité et de la justice (INHESJ)104. Les montants achetés illégalement sont estimés en confrontant les quantités consommées de tabac aux quantités vendues par des détaillants agréés. Ces montants évoluent ensuite en utilisant les saisies des douaniers et l’incitation à frauder (taux de taxe sur le tabac) ;
+◆ l’estimation de la contrebande de tabac est fondée sur le rapport sur l’observation du marché illicite de tabac en France rédigé conjointement par l’Office français des drogues et des toxicomanies (OFDT) et par l’Institut national des hautes études de la sécurité et de la justice (INHESJ)104. Les montants achetés illégalement sont estimés en confrontant les quantités consommées de tabac aux quantités vendues par des détaillants agréés. Ces montants évoluent ensuite en utilisant les saisies des douaniers et l’incitation à frauder (taux de taxe sur le tabac) ;
 
- le recours par certains ménages à l’emploi, rémunéré de façon informelle, de personnes pour effectuer des travaux domestiques s’appuie sur une étude de 1998105 et évolue ensuite en fonction du cadre institutionnel (importance des aides de l’État notamment) ;
+◆ le recours par certains ménages à l’emploi, rémunéré de façon informelle, de personnes pour effectuer des travaux domestiques s’appuie sur une étude de 1998105 et évolue ensuite en fonction du cadre institutionnel (importance des aides de l’État notamment) ;
 
- l’écart TVA, écart entre la TVA perçue par l’État et la TVA non déductible que l’État devrait en théorie percevoir si les différents emplois106 par produits étaient taxés selon les taux de TVA en vigueur, est mesuré chaque année en utilisant les taux de TVA théoriques fournis par la direction générale du Trésor et les différents emplois tels qu’estimés par les comptes nationaux. L’estimation de ces emplois, et donc de l’écart-TVA, est dépendante des autres estimations pour activité dissimulée :
+◆ l’écart TVA, écart entre la TVA perçue par l’État et la TVA non déductible que l’État devrait en théorie percevoir si les différents emplois106 par produits étaient taxés selon les taux de TVA en vigueur, est mesuré chaque année en utilisant les taux de TVA théoriques fournis par la direction générale du Trésor et les différents emplois tels qu’estimés par les comptes nationaux. L’estimation de ces emplois, et donc de l’écart-TVA, est dépendante des autres estimations pour activité dissimulée :
 
- si la source utilisée pour estimer la consommation des ménages par exemple, s’appuie sur les déclarations des commerçants, une correction pour fraude sera ajoutée ;  le niveau global du PIB et donc la ventilation par emplois, est déterminé par l’approche revenu du PIB qui incorpore les différentes corrections pour activité dissimulée présentées précédemment.
+• si la source utilisée pour estimer la consommation des ménages par exemple, s’appuie sur les déclarations des commerçants, une correction pour fraude sera ajoutée ; • le niveau global du PIB et donc la ventilation par emplois, est déterminé par l’approche revenu du PIB qui incorpore les différentes corrections pour activité dissimulée présentées précédemment.
 
 La méthode décrite a l’avantage de présenter une vision exhaustive de l’activité nationale et d’assoir les impositions sur des grandeurs (revenus, patrimoines, consommation, …) que la comptabilité nationale quantifie avec une assez grande efficacité. En confrontant les produits théoriques de l’application des taux implicites d’imposition à ces assiettes avec leur produit effectif, on peut aboutir à des écarts qui constituent des indices de fraude et incluent a priori la fraude non détectée par les contrôles. Au demeurant, la comptabilité nationale, affinée pour s’ajuster au cadre de référence des bases imposables, est largement sollicitée dans les prévisions fiscales figurant dans les projets de loi de finances.
 
 Néanmoins, l’analyse détaillée de la méthode employée appelle certaines réserves :
 
- la finalité de la méthode employée n’est pas d’évaluer la fraude en tant que telle ;
+◆ la finalité de la méthode employée n’est pas d’évaluer la fraude en tant que telle ;
 
- les corrections apportées au PIB pour estimer l’activité dissimulée des entreprises ayant une existence juridique sont basées sur des études anciennes exploitant des données du contrôle fiscal antérieures à 2006 et non réactualisées depuis. Or, la fraude a évolué et certains secteurs, comme l’économie numérique, se sont fortement développés et induisent de nouveaux risques (cf. paragraphe 2.1.3.3) ;
+◆ les corrections apportées au PIB pour estimer l’activité dissimulée des entreprises ayant une existence juridique sont basées sur des études anciennes exploitant des données du contrôle fiscal antérieures à 2006 et non réactualisées depuis. Or, la fraude a évolué et certains secteurs, comme l’économie numérique, se sont fortement développés et induisent de nouveaux risques (cf. paragraphe 2.1.3.3) ;
 
 [^103]: 103 Comme le bâtiment ou les services d’aide à la personne.
 
@@ -1902,9 +1902,9 @@ Néanmoins, l’analyse détaillée de la méthode employée appelle certaines r
 <!-- entete-page: 61 -->
 <!-- pied-page: 61 -->
 
- les fragilités inhérentes aux estimations de la fraude se retrouvent indirectement dans l’écart TVA. En particulier, l’estimation de l’activité non déclarée à dire d’experts présente des fragilités et n’est pas prise en compte pour calculer l’écart TVA ce qui minore ce dernier ;
+◆ les fragilités inhérentes aux estimations de la fraude se retrouvent indirectement dans l’écart TVA. En particulier, l’estimation de l’activité non déclarée à dire d’experts présente des fragilités et n’est pas prise en compte pour calculer l’écart TVA ce qui minore ce dernier ;
 
- l’écart TVA ne mesure pas seulement la fraude à la TVA mais peut également résulter d’aléas statistiques, inévitables lors du processus visant à réconcilier dans un cadre comptable unifié l’ensemble des sources de données mobilisées.
+◆ l’écart TVA ne mesure pas seulement la fraude à la TVA mais peut également résulter d’aléas statistiques, inévitables lors du processus visant à réconcilier dans un cadre comptable unifié l’ensemble des sources de données mobilisées.
 
 Ainsi, la non-coïncidence entre les données de la comptabilité nationale et les assiettes fiscales de même que l’absence d’assurance que l’économie souterraine est correctement appréhendée par les comptes nationaux posent problème. Sans compter le poids des erreurs involontaires, elles jettent un doute sur les estimations de la fraude dérivées des comptes nationaux.
 
@@ -1936,11 +1936,11 @@ De plus, selon la DNLF, si la méthodologie utilisée par les deux cabinets est 
 
 La direction générale du Trésor propose donc des corrections pour la consommation des ménages sur :
 
- la révision du taux moyen de TVA appliqué à l’hébergement et la restauration ;
+◆ la révision du taux moyen de TVA appliqué à l’hébergement et la restauration ;
 
- la révision du taux moyen appliqué sur les produits pharmaceutiques ;
+◆ la révision du taux moyen appliqué sur les produits pharmaceutiques ;
 
- la révision du taux moyen de TVA appliqué sur les boissons et produits à base de tabac.
+◆ la révision du taux moyen de TVA appliqué sur les boissons et produits à base de tabac.
 
 Des corrections sont également proposées sur la consommation finale des administrations publiques.
 
@@ -1984,9 +1984,9 @@ Source : Délégation nationale de lutte contre la fraude.
 
 Comme rappelé au paragraphe 2.2.2.1, les travaux conduits en 2008 par la DGFiP en matière d’estimation de la fraude à la TVA se fondent sur une extrapolation des données issues du contrôle fiscal. La faiblesse de cette méthode réside dans l’élimination de deux biais :
 
- le biais lié à la sélection des dossiers, qui conduit à surestimer le montant de la fraude ;
+◆ le biais lié à la sélection des dossiers, qui conduit à surestimer le montant de la fraude ;
 
- le biais de détection, qui le sous-estime.
+◆ le biais de détection, qui le sous-estime.
 
 [^110]: 110 À titre d’exemple, les dépenses alimentaires sont supérieures de 7 Md€ dans les données utilisées par le cabinet Case par rapport à celles utilisées par le cabinet Reckon, ce qui a pour conséquence directe d’accroître la TVA théorique attendue et peut expliquer en partie l’écart entre l’estimation du cabinet Reckon et celle du cabinet Case.
 
@@ -2309,9 +2309,9 @@ Par ailleurs, sur la même période, ils demeurent constamment en-deçà des tau
 
 Cette faiblesse du taux de recouvrement découle de la nature même des créances concernées. En effet, le niveau de recouvrement des créances issues du contrôle fiscal dépend de deux éléments :
 
- la rapidité mise en œuvre par le comptable public pour récupérer les sommes ;
+◆ la rapidité mise en œuvre par le comptable public pour récupérer les sommes ;
 
- la solvabilité des contribuables redressés et leur disposition à s’acquitter ou non de leur dette fiscale.
+◆ la solvabilité des contribuables redressés et leur disposition à s’acquitter ou non de leur dette fiscale.
 
 La DGFiP a mis en place des cellules spécialisées dans le recouvrement de ces créances complexes (les pôles de recouvrement spécialisés), mais son action est ralentie lorsqu’elle est confrontée à des réseaux de fraude qui se professionnalisent et organisent leur insolvabilité (cf. paragraphe 2.1.3.4).
 
@@ -2319,11 +2319,11 @@ Ces faibles niveaux de recouvrement, conjugués au précédent constat sur la so
 
 Par ailleurs, ils sont d’autant plus préoccupants que, pour dissuader l’extension de la fraude carrousel, la France a pris des mesures pour sécuriser la taxation de cette dernière119, ainsi :
 
- le droit à déduction pour l’acquéreur qui connaissait ou ne pouvait ignorer la fraude de son fournisseur est remis en cause ;
+◆ le droit à déduction pour l’acquéreur qui connaissait ou ne pouvait ignorer la fraude de son fournisseur est remis en cause ;
 
- une solidarité de paiement entre l’opérateur défaillant et l’acquéreur ayant connaissance d’une fraude dans le circuit de ses fournisseurs a été instaurée ;
+◆ une solidarité de paiement entre l’opérateur défaillant et l’acquéreur ayant connaissance d’une fraude dans le circuit de ses fournisseurs a été instaurée ;
 
- l’exonération des livraisons intra-communautaire a été remise en cause quand le fournisseur français sait ou ne peut ignorer que son client est dépourvu d’activité réelle.
+◆ l’exonération des livraisons intra-communautaire a été remise en cause quand le fournisseur français sait ou ne peut ignorer que son client est dépourvu d’activité réelle.
 
 Dans les faits, les mesures prises en matière de solidarité de paiement des fraudeurs intervenants dans des circuits de carrousel TVA ne se traduisent donc pas par un meilleur taux de recouvrement des créances de TVA issues de contrôles fiscaux.
 
@@ -2522,11 +2522,11 @@ L’une des causes identifiables du faible niveau des résultats du contrôle fi
 
 Cette difficulté peut être illustrée, à la DGFiP, en analysant en détail les résultats du contrôle fiscal sous trois aspects :
 
- le rendement plus faible des opérations de contrôle engagées portant uniquement sur un examen de la TVA (dites : « vérifications ponctuelles de TVA ») ;
+◆ le rendement plus faible des opérations de contrôle engagées portant uniquement sur un examen de la TVA (dites : « vérifications ponctuelles de TVA ») ;
 
- la diminution du nombre de vérifications préalables à un remboursement de crédit de TVA ;
+◆ la diminution du nombre de vérifications préalables à un remboursement de crédit de TVA ;
 
- le déséquilibre récurrent du nombre de contrôles de TVA réalisés en fonction des régimes d’imposition.
+◆ le déséquilibre récurrent du nombre de contrôles de TVA réalisés en fonction des régimes d’imposition.
 
 Pour remédier à cette situation, les administrations de contrôle doivent poursuivre les démarches engagées pour mieux connaître et détecter la fraude, notamment celle de datamining, mobiliser plus efficacement leurs services de recherche ainsi que toutes les sources d’informations disponibles tant au niveau national qu’au niveau des administrations étrangères et utiliser plus largement tous les outils juridiques dont elles disposent.
 
@@ -2692,17 +2692,17 @@ Source : Rapporteur, sur la base des données transmises par la DGFiP.
 
 En matière de lutte contre la fraude à la TVA, la DGFiP dispose de deux dispositifs juridiques spécifiques :
 
- l’article L. 16 D du livre des procédures fiscales127, qui permet à l’administration fiscale de contrôler les redevables soumis au régime simplifié d’imposition (RSI) avant même le dépôt de leur acompte trimestriel ;
+◆ l’article L. 16 D du livre des procédures fiscales127, qui permet à l’administration fiscale de contrôler les redevables soumis au régime simplifié d’imposition (RSI) avant même le dépôt de leur acompte trimestriel ;
 
- l’article L. 16-0 BA du livre des procédures fiscales128 (procédure de flagrance fiscale), qui permet à l’administration fiscale de dresser un procès-verbal d’infraction et de saisir de façon conservatoire les sommes correspondant aux impositions éludées.
+◆ l’article L. 16-0 BA du livre des procédures fiscales128 (procédure de flagrance fiscale), qui permet à l’administration fiscale de dresser un procès-verbal d’infraction et de saisir de façon conservatoire les sommes correspondant aux impositions éludées.
 
 L’analyse de l’évolution du nombre d’opérations réalisées pour chacun de ces dispositifs au cours de la période 2010-2013 montre une stagnation de ces dernières à des niveaux faibles. En particulier le nombre de procédure de flagrance fiscale demeure inférieur à une dizaine de procédures chaque année alors même que ce dispositif a fait l’objet de deux aménagements récents129.
 
 Selon la Cour des comptes130, la faible utilisation de ces dispositifs a une double origine :
 
- ces procédures sont perçues comme présentant un caractère exceptionnel, ce qui induit une retenue dans leur application ;
+◆ ces procédures sont perçues comme présentant un caractère exceptionnel, ce qui induit une retenue dans leur application ;
 
- le cadre juridique de mise en œuvre apparaît complexe.
+◆ le cadre juridique de mise en œuvre apparaît complexe.
 
 Ce faible niveau de mise en œuvre de contrôles en amont du premier dépôt déclaratif est flagrant lorsqu’on le compare avec le nombre de procédures de ce type qui sont déployées par les services fiscaux allemands. Ces derniers réalisent en effet plusieurs dizaines de milliers de contrôles sur place chaque année qualifiés de « contrôles de bienvenue » (cf. paragraphe 3.3.2) et accentuent ainsi leur présence sur le terrain pour accroître l’effet dissuasif vis-à-vis des fraudeurs.
 
@@ -2745,11 +2745,11 @@ L’amélioration de la productivité des contrôles repose donc en partie sur l
 
 ### La démarche de « datamining » s’insère dans cette logique. Elle consiste à :
 
- traiter une masse de données importante ;
+◆ traiter une masse de données importante ;
 
- améliorer la connaissance des comportements de fraude et identifier des critères de risques ;
+◆ améliorer la connaissance des comportements de fraude et identifier des critères de risques ;
 
- expliquer et prédire la survenue de la fraude.
+◆ expliquer et prédire la survenue de la fraude.
 
 Elle constitue une source d’amélioration de la programmation des contrôles par rapport à une démarche classique d’analyse-risque en développant l’analyse prédictive par la prise en compte des corrélations existantes entre les variables. Le « datamining » permet ainsi un traitement économétrique des données en vue de la définition d’une cible multidimensionnelle et fournit une identification des profils de fraudeurs avec ensuite la possibilité de rechercher, au sein d’une population, des profils similaires.
 
@@ -2757,11 +2757,11 @@ La DGFiP et la DGDDI ont créé des cellules dédiées respectivement en juillet
 
 À la DGFiP, la mission mise en place est rattachée fonctionnellement aux chefs du service du contrôle fiscal et du service des systèmes d'information pour un pilotage conjoint du projet131. Elle compte désormais neuf personnes aux profils variés :
 
- des informaticiens de la DGFiP qui connaissent l'environnement informatique et les bases de données ;
+◆ des informaticiens de la DGFiP qui connaissent l'environnement informatique et les bases de données ;
 
- des experts métiers qui recherchent des critères de détection sur la base de l'expérience métier et proposent des conjonctions et recoupements ;
+◆ des experts métiers qui recherchent des critères de détection sur la base de l'expérience métier et proposent des conjonctions et recoupements ;
 
- des statisticiens132 qui interprètent ces critères au moyen de travaux de modélisation.
+◆ des statisticiens132 qui interprètent ces critères au moyen de travaux de modélisation.
 
 La DGDDI a quant à elle créé une cellule composée actuellement d’un seul agent mais ayant vocation à être renforcée puis rattachée au futur service d’analyse de risque et de ciblage (SARC, cf. encadré 20).
 
@@ -2809,9 +2809,9 @@ Source : Extraits du rapport de rapport de la Cour des comptes : « L’action d
 
 Les activités de recherche de la DGFiP sont exercées :
 
- au niveau national par la direction nationale des enquêtes fiscales (DNEF, cf. encadré 21) ;
+◆ au niveau national par la direction nationale des enquêtes fiscales (DNEF, cf. encadré 21) ;
 
- au niveau des services déconcentrés par les brigades de contrôle et de recherche (BCR).
+◆ au niveau des services déconcentrés par les brigades de contrôle et de recherche (BCR).
 
 La DGFiP dispose également d’un réseau de référents recherche au sein des directions interrégionales du contrôle fiscal (DIRCOFI).
 
@@ -2897,11 +2897,11 @@ Les compétences de la DGFiP et de la DGDDI en matière d’assiette et de contr
 
 La Cour des comptes137 a récemment dressé un bilan sur les relations entre la DGFiP et la DGDDI dont il ressort les éléments suivants :
 
- l’existence d’un réseau dense de protocoles, parfois récents138 ;
+◆ l’existence d’un réseau dense de protocoles, parfois récents138 ;
 
- les échanges d’information se développent mais rencontrent parfois certaines limites (techniques ou dans la fluidité des transferts) ;
+◆ les échanges d’information se développent mais rencontrent parfois certaines limites (techniques ou dans la fluidité des transferts) ;
 
- le démarrage d’actions communes.
+◆ le démarrage d’actions communes.
 
 S’agissant de la TVA, la Cour souligne également qu’ : « un des domaines où une coopération renforcée entre la DGFIP et la DGDDI est reconnue comme nécessaire est la perception de la TVA sur les produits importés par voie postale et par fret express. Le volume et la fragmentation de ces échanges, la faible valeur unitaire des envois, l’absence d’identification des entreprises intervenant dans ces circuits, la mauvaise connaissance des sites internet (hors grands sites comme Amazon), le fait qu’ils opèrent depuis l’étranger, la facilité de contourner les seuils d’exigibilité, les limites de l’assistance administrative internationale ont pour résultat que les contrôles sont limités en nombre et n’ont pas de caractère systématique ».
 
@@ -3042,11 +3042,11 @@ En France, la DNEF pilote l’atelier consacré aux carrousels de TVA et la DGDD
 
 Selon les informations transmises par la DGFiP et la DGDDI, fin 2014, plus de 100 000 entreprises ont ainsi été signalées, majoritairement dans le secteur de la vente de moyens de transport141. Les entreprises françaises signalées représentent en pourcentage de l’ensemble des informations échangées via Eurofisc :
 
- 6,87 % de l’ensemble des informations sur les carrousels ;
+◆ 6,87 % de l’ensemble des informations sur les carrousels ;
 
- 11,17 % de celles sur les moyens de transports ;
+◆ 11,17 % de celles sur les moyens de transports ;
 
- 21,10 % de celles sur le régime douanier 42.
+◆ 21,10 % de celles sur le régime douanier 42.
 
 Pour autant, la DGDDI souligne qu’en 2014, la France a reçu 700 signalements de la part d’autres États membres portant sur 141 opérateurs français dont seulement une quinzaine présentait une potentialité frauduleuse ce qui illustre les marges de progression qui existe, au sein du réseau, en matière de pertinence de l’analyse risque ayant conduit au signalement.
 
@@ -3068,9 +3068,9 @@ L’initiative française a donc été très positive en créant un réseau d’
 
 Le cadre juridique européen ne permet pas aux administrations d’un État membre de procéder à des contrôles sur le territoire d’un autre État membre (cf. encadré 26), mais le règlement n° 904/2010/CE du 7 octobre 2010 offre néanmoins une base juridique en matière de TVA pour :
 
- faciliter les échanges de renseignements pour améliorer la lutte contre la fraude à la TVA intracommunautaire ;
+◆ faciliter les échanges de renseignements pour améliorer la lutte contre la fraude à la TVA intracommunautaire ;
 
- déployer des contrôles multilatéraux.
+◆ déployer des contrôles multilatéraux.
 
 Malgré une progression quasi-constante du nombre de demandes d’assistance administrative transmises par la France depuis une dizaine d’année (cf. tableau 40), les délais de réponses restent long et les contrôles multilatéraux rares144.
 
@@ -3143,17 +3143,17 @@ Face à la multiplicité des fraudes à la TVA, à leur complexification et aux 
 
 Si certaines d’entre elles sont spécifiques à la TVA, d’autres visent de façon plus générale à endiguer les comportements frauduleux. Sans être exhaustif, ce rapport reprend les principaux dispositifs qui devraient avoir un impact sur les fraudes à la TVA. Il s’agit notamment :
 
- de l’instauration de dispositifs d’autoliquidation de la TVA pour mettre fin aux possibilités de schémas de carrousel dans certains secteurs ;
+◆ de l’instauration de dispositifs d’autoliquidation de la TVA pour mettre fin aux possibilités de schémas de carrousel dans certains secteurs ;
 
- de la transposition en droit français du mécanisme de réaction rapide en cas de détection d’une fraude soudaine et massive ;
+◆ de la transposition en droit français du mécanisme de réaction rapide en cas de détection d’une fraude soudaine et massive ;
 
- de la mise en place d’une solidarité de paiement entre le client assujetti et le vendeur en cas de fraude à la TVA sur les ventes de véhicules d’occasion ;
+◆ de la mise en place d’une solidarité de paiement entre le client assujetti et le vendeur en cas de fraude à la TVA sur les ventes de véhicules d’occasion ;
 
- du renforcement des obligations déclaratives dans certains secteurs à risque ;
+◆ du renforcement des obligations déclaratives dans certains secteurs à risque ;
 
- du renforcement des liens entre l’administration fiscale et le ministère de la justice ;
+◆ du renforcement des liens entre l’administration fiscale et le ministère de la justice ;
 
- de l’extension du champ d’exercice du droit de communication.
+◆ de l’extension du champ d’exercice du droit de communication.
 
 En outre, le Parlement a voté de nouveaux textes pour permettre à l’administration d’exercer son pouvoir de contrôle dans de meilleures conditions en ayant la possibilité de statuer plus rapidement sur la validité d’un numéro intracommunautaire et en récupérant, en contrôle fiscal externe la comptabilité de l’entreprise vérifiée sous format dématérialisé.
 
@@ -3169,37 +3169,37 @@ L’instauration de dispositifs d’autoliquidation chez le client assujetti est
 
 Dans ce contexte, la France a adopté sur la période 2010-2014 plusieurs dispositifs visant à endiguer les phénomènes de fraude constatés dans les secteurs suivants :
 
- transfert de quotas d’émission de gaz à effet de serre (quotas de CO₂, cf. paragraphe 2.1.3.1.1) : l’article 70 IV de la loi n° 2010-1658 de finances rectificative pour 2010 du 29 décembre 2010 ;
+◆ transfert de quotas d’émission de gaz à effet de serre (quotas de CO₂, cf. paragraphe 2.1.3.1.1) : l’article 70 IV de la loi n° 2010-1658 de finances rectificative pour 2010 du 29 décembre 2010 ;
 
- fourniture de gaz, d’électricité et de services de communications électroniques : article 16 de la loi n° 2012-354 du 14 mars 2012 de finances rectificatives pour 2012 ;
+◆ fourniture de gaz, d’électricité et de services de communications électroniques : article 16 de la loi n° 2012-354 du 14 mars 2012 de finances rectificatives pour 2012 ;
 
 <!-- p. 100 -->
 <!-- entete-page: 100 -->
 <!-- pied-page: 100 -->
 
- secteur du bâtiment : article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013 ;
+◆ secteur du bâtiment : article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013 ;
 
- secteur des livraisons et prestations de façon portant sur des déchets neufs d’industrie et des matières de récupération : article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013 ;
+◆ secteur des livraisons et prestations de façon portant sur des déchets neufs d’industrie et des matières de récupération : article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013 ;
 
- certains travaux immobiliers (construction, réparation, nettoyage, entretien, transformation, démolition) effectués dans le cadre de contrats de sous-traitance : codifiée à l’article 283-2 nonies du code général des impôts.
+◆ certains travaux immobiliers (construction, réparation, nettoyage, entretien, transformation, démolition) effectués dans le cadre de contrats de sous-traitance : codifiée à l’article 283-2 nonies du code général des impôts.
 
 Par ailleurs, le mécanisme de réaction rapide issu de la directive européenne n° 2013/42/UE a été transposé en droit français145 et permet désormais de faire acquitter la TVA par l’assujetti destinataire des biens ou preneur des services, pour les livraisons de biens et les prestations de services pour lesquels est constaté une urgence impérieuse tenant à un risque de fraude à la TVA présentant un caractère soudain, massif et susceptible d'entraîner pour le Trésor des pertes financières considérables et irréparables.
 
 Avec l’adoption de ces dispositifs d’autoliquidation, la France rejoint l’Allemagne qui a adopté de tels mécanismes pour les secteurs suivants :
 
- certaines prestations de construction ;
+◆ certaines prestations de construction ;
 
- livraison de ferrailles industrielles ;
+◆ livraison de ferrailles industrielles ;
 
- le nettoyage de bâtiments ;
+◆ le nettoyage de bâtiments ;
 
- livraison de téléphone portables et circuits intégrés ;
+◆ livraison de téléphone portables et circuits intégrés ;
 
- certaines livraisons d’or ;
+◆ certaines livraisons d’or ;
 
- transmissions de certificats d’émission ;
+◆ transmissions de certificats d’émission ;
 
- livraison de gaz et d’électricité par une société domestique.
+◆ livraison de gaz et d’électricité par une société domestique.
 
 ### 3.3.1.2. Le renforcement des moyens de lutte contre la fraude sur les ventes véhicules d’occasion
 
@@ -3227,11 +3227,11 @@ Afin de lutter contre la fraude à la TVA réalisée par des entreprises éphém
 
 Sont ainsi concernées les entreprises du secteur du bâtiment qui :
 
- débutent une activité imposable ;
+◆ débutent une activité imposable ;
 
- reprennent une activité après une période de cessation temporaire ;
+◆ reprennent une activité après une période de cessation temporaire ;
 
- renoncent au bénéfice de la franchise en base de TVA et optent pour le paiement de la TVA.
+◆ renoncent au bénéfice de la franchise en base de TVA et optent pour le paiement de la TVA.
 
 L'application du régime réel normal de TVA est donc désormais obligatoire pendant l'année au cours de laquelle l'entreprise a débuté ou repris son activité ou a exercé l'option pour le paiement de la TVA et pendant l'année suivante.
 
@@ -3312,9 +3312,9 @@ Source : DGFiP, attachée fiscale en Allemagne.
 
 L’administration fiscale dispose traditionnellement de deux grands types de procédures en matière de contrôle fiscal externe :
 
- une procédure de vérification générale ;
+◆ une procédure de vérification générale ;
 
- une procédure de vérification ponctuelle. Ces procédures s’avèrent longues et se révèlent donc inadaptées en matière de lutte contre la fraude à la TVA où la rapidité d’action est un facteur clé de réussite pour démanteler les réseaux de fraude.
+◆ une procédure de vérification ponctuelle. Ces procédures s’avèrent longues et se révèlent donc inadaptées en matière de lutte contre la fraude à la TVA où la rapidité d’action est un facteur clé de réussite pour démanteler les réseaux de fraude.
 
 La remise, par les entreprises vérifiées, de leur comptabilité sous format dématérialisé pour les contrôles lancés à compter du 1er janvier 2014, conformément aux dispositions de l’article 14 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, constitue une avancée importante dans la modernisation des modalités de contrôle sur place.
 
@@ -3336,11 +3336,11 @@ Bien que ces deux circulaires ne traitent pas spécifiquement des fraudes à la 
 
 Sans reprendre l’intégralité des mesures, ce rapport en présente trois essentielles pour accroître l’efficacité du démantèlement de réseau frauduleux :
 
- l’assouplissement des modalités de déclenchement des enquêtes judiciaires fiscales ;
+◆ l’assouplissement des modalités de déclenchement des enquêtes judiciaires fiscales ;
 
- le renforcement et la spécialisation des services d’enquêtes dans le domaine de la lutte contre la fraude ;
+◆ le renforcement et la spécialisation des services d’enquêtes dans le domaine de la lutte contre la fraude ;
 
- l’alourdissement des sanctions pénales pour les fraudeurs.
+◆ l’alourdissement des sanctions pénales pour les fraudeurs.
 
 La conjugaison de ces éléments doit permettre de mieux déjouer les mécanismes frauduleux, d’appréhender l’ensemble des intervenants, et in fine de mieux récupérer les sommes en jeu.
 
@@ -3370,11 +3370,11 @@ Cette procédure, garante des droits des contribuables de bonne foi, était tout
 
 C’est pourquoi, l’article 23 de la loi n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009 a supprimé l’obligation faîte à la CIF d’informer les contribuables lorsqu’il existe des présomptions caractérisées d’une infraction fiscale pour laquelle existe un risque de dépérissement des preuves. Le champ d’application de ces nouvelles modalités procédurales a progressivement été étendu et couvre désormais les infractions qui résultent (cf. encadré 27)153 :
 
- soit de l’utilisation, aux fins de se soustraire à l’impôt, de comptes ouverts ou de contrats souscrits auprès d’organismes établis à l’étranger ;
+◆ soit de l’utilisation, aux fins de se soustraire à l’impôt, de comptes ouverts ou de contrats souscrits auprès d’organismes établis à l’étranger ;
 
- soit de l’interposition de personnes physiques ou morales, ou de tout organisme, fiducie ou institution comparable établis à l’étranger ;
+◆ soit de l’interposition de personnes physiques ou morales, ou de tout organisme, fiducie ou institution comparable établis à l’étranger ;
 
- soit de l’usage d’une fausse identité ou de faux documents au sens de l’article 441-1 du code pénal ;
+◆ soit de l’usage d’une fausse identité ou de faux documents au sens de l’article 441-1 du code pénal ;
 
 [^153]: 153 Article L. 228 du livre des procédures fiscales.
 
@@ -3382,9 +3382,9 @@ C’est pourquoi, l’article 23 de la loi n° 2009-1674 du 30 décembre 2009 de
 <!-- entete-page: 106 -->
 <!-- pied-page: 106 -->
 
- soit d’une domiciliation fiscale fictive ou artificielle à l’étranger ;
+◆ soit d’une domiciliation fiscale fictive ou artificielle à l’étranger ;
 
- soit de toute manœuvre destinée à égarer l’administration.
+◆ soit de toute manœuvre destinée à égarer l’administration.
 
 En l’espèce, le champ large des infractions couvertes permet désormais d’englober les fraudes de type carrousel de même que les toutes les fraudes intracommunautaires et accroît ainsi la réactivité de l’administration fiscale en cas de présomption de fraude.
 
@@ -3520,15 +3520,15 @@ Le principe de taxation au lieu du consommateur devrait être celui retenu160.
 
 S’agissant de la question des « petits envois », à ce stade, plusieurs pistes sont envisagées :
 
- taxation au niveau de l’acheteur, cette solution est celle qui a été retenue par le Canada. Elle repose sur le dépôt d’une déclaration par l’acheteur mais l’exemple canadien montre qu’elle est très peu respectée dans les faits ;
+◆ taxation au niveau de l’acheteur, cette solution est celle qui a été retenue par le Canada. Elle repose sur le dépôt d’une déclaration par l’acheteur mais l’exemple canadien montre qu’elle est très peu respectée dans les faits ;
 
- taxation au niveau du vendeur, cette solution est celle qui s’applique actuellement et qui connaît les limites décrites au paragraphe 2.1.3.3 ;
+◆ taxation au niveau du vendeur, cette solution est celle qui s’applique actuellement et qui connaît les limites décrites au paragraphe 2.1.3.3 ;
 
- taxation au niveau de l’intermédiaire financier, cette solution s’appuierait sur des opérateurs financiers spécifiques à l’e-commerce (comme Paypal) qui disposent d’informations précises sur les achats réalisés en ligne et pourraient ainsi acquitter les droits et taxes ;
+◆ taxation au niveau de l’intermédiaire financier, cette solution s’appuierait sur des opérateurs financiers spécifiques à l’e-commerce (comme Paypal) qui disposent d’informations précises sur les achats réalisés en ligne et pourraient ainsi acquitter les droits et taxes ;
 
- taxation au niveau de l’intermédiaire de vente, soit au niveau du transporteur, soit au niveau de l’opérateur (comme Ebay, Amazon, Facebook, etc.) ;
+◆ taxation au niveau de l’intermédiaire de vente, soit au niveau du transporteur, soit au niveau de l’opérateur (comme Ebay, Amazon, Facebook, etc.) ;
 
- taxation au moyen d’une déclaration postale électronique, cette solution s’appuierait sur le développement d’un suivi électronique des petits colis qui permettrait de collecter les informations nécessaires à la taxation. À ce stade aucune des solutions envisagées n’est privilégiée, mais, compte tenu des enjeux liés au développement rapide du commerce électronique, il est essentiel que ces travaux aboutissent rapidement et débouchent sur des préconisations opérationnelles.
+◆ taxation au moyen d’une déclaration postale électronique, cette solution s’appuierait sur le développement d’un suivi électronique des petits colis qui permettrait de collecter les informations nécessaires à la taxation. À ce stade aucune des solutions envisagées n’est privilégiée, mais, compte tenu des enjeux liés au développement rapide du commerce électronique, il est essentiel que ces travaux aboutissent rapidement et débouchent sur des préconisations opérationnelles.
 
 En outre, dans le domaine du contrôle fiscal des entreprises de ventes à distance non établies en France, actuellement seule la direction des résidents étrangers et des services généraux (DRESG) est compétente pour réaliser la vérification de ces entreprises.
 

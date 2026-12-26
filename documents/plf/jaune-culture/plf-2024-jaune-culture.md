@@ -3583,7 +3583,7 @@ Martinique, La Réunion et Mayotte) ainsi que Saint-Pierre-et-Miquelon.
 
 Les principaux projets financés en 2022 sont les suivants :
 
- Pour la Guyane :
+► Pour la Guyane :
 
 - Association la tête dans les images - FCR alloué : 8 000 €
 
@@ -3601,7 +3601,7 @@ Les rencontres musicales du Maroni, réunissent plusieurs groupes de musique tra
 
 aussi l’occasion de valoriser l’artisanat local traditionnel les démonstrations des savoir-faire traditionnels.
 
- Pour La Réunion :
+► Pour La Réunion :
 
 - Indian Ocean Choreographic Arts Network – FCR alloué : 50 000 €
 
@@ -3611,7 +3611,7 @@ aussi l’occasion de valoriser l’artisanat local traditionnel les démonstrat
 
 #### Comores, Seychelles, Maurice), Mozambique, Inde, Afrique du sud
 
- Pour La Martinique :
+► Pour La Martinique :
 
 - Association Yes you can – Partenariat : Alliance française de Sainte-Lucie - FCR alloué :
 

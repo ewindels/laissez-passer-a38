@@ -2644,29 +2644,29 @@ Des taux majorés :
 
 2) Renforcement des conditions pour en bénéficier :
 
- il n’existe aucun lien de dépendance avec une autre entreprise ayant bénéficié du
+▪ il n’existe aucun lien de dépendance avec une autre entreprise ayant bénéficié du
 
 CIR au cours de la même période cinq années ;
 
- le capital de l’entreprise non détenu à 25 % au moins par un associé détenant ou
+▪ le capital de l’entreprise non détenu à 25 % au moins par un associé détenant ou
 
 ayant détenu au cours des cinq dernières années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq ans ;
 
- l’exploitant individuel de l’entreprise :
+▪ l’exploitant individuel de l’entreprise :
 
 – n’a pas bénéficié du CIR au cours des cinq dernières années dans le cadre de l’exploitation d’une autre entreprise individuelle n’ayant plus d’activité effective ;
 
 – ne détient pas ou n’a pas détenu au cours de la même période de cinq années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq années.
 
- Frais de fonctionnement : modification de l’assiette (50 % pour les dépenses de
+▪ Frais de fonctionnement : modification de l’assiette (50 % pour les dépenses de
 
 personnel, 75 % pour les dotations aux amortissements).
 
- Plafonnement des dépenses confiées à des organismes privés à trois fois le
+▪ Plafonnement des dépenses confiées à des organismes privés à trois fois le
 
 montant total des autres dépenses éligibles.
 
- Obligation, pour les entreprises qui engagent plus de 100 millions d’euros de
+▪ Obligation, pour les entreprises qui engagent plus de 100 millions d’euros de
 
 dépenses de R & D, de joindre à la déclaration de CIR un dossier justificatif (description et état d’avancement de leurs travaux de R & D en cours, descriptif et localisation des moyens matériels et humains). Sanction en cas de manquement à l’obligation (amende de 1 500 euros).
 
@@ -2826,9 +2826,9 @@ dépenses de sous−traitance pour les dépenses exposées lorsque figurent des 
 
 LFI 2021 supprime la majoration de taux du CIR (50 %) :
 
- Le taux est fixé à 35 % pour les moyennes entreprises ;
+▪ Le taux est fixé à 35 % pour les moyennes entreprises ;
 
- Le taux est fixé à 40 % pour les petites entreprises.
+▪ Le taux est fixé à 40 % pour les petites entreprises.
 
 ‒ En outre, la demande de rescrit CIR est simplifiée. À compter du 1er janvier 2021 seul le MESRI (Sittar C1 et DRARI) pourra donc désormais se prononcer sur les demandes de rescrit CIR. ‒ Enfin, nécessité de procéder via un droit de communication pour sécuriser la
 

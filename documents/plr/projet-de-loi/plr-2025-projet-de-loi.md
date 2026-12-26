@@ -343,15 +343,15 @@ Les charges financières nettes s’établissent à 42,7 Md€. Leur augmentatio
 
 Les produits régaliens nets s’élèvent à 340,6 Md€ et augmentent de 16,3 Md€. Cette évolution s’explique notamment par l’augmentation des produits fiscaux nets et en particulier par :
 
- l’augmentation de l’impôt sur le revenu de 5,7 Md€ qui s’explique par la hausse de la N composante prélèvement à la source O (+ 2,0 Md€), qui traduit une augmentation du salaire moyen imposable et des pensions en 2024 plus rapide que l’inflation ; mais c’est la hausse de la N composante solde O (+ 3,9 Md€) qui est la plus importante, les montants dus au titre de 2024 s’étant révélés plus élevés que ceux prélevés au cours de l’exercice 2024 et ayant donc généré des versements complémentaires à ce titre en 2025.
+• l’augmentation de l’impôt sur le revenu de 5,7 Md€ qui s’explique par la hausse de la N composante prélèvement à la source O (+ 2,0 Md€), qui traduit une augmentation du salaire moyen imposable et des pensions en 2024 plus rapide que l’inflation ; mais c’est la hausse de la N composante solde O (+ 3,9 Md€) qui est la plus importante, les montants dus au titre de 2024 s’étant révélés plus élevés que ceux prélevés au cours de l’exercice 2024 et ayant donc généré des versements complémentaires à ce titre en 2025.
 
- l’augmentation du produit de la TVA de 3,8 Md€, principalement en raison d’une baisse des crédits, réductions et dégrèvements de TVA constatés sur les déclarations par rapport à 2024 ;
+• l’augmentation du produit de la TVA de 3,8 Md€, principalement en raison d’une baisse des crédits, réductions et dégrèvements de TVA constatés sur les déclarations par rapport à 2024 ;
 
- l’augmentation du produit net des droits d’enregistrement, de timbres, et des autres contributions et taxes indirectes (+ 3,6 Md€) du fait de la hausse du produit de l’accise sur l’électricité (+ 3,3 Md€) conséquence du rétablissement du barème de taxation antérieur à la crise énergétique dans un contexte de baisse des prix ;
+• l’augmentation du produit net des droits d’enregistrement, de timbres, et des autres contributions et taxes indirectes (+ 3,6 Md€) du fait de la hausse du produit de l’accise sur l’électricité (+ 3,3 Md€) conséquence du rétablissement du barème de taxation antérieur à la crise énergétique dans un contexte de baisse des prix ;
 
- la hausse des autres produits de nature fiscale et assimilée (+ 3,9 Md€), à la suite de l’entrée en vigueur de la nouvelle rédaction de l’article 2 de la LOLF, qui a conduit à la rebudgétisation de plusieurs taxes affectées dont la contribution des employeurs au titre du financement de l’allocation de logement sociale (ALS) qui était antérieurement directement versée au fonds national d’aide au logement (FNAL) et qui représente un produit de 2,7 Md€ en 2025 ;
+• la hausse des autres produits de nature fiscale et assimilée (+ 3,9 Md€), à la suite de l’entrée en vigueur de la nouvelle rédaction de l’article 2 de la LOLF, qui a conduit à la rebudgétisation de plusieurs taxes affectées dont la contribution des employeurs au titre du financement de l’allocation de logement sociale (ALS) qui était antérieurement directement versée au fonds national d’aide au logement (FNAL) et qui représente un produit de 2,7 Md€ en 2025 ;
 
- l’augmentation du produit des amendes, prélèvements divers et autres pénalités (+ 1,0 Md€).
+• l’augmentation du produit des amendes, prélèvements divers et autres pénalités (+ 1,0 Md€).
 
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -461,17 +461,17 @@ autres opérations
 
 Les éléments particulièrement significatifs sont les suivants :
 
- Des décalages entre charges et dépenses (- 12,8 Md€). En comptabilité patrimoniale, les provisions pour risques et charges permettent d’évaluer les obligations de l’État vis-à-vis de tiers qui provoqueront, de façon certaine ou probable, une sortie future de ressource sans que le montant ou l’échéance ne puissent être fixés de manière précise. En 2025, la hausse de la provision au titre de la participation de la France au budget de l’Union européenne 2026 a une incidence négative sur le résultat patrimonial (- 5,1 Md€). Par ailleurs, les charges à payer permettent de retracer les obligations de l’État dès leur naissance, et ce même si aucune facture n’a encore été comptabilisée. Elles apportent un éclairage sur les dépenses futures auxquelles l’État devra faire face. Ainsi, les charges à payer contribuent, en 2025, à une forte diminution du résultat patrimonial, en particulier celles au titre des intérêts courus sur OAT (- 4,1 Md€) ;
+• Des décalages entre charges et dépenses (- 12,8 Md€). En comptabilité patrimoniale, les provisions pour risques et charges permettent d’évaluer les obligations de l’État vis-à-vis de tiers qui provoqueront, de façon certaine ou probable, une sortie future de ressource sans que le montant ou l’échéance ne puissent être fixés de manière précise. En 2025, la hausse de la provision au titre de la participation de la France au budget de l’Union européenne 2026 a une incidence négative sur le résultat patrimonial (- 5,1 Md€). Par ailleurs, les charges à payer permettent de retracer les obligations de l’État dès leur naissance, et ce même si aucune facture n’a encore été comptabilisée. Elles apportent un éclairage sur les dépenses futures auxquelles l’État devra faire face. Ainsi, les charges à payer contribuent, en 2025, à une forte diminution du résultat patrimonial, en particulier celles au titre des intérêts courus sur OAT (- 4,1 Md€) ;
 
 <!-- p. 20 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 <!-- pied-page: 19 -->
 
- Des décalages entre produits et recettes (- 10,1 Md€) dont l’incidence des impôts recouvrés par acomptes ;
+• Des décalages entre produits et recettes (- 10,1 Md€) dont l’incidence des impôts recouvrés par acomptes ;
 
- Le maintien d’un effort d’investissement important, qui se traduit notamment sur les immobilisations corporelles et incorporelles (+ 10,0 Md€) avec des acquisitions en hausse (+18,0 Md€) ayant en majorité trait à la mission Défense et des amortissements et dépréciations (- 8,8 Md€), opérations non budgétaires qui visent à constater une perte de valeur des actifs, qui viennent atténuer cette variation ;
+• Le maintien d’un effort d’investissement important, qui se traduit notamment sur les immobilisations corporelles et incorporelles (+ 10,0 Md€) avec des acquisitions en hausse (+18,0 Md€) ayant en majorité trait à la mission Défense et des amortissements et dépréciations (- 8,8 Md€), opérations non budgétaires qui visent à constater une perte de valeur des actifs, qui viennent atténuer cette variation ;
 
- Le produit financier net résultant de l’étalement des primes et décotes sur OAT (+ 4,7 Md€). Il s’agit d’opérations de trésorerie sans impact sur le solde budgétaire.
+• Le produit financier net résultant de l’étalement des primes et décotes sur OAT (+ 4,7 Md€). Il s’agit d’opérations de trésorerie sans impact sur le solde budgétaire.
 
 #### 2.2.4 Évolution de la situation nette et poids de la dette
 
@@ -528,11 +528,11 @@ Le compte général de l’État recense les engagements hors bilan donnés par 
 
 Au 31 décembre 2025, les principaux engagements hors bilan sont :
 
- les engagements de retraite de l’État, qui s’élèvent à 1 428 Md€, en baisse de 213,2 Md€ suite à la hausse du taux d’actualisation indexé sur l’inflation ;
+• les engagements de retraite de l’État, qui s’élèvent à 1 428 Md€, en baisse de 213,2 Md€ suite à la hausse du taux d’actualisation indexé sur l’inflation ;
 
- les engagements pris dans le cadre d’accords bien définis, qui s’élèvent à 1 655 Md€, contre 1 684 Md€ en 2024, en raison de la baisse des engagements financiers de l’État (- 31,2 Md€), et de celle de l’encours de la dette garantie par l’État (- 20,5 Md€). Cette évolution est atténuée par la hausse de 24,1 Md€ de l’encours des garanties liées à des missions d’intérêt général telles que la garantie de protection des épargnants et le soutien financier au commerce extérieur.
+• les engagements pris dans le cadre d’accords bien définis, qui s’élèvent à 1 655 Md€, contre 1 684 Md€ en 2024, en raison de la baisse des engagements financiers de l’État (- 31,2 Md€), et de celle de l’encours de la dette garantie par l’État (- 20,5 Md€). Cette évolution est atténuée par la hausse de 24,1 Md€ de l’encours des garanties liées à des missions d’intérêt général telles que la garantie de protection des épargnants et le soutien financier au commerce extérieur.
 
- les engagements découlant de la mission de régulateur économique et social de l’État, qui diminuent de 43,9 Md€ principalement du fait de la baisse de 32,5 Md€ de l’engagement relatif aux régimes spéciaux de retraite, dont ceux de la SNCF, la RATP et le régime de sécurité sociale des marins (ENIM).
+• les engagements découlant de la mission de régulateur économique et social de l’État, qui diminuent de 43,9 Md€ principalement du fait de la baisse de 32,5 Md€ de l’engagement relatif aux régimes spéciaux de retraite, dont ceux de la SNCF, la RATP et le régime de sécurité sociale des marins (ENIM).
 
 Principaux engagements hors bilan (Md€)
 
@@ -611,23 +611,23 @@ Le tableau ci-dessous retrace l’évolution des écarts entre comptabilité bud
 
 L’écart entre les deux soldes recouvre tout d’abord les opérations budgétaires enregistrées en opérations financières : il s’agit de dépenses ou de recettes budgétaires qui constituent des opérations financières en comptabilité nationale et sont, par conséquent, sans effet sur le niveau de dépenses ou de recettes non financières, et donc sur le déficit en comptabilité nationale.
 
- En 2025, la plupart des prises de participations de l’État nettes des cessions n’ont pas d’effet sur le besoin de financement de l’État en comptabilité nationale mais contribuent à dégrader le solde budgétaire. Il s’agit principalement de la participation de l’État à l’augmentation de capital de l’Imprimerie nationale et d’Eutelsat (+ 1,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire). À l’inverse, une partie des dividendes versés à l’État est requalifiée en reprise de participation en comptabilité nationale (- 0,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire).
+• En 2025, la plupart des prises de participations de l’État nettes des cessions n’ont pas d’effet sur le besoin de financement de l’État en comptabilité nationale mais contribuent à dégrader le solde budgétaire. Il s’agit principalement de la participation de l’État à l’augmentation de capital de l’Imprimerie nationale et d’Eutelsat (+ 1,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire). À l’inverse, une partie des dividendes versés à l’État est requalifiée en reprise de participation en comptabilité nationale (- 0,6 Md€ sur le solde de comptabilité nationale par rapport au solde budgétaire).
 
 <!-- p. 24 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 <!-- pied-page: 23 -->
 
- Les décaissements au titre des prêts sont enregistrés comme des prêts consentis et non comme des dépenses, ce qui améliore le solde de comptabilité nationale par rapport au solde budgétaire. À l’inverse, les encaissements au titre des remboursements de prêts consentis par l’État, notamment celui du prêt bilatéral accordé à la Grèce (1,1 Md€), ne constituent pas des recettes et dégradent donc le solde en comptabilité nationale par rapport au solde budgétaire.
+• Les décaissements au titre des prêts sont enregistrés comme des prêts consentis et non comme des dépenses, ce qui améliore le solde de comptabilité nationale par rapport au solde budgétaire. À l’inverse, les encaissements au titre des remboursements de prêts consentis par l’État, notamment celui du prêt bilatéral accordé à la Grèce (1,1 Md€), ne constituent pas des recettes et dégradent donc le solde en comptabilité nationale par rapport au solde budgétaire.
 
 ##### Les corrections au titre des droits constatés
 
 Les dépenses et recettes de comptabilité nationale s’écartent également des flux budgétaires en raison de l’application d’une comptabilité en droits constatés. En 2025, ces corrections de droits constatés dégradent le déficit de comptabilité nationale en comparaison du solde d’exécution budgétaire à hauteur de 2,2 Md€.
 
- L’ajustement le plus significatif concerne l’investissement en matériel militaire. En comptabilité nationale, cet investissement est enregistré lors de la livraison qui peut différer de l’année du paiement effectif. Ainsi, en 2025, un décalage d’environ + 2 Md€ est enregistré à ce titre d’où une amélioration du solde en comptabilité nationale par rapport au solde budgétaire.
+• L’ajustement le plus significatif concerne l’investissement en matériel militaire. En comptabilité nationale, cet investissement est enregistré lors de la livraison qui peut différer de l’année du paiement effectif. Ainsi, en 2025, un décalage d’environ + 2 Md€ est enregistré à ce titre d’où une amélioration du solde en comptabilité nationale par rapport au solde budgétaire.
 
- De même, pour le financement européen du plan France Relance, une partie des dépenses de relance d’États membres de l’Union européenne (UE) après la crise sanitaire est prise en charge par l’UE. Afin de neutraliser leur impact sur le déficit, les recettes versées par l’UE doivent être enregistrées, en comptabilité nationale, au même moment que les dépenses effectives. Or, les dépenses imputées au titre de 2025 en comptabilité nationale excèdent de 1 Md€ les versements reçus de l’UE. Cet ajustement améliore donc le solde de comptabilité nationale par rapport au solde budgétaire de 1 Md€.
+• De même, pour le financement européen du plan France Relance, une partie des dépenses de relance d’États membres de l’Union européenne (UE) après la crise sanitaire est prise en charge par l’UE. Afin de neutraliser leur impact sur le déficit, les recettes versées par l’UE doivent être enregistrées, en comptabilité nationale, au même moment que les dépenses effectives. Or, les dépenses imputées au titre de 2025 en comptabilité nationale excèdent de 1 Md€ les versements reçus de l’UE. Cet ajustement améliore donc le solde de comptabilité nationale par rapport au solde budgétaire de 1 Md€.
 
- À l’inverse, des corrections de droits constatés des recettes dégradent le solde en comptabilité nationale par rapport au solde budgétaire :
+• À l’inverse, des corrections de droits constatés des recettes dégradent le solde en comptabilité nationale par rapport au solde budgétaire :
 
 o de 1 Md€ au titre des recettes des impôts ;
 
@@ -639,7 +639,7 @@ o de 0,7 M€ au titre des versements en faveur des banques multilatérales de
 
 développement.
 
- Par ailleurs, l’ajustement total sur les intérêts en comptabilité nationale passe de + 5,6 Md€ en 2024 à - 0,2 Md€ en 2025, entraînant une légère dégradation du solde en comptabilité nationale par rapport à la comptabilité budgétaire. Il inclut pour l’essentiel :
+• Par ailleurs, l’ajustement total sur les intérêts en comptabilité nationale passe de + 5,6 Md€ en 2024 à - 0,2 Md€ en 2025, entraînant une légère dégradation du solde en comptabilité nationale par rapport à la comptabilité budgétaire. Il inclut pour l’essentiel :
 
 <!-- p. 25 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -657,7 +657,7 @@ o l’amortissement des primes et décotes, qui réduit le déficit en comptabil
 
 nationale de 4,7 Md€ en 2025 (contre - 6,1 Md€ en 2024). La diminution est moindre en 2025 en raison de l’augmentation tendancielle des décotes d’émission et de la réduction du stock de primes émises pendant la période de taux bas.
 
- Enfin, plusieurs dizaines d’autres corrections de droits constatés, de montants unitaires plus faibles (moins de 0,5 Md€), sont mises en œuvre et contribuent ensemble à dégrader le solde en comptabilité nationale par rapport au solde budgétaire.
+• Enfin, plusieurs dizaines d’autres corrections de droits constatés, de montants unitaires plus faibles (moins de 0,5 Md€), sont mises en œuvre et contribuent ensemble à dégrader le solde en comptabilité nationale par rapport au solde budgétaire.
 
 ##### Les opérations non budgétaires affectant le besoin de financement
 
@@ -688,13 +688,13 @@ Les recettes fiscales nettes s’établissent à 356,4 Md€.
 
 Par rapport à la prévision sous-jacente à la LFI, les recettes fiscales nettes s’améliorent de + 6,8 Md€. Cette hausse nette est principalement portée par les évolutions suivantes :
 
- Les recettes nettes d’impôt sur les sociétés connaissent une plus-value de + 6,9 Md€, qui s’explique principalement par l’amélioration de la croissance du bénéfice fiscal au titre de 2024 (de - 3,9 % estimé en LFI 2025 à 0 %) et 2025 (dont l'acompte de décembre 2025 permet d'estimer à ce jour une évolution légèrement supérieure à l'hypothèse de 1 % retenue depuis le PLF 2026, restant à affermir) ;
+• Les recettes nettes d’impôt sur les sociétés connaissent une plus-value de + 6,9 Md€, qui s’explique principalement par l’amélioration de la croissance du bénéfice fiscal au titre de 2024 (de - 3,9 % estimé en LFI 2025 à 0 %) et 2025 (dont l'acompte de décembre 2025 permet d'estimer à ce jour une évolution légèrement supérieure à l'hypothèse de 1 % retenue depuis le PLF 2026, restant à affermir) ;
 
- Les autres recettes fiscales nettes enregistrent une hausse de + 1,7 Md€, en raison de diverses plus-values (notamment retenues à la source sur les revenus des non-résidents, impôt sur la fortune immobilière, droits de mutation à titre onéreux, taxe sur les transactions financières) ;
+• Les autres recettes fiscales nettes enregistrent une hausse de + 1,7 Md€, en raison de diverses plus-values (notamment retenues à la source sur les revenus des non-résidents, impôt sur la fortune immobilière, droits de mutation à titre onéreux, taxe sur les transactions financières) ;
 
- Les recettes nettes d’impôt sur le revenu connaissent une légère plus-value de + 0,4 Md€, en raison notamment de recettes de prélèvement à la source dynamiques ;
+• Les recettes nettes d’impôt sur le revenu connaissent une légère plus-value de + 0,4 Md€, en raison notamment de recettes de prélèvement à la source dynamiques ;
 
- À l’inverse, les recettes de la part État de la TVA nette enregistrent une moins-value de - 3,4 Md€, en raison de moindres recettes brutes de TVA avant reversements, notamment du fait de la composition de la croissance et de l’évolution différenciée des emplois taxables soumis à des taux différents de TVA, l’absence d’application de la mesure nouvelle de baisse du seuil de la franchise en base de TVA en 2025 qui a été annulée en LFI 2026 et le report à mi-année de l’entrée en vigueur des suppressions des taux réduits sur les abonnements de gaz et d’électricité.
+• À l’inverse, les recettes de la part État de la TVA nette enregistrent une moins-value de - 3,4 Md€, en raison de moindres recettes brutes de TVA avant reversements, notamment du fait de la composition de la croissance et de l’évolution différenciée des emplois taxables soumis à des taux différents de TVA, l’absence d’application de la mesure nouvelle de baisse du seuil de la franchise en base de TVA en 2025 qui a été annulée en LFI 2026 et le report à mi-année de l’entrée en vigueur des suppressions des taux réduits sur les abonnements de gaz et d’électricité.
 
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -702,9 +702,9 @@ Par rapport à la prévision sous-jacente à la LFI, les recettes fiscales nette
 
 Par rapport à la prévision sous-jacente à la LFG, les recettes fiscales nettes s’améliorent de + 3,1 Md€. Cette amélioration est portée principalement par les évolutions suivantes :
 
- Les recettes nettes d’impôt sur les sociétés enregistrent une plus-value de +1,7 Md€ en raison d’encaissements plus élevés qu’anticipé en décembre 2025, au titre du 5ème acompte ;
+• Les recettes nettes d’impôt sur les sociétés enregistrent une plus-value de +1,7 Md€ en raison d’encaissements plus élevés qu’anticipé en décembre 2025, au titre du 5ème acompte ;
 
- Les recettes de la part État de la TVA nette enregistrent une plus-value de + 1,6 Md€, qui s’explique à la fois par une hausse des encaissements de TVA brute et une baisse des remboursements et dégrèvements.
+• Les recettes de la part État de la TVA nette enregistrent une plus-value de + 1,6 Md€, qui s’explique à la fois par une hausse des encaissements de TVA brute et une baisse des remboursements et dégrèvements.
 
 <!-- tableau id=p027-t209 pages=27 -->
 | Exécution (en Md€) | Montant 2024 | Évolution spontanée | Mesures nouvelles | Mesures de périmètre et de transfert | Montant 2025 |
@@ -721,15 +721,15 @@ Par rapport à l’exécution 2024, les recettes fiscales nettes, en 2025, s’a
 
 ##### (i) Mesures nouvelles entre 2024 et 2025 (16,1 Md€) :
 
- Les accises sur les énergies nettes augmentent de + 5 Md€ en raison de la sortie du bouclier tarifaire ;
+• Les accises sur les énergies nettes augmentent de + 5 Md€ en raison de la sortie du bouclier tarifaire ;
 
- Les autres recettes fiscales nettes augmentent de + 9,3 Md€ du fait des créations de taxes adoptées en LFI 2025 (+ 8,4 Md€), avec la contribution exceptionnelle sur les bénéfices des grandes entreprises (+ 7,5 Md€), la taxe sur les rachats d’actions (+ 0,5 Md€) et la contribution différentielle sur les hauts revenus (+ 0,4 Md€).
+• Les autres recettes fiscales nettes augmentent de + 9,3 Md€ du fait des créations de taxes adoptées en LFI 2025 (+ 8,4 Md€), avec la contribution exceptionnelle sur les bénéfices des grandes entreprises (+ 7,5 Md€), la taxe sur les rachats d’actions (+ 0,5 Md€) et la contribution différentielle sur les hauts revenus (+ 0,4 Md€).
 
 ##### (ii) Mesures de périmètre et de transfert entre 2024 et 2025 au titre des autres recettes fiscales nettes (+3,6 Md€), dont notamment :
 
- La rebudgétisation de la contribution des employeurs au titre du financement de l’allocation de logement sociale pour + 2,7 Md€ ;
+• La rebudgétisation de la contribution des employeurs au titre du financement de l’allocation de logement sociale pour + 2,7 Md€ ;
 
- La rebudgétisation des fractions de la taxe sur les transactions financières (TTF) et de la taxe de solidarité pour les billets d’avions (TSBA), auparavant affectées au Fonds de solidarité pour le développement (FSD) pour + 0,7 Md€.
+• La rebudgétisation des fractions de la taxe sur les transactions financières (TTF) et de la taxe de solidarité pour les billets d’avions (TSBA), auparavant affectées au Fonds de solidarité pour le développement (FSD) pour + 0,7 Md€.
 
 <!-- p. 28 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -980,9 +980,9 @@ Le pilotage resserré tout au long de la gestion a permis une exécution de la d
 
 Sur le périmètre des dépenses de l’État, l’atterrissage en ligne avec la LFI 2025 s’explique globalement par les effets de l’ensemble des mesures de régulation décrites précédemment. Néanmoins, certaines missions se caractérisent par des sous-exécutions particulièrement notables par rapport à la LFI, soit du fait de mesures de régulation ciblées, de leur structure de dépenses, ou encore des besoins effectifs constatés sur l’année. C’est notamment le cas pour :
 
- la mission N Investir pour la France de 2030 O (- 1,9 Md€), du fait de moindres versements aux opérateurs, permis par la trésorerie importante de ces derniers constatée à fin 2024, ainsi que par le niveau de leurs décaissements vers les bénéficiaires finaux, en retrait par rapport à la prévision de la LFI ;
+• la mission N Investir pour la France de 2030 O (- 1,9 Md€), du fait de moindres versements aux opérateurs, permis par la trésorerie importante de ces derniers constatée à fin 2024, ainsi que par le niveau de leurs décaissements vers les bénéficiaires finaux, en retrait par rapport à la prévision de la LFI ;
 
- la mission N Enseignement scolaire O (- 0,3 Md€), du fait notamment du montant cumulé des annulations de crédits lors du décret d’annulation d’avril et en loi de fin de gestion, au regard des conditions d’exécution sur l’année.
+• la mission N Enseignement scolaire O (- 0,3 Md€), du fait notamment du montant cumulé des annulations de crédits lors du décret d’annulation d’avril et en loi de fin de gestion, au regard des conditions d’exécution sur l’année.
 
 <!-- p. 34 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -990,11 +990,11 @@ Sur le périmètre des dépenses de l’État, l’atterrissage en ligne avec la
 
 À l’inverse, des dépassements par rapport à la LFI ont été constatés sur certains périmètres, du fait de besoins constatés en gestion, notamment :
 
- la mission N Défense O (+ 0,9 Md€), du fait de la consommation de reports entrants pour couvrir les surcoûts opérationnels, notamment sur le programme N Préparation et emploi des forces O (+ 0,6 Md€), et de surcoûts opérationnels en matière de dépenses de masse salariale (+ 0,2 Md€), qui ont fait l’objet d’ouvertures en LFG ;
+• la mission N Défense O (+ 0,9 Md€), du fait de la consommation de reports entrants pour couvrir les surcoûts opérationnels, notamment sur le programme N Préparation et emploi des forces O (+ 0,6 Md€), et de surcoûts opérationnels en matière de dépenses de masse salariale (+ 0,2 Md€), qui ont fait l’objet d’ouvertures en LFG ;
 
- le prélèvement sur recettes en faveur des collectivités territoriales (+ 0,8 Md€), qui s’explique principalement par le dynamisme du fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA, + 482 M€) et des PSR de compensation d’exonérations fiscales (+ 368 M€) ;
+• le prélèvement sur recettes en faveur des collectivités territoriales (+ 0,8 Md€), qui s’explique principalement par le dynamisme du fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA, + 482 M€) et des PSR de compensation d’exonérations fiscales (+ 368 M€) ;
 
- la mission N Écologie, développement et mobilités durables O (+ 0,7 Md€), notamment le programme N Service public de l’énergie O, du fait d’une baisse plus importante qu’anticipée des prix de marché de l’électricité, qui accroît mécaniquement les dépenses de soutien de l’État aux énergies renouvelables.
+• la mission N Écologie, développement et mobilités durables O (+ 0,7 Md€), notamment le programme N Service public de l’énergie O, du fait d’une baisse plus importante qu’anticipée des prix de marché de l’électricité, qui accroît mécaniquement les dépenses de soutien de l’État aux énergies renouvelables.
 
 Par ailleurs, il est rappelé que, compte tenu des modalités de financement arrêtées pour couvrir les restes-à-payer du plan de relance, passant par la mobilisation des reports de crédits précédemment ouverts en loi de finances, la consommation de la mission N Plan de relance O ressort à un niveau supérieur à la LFI (+ 1,5 Md€).
 
@@ -1148,29 +1148,29 @@ Au-delà des mouvements portés par le décret d’annulation n°2025-374 du 25 
 
 Sur le périmètre des dépenses de l’État, les annulations brutes se sont élevées à 3,7 Md€ en AE et 4,2 Md€ en CP. Elles ont notamment porté sur les missions suivantes :
 
- N Investir pour la France de 2030 O (- 1,6 Md€ en CP), compte tenu du moindre besoin d’abondement de la trésorerie des organismes gestionnaires ;
+• N Investir pour la France de 2030 O (- 1,6 Md€ en CP), compte tenu du moindre besoin d’abondement de la trésorerie des organismes gestionnaires ;
 
- N Travail, emploi et administration des ministères sociaux O (- 0,8 Md€ en CP), au titre de la réserve de précaution ;
+• N Travail, emploi et administration des ministères sociaux O (- 0,8 Md€ en CP), au titre de la réserve de précaution ;
 
- N Recherche et enseignement supérieur O (- 0,2 Md€ en CP), au titre de la réserve de précaution ;
+• N Recherche et enseignement supérieur O (- 0,2 Md€ en CP), au titre de la réserve de précaution ;
 
- N Économie O (- 0,2 Md€), au titre de la réserve de précaution.
+• N Économie O (- 0,2 Md€), au titre de la réserve de précaution.
 
 Les ouvertures brutes se sont élevées à 3,1 Md€ en AE et 3,2 Md€ en CP sur le PDE, principalement sur les missions :
 
- N Écologie, développement et mobilité durables O (+ 1,1 Md€), afin de compenser les charges pour service public de l’énergie dues aux fournisseurs d’énergie ;
+• N Écologie, développement et mobilité durables O (+ 1,1 Md€), afin de compenser les charges pour service public de l’énergie dues aux fournisseurs d’énergie ;
 
- N Solidarité, insertion et égalité des chances I (+ 0,6 Md€ en CP), afin d’assurer le paiement de la prime d’activité ;
+• N Solidarité, insertion et égalité des chances I (+ 0,6 Md€ en CP), afin d’assurer le paiement de la prime d’activité ;
 
- N Engagements financiers de l’État I (+ 0,4 Md€), du fait de la sinistralité des prêts garantis par l’État en 2025 ;
+• N Engagements financiers de l’État I (+ 0,4 Md€), du fait de la sinistralité des prêts garantis par l’État en 2025 ;
 
 <!-- p. 37 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 <!-- pied-page: 36 -->
 
- N Défense O (+ 0,3 Md€), compte tenu des engagements pris en loi de programmation militaire, notamment la couverture des surcoûts opérationnels ;
+• N Défense O (+ 0,3 Md€), compte tenu des engagements pris en loi de programmation militaire, notamment la couverture des surcoûts opérationnels ;
 
- N Sécurités O (+ 0,2 Md€), notamment au titre du financement du coût de la gestion de crise après le passage du cyclone Chido à Mayotte et de la saison feu exceptionnelle.
+• N Sécurités O (+ 0,2 Md€), notamment au titre du financement du coût de la gestion de crise après le passage du cyclone Chido à Mayotte et de la saison feu exceptionnelle.
 
 ###### Détail des ouvertures et annulations (LFI, LFG)
 
@@ -1584,11 +1584,11 @@ Nettes des rattachements de fonds de concours et attributions de produits, les d
 
 Les sous-consommations concernent principalement :
 
- le ministère de l’Intérieur (- 0,16 Md€) ;
+• le ministère de l’Intérieur (- 0,16 Md€) ;
 
- le ministère du Budget et des comptes publics (- 0,13 Md€) ;
+• le ministère du Budget et des comptes publics (- 0,13 Md€) ;
 
- le ministère de l’Agriculture, de la souveraineté alimentaire et forêt (- 0,06 Md€).
+• le ministère de l’Agriculture, de la souveraineté alimentaire et forêt (- 0,06 Md€).
 
 Le principal dépassement de crédits concerne le ministère des Armées et des anciens combattants (+ 0,21 Md€) en raison de surcoûts opérationnels en lien avec les dispositions de la loi de programmation militaire.
 
@@ -1776,7 +1776,7 @@ Total général 14 810 4 889 5 666 -776 6 728 3 176 3 029
 
 La variation de la consommation d’emplois entre 2024 et 2025, à périmètre courant, s’explique par :
 
- L’effet cumulé des transferts d’emplois et des mesures de périmètre en LFI, ainsi que des corrections techniques, s’établit à + 14 810 ETPT, dont :
+• L’effet cumulé des transferts d’emplois et des mesures de périmètre en LFI, ainsi que des corrections techniques, s’établit à + 14 810 ETPT, dont :
 
 o + 1 545 ETPT au titre de mesures de transfert, principalement en raison de la
 
@@ -1796,7 +1796,7 @@ o - 5 125 ETPT au titre de corrections techniques portant principalement sur le
 
 ministère de l’Éducation nationale en lien avec la bascule des AESH.
 
- L’impact des schémas d’emplois, à hauteur de + 4 889 ETPT. Cet impact total des schémas d’emplois sur les effectifs se décompose en + 5 666 ETPT d’effet sur 2025 du schéma d’emplois réalisé en 2024 et en - 776 ETPT d’effet du schéma d’emplois intervenu en 2025.
+• L’impact des schémas d’emplois, à hauteur de + 4 889 ETPT. Cet impact total des schémas d’emplois sur les effectifs se décompose en + 5 666 ETPT d’effet sur 2025 du schéma d’emplois réalisé en 2024 et en - 776 ETPT d’effet du schéma d’emplois intervenu en 2025.
 
 L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de façon détaillée, programme par programme, dans les rapports annuels de performances.
 
@@ -1892,7 +1892,7 @@ Le montant des transferts financiers de l’État aux collectivités territorial
 
 Sur le seul périmètre des concours financiers (mission N Relations avec les collectivités locales O, prélèvements sur recettes au profit des collectivités territoriales et fraction de taxe sur la valeur ajoutée affectée aux régions en substitution de la dotation globale de fonctionnement), l’exécution 2025 s’élève à 55 Md€ en AE et 55,2 Md€ en CP soit une progression + 0,4 Md€ en AE et + 0,7 Md€ par rapport à 2024.
 
-######  Mission N Relations avec les collectivités territoriales O
+###### • Mission N Relations avec les collectivités territoriales O
 
 En 2025, les dépenses de la mission H Relations avec les collectivités territoriales I s’établissent à 3 805 M€ en AE et 3 930 M€ en CP soit une diminution de - 124 M€ en AE et + 36 M€ en CP par rapport à 2024 à champ constant.
 
@@ -1920,7 +1920,7 @@ S’agissant du programme 122, l’exécution s’est élevée en 2025 à 341 M�
 
 -une consommation en baisse de - 79 M€ en AE et - 8 M€ en CP par rapport à 2024 en raison de la mise en extinction du fonds Ciaran, dispositif de soutien exceptionnel.
 
-######  Prélèvements sur recettes (PSR) au profit des collectivités territoriales
+###### • Prélèvements sur recettes (PSR) au profit des collectivités territoriales
 
 En 2025, les prélèvements sur recettes au profit des collectivités territoriales s’établissent à 46,1 Md€ (AE=CP), en augmentation de + 613 M€ par rapport à 2024 à champ constant.
 
@@ -1936,7 +1936,7 @@ Cette hausse résulte de plusieurs facteurs, dont principalement :
 
 -la création en LFI 2025 du PSR de recentrage de la taxe d’habitation sur les résidences secondaires (THRS) prévu à 91 M€ (exécuté à hauteur de 95 M€ en 2025).
 
-######  Taxe sur la valeur ajoutée des régions ex-DGF
+###### • Taxe sur la valeur ajoutée des régions ex-DGF
 
 La fraction de TVA versée aux régions en substitution à la DGF s’élève à 5 172 M€. Ce montant est connu depuis début 2025 en conséquence de l’application, pour l’exercice 2025, du gel de la fraction sur le montant dû au titre de 2024.
 
@@ -2008,9 +2008,9 @@ L’exécution finale du PSR-UE pour 2025, cinquième année du cadre financier 
 
 Cette relative stabilité résulte d’effets qui se compensent en dépenses et en recettes.
 
- En dépenses, à la suite de plusieurs budgets rectificatifs, le budget final de l’UE est en hausse de près de + 6 Md€ par rapport au budget initial voté pour 2025, soit un effet de près de + 1 Md€ sur le PSR-UE.
+• En dépenses, à la suite de plusieurs budgets rectificatifs, le budget final de l’UE est en hausse de près de + 6 Md€ par rapport au budget initial voté pour 2025, soit un effet de près de + 1 Md€ sur le PSR-UE.
 
- Cette hausse des dépenses de l’UE est toutefois compensée par une hausse des recettes, liée au report du solde excédentaire de l’année 2024 (effet de - 0,2 Md€ sur le PSR-UE), à une hausse des droits de douane prévus pour 2025 (- 0,2 Md€ sur le PSR-UE), à la baisse des clefs de contribution de la France aux ressources propres du budget de l’UE pour 2025 (- 0,4 Md€ sur le PSR-UE) et à la hausse des autres recettes, notamment des produits d’amendes (- 0,3 Md€ sur le PSR-UE).
+• Cette hausse des dépenses de l’UE est toutefois compensée par une hausse des recettes, liée au report du solde excédentaire de l’année 2024 (effet de - 0,2 Md€ sur le PSR-UE), à une hausse des droits de douane prévus pour 2025 (- 0,2 Md€ sur le PSR-UE), à la baisse des clefs de contribution de la France aux ressources propres du budget de l’UE pour 2025 (- 0,4 Md€ sur le PSR-UE) et à la hausse des autres recettes, notamment des produits d’amendes (- 0,3 Md€ sur le PSR-UE).
 
 ###### Comparaison du PSR-UE en LFI et en exécution (en M€)
 
@@ -2140,7 +2140,7 @@ Le volume de dépenses favorables à l’environnement (crédits budgétaires et
 
 ##### Elles se décomposent, par catégorie, comme suit :
 
- Énergie : Cette catégorie porte 12 Md€ de crédits favorables, soit une exécution en hausse de + 1,5 Md€ par rapport au montant inscrit en LFI 2025. La principale dépense favorable dans le domaine de l’énergie concerne le dispositif de soutien à la production d’électricité renouvelable en métropole (8,6 Md€) consistant à garantir un certain prix d’achat de l’électricité produite et à faire financer par l’État le surcoût par rapport aux prix de gros de l’électricité. À cela s’ajoute notamment les subventions versées à plusieurs opérateurs de l’État, en particulier l’Agence de l'environnement et de la maîtrise de l'énergie (ADEME) dont la subvention pour charges de service public (incluant le financement du fonds chaleur) s’élevait à 0,9 Md€ en 2025 et qui participe à la mise en œuvre des politique publiques dans les domaines de l’environnement et de l’énergie, ainsi que le Commissariat à l’énergie atomique dont les activités ont été soutenues à hauteur de 1,3 Md€ de crédits budgétaires et 0,2 Md€ issus de la taxe sur les installations nucléaires de base.
+• Énergie : Cette catégorie porte 12 Md€ de crédits favorables, soit une exécution en hausse de + 1,5 Md€ par rapport au montant inscrit en LFI 2025. La principale dépense favorable dans le domaine de l’énergie concerne le dispositif de soutien à la production d’électricité renouvelable en métropole (8,6 Md€) consistant à garantir un certain prix d’achat de l’électricité produite et à faire financer par l’État le surcoût par rapport aux prix de gros de l’électricité. À cela s’ajoute notamment les subventions versées à plusieurs opérateurs de l’État, en particulier l’Agence de l'environnement et de la maîtrise de l'énergie (ADEME) dont la subvention pour charges de service public (incluant le financement du fonds chaleur) s’élevait à 0,9 Md€ en 2025 et qui participe à la mise en œuvre des politique publiques dans les domaines de l’environnement et de l’énergie, ainsi que le Commissariat à l’énergie atomique dont les activités ont été soutenues à hauteur de 1,3 Md€ de crédits budgétaires et 0,2 Md€ issus de la taxe sur les installations nucléaires de base.
 
 [^2]: 2 Les chiffres sont présentés au format de la LFI 2025 afin d’être comparables, les mouvements de transfert et de périmètres pouvant intervenir d’une année sur l’autre sont ainsi neutralisés. Les chiffres de l’exécution sont retraités des fonds de concours et attributions de produits pour les rendre comparables à ceux de la LFI.
 
@@ -2148,25 +2148,25 @@ Le volume de dépenses favorables à l’environnement (crédits budgétaires et
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 <!-- pied-page: 59 -->
 
- Transports : Cette catégorie porte 5,6 Md€ de dépenses favorables, soit un niveau stable par rapport à la LFI (- 0,05 Md€). Elles sont principalement constituées d’investissements dans les infrastructures ferroviaires (3,2 Md€), des aides à l’acquisition de véhicules propres avec le financement du bonus écologique qui s’élève à 0,4 Md€, de l’amélioration des réseaux d’infrastructures de transports collectifs (0,3 Md€), ainsi que du soutien aux transports en commun (0,3 Md€) et aux voies navigables (0,2 Md€). Enfin, une partie des taxes affectées à l’Agence de financement des infrastructures de transport de France (AFITF) est cotée N favorable O, l’agence participant au financement des transports collectifs ou à la régénération et à la modernisation des lignes ferroviaires (0,7 Md€).
+• Transports : Cette catégorie porte 5,6 Md€ de dépenses favorables, soit un niveau stable par rapport à la LFI (- 0,05 Md€). Elles sont principalement constituées d’investissements dans les infrastructures ferroviaires (3,2 Md€), des aides à l’acquisition de véhicules propres avec le financement du bonus écologique qui s’élève à 0,4 Md€, de l’amélioration des réseaux d’infrastructures de transports collectifs (0,3 Md€), ainsi que du soutien aux transports en commun (0,3 Md€) et aux voies navigables (0,2 Md€). Enfin, une partie des taxes affectées à l’Agence de financement des infrastructures de transport de France (AFITF) est cotée N favorable O, l’agence participant au financement des transports collectifs ou à la régénération et à la modernisation des lignes ferroviaires (0,7 Md€).
 
- Bâtiments : Les dépenses favorables dans le secteur du bâtiment s’élèvent, en exécution, à 3,4 Md€, soit un niveau inférieur de 0,2 Md€ au montant prévu en LFI. En revanche, les dépenses favorables dans ce secteur sont en hausse de 0,4 Md€ par rapport à 2024. Le soutien à la rénovation énergétique des logements privés avec le dispositif MaPrimeRénov’ (MPR), opéré par l’Agence nationale de l’habitat (Anah) s’élève à 1,5 Md€ en 2025.
+• Bâtiments : Les dépenses favorables dans le secteur du bâtiment s’élèvent, en exécution, à 3,4 Md€, soit un niveau inférieur de 0,2 Md€ au montant prévu en LFI. En revanche, les dépenses favorables dans ce secteur sont en hausse de 0,4 Md€ par rapport à 2024. Le soutien à la rénovation énergétique des logements privés avec le dispositif MaPrimeRénov’ (MPR), opéré par l’Agence nationale de l’habitat (Anah) s’élève à 1,5 Md€ en 2025.
 
- Agriculture : Les dépenses favorables de cette catégorie sont évaluées à 0,5 Md€ en 2025. Cette catégorie recouvre notamment l’accompagnement dans la mise en œuvre de pratiques agricoles plus respectueuses de l’environnement en rémunérant les surcoûts associés.
+• Agriculture : Les dépenses favorables de cette catégorie sont évaluées à 0,5 Md€ en 2025. Cette catégorie recouvre notamment l’accompagnement dans la mise en œuvre de pratiques agricoles plus respectueuses de l’environnement en rémunérant les surcoûts associés.
 
- Ressources naturelles : Les dépenses favorables dans les domaines de l’eau, de la biodiversité et de la forêt s’établissent à 3,9 Md€ en exécution, soit une stabilité par rapport à la LFI (- 0,04 Md€). Les dépenses en faveur de la gestion durable de la forêt s’élèvent à 0,3 Md€ en 2025. Les dépenses dédiées à la protection de la biodiversité représentent 0,6 Md€ en 2025 et comprennent des crédits pour la restauration des écosystèmes, la surveillance des pêches ou encore le soutien au Conservatoire du littoral. Enfin, le plafond des taxes affectées aux agences de l’eau était fixé à 2,3 Md€ en 2025.
+• Ressources naturelles : Les dépenses favorables dans les domaines de l’eau, de la biodiversité et de la forêt s’établissent à 3,9 Md€ en exécution, soit une stabilité par rapport à la LFI (- 0,04 Md€). Les dépenses en faveur de la gestion durable de la forêt s’élèvent à 0,3 Md€ en 2025. Les dépenses dédiées à la protection de la biodiversité représentent 0,6 Md€ en 2025 et comprennent des crédits pour la restauration des écosystèmes, la surveillance des pêches ou encore le soutien au Conservatoire du littoral. Enfin, le plafond des taxes affectées aux agences de l’eau était fixé à 2,3 Md€ en 2025.
 
- Collectivités : Les crédits budgétaires correspondant au soutien de l’État aux collectivités pour les accompagner dans la transition écologique se sont élevés à 1,3 Md€ en 2025, soit une baisse de - 0,3 Md€ par rapport aux crédits prévus en LFI mais une hausse de + 0,3 Md€ par rapport à 2024. Il s’agit notamment des crédits alloués au fonds d’accélération de la transition écologique dans les territoires - ou N fonds vert O - pour 0,8 Md€ mais également des dotations en faveur de l’investissement des collectivités pour leur part attribuée à des projets favorables à l’environnement (0,4 Md€).
+• Collectivités : Les crédits budgétaires correspondant au soutien de l’État aux collectivités pour les accompagner dans la transition écologique se sont élevés à 1,3 Md€ en 2025, soit une baisse de - 0,3 Md€ par rapport aux crédits prévus en LFI mais une hausse de + 0,3 Md€ par rapport à 2024. Il s’agit notamment des crédits alloués au fonds d’accélération de la transition écologique dans les territoires - ou N fonds vert O - pour 0,8 Md€ mais également des dotations en faveur de l’investissement des collectivités pour leur part attribuée à des projets favorables à l’environnement (0,4 Md€).
 
- Industrie : Cette catégorie fait l’objet de 1,5 Md€ de dépenses favorables à l’environnement en exécution 2025, concernant principalement les crédits de la mission N Investir pour la France de 2030 O (1,3 Md€).
+• Industrie : Cette catégorie fait l’objet de 1,5 Md€ de dépenses favorables à l’environnement en exécution 2025, concernant principalement les crédits de la mission N Investir pour la France de 2030 O (1,3 Md€).
 
 <!-- p. 61 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2025 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 <!-- pied-page: 60 -->
 
- Action extérieure : Une partie de l’action extérieure de l’État et de l’aide publique au développement est considérée comme favorable à l’environnement, pour 1,2 Md€ en 2025. L’exécution présente une légère baisse de 50 M€ par rapport à la LFI 2025. Les crédits d’aide économique et financière au développement favorables à l’environnement correspondent notamment à la contribution de la France à des fonds multilatéraux orientés vers la protection de l’environnement.
+• Action extérieure : Une partie de l’action extérieure de l’État et de l’aide publique au développement est considérée comme favorable à l’environnement, pour 1,2 Md€ en 2025. L’exécution présente une légère baisse de 50 M€ par rapport à la LFI 2025. Les crédits d’aide économique et financière au développement favorables à l’environnement correspondent notamment à la contribution de la France à des fonds multilatéraux orientés vers la protection de l’environnement.
 
- Autres : Les autres dépenses favorables à l’environnement atteignent 5,3 Md€ et regroupent notamment des dépenses de recherche en lien avec l’environnement (3,7 Md€) ainsi que les dépenses de personnel du ministère de la transition écologique (1,1 Md€).
+• Autres : Les autres dépenses favorables à l’environnement atteignent 5,3 Md€ et regroupent notamment des dépenses de recherche en lien avec l’environnement (3,7 Md€) ainsi que les dépenses de personnel du ministère de la transition écologique (1,1 Md€).
 
 ##### 2) Les dépenses mixtes
 
@@ -2491,25 +2491,25 @@ Par rapport à l’année 2024, le solde public s’améliorerait en 2025 (+ 0,7
 
 La baisse du déficit par rapport à 2024 résulte d’une amélioration de 0,9 point de PIB potentiel du solde structurel, qui passe de - 5,6 % du PIB à - 4,7 % du PIB. Cette amélioration résulte principalement :
 
- Des mesures en recettes prises en loi de finances pour 2025 (+ 0,5 point) ou antérieurement (+ 0,1 point), notamment la contribution exceptionnelle sur les bénéfices des grandes entreprises (+ 0,2 point) ;
+• Des mesures en recettes prises en loi de finances pour 2025 (+ 0,5 point) ou antérieurement (+ 0,1 point), notamment la contribution exceptionnelle sur les bénéfices des grandes entreprises (+ 0,2 point) ;
 
- Du dynamisme spontané des recettes (+ 0,2 point), aussi bien des prélèvements obligatoires (+ 0,1 point) que des recettes hors prélèvements obligatoires (+ 0,1 point) ;
+• Du dynamisme spontané des recettes (+ 0,2 point), aussi bien des prélèvements obligatoires (+ 0,1 point) que des recettes hors prélèvements obligatoires (+ 0,1 point) ;
 
- De la maîtrise des crédits des ministères hors Défense (+ 0,2 point), notamment grâce aux mesures de freinage prises en cours d’année ;
+• De la maîtrise des crédits des ministères hors Défense (+ 0,2 point), notamment grâce aux mesures de freinage prises en cours d’année ;
 
- De l’extinction des mesures exceptionnelles engagées pour protéger les ménages et les entreprises face à la crise énergétique de 2022 (+ 0,1 point) ;
+• De l’extinction des mesures exceptionnelles engagées pour protéger les ménages et les entreprises face à la crise énergétique de 2022 (+ 0,1 point) ;
 
- Du moindre dynamisme que prévu des dépenses des administrations locales, principalement grâce à la maîtrise, plus importante qu’anticipée, des dépenses de fonctionnement des collectivités (+ 0,1 point) ;
+• Du moindre dynamisme que prévu des dépenses des administrations locales, principalement grâce à la maîtrise, plus importante qu’anticipée, des dépenses de fonctionnement des collectivités (+ 0,1 point) ;
 
- Du moindre dynamisme des prestations chômage et famille par rapport à l’activité (+ 0,1 point), notamment grâce à la montée en charge de la réforme sur la contracyclicité de l’assurance-chômage.
+• Du moindre dynamisme des prestations chômage et famille par rapport à l’activité (+ 0,1 point), notamment grâce à la montée en charge de la réforme sur la contracyclicité de l’assurance-chômage.
 
 Certains effets compensent largement des facteurs de dégradation du solde structurel, notamment :
 
- L’accroissement de la charge de la dette, sous l’effet de la hausse des taux d’intérêt (- 0,2 point) ;
+• L’accroissement de la charge de la dette, sous l’effet de la hausse des taux d’intérêt (- 0,2 point) ;
 
- La hausse des dépenses militaires dans le cadre de l’accélération du renforcement de l’effort de défense (- 0,1 point) ;
+• La hausse des dépenses militaires dans le cadre de l’accélération du renforcement de l’effort de défense (- 0,1 point) ;
 
- Le dynamisme des dépenses de santé sous Ondam et des prestations vieillesse (- 0,2 point) du fait notamment des règles d’indexation sur l’inflation passée et des évolutions démographiques.
+• Le dynamisme des dépenses de santé sous Ondam et des prestations vieillesse (- 0,2 point) du fait notamment des règles d’indexation sur l’inflation passée et des évolutions démographiques.
 
 La comparaison aux orientations pluriannuelles de la LPFP 2023−2027 est affectée à la marge par un changement de cadre méthodologique de la part de l’Insee en lien avec la mise à jour du système européen des comptes nationaux (passage de la base 2014 à la base 2020) intervenu à partir du compte provisoire des administrations publiques pour 2023 réalisé par l’Insee, publié le 26 mars 2024, pour un effet estimé à - 0,1 point de PIB sur le solde nominal 20233.
 
@@ -3629,7 +3629,7 @@ Par ailleurs, le compte d’opérations monétaires « Opérations avec le FMI �
 Au total, le découvert complémentaire demandé dans la présente loi relative aux résultats de la gestion, correspond à la balance de sortie du compte, débitrice à hauteur de 17,01 Md€. Les montants sont détaillés ci-dessous :
 
 <!-- tableau id=p100-t663 pages=100 -->
-| Ndes comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
+| N° des comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- |
 | 952 | Opérations avec le Fonds monétaire international | 17 011 593 257,10 | Ce compte est doté pour mémoire. Il s’agit d’inscrire une autorisation de découvert correspondant au solde débiteur de 18 016 923 778,24 € repris au 1er janvier 2025 diminué du solde créditeur des opérations de l’année 2025 de 1 005 330 521,14 €. |
 <!-- /tableau -->

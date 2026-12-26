@@ -569,21 +569,21 @@ Cette seconde partie s’interroge sur l’adéquation entre outil fiscal et pol
 
 Cinq rapports particuliers, fruit d’un travail inter-institutions fondé sur des échanges avec plus d’une centaine de personnes du secteur public ou privé et sur une analyse inédite des données disponibles, abordent les différents aspects des interrogations qui traversent la fiscalité du logement et détaillent les principaux constats et les recommandations du présent rapport. Ils portent sur :
 
- le panorama budgétaire et juridique de la fiscalité du logement (rapport particulier n° 1) ;
+▪ le panorama budgétaire et juridique de la fiscalité du logement (rapport particulier n° 1) ;
 
- l’impact de la fiscalité sur le marché du logement (rapport particulier n° 2) ;
+▪ l’impact de la fiscalité sur le marché du logement (rapport particulier n° 2) ;
 
- la fiscalité du logement et les inégalités (rapport particulier n° 3) ;
+▪ la fiscalité du logement et les inégalités (rapport particulier n° 3) ;
 
- la fiscalité du logement et les enjeux environnementaux (rapport particulier n° 4) ;
+▪ la fiscalité du logement et les enjeux environnementaux (rapport particulier n° 4) ;
 
- la comparaison internationale des systèmes fiscaux liés au logement (rapport particulier n° 5).
+▪ la comparaison internationale des systèmes fiscaux liés au logement (rapport particulier n° 5).
 
 De plus, deux publications, rédigées dans le cadre de ce travail, appuient également les analyses présentées. Il s’agit de :
 
- L. Bach, A Bozio, P. Dutronc-Postel, E. Fize, A. Guillouzic, C ; Malgouyres, « Évaluation de la réforme de la taxe d’habitation », IPP, décembre 2023
+▪ L. Bach, A Bozio, P. Dutronc-Postel, E. Fize, A. Guillouzic, C ; Malgouyres, « Évaluation de la réforme de la taxe d’habitation », IPP, décembre 2023
 
- O. Meslin, « Étude sur les propriétés redistributives de la taxe foncière sur les propriétés bâties », novembre 2023, repris par M. André, O. Meslin, « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés », Insee Analyses, décembre 2023.
+▪ O. Meslin, « Étude sur les propriétés redistributives de la taxe foncière sur les propriétés bâties », novembre 2023, repris par M. André, O. Meslin, « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés », Insee Analyses, décembre 2023.
 
 *           *
 
@@ -677,17 +677,17 @@ Encadré 4 : Les « frais de notaire »
 
 Lors d’une vente immobilière, les coûts de transaction sont couramment désignés comme « frais de notaire ». Ils s’élèvent en général à 7 à 8 % du prix d’acquisition du bien hors taxes mais recouvrent en réalité plusieurs types d’imposition :
 
- les DMTO d’un taux global de 5,81 %, qui se décomposent en :
+• les DMTO d’un taux global de 5,81 %, qui se décomposent en :
 
 o taxe de publicité foncière, qui correspond à la part départementale, d’un taux entre 3,8 % (Indre, Morbihan et Mayotte) et 4,5 % (autres départements) ; o taxe additionnelle communale de 1,2 % ; o frais d’assiette et de recouvrement : 2,37 % du montant du droit départemental.
 
- la rémunération des notaires (les « frais de notaire » au sens strict), calculés selon le montant de la transaction, à 0,799 % de la valeur pour les transactions supérieures à 60 000 € ;
+• la rémunération des notaires (les « frais de notaire » au sens strict), calculés selon le montant de la transaction, à 0,799 % de la valeur pour les transactions supérieures à 60 000 € ;
 
- la contribution à la sécurité immobilière à 0,1 % du prix de vente ;
+• la contribution à la sécurité immobilière à 0,1 % du prix de vente ;
 
- les frais divers (débours, formalités…) ;
+• les frais divers (débours, formalités…) ;
 
- la TVA à 20 % prélevée sur les frais (de notaire, d’agence…). Il faut également, dans la plupart des cas, ajouter les frais d’agence éventuels, qui s’élèvent à environ 5,8 % du prix d’acquisition TTC9. Pour l’acquisition d’un bien neuf, la taxation est différente : la taxe de publicité foncière s’élève à 0,7 %, mais le bien est soumis à la TVA à 20 % ; les frais d’assiette et de recouvrement sont moins élevés. D’après l’agence nationale d’information sur le logement (ANIL), pour un achat de 400 000 € en France métropolitaine, les « frais de notaire » s’élèvent en moyenne à environ 30 000 € pour un bien ancien, et environ 9 000 € pour un bien neuf.
+• la TVA à 20 % prélevée sur les frais (de notaire, d’agence…). Il faut également, dans la plupart des cas, ajouter les frais d’agence éventuels, qui s’élèvent à environ 5,8 % du prix d’acquisition TTC9. Pour l’acquisition d’un bien neuf, la taxation est différente : la taxe de publicité foncière s’élève à 0,7 %, mais le bien est soumis à la TVA à 20 % ; les frais d’assiette et de recouvrement sont moins élevés. D’après l’agence nationale d’information sur le logement (ANIL), pour un achat de 400 000 € en France métropolitaine, les « frais de notaire » s’élèvent en moyenne à environ 30 000 € pour un bien ancien, et environ 9 000 € pour un bien neuf.
 
 À l’instar des autres pays développés, il n’existe pas en France de dispositifs fiscaux spécifiques visant à titre principal la rénovation. Seule la TVA, imposition générale, est également, par nature, prélevée lors d’une action d’amélioration ou de rénovation énergétique d’un logement.
 
@@ -705,13 +705,13 @@ Encadré 5 : Les « quatre vieilles »
 
 Les « quatre vieilles » désignent les quatre contributions directes mises en place pendant la Révolution française, élaborée à la fin de l’ancien régime et sous la monarchie constitutionnelle puis le directoire, entre 1790-1791 et 1798. Il s’agit de « contributions » et non plus d’« impôts », pour insister sur le geste civique et citoyen qu’elles impliquent, par opposition à l’arbitraire d’une « imposition ». Elles sont dites « réelles » puisqu’elles frappent des objets et non des individus ; « indiciaires » car indépendantes des capacités contributives mais assises sur des « indices » ou signes extérieurs de richesse ; et proportionnelles, la progressivité du système fiscal étant alors exclue11. Il s’agit de :
 
- la contribution foncière, qui remplace la « taille » de l’époque de l’ancien régime, et dont la taxe foncière (sur les propriétés bâties et non bâties) est l’héritière ;
+• la contribution foncière, qui remplace la « taille » de l’époque de l’ancien régime, et dont la taxe foncière (sur les propriétés bâties et non bâties) est l’héritière ;
 
- la contribution personnelle et mobilière, assise sur la valeur du loyer de l’habitation, dont la taxe d’habitation (à partir de 1974) est l’héritière, aujourd’hui réduite aux résidences secondaires et logements vacants ;
+• la contribution personnelle et mobilière, assise sur la valeur du loyer de l’habitation, dont la taxe d’habitation (à partir de 1974) est l’héritière, aujourd’hui réduite aux résidences secondaires et logements vacants ;
 
- la contribution de la patente, due pour l’activité économique, qui a subsisté en partie sous la forme de la taxe professionnelle à partir de 1976, puis de la contribution économique territoriale, constituée de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE), à partir de 2010 ;
+• la contribution de la patente, due pour l’activité économique, qui a subsisté en partie sous la forme de la taxe professionnelle à partir de 1976, puis de la contribution économique territoriale, constituée de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE), à partir de 2010 ;
 
- la contribution sur les portes et fenêtres, basée sur le nombre de portes et de fenêtres, qui a été supprimée en 1926.
+• la contribution sur les portes et fenêtres, basée sur le nombre de portes et de fenêtres, qui a été supprimée en 1926.
 
 [^10]: 10 En 2022, le taux réduit de TVA à 10 % représente un coût de 2,0 Md€, et celui à 5,5 % un coût de 1,0 Md€. 11 N. Delalande et A. Spire, Histoire sociale de l’impôt, 2010.
 
@@ -815,9 +815,9 @@ Encadré 6 : Les modèles de fiscalité du logement dans l’OCDE
 
 Pour comparer les pays selon leur fiscalité du logement, les considérations méthodologiques conduisent à centrer l’analyse sur la fiscalité foncière, cœur des « impôts récurrents sur la propriété immobilière », à laquelle il faut adjoindre des impositions qui ne sont pas distinguées dans les autres pays : les régimes de type « taxe d’habitation » ; les taxes spécifiques sur les terrains ; les taxes sur les entreprises ; les impositions annexes (taxes d’urbanisme par exemple). En prenant en compte ces différents éléments, on peut distinguer plusieurs modèles :
 
- Un modèle fondé sur la seule fiscalité foncière :
+• Un modèle fondé sur la seule fiscalité foncière :
 
-o autour d’une taxe unifiée pesant sur le bâti comme sur le non-bâti : ce modèle est le plus courant et concerne les États-Unis, la Grèce, l’Italie, la Belgique ou encore l’Espagne ; o autour d’un impôt spécifique sur les terrains : Danemark, Estonie.  Un modèle sans fiscalité foncière :
+o autour d’une taxe unifiée pesant sur le bâti comme sur le non-bâti : ce modèle est le plus courant et concerne les États-Unis, la Grèce, l’Italie, la Belgique ou encore l’Espagne ; o autour d’un impôt spécifique sur les terrains : Danemark, Estonie. • Un modèle sans fiscalité foncière :
 
 o remplacée par des impôts de type « taxe d’habitation » qui forment la part principale de la fiscalité du logement : Royaume-Uni (Council tax), Israël (Arnona) ; o centrée autour de taxes spécifiques sur les entreprises, comme en Irlande où les ménages sont minoritairement concernés par la fiscalité immobilière. Entre ces deux cas-types, et même en prenant en compte la récente réforme de la taxe d’habitation, la France appartient à la catégorie des modèles hybrides conjuguant plusieurs types d’imposition au sein de la fiscalité immobilière, à l’instar, dans une certaine mesure, de la Hongrie et des Pays-Bas.
 
@@ -973,7 +973,7 @@ Encadré 9 : L’expertise de sources statistiques relatives au logement
 
 Une expertise de certaines sources fiscales existantes relatives au logement, en particulier DVF et GMBI, pourrait être menée pour en identifier les limites et proposer des pistes d’amélioration. Elle pourrait répondre aux questions suivantes :
 
- ces données couvrent-elles l’ensemble du territoire ? si certains territoires sont mal couverts, quelles sont les solutions envisageables ?  ces données sont-elles exhaustives ou manque-t-il certains types de biens34 ?  les variables essentielles, comme le loyer ou la valeur de marché, sont-elles fiables ? le contribuable peut-il influer sur cette valeur, en sous- ou en sur-déclarant ? l’administration a-t-elle les moyens humains et techniques de s’assurer de cette fiabilité ?
+▪ ces données couvrent-elles l’ensemble du territoire ? si certains territoires sont mal couverts, quelles sont les solutions envisageables ? ▪ ces données sont-elles exhaustives ou manque-t-il certains types de biens34 ? ▪ les variables essentielles, comme le loyer ou la valeur de marché, sont-elles fiables ? le contribuable peut-il influer sur cette valeur, en sous- ou en sur-déclarant ? l’administration a-t-elle les moyens humains et techniques de s’assurer de cette fiabilité ?
 
 [^32]: 32 « Gérer mes biens immobiliers » ; cette base devrait permettre d’ici quelques années de fournir une information exhaustive sur les loyers du parc privé, les propriétaires-bailleurs devant déclarer le montant des loyers payés par les locataires. 33 « Demandes de valeurs foncières », accessible désormais en ligne. 34 Pour les loyers, ces biens absents des données pourraient être les logements loués en meublé ou les logements sociaux.
 
@@ -981,7 +981,7 @@ Une expertise de certaines sources fiscales existantes relatives au logement, en
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 37 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
- dans quels délais ces données sont-elles disponibles ? sur quel pas de temps ?  le processus de collecte des données est-il bien documenté ? existe-t-il des contrôles qualité au moment de la collecte ?
+▪ dans quels délais ces données sont-elles disponibles ? sur quel pas de temps ? ▪ le processus de collecte des données est-il bien documenté ? existe-t-il des contrôles qualité au moment de la collecte ?
 
 Cet enjeu central avait été identifié par la Cour des comptes qui, au regard de la fragilité des données existantes et de la concurrence progressive des données privées, avait recommandé notamment de compléter les sources statistiques et d’assurer leur interopérabilité35. De telles améliorations permettraient notamment une connaissance précise du « besoin en logement » et une meilleure conduite de la politique du logement. Les bases ainsi complétées devraient notamment faire l’objet d’une analyse statistique pour pouvoir s’assurer de leur qualité (cf. encadré supra).
 
@@ -1176,9 +1176,9 @@ Encadré 11 : La réforme de la taxe d’habitation (2018-2023)
 
 La réforme de la taxe d’habitation (TH)49 a conduit à sa suppression sur les résidences principales pour l’ensemble des contribuables. Elle a été mise en œuvre par étape entre 2018 et 2023 :
 
- pour les 80 % des ménages les plus modestes, par une réduction de 30 % (2018), 65 % (2019), puis 100 % (2020) ;  pour les 20 % restants, selon un même rythme, de 2021 à 2023. Dans le même temps, un gel du taux de la taxe d’habitation a été décidé entre 2020 et 2022, afin d’éviter tout effet d’aubaine de la part des collectivités cherchant à taxer davantage les propriétaires encore non exonérés de la taxe d’habitation. Cette réforme s’est accompagnée d’une refonte du financement des collectivités territoriales et des EPCI à fiscalité propre pour assurer une compensation intégrale et dynamique dans le temps de la suppression de la TH, avec :
+▪ pour les 80 % des ménages les plus modestes, par une réduction de 30 % (2018), 65 % (2019), puis 100 % (2020) ; ▪ pour les 20 % restants, selon un même rythme, de 2021 à 2023. Dans le même temps, un gel du taux de la taxe d’habitation a été décidé entre 2020 et 2022, afin d’éviter tout effet d’aubaine de la part des collectivités cherchant à taxer davantage les propriétaires encore non exonérés de la taxe d’habitation. Cette réforme s’est accompagnée d’une refonte du financement des collectivités territoriales et des EPCI à fiscalité propre pour assurer une compensation intégrale et dynamique dans le temps de la suppression de la TH, avec :
 
- la création de la taxe d’habitation sur les résidences secondaires (THRS) ;  le transfert aux communes de la part départementale de la TFPB à compter de 2021 ;  une compensation par des abondements (communes), éventuellement au titre du fonds de sauvegarde (départements), l’affectation de part de TVA (EPCI et Paris, départements) ou des dotations supplémentaires (régions).
+• la création de la taxe d’habitation sur les résidences secondaires (THRS) ; • le transfert aux communes de la part départementale de la TFPB à compter de 2021 ; • une compensation par des abondements (communes), éventuellement au titre du fonds de sauvegarde (départements), l’affectation de part de TVA (EPCI et Paris, départements) ou des dotations supplémentaires (régions).
 
 L’incidence de cette réforme a été différenciée en fonction des échelons concernés. Malgré le poids historique de la TH pour leur fonctionnement, les communes ont enregistré une réduction limitée du produit des taxes sur le logement dans leurs ressources, celui-ci en représentant toujours la part majoritaire du fait de la compensation de la réforme par l’affectation de la part départementale de TFPB. La chute est plus marquée pour les EPCI, pour lesquelles la TH a été compensée par une affectation de TVA. Il en est de même, dans une moindre mesure, pour les départements, du fait du transfert de TFPB.
 
@@ -1250,9 +1250,9 @@ Encadré 13 : Fiscalité du logement et rôle des collectivités en Europe
 
 Dans l’immense majorité des cas européens, voire de l’OCDE, les impôts récurrents sur la propriété immobilière sont des recettes locales. Toutefois, les collectivités n’ont pas toujours un rôle établi dans la modification de cette fiscalité ou dans leur collecte. Il convient de distinguer plusieurs modèles de pays, selon le degré d’intervention des collectivités :
 
- Les pays où la fiscalité foncière est centralisée : Suède, Grèce ou Chypre par exemple ;
+• Les pays où la fiscalité foncière est centralisée : Suède, Grèce ou Chypre par exemple ;
 
- Les pays où les collectivités territoriales, bien que bénéficiaires, ne jouent pas de rôle dans la détermination de l’impôt foncier : Irlande ;
+• Les pays où les collectivités territoriales, bien que bénéficiaires, ne jouent pas de rôle dans la détermination de l’impôt foncier : Irlande ;
 
 [^52]: 52 Conseil constitutionnel, Décision n° 2014-706 DC, 18 décembre 2014, Loi de financement de la sécurité sociale pour 2015.
 
@@ -1260,11 +1260,11 @@ Dans l’immense majorité des cas européens, voire de l’OCDE, les impôts r�
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 49 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
- Les pays où les collectivités peuvent copiloter les taux de fiscalité foncière, l’administration centrale fixant en général un corridor d’imposition : Finlande, République tchèque, Espagne ; dans les pays fédéraux comme l’Allemagne, ou à dévolution comme le Royaume-Uni, ce copilotage fait intervenir différents échelons de collectivités ;
+• Les pays où les collectivités peuvent copiloter les taux de fiscalité foncière, l’administration centrale fixant en général un corridor d’imposition : Finlande, République tchèque, Espagne ; dans les pays fédéraux comme l’Allemagne, ou à dévolution comme le Royaume-Uni, ce copilotage fait intervenir différents échelons de collectivités ;
 
- Les pays où le rôle des collectivités s’étend également aux allègements et exonérations : Italie (mais la collecte est nationale), Portugal, Lituanie ;
+• Les pays où le rôle des collectivités s’étend également aux allègements et exonérations : Italie (mais la collecte est nationale), Portugal, Lituanie ;
 
- Les pays où les collectivités sont pilotes, collecteurs et bénéficiaires : Pays-Bas, Pologne, Autriche. S’agissant de la fiscalité des transactions, les collectivités déterminent les taux et assurent la collecte dans les pays fédéraux ou quasi-fédéraux (Allemagne, Belgique, Espagne, Royaume-Uni par exemple). Dans les autres pays, les impositions concernées sont en général calibrées par l’État, et les cas où les collectivités en sont bénéficiaires, entièrement (Croatie, Pologne, Slovénie) ou partiellement (Autriche, Italie), est moins fréquent.
+• Les pays où les collectivités sont pilotes, collecteurs et bénéficiaires : Pays-Bas, Pologne, Autriche. S’agissant de la fiscalité des transactions, les collectivités déterminent les taux et assurent la collecte dans les pays fédéraux ou quasi-fédéraux (Allemagne, Belgique, Espagne, Royaume-Uni par exemple). Dans les autres pays, les impositions concernées sont en général calibrées par l’État, et les cas où les collectivités en sont bénéficiaires, entièrement (Croatie, Pologne, Slovénie) ou partiellement (Autriche, Italie), est moins fréquent.
 
 Avec la réforme de la TH, les pouvoirs de taux des impositions locales ont significativement évolué, au point de conférer au taux de la TFPB le rôle de « taux pivot », en remplacement de la TH. En effet, le code général des impôts53 prévoit que, pour fixer les taux d’imposition des taxes locales (TFPB, TFPNB, THRS et CFE), les communes et les EPCI à fiscalité propre ont la faculté de les faire varier dans une même proportion (« variation proportionnelle »), ou de les moduler différemment (« variation différenciée »). Dans ce dernier cas, les taux des TFPNB, THRS et CFE ne peuvent varier de manière trop différenciée par rapport à celui de la TFPB.
 
@@ -1340,11 +1340,11 @@ Encadré 14 : Méthode de calcul des VLC
 
 La valeur locative cadastrale fait l’objet d’un calcul incrémental complexe visant à appliquer à la surface réelle du bien, incluant salles d’eau, garages, buanderies, caves, greniers et terrasses, un coefficient de pondération :
 
- entre 1,05 et 2,6 pour les 20 premiers m2 d’un appartement, et entre 1,1 et 3 pour une maison, selon la catégorie du bien (catégorie de 1 à 8, de « somptueux » à « délabré ») ;
+• entre 1,05 et 2,6 pour les 20 premiers m2 d’un appartement, et entre 1,1 et 3 pour une maison, selon la catégorie du bien (catégorie de 1 à 8, de « somptueux » à « délabré ») ;
 
- 0,9 pour les m2 compris entre 21 et 350 ;
+• 0,9 pour les m2 compris entre 21 et 350 ;
 
- 0,75 pour les m2 suivants. Un correctif est appliqué, avec un coefficient d’entretien compris entre 0,8 si le bien nécessite de lourdes réparations et 1,2 s’il n’en est pas besoin, et un coefficient de « situation » générale. Plusieurs aménités du logement, qui en réhaussent la qualité, jouent un rôle dans la notation, notamment la présence d’un ascenseur, mais également d’un vide-ordures, d’une baignoire ou de l’eau courante, ces derniers éléments s’ajoutant pour obtenir la « surface pondérée nette ».
+• 0,75 pour les m2 suivants. Un correctif est appliqué, avec un coefficient d’entretien compris entre 0,8 si le bien nécessite de lourdes réparations et 1,2 s’il n’en est pas besoin, et un coefficient de « situation » générale. Plusieurs aménités du logement, qui en réhaussent la qualité, jouent un rôle dans la notation, notamment la présence d’un ascenseur, mais également d’un vide-ordures, d’une baignoire ou de l’eau courante, ces derniers éléments s’ajoutant pour obtenir la « surface pondérée nette ».
 
 <!-- p. 68 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
@@ -1368,7 +1368,7 @@ Les valeurs locatives cadastrales doivent être revues depuis plusieurs années.
 
 En parallèle, la révision des bases locatives cadastrales des locaux professionnels et commerciaux, décidée en 2010, a été mise en œuvre en sept ans : de nouveaux paramètres d’évaluation ont été définis pour les 3,6 millions de locaux concernés, accompagnés de mécanismes atténuateurs évitant une trop grande déstabilisation des contributions acquittées. Sur le modèle de la réforme des locaux professionnels, une nouvelle révision des valeurs locatives cadastrales des locaux d’habitation a été enclenchée par la loi de finances pour 2020, mais la réforme a été reportée de 2026 à 2028 par la loi de finances pour 202358 ce qui, selon la Cour, « fragilise les fondements des taxes foncières et nuit à l’équité de traitement entre contribuables »59. Les autres pays européens rencontrent des difficultés similaires pour réviser leurs bases cadastrales. Les contraintes d’acceptabilité, du fait de l’augmentation de la charge fiscale des contribuables, ont conduit le Danemark et l’Irlande à ne prendre en compte que graduellement les valeurs révisées, en parallèle d’une refonte globale de la propriété immobilière prévoyant la baisse concomitante des taux. En Allemagne, la révision a été plusieurs fois différée ; dans sa dernière mouture, elle prévoit dès 2025 une obligation de mise à jour de l’assiette sur la base de la valeur marchande des biens au 1er janvier 2022. Le rapport rendu lors de l’expérimentation de 2014-2015 permet de dégager trois principes majeurs pour une telle révision :
 
- premièrement, un coefficient de neutralisation doit être mis en place pour assurer la stabilité fiscale pour les collectivités ;  deuxièmement, la révision de bases doit être lissée dans le temps pour étaler les transferts et l’augmentation des bases ;  enfin, la révision doit être plafonnée pour diminuer par deux l’écart entre la situation antérieure et la situation revue.
+▪ premièrement, un coefficient de neutralisation doit être mis en place pour assurer la stabilité fiscale pour les collectivités ; ▪ deuxièmement, la révision de bases doit être lissée dans le temps pour étaler les transferts et l’augmentation des bases ; ▪ enfin, la révision doit être plafonnée pour diminuer par deux l’écart entre la situation antérieure et la situation revue.
 
 Les orientations retenues pour la révision des VLC ne semblent toutefois pas pouvoir assurer la cohérence fine de l’assiette de la fiscalité du logement avec la valeur économique des biens. Les modalités de mise à jour des VLC seront globalement identiques à celles qui existent aujourd’hui : les coefficients de revalorisation, vraisemblablement appliqués par grande catégorie de biens ou de zones géographiques, ne pourront pas refléter l’hétérogénéité des évolutions des prix de marché.
 
@@ -1384,9 +1384,9 @@ idéale
 
 Les travaux de comparaison internationale montrent qu’il existe une grande diversité de pratiques en matière de définition et de mesure des assiettes foncières, sans qu’aucune ne s’impose de manière évidente. Il paraît donc raisonnable de conduire la réflexion sur l’assiette foncière en posant comme principe qu’une assiette adaptée à la fiscalité foncière est celle qui vérifie en pratique les trois conditions suivantes principales :
 
- elle est une mesure économiquement pertinente de la capacité contributive ;  elle peut être estimée facilement et avec peu de risque de contestation ;  elle peut être mise à jour régulièrement et à moindre coût. Appliquée à la situation actuelle du logement en France, ces conditions amènent à se demander si :
+▪ elle est une mesure économiquement pertinente de la capacité contributive ; ▪ elle peut être estimée facilement et avec peu de risque de contestation ; ▪ elle peut être mise à jour régulièrement et à moindre coût. Appliquée à la situation actuelle du logement en France, ces conditions amènent à se demander si :
 
- la mesure économique pertinente de la capacité contributive est le loyer (valeur locative) ou le prix du bien (valeur de marché ou valeur vénale), voire le prix de la terre (valeur du foncier sous-jacent) ;  l’assiette est effectivement mesurable, c’est-à-dire s’il existe des sources statistiques pour les loyers ou les prix de marché suffisamment fiables et détaillées et si l’estimation peut être réalisée pour l’ensemble des biens immobiliers, y compris ceux pour lesquels l’information n’est pas observable directement ;  l’administration fiscale a les moyens, sans investissements lourds, d’actualiser cette assiette régulièrement et au plus juste, au regard des fluctuations du marché immobilier.
+▪ la mesure économique pertinente de la capacité contributive est le loyer (valeur locative) ou le prix du bien (valeur de marché ou valeur vénale), voire le prix de la terre (valeur du foncier sous-jacent) ; ▪ l’assiette est effectivement mesurable, c’est-à-dire s’il existe des sources statistiques pour les loyers ou les prix de marché suffisamment fiables et détaillées et si l’estimation peut être réalisée pour l’ensemble des biens immobiliers, y compris ceux pour lesquels l’information n’est pas observable directement ; ▪ l’administration fiscale a les moyens, sans investissements lourds, d’actualiser cette assiette régulièrement et au plus juste, au regard des fluctuations du marché immobilier.
 
 Or, la suppression de la taxe d’habitation sur les résidences principales, qui justifiait la référence aux valeurs locatives, pourrait conduire à définir d’autres modalités de définition d’assiette, comme la taxation à la valeur vénale (cf. encadré). Cette modalité présente l’avantage de mieux refléter la valeur de marché si bien que l’imposition aurait un effet régulateur sur les prix en cas de bulle immobilière. Par ailleurs, cette réflexion est cohérente avec la mise en place de l’IFI (cf. supra), qui considère l’immobilier non plus comme un fait générateur d’imposition, mais bien comme un actif. Enfin, les collectivités seraient davantage en mesure de capter, au moins partiellement, les rentes foncières induites par l’amélioration des services publics locaux (voirie et desserte de transports publics, présence d’écoles…). Toutefois, cette modalité a été exclue par la DGFiP. Celle-ci oppose d’abord des obstacles techniques : les estimations des valeurs vénales sont nécessairement imprécises contrairement aux loyers puisque les biens sont mis sur le marché tous les 19 ans en moyenne. En outre, la plus grande volatilité des valeurs vénales implique des difficultés de financement pour les collectivités et, pour les ménages, des effets potentiellement déstabilisants.
 
@@ -1438,11 +1438,11 @@ Encadré 18 : Les zonages de la politique du logement en France
 
 Trois principaux zonages existent : le zonage dit 123, le zonage dit ABC, et le zonage « zones tendues », dit également TLV, car relatif au champ d’application de la taxe sur les logements vacants. Ces zonages diffèrent :
 
- le zonage 123, créé en 1978, permet de moduler les allocations logements et de fixer les plafonds de loyers des logements PLUS et PLAI pour tenir compte des écarts entre les loyers de marché et les revenus des ménages.
+• le zonage 123, créé en 1978, permet de moduler les allocations logements et de fixer les plafonds de loyers des logements PLUS et PLAI pour tenir compte des écarts entre les loyers de marché et les revenus des ménages.
 
- le zonage ABC, créé en 2003 et régi par le code de la construction et de l’habitation, établit cinq zones géographiques (A bis, A, B1, B2 et C) en fonction du déséquilibre local entre offre et demande de logements, par ordre décroissant de tension sur le marché privé. Il est utilisé pour l’éligibilité aux dispositifs d’investissement locatif (Pinel, locatif intermédiaire) et d’accession à la propriété (PTZ, TVA à taux réduit en zone ANRU, etc.), et peut moduler les valeurs des plafonds de loyers, de ressources et de prix pour d’autres dispositifs (Denormandie, Loc’Avantages ou loyers des logements sociaux financés en PLS).
+• le zonage ABC, créé en 2003 et régi par le code de la construction et de l’habitation, établit cinq zones géographiques (A bis, A, B1, B2 et C) en fonction du déséquilibre local entre offre et demande de logements, par ordre décroissant de tension sur le marché privé. Il est utilisé pour l’éligibilité aux dispositifs d’investissement locatif (Pinel, locatif intermédiaire) et d’accession à la propriété (PTZ, TVA à taux réduit en zone ANRU, etc.), et peut moduler les valeurs des plafonds de loyers, de ressources et de prix pour d’autres dispositifs (Denormandie, Loc’Avantages ou loyers des logements sociaux financés en PLS).
 
- le zonage TLV a été créé en 1998 et refondu par le décret n° 2013-39264. Il définit une liste de communes, marquées par une aire urbaine supérieure à 50 000 habitants, un net déséquilibre entre offre et demande et des difficultés pour l’accès au logement, où s’applique la TLV. Son champ a été élargi en 2023 aux territoires, notamment de montagne et littoraux, soumis à la pression des résidences secondaires65.
+• le zonage TLV a été créé en 1998 et refondu par le décret n° 2013-39264. Il définit une liste de communes, marquées par une aire urbaine supérieure à 50 000 habitants, un net déséquilibre entre offre et demande et des difficultés pour l’accès au logement, où s’applique la TLV. Son champ a été élargi en 2023 aux territoires, notamment de montagne et littoraux, soumis à la pression des résidences secondaires65.
 
 [^64]: 64 Décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants (TLV). 65 Décret n° 2023-822 du 25 août 2023 modifiant le décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants institué par l’article 232 du code général des impôts.
 
@@ -1536,11 +1536,11 @@ La politique publique du logement vise à l’origine à fournir à chacun un lo
 
 Dans le cadre du présent rapport, on peut distinguer au sens strict trois objectifs principaux de la politique publique du logement, à savoir permettre :
 
- l’accès à un logement, d’abord pour l’accès à un logement locatif pour les personnes privées d’un logement autonome, puis par extension sous la forme de l’accès à la propriété ;
+• l’accès à un logement, d’abord pour l’accès à un logement locatif pour les personnes privées d’un logement autonome, puis par extension sous la forme de l’accès à la propriété ;
 
- un logement abordable, que permet d’atteindre la maîtrise des prix des biens, à l’achat ou à la location ;
+• un logement abordable, que permet d’atteindre la maîtrise des prix des biens, à l’achat ou à la location ;
 
- un logement décent, ou digne, pour résumer l’enjeu plus général de qualité des logements, de salubrité et dorénavant de confort thermique et de performance énergétique. Il est possible de considérer que la volonté d’accroître le parc social se situe au carrefour de ces trois objectifs.
+• un logement décent, ou digne, pour résumer l’enjeu plus général de qualité des logements, de salubrité et dorénavant de confort thermique et de performance énergétique. Il est possible de considérer que la volonté d’accroître le parc social se situe au carrefour de ces trois objectifs.
 
 ### A - La fiscalité du logement n’est pas le facteur déterminant du marché de l’immobilier
 
@@ -1550,7 +1550,7 @@ Encadré 20 : Le logement, un bien économique particulier
 
 Du fait de ses caractéristiques propres, le logement et son marché ne respectent pas les conditions de concurrence pure et parfaite. Sont notamment absentes :
 
- l’atomicité du marché du fait de la diversité des acteurs et de la prépondérance du pouvoirs des acteurs institutionnels ;  l’homogénéité car les logements ne sont ni mobiles, ni interchangeables, et parce que les préférences des agents économiques sont variées ;  la transparence d’information du fait des coûts de recherche formant de réelles asymétries d’information. Le marché de l’immobilier est structurellement caractérisé par deux déséquilibres : d’une part une inélasticité de l’offre disponible au prix puisque, toutes choses égales par ailleurs, une augmentation des prix de 1 % ne conduit qu’à une augmentation de 0,5 % des constructions72 ; d’autre part, les prix sont rigides, une augmentation de l’offre de logements de 1 % ne faisant diminuer les prix que de 1 à 2 %73.
+• l’atomicité du marché du fait de la diversité des acteurs et de la prépondérance du pouvoirs des acteurs institutionnels ; • l’homogénéité car les logements ne sont ni mobiles, ni interchangeables, et parce que les préférences des agents économiques sont variées ; • la transparence d’information du fait des coûts de recherche formant de réelles asymétries d’information. Le marché de l’immobilier est structurellement caractérisé par deux déséquilibres : d’une part une inélasticité de l’offre disponible au prix puisque, toutes choses égales par ailleurs, une augmentation des prix de 1 % ne conduit qu’à une augmentation de 0,5 % des constructions72 ; d’autre part, les prix sont rigides, une augmentation de l’offre de logements de 1 % ne faisant diminuer les prix que de 1 à 2 %73.
 
 [^71]: 71 Pour une analyse détaillée, se référer à R. Beaufret et G. Jacquemin, L’impact de la fiscalité sur le marché du logement, rapport particulier n° 2, CPO, 2023.
 
@@ -1776,9 +1776,9 @@ Encadré 23 : La révision du PTZ dans le PLF 2024
 
 Prolongé jusqu’en 2027, le PTZ devrait être dorénavant assorti de conditions plus restrictives selon la zone :
 
- en zone tendue : appartements neufs dans des immeubles collectifs ;
+• en zone tendue : appartements neufs dans des immeubles collectifs ;
 
- en zone détendue : logements anciens avec travaux d’amélioration. Selon ces nouvelles conditions, 55 % des PTZ de 2022 n’auraient pas été octroyés103. En revanche, les conditions de ressources seraient élargies et le PTZ pourrait concerner environ 6 millions de ménages supplémentaires.
+• en zone détendue : logements anciens avec travaux d’amélioration. Selon ces nouvelles conditions, 55 % des PTZ de 2022 n’auraient pas été octroyés103. En revanche, les conditions de ressources seraient élargies et le PTZ pourrait concerner environ 6 millions de ménages supplémentaires.
 
 Il est toutefois étonnant d’avoir choisi d’exclure du champ du PTZ les primo-accédants qui acquièrent en zone tendue (A ou B1) un logement ancien avec des travaux représentant au moins 25 % du coût total. Mobiliser le parc existant permet au contraire de lutter contre la vacance et l’artificialisation des sols. Compte tenu des effets ambigus du PTZ sur l’accession (cf. chap. II, section I. B.), la rénovation du logement ancien dans les zones tendues paraît au contraire un objectif prioritaire.
 
@@ -1842,7 +1842,7 @@ par l’outil fiscal dans les pays européens
 
 L’outil fiscal est peu utilisé en Europe pour le financement de la rénovation énergétique. Il s’agit principalement d’un recours au taux réduits de TVA, par exemple aux Pays-Bas (9 % au lieu de 21 %) ou au Royaume-Uni (5 % au lieu de 20 %). Les incitations fiscales peuvent également passer par:
 
- l’impôt sur le revenu, comme pour le CITE français ;  la taxe foncière, via une déduction fiscale si la classe énergétique du logement après travaux est de très bonne qualité (Portugal) et même pour la pose de dispositifs d’énergie renouvelable (Espagne).
+▪ l’impôt sur le revenu, comme pour le CITE français ; ▪ la taxe foncière, via une déduction fiscale si la classe énergétique du logement après travaux est de très bonne qualité (Portugal) et même pour la pose de dispositifs d’énergie renouvelable (Espagne).
 
 [^111]: 111 Les dépenses de facture énergétique peuvent représenter jusqu’à 10 % des revenus des ménages des premiers déciles. Cf. Observatoire national de la précarité énergétique, Tableau de bord, mars 2023. 112 Taux pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés prévu (article 278-0 bis A du code général des impôts).
 
@@ -1918,7 +1918,7 @@ transactions
 
 La France se distingue par une fiscalité lourde sur les transactions de biens immobiliers, à un niveau de 0,9 % du PIB. Dans l’OCDE, seuls la Belgique, la Corée et Singapour ont opté pour une imposition plus importante sur les mutations. Il faut noter toutefois qu’en France le taux du régime commun qui s’applique aux logements anciens est plus faible aujourd’hui que dans les années 1980, où il était compris entre 6 % et 12 % du prix d’acquisition129. Plusieurs types de régime existent :
 
- droits progressifs : Royaume-Uni, Belgique ;
+▪ droits progressifs : Royaume-Uni, Belgique ;
 
 [^125]: 125 Il s’agit des États-Unis, du Royaume-Uni, de l’Allemagne et de la Finlande. Cf. rapport particulier n° 2. 126 D. Schmidt, Property Transfer Taxes, Residential Mobility and Welfare, 2022. 127 M. Bachelet et M. Poulhès, Hausse des droits de mutation : quel impact sur le marché de l’immobilier ?, CGEDD/SDES, 2017. 128 G. Bérard et A. Trannoy, The Impact of the 2014 Increase in the Real Estate Transfer Taxes on the French Housing Market, Economics and Statistics, 2018. 129 J. Friggit, Droits de mutation et montant des transactions immobilières, CGEDD, 2009.
 
@@ -1926,7 +1926,7 @@ La France se distingue par une fiscalité lourde sur les transactions de biens i
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 93 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
- droits différenciés selon qu’il s’agit de la résidence principale ou non : Italie par exemple ;  déductions fiscales sur les droits de mutation par une exonération totale ou partielle en-dessous d’un certain seuil (Israël, Australie pour les primo-accédants) ,  exonération assortie de conditions d’âge pour favoriser l’acquisition chez les moins de 35-40 ans (Pays-Bas, Finlande). Enfin, plusieurs pays ont abandonné la fiscalité sur les transactions : Nouvelle-Zélande, Slovaquie, Islande, Lituanie et Lettonie.
+▪ droits différenciés selon qu’il s’agit de la résidence principale ou non : Italie par exemple ; ▪ déductions fiscales sur les droits de mutation par une exonération totale ou partielle en-dessous d’un certain seuil (Israël, Australie pour les primo-accédants) , ▪ exonération assortie de conditions d’âge pour favoriser l’acquisition chez les moins de 35-40 ans (Pays-Bas, Finlande). Enfin, plusieurs pays ont abandonné la fiscalité sur les transactions : Nouvelle-Zélande, Slovaquie, Islande, Lituanie et Lettonie.
 
 Si l’incidence de la taxation de la cession sur la mobilité professionnelle n’est pas établie130, elle a toutefois des effets sur l’accession à la propriété. Aux Pays-Bas, la baisse du taux des droits de mutation décidée en 2011, de 6 % à 2 %, a entraîné une augmentation du taux d’accession de 1 à 5 %131. Pour les ménages plus jeunes à l’épargne limitée, la taxation des transactions est en effet un obstacle plus important qu’une taxation sur la détention plus élevée mais échelonnée sur la durée. Une exonération de droits pour les jeunes primo-accédants permettrait de neutraliser cette barrière à l’entrée132, mais pour des considérations d’équité il faudrait prendre en compte le caractère hérité ou non du patrimoine qui permet au ménage d’emprunter pour acquérir le logement, si bien que le CPO ne préconise pas cette mesure, qui serait incohérente avec le principe de taxer davantage la rente que l’effort.
 
@@ -1976,9 +1976,9 @@ devenus constructibles
 
 La taxation des plus-values de cession sur terrains nus devenus constructibles du fait de leur classement dans une zone urbaine ou à urbaniser se décompose en plusieurs taxes :
 
- Une taxe forfaitaire de 10 % prélevée sur la plus-value, soit l’écart entre le prix de cession du terrain et le prix d’acquisition actualisé selon l’IPC hors tabac, que les communes ou les EPCI, aux termes de l’article 1529 du code général des impôts, peuvent instituer140. Elle ne s’applique que si le prix de cession est trois fois supérieur à celui d’acquisition ou si le classement en secteur constructible est inférieur à 18 ans.
+• Une taxe forfaitaire de 10 % prélevée sur la plus-value, soit l’écart entre le prix de cession du terrain et le prix d’acquisition actualisé selon l’IPC hors tabac, que les communes ou les EPCI, aux termes de l’article 1529 du code général des impôts, peuvent instituer140. Elle ne s’applique que si le prix de cession est trois fois supérieur à celui d’acquisition ou si le classement en secteur constructible est inférieur à 18 ans.
 
- Une taxe perçue par l’agence de services et de paiement (ASP) aux termes de l’article 1605 nonies du CGI, et affectée à un fonds pour l’installation des jeunes agriculteurs. Elle ne s’applique que si le prix de cession est au moins dix fois supérieur au prix d’acquisition (taux de 5 % dans ce cas, taux de 10 % si le rapport est supérieur à 30) et son assiette fait l’objet d’un abattement annuel de 10 % à partir de la 8e année, soit une exonération totale à partir de la 10e année.
+• Une taxe perçue par l’agence de services et de paiement (ASP) aux termes de l’article 1605 nonies du CGI, et affectée à un fonds pour l’installation des jeunes agriculteurs. Elle ne s’applique que si le prix de cession est au moins dix fois supérieur au prix d’acquisition (taux de 5 % dans ce cas, taux de 10 % si le rapport est supérieur à 30) et son assiette fait l’objet d’un abattement annuel de 10 % à partir de la 8e année, soit une exonération totale à partir de la 10e année.
 
 [^140]: 140 En 2023, étaient concernés 6 606 communes et 2 EPCI.
 
@@ -1986,9 +1986,9 @@ La taxation des plus-values de cession sur terrains nus devenus constructibles d
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 97 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
- Les prélèvements sociaux et fiscaux applicables de droit aux plus-values immobilières : impôt sur le revenu (19 %) ; prélèvements sociaux dont CSG (17,2 %). La plus-value en est exonérée partiellement à partir de la 6e année de détention, et totalement à partir de la 22e et de la 30e année de détention respectivement.
+• Les prélèvements sociaux et fiscaux applicables de droit aux plus-values immobilières : impôt sur le revenu (19 %) ; prélèvements sociaux dont CSG (17,2 %). La plus-value en est exonérée partiellement à partir de la 6e année de détention, et totalement à partir de la 22e et de la 30e année de détention respectivement.
 
- Une taxe supplémentaire sur les plus-values élevées (supérieures à 50 000 €), représentant jusqu’à 6 % du montant. Au total, ce régime fiscal peut représenter jusqu’à 56,2 % de la plus-value si elle est inférieure à 50 000 €, voire à 62,2 % si elle dépasse 260 000 €, dans le cas d’une durée de détention courte.
+• Une taxe supplémentaire sur les plus-values élevées (supérieures à 50 000 €), représentant jusqu’à 6 % du montant. Au total, ce régime fiscal peut représenter jusqu’à 56,2 % de la plus-value si elle est inférieure à 50 000 €, voire à 62,2 % si elle dépasse 260 000 €, dans le cas d’une durée de détention courte.
 
 ###### Graphique n° 15 : Taux effectif de la taxation des plus-values des terrains nus rendus constructibles selon la durée de détention
 
@@ -2045,16 +2045,16 @@ Enfin, les différents statuts d’occupation des logements pourraient être ég
 <!-- tableau id=p111-t339 pages=111 -->
 Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
 
-| Régime | Location vide › Micro-foncier (loyers inférieurs à 15 000 € par an) ou foncier réel | Location meublée › Loueur en meublé non professionnel (LMNP) ›  régime micro-BIC : chiffre d’affaires | Location meublée › Loueur en meublé professionnel (LMP) › Régime réel (normal ou simplifié) |
+| Régime | Location vide › Micro-foncier (loyers inférieurs à 15 000 € par an) ou foncier réel | Location meublée › Loueur en meublé non professionnel (LMNP) › ▪ régime micro-BIC : chiffre d’affaires | Location meublée › Loueur en meublé professionnel (LMP) › Régime réel (normal ou simplifié) |
 | --- | --- | --- | --- |
 |  |  | inférieur à 77 700 € |  |
 | › |  | (logements) ou 188 |  |
 |  |  | 700 € (tourisme) |  |
-|  |  |  régime réel (normal ou simplifié) |  |
+|  |  | ▪ régime réel (normal ou simplifié) |  |
 | › Abattement forfaitaire | Régime micro-foncier : 30 % | Régime micro-BIC : | Aucun |
-| ›› |  |  50 % pour les locaux d’habitation meublés |  |
-| ›› |  |  71 % pour les chambres d’hôtes et meublés de tourisme classés |  |
-| ›› Déductions de charges | Régime foncier réel :  déduction de charges réelles  déduction du déficit foncier constaté une année142 |  |  |
+| ›› |  | ▪ 50 % pour les locaux d’habitation meublés |  |
+| ›› |  | ▪ 71 % pour les chambres d’hôtes et meublés de tourisme classés |  |
+| ›› Déductions de charges | Régime foncier réel : ▪ déduction de charges réelles ▪ déduction du déficit foncier constaté une année142 |  |  |
 | ›› |  | Régime réel : nombreuses charges et amortissements, dont amortissement du bien lui-même |  |
 | ››› Amortissement | Aucun | Immeuble hors terrain, frais de notaires, travaux et ameublement |  |
 | ›› Taux IR | Taux marginal d’imposition |  |  |

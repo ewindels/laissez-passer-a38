@@ -396,7 +396,7 @@ La mission d’audit de la procédrue ESE menée par l’Inspection des finances
 
 pour mission de mener à bien ces travaux. Le SGPI, avec le concours du HCSP, a donc entamé la réalisation de feuilles de route sectorielles qui clarifient et précisent les méthodes d’application de l’analyse socio-économique par domaine.
 
- Groupes de travail HCSP mis en place en 2024, dans le cadre de l’installation du nouveau conseil scientifique du HCSP  Note d’installation du conseil scientifique
+⇨ Groupes de travail HCSP mis en place en 2024, dans le cadre de l’installation du nouveau conseil scientifique du HCSP ⇨ Note d’installation du conseil scientifique
 
 Les groupes de travail ont pu en 2025, poser les premiers jalons de leurs travaux, notamment dans les secteurs du transport, de l’énergie, du développement durable et de l’investissement immobilier.
 

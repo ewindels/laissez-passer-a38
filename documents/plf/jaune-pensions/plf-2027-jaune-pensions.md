@@ -1944,11 +1944,11 @@ publics, à des sociétés de gestion financière, sauf pour le portefeuille d�
 
 #### Les quatre ministres de tutelle, mobilisant :
 
-####  Le commissaire du Gouvernement
+#### ➢ Le commissaire du Gouvernement
 
-####  Les directions ministérielles assurant le rôle de tutelle
+#### ➢ Les directions ministérielles assurant le rôle de tutelle
 
-####  Le contrôleur budgétaire
+#### ➢ Le contrôleur budgétaire
 
 #### ERAFP
 
@@ -2814,11 +2814,11 @@ Tableau 31 : Principaux textes en matière de retraite des fonctionnaires jusqu�
 
 #### Réforme de 1993
 
- Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an  Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an)  Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
+▪ Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an ▪ Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an) ▪ Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
 
- Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensions sur les prix …)  Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
+▪ Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensions sur les prix …) ▪ Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
 
- Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973  Hausse des taux de cotisation et fiscalisationdes majorations de pensions de 10% pour 3 enfants  Décalage de la date de rev alorisation des pensions d’avril à octobre  Mise en place du compte pénibilité (secteur privé)  Elargissementdes périodes réputées cotisées pour le bénéfice de la retraite anticipéepour longue carrière  Approfondissement du  droit  à  l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
+▪ Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973 ▪ Hausse des taux de cotisation et fiscalisationdes majorations de pensions de 10% pour 3 enfants ▪ Décalage de la date de rev alorisation des pensions d’avril à octobre ▪ Mise en place du compte pénibilité (secteur privé) ▪ Elargissementdes périodes réputées cotisées pour le bénéfice de la retraite anticipéepour longue carrière ▪ Approfondissement du  droit  à  l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
 
 Plan de réforme prév oyant notamment l’alignement des retraites du secteur public et des régimes spéciaux sur celles du priv é, réformées en 1993.
 
@@ -2826,15 +2826,15 @@ Plan de réforme prév oyant notamment l’alignement des retraites du secteur p
 
 #### Réforme de 2023*
 
- Recul progressif de l’âge de départ en retraite : à partir du
+▪ Recul progressif de l’âge de départ en retraite : à partir du
 
- Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite.  Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite  Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général  Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études)  Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
+▪ Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite. ▪ Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite ▪ Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général ▪ Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études) ▪ Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
 
- Recul progressif de l’âge de départ en
+▪ Recul progressif de l’âge de départ en
 
-1er juillet2011 , l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à 62 ans (en 2017)  Passage de l’âge du départ au taux plein de 65 ans à 67 ans  Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953  Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physique est égale ou supérieure à 10%  Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée  Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinction du dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarial de 7,85% à 10,55%).
+1er juillet2011 , l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à 62 ans (en 2017) ▪ Passage de l’âge du départ au taux plein de 65 ans à 67 ans ▪ Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953 ▪ Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physique est égale ou supérieure à 10% ▪ Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée ▪ Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinction du dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarial de 7,85% à 10,55%).
 
-retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes)  Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965.  Dispositif  « carrières longues » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif  Extension de la retraite progressive à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi-retraite
+retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes) ▪ Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965. ▪ Dispositif  « carrières longues » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif ▪ Extension de la retraite progressive à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi-retraite
 
 *Suspendue du 1er septembre 2026 à 2028. Cela implique notamment un décalage de la génération pour lesquelles ces mesures sont applicables.
 

@@ -396,29 +396,29 @@ Encadré 2 : avantages et limites de Mésange
 
 Avantages
 
- En reposant sur des équations estimées économétriquement à partir de données observées,il représente une photographie réaliste des interactions actuelles de l’économie française, dans le sens où les équations sont estimées sur l’ensemble des données observées sur le passé et dont les élasticités sont vérifiées par des tests.
+• En reposant sur des équations estimées économétriquement à partir de données observées,il représente une photographie réaliste des interactions actuelles de l’économie française, dans le sens où les équations sont estimées sur l’ensemble des données observées sur le passé et dont les élasticités sont vérifiées par des tests.
 
- Il se caractérise par une dynamique keynésienne à court terme et un équilibre de long terme dérivé d’un cadre théorique.
+• Il se caractérise par une dynamique keynésienne à court terme et un équilibre de long terme dérivé d’un cadre théorique.
 
- La pertinence des relations est mesurable par des tests statistiques.
+• La pertinence des relations est mesurable par des tests statistiques.
 
- Ses équations sont robustes et inspirent le calibrage des modèles d’équilibre général. Les équations de Three-ME sont très souvent calibrées sur celles de Mésange. .
+• Ses équations sont robustes et inspirent le calibrage des modèles d’équilibre général. Les équations de Three-ME sont très souvent calibrées sur celles de Mésange. .
 
- Sa méthodologie est transparente et claire.
+• Sa méthodologie est transparente et claire.
 
- Il peut être utilisé pour mesurer les chocs qu’on peut supposer sans incidence sur les modalités d’arbitrage de comportements des agents, comme une dévaluation, un choc pétrolier, une hausse de la TVA ou une baisse des charges. Pour évaluer ce type de choc, de nombreuses institutions publiques et privées s’inspirent du cahier de variantes de Mésange (Commission européenne, Banque de France, banques…)
+• Il peut être utilisé pour mesurer les chocs qu’on peut supposer sans incidence sur les modalités d’arbitrage de comportements des agents, comme une dévaluation, un choc pétrolier, une hausse de la TVA ou une baisse des charges. Pour évaluer ce type de choc, de nombreuses institutions publiques et privées s’inspirent du cahier de variantes de Mésange (Commission européenne, Banque de France, banques…)
 
- Côté ménages, il intègre des substitutions entre l’énergie et d’autres biens de consommation lorsque le revenu ou le prix relatif de l’énergie varie.
+• Côté ménages, il intègre des substitutions entre l’énergie et d’autres biens de consommation lorsque le revenu ou le prix relatif de l’énergie varie.
 
- Côté entreprises, le volume des consommations intermédiaires en énergie varie en fonction du niveau de production et des prix relatifs, bien qu’il n’y ait pas de substitution possible avec d’autres consommations intermédiaires.
+• Côté entreprises, le volume des consommations intermédiaires en énergie varie en fonction du niveau de production et des prix relatifs, bien qu’il n’y ait pas de substitution possible avec d’autres consommations intermédiaires.
 
 Limites
 
- Il est soumis à la critique de Lucas (1976) selon laquelle les agents ne modifient pas leur comportement en fonction des politiques économiques menées. À ce titre, il est moins adapté pour évaluer l’ensemble des canaux économiques mis en jeu dans une taxe comportementale.
+• Il est soumis à la critique de Lucas (1976) selon laquelle les agents ne modifient pas leur comportement en fonction des politiques économiques menées. À ce titre, il est moins adapté pour évaluer l’ensemble des canaux économiques mis en jeu dans une taxe comportementale.
 
- Selon ce modèle, la taxe carbone n’aurait qu’un  effet de sobriété sur la consommation d’énergie. Il n’intègre pas les possibilités d’investissement des agents pour réduire leur facture énergétique. Pour les ménages, l’énergie est un bien comme les autres (et non un bien complémentaire) ; pour les entreprises, l’énergie n’est pas un facteur de production auquel on pourrait substituer du capital. Il n’est donc pas prévu que les agents investissent pour réduire leur facture énergétique. En d’autres termes, Mésange mesurerait davantage des effets d’abstinence énergétique que de transition énergétique.
+• Selon ce modèle, la taxe carbone n’aurait qu’un  effet de sobriété sur la consommation d’énergie. Il n’intègre pas les possibilités d’investissement des agents pour réduire leur facture énergétique. Pour les ménages, l’énergie est un bien comme les autres (et non un bien complémentaire) ; pour les entreprises, l’énergie n’est pas un facteur de production auquel on pourrait substituer du capital. Il n’est donc pas prévu que les agents investissent pour réduire leur facture énergétique. En d’autres termes, Mésange mesurerait davantage des effets d’abstinence énergétique que de transition énergétique.
 
- Il ne permet pas de faire des prévisions à long terme pour la même raison qu’il est incapable de représenter des changements de comportement.
+• Il ne permet pas de faire des prévisions à long terme pour la même raison qu’il est incapable de représenter des changements de comportement.
 
 <!-- p. 24 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
@@ -443,16 +443,16 @@ Encadré 3 : avantage et limites d’Imaclim
 
 | Avantages |
 | --- |
-|  C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique. |
-|  L’approche multi-sectorielle (entre 15 et 30 secteurs de production dont une dizaine de secteurs énergétiques selon les versions) et la distribution secondaire du revenu permettent de représenter les interdépendances sectorielles et entre agents institutionnels et les rétroactions macroéconomiques détaillées sur tous les marchés |
-|  Le système de comptabilité hybride permet une articulation directe avec l’expertise sectorielle, soit via des modules technico-économiques endogènes |
+| • C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique. |
+| • L’approche multi-sectorielle (entre 15 et 30 secteurs de production dont une dizaine de secteurs énergétiques selon les versions) et la distribution secondaire du revenu permettent de représenter les interdépendances sectorielles et entre agents institutionnels et les rétroactions macroéconomiques détaillées sur tous les marchés |
+| • Le système de comptabilité hybride permet une articulation directe avec l’expertise sectorielle, soit via des modules technico-économiques endogènes |
 | (avec représentation explicite des trajectoires technologiques), soit par inclusion d’information sectorielle exogène ou via des fonctions de production/demande sectorielles compactes calibrées sur cette expertise. |
-|  Le modèle peut intégrer différentes hypothèses sur le fonctionnement des marchés (mark-up pricing, chômage et rigidité des salaires, etc.) et la clôture macroéconomique (équilibre épargne-investissement avec niveau d’éviction variable de l’investissement entre les secteurs, équilibre du compte extérieur, etc.) |
-|  La version compacte permet de générer facilement des variantes |
-|  La version dynamique récursive permet de représenter différentes routines de décisions microéconomiques sous anticipations adaptatives. |
+| • Le modèle peut intégrer différentes hypothèses sur le fonctionnement des marchés (mark-up pricing, chômage et rigidité des salaires, etc.) et la clôture macroéconomique (équilibre épargne-investissement avec niveau d’éviction variable de l’investissement entre les secteurs, équilibre du compte extérieur, etc.) |
+| • La version compacte permet de générer facilement des variantes |
+| • La version dynamique récursive permet de représenter différentes routines de décisions microéconomiques sous anticipations adaptatives. |
 | Limites |
-| ›  Comme tous les modèles d’équilibre général calculable, et à la différence des modèles macro-économétriques, ses résultats dépendent des hypothèses microéconomiques sous-jacentes. |
-|  Comme la plupart des MEGC, la modélisation Imaclim inclut une représentation fruste des marchés financiers (intermédiaires financiers dont banques centrales et commerciales implicites) et des modalités d’ajustement de l’équilibre épargne-investissement via des règles comptables et de niveau d’éviction sur l’investissement simples. Dans la version compacte utilisée dans le cadre de la SNBC, les investissements dans le bloc énergie (bâtiment, transport et énergie) ne résultent pas de choix microéconomiques des agents, mais sont calibrés sur des chroniques exogènes fournies par des modèles technico-économiques ce qui rend le modèle dépendant des résultats d’autres modèles technico-économiques. |
+| › • Comme tous les modèles d’équilibre général calculable, et à la différence des modèles macro-économétriques, ses résultats dépendent des hypothèses microéconomiques sous-jacentes. |
+| • Comme la plupart des MEGC, la modélisation Imaclim inclut une représentation fruste des marchés financiers (intermédiaires financiers dont banques centrales et commerciales implicites) et des modalités d’ajustement de l’équilibre épargne-investissement via des règles comptables et de niveau d’éviction sur l’investissement simples. Dans la version compacte utilisée dans le cadre de la SNBC, les investissements dans le bloc énergie (bâtiment, transport et énergie) ne résultent pas de choix microéconomiques des agents, mais sont calibrés sur des chroniques exogènes fournies par des modèles technico-économiques ce qui rend le modèle dépendant des résultats d’autres modèles technico-économiques. |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -487,29 +487,29 @@ Encadré 4 : avantages et limites de NEMESIS
 
 Avantages
 
- C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique.
+• C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique.
 
- La modélisation de l’énergie est plus réaliste, car elle n’est pas demandée pour elle-même, mais considérée comme un bien complémentaire de la demande de transport ou de chauffage.
+• La modélisation de l’énergie est plus réaliste, car elle n’est pas demandée pour elle-même, mais considérée comme un bien complémentaire de la demande de transport ou de chauffage.
 
- Son approche multisectorielle avec 30 secteurs, décrit finement tant les mécanismes microéconomiques, les interdépendances sectorielles que les bouclages macro-économiques de l’économie.
+• Son approche multisectorielle avec 30 secteurs, décrit finement tant les mécanismes microéconomiques, les interdépendances sectorielles que les bouclages macro-économiques de l’économie.
 
- NEMESIS est un modèle européen. Il permet donc de simuler les impacts des politiques de transition énergétique des membres de l’Union sur la balance commerciale de la France.
+• NEMESIS est un modèle européen. Il permet donc de simuler les impacts des politiques de transition énergétique des membres de l’Union sur la balance commerciale de la France.
 
- Le progres technique est endogène.
+• Le progres technique est endogène.
 
 Limites
 
- Il peut sous-estimer les tensions sur le marché financier et les effets d’éviction.
+• Il peut sous-estimer les tensions sur le marché financier et les effets d’éviction.
 
- Il dépend des hypothèses microéconomiques sous-jacentes, et les révisions de ces hypothèses, sur la formation des prix selon que les entreprises sont supposées plus ou moins « price taker » ou « price maker », peuvent conduire à des révisions des résultats, d’où une certaine sensibilité.
+• Il dépend des hypothèses microéconomiques sous-jacentes, et les révisions de ces hypothèses, sur la formation des prix selon que les entreprises sont supposées plus ou moins « price taker » ou « price maker », peuvent conduire à des révisions des résultats, d’où une certaine sensibilité.
 
 <!-- p. 28 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 <!-- pied-page: - 26 - -->
 
- Un seul ménage est représenté. Il ne peut pas prendre en compte des inégalités ni des effets des mesures de redistributions.
+• Un seul ménage est représenté. Il ne peut pas prendre en compte des inégalités ni des effets des mesures de redistributions.
 
- Le calibrage du progres technique endogene est sujet à caution. Il est en effet difficile d’estimer l’impact du coût de l’énergie sur la recherche d’une part, et les incidences des dépenses de R&D sur l’efficacité énergétique.
+• Le calibrage du progres technique endogene est sujet à caution. Il est en effet difficile d’estimer l’impact du coût de l’énergie sur la recherche d’une part, et les incidences des dépenses de R&D sur l’efficacité énergétique.
 
 ##### 1.3.2.4. Modèle Three-ME
 
@@ -525,19 +525,19 @@ Encadré 5 : avantages et limites de Three-ME
 
 Avantages
 
- C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique.
+• C’est un modèle macroéconomique d’équilibre général calculable, qui prend en compte la critique de Lucas en modélisant les changements de comportements des agents suite à la politique économique.
 
- La modélisation de l’énergie est plus réaliste, car elle n’est pas demandée pour elle-même, mais considérée comme un bien complémentaire de la demande de transport ou de chauffage.
+• La modélisation de l’énergie est plus réaliste, car elle n’est pas demandée pour elle-même, mais considérée comme un bien complémentaire de la demande de transport ou de chauffage.
 
- Son approche multisectorielle avec 24 secteurs, 17 types d’énergie 4 facteurs de production décrit finement tant les mécanismes microéconomiques et les interdépendances sectorielles que les bouclages macro-économiques de l’économie.
+• Son approche multisectorielle avec 24 secteurs, 17 types d’énergie 4 facteurs de production décrit finement tant les mécanismes microéconomiques et les interdépendances sectorielles que les bouclages macro-économiques de l’économie.
 
- La représentation du parc de véhicules et de logements ventilée par catégories définies selon leur performance énergétique et environnementale permet de déterminer les émissions de CO2 de l’économie avec pertinence.
+• La représentation du parc de véhicules et de logements ventilée par catégories définies selon leur performance énergétique et environnementale permet de déterminer les émissions de CO2 de l’économie avec pertinence.
 
 Limites
 
- Il peut sous-estimer les tensions sur le marché financier et les effets d’éviction. Un travail en cours de modélisation du marché obligataire vise à prendre en compte ce risque.
+• Il peut sous-estimer les tensions sur le marché financier et les effets d’éviction. Un travail en cours de modélisation du marché obligataire vise à prendre en compte ce risque.
 
- Le calibrage ou recalibrage prend du temps car :
+• Le calibrage ou recalibrage prend du temps car :
 
 o Les équations macroéconomiques sont calibrées en s’inspirant d’autres modèles tels que Mésange, qui sont de nature différente.
 
@@ -545,9 +545,9 @@ o La dimension microéconomique repose sur des hypothèses théoriques qui peuve
 
 o Le calibrage du modèle repose sur une année de base 2006, dont la pertinence s’éloigne avec le temps, et qui implique des ajustements complexes, par exemple pour tenir compte que les véhicules électriques n’existaient pas en 2006.
 
- Il dépend des hypothèses microéconomiques sous-jacentes, et les révisions de ces hypothèses, sur la formation des prix selon que les entreprises sont supposées plus ou moins « price taker » ou « price maker », peuvent conduire à des révisions des résultats, d’où une certaine sensibilité.
+• Il dépend des hypothèses microéconomiques sous-jacentes, et les révisions de ces hypothèses, sur la formation des prix selon que les entreprises sont supposées plus ou moins « price taker » ou « price maker », peuvent conduire à des révisions des résultats, d’où une certaine sensibilité.
 
- Un seul ménage est représenté. Il ne peut pas prendre en compte des inégalités ni des effets des mesures de redistributions.
+• Un seul ménage est représenté. Il ne peut pas prendre en compte des inégalités ni des effets des mesures de redistributions.
 
 70] Le modèle ThreeMe est utilisé afin de réaliser des simulations spécifiques pour le CPO, dont il est rendu compte dans la seconde partie du présent rapport.
 

@@ -9665,13 +9665,13 @@ Ce dispositif se révèle particulièrement complexe. Des réformes -comme la cr
 
 La juxtaposition des objectifs assignés à la politique familiale, notamment l’aide aux familles modestes puis, au début des années 2000, l’aide à la petite enfance et le soutien du travail des femmes grâce à un effort accru en faveur de la garde d’enfants, s’est traduite par la croissance de l’ensemble formé par les prestations conditionnées par les
 
- l’allocation parentale d’éducation (APE) : le complément de libre choix d’activité (CLCA) et le complément optionnel de libre choix d’activité (COLCA) ;
+− l’allocation parentale d’éducation (APE) : le complément de libre choix d’activité (CLCA) et le complément optionnel de libre choix d’activité (COLCA) ;
 
- l’allocation pour jeune enfant (APJE) et à l’allocation d’adoption (AAD) : les primes à la naissance et à l’adoption (PN) et l’allocation de base (AB) ;
+− l’allocation pour jeune enfant (APJE) et à l’allocation d’adoption (AAD) : les primes à la naissance et à l’adoption (PN) et l’allocation de base (AB) ;
 
- l’aide à la famille pour l’emploi d’une assistante maternelle agréée (AFEAMA) : le complément mode de garde assistante maternelle ;
+− l’aide à la famille pour l’emploi d’une assistante maternelle agréée (AFEAMA) : le complément mode de garde assistante maternelle ;
 
- l’allocation de garde d’enfant à domicile (AGED) : le complément mode de garde à domicile. En outre, la PAJE a vu la création du complément mode de garde-structure dans le cas du recours aux services d’une entreprise ou d’une association.
+− l’allocation de garde d’enfant à domicile (AGED) : le complément mode de garde à domicile. En outre, la PAJE a vu la création du complément mode de garde-structure dans le cas du recours aux services d’une entreprise ou d’une association.
 
 [^434]: 434 . D’après le conseil des prélèvements obligatoires, op. cit., l’analyse de la redistribution dans sa dimension verticale, c'est-à-dire par rapport au revenu (voire au patrimoine), consiste à appréhender la façon dont le prélèvement ou le transfert modifie la répartition initiale des revenus (voire des patrimoines). 435. L’allocation journalière de présence parentale (AJPP) n’a pas été étudiée en raison de son caractère spécifique et des faibles montants en cause. 436. La création de la PAJE a substitué à :
 

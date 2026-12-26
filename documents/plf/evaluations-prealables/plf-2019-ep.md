@@ -5531,13 +5531,13 @@ La mesure est d’application pérenne.
 <!-- tableau id=p131-t223 pages=131 -->
 |  |  |
 | --- | --- |
-|  | Synthèse |
-|  | Une courte majorité des entreprises ayant répondu se dit favorable à une transposition immédiate de la nouvelle règle de limitation de la déductibilité des charges financières prévue par ATAD. |
-|  | Près de 80 % des entreprises souhaitent que la nouvelle règle s’applique à l’échelle du groupe d’intégration fiscale (lorsqu’il existe). |
-|  | Deux tiers se disent favorables à l’inclusion des entreprises financières dans le champ de la mesure, tandis que seulement 52 % souhaitent voir appliquer la clause de « grand-père » concernant les prêts conclus avant le 17 juin 2016. |
-|  | Concernant la clause de sauvegarde « groupe », trois quarts des entreprises se prononcent pour celle permettant d’écarter tout plafonnement des charges financières lorsque le ratio d’endettement est inférieur à celui du groupe consolidé. |
-|  | S’il fallait choisir entre, d’une part, les mécanismes de report de capacité de déduction inemployée et/ou de charges non déduites et, d’autre part, l’application de la clause de sauvegarde « groupe », deux tiers des entreprises disent privilégier les mécanismes de report. |
-|  | Les 80 entreprises ayant répondu se répartissent équitablement entre grandes entreprises, d’une part, et PME ou entreprises de taille intermédiaire, d’autre part. |
+| ➢ | Synthèse |
+| 🕐 | Une courte majorité des entreprises ayant répondu se dit favorable à une transposition immédiate de la nouvelle règle de limitation de la déductibilité des charges financières prévue par ATAD. |
+| 🕐 | Près de 80 % des entreprises souhaitent que la nouvelle règle s’applique à l’échelle du groupe d’intégration fiscale (lorsqu’il existe). |
+| 🕐 | Deux tiers se disent favorables à l’inclusion des entreprises financières dans le champ de la mesure, tandis que seulement 52 % souhaitent voir appliquer la clause de « grand-père » concernant les prêts conclus avant le 17 juin 2016. |
+| 🕐 | Concernant la clause de sauvegarde « groupe », trois quarts des entreprises se prononcent pour celle permettant d’écarter tout plafonnement des charges financières lorsque le ratio d’endettement est inférieur à celui du groupe consolidé. |
+| 🕐 | S’il fallait choisir entre, d’une part, les mécanismes de report de capacité de déduction inemployée et/ou de charges non déduites et, d’autre part, l’application de la clause de sauvegarde « groupe », deux tiers des entreprises disent privilégier les mécanismes de report. |
+| 🕐 | Les 80 entreprises ayant répondu se répartissent équitablement entre grandes entreprises, d’une part, et PME ou entreprises de taille intermédiaire, d’autre part. |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -6080,11 +6080,11 @@ La mesure est d’application pérenne.
 <!-- tableau id=p150-t211 pages=150 -->
 |  |  |
 | --- | --- |
-|  | Synthèse |
-|  | Concernant le champ d’application de la mesure, une majorité d’entreprises privilégie son extension aux logiciels. L’extension à l’exploitation interne des actifs de propriété intellectuelle (redevance notionnelle) ne viendrait qu’en second rang. A cet égard, près de la moitié répond qu’elle ne serait pas en mesure d’évaluer de manière fiable le revenu notionnel correspondant. |
-|  | En ce qui concerne le calcul du ratio « nexus », trois quarts des entreprises ayant répondu privilégient un suivi des dépenses de R&D par produit ou famille de produits (par opposition à un suivi par actif de propriété intellectuelle) et une majoration forfaitaire du ratio ainsi obtenu (par opposition au mécanisme de présomption réfragable, qui autorise des dérogations au cas par cas de manière exceptionnelle lorsque le ratio « nexus » est supérieur ou égal à 25 %). |
-|  | S’agissant de l’entrée en vigueur, seulement 53 % des entreprises se disent favorables à la mise en place d’une clause « grand-père ». |
-|  | Parmi la soixantaine d’entreprises ayant répondu, près de la moitié sont des grandes entreprises tandis que 37 % sont des PME. |
+| ➢ | Synthèse |
+| 🕐 | Concernant le champ d’application de la mesure, une majorité d’entreprises privilégie son extension aux logiciels. L’extension à l’exploitation interne des actifs de propriété intellectuelle (redevance notionnelle) ne viendrait qu’en second rang. A cet égard, près de la moitié répond qu’elle ne serait pas en mesure d’évaluer de manière fiable le revenu notionnel correspondant. |
+| 🕐 | En ce qui concerne le calcul du ratio « nexus », trois quarts des entreprises ayant répondu privilégient un suivi des dépenses de R&D par produit ou famille de produits (par opposition à un suivi par actif de propriété intellectuelle) et une majoration forfaitaire du ratio ainsi obtenu (par opposition au mécanisme de présomption réfragable, qui autorise des dérogations au cas par cas de manière exceptionnelle lorsque le ratio « nexus » est supérieur ou égal à 25 %). |
+| 🕐 | S’agissant de l’entrée en vigueur, seulement 53 % des entreprises se disent favorables à la mise en place d’une clause « grand-père ». |
+| 🕐 | Parmi la soixantaine d’entreprises ayant répondu, près de la moitié sont des grandes entreprises tandis que 37 % sont des PME. |
 <!-- /tableau -->
 
 <!-- p. 151 -->

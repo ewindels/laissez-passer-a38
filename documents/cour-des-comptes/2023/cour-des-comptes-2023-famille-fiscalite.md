@@ -2488,7 +2488,7 @@ Annexe n° 3. Seuils de RFR de l’année 2023 sur les revenus de 2022 pour les 
 | Dispositif | Parts de RFR | Métropole |  | Guadeloupe, › Martinique, La Réunion | Guyane | Mayotte |
 | --- | --- | --- | --- | --- | --- | --- |
 | Article 1417-I |  |  |  |  |  |  |
-| ›  Exonération doctrinale de TF pour les titulaires de l’AAH (BOI-IF-TFB-10-55-10 §10 et 40)  Exonération de TF pour les personnes âgées de plus de 75 ans (art.1391)  Dégrèvement de 100 € de TF pour les contribuables âgés de plus de 65 ans (art.1391 B et 1391 B bis) | Pour la première part | 11 885 | 14 064 |  | 14 703 | 22 036 |
+| › • Exonération doctrinale de TF pour les titulaires de l’AAH (BOI-IF-TFB-10-55-10 §10 et 40) • Exonération de TF pour les personnes âgées de plus de 75 ans (art.1391) • Dégrèvement de 100 € de TF pour les contribuables âgés de plus de 65 ans (art.1391 B et 1391 B bis) | Pour la première part | 11 885 | 14 064 |  | 14 703 | 22 036 |
 | ›› | Pour la demi-part suivante | 3 174 | 3 359 |  | 4 047 | 6 063 |
 | ›› | Pour toute demi-part supplémentaire | 3 174 | 3 174 |  | 3 174 | 4 754 |
 | Article 1417-I bis |  |  |  |  |  |  |

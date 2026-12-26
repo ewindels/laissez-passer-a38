@@ -213,7 +213,7 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
-
+⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par Mme Hamayon, présidente de chambre, et composée de Mmes Boutereau-Tichet, Carrère-Gée, Mondoloni, MM. Appia, Bizeul, Burckel, de la Guéronnière, Fulachier, Chastenet de Géry, Colcombet, Fourrier, Machard, Moguérou, Rabaté, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
@@ -1363,7 +1363,7 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes46).
 
-
+⁂
 
 En application de l’article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2022 établis par la DSS, qui seront soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité et sociale 2023.
 
@@ -1689,7 +1689,7 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
 
-
+⁂
 
 En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau de situation patrimoniale au 31 décembre 2022 établi par la DSS, qui figurera dans le rapport soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité sociale pour 2022, ainsi que sur les éléments d’information qui lui ont été transmis.
 
@@ -1798,7 +1798,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 Il est indispensable que soit anticipées la date d’arrêté des comptes des régimes de sécurité sociale71  ainsi que celle à laquelle la commission des comptes de la sécurité sociale, rend son avis sur les comptes de l’exercice.
 
-
+⁂
 
 La Cour formule ainsi les recommandations suivantes aux ministères chargés de la sécurité sociale (ministère de la santé et de la prévention, ministère des solidarités, de l’autonomie et des personnes handicapées, ministère de l’économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, du plein emploi et de l’insertion) :
 

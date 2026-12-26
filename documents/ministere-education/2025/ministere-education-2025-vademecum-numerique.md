@@ -76,19 +76,19 @@ Les écoles sont encouragées à se saisir de ce dispositif.
 
 L’expérimentation a mis en lumière :
 
- une tendance positive quant à l’impact sur le climat scolaire et la disponibilité des élèves aux
+➔ une tendance positive quant à l’impact sur le climat scolaire et la disponibilité des élèves aux
 
 apprentissages ;
 
- une hausse des interactions entre les élèves et entre les élèves et les personnels de
+➔ une hausse des interactions entre les élèves et entre les élèves et les personnels de
 
 l’établissement ;
 
- des élèves qui déclarent se rendre plus sereinement au collège. Un effet préventif semble se
+➔ des élèves qui déclarent se rendre plus sereinement au collège. Un effet préventif semble se
 
 dégager s’agissant des faits de harcèlement scolaire et dans une certaine mesure une baisse des incidents liés aux réseaux sociaux ;
 
- une influence positive sur la sérénité des équipes pédagogiques et éducatives (réduction de
+➔ une influence positive sur la sérénité des équipes pédagogiques et éducatives (réduction de
 
 la peur liée à la captation d’image à leur insu ou des perturbations en classe).
 

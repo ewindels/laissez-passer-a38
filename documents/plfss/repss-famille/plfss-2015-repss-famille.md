@@ -629,16 +629,16 @@ Les prestations familiales versées par la branche Famille peuvent être conditi
 <!-- tableau id=p021-t144 pages=21 -->
 |  | Prestation universelle | Prestation modulée suivant les ressources | Prestation sous condition de ressources |
 | --- | --- | --- | --- |
-| Allocations familiales (AF) |  |  | (1) |
-| › Complément familial (CF) |  | (2) |  |
-| ›› Allocation de rentrée scolaire (ARS) |  |  |  |
-| › Allocation de soutien familial (ASF) |  |  |  |
-| › Primes de naissance/adoption |  |  |  |
-| ›› Allocation de base (AB) |  | (2) |  |
-| › Complément de libre choix d'activité (CLCA/COLCA) |  |  |  |
-| › Complément de libre choix du mode de garde (CMG) |  |  |  |
-| › Allocation d’éducation de l’enfant handicapé (AEEH) |  |  |  |
-| › Allocation journalière de présence parentale (AJPP) |  |  |  |
+| Allocations familiales (AF) | ● |  | (1) |
+| › Complément familial (CF) |  | ●(2) | ● |
+| ›› Allocation de rentrée scolaire (ARS) |  |  | ● |
+| › Allocation de soutien familial (ASF) | ● |  |  |
+| › Primes de naissance/adoption |  |  | ● |
+| ›› Allocation de base (AB) |  | ●(2) | ● |
+| › Complément de libre choix d'activité (CLCA/COLCA) | ● |  |  |
+| › Complément de libre choix du mode de garde (CMG) |  | ● |  |
+| › Allocation d’éducation de l’enfant handicapé (AEEH) | ● |  |  |
+| › Allocation journalière de présence parentale (AJPP) | ● |  |  |
 <!-- /tableau -->
 
 (1) Les AF ont été versées sous condition de ressources en 1998 (2) Le CF et l'AB de la PAJE sont modulés en fonction des ressources depuis le 1er avril 2014 Pour les congés maternité et paternité, les données sont recueillies auprès des six régimes de sécurité sociale couvrant les salariés du régime général, les travailleurs agricoles, les clercs et employés de notaires, les salariés des régimes spéciaux de la SNCF et de la RATP et les travailleurs indépendants. Sont exclus les fonctionnaires de l’État, des collectivités territoriales et des établissements publics. Le champ de la CNAMTS correspond au régime général hors sections locales mutualistes (principalement des étudiants et des fonctionnaires). Par ailleurs, la DREES a mené en 2004 l’enquête « congé autour de la naissance » qui permet de mesurer le taux de recours du congé paternité sur l’ensemble des pères éligibles au congé de paternité (Études et Résultats n°442, Congé de paternité, DREES, novembre 2005).

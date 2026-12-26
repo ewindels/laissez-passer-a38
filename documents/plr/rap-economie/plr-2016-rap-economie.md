@@ -746,7 +746,7 @@ La méthodologie de calcul est fondée sur la création d’une population de co
 
 VA VA Indicateur
 
-     
+− − − − − =
 
 ,3 ,1 ) ( *
 
@@ -758,19 +758,19 @@ comp ijk N comp ijk N k j i Bpifrance N
 
 , ,3 , ,1 , , ,3
 
-      
+{ } { } { } ∑
 
- 
+− −
 
 VA
 
 âges k Tailles j Secteurs i comp ijk N
 
-   
+∈ ∈ ∈ −
 
 , , , ,3
 
-
+−
 
 Où :
 

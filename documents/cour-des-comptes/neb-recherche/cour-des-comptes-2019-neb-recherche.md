@@ -927,7 +927,7 @@ Source : Cour des comptes d’après les ministères. Les programmes sont ici cl
 
 À l’échelle de la MIRES, les CAP sont en forte baisse en 2019 (- 25 %). Cette diminution très marquée est imputable à titre principal au programme 193 dans le cadre d’un apurement de la dette de l’État français vis-à-vis de l’Agence spatiale européenne à hauteur de 351,6 M€ (cf. infra,).
 
-D’une façon générale, les quatre programmes du MESRI voient leurs CAP fortement diminuer à hauteur de 501,6 M€, tandis que les CAP des programmes 192 Recherche et enseignement supérieur en matière économique et industrielle et 190 Recherche dans les domaines de l’énergie, du développement et de la mobilité durables augmentent à concurrence de 25,1 M€, soit un apurement global de - 476,6 M€.
+D’une façon générale, les quatre programmes du MESRI voient leurs CAP fortement diminuer à hauteur de 501,6 M€, tandis que les CAP des programmes 192 −Recherche et enseignement supérieur en matière économique et industrielle et 190 −Recherche dans les domaines de l’énergie, du développement et de la mobilité durables augmentent à concurrence de 25,1 M€, soit un apurement global de - 476,6 M€.
 
 D’après le CBCM du MESRI, la baisse observée pour les quatre programmes portés par le ministère s’explique par quatre facteurs principaux :
 
@@ -995,9 +995,9 @@ Concernant le programme 190, le BOP AERO (action 14 Recherche et développement 
 
 S'agissant du programme 172, les RAP sont principalement associés à l'ANR et plus marginalement à divers autres organismes (551,0 M€) ainsi qu'à divers dispositifs de la DGRI centraux et locaux (29,6 M€).
 
-Concernant le programme 150 Formations supérieures et recherche universitaire, les RAP concernent principalement les partenariats public-privé (684,5 M€) et les opérations de construction (maîtrise d'ouvrage État ou opérateurs) des rectorats au titre des CPER (336,5 M€).
+Concernant le programme 150 −Formations supérieures et recherche universitaire, les RAP concernent principalement les partenariats public-privé (684,5 M€) et les opérations de construction (maîtrise d'ouvrage État ou opérateurs) des rectorats au titre des CPER (336,5 M€).
 
-Les AE qui n’ont pas été engagées (AE affectées et non-engagés, ou AENE) peuvent faire l’objet d’une demande de report sur l’exercice suivant. Les principaux reports AENE intervenus au titre de 2019 vers 2020 concernent de grands projets immobiliers : le projet Campus Agro Paris-Saclay (88,6 M€) au titre du programme 142 Enseignement supérieur et recherche agricoles, ainsi que des opérations de construction ou de réhabilitation mises en œuvre par les rectorats dans le cadre du programme 150 (74,1 M€).
+Les AE qui n’ont pas été engagées (AE affectées et non-engagés, ou AENE) peuvent faire l’objet d’une demande de report sur l’exercice suivant. Les principaux reports AENE intervenus au titre de 2019 vers 2020 concernent de grands projets immobiliers : le projet Campus Agro Paris-Saclay (88,6 M€) au titre du programme 142 −Enseignement supérieur et recherche agricoles, ainsi que des opérations de construction ou de réhabilitation mises en œuvre par les rectorats dans le cadre du programme 150 (74,1 M€).
 
 <!-- p. 51 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 51 -->
@@ -1076,7 +1076,7 @@ Si la MIRES apparaît pertinente et opérante (section 1.5.1), la Cour partage p
 
 Dans le cadre de ses questionnaires et entretiens, la Cour a consulté les acteurs clés de la mission (le MESRI, la direction du budget) et de ses programmes (responsable de la fonction financière ministérielle (Rffim), Rprog et CBCM des différents ministères) afin de recueillir leur avis sur l’opportunité de redécouper la MIRES conformément à la proposition précitée de la MILOLF.
 
-La quasi-totalité des acteurs consultés ne voit pas d’avantages en termes de gestion mis à part pour le MESRI ou de cohérence (voir section 1.5.2.1 infra) à appliquer cette proposition. Une exception notable est celle de la DGE qui gère le programme 192 et envisage de le rattacher à la mission Économie, en lien avec une refonte plus large qui porterait également sur le programme 134 Développement des entreprises et régulations de cette mission.
+La quasi-totalité des acteurs consultés ne voit pas d’avantages en termes de gestion mis à part pour le MESRI ou de cohérence (voir section 1.5.2.1 infra) à appliquer cette proposition. Une exception notable est celle de la DGE qui gère le programme 192 et envisage de le rattacher à la mission Économie, en lien avec une refonte plus large qui porterait également sur le programme 134 −Développement des entreprises et régulations de cette mission.
 
 En outre, renforcer le caractère interministériel de la MIRES semble opportun dans un contexte général où les acteurs académiques et économiques tendent à se rapprocher (voir annexe n° 19).
 
@@ -1093,7 +1093,7 @@ La recommandation de la MILOLF invite à questionner le périmètre de la MIRES,
 
 ###### 1.5.2.1 La MIRES : une bonne cohérence interne
 
-L’ensemble des réponses collectées et les investigations menées dans le cadre de l’exécution budgétaire indiquent que la quasi-totalité des actions appuyées au sein de la MIRES relèvent bien de l’enseignement supérieur (ES) et de la recherche (R), dans un sens large qui inclus également l’innovation (I), c’est-à-dire d’une politique de l’ESRI. En effet, les quatre programmes du MESRI, relèvent essentiellement d’une recherche « amont ». Le point d’équilibre du programme 192, piloté par la direction générale des entreprises (DGE), est quant à lui davantage orienté vers l’innovation et les acteurs économiques41. À un niveau de maturité technologique intermédiaire, qui comprend la recherche finalisée et appliquée, on retrouve les programmes 190  Recherche dans les domaines de l’énergie du développement et de la mobilité durables, 191 – Recherche duale civile et militaire, 142 Enseignement supérieur et recherche agricoles et 186 Recherche culturelle et culture scientifique.
+L’ensemble des réponses collectées et les investigations menées dans le cadre de l’exécution budgétaire indiquent que la quasi-totalité des actions appuyées au sein de la MIRES relèvent bien de l’enseignement supérieur (ES) et de la recherche (R), dans un sens large qui inclus également l’innovation (I), c’est-à-dire d’une politique de l’ESRI. En effet, les quatre programmes du MESRI, relèvent essentiellement d’une recherche « amont ». Le point d’équilibre du programme 192, piloté par la direction générale des entreprises (DGE), est quant à lui davantage orienté vers l’innovation et les acteurs économiques41. À un niveau de maturité technologique intermédiaire, qui comprend la recherche finalisée et appliquée, on retrouve les programmes 190 − Recherche dans les domaines de l’énergie du développement et de la mobilité durables, 191 – Recherche duale civile et militaire, 142 −Enseignement supérieur et recherche agricoles et 186 −Recherche culturelle et culture scientifique.
 
 ###### 1.5.2.2 Une cohérence externe perfectible
 
@@ -1477,7 +1477,7 @@ Deux points d’attention ont été identifiés concernant le programme : les ch
 
 L’architecture du programme en 2019 a été modifiée par rapport à 2018. Afin de mieux appréhender et piloter les actions du programme 190 dans le domaine des nouvelles technologies de l’énergie (NTE), la maquette budgétaire du programme a été modifiée en 2019 en divisant l’action 10 recherche dans le domaine de l'énergie en deux nouvelles actions :
 
- L’action 16 recherche dans le domaine de l’énergie nucléaire qui finance à titre principal les activités de recherche en matière de nucléaire civil du CEA (431,4 M€ de CP en LFI 2019) ;  L’action 17 recherche dans le domaine des NTE qui finance des recherches sur les énergies renouvelables menées par le CEA et l’IFP énergies nouvelles (IFPEN) CEA (176,3 M€ de CP en LFI 2019).
+− L’action 16 recherche dans le domaine de l’énergie nucléaire qui finance à titre principal les activités de recherche en matière de nucléaire civil du CEA (431,4 M€ de CP en LFI 2019) ; − L’action 17 recherche dans le domaine des NTE qui finance des recherches sur les énergies renouvelables menées par le CEA et l’IFP énergies nouvelles (IFPEN) CEA (176,3 M€ de CP en LFI 2019).
 
 Cette évolution, qui permet également de mieux appréhender le coût réel de la recherche en matière d’énergie nucléaire, n’a pas entrainé de changements dans la cartographie budgétaire du programme et l’organisation administrative du MTES.
 
@@ -2151,13 +2151,13 @@ Le rendement du FII est fixé arbitrairement à 2,5 %, ce qui permet en principe
 
 Le FII finance quatre ensembles d’actions :
 
- Des Grands défis120 pour favoriser l’émergence des filières d’innovation de rupture, à raison de 120 M€ par an, permettant de lancer environ quatre défis sur une durée de trois à quatre ans ;
+− Des Grands défis120 pour favoriser l’émergence des filières d’innovation de rupture, à raison de 120 M€ par an, permettant de lancer environ quatre défis sur une durée de trois à quatre ans ;
 
- 70 M€ d’aides individuelles aux start-ups à forte intensité technologique, dans le cadre du Plan « deep tech » opéré par Bpifrance121 ;
+− 70 M€ d’aides individuelles aux start-ups à forte intensité technologique, dans le cadre du Plan « deep tech » opéré par Bpifrance121 ;
 
- Le renforcement de la compétitivité de filières technologiques stratégiques par allocation de 25 M€ par an au Plan « Nano 2022 » formellement mis en place en 2018 pour le développement des nanotechnologies. Le financement de ce Plan est conjointement assuré avec le PIA 3 et le programme 192 (cf. infra) ;
+− Le renforcement de la compétitivité de filières technologiques stratégiques par allocation de 25 M€ par an au Plan « Nano 2022 » formellement mis en place en 2018 pour le développement des nanotechnologies. Le financement de ce Plan est conjointement assuré avec le PIA 3 et le programme 192 (cf. infra) ;
 
- La contribution au projet important d’intérêt commun (PIEEC) relatif aux batteries, qui a été validé par la Commission Européenne au mois de décembre 2019. La DGE indique les modalités de mise en œuvre sont en cours de discussion et s’appliqueront en tout état de cause à compter de 2020. 35 M€ par an, ainsi que les revenus non consommés du FII en 2018, sont d’ores et déjà prévus.
+− La contribution au projet important d’intérêt commun (PIEEC) relatif aux batteries, qui a été validé par la Commission Européenne au mois de décembre 2019. La DGE indique les modalités de mise en œuvre sont en cours de discussion et s’appliqueront en tout état de cause à compter de 2020. 35 M€ par an, ainsi que les revenus non consommés du FII en 2018, sont d’ores et déjà prévus.
 
 La Cour observe que l’ensemble des actions financées par le FII ne sont pas fondamentalement distinctes des actions soutenues par les crédits budgétaires du programme 192. L’exemple le plus flagrant est donné par
 
@@ -2304,63 +2304,63 @@ Annexe n° 19 : Le renforcement graduel du continuum
 
 Les publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
- Cour des comptes, Note d’exécution budgétaire 2018 MIRES, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Note d’exécution budgétaire 2018 MIRES, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
 
- Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
 
- Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, disponible sur www.ccomptes.fr
 
- Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr
 
 <!-- p. 125 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 125 -->
 
- Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr .
+➢ Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr .
 
-######  Cour des comptes, Référé les instituts d’études politiques en
+###### ➢ Cour des comptes, Référé les instituts d’études politiques en
 
 <!-- tableau id=p125-t246 pages=125 -->
- Cour des comptes, Référé les instituts d’études politiques en
+➢ Cour des comptes, Référé les instituts d’études politiques en
 
 |  | région, 13 mars 2017, disponible sur www.ccomptes.fr. |
 | --- | --- |
-|  | Cour des comptes, Les outils du PIA consacrés à la valorisation de la recherche publique, 26 mars 2018, disponible sur www.ccomptes.fr |
-|   | Cour des comptes, Le rôle des CHU dans l’enseignement supérieur et la recherche médicale, 19 octobre 2017, disponible sur www.ccomptes.fr Cour des comptes, APB et accès à l’enseignement supérieur : un dispositif contesté à réformer,  26 juin 2017, disponible sur www.ccomptes.fr |
-|  | Cour des comptes, Référé sur l’insertion professionnelle des jeunes docteurs, mars 2016, disponible sur www.ccomptes.fr |
+| ➢ | Cour des comptes, Les outils du PIA consacrés à la valorisation de la recherche publique, 26 mars 2018, disponible sur www.ccomptes.fr |
+| ➢ ➢ | Cour des comptes, Le rôle des CHU dans l’enseignement supérieur et la recherche médicale, 19 octobre 2017, disponible sur www.ccomptes.fr Cour des comptes, APB et accès à l’enseignement supérieur : un dispositif contesté à réformer,  26 juin 2017, disponible sur www.ccomptes.fr |
+| ➢ | Cour des comptes, Référé sur l’insertion professionnelle des jeunes docteurs, mars 2016, disponible sur www.ccomptes.fr |
 <!-- /tableau -->
 
-Cour des comptes, Rapport sur la valorisation de la recherche
+➢Cour des comptes, Rapport sur la valorisation de la recherche
 
 civile du CEA, 2 décembre 2015, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport sur le programme d’investissements d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport sur le programme d’investissements d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport l’autonomie financière des universités : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport l’autonomie financière des universités : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
 
- Cour des comptes, Référé l’allocation des moyens de l’État aux universités,  27 janvier 2015, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Référé l’allocation des moyens de l’État aux universités,  27 janvier 2015, disponible sur www.ccomptes.fr
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
 
- Cour des comptes, Rapport public annuel 2017, Tome I, Le projet Paris-Saclay : le risque de dilution d’une grande ambition, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2017, Tome I, Le projet Paris-Saclay : le risque de dilution d’une grande ambition, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2016, Tome I, la réorganisation de l’enseignement supérieur agricole public : une réforme en trompe l’œil, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2016, Tome I, la réorganisation de l’enseignement supérieur agricole public : une réforme en trompe l’œil, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public Thématique, Sciences po : une forte ambition, une gestion défaillante, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public Thématique, Sciences po : une forte ambition, une gestion défaillante, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr
 
- Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
+➢ Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
 
 <!-- p. 127 -->
 
@@ -3037,7 +3037,7 @@ Dans le cadre du plan « action publique 2022 », et des possibilités d’expé
 
 Le contrôle budgétaire État au niveau du CBCM a fait l’objet d’une évolution portée par deux arrêtés du 28 décembre 2018 :
 
- L’arrêté du 28/12/2018 modifiant l’arrêté du 26/12/2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation pris en application des articles 88-III et 105 du décret n°2012-1246 du 7/11/2012 relatif à la gestion budgétaire et comptable publique ;  L’arrêté du 28/12/2018 portant suspension partielle du contrôle budgétaire a priori, au ministère de l’éducation nationale et de la jeunesse et au ministère de l’enseignement supérieur, de la recherche et de l’innovation, en application de l’article 106 du décret n°2012-1246 du 7/11/2012 relatif à la gestion budgétaire et comptable publique.
+− L’arrêté du 28/12/2018 modifiant l’arrêté du 26/12/2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation pris en application des articles 88-III et 105 du décret n°2012-1246 du 7/11/2012 relatif à la gestion budgétaire et comptable publique ; − L’arrêté du 28/12/2018 portant suspension partielle du contrôle budgétaire a priori, au ministère de l’éducation nationale et de la jeunesse et au ministère de l’enseignement supérieur, de la recherche et de l’innovation, en application de l’article 106 du décret n°2012-1246 du 7/11/2012 relatif à la gestion budgétaire et comptable publique.
 
 Le premier arrêté modifie ainsi l’arrêté de contrôle budgétaire ministériel, alors que le second accorde des allègements du contrôle budgétaire a priori, qui valent pour les gestions 2019 et 2020, et qui sont liés à des contreparties : le développement du contrôle interne budgétaire et l’accès aux informations financières et de ressources humaines par accès direct aux systèmes d’information ou par restitutions spécifiques.
 
@@ -3050,13 +3050,13 @@ Les subventions pour charges de service public (SCSP), qui constituent une part 
 
 Les allègements du contrôle portent sur des dépenses qui ne représentent pas des enjeux budgétaires significatifs, notamment :
 
- La suppression de l’avis préalable sur les propositions de transaction en cas d’avis du comité prévu aux articles L. 423-2 et suivants du Code des relations entre le public et l’administration  L’harmonisation du seuil de visa pour l’ensemble des dépenses d’intervention à 2 M€ ; le seuil était préalablement de 1 M€ pour les transferts aux entreprises (catégorie 62)  La suspension du visa sur les décisions d’engagement relatives aux marchés de partenariat d’un montant inférieur à 500 000 € ; préalablement le seuil était de 1 €.
+− La suppression de l’avis préalable sur les propositions de transaction en cas d’avis du comité prévu aux articles L. 423-2 et suivants du Code des relations entre le public et l’administration − L’harmonisation du seuil de visa pour l’ensemble des dépenses d’intervention à 2 M€ ; le seuil était préalablement de 1 M€ pour les transferts aux entreprises (catégorie 62) − La suspension du visa sur les décisions d’engagement relatives aux marchés de partenariat d’un montant inférieur à 500 000 € ; préalablement le seuil était de 1 €.
 
 S’agissant des dépenses de titre 2, diverses mesures d’allègement ont été prises. La plus significative étant l’intégration des référentiels de rémunérations, non mis en œuvre en 2019, mais qui doivent à terme permettre une dispense de visa pour les recrutements de contractuels en respectant les critères. L’arrêté de contrôle budgétaire a été modifié par l’arrêté du 28/12/2018 susvisé pour soumettre ces référentiels au visa du CBCM, préalablement à leur utilisation par le ministère.
 
 Pour les opérateurs, les textes ont été publiés en décembre 2019. Ils concernent :
 
- l’arrêté du 13 décembre 2019 : suspension du contrôle a priori sur des Chancelleries d’Académies et de l’avis et/ou du visa pour un certain nombre d’actes du CNOUS et de CROUS ;  l’arrêté du 18 décembre 2019 : allègement de la liste des actes soumis à avis ou visa, notamment pour le CNES et le réseau des œuvres (CNOUS et CROUS).
+− l’arrêté du 13 décembre 2019 : suspension du contrôle a priori sur des Chancelleries d’Académies et de l’avis et/ou du visa pour un certain nombre d’actes du CNOUS et de CROUS ; − l’arrêté du 18 décembre 2019 : allègement de la liste des actes soumis à avis ou visa, notamment pour le CNES et le réseau des œuvres (CNOUS et CROUS).
 
 Le responsable du programme indique que mesures d’allègement sont mises en œuvre à compter du 1er janvier 2020 et qu’il n’est donc pas possible à ce stade d’en tirer un bilan.
 
@@ -3090,55 +3090,55 @@ Les arrêtés du 28 décembre 2018 pris en application des articles 105 et 106 d
 
 Ces dispositions ont permis, notamment :
 
-Un allègement drastique du contrôle a priori sur les actes de personnel :
+−Un allègement drastique du contrôle a priori sur les actes de personnel :
 
-La suppression du contrôle juridique des actes de personnel (article 100 modifié du décret n° 2012-1246) :
+✔La suppression du contrôle juridique des actes de personnel (article 100 modifié du décret n° 2012-1246) :
 
 [^133]: 133 Arrêté du 28 décembre 2018 modifiant l’arrêté du 21 novembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l’agriculture et de l’alimentation pris en application de l’article 105 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique – NOR CPAB1831003A. Arrêté du 28 décembre 2018 portant suspension partielle du contrôle budgétaire a priori, au ministère de l’agriculture et de l’alimentation, en application de l’article 106 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique – NOR CPAB1831005A.
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
 
-Le contrôle budgétaire ne vise plus les actes de personnel qu’au regard de la soutenabilité budgétaire (respect du schéma d’emplois de la LFI, respect du plafond d’emplois de la LFI, respect des crédits disponibles au titre de la masse salariale, hiérarchie des emplois et des rémunérations au sein du ministère) ;
+⮱Le contrôle budgétaire ne vise plus les actes de personnel qu’au regard de la soutenabilité budgétaire (respect du schéma d’emplois de la LFI, respect du plafond d’emplois de la LFI, respect des crédits disponibles au titre de la masse salariale, hiérarchie des emplois et des rémunérations au sein du ministère) ;
 
-Le contrôle budgétaire ne peut plus refuser de viser un acte pour des raisons d’ordre juridique (application erronée d’une disposition statutaire ou indemnitaire ; fondement juridique au recrutement d’un agent non titulaire) ; dans le cas où le contrôle identifierait un souci juridique, il en fait l’observation dans le bordereau de retour.
+⮱Le contrôle budgétaire ne peut plus refuser de viser un acte pour des raisons d’ordre juridique (application erronée d’une disposition statutaire ou indemnitaire ; fondement juridique au recrutement d’un agent non titulaire) ; dans le cas où le contrôle identifierait un souci juridique, il en fait l’observation dans le bordereau de retour.
 
-La suspension partielle du contrôle budgétaire a priori des actes (arrêté du 28 décembre 2018 pris en application de l’article 106 du décret n° 2012-1246), notamment :
+✔La suspension partielle du contrôle budgétaire a priori des actes (arrêté du 28 décembre 2018 pris en application de l’article 106 du décret n° 2012-1246), notamment :
 
-Suspension du visa des contrats et de leurs avenants établis dans le respect des référentiels ;
+⮱Suspension du visa des contrats et de leurs avenants établis dans le respect des référentiels ;
 
-Suspension du visa des entrées par détachement (à l’exception des entrées par détachement sur contrat), position normale d’activité, mise à disposition entrante donnant lieu à remboursement ;
+⮱Suspension du visa des entrées par détachement (à l’exception des entrées par détachement sur contrat), position normale d’activité, mise à disposition entrante donnant lieu à remboursement ;
 
-Suspension de l’avis préalable pour les avancements : actes fixant le nombre d’emplois ouverts au titre des listes d’aptitude, des tableaux d’avancements, des examens professionnels ;
+⮱Suspension de l’avis préalable pour les avancements : actes fixant le nombre d’emplois ouverts au titre des listes d’aptitude, des tableaux d’avancements, des examens professionnels ;
 
-Suspension de l’avis préalable pour les promotions aux échelons exceptionnels ou contingentés.
+⮱Suspension de l’avis préalable pour les promotions aux échelons exceptionnels ou contingentés.
 
 Les actes de personnels restant soumis au contrôle budgétaire sont les suivants :
 
-Les notes, circulaires ou décisions ayant un impact sur la masse salariale du ministère ou de ses opérateurs, portant sur une disposition indiciaire, indemnitaire ou relative à l’organisation du temps de travail ;
+✔Les notes, circulaires ou décisions ayant un impact sur la masse salariale du ministère ou de ses opérateurs, portant sur une disposition indiciaire, indemnitaire ou relative à l’organisation du temps de travail ;
 
-Les notes, circulaires ou décisions ayant un impact sur la masse salariale du ministère ou de ses opérateurs, portant sur un référentiel de rémunération des agents non titulaires, qu’il soit général ou catégoriel ;
+✔Les notes, circulaires ou décisions ayant un impact sur la masse salariale du ministère ou de ses opérateurs, portant sur un référentiel de rémunération des agents non titulaires, qu’il soit général ou catégoriel ;
 
-Les autorisations de recrutement avec ou sans concours fixant le nombre de postes ouverts, accompagnées des annexes financières associées, ainsi que les tirages sur listes complémentaires dès lors qu’ils modifient le volume de postes initialement autorisé ;
+✔Les autorisations de recrutement avec ou sans concours fixant le nombre de postes ouverts, accompagnées des annexes financières associées, ainsi que les tirages sur listes complémentaires dès lors qu’ils modifient le volume de postes initialement autorisé ;
 
-Les recrutements et avenants qui ne seraient pas conformes aux référentiels de rémunération des agents non titulaires ;
+✔Les recrutements et avenants qui ne seraient pas conformes aux référentiels de rémunération des agents non titulaires ;
 
 <!-- p. 171 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 171 -->
 
-Les indemnités pour sujétions particulières (ISP) attribuées aux membres et autres collaborateurs des cabinets ministériels.
+✔Les indemnités pour sujétions particulières (ISP) attribuées aux membres et autres collaborateurs des cabinets ministériels.
 
-Un allègement à titre expérimental du contrôle a priori sur les actes hors dépenses de personnel (HT2) :
+−Un allègement à titre expérimental du contrôle a priori sur les actes hors dépenses de personnel (HT2) :
 
-Relèvement à 2 M€ du seuil de visa des actes d’engagement imputés sur les programmes de la mission « Développement agricole et rural » ;
+✔Relèvement à 2 M€ du seuil de visa des actes d’engagement imputés sur les programmes de la mission « Développement agricole et rural » ;
 
-Relèvement à 0,2 M€ du seuil d’avis et de visa préalables pour les notifications prévisionnelles et les décisions d’attribution de dotations en fonds propres ;
+✔Relèvement à 0,2 M€ du seuil d’avis et de visa préalables pour les notifications prévisionnelles et les décisions d’attribution de dotations en fonds propres ;
 
-Instauration d’un seuil à 0,070 M€ pour les avis sur les propositions de transaction et les visas des décisions d’engagement relatives aux transactions ;
+✔Instauration d’un seuil à 0,070 M€ pour les avis sur les propositions de transaction et les visas des décisions d’engagement relatives aux transactions ;
 
-Instauration d’un seuil à 1 M€ pour le visa des décisions d’engagement relatives aux marchés de partenariat ;
+✔Instauration d’un seuil à 1 M€ pour le visa des décisions d’engagement relatives aux marchés de partenariat ;
 
-Suspension de tout avis ou visa sur les décisions d’engagements et d’affectations de crédits imputées sur le programme 215 - Conduite et pilotage des politiques de l’agriculture.
+✔Suspension de tout avis ou visa sur les décisions d’engagements et d’affectations de crédits imputées sur le programme 215 - Conduite et pilotage des politiques de l’agriculture.
 
 Par ailleurs, l’article 1er de l’arrêté du 28 décembre 2018 pris en application de l’article 105 du décret GBCP, prévoit que le contrôleur budgétaire peut, après information du CBCM pour les contrôleurs en région, suspendre le compte rendu de gestion prévu au 15 mai dès lors :
 
@@ -3817,7 +3817,7 @@ L’année 2019 a été marquée par l’effet de plusieurs mesures de masse sal
 
 Par ailleurs, une nouvelle mesure liée au dispositif du compte épargne-temps (CET) est entrée en vigueur à compter de 2019.
 
-###### PPCR et ICCSG
+###### •PPCR et ICCSG
 
 La mise en œuvre du dispositif PPCR prévoit un reclassement, assorti d’une évolution des grilles indiciaires sur plusieurs années, ainsi qu’un recyclage primes-points. Il convient à ce titre de signaler qu’hormis l’impact majeur sur le CAS Pensions de cette conversion, le montant des contributions patronales hors CAS est plus élevé pour un point de traitement (15.75 %) que pour un point de primes (5 % de contribution au titre du régime additionnel de retraite de la fonction publique (RAFP).
 
@@ -3832,7 +3832,7 @@ Pour rappel, les effets du dispositif PPCR sur 2019 font suite à l’annonce fi
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 207 -->
 
 <!-- tableau id=p207-t193 pages=207 -->
-|  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |  P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |
+| − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 | − P 172 - PPCR et Indemnité compensatrice CSG - Détail des notifications 2019 PPCR 2016 à 2018 Montants notifiés Total PPCR + + ICCSG 2018 en 2019 (nets de ICCSG 2016 à notifié mise en réserve) 2019 |
 | --- | --- | --- | --- | --- | --- |
 | CNRS | 37 292 966 € | 16 548 906 € |  | 53 841 873 € |  |
 | › INED | 211 011 € | 134 438 € |  | 345 449 € |  |
@@ -3847,7 +3847,7 @@ Pour rappel, les effets du dispositif PPCR sur 2019 font suite à l’annonce fi
 | TOTAL | 61 832 353 € | 27 834 166 € |  | 89 666 520 € |  |
 <!-- /tableau -->
 
- Le régime indemnitaire fondé sur les fonctions, les sujétions, l’expertise et l’engagement professionnel (RIFSEEP)
+− Le régime indemnitaire fondé sur les fonctions, les sujétions, l’expertise et l’engagement professionnel (RIFSEEP)
 
 Un complément de subvention au titre du RIFSEEP a été notifié à hauteur de 4,7 M€ en 2019. Depuis 2017, la mesure a été financée à hauteur de 14,8 M€.
 
@@ -3871,7 +3871,7 @@ P 172 - RIFSEEP - Détail des notifications depuis 2017 (net de MER)
 | TOTAL | 6 975 501 € | 3 119 097 € | 4 713 186 € | 14 807 784 € |
 <!-- /tableau -->
 
- Mesure compte épargne-temps (CET)
+− Mesure compte épargne-temps (CET)
 
 Pour rappel, l'arrêté du 28/11/2018i a modifié le seuil du nombre de jours pouvant ouvrir droit aux options, notamment celle de la monétisation des jours de congés non utilisés : ce seuil est passé de 20 à 15 jours. D’autre part, l’indemnisation par jour CET a été revalorisée de 10 € bruts. Cette mesure a représenté un surcoût budgétaire pour les EPST du programme 172 en 2019 estimé à 7 M€, d’une part, s’agissant des effets de l’abaissement du seuil (coût ponctuel) et environ 2 M€, d’autre part, de dépenses pérennes engendrées par la revalorisation.
 
@@ -4299,16 +4299,16 @@ Le FNV doté à ce jour de 1194,0 M€ (dotation initiale de 1 Md€ par le PIA 
 <!-- p. 231 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 231 -->
 
- Volet « société d'accélération de transfert de technologie » (SATT) :
+• Volet « société d'accélération de transfert de technologie » (SATT) :
 
 o 861 millions d’euros (suite à des redéploiements) venant du PIA 1 en fonds propres et quasi-fonds propres ; o Au 31/12/2019, a été décaissé au titre de l’apport en capital (pour l’ensemble des actionnaires) et des apports en Compte Courant d’Associés (CCA) ou recapitalisation, un total de 634 562 425 €. Au total, sur les SATT, il a été décaissé 671 141 925 € ; o À venir en 2020 : le versement de la 3e tranche de financement pour les SATT des vagues « A » et « B » ; en outre, les SATT de la vague « C », Pulsalys, Sayens, Saclay et Linksium, peuvent faire la demande du deuxième versement de leur seconde tranche comme stipulé dans la décision d’engagement du Premier ministre. Dans le cas, le comité de gestion auditionnera les présidents de SATT, qui rédigera un avis pour le comité de pilotage. Le comité de pilotage présidé par le DGRI et où siège le SGPI peut engager maximum le versement des sommes suivantes : Pulsalys (6,0 M€ - versement fait) ; Sayens (6,0 M€ - versement fait) ; Saclay (12,0 M€- versement à venir en 2020) ; Linksium (10,0 M€ - versement à venir en 2020) ;
 
- Volet « Consortiums de valorisation thématique » (CVT) : 23,0 M€ décaissés ;  Volet « nouvelles structures de valorisation innovante appelées Expérimentations » : 4,4 M€ décaissés ;  Volet « Accélération des SATT » : doté de 200,0 M€ (source NEB 2018), ce volet n’a fait l’objet d’aucun décaissement dans l’attente de l’évaluation des SATT ;
+• Volet « Consortiums de valorisation thématique » (CVT) : 23,0 M€ décaissés ; • Volet « nouvelles structures de valorisation innovante appelées Expérimentations » : 4,4 M€ décaissés ; • Volet « Accélération des SATT » : doté de 200,0 M€ (source NEB 2018), ce volet n’a fait l’objet d’aucun décaissement dans l’attente de l’évaluation des SATT ;
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
 
- Volet « soutien au fonds d’investissement France Brevets » : les 50 millions € ont été décaissés en totalité pour la création de la SAS France Brevet.
+• Volet « soutien au fonds d’investissement France Brevets » : les 50 millions € ont été décaissés en totalité pour la création de la SAS France Brevet.
 
 Concernant le programme 231, par convention en date du 23 juillet 2008, l’État a confié à OSEO Garantie (devenu Bpifrance), le mandat de gérer le Fonds de Garantie « Prêts Étudiants » qui soutient les établissements bancaires accordant un crédit bancaire aux étudiants196, par l’octroi d’une garantie à 70 % du prêt. Depuis l’origine jusqu’ début 2019, le fonds de garantie a permis la mise en place plus de 60 000 crédits (pour plus de 540 M€ mis à disposition des étudiants), pour une dotation budgétaire annuelle de 1,94 M€.
 
