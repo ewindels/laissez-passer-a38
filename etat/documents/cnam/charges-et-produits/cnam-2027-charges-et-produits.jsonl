@@ -1,19 +1,42 @@
-{"cellule": "-28 -28", "colonne": 11, "controle": "montant-en-double", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "4be4e5f9f132f707", "ligne": 7879, "tableau": "p232-t095"}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "00a370c9c68ff70e", "ligne": 6755, "page": 198, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "09f2489493c3ddd1", "ligne": 1063, "page": 28, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "14893c67372721d4", "ligne": 6864, "page": 200, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "197f43a274883f01", "ligne": 320, "page": 9, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "1982197922b62860", "ligne": 6700, "page": 197, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "242afc2aa0eb2496", "ligne": 5612, "page": 164, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "38f94255a671c8f8", "ligne": 7827, "page": 231, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "7c7766ce437db199", "ligne": 420, "page": 11, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "96472bbe53948ee4", "ligne": 1182, "page": 30, "paragraphes": 25}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "ad5fda82a3b22baa", "ligne": 5817, "page": 169, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "b12086dab0d602fb", "ligne": 839, "page": 22, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "b3ff029c8b998223", "ligne": 3708, "page": 105, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "b6239b304f8efb65", "ligne": 1279, "page": 31, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "b8af258820578857", "ligne": 6816, "page": 199, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "be931db21a768239", "ligne": 1118, "page": 29, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "f41ddc29ab65cdaa", "ligne": 6911, "page": 201, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "faadea5e15520085", "ligne": 362, "page": 10, "paragraphes": 6}
-{"cellule": "387 352 1 498 360 724 1 347 205 974 488 942 427 3 172 127 446 194 65 588 438 203 995", "colonne": 1, "controle": "plusieurs-montants", "doc": "cnam-2027-charges-et-produits", "documents": ["cnam-2027-charges-et-produits"], "id": "329e31de543676e8", "ligne": 5197, "tableau": "p150-t403"}
+{"controle": "chevron-seul", "tableau": "p020-t071"}
+{"controle": "chevron-seul", "tableau": "p023-t212"}
+{"controle": "chevron-seul", "tableau": "p028-t520"}
+{"controle": "chevron-seul", "tableau": "p029-t479"}
+{"controle": "chevron-seul", "tableau": "p030-t076"}
+{"controle": "chevron-seul", "tableau": "p040-t074"}
+{"controle": "chevron-seul", "tableau": "p113-t532"}
+{"controle": "chevron-seul", "tableau": "p123-t090"}
+{"controle": "chevron-seul", "tableau": "p162-t466"}
+{"controle": "chevron-seul", "tableau": "p200-t118"}
+{"controle": "chevron-seul", "tableau": "p201-t118"}
+{"controle": "chevron-seul", "tableau": "p329-t248"}
+{"controle": "en-tete-repete", "tableau": "p020-t071"}
+{"controle": "en-tete-repete", "tableau": "p023-t212"}
+{"controle": "en-tete-repete", "tableau": "p026-t101"}
+{"controle": "en-tete-repete", "tableau": "p082-t398"}
+{"controle": "en-tete-repete", "tableau": "p113-t532"}
+{"controle": "en-tete-repete", "tableau": "p123-t090"}
+{"controle": "en-tete-repete", "tableau": "p127-t068"}
+{"controle": "en-tete-repete", "tableau": "p128-t404"}
+{"controle": "en-tete-repete", "tableau": "p135-t224"}
+{"controle": "en-tete-repete", "tableau": "p225-t310"}
+{"controle": "en-tete-repete", "tableau": "p232-t095"}
+{"controle": "montant-en-double", "tableau": "p232-t095"}
+{"controle": "nombres-isoles", "page": 105}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 164}
+{"controle": "nombres-isoles", "page": 169}
+{"controle": "nombres-isoles", "page": 197}
+{"controle": "nombres-isoles", "page": 198}
+{"controle": "nombres-isoles", "page": 199}
+{"controle": "nombres-isoles", "page": 200}
+{"controle": "nombres-isoles", "page": 201}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 231}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 9}
+{"controle": "plusieurs-montants", "tableau": "p150-t403"}

@@ -1,10 +1,35 @@
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "1e1eff35a9d5653f", "ligne": 951, "page": 44, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "d14e54860063c1fa", "ligne": 1346, "page": 58, "paragraphes": 5}
-{"cellule": "380 000 000 232 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "3ad060c67a0cf5a5", "ligne": 163, "tableau": "p009-t226"}
-{"cellule": "400 000 000 350 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "8f3da5b2b99a1475", "ligne": 158, "tableau": "p009-t226"}
-{"cellule": "169 850 000 287 990 502", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "b2a324b473d2c08a", "ligne": 182, "tableau": "p010-t169"}
-{"cellule": "379 712 375 162 400 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "fcfcd6cf504b0145", "ligne": 187, "tableau": "p010-t169"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "03812edbf1df45f1", "ligne": 1783, "tableau": "p073-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "136623b31bb76035", "ligne": 588, "tableau": "p027-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "79c9ca61f91b5544", "ligne": 1514, "texte": "### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2011-rap-prets-a-des-etats-etrangers", "documents": ["plr-2011-rap-prets-a-des-etats-etrangers"], "id": "a0638e8c21773269", "ligne": 672, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p022-t274"}
+{"controle": "chevron-seul", "tableau": "p054-t274"}
+{"controle": "chevron-seul", "tableau": "p066-t255"}
+{"controle": "chevron-seul", "tableau": "p066-t408"}
+{"controle": "en-tete-repete", "tableau": "p009-t226"}
+{"controle": "en-tete-repete", "tableau": "p010-t169"}
+{"controle": "en-tete-repete", "tableau": "p019-t254"}
+{"controle": "en-tete-repete", "tableau": "p019-t453"}
+{"controle": "en-tete-repete", "tableau": "p020-t255"}
+{"controle": "en-tete-repete", "tableau": "p020-t416"}
+{"controle": "en-tete-repete", "tableau": "p022-t274"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t247"}
+{"controle": "en-tete-repete", "tableau": "p035-t254"}
+{"controle": "en-tete-repete", "tableau": "p035-t461"}
+{"controle": "en-tete-repete", "tableau": "p036-t255"}
+{"controle": "en-tete-repete", "tableau": "p036-t424"}
+{"controle": "en-tete-repete", "tableau": "p039-t236"}
+{"controle": "en-tete-repete", "tableau": "p051-t254"}
+{"controle": "en-tete-repete", "tableau": "p051-t453"}
+{"controle": "en-tete-repete", "tableau": "p052-t255"}
+{"controle": "en-tete-repete", "tableau": "p052-t416"}
+{"controle": "en-tete-repete", "tableau": "p054-t274"}
+{"controle": "en-tete-repete", "tableau": "p055-t236"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t408"}
+{"controle": "en-tete-repete", "tableau": "p069-t236"}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 58}
+{"controle": "plusieurs-montants", "tableau": "p009-t226"}
+{"controle": "plusieurs-montants", "tableau": "p010-t169"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p027-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p073-t170"}
+{"controle": "titre-ministre-colle", "page": 33}
+{"controle": "titre-ministre-colle", "page": 63}

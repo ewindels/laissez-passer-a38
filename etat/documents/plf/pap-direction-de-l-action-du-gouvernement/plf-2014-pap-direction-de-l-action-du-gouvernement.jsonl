@@ -1,8 +1,45 @@
-{"cellule": "14 14", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "2761a21e096d6e52", "ligne": 2871, "tableau": "p078-t610"}
-{"cellule": "13 13", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "447d94ec5407e675", "ligne": 2871, "tableau": "p078-t610"}
-{"cellule": "14 14", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "887363b7f374b1c8", "ligne": 2871, "tableau": "p078-t610"}
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "7536b5caae21c168", "ligne": 3766, "page": 104, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "7b301f0844ef06c5", "ligne": 4079, "page": 112, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "a4a2ddd70de4b309", "ligne": 3641, "texte": "### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "d2a3cd21cfa1f43d", "ligne": 6649, "texte": "### TRANSITION NUMÉRIQUE DE L’ÉTAT ET MODERNISATION DE L’ACTION PUBLIQUE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2014-pap-direction-de-l-action-du-gouvernement"], "id": "f3ae53e01be89605", "ligne": 5626, "texte": "### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p036-t342"}
+{"controle": "chevron-seul", "tableau": "p038-t504"}
+{"controle": "chevron-seul", "tableau": "p043-t200"}
+{"controle": "chevron-seul", "tableau": "p081-t174"}
+{"controle": "chevron-seul", "tableau": "p113-t153"}
+{"controle": "chevron-seul", "tableau": "p128-t336"}
+{"controle": "chevron-seul", "tableau": "p130-t137"}
+{"controle": "en-tete-repete", "tableau": "p013-t244"}
+{"controle": "en-tete-repete", "tableau": "p033-t254"}
+{"controle": "en-tete-repete", "tableau": "p033-t491"}
+{"controle": "en-tete-repete", "tableau": "p034-t255"}
+{"controle": "en-tete-repete", "tableau": "p034-t511"}
+{"controle": "en-tete-repete", "tableau": "p036-t342"}
+{"controle": "en-tete-repete", "tableau": "p037-t221"}
+{"controle": "en-tete-repete", "tableau": "p041-t330"}
+{"controle": "en-tete-repete", "tableau": "p078-t155"}
+{"controle": "en-tete-repete", "tableau": "p078-t345"}
+{"controle": "en-tete-repete", "tableau": "p080-t155"}
+{"controle": "en-tete-repete", "tableau": "p080-t345"}
+{"controle": "en-tete-repete", "tableau": "p081-t174"}
+{"controle": "en-tete-repete", "tableau": "p083-t417"}
+{"controle": "en-tete-repete", "tableau": "p083-t607"}
+{"controle": "en-tete-repete", "tableau": "p086-t589"}
+{"controle": "en-tete-repete", "tableau": "p087-t131"}
+{"controle": "en-tete-repete", "tableau": "p089-t435"}
+{"controle": "en-tete-repete", "tableau": "p089-t625"}
+{"controle": "en-tete-repete", "tableau": "p092-t348"}
+{"controle": "en-tete-repete", "tableau": "p092-t538"}
+{"controle": "en-tete-repete", "tableau": "p121-t254"}
+{"controle": "en-tete-repete", "tableau": "p121-t471"}
+{"controle": "en-tete-repete", "tableau": "p122-t255"}
+{"controle": "en-tete-repete", "tableau": "p122-t451"}
+{"controle": "en-tete-repete", "tableau": "p124-t221"}
+{"controle": "en-tete-repete", "tableau": "p128-t135"}
+{"controle": "en-tete-repete", "tableau": "p161-t221"}
+{"controle": "en-tete-repete", "tableau": "p164-t491"}
+{"controle": "en-tete-repete", "tableau": "p168-t170"}
+{"controle": "en-tete-repete", "tableau": "p184-t254"}
+{"controle": "en-tete-repete", "tableau": "p184-t388"}
+{"controle": "montant-en-double", "tableau": "p078-t610"}
+{"controle": "nombres-isoles", "page": 104}
+{"controle": "nombres-isoles", "page": 112}
+{"controle": "titre-ministre-colle", "page": 151}
+{"controle": "titre-ministre-colle", "page": 181}
+{"controle": "titre-ministre-colle", "page": 99}

@@ -1,3 +1,26 @@
-{"cellule": "26,4 26,4", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2009-pap-immigration-asile-et-integration", "documents": ["plf-2009-pap-immigration-asile-et-integration"], "id": "0fb2a5d9e7cb2259", "ligne": 1227, "tableau": "p052-t113"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-immigration-asile-et-integration", "documents": ["plf-2009-pap-immigration-asile-et-integration"], "id": "45d570e1cf222a7e", "ligne": 961, "tableau": "p041-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-immigration-asile-et-integration", "documents": ["plf-2009-pap-immigration-asile-et-integration"], "id": "a5f66d502933913f", "ligne": 2054, "tableau": "p082-t173"}
+{"controle": "chevron-seul", "tableau": "p039-t287"}
+{"controle": "chevron-seul", "tableau": "p071-t342"}
+{"controle": "en-tete-repete", "tableau": "p012-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t434"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t434"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p037-t221"}
+{"controle": "en-tete-repete", "tableau": "p038-t759"}
+{"controle": "en-tete-repete", "tableau": "p039-t287"}
+{"controle": "en-tete-repete", "tableau": "p059-t155"}
+{"controle": "en-tete-repete", "tableau": "p059-t332"}
+{"controle": "en-tete-repete", "tableau": "p068-t254"}
+{"controle": "en-tete-repete", "tableau": "p068-t450"}
+{"controle": "en-tete-repete", "tableau": "p069-t255"}
+{"controle": "en-tete-repete", "tableau": "p069-t450"}
+{"controle": "en-tete-repete", "tableau": "p071-t342"}
+{"controle": "en-tete-repete", "tableau": "p072-t236"}
+{"controle": "en-tete-repete", "tableau": "p081-t221"}
+{"controle": "en-tete-repete", "tableau": "p094-t368"}
+{"controle": "en-tete-repete", "tableau": "p096-t442"}
+{"controle": "en-tete-repete", "tableau": "p096-t681"}
+{"controle": "montant-en-double", "tableau": "p052-t113"}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p082-t173"}

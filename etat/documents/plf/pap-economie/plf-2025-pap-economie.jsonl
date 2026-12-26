@@ -1,3 +1,24 @@
-{"cellule": "1 433 1 433", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2025-pap-economie", "documents": ["plf-2025-pap-economie"], "id": "152a66208703df2d", "ligne": 2756, "tableau": "p086-t172"}
-{"cellule": "1 423 1 423", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2025-pap-economie", "documents": ["plf-2025-pap-economie"], "id": "67bc545542b3a154", "ligne": 2756, "tableau": "p086-t172"}
-{"cellule": "247 829 602 100 270 416 56 437 032 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-economie", "documents": ["plf-2025-pap-economie"], "id": "62ddb7029aa6d709", "ligne": 3158, "tableau": "p100-t413"}
+{"controle": "chevron-seul", "tableau": "p161-t555"}
+{"controle": "en-tete-repete", "tableau": "p036-t361"}
+{"controle": "en-tete-repete", "tableau": "p042-t609"}
+{"controle": "en-tete-repete", "tableau": "p043-t151"}
+{"controle": "en-tete-repete", "tableau": "p043-t390"}
+{"controle": "en-tete-repete", "tableau": "p063-t213"}
+{"controle": "en-tete-repete", "tableau": "p065-t598"}
+{"controle": "en-tete-repete", "tableau": "p067-t354"}
+{"controle": "en-tete-repete", "tableau": "p068-t186"}
+{"controle": "en-tete-repete", "tableau": "p070-t172"}
+{"controle": "en-tete-repete", "tableau": "p071-t341"}
+{"controle": "en-tete-repete", "tableau": "p076-t172"}
+{"controle": "en-tete-repete", "tableau": "p097-t205"}
+{"controle": "en-tete-repete", "tableau": "p101-t213"}
+{"controle": "en-tete-repete", "tableau": "p102-t172"}
+{"controle": "en-tete-repete", "tableau": "p103-t172"}
+{"controle": "en-tete-repete", "tableau": "p117-t604"}
+{"controle": "en-tete-repete", "tableau": "p140-t361"}
+{"controle": "en-tete-repete", "tableau": "p144-t520"}
+{"controle": "en-tete-repete", "tableau": "p154-t341"}
+{"controle": "en-tete-repete", "tableau": "p161-t555"}
+{"controle": "en-tete-repete", "tableau": "p162-t152"}
+{"controle": "montant-en-double", "tableau": "p086-t172"}
+{"controle": "plusieurs-montants", "tableau": "p100-t413"}

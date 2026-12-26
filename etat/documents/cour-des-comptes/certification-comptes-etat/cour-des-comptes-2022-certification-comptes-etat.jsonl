@@ -1,1 +1,4 @@
-{"cellule": "334 020 19 787 310 028 109 771 41 294 39 649 24 532 75 000 19 782 4 205", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2022-certification-comptes-etat", "documents": ["cour-des-comptes-2022-certification-comptes-etat"], "id": "ef8b239b9a876fe7", "ligne": 920, "tableau": "p043-t198"}
+{"controle": "chevron-seul", "tableau": "p043-t198"}
+{"controle": "en-tete-repete", "tableau": "p043-t198"}
+{"controle": "en-tete-repete", "tableau": "p044-t176"}
+{"controle": "plusieurs-montants", "tableau": "p043-t198"}

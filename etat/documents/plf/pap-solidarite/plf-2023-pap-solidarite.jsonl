@@ -1,3 +1,9 @@
-{"cellule": "8 298 8 298", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-solidarite", "documents": ["plf-2023-pap-solidarite"], "id": "2f4775d66dc62176", "ligne": 5966, "tableau": "p170-t484"}
-{"cellule": "30 30", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-solidarite", "documents": ["plf-2023-pap-solidarite"], "id": "b2ce122186a7c02c", "ligne": 2095, "tableau": "p062-t167"}
-{"cellule": "8 248 8 248", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-solidarite", "documents": ["plf-2023-pap-solidarite"], "id": "ea03e625f8fb06a5", "ligne": 5966, "tableau": "p170-t484"}
+{"controle": "en-tete-repete", "tableau": "p034-t425"}
+{"controle": "en-tete-repete", "tableau": "p035-t560"}
+{"controle": "en-tete-repete", "tableau": "p078-t425"}
+{"controle": "en-tete-repete", "tableau": "p080-t305"}
+{"controle": "en-tete-repete", "tableau": "p080-t596"}
+{"controle": "en-tete-repete", "tableau": "p081-t514"}
+{"controle": "en-tete-repete", "tableau": "p109-t425"}
+{"controle": "montant-en-double", "tableau": "p062-t167"}
+{"controle": "montant-en-double", "tableau": "p170-t484"}

@@ -1,10 +1,12 @@
-{"cellule": "Total des AE consommées 291 408 333 528 269 227 23 021 356 66 884 871 2 842 292", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "4fff9a5b8d8d2239", "ligne": 1797, "tableau": "p048-t244"}
-{"cellule": "Total des CP consommés 291 408 333 561 293 453 15 753 688 65 079 312 2 792 292", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "7d4ef195b8193535", "ligne": 1842, "tableau": "p049-t136"}
-{"cellule": "Total des AE consommées 263 891 780 405 632 540 28 267 775 72 580 963", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "9f4247f14575cb9e", "ligne": 1886, "tableau": "p050-t175"}
-{"cellule": "Total des CP prévus en LFI 299 011 709 407 125 699 127 690 680 53 130 968 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "a0529d1d26fcf0e7", "ligne": 1838, "tableau": "p049-t136"}
-{"cellule": "Total des AE prévues en LFI 299 011 709 385 494 107 135 017 316 53 004 745 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "b8cc628dc8da792a", "ligne": 1793, "tableau": "p048-t244"}
-{"cellule": "Total des CP ouverts 303 099 623 745 146 866 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "bceb3eabc495305e", "ligne": 1841, "tableau": "p049-t136"}
-{"cellule": "Total des AE ouvertes 303 099 623 713 461 317 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "d3982a276cc6c110", "ligne": 1796, "tableau": "p048-t244"}
-{"cellule": "Total des AE prévues en LFI 271 942 142 349 902 318 141 538 501 57 012 743", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "e39149228cac6cb3", "ligne": 1885, "tableau": "p050-t175"}
-{"cellule": "Total des CP consommés 263 891 780 442 586 208 29 779 403 70 879 193", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "e4ce86fc619241e9", "ligne": 1928, "tableau": "p051-t136"}
-{"cellule": "Total des CP prévus en LFI 271 942 142 381 506 396 140 212 462 57 012 743", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2025-rap-direction-de-l-action-du-gouvernement"], "id": "e865fff14bb60588", "ligne": 1927, "tableau": "p051-t136"}
+{"controle": "en-tete-repete", "tableau": "p105-t310"}
+{"controle": "en-tete-repete", "tableau": "p105-t596"}
+{"controle": "en-tete-repete", "tableau": "p109-t219"}
+{"controle": "en-tete-repete", "tableau": "p109-t504"}
+{"controle": "en-tete-repete", "tableau": "p115-t321"}
+{"controle": "en-tete-repete", "tableau": "p115-t606"}
+{"controle": "en-tete-repete", "tableau": "p120-t219"}
+{"controle": "en-tete-repete", "tableau": "p120-t504"}
+{"controle": "plusieurs-montants", "tableau": "p048-t244"}
+{"controle": "plusieurs-montants", "tableau": "p049-t136"}
+{"controle": "plusieurs-montants", "tableau": "p050-t175"}
+{"controle": "plusieurs-montants", "tableau": "p051-t136"}

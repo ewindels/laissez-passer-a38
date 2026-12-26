@@ -1,10 +1,31 @@
-{"cellule": "237.000.000 237.000.000", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "088d5ba2b1321618", "ligne": 3723, "tableau": "p097-t240"}
-{"cellule": "237.000.000 237.000.000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "0aa86c463b11e98c", "ligne": 3723, "tableau": "p097-t240"}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "0e3e658804ea8119", "ligne": 1290, "page": 36, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "51517aa355deae70", "ligne": 1575, "page": 40, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "6e12965b16944a14", "ligne": 3431, "page": 86, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "b66e9669aca73899", "ligne": 1539, "page": 39, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "ddbdcb1996aa6fe9", "ligne": 1352, "page": 37, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "e64982171a16ccc4", "ligne": 1236, "page": 35, "paragraphes": 6}
-{"actions": ["plf-2006-pap-engagements-financiers-de-l-etat#p050-t244:r0c2", "plf-2006-pap-engagements-financiers-de-l-etat#p050-t244:r12c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "88bda1e4ec332bae", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p114", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 163600000.0, "tableau": "p050-t244", "total": {"source": "plf-2006-pap-engagements-financiers-de-l-etat#p050-t244:r13c2", "valeur": 278900000.0}}
-{"actions": ["plf-2006-pap-engagements-financiers-de-l-etat#p050-t503:r0c2", "plf-2006-pap-engagements-financiers-de-l-etat#p050-t503:r12c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-engagements-financiers-de-l-etat", "documents": ["plf-2006-pap-engagements-financiers-de-l-etat"], "id": "9291d3d29b9a97bf", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p114", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 163600000.0, "tableau": "p050-t503", "total": {"source": "plf-2006-pap-engagements-financiers-de-l-etat#p050-t503:r13c2", "valeur": 278900000.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t379"}
+{"controle": "en-tete-repete", "tableau": "p045-t305"}
+{"controle": "en-tete-repete", "tableau": "p047-t130"}
+{"controle": "en-tete-repete", "tableau": "p050-t244"}
+{"controle": "en-tete-repete", "tableau": "p050-t503"}
+{"controle": "en-tete-repete", "tableau": "p066-t202"}
+{"controle": "en-tete-repete", "tableau": "p068-t130"}
+{"controle": "en-tete-repete", "tableau": "p072-t244"}
+{"controle": "en-tete-repete", "tableau": "p072-t374"}
+{"controle": "en-tete-repete", "tableau": "p088-t385"}
+{"controle": "en-tete-repete", "tableau": "p092-t244"}
+{"controle": "en-tete-repete", "tableau": "p092-t361"}
+{"controle": "en-tete-repete", "tableau": "p097-t240"}
+{"controle": "en-tete-repete", "tableau": "p098-t125"}
+{"controle": "en-tete-repete", "tableau": "p100-t244"}
+{"controle": "en-tete-repete", "tableau": "p100-t361"}
+{"controle": "en-tete-repete", "tableau": "p105-t401"}
+{"controle": "montant-en-double", "tableau": "p097-t240"}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "nombres-isoles", "page": 86}
+{"controle": "somme-des-actions", "tableau": "p050-t244"}
+{"controle": "somme-des-actions", "tableau": "p050-t503"}

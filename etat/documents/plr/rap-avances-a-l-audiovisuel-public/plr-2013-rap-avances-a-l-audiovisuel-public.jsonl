@@ -1,11 +1,26 @@
-{"cellule": "3 447 678 602 3 447 678 602", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "48d593c28edae4ca", "ligne": 160, "tableau": "p009-t242"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "cfc6f8e8df8ca49e", "ligne": 2833, "page": 118, "paragraphes": 4}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "1e5829cb2226b64d", "ligne": 1374, "tableau": "p057-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "748509eb7637088a", "ligne": 1971, "tableau": "p083-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "d4dc8d1a4f6abcbb", "ligne": 810, "tableau": "p033-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "e0639e980ade68cd", "ligne": 2336, "tableau": "p099-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "0f87fdaee1c70412", "ligne": 895, "texte": "### ARTE FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "5cd28a77043ce2a9", "ligne": 2415, "texte": "### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "be264a73a36b390a", "ligne": 2146, "texte": "### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "e8ce837c0f11574b", "ligne": 263, "texte": "### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2013-rap-avances-a-l-audiovisuel-public"], "id": "f3539a5c62e2be28", "ligne": 1453, "texte": "### RADIO FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p097-t274"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t402"}
+{"controle": "en-tete-repete", "tableau": "p031-t342"}
+{"controle": "en-tete-repete", "tableau": "p053-t255"}
+{"controle": "en-tete-repete", "tableau": "p053-t402"}
+{"controle": "en-tete-repete", "tableau": "p078-t255"}
+{"controle": "en-tete-repete", "tableau": "p078-t402"}
+{"controle": "en-tete-repete", "tableau": "p081-t342"}
+{"controle": "en-tete-repete", "tableau": "p095-t255"}
+{"controle": "en-tete-repete", "tableau": "p095-t402"}
+{"controle": "en-tete-repete", "tableau": "p097-t274"}
+{"controle": "en-tete-repete", "tableau": "p113-t255"}
+{"controle": "en-tete-repete", "tableau": "p113-t402"}
+{"controle": "en-tete-repete", "tableau": "p116-t342"}
+{"controle": "montant-en-double", "tableau": "p009-t242"}
+{"controle": "nombres-isoles", "page": 118}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p033-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p057-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p083-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p099-t170"}
+{"controle": "titre-ministre-colle", "page": 105}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 43}
+{"controle": "titre-ministre-colle", "page": 67}
+{"controle": "titre-ministre-colle", "page": 91}

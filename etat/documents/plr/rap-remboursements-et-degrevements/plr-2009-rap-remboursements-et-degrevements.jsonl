@@ -1,10 +1,12 @@
-{"cellule": "17 799 908 979 17 799 908 979", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "069f98b9cddd6265", "ligne": 1184, "tableau": "p050-t358"}
-{"cellule": "93 868 881 035 93 868 881 035", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "4e1c1b3dc799f90f", "ligne": 774, "tableau": "p032-t358-x292"}
-{"cellule": "93 868 881 035 93 868 881 035", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "76656ad5000bc044", "ligne": 774, "tableau": "p032-t358-x292"}
-{"cellule": "17 799 908 979 17 799 908 979", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "9831d640c0d00f84", "ligne": 1190, "tableau": "p050-t358-x292"}
-{"cellule": "17 799 908 979 17 799 908 979", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "a9e7ce65b3f390dc", "ligne": 1190, "tableau": "p050-t358-x292"}
-{"cellule": "93 868 881 035 93 868 881 035", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "acd8a33288b71da3", "ligne": 768, "tableau": "p032-t358"}
-{"cellule": "93 868 881 035 93 868 881 035", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "d7997fecb4d32343", "ligne": 768, "tableau": "p032-t358"}
-{"cellule": "17 799 908 979 17 799 908 979", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "e5a40f553bd7cc16", "ligne": 1184, "tableau": "p050-t358"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "0e067b698287124f", "ligne": 929, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-remboursements-et-degrevements", "documents": ["plr-2009-rap-remboursements-et-degrevements"], "id": "dc15a1e0a994f41d", "ligne": 182, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ETAT"}
+{"controle": "en-tete-repete", "tableau": "p015-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p029-t221"}
+{"controle": "en-tete-repete", "tableau": "p042-t255"}
+{"controle": "en-tete-repete", "tableau": "p045-t236"}
+{"controle": "montant-en-double", "tableau": "p032-t358"}
+{"controle": "montant-en-double", "tableau": "p032-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p050-t358"}
+{"controle": "montant-en-double", "tableau": "p050-t358-x292"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 39}

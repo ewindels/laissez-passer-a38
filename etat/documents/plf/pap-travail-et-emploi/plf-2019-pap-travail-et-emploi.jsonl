@@ -1,2 +1,4 @@
-{"cellule": "848 669 179 848 669 179", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-travail-et-emploi", "documents": ["plf-2019-pap-travail-et-emploi"], "id": "1784a309422140ca", "ligne": 4036, "tableau": "p123-t156"}
-{"cellule": "387 707 859 387 707 859", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-travail-et-emploi", "documents": ["plf-2019-pap-travail-et-emploi"], "id": "ae74e90458762890", "ligne": 4036, "tableau": "p123-t156"}
+{"controle": "en-tete-repete", "tableau": "p063-t530"}
+{"controle": "en-tete-repete", "tableau": "p136-t479"}
+{"controle": "en-tete-repete", "tableau": "p186-t228"}
+{"controle": "montant-en-double", "tableau": "p123-t156"}

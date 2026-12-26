@@ -1,1 +1,9 @@
-{"controle": "contradiction", "documents": ["plf-2027-pap-engagements-financiers-de-l-etat"], "id": "90eb4aa95c653f58", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2027, "grandeur": "cp", "programme": "p344", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2027-pap-engagements-financiers-de-l-etat#p014-t169:r34c4", "plf-2027-pap-engagements-financiers-de-l-etat#p109-t254:r1c6"], "valeur": 175490116.0}, {"sources": ["plf-2027-pap-engagements-financiers-de-l-etat#p106-t398:r3c3"], "valeur": 178679630.0}]}
+{"controle": "chevron-seul", "tableau": "p130-t236"}
+{"controle": "chevron-seul", "tableau": "p139-t236"}
+{"controle": "contradiction", "tableaux": ["plf-2027-pap-engagements-financiers-de-l-etat#p014-t169", "plf-2027-pap-engagements-financiers-de-l-etat#p106-t398", "plf-2027-pap-engagements-financiers-de-l-etat#p109-t254"]}
+{"controle": "en-tete-repete", "tableau": "p037-t213"}
+{"controle": "en-tete-repete", "tableau": "p087-t427"}
+{"controle": "en-tete-repete", "tableau": "p096-t213"}
+{"controle": "en-tete-repete", "tableau": "p099-t197"}
+{"controle": "en-tete-repete", "tableau": "p130-t236"}
+{"controle": "en-tete-repete", "tableau": "p139-t236"}

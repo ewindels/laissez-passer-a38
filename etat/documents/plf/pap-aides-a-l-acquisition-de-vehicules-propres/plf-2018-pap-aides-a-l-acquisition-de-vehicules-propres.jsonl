@@ -1,4 +1,2 @@
-{"cellule": "127 000 000 127 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres"], "id": "8acc64aab9870b17", "ligne": 698, "tableau": "p033-t410"}
-{"cellule": "261 000 000 261 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres"], "id": "8bde6afd2eaa0c52", "ligne": 484, "tableau": "p024-t612"}
-{"cellule": "127 000 000 127 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres"], "id": "b2cc30f7b4742d37", "ligne": 698, "tableau": "p033-t410"}
-{"cellule": "261 000 000 261 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2018-pap-aides-a-l-acquisition-de-vehicules-propres"], "id": "b77c2f72302d2ee0", "ligne": 484, "tableau": "p024-t612"}
+{"controle": "montant-en-double", "tableau": "p024-t612"}
+{"controle": "montant-en-double", "tableau": "p033-t410"}

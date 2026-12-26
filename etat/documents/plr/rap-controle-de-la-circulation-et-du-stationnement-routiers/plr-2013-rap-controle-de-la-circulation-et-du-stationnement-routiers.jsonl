@@ -1,11 +1,27 @@
-{"cellule": "26 26", "colonne": 6, "controle": "montant-en-double", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "1c0819ff6003961f", "ligne": 1932, "tableau": "p062-t531"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "1b3762e1ddfd90a8", "ligne": 2556, "page": 88, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "aa706fedaf6afc10", "ligne": 657, "page": 26, "paragraphes": 5}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "114b8a6dc8160be2", "ligne": 2299, "tableau": "p077-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "1279fe9289fa8ad9", "ligne": 1467, "tableau": "p047-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "2e7d0357aa4ad995", "ligne": 1827, "tableau": "p059-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "29e4f902820b7a2e", "ligne": 2374, "texte": "### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "3453b5699f3af79f", "ligne": 281, "texte": "### RADARS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "843e99fec8a8bb12", "ligne": 2089, "texte": "### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 201"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "aa155e87ca0479da", "ligne": 1235, "texte": "### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2013-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "e257226215df0a51", "ligne": 1576, "texte": "### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR"}
+{"controle": "chevron-seul", "tableau": "p086-t274"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t448"}
+{"controle": "en-tete-repete", "tableau": "p043-t255"}
+{"controle": "en-tete-repete", "tableau": "p043-t395"}
+{"controle": "en-tete-repete", "tableau": "p055-t255"}
+{"controle": "en-tete-repete", "tableau": "p055-t395"}
+{"controle": "en-tete-repete", "tableau": "p065-t583"}
+{"controle": "en-tete-repete", "tableau": "p066-t131"}
+{"controle": "en-tete-repete", "tableau": "p071-t254"}
+{"controle": "en-tete-repete", "tableau": "p071-t461"}
+{"controle": "en-tete-repete", "tableau": "p072-t255"}
+{"controle": "en-tete-repete", "tableau": "p072-t417"}
+{"controle": "en-tete-repete", "tableau": "p084-t255"}
+{"controle": "en-tete-repete", "tableau": "p084-t395"}
+{"controle": "en-tete-repete", "tableau": "p086-t274"}
+{"controle": "montant-en-double", "tableau": "p062-t531"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p047-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p059-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p077-t170"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 39}
+{"controle": "titre-ministre-colle", "page": 51}
+{"controle": "titre-ministre-colle", "page": 69}
+{"controle": "titre-ministre-colle", "page": 81}

@@ -1,196 +1,233 @@
-{"cellule": "534 156 043 486 404 775", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "00515cd7acc51623", "ligne": 17139, "tableau": "p387-t307"}
-{"cellule": "685 354 964 675 087 533", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "009831a4cb3ddb2e", "ligne": 5163, "tableau": "p124-t164"}
-{"cellule": "8 673 179 737 3 544 028 829 1 187 309 405 920 484 765 -18 949 976 15 290 000 42 404 783 557 119 687 623 143 588 1 182 702 599 1 105 824 008 441 430 671 419 287 502 189 327 375 423 644 434 5 100 000 00", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "02abc1e2b7a8c569", "ligne": 17768, "tableau": "p403-t241"}
-{"cellule": "590 222 016 609 878 545 468 459 029 489 464 260 121 762 987 120 414 285", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "030c90d965db265f", "ligne": 14211, "tableau": "p325-t280"}
-{"cellule": "Total 656 788 345 87 895 984 121 927 978", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "032f7a5780ade153", "ligne": 21879, "tableau": "p482-t114"}
-{"cellule": "149 772 980 -31 029 145 253 314 32 872 674 28 080 621 116 900 306 -31 029 117 172 693", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "053d8e645d762694", "ligne": 13177, "tableau": "p303-t600"}
-{"cellule": "224 430 525 260 837 737", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "057ce03039ce82d6", "ligne": 17165, "tableau": "p387-t307"}
-{"cellule": "534 107 098 672 255 262", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "058eb3b1a05510d1", "ligne": 5166, "tableau": "p124-t164"}
-{"cellule": "399 423 681 535 788 164 375 979 832 506 926 714 23 443 849 28 861 450", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "06267a84f310bc29", "ligne": 1433, "tableau": "p040-t242"}
-{"cellule": "07 – Commandement et maîtrise de l'information 133 210 675 416 082 987 400 195 407 552 626 301", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "06888b1a70667e99", "ligne": 16952, "tableau": "p384-t263"}
-{"cellule": "241 310 000 290 495 005", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0768975ed4f318e6", "ligne": 16960, "tableau": "p384-t263"}
-{"cellule": "1 374 010 154 1 319 581 727 164 143 681 157 991 370 236 341 641 232 793 031 17 226 830 15 481 055 143 481 577 131 047 305 141 163 433 147 240 782 171 373 781 154 228 587 500 279 211 480 799 595", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0861452f04b4abf8", "ligne": 14354, "tableau": "p328-t208"}
-{"cellule": "3 846 301 000 3 766 296 915 803 007 005 667 115 602 0 10 331 608 120 883 198 162 947 230 561 627 487 562 539 740 983 575 556 949 735 282 812 753 467 910 166 048 327 405 173 350 624 252 237 049 114 152", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0917cea5dd031219", "ligne": 17768, "tableau": "p403-t241"}
-{"cellule": "Total des AE consommées 12 993 785 274 403 337 983 200 054 216 3 153 340", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0919d23be4cada69", "ligne": 5112, "tableau": "p122-t263"}
-{"cellule": "149 772 980 145 222 285 32 872 674 28 080 621 116 900 306 117 141 663", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0c33d0f06f24bb0e", "ligne": 13177, "tableau": "p303-t600"}
-{"cellule": "› 05.83 – Soutiens complémentaires 145 487 209 139 591 592 3 082 767", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0ce94e1098fcd3df", "ligne": 5164, "tableau": "p124-t164"}
-{"cellule": "390 384 312 447 485 509 14 252 392 19 847 392 14 549 691 25 237 174 111 310 130 131 465 329 30 639 185 10 546 033 34 298 039 47 116 870 0 0 108 657 052 129 472 922 75 064 608 83 022 566 1 613 215 777 ", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0f05156e735cae95", "ligne": 26433, "tableau": "p566-t164"}
-{"cellule": "110 609 897 104 494 110", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0f1d9bd72532b7e3", "ligne": 17077, "tableau": "p387-t307"}
-{"cellule": "Titre 2 Autres titres 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 55 413 324 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 32 579 633 7 463 039 42 000 000 1 901 58", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "0fd31352434eeafc", "ligne": 18655, "tableau": "p419-t595"}
-{"cellule": "› 05.80 – Fonction santé 79 606 714 27 770 268 457 896 269 353 345 19 105 763 1 372 882", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "10f73041983cc128", "ligne": 5162, "tableau": "p124-t164"}
-{"cellule": "533 562 156 261 015 089", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "115ef519b521d562", "ligne": 16950, "tableau": "p384-t263"}
-{"cellule": "Total des AE consommées 1 235 466 413 209 773 429 103 591 588 2 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "11aed4b4ddca48fe", "ligne": 970, "tableau": "p028-t478"}
-{"cellule": "01 – Planification des moyens et conduite 208 539 414 228 600 355 159 935 993 des opérations 375 646 369 96 210 690 140 363 334 2 700", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "1230aff6d0106e04", "ligne": 5066, "tableau": "p122-t263"}
-{"cellule": "01 – Planification des moyens et conduite 205 838 255 219 806 543 159 935 993 des opérations 353 835 400 96 439 564 140 994 705 2 700", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "125fdbd268ee7032", "ligne": 5128, "tableau": "p124-t164"}
-{"cellule": "› 06.23 – Assurer la crédibilité technique de la posture - toutes 106 871 000 426 691 156 opérations 109 618 099 151 396 989", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "148ae8e267db0f34", "ligne": 16950, "tableau": "p384-t263"}
-{"cellule": "133 573 091 137 815 012", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "14e38f739e37a115", "ligne": 17153, "tableau": "p387-t307"}
-{"cellule": "359 040 309 284 659 089", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "151d69328042f471", "ligne": 5101, "tableau": "p122-t263"}
-{"cellule": "1 469 343 594 1 752 148 353 168 378 146 165 821 905 85 647 077 81 303 496 927 692 669 1 162 781 899 225 760 563 247 679 687 61 865 139 94 561 366", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "18d6ae76240c1b8e", "ligne": 6354, "tableau": "p154-t267"}
-{"cellule": "1 201 948 843 712 173 778", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "1a5bdbe6e2e3f4c8", "ligne": 17035, "tableau": "p384-t263"}
-{"cellule": "189 444 531 161 723 919", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "1b5d7bcc9af4cda7", "ligne": 17092, "tableau": "p387-t307"}
-{"cellule": "280 654 624 289 831 990", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "1ee80941a147d7dc", "ligne": 5162, "tableau": "p124-t164"}
-{"cellule": "430 954 534 376 709 905", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "233ed104ff420936", "ligne": 17128, "tableau": "p387-t307"}
-{"cellule": "02 – Préparation des forces terrestres 2 442 918 162 130 027 385 4 800 870 2 425 711 814 96 982 479 11 592 234", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "23c3eaa831a06a7b", "ligne": 5072, "tableau": "p122-t263"}
-{"cellule": "› 11.89 – Fonctionnement et soutien DGA 74 156 438 1 564 840 3 092 673 132 883 631 1 508 545 3 067 716", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "248dfa3b08f46f8d", "ligne": 17052, "tableau": "p384-t263"}
-{"cellule": "09 – Engagement et combat 200 719 516 2 645 872 589 18 587 563 497 267 006 2 152 446 971 15 733 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "252e373bd1e75b36", "ligne": 17006, "tableau": "p384-t263"}
-{"cellule": "86 913 336 636 854 768", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2678c8d0ab647e56", "ligne": 17008, "tableau": "p384-t263"}
-{"cellule": "06 – Dissuasion 567 969 911 4 084 825 568 976 662 237 3 404 542 345", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "294ac872f4b17c59", "ligne": 16943, "tableau": "p384-t263"}
-{"cellule": "2 594 385 516 2 179 574 088 174 099 221 163 719 631 82 275 969 86 484 280 1 983 311 438 1 530 802 748 287 494 671 310 664 817 67 204 217 87 902 612", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "298491e138980cfe", "ligne": 6354, "tableau": "p154-t267"}
-{"cellule": "309 613 070 308 883 335", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2a210d5318ea74ef", "ligne": 5088, "tableau": "p122-t263"}
-{"cellule": "› 09.61 – Frapper à distance - Autres opérations 48 909 338 229 453 649 100 351 802 171 535 813 979 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2ad1f6839612d580", "ligne": 17140, "tableau": "p387-t307"}
-{"cellule": "› 09.59 – Frapper à distance - RAFALE 62 294 073 471 861 970 103 175 385 383 229 390", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2b442e58523c3702", "ligne": 17139, "tableau": "p387-t307"}
-{"cellule": "› 08.55 – Maintenir le potentiel ami et autre - MRTT 362 762 572 30 509 419 352 122 107", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2bf1acf11e51b4f3", "ligne": 17134, "tableau": "p387-t307"}
-{"cellule": "09 – Engagement et combat 581 998 907 2 858 377 052 15 401 252 771 212 280 2 935 812 053 21 176 122", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "2c84172354d14e86", "ligne": 17137, "tableau": "p387-t307"}
-{"cellule": "› 09.77 – Opérer en milieu hostile - SCORPION 1 106 978 214 19 803 541 123 413 299", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "302b898ff86901ea", "ligne": 17021, "tableau": "p384-t263"}
-{"cellule": "› 02.01 – Commandement et activités des 141 258 651 forces terrestres 177 856 290 678 794 148 870", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "310e81cb0f3bb79b", "ligne": 5135, "tableau": "p124-t164"}
-{"cellule": "241 819 144 269 328 976", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "32fd0114e46f5ca3", "ligne": 5131, "tableau": "p124-t164"}
-{"cellule": "295 641 766 271 939 528", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "340c0e1bf9d877ca", "ligne": 5067, "tableau": "p122-t263"}
-{"cellule": "› 09.73 – Opérer en milieu hostile - Frégates multi-missions 39 403 123 249 915 215 (FREMM) 39 322 850 193 724 614 2 235 304", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "351b3f7f3c3f8d15", "ligne": 17149, "tableau": "p387-t307"}
-{"cellule": "› 06.14 – Assurer la crédibilité technique de la dissuasion M51 27 221 766 696 781 887 30 748 585 700 699 530", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "3659f46aacbdd25b", "ligne": 17075, "tableau": "p387-t307"}
-{"cellule": "829 964 483 610 965 516", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "36ba6899bbcc3166", "ligne": 17020, "tableau": "p384-t263"}
-{"cellule": "Total des CP consommés 1 156 674 153 224 945 668 75 446 275 2 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "38878c0d7dcc7ac3", "ligne": 1003, "tableau": "p029-t136"}
-{"cellule": "› 04.03 – Activités des forces aériennes 287 821 912 308 481 720 181 491 220 124", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "3cb1c998ba98cc99", "ligne": 5088, "tableau": "p122-t263"}
-{"cellule": "02 – Préparation des forces terrestres 1 310 429 498 127 450 642 4 800 870 1 542 384 753 95 785 111 12 877 531", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "3d5060145017ffec", "ligne": 5134, "tableau": "p124-t164"}
-{"cellule": "1 374 010 154 1 319 581 727 164 143 681 157 991 370 236 341 641 232 793 031 17 226 830 15 481 055 143 481 577 131 047 305 141 163 433 147 240 782 171 373 781 154 228 587 500 279 211 480 799 595", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "3e8a30d8051f5f92", "ligne": 14354, "tableau": "p328-t208"}
-{"cellule": "590 222 016 609 878 545 468 459 029 489 464 260 121 762 987 120 414 285", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "3fa6008b36b0a46e", "ligne": 14211, "tableau": "p325-t280"}
-{"cellule": "163 380 978 164 022 805", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "41448c603a897360", "ligne": 5151, "tableau": "p124-t164"}
-{"cellule": "› 02.08 – Environnement opérationnel des 71 522 611 127 450 642 4 800 870 forces terrestres 169 335 235 80 471 456 10 401 364", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "418741c816ec8dd8", "ligne": 5138, "tableau": "p124-t164"}
-{"cellule": "400 000 000 637 216 894", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "452c18ecd04404d5", "ligne": 17019, "tableau": "p384-t263"}
-{"cellule": "› 01.10 – Emploi des forces 94 743 837 35 372 265 159 935 993 106 736 937 24 400 748 140 979 705 2 700", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "45a0c8bbcce6bdcc", "ligne": 5129, "tableau": "p124-t164"}
-{"cellule": "565 285 959 620 414 229", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4823f10380d8efde", "ligne": 17078, "tableau": "p387-t307"}
-{"cellule": "› 06.19 – Assurer la crédibilité technique de la dissuasion - 148 756 261 731 354 498 Autres opérations 130 893 269 697 036 998", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "48d8b86ba874741e", "ligne": 17079, "tableau": "p387-t307"}
-{"cellule": "› 09.75 – Opérer en milieu hostile - Autres opérations et 82 896 182 728 080 738 18 587 563 conduire des opérations spéciales 249 265 423 347 000 094 14 700 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "48e101b0d39ed0d5", "ligne": 17020, "tableau": "p384-t263"}
-{"cellule": "364 972 904 417 979 053 348 529 055 396 589 786 16 443 849 21 389 267", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "494822743dd445e0", "ligne": 1433, "tableau": "p040-t242"}
-{"cellule": "› 06.23 – Assurer la crédibilité technique de la posture - toutes 113 844 695 190 698 452 opérations 89 545 751 168 339 634", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4b77b65ff37f23bd", "ligne": 17081, "tableau": "p387-t307"}
-{"cellule": "147 780 980 135 115 272 32 872 674 24 491 689 114 908 306 110 623 583", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4c8d1befbce5c9e5", "ligne": 13177, "tableau": "p303-t600"}
-{"cellule": "148 478 840 144 908 725", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4d4b2f4bf03132d7", "ligne": 17082, "tableau": "p387-t307"}
-{"cellule": "Titre 2 Autres titres 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 37 128 403 65 801", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4d7d888d383e002e", "ligne": 18655, "tableau": "p419-t595"}
-{"cellule": "› 10.82 – Assurer la protection des forces et des sites - Famille 300 000 000 de systèmes sol-air futurs (FSAF) 52 280 521 134 013 735 80 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4d91de3022cb1851", "ligne": 17047, "tableau": "p384-t263"}
-{"cellule": "630 060 671 449 109 685", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4f869accc58a35e4", "ligne": 5108, "tableau": "p122-t263"}
-{"cellule": "585 580 791 591 272 369", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "4faa9509d0e08f58", "ligne": 5128, "tableau": "p124-t164"}
-{"cellule": "07 – Commandement et maîtrise de l'information 298 691 449 634 156 503 329 378 122 516 859 163", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "507b12526076156b", "ligne": 17083, "tableau": "p387-t307"}
-{"cellule": "300 000 000 186 374 257", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5168a8d532f201f0", "ligne": 17047, "tableau": "p384-t263"}
-{"cellule": "1 374 010 154 1 319 581 727 164 143 681 157 991 370 236 341 641 232 793 031 17 226 830 15 481 055 143 481 577 131 047 305 141 163 433 147 240 782 171 373 781 154 228 587 500 279 211 480 799 595", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "517a06d09af180ca", "ligne": 14354, "tableau": "p328-t208"}
-{"cellule": "304 543 147 257 885 385", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "523826b5fc4df864", "ligne": 17081, "tableau": "p387-t307"}
-{"cellule": "› 08.43 – Projeter les forces - Autres opérations 7 294 500 139 293 012 54 465 290 90 126 928 22 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5267b6586efc9fe0", "ligne": 17122, "tableau": "p387-t307"}
-{"cellule": "290 052 095 272 120 090", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "535e9a2e9b92a266", "ligne": 5129, "tableau": "p124-t164"}
-{"cellule": "138 176 953 133 200 344", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "54caa0724696d3ce", "ligne": 5103, "tableau": "p122-t263"}
-{"cellule": "144 895 912 178 919 794", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5574712a846e6244", "ligne": 5073, "tableau": "p122-t263"}
-{"cellule": "› 10.79 – Assurer la sûreté des approches - Autres opérations 270 000 829 581 110 et assurer la sécurité de l'État, de la nation et des citoyens 116 550 585 319 004 150", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "57c06cd9b71392c0", "ligne": 17044, "tableau": "p384-t263"}
-{"cellule": "11 – Préparation et conduite des opérations d'armement 150 415 337 61 813 276 1 799 082 228 720 825 51 831 412 3 661 798", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5839425a21a9d8d9", "ligne": 17182, "tableau": "p387-t307"}
-{"cellule": "124 532 986 135 682 834", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "586b597ec08487e5", "ligne": 17133, "tableau": "p387-t307"}
-{"cellule": "› 09.74 – Opérer en milieu hostile - SNA Barracuda 400 000 000 -83 245 841 720 462 735", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "59f5d15b526a7059", "ligne": 17019, "tableau": "p384-t263"}
-{"cellule": "192 860 722 159 830 044", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5c617305edc3dfc1", "ligne": 17129, "tableau": "p387-t307"}
-{"cellule": "231 198 083 321 309 370", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5cbaf8870a05f879", "ligne": 16998, "tableau": "p384-t263"}
-{"cellule": "› 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD 17 672 285 103 732 301 1 193 803 TIGRE 32 556 834 212 804 685 1 710 918", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "5ef6021473a3db92", "ligne": 17146, "tableau": "p387-t307"}
-{"cellule": "590 222 016 609 878 545 468 459 029 489 464 260 121 762 987 120 414 285", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "60fec925cdecb263", "ligne": 14211, "tableau": "p325-t280"}
-{"cellule": "499 770 708 269 192 253", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6116eafaf4b7074a", "ligne": 5080, "tableau": "p122-t263"}
-{"cellule": "› 07.24 – Commander et conduire - Système de 22 531 776 131 793 655 commandement et de conduite des opérations aériennes 14 235 677 115 084 002 (SCCOA)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6453dfaeb46bc377", "ligne": 17084, "tableau": "p387-t307"}
-{"cellule": "630 060 671 448 601 110", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6600c07dbcfd0e4e", "ligne": 5169, "tableau": "p124-t164"}
-{"cellule": "Crédits de paiement › Réalisation 38 117 418 157 636 777 2 327 016 2 330 580 40 281 527 606 996 65 370 686 138 069 044 6 118 244 7 136 082 33 724 454 7 580 589", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6616b9c3e6a3cff1", "ligne": 18732, "tableau": "p422-t114"}
-{"cellule": "Total des AE prévues en LFI 14 193 133 736 592 546 444 205 194 759 701 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "68344d491342156a", "ligne": 5111, "tableau": "p122-t263"}
-{"cellule": "› 06.22 – Assurer la crédibilité opérationnelle de la dissuasion 345 410 449 379 197 985 - soutien et mise en oeuvre des forces - toutes opérations 549 235 768 198 448 621", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "68cef1dc268dee41", "ligne": 16949, "tableau": "p384-t263"}
-{"cellule": "› 06.19 – Assurer la crédibilité technique de la dissuasion - 115 688 462 1 118 493 595 Autres opérations 136 160 701 950 042 945", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6983c84e32820194", "ligne": 16948, "tableau": "p384-t263"}
-{"cellule": "204 474 123 260 208 055", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6a08c0853dfcb225", "ligne": 5138, "tableau": "p124-t164"}
-{"cellule": "› 01.14 – Systèmes d'information et de 85 402 163 156 416 981 communication 212 416 438 56 912 537", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "6c716680be1f0488", "ligne": 5131, "tableau": "p124-t164"}
-{"cellule": "1 374 010 154 1 319 581 727 164 143 681 157 991 370 236 341 641 232 793 031 17 226 830 15 481 055 143 481 577 131 047 305 141 163 433 147 240 782 171 373 781 154 228 587 500 279 211 480 799 595", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "713355354138ba02", "ligne": 14354, "tableau": "p328-t208"}
-{"cellule": "269 527 695 284 214 034", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "7227bd8973ada7d3", "ligne": 17182, "tableau": "p387-t307"}
-{"cellule": "597 075 762 612 223 093", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "72dbd1647b931d28", "ligne": 5066, "tableau": "p122-t263"}
-{"cellule": "724 003 653 731 448 115", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "7430f1a2d8dc1228", "ligne": 17075, "tableau": "p387-t307"}
-{"cellule": "Total des CP prévus en LFI 20 551 944 766 970 636 881 1 625 258 838 19 062 851 30 635 335", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "758963a8ff859425", "ligne": 11004, "tableau": "p253-t164"}
-{"cellule": "767 540 750 761 291 874", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "7894bc9ce0993fb7", "ligne": 17080, "tableau": "p387-t307"}
-{"cellule": "› 07.28 – Commander et conduire - Autres opérations 5 459 175 94 786 702 14 835 002 231 198 983", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "79d333b9314d394a", "ligne": 16956, "tableau": "p384-t263"}
-{"cellule": "310 512 938 311 027 980", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "7efa06d7597ef63f", "ligne": 5150, "tableau": "p124-t164"}
-{"cellule": "10 – Protection et sauvegarde 111 690 538 284 161 327 1 598 779 111 124 680 202 887 022 1 137 975", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8047256ec4b003da", "ligne": 17166, "tableau": "p387-t307"}
-{"cellule": "› 04.03 – Activités des forces aériennes 288 721 780 310 743 164 64 692 220 124", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "81889c57c526f066", "ligne": 5150, "tableau": "p124-t164"}
-{"cellule": "676 692 303 649 393 515", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "819d4081b5c2818c", "ligne": 5102, "tableau": "p122-t263"}
-{"cellule": "› 08.53 – Maintenir le potentiel ami et autre - Autres opérations 25 554 340 98 978 646 101 458 522 30 466 323 3 757 989", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "853483af3d780b60", "ligne": 17133, "tableau": "p387-t307"}
-{"cellule": "› 01.10 – Emploi des forces 99 014 392 36 691 381 159 935 993 112 068 414 19 520 081 140 348 334 2 700", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8554114a5f31994a", "ligne": 5067, "tableau": "p122-t263"}
-{"cellule": "178 957 195 132 793 453", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "88129bd8da58e4ad", "ligne": 17053, "tableau": "p384-t263"}
-{"cellule": "11 – Préparation et conduite des opérations d'armement 192 828 248 61 676 646 3 266 252 230 034 465 36 975 164 3 243 716", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "884c33f1508844a6", "ligne": 17051, "tableau": "p384-t263"}
-{"cellule": "› 09.89 – Opérer en milieu hostile - Frégates de taille 55 234 399 169 196 126 intermédiaire 1 611 895 259 225 842", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "88a6f8f3609e6416", "ligne": 17165, "tableau": "p387-t307"}
-{"cellule": "95 266 544 106 539 291", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "890e113246a4d832", "ligne": 17164, "tableau": "p387-t307"}
-{"cellule": "177 886 465 160 208 289", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "89435800e6e0e202", "ligne": 17009, "tableau": "p384-t263"}
-{"cellule": "397 324 822 358 156 845", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "89e17522b9780d24", "ligne": 17152, "tableau": "p387-t307"}
-{"cellule": "882 110 759 827 930 267", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8b8f0f6a5fc5a327", "ligne": 17079, "tableau": "p387-t307"}
-{"cellule": "399 423 681 535 788 164 375 979 832 506 926 714 23 443 849 28 861 450", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8c3522c64f5fc4bc", "ligne": 1433, "tableau": "p040-t242"}
-{"cellule": "Total 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 0 0 37 128 403 65 801 819 12 789 ", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8f788c7e3575c887", "ligne": 18655, "tableau": "p419-t595"}
-{"cellule": "122 598 389 247 072 437", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "8fab7cc1a5f38a13", "ligne": 17146, "tableau": "p387-t307"}
-{"cellule": "28 539 039 124 917 223", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "90fe0439577a0480", "ligne": 16953, "tableau": "p384-t263"}
-{"cellule": "› 07.35 – Communiquer - Autres opérations 107 965 000 133 065 000 208 025 701 82 469 304", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "91cfb11d1a93f7c2", "ligne": 16960, "tableau": "p384-t263"}
-{"cellule": "85 311 918 166 109 561", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "928b2ac0933e65f7", "ligne": 5083, "tableau": "p122-t263"}
-{"cellule": "1 106 978 214 143 216 840", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "9370a31e3d0e493c", "ligne": 17021, "tableau": "p384-t263"}
-{"cellule": "› 06.14 – Assurer la crédibilité technique de la dissuasion M51 1 567 688 297 163 133 599 1 483 094 633", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "93908631a02bd0b9", "ligne": 16944, "tableau": "p384-t263"}
-{"cellule": "Crédits de paiement › Réalisation 4 964 055 213 921 18 825 807 2 326 304 28 882 679 106 001 676 24 522 284 60 989 588 165 309 731 13 905 795 39 972 437 32 529 729 4 738 560 2 549 734 38 701 821", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "93f6fd765f5108e9", "ligne": 23588, "tableau": "p513-t114"}
-{"cellule": "Total des CP prévus en LFI 8 011 176 019 575 520 948 205 194 759 701 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "958ff4808d3e9313", "ligne": 5172, "tableau": "p124-t164"}
-{"cellule": "› 06.17 – Assurer la crédibilité technique de la dissuasion - Air 6 921 108 103 688 789 sol moyenne portée amélioré (ASMPA) 4 001 594 100 492 517", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "968b689464523e4c", "ligne": 17077, "tableau": "p387-t307"}
-{"cellule": "216 000 000 154 409 918", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "9778de7840a86868", "ligne": 17017, "tableau": "p384-t263"}
-{"cellule": "1 402 639 369 1 315 794 049 15 000 000 2 220 066 9 533 566 7 806 706 790 000 000 853 901 767 9 393 905 70 032 877 500 000 000 326 612 411 84 930 696 43 591 694 3 314 768 2 094 962", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "981100a329b74966", "ligne": 26433, "tableau": "p566-t164"}
-{"cellule": "590 222 016 609 878 545 468 459 029 489 464 260 121 762 987 120 414 285", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "9895ed66c3622e53", "ligne": 14211, "tableau": "p325-t280"}
-{"cellule": "03 – Préparation des forces navales 2 270 264 228 110 280 192 701 000 2 321 149 071 104 250 594 8 538 258 701 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "98c3875963b56191", "ligne": 5141, "tableau": "p124-t164"}
-{"cellule": "82 563 558 180 488 493", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "9f25e2b3f7b69156", "ligne": 5145, "tableau": "p124-t164"}
-{"cellule": "563 214 147 693 363 470", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a0dd628357ee3615", "ligne": 5105, "tableau": "p122-t263"}
-{"cellule": "362 762 572 382 631 526", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a21fbeb98a60f1e9", "ligne": 17134, "tableau": "p387-t307"}
-{"cellule": "Autres titres 656 788 345 87 895 984 121 927 978", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a47546813b8d7f3b", "ligne": 21879, "tableau": "p482-t114"}
-{"cellule": "› 07.25 – Commander et conduire - Système d'information 15 768 000 169 272 000 TERRE 44 835 102 8 442 937", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a4935d9feb152a40", "ligne": 16954, "tableau": "p384-t263"}
-{"cellule": "724 608 434 747 684 389", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a4a1150fd8e6f878", "ligne": 16949, "tableau": "p384-t263"}
-{"cellule": "146 587 512 144 614 217", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "a7fdd39d2c30f9b6", "ligne": 17122, "tableau": "p387-t307"}
-{"cellule": "541 535 130 696 875 435", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "abf9b7743244197a", "ligne": 17150, "tableau": "p387-t307"}
-{"cellule": "145 487 209 142 674 359", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ad8ec4361f505f7b", "ligne": 5164, "tableau": "p124-t164"}
-{"cellule": "Total des CP consommés 1 239 263 555 213 289 937 85 403 731 3 450 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "adb06c0bd7efc01a", "ligne": 935, "tableau": "p027-t638"}
-{"cellule": "› 09.77 – Opérer en milieu hostile - SCORPION 30 040 765 367 284 057 12 010 423 346 146 422", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "af1c86e61a24554a", "ligne": 17152, "tableau": "p387-t307"}
-{"cellule": "364 972 904 417 979 053 348 529 055 396 589 786 16 443 849 21 389 267", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b2c6f3da82d24e9b", "ligne": 1433, "tableau": "p040-t242"}
-{"cellule": "08 – Projection - mobilité - soutien 50 273 216 2 007 620 244 156 295 780 2 227 079 079 7 015 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b3e1f5d73965739f", "ligne": 16989, "tableau": "p384-t263"}
-{"cellule": "08 – Projection - mobilité - soutien 152 301 823 1 193 135 422 549 909 361 791 998 923 126 102 6 494 414", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b470d9c9065b919b", "ligne": 17120, "tableau": "p387-t307"}
-{"cellule": "397 450 644 315 149 678", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b4f80f45097eba4f", "ligne": 17166, "tableau": "p387-t307"}
-{"cellule": "› 08.48 – Assurer la mobilité - Autres opérations 26 953 216 204 244 867 89 151 429 232 157 941", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b5691e20aa4934d1", "ligne": 16998, "tableau": "p384-t263"}
-{"cellule": "134 313 951 137 459 892", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b68c8a275ea2441e", "ligne": 17052, "tableau": "p384-t263"}
-{"cellule": "› 09.59 – Frapper à distance - RAFALE 36 458 302 50 455 034 77 439 383 559 415 384", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b69db8c15fff8893", "ligne": 17008, "tableau": "p384-t263"}
-{"cellule": "147 780 980 -31 029 135 146 302 32 872 674 24 491 689 114 908 306 -31 029 110 654 612", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b72972df13ff098b", "ligne": 13177, "tableau": "p303-t600"}
-{"cellule": "221 562 572 166 167 639", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b91f2fa8424bd82d", "ligne": 17175, "tableau": "p387-t307"}
-{"cellule": "332 983 640 259 394 629", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "b970a8a02f68f5bc", "ligne": 5142, "tableau": "p124-t164"}
-{"cellule": "› 08.47 – Assurer la mobilité - Hélicoptère NH 90 85 701 389 344 703 236 549 909 78 882 775 296 972 823 854 308", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ba5b503a3af2d35d", "ligne": 17128, "tableau": "p387-t307"}
-{"cellule": "Total des AE prévues en LFI 1 413 174 850 155 042 799 58 569 821 2 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "bb222a1f283d2420", "ligne": 969, "tableau": "p028-t478"}
-{"cellule": "102 295 877 246 033 985", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "bd3ee06d8e61b98b", "ligne": 16956, "tableau": "p384-t263"}
-{"cellule": "265 489 532 278 337 803", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "bef7560b63716c6f", "ligne": 17091, "tableau": "p387-t307"}
-{"cellule": "141 458 651 178 683 954", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "bf83e84edd5fc76d", "ligne": 5135, "tableau": "p124-t164"}
-{"cellule": "557 184 916 952 821 708", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "c2785f8091d7b0f2", "ligne": 16952, "tableau": "p384-t263"}
-{"cellule": "313 271 146 270 253 346", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ca19eed53f016c73", "ligne": 17051, "tableau": "p384-t263"}
-{"cellule": "697 646 585 772 055 316", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ca53014c2609fb3d", "ligne": 17151, "tableau": "p387-t307"}
-{"cellule": "3 846 301 000 3 766 296 915 803 007 005 667 115 602 10 331 608 120 883 198 162 947 230 561 627 487 562 539 740 983 575 556 949 735 282 812 753 467 910 166 048 327 405 173 350 624 252 237 049 114 152 8", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "cb4b7e25103b55f1", "ligne": 17768, "tableau": "p403-t241"}
-{"cellule": "1 402 639 369 1 315 794 049 15 000 000 2 220 066 0 9 533 566 0 7 806 706 790 000 000 853 901 767 9 393 905 70 032 877 0 0 500 000 000 326 612 411 84 930 696 43 591 694 3 314 768 2 094 962", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "cdc216ce97f9d718", "ligne": 26433, "tableau": "p566-t164"}
-{"cellule": "Total des CP prévus en LFI 1 310 775 613 172 537 376 61 000 915 3 450 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "d43d8adcc228c21b", "ligne": 931, "tableau": "p027-t638"}
-{"cellule": "246 653 868 289 891 604", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "d548bead1a4af18b", "ligne": 5069, "tableau": "p122-t263"}
-{"cellule": "› 08.48 – Assurer la mobilité - Autres opérations 32 759 293 160 101 429 80 979 265 78 850 779", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "d88ffff1c7ce2463", "ligne": 17129, "tableau": "p387-t307"}
-{"cellule": "› 05.83 – Soutiens complémentaires 138 176 953 132 984 526 215 818", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "dacd706d94428b6a", "ligne": 5103, "tableau": "p122-t263"}
-{"cellule": "1 469 343 594 1 752 148 353 168 378 146 165 821 905 85 647 077 81 303 496 927 692 669 1 162 781 899 225 760 563 247 679 687 61 865 139 94 561 366", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "db32f907a1dbc150", "ligne": 6354, "tableau": "p154-t267"}
-{"cellule": "Total des CP consommés 8 811 172 133 408 959 026 203 913 260 3 153 340", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "dc555a736c0fa5ee", "ligne": 5173, "tableau": "p124-t164"}
-{"cellule": "554 747 501 551 805 386", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ddcf634e4053ac1c", "ligne": 16947, "tableau": "p384-t263"}
-{"cellule": "› 09.61 – Frapper à distance - Autres opérations 35 441 349 142 445 116 55 146 622 104 155 667 906 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "de0c9633572319b0", "ligne": 17009, "tableau": "p384-t263"}
-{"cellule": "06 – Dissuasion 668 991 459 2 908 108 544 620 465 645 2 865 353 349", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "de56c80bb514cb54", "ligne": 17074, "tableau": "p387-t307"}
-{"cellule": "› 07.35 – Communiquer - Autres opérations 157 783 208 107 426 324 178 205 472 100 132 331", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e1f4e4f8006a6024", "ligne": 17091, "tableau": "p387-t307"}
-{"cellule": "› 01.14 – Systèmes d'information et de 87 498 537 159 155 331 communication 228 462 103 61 429 500", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e218a7b2f7413b24", "ligne": 5069, "tableau": "p122-t263"}
-{"cellule": "93 857 711 106 305 849", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e2c8ae82d814cd15", "ligne": 5152, "tableau": "p124-t164"}
-{"cellule": "› 07.36 – Communiquer - CONTACT 36 923 247 152 521 284 8 412 031 153 311 888", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e4674776aa0a176c", "ligne": 17092, "tableau": "p387-t307"}
-{"cellule": "8 673 179 737 3 544 028 829 1 187 309 405 920 484 765 0 -18 949 976 15 290 000 42 404 783 557 119 687 623 143 588 1 182 702 599 1 105 824 008 441 430 671 419 287 502 189 327 375 423 644 434 5 100 000 ", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e63d7e0a0f19889b", "ligne": 17768, "tableau": "p403-t241"}
-{"cellule": "202 769 759 229 856 333", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e72a56c9151fb3c0", "ligne": 5076, "tableau": "p122-t263"}
-{"cellule": "› 09.71 – Opérer en milieu hostile - Evolution Exocet 216 000 000 8 090 559 146 275 359 44 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "e91b4720fb61b15e", "ligne": 17017, "tableau": "p384-t263"}
-{"cellule": "› 05.80 – Fonction santé 157 082 889 28 679 778 457 896 268 357 111 16 230 604 71 374", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ea8d6a37bf6862fb", "ligne": 5101, "tableau": "p122-t263"}
-{"cellule": "› 10.79 – Assurer la sûreté des approches - Autres opérations 22 558 129 199 004 443 et assurer la sécurité de l'État, de la nation et des citoyens 43 848 959 122 318 680", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ea8f562234525e0d", "ligne": 17175, "tableau": "p387-t307"}
-{"cellule": "940 739 206 846 237 285", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "eb941f3299e1df17", "ligne": 17083, "tableau": "p387-t307"}
-{"cellule": "Total des CP prévus en LFI 1 243 006 866 171 763 034 59 319 821 2 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ec826b9fce3f2e9b", "ligne": 1002, "tableau": "p029-t136"}
-{"cellule": "159 886 685 129 319 679", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ed2707d093ae331b", "ligne": 17084, "tableau": "p387-t307"}
-{"cellule": "› 02.08 – Environnement opérationnel des 67 241 504 130 027 385 4 800 870 forces terrestres 141 657 805 77 797 163 10 401 364", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f1376ca1b5498bee", "ligne": 5076, "tableau": "p122-t263"}
-{"cellule": "278 362 987 272 866 615", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f24ad03a6837c50f", "ligne": 17140, "tableau": "p387-t307"}
-{"cellule": "289 318 338 235 282 767", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f30ca5b24a834463", "ligne": 17149, "tableau": "p387-t307"}
-{"cellule": "Total 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 0 55 413 324 0 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 0 0 0 32 579 633 0 7 463 039 42 000 000 1 901 581 0 ", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f39ec8419b6d9329", "ligne": 18655, "tableau": "p419-t595"}
-{"cellule": "Total des AE prévues en LFI 20 551 944 766 982 985 833 1 848 860 032 15 077 896 2 940 061", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f5246ce7f7c091c0", "ligne": 10834, "tableau": "p249-t263"}
-{"cellule": "829 851 110 435 554 736", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f662cc95c88fbbda", "ligne": 17044, "tableau": "p384-t263"}
-{"cellule": "› 09.75 – Opérer en milieu hostile - Autres opérations et 157 463 383 525 575 753 14 207 449 conduire des opérations spéciales 267 148 928 488 782 488 16 123 900", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f7f5a4861c74bbd5", "ligne": 17151, "tableau": "p387-t307"}
-{"cellule": "477 257 094 462 536 693", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f8cb488d1d3eee8e", "ligne": 5089, "tableau": "p122-t263"}
-{"cellule": "› 09.74 – Opérer en milieu hostile - SNA Barracuda 541 535 130 2 994 470 693 880 966", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "f9d630841596baeb", "ligne": 17150, "tableau": "p387-t307"}
-{"cellule": "2 594 385 516 2 179 574 088 174 099 221 163 719 631 82 275 969 86 484 280 1 983 311 438 1 530 802 748 287 494 671 310 664 817 67 204 217 87 902 612", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "fd3de0289f4664e7", "ligne": 6354, "tableau": "p154-t267"}
-{"cellule": "› 06.24 – Assurer la crédibilité technique de la dissuasion – 148 478 840 SNLE 3G 11 753 617 133 155 108", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "fd672bbbfd4ea0a5", "ligne": 17082, "tableau": "p387-t307"}
-{"cellule": "› 06.22 – Assurer la crédibilité opérationnelle de la dissuasion 368 421 280 399 119 470 - soutien et mise en oeuvre des forces - toutes opérations 352 533 723 408 758 151", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "fd8064248e3c83ee", "ligne": 17080, "tableau": "p387-t307"}
-{"cellule": "10 – Protection et sauvegarde 32 083 141 1 169 865 702 206 469 326 505 624 452 80 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "fee58a19b9c12c75", "ligne": 17035, "tableau": "p384-t263"}
-{"cellule": "390 384 312 447 485 509 14 252 392 19 847 392 14 549 691 25 237 174 111 310 130 131 465 329 30 639 185 10 546 033 34 298 039 47 116 870 108 657 052 129 472 922 75 064 608 83 022 566 1 613 215 777 223", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2020-rap-defense", "documents": ["plr-2020-rap-defense"], "id": "ffa2aae4ae7397e6", "ligne": 26433, "tableau": "p566-t164"}
+{"controle": "chevron-seul", "tableau": "p034-t327"}
+{"controle": "chevron-seul", "tableau": "p048-t136"}
+{"controle": "chevron-seul", "tableau": "p057-t585"}
+{"controle": "chevron-seul", "tableau": "p061-t401"}
+{"controle": "chevron-seul", "tableau": "p134-t140"}
+{"controle": "chevron-seul", "tableau": "p153-t645"}
+{"controle": "chevron-seul", "tableau": "p165-t448"}
+{"controle": "chevron-seul", "tableau": "p184-t696"}
+{"controle": "chevron-seul", "tableau": "p209-t606"}
+{"controle": "chevron-seul", "tableau": "p268-t215"}
+{"controle": "chevron-seul", "tableau": "p268-t362"}
+{"controle": "chevron-seul", "tableau": "p298-t454"}
+{"controle": "chevron-seul", "tableau": "p312-t320"}
+{"controle": "chevron-seul", "tableau": "p314-t703"}
+{"controle": "chevron-seul", "tableau": "p319-t238"}
+{"controle": "chevron-seul", "tableau": "p324-t348"}
+{"controle": "chevron-seul", "tableau": "p399-t640"}
+{"controle": "chevron-seul", "tableau": "p405-t481"}
+{"controle": "chevron-seul", "tableau": "p406-t244"}
+{"controle": "chevron-seul", "tableau": "p407-t475"}
+{"controle": "chevron-seul", "tableau": "p408-t257"}
+{"controle": "chevron-seul", "tableau": "p409-t690"}
+{"controle": "chevron-seul", "tableau": "p410-t687"}
+{"controle": "chevron-seul", "tableau": "p413-t265"}
+{"controle": "chevron-seul", "tableau": "p415-t140"}
+{"controle": "chevron-seul", "tableau": "p416-t236"}
+{"controle": "chevron-seul", "tableau": "p417-t140"}
+{"controle": "chevron-seul", "tableau": "p418-t554"}
+{"controle": "chevron-seul", "tableau": "p419-t419"}
+{"controle": "chevron-seul", "tableau": "p425-t168"}
+{"controle": "chevron-seul", "tableau": "p425-t411"}
+{"controle": "chevron-seul", "tableau": "p426-t711"}
+{"controle": "chevron-seul", "tableau": "p428-t613"}
+{"controle": "chevron-seul", "tableau": "p429-t478"}
+{"controle": "chevron-seul", "tableau": "p431-t415"}
+{"controle": "chevron-seul", "tableau": "p433-t634"}
+{"controle": "chevron-seul", "tableau": "p435-t525"}
+{"controle": "chevron-seul", "tableau": "p436-t264"}
+{"controle": "chevron-seul", "tableau": "p437-t617"}
+{"controle": "chevron-seul", "tableau": "p438-t464"}
+{"controle": "chevron-seul", "tableau": "p440-t539"}
+{"controle": "chevron-seul", "tableau": "p441-t114"}
+{"controle": "chevron-seul", "tableau": "p442-t140"}
+{"controle": "chevron-seul", "tableau": "p443-t667"}
+{"controle": "chevron-seul", "tableau": "p444-t154"}
+{"controle": "chevron-seul", "tableau": "p445-t140"}
+{"controle": "chevron-seul", "tableau": "p446-t569"}
+{"controle": "chevron-seul", "tableau": "p446-t735"}
+{"controle": "chevron-seul", "tableau": "p447-t675"}
+{"controle": "chevron-seul", "tableau": "p450-t140"}
+{"controle": "chevron-seul", "tableau": "p452-t326"}
+{"controle": "chevron-seul", "tableau": "p452-t534"}
+{"controle": "chevron-seul", "tableau": "p453-t731"}
+{"controle": "chevron-seul", "tableau": "p456-t325"}
+{"controle": "chevron-seul", "tableau": "p457-t154"}
+{"controle": "chevron-seul", "tableau": "p459-t424"}
+{"controle": "chevron-seul", "tableau": "p460-t140"}
+{"controle": "chevron-seul", "tableau": "p461-t541"}
+{"controle": "chevron-seul", "tableau": "p461-t701"}
+{"controle": "chevron-seul", "tableau": "p462-t596"}
+{"controle": "chevron-seul", "tableau": "p464-t140"}
+{"controle": "chevron-seul", "tableau": "p464-t625"}
+{"controle": "chevron-seul", "tableau": "p465-t667"}
+{"controle": "chevron-seul", "tableau": "p466-t393"}
+{"controle": "chevron-seul", "tableau": "p468-t168"}
+{"controle": "chevron-seul", "tableau": "p468-t387"}
+{"controle": "chevron-seul", "tableau": "p469-t414"}
+{"controle": "chevron-seul", "tableau": "p471-t417"}
+{"controle": "chevron-seul", "tableau": "p472-t285"}
+{"controle": "chevron-seul", "tableau": "p473-t743"}
+{"controle": "chevron-seul", "tableau": "p474-t584"}
+{"controle": "chevron-seul", "tableau": "p476-t508"}
+{"controle": "chevron-seul", "tableau": "p476-t659"}
+{"controle": "chevron-seul", "tableau": "p477-t546"}
+{"controle": "chevron-seul", "tableau": "p479-t228"}
+{"controle": "chevron-seul", "tableau": "p480-t140"}
+{"controle": "chevron-seul", "tableau": "p484-t524"}
+{"controle": "chevron-seul", "tableau": "p485-t140"}
+{"controle": "chevron-seul", "tableau": "p486-t140"}
+{"controle": "chevron-seul", "tableau": "p487-t715"}
+{"controle": "chevron-seul", "tableau": "p488-t216"}
+{"controle": "chevron-seul", "tableau": "p489-t290"}
+{"controle": "chevron-seul", "tableau": "p491-t555"}
+{"controle": "chevron-seul", "tableau": "p493-t236"}
+{"controle": "chevron-seul", "tableau": "p494-t427"}
+{"controle": "chevron-seul", "tableau": "p495-t140"}
+{"controle": "chevron-seul", "tableau": "p496-t434"}
+{"controle": "chevron-seul", "tableau": "p497-t294"}
+{"controle": "chevron-seul", "tableau": "p498-t524"}
+{"controle": "chevron-seul", "tableau": "p499-t642"}
+{"controle": "chevron-seul", "tableau": "p500-t457"}
+{"controle": "chevron-seul", "tableau": "p501-t578"}
+{"controle": "chevron-seul", "tableau": "p502-t393"}
+{"controle": "chevron-seul", "tableau": "p503-t510"}
+{"controle": "chevron-seul", "tableau": "p505-t154"}
+{"controle": "chevron-seul", "tableau": "p506-t458"}
+{"controle": "chevron-seul", "tableau": "p506-t602"}
+{"controle": "chevron-seul", "tableau": "p507-t114"}
+{"controle": "chevron-seul", "tableau": "p507-t662"}
+{"controle": "chevron-seul", "tableau": "p509-t681"}
+{"controle": "chevron-seul", "tableau": "p514-t664"}
+{"controle": "chevron-seul", "tableau": "p515-t447"}
+{"controle": "chevron-seul", "tableau": "p517-t300"}
+{"controle": "chevron-seul", "tableau": "p517-t551"}
+{"controle": "chevron-seul", "tableau": "p518-t652"}
+{"controle": "chevron-seul", "tableau": "p521-t114"}
+{"controle": "chevron-seul", "tableau": "p521-t292"}
+{"controle": "chevron-seul", "tableau": "p522-t375"}
+{"controle": "chevron-seul", "tableau": "p524-t630"}
+{"controle": "chevron-seul", "tableau": "p527-t257"}
+{"controle": "chevron-seul", "tableau": "p529-t214"}
+{"controle": "chevron-seul", "tableau": "p529-t694"}
+{"controle": "chevron-seul", "tableau": "p532-t140"}
+{"controle": "chevron-seul", "tableau": "p533-t242"}
+{"controle": "chevron-seul", "tableau": "p533-t657"}
+{"controle": "chevron-seul", "tableau": "p535-t359"}
+{"controle": "chevron-seul", "tableau": "p536-t236"}
+{"controle": "chevron-seul", "tableau": "p537-t611"}
+{"controle": "chevron-seul", "tableau": "p538-t452"}
+{"controle": "chevron-seul", "tableau": "p540-t417"}
+{"controle": "chevron-seul", "tableau": "p541-t345"}
+{"controle": "chevron-seul", "tableau": "p543-t140"}
+{"controle": "chevron-seul", "tableau": "p543-t308"}
+{"controle": "chevron-seul", "tableau": "p544-t140"}
+{"controle": "chevron-seul", "tableau": "p547-t140"}
+{"controle": "chevron-seul", "tableau": "p548-t257"}
+{"controle": "chevron-seul", "tableau": "p549-t608"}
+{"controle": "chevron-seul", "tableau": "p550-t384"}
+{"controle": "chevron-seul", "tableau": "p552-t539"}
+{"controle": "chevron-seul", "tableau": "p553-t140"}
+{"controle": "chevron-seul", "tableau": "p554-t312"}
+{"controle": "chevron-seul", "tableau": "p556-t228"}
+{"controle": "chevron-seul", "tableau": "p556-t621"}
+{"controle": "chevron-seul", "tableau": "p558-t114"}
+{"controle": "chevron-seul", "tableau": "p558-t594"}
+{"controle": "chevron-seul", "tableau": "p559-t692"}
+{"controle": "chevron-seul", "tableau": "p560-t444"}
+{"controle": "chevron-seul", "tableau": "p561-t714"}
+{"controle": "chevron-seul", "tableau": "p562-t118"}
+{"controle": "chevron-seul", "tableau": "p562-t514"}
+{"controle": "chevron-seul", "tableau": "p563-t723"}
+{"controle": "chevron-seul", "tableau": "p564-t451"}
+{"controle": "chevron-seul", "tableau": "p565-t530"}
+{"controle": "chevron-seul", "tableau": "p568-t721"}
+{"controle": "chevron-seul", "tableau": "p569-t401"}
+{"controle": "chevron-seul", "tableau": "p571-t354"}
+{"controle": "chevron-seul", "tableau": "p572-t236"}
+{"controle": "chevron-seul", "tableau": "p573-t581"}
+{"controle": "chevron-seul", "tableau": "p574-t140"}
+{"controle": "chevron-seul", "tableau": "p574-t731"}
+{"controle": "chevron-seul", "tableau": "p576-t210"}
+{"controle": "chevron-seul", "tableau": "p576-t357"}
+{"controle": "chevron-seul", "tableau": "p577-t236"}
+{"controle": "chevron-seul", "tableau": "p579-t386"}
+{"controle": "chevron-seul", "tableau": "p581-t544"}
+{"controle": "chevron-seul", "tableau": "p581-t736"}
+{"controle": "chevron-seul", "tableau": "p582-t132"}
+{"controle": "chevron-seul", "tableau": "p583-t140"}
+{"controle": "chevron-seul", "tableau": "p584-t588"}
+{"controle": "chevron-seul", "tableau": "p585-t346"}
+{"controle": "chevron-seul", "tableau": "p587-t363"}
+{"controle": "chevron-seul", "tableau": "p588-t322"}
+{"controle": "chevron-seul", "tableau": "p590-t206"}
+{"controle": "chevron-seul", "tableau": "p591-t584"}
+{"controle": "chevron-seul", "tableau": "p595-t140"}
+{"controle": "chevron-seul", "tableau": "p598-t114"}
+{"controle": "chevron-seul", "tableau": "p598-t598"}
+{"controle": "en-tete-repete", "tableau": "p040-t242"}
+{"controle": "en-tete-repete", "tableau": "p068-t214"}
+{"controle": "en-tete-repete", "tableau": "p068-t508"}
+{"controle": "en-tete-repete", "tableau": "p073-t214"}
+{"controle": "en-tete-repete", "tableau": "p073-t508"}
+{"controle": "en-tete-repete", "tableau": "p078-t279"}
+{"controle": "en-tete-repete", "tableau": "p078-t573"}
+{"controle": "en-tete-repete", "tableau": "p082-t329"}
+{"controle": "en-tete-repete", "tableau": "p082-t623"}
+{"controle": "en-tete-repete", "tableau": "p087-t553"}
+{"controle": "en-tete-repete", "tableau": "p088-t142"}
+{"controle": "en-tete-repete", "tableau": "p092-t214"}
+{"controle": "en-tete-repete", "tableau": "p092-t508"}
+{"controle": "en-tete-repete", "tableau": "p134-t140"}
+{"controle": "en-tete-repete", "tableau": "p154-t267"}
+{"controle": "en-tete-repete", "tableau": "p187-t275"}
+{"controle": "en-tete-repete", "tableau": "p199-t426"}
+{"controle": "en-tete-repete", "tableau": "p216-t161"}
+{"controle": "en-tete-repete", "tableau": "p221-t291"}
+{"controle": "en-tete-repete", "tableau": "p221-t585"}
+{"controle": "en-tete-repete", "tableau": "p225-t240"}
+{"controle": "en-tete-repete", "tableau": "p225-t534"}
+{"controle": "en-tete-repete", "tableau": "p267-t693"}
+{"controle": "en-tete-repete", "tableau": "p303-t600"}
+{"controle": "en-tete-repete", "tableau": "p328-t208"}
+{"controle": "en-tete-repete", "tableau": "p334-t688"}
+{"controle": "en-tete-repete", "tableau": "p339-t197"}
+{"controle": "en-tete-repete", "tableau": "p345-t231"}
+{"controle": "en-tete-repete", "tableau": "p345-t525"}
+{"controle": "en-tete-repete", "tableau": "p349-t205"}
+{"controle": "en-tete-repete", "tableau": "p349-t499"}
+{"controle": "en-tete-repete", "tableau": "p354-t205"}
+{"controle": "en-tete-repete", "tableau": "p354-t499"}
+{"controle": "en-tete-repete", "tableau": "p359-t364"}
+{"controle": "en-tete-repete", "tableau": "p359-t658"}
+{"controle": "en-tete-repete", "tableau": "p364-t531"}
+{"controle": "en-tete-repete", "tableau": "p365-t142"}
+{"controle": "en-tete-repete", "tableau": "p403-t241"}
+{"controle": "en-tete-repete", "tableau": "p443-t436"}
+{"controle": "en-tete-repete", "tableau": "p488-t118"}
+{"controle": "en-tete-repete", "tableau": "p503-t510"}
+{"controle": "en-tete-repete", "tableau": "p507-t114"}
+{"controle": "en-tete-repete", "tableau": "p531-t114"}
+{"controle": "en-tete-repete", "tableau": "p558-t114"}
+{"controle": "en-tete-repete", "tableau": "p566-t164"}
+{"controle": "en-tete-repete", "tableau": "p584-t738"}
+{"controle": "plusieurs-montants", "tableau": "p027-t638"}
+{"controle": "plusieurs-montants", "tableau": "p028-t478"}
+{"controle": "plusieurs-montants", "tableau": "p029-t136"}
+{"controle": "plusieurs-montants", "tableau": "p040-t242"}
+{"controle": "plusieurs-montants", "tableau": "p122-t263"}
+{"controle": "plusieurs-montants", "tableau": "p124-t164"}
+{"controle": "plusieurs-montants", "tableau": "p154-t267"}
+{"controle": "plusieurs-montants", "tableau": "p249-t263"}
+{"controle": "plusieurs-montants", "tableau": "p253-t164"}
+{"controle": "plusieurs-montants", "tableau": "p303-t600"}
+{"controle": "plusieurs-montants", "tableau": "p325-t280"}
+{"controle": "plusieurs-montants", "tableau": "p328-t208"}
+{"controle": "plusieurs-montants", "tableau": "p384-t263"}
+{"controle": "plusieurs-montants", "tableau": "p387-t307"}
+{"controle": "plusieurs-montants", "tableau": "p403-t241"}
+{"controle": "plusieurs-montants", "tableau": "p419-t595"}
+{"controle": "plusieurs-montants", "tableau": "p422-t114"}
+{"controle": "plusieurs-montants", "tableau": "p482-t114"}
+{"controle": "plusieurs-montants", "tableau": "p513-t114"}
+{"controle": "plusieurs-montants", "tableau": "p566-t164"}

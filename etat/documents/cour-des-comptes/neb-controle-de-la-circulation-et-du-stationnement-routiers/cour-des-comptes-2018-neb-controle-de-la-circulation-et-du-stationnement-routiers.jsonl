@@ -1,3 +1,4 @@
-{"cellule": "31 31", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "39f291476547f90c", "ligne": 790, "tableau": "p035-t413"}
-{"cellule": "34 34", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "5e150f724d844805", "ligne": 790, "tableau": "p035-t413"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["cour-des-comptes-2018-neb-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "77590aab25ebacf2", "ligne": 160, "page": 11, "paragraphes": 9}
+{"controle": "chevron-seul", "tableau": "p016-t288"}
+{"controle": "en-tete-repete", "tableau": "p016-t288"}
+{"controle": "montant-en-double", "tableau": "p035-t413"}
+{"controle": "nombres-isoles", "page": 11}

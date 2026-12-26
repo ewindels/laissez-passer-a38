@@ -1,5 +1,28 @@
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-aide-publique-au-developpement", "documents": ["plf-2008-pap-aide-publique-au-developpement"], "id": "916e0b0a0dd13891", "ligne": 3836, "page": 135, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-aide-publique-au-developpement", "documents": ["plf-2008-pap-aide-publique-au-developpement"], "id": "d4f600a6ab395607", "ligne": 2396, "page": 89, "paragraphes": 10}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-aide-publique-au-developpement", "documents": ["plf-2008-pap-aide-publique-au-developpement"], "id": "9e420c3878af424b", "ligne": 643, "tableau": "p029-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-aide-publique-au-developpement", "documents": ["plf-2008-pap-aide-publique-au-developpement"], "id": "a12d50ed39391291", "ligne": 2567, "tableau": "p094-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-aide-publique-au-developpement", "documents": ["plf-2008-pap-aide-publique-au-developpement"], "id": "cd76937a6409fb98", "ligne": 3946, "tableau": "p140-t173"}
+{"controle": "chevron-seul", "tableau": "p083-t225"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p014-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t421"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t221"}
+{"controle": "en-tete-repete", "tableau": "p054-t254"}
+{"controle": "en-tete-repete", "tableau": "p054-t486"}
+{"controle": "en-tete-repete", "tableau": "p055-t255"}
+{"controle": "en-tete-repete", "tableau": "p055-t515"}
+{"controle": "en-tete-repete", "tableau": "p057-t236"}
+{"controle": "en-tete-repete", "tableau": "p076-t221"}
+{"controle": "en-tete-repete", "tableau": "p081-t405"}
+{"controle": "en-tete-repete", "tableau": "p081-t574"}
+{"controle": "en-tete-repete", "tableau": "p083-t225"}
+{"controle": "en-tete-repete", "tableau": "p128-t254"}
+{"controle": "en-tete-repete", "tableau": "p128-t429"}
+{"controle": "en-tete-repete", "tableau": "p129-t255"}
+{"controle": "en-tete-repete", "tableau": "p129-t421"}
+{"controle": "en-tete-repete", "tableau": "p131-t321"}
+{"controle": "en-tete-repete", "tableau": "p132-t236"}
+{"controle": "en-tete-repete", "tableau": "p139-t221"}
+{"controle": "nombres-isoles", "page": 135}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "suivi-cp-en-grille", "tableau": "p029-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p094-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p140-t173"}

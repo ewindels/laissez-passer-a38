@@ -1,13 +1,28 @@
-{"cellule": "1 142 1 142", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "0cd25e81aed35337", "ligne": 2555, "tableau": "p083-t343"}
-{"cellule": "48 632 48 632", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "1902013ec46986db", "ligne": 2659, "tableau": "p086-t172"}
-{"cellule": "8 114 8 114", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "22a6b346318a1a2d", "ligne": 8153, "tableau": "p250-t254"}
-{"cellule": "4 691 4 691", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "4be9e9cc83c471e1", "ligne": 5097, "tableau": "p159-t172"}
-{"cellule": "96 96", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "67eceafd82ab28ad", "ligne": 5193, "tableau": "p161-t445"}
-{"cellule": "4 824 4 824", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "9334e3a83b26abdd", "ligne": 5097, "tableau": "p159-t172"}
-{"cellule": "11 11", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "9542f6bac8964080", "ligne": 5249, "tableau": "p163-t167"}
-{"cellule": "96 96", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "b941df344ad8c0ae", "ligne": 5193, "tableau": "p161-t445"}
-{"cellule": "7 959 7 959", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "c34fb66cd28afd36", "ligne": 8153, "tableau": "p250-t254"}
-{"cellule": "1 142 1 142", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "dce68f383181c57e", "ligne": 2555, "tableau": "p083-t343"}
-{"cellule": "48 232 48 232", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "e851065df44a77f7", "ligne": 2659, "tableau": "p086-t172"}
-{"cellule": "35 35", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "f49b7ce7a7f399c9", "ligne": 2723, "tableau": "p088-t463"}
-{"cellule": "10 605 829 205 1 862 178 514 156 498 577 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2027-pap-travail-et-emploi", "documents": ["plf-2027-pap-travail-et-emploi"], "id": "f1138722ac99535e", "ligne": 3788, "tableau": "p117-t314"}
+{"controle": "chevron-seul", "tableau": "p052-t314"}
+{"controle": "chevron-seul", "tableau": "p222-t314"}
+{"controle": "en-tete-repete", "tableau": "p056-t172"}
+{"controle": "en-tete-repete", "tableau": "p073-t172"}
+{"controle": "en-tete-repete", "tableau": "p111-t427"}
+{"controle": "en-tete-repete", "tableau": "p129-t172"}
+{"controle": "en-tete-repete", "tableau": "p136-t561"}
+{"controle": "en-tete-repete", "tableau": "p145-t172"}
+{"controle": "en-tete-repete", "tableau": "p179-t427"}
+{"controle": "en-tete-repete", "tableau": "p184-t213"}
+{"controle": "en-tete-repete", "tableau": "p186-t172"}
+{"controle": "en-tete-repete", "tableau": "p223-t213"}
+{"controle": "en-tete-repete", "tableau": "p226-t609"}
+{"controle": "en-tete-repete", "tableau": "p227-t353"}
+{"controle": "en-tete-repete", "tableau": "p227-t646"}
+{"controle": "en-tete-repete", "tableau": "p232-t172"}
+{"controle": "en-tete-repete", "tableau": "p233-t704"}
+{"controle": "en-tete-repete", "tableau": "p236-t522"}
+{"controle": "en-tete-repete", "tableau": "p240-t369"}
+{"controle": "en-tete-repete", "tableau": "p241-t696"}
+{"controle": "montant-en-double", "tableau": "p083-t343"}
+{"controle": "montant-en-double", "tableau": "p086-t172"}
+{"controle": "montant-en-double", "tableau": "p088-t463"}
+{"controle": "montant-en-double", "tableau": "p159-t172"}
+{"controle": "montant-en-double", "tableau": "p161-t445"}
+{"controle": "montant-en-double", "tableau": "p163-t167"}
+{"controle": "montant-en-double", "tableau": "p250-t254"}
+{"controle": "plusieurs-montants", "tableau": "p117-t314"}

@@ -1,7 +1,32 @@
-{"cellule": "26 26", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "3f7e3eb591f7ffee", "ligne": 1455, "tableau": "p052-t428"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "05593716f6e23feb", "ligne": 141, "page": 8, "paragraphes": 7}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "0d57d12cc8dcb6a2", "ligne": 1184, "texte": "### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "18313d0d16b7e15a", "ligne": 1833, "texte": "### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "18abcaf61ce28f3f", "ligne": 1606, "texte": "### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINIS"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "7e1a568e022aa1aa", "ligne": 931, "texte": "### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2015-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "b556b4516bb408bb", "ligne": 322, "texte": "### RADARS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR"}
+{"controle": "en-tete-repete", "tableau": "p021-t254"}
+{"controle": "en-tete-repete", "tableau": "p021-t404"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p022-t404"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t254"}
+{"controle": "en-tete-repete", "tableau": "p036-t380"}
+{"controle": "en-tete-repete", "tableau": "p037-t255"}
+{"controle": "en-tete-repete", "tableau": "p037-t380"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t170"}
+{"controle": "en-tete-repete", "tableau": "p046-t254"}
+{"controle": "en-tete-repete", "tableau": "p046-t380"}
+{"controle": "en-tete-repete", "tableau": "p047-t255"}
+{"controle": "en-tete-repete", "tableau": "p047-t380"}
+{"controle": "en-tete-repete", "tableau": "p049-t221"}
+{"controle": "en-tete-repete", "tableau": "p050-t170"}
+{"controle": "en-tete-repete", "tableau": "p055-t435"}
+{"controle": "en-tete-repete", "tableau": "p055-t625"}
+{"controle": "en-tete-repete", "tableau": "p062-t221"}
+{"controle": "en-tete-repete", "tableau": "p067-t254"}
+{"controle": "en-tete-repete", "tableau": "p067-t372"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t372"}
+{"controle": "en-tete-repete", "tableau": "p070-t221"}
+{"controle": "montant-en-double", "tableau": "p052-t428"}
+{"controle": "nombres-isoles", "page": 8}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 33}
+{"controle": "titre-ministre-colle", "page": 43}
+{"controle": "titre-ministre-colle", "page": 57}
+{"controle": "titre-ministre-colle", "page": 65}

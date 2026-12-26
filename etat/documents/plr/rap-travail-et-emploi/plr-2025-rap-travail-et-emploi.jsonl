@@ -1,21 +1,32 @@
-{"cellule": "89 89", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "58f24845bc32e7b0", "ligne": 6711, "tableau": "p192-t631"}
-{"cellule": "91 91", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "7644f5126e0aa7ee", "ligne": 6711, "tableau": "p192-t631"}
-{"cellule": "72 72", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "82b77fabce8f0db8", "ligne": 6569, "tableau": "p189-t203"}
-{"cellule": "72 72", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "91002d447e5e143b", "ligne": 6569, "tableau": "p189-t203"}
-{"cellule": "88 88", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "b5d95a414b15ad97", "ligne": 6711, "tableau": "p192-t631"}
-{"cellule": "71 71", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "f339e9af7ec11acc", "ligne": 6569, "tableau": "p189-t203"}
-{"cellule": "Total des AE consommées 607 174 999 109 081 264 0 2 059 389", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "0c5eae7410a02bfd", "ligne": 8818, "tableau": "p250-t175"}
-{"cellule": "Total des CP consommés 1 045 474 526 848 911 906 64 271 588 9 132 805", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "1004c09ac1d12127", "ligne": 8770, "tableau": "p249-t136"}
-{"cellule": "Total des AE prévues en LFI 1 068 978 088 842 388 886 6 194 925 3 250 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "2a7dce7c6a0ab249", "ligne": 8717, "tableau": "p248-t244"}
-{"cellule": "3 912 370 982 4 070 489 858 0 20 569 609 860 241 126 864 837 942 88 802 252 84 894 903 91 434 615 84 523 247 19 500 000 20 420 049 386 822 242 466 916 381 2 465 570 747 2 528 327 727", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "30e3bdf9cdada2f4", "ligne": 5930, "tableau": "p171-t167"}
-{"cellule": "3 912 370 982 4 070 489 858 20 569 609 860 241 126 864 837 942 88 802 252 84 894 903 91 434 615 84 523 247 19 500 000 20 420 049 386 822 242 466 916 381 2 465 570 747 2 528 327 727", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "37cbdac1ddcf13f8", "ligne": 5930, "tableau": "p171-t167"}
-{"cellule": "3 820 936 367 3 985 418 039 20 569 609 860 241 126 864 837 942 88 802 252 84 894 903 19 500 000 19 871 477 386 822 242 466 916 381 2 465 570 747 2 528 327 727", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "58e4a4316dc74d8b", "ligne": 5930, "tableau": "p171-t167"}
-{"cellule": "Total des CP consommés 607 174 999 109 751 198 0 1 727 954", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "5bf6faa293d57eb3", "ligne": 8861, "tableau": "p250-t669"}
-{"cellule": "Total des AE prévues en LFI 50 223 648 134 394 192", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "6122530413cf9ec0", "ligne": 7264, "tableau": "p210-t175"}
-{"cellule": "Total des AE consommées 48 962 028 123 595 589", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "6327f939c99378ad", "ligne": 7265, "tableau": "p210-t175"}
-{"cellule": "3 820 936 367 3 985 418 039 0 20 569 609 860 241 126 864 837 942 88 802 252 84 894 903 0 0 19 500 000 19 871 477 386 822 242 466 916 381 2 465 570 747 2 528 327 727", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "6b68253a3b7087fe", "ligne": 5930, "tableau": "p171-t167"}
-{"cellule": "Total des AE consommées 1 045 474 526 833 762 390 10 593 155 -58 925 119", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "6da224a85f58bd2b", "ligne": 8721, "tableau": "p248-t244"}
-{"cellule": "Total des AE consommées 1 766 640 118 3 002 223 11 039 972 658 247 772", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "7f95d19c3c6337dc", "ligne": 4274, "tableau": "p123-t616"}
-{"cellule": "Total des CP ouverts 1 079 189 446 955 661 481 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "9a0b0d7550d31b1e", "ligne": 8769, "tableau": "p249-t136"}
-{"cellule": "Total des CP prévus en LFI 1 068 978 088 864 332 567 66 023 015 3 250 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "9d09ba259c26eca1", "ligne": 8766, "tableau": "p249-t136"}
-{"cellule": "Total des AE ouvertes 1 079 189 446 872 141 201 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-travail-et-emploi", "documents": ["plr-2025-rap-travail-et-emploi"], "id": "c3cd2e4f4bb4d70b", "ligne": 8720, "tableau": "p248-t244"}
+{"controle": "en-tete-repete", "tableau": "p087-t219"}
+{"controle": "en-tete-repete", "tableau": "p087-t504"}
+{"controle": "en-tete-repete", "tableau": "p093-t424"}
+{"controle": "en-tete-repete", "tableau": "p094-t141"}
+{"controle": "en-tete-repete", "tableau": "p099-t219"}
+{"controle": "en-tete-repete", "tableau": "p099-t504"}
+{"controle": "en-tete-repete", "tableau": "p171-t167"}
+{"controle": "en-tete-repete", "tableau": "p185-t229"}
+{"controle": "en-tete-repete", "tableau": "p185-t514"}
+{"controle": "en-tete-repete", "tableau": "p188-t229"}
+{"controle": "en-tete-repete", "tableau": "p188-t514"}
+{"controle": "en-tete-repete", "tableau": "p191-t229"}
+{"controle": "en-tete-repete", "tableau": "p191-t514"}
+{"controle": "en-tete-repete", "tableau": "p195-t229"}
+{"controle": "en-tete-repete", "tableau": "p195-t514"}
+{"controle": "en-tete-repete", "tableau": "p235-t229"}
+{"controle": "en-tete-repete", "tableau": "p235-t514"}
+{"controle": "en-tete-repete", "tableau": "p288-t422"}
+{"controle": "en-tete-repete", "tableau": "p289-t155"}
+{"controle": "en-tete-repete", "tableau": "p308-t551"}
+{"controle": "en-tete-repete", "tableau": "p309-t141"}
+{"controle": "en-tete-repete", "tableau": "p314-t409"}
+{"controle": "en-tete-repete", "tableau": "p315-t141"}
+{"controle": "montant-en-double", "tableau": "p189-t203"}
+{"controle": "montant-en-double", "tableau": "p192-t631"}
+{"controle": "plusieurs-montants", "tableau": "p123-t616"}
+{"controle": "plusieurs-montants", "tableau": "p171-t167"}
+{"controle": "plusieurs-montants", "tableau": "p210-t175"}
+{"controle": "plusieurs-montants", "tableau": "p248-t244"}
+{"controle": "plusieurs-montants", "tableau": "p249-t136"}
+{"controle": "plusieurs-montants", "tableau": "p250-t175"}
+{"controle": "plusieurs-montants", "tableau": "p250-t669"}

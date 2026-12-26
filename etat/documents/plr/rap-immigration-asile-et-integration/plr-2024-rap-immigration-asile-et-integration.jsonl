@@ -1,6 +1,10 @@
-{"cellule": "Total des CP prévus en LFI 262 726 460 139 977 780 1 322 439 510", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "55ce69c6e8cddf5e", "ligne": 723, "tableau": "p026-t495"}
-{"cellule": "Total des CP prévus en LFI 256 442 819 10 000 000 154 770 711 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "ab3c677d97491a4f", "ligne": 2575, "tableau": "p074-t384"}
-{"cellule": "Total des AE prévues en LFI 321 011 177 10 000 000 100 400 188", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "ac51508a3046a6a9", "ligne": 2507, "tableau": "p073-t244"}
-{"cellule": "Total des CP prévus en LFI 320 958 734 10 000 000 100 400 188", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "cb70e267d58d815c", "ligne": 2529, "tableau": "p073-t495"}
-{"cellule": "Total des AE prévues en LFI 255 273 115 187 285 666 890 867 915", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "deb029cb13f726ac", "ligne": 701, "tableau": "p026-t244"}
-{"cellule": "Total des AE prévues en LFI 256 389 387 10 000 000 154 770 711 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-immigration-asile-et-integration", "documents": ["plr-2024-rap-immigration-asile-et-integration"], "id": "e2be683ecb0f7c31", "ligne": 2556, "tableau": "p074-t175"}
+{"controle": "en-tete-repete", "tableau": "p059-t229"}
+{"controle": "en-tete-repete", "tableau": "p059-t514"}
+{"controle": "en-tete-repete", "tableau": "p092-t451"}
+{"controle": "en-tete-repete", "tableau": "p093-t141"}
+{"controle": "plusieurs-montants", "tableau": "p026-t244"}
+{"controle": "plusieurs-montants", "tableau": "p026-t495"}
+{"controle": "plusieurs-montants", "tableau": "p073-t244"}
+{"controle": "plusieurs-montants", "tableau": "p073-t495"}
+{"controle": "plusieurs-montants", "tableau": "p074-t175"}
+{"controle": "plusieurs-montants", "tableau": "p074-t384"}

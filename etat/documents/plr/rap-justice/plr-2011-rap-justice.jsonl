@@ -1,6 +1,54 @@
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "7c42fa1ded9478ba", "ligne": 8838, "page": 248, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "930ef4bb145e4082", "ligne": 7313, "page": 206, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "ca8ee085193a5f0d", "ligne": 2345, "page": 68, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "dc1d890c9c1c033e", "ligne": 10449, "page": 296, "paragraphes": 5}
-{"cellule": "Crédits de paiement 178 001 758 177 845 963 ÉLÉMENTS DE LA DÉPENSE PAR NATURE", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "e953660ab19c253d", "ligne": 5725, "tableau": "p164-t284"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2011-rap-justice", "documents": ["plr-2011-rap-justice"], "id": "ebbf5275eacd8bab", "ligne": 5281, "tableau": "p153-t170"}
+{"controle": "chevron-seul", "tableau": "p055-t444"}
+{"controle": "chevron-seul", "tableau": "p062-t362"}
+{"controle": "chevron-seul", "tableau": "p145-t295"}
+{"controle": "chevron-seul", "tableau": "p151-t149"}
+{"controle": "chevron-seul", "tableau": "p202-t137"}
+{"controle": "chevron-seul", "tableau": "p292-t349"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t534"}
+{"controle": "en-tete-repete", "tableau": "p029-t377"}
+{"controle": "en-tete-repete", "tableau": "p033-t236"}
+{"controle": "en-tete-repete", "tableau": "p060-t135"}
+{"controle": "en-tete-repete", "tableau": "p063-t146"}
+{"controle": "en-tete-repete", "tableau": "p098-t385"}
+{"controle": "en-tete-repete", "tableau": "p098-t576"}
+{"controle": "en-tete-repete", "tableau": "p122-t255"}
+{"controle": "en-tete-repete", "tableau": "p122-t449"}
+{"controle": "en-tete-repete", "tableau": "p123-t377"}
+{"controle": "en-tete-repete", "tableau": "p127-t236"}
+{"controle": "en-tete-repete", "tableau": "p144-t330"}
+{"controle": "en-tete-repete", "tableau": "p144-t465"}
+{"controle": "en-tete-repete", "tableau": "p147-t113"}
+{"controle": "en-tete-repete", "tableau": "p168-t155"}
+{"controle": "en-tete-repete", "tableau": "p168-t346"}
+{"controle": "en-tete-repete", "tableau": "p180-t254"}
+{"controle": "en-tete-repete", "tableau": "p180-t528"}
+{"controle": "en-tete-repete", "tableau": "p181-t255"}
+{"controle": "en-tete-repete", "tableau": "p181-t481"}
+{"controle": "en-tete-repete", "tableau": "p182-t377"}
+{"controle": "en-tete-repete", "tableau": "p186-t236"}
+{"controle": "en-tete-repete", "tableau": "p201-t135"}
+{"controle": "en-tete-repete", "tableau": "p201-t480"}
+{"controle": "en-tete-repete", "tableau": "p231-t255"}
+{"controle": "en-tete-repete", "tableau": "p231-t464"}
+{"controle": "en-tete-repete", "tableau": "p232-t377"}
+{"controle": "en-tete-repete", "tableau": "p236-t342"}
+{"controle": "en-tete-repete", "tableau": "p237-t236"}
+{"controle": "en-tete-repete", "tableau": "p275-t231"}
+{"controle": "en-tete-repete", "tableau": "p275-t487"}
+{"controle": "en-tete-repete", "tableau": "p276-t377"}
+{"controle": "en-tete-repete", "tableau": "p280-t236"}
+{"controle": "en-tete-repete", "tableau": "p291-t391"}
+{"controle": "en-tete-repete", "tableau": "p291-t652"}
+{"controle": "en-tete-repete", "tableau": "p315-t155"}
+{"controle": "en-tete-repete", "tableau": "p315-t346"}
+{"controle": "en-tete-repete", "tableau": "p317-t197"}
+{"controle": "en-tete-repete", "tableau": "p317-t388"}
+{"controle": "en-tete-repete", "tableau": "p319-t593"}
+{"controle": "en-tete-repete", "tableau": "p320-t131"}
+{"controle": "nombres-isoles", "page": 206}
+{"controle": "nombres-isoles", "page": 248}
+{"controle": "nombres-isoles", "page": 296}
+{"controle": "nombres-isoles", "page": 68}
+{"controle": "plusieurs-montants", "tableau": "p164-t284"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p153-t170"}

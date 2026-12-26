@@ -1,8 +1,41 @@
-{"controle": "contradiction", "documents": ["plf-2025-pap-justice"], "id": "28258c01d9e4c3fa", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "cp", "programme": "p335", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-justice#p285-t385:r3c3"], "valeur": 5720822.0}, {"sources": ["plf-2025-pap-justice#p017-t239:r61c4", "plf-2025-pap-justice#p287-t254:r1c6"], "valeur": 5915249.0}]}
-{"controle": "contradiction", "documents": ["plf-2025-pap-justice"], "id": "399b2f832e928d7a", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "ae", "programme": "p335", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-justice#p285-t254:r3c3"], "valeur": 4638029.0}, {"sources": ["plf-2025-pap-justice#p017-t239:r61c1", "plf-2025-pap-justice#p287-t254:r1c3"], "valeur": 4832456.0}]}
-{"controle": "contradiction", "documents": ["plf-2025-pap-justice"], "id": "a1a8aec809f9e1ce", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "ae", "programme": "p335", "statut": "prevision", "titre": "t2", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-justice#p285-t254:r3c1"], "valeur": 3275506.0}, {"sources": ["plf-2025-pap-justice#p287-t254:r1c1"], "valeur": 3469933.0}]}
-{"controle": "contradiction", "documents": ["plf-2025-pap-justice"], "id": "d213d97e6e2f9d39", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "cp", "programme": "p335", "statut": "prevision", "titre": "t2", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-justice#p285-t385:r3c1"], "valeur": 3275506.0}, {"sources": ["plf-2025-pap-justice#p287-t254:r1c4"], "valeur": 3469933.0}]}
-{"cellule": "69 69", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2025-pap-justice", "documents": ["plf-2025-pap-justice"], "id": "205c35c1a0e9ee65", "ligne": 9850, "tableau": "p272-t391"}
-{"cellule": "69 69", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2025-pap-justice", "documents": ["plf-2025-pap-justice"], "id": "363095d3e0aceb48", "ligne": 9850, "tableau": "p272-t391"}
-{"cellule": "1 537 549 974 280 854 972 122 170 502 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-justice", "documents": ["plf-2025-pap-justice"], "id": "2d810a4a44ccd6aa", "ligne": 2287, "tableau": "p063-t413"}
-{"cellule": "458 655 402 223 536 072 48 364 862 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-justice", "documents": ["plf-2025-pap-justice"], "id": "be850b9f60a6d45e", "ligne": 9140, "tableau": "p253-t314"}
+{"controle": "chevron-seul", "tableau": "p118-t697"}
+{"controle": "chevron-seul", "tableau": "p153-t310"}
+{"controle": "chevron-seul", "tableau": "p153-t546"}
+{"controle": "chevron-seul", "tableau": "p154-t219"}
+{"controle": "chevron-seul", "tableau": "p154-t469"}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p017-t239", "plf-2025-pap-justice#p285-t254", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p017-t239", "plf-2025-pap-justice#p285-t385", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p285-t254", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p285-t385", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "en-tete-repete", "tableau": "p054-t636"}
+{"controle": "en-tete-repete", "tableau": "p064-t213"}
+{"controle": "en-tete-repete", "tableau": "p066-t473"}
+{"controle": "en-tete-repete", "tableau": "p067-t172"}
+{"controle": "en-tete-repete", "tableau": "p070-t172"}
+{"controle": "en-tete-repete", "tableau": "p071-t172"}
+{"controle": "en-tete-repete", "tableau": "p104-t697"}
+{"controle": "en-tete-repete", "tableau": "p119-t455"}
+{"controle": "en-tete-repete", "tableau": "p153-t310"}
+{"controle": "en-tete-repete", "tableau": "p153-t546"}
+{"controle": "en-tete-repete", "tableau": "p154-t219"}
+{"controle": "en-tete-repete", "tableau": "p154-t469"}
+{"controle": "en-tete-repete", "tableau": "p155-t198"}
+{"controle": "en-tete-repete", "tableau": "p175-t236"}
+{"controle": "en-tete-repete", "tableau": "p177-t402"}
+{"controle": "en-tete-repete", "tableau": "p194-t361"}
+{"controle": "en-tete-repete", "tableau": "p194-t682"}
+{"controle": "en-tete-repete", "tableau": "p195-t151"}
+{"controle": "en-tete-repete", "tableau": "p199-t213"}
+{"controle": "en-tete-repete", "tableau": "p202-t444"}
+{"controle": "en-tete-repete", "tableau": "p205-t428"}
+{"controle": "en-tete-repete", "tableau": "p230-t287"}
+{"controle": "en-tete-repete", "tableau": "p254-t213"}
+{"controle": "en-tete-repete", "tableau": "p255-t172"}
+{"controle": "en-tete-repete", "tableau": "p256-t172"}
+{"controle": "en-tete-repete", "tableau": "p259-t410"}
+{"controle": "en-tete-repete", "tableau": "p261-t172"}
+{"controle": "en-tete-repete", "tableau": "p289-t411"}
+{"controle": "en-tete-repete", "tableau": "p295-t213"}
+{"controle": "montant-en-double", "tableau": "p272-t391"}
+{"controle": "plusieurs-montants", "tableau": "p063-t413"}
+{"controle": "plusieurs-montants", "tableau": "p253-t314"}

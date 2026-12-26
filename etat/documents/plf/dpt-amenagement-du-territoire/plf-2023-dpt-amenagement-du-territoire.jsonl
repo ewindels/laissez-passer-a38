@@ -1,1 +1,6 @@
-{"cellule": "Montant Total maquetté 119 102 10 150 30 257 82 74 20 69 54 5 336 624 735 458 133 69 465 97 36 1 020 125 141 14 32 209 39 32 7 372 72 75 9 572 73 132 56 878 92 136 11 790 52 159 19 569 107 293 1 914 2", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-dpt-amenagement-du-territoire", "documents": ["plf-2023-dpt-amenagement-du-territoire"], "id": "1b5dcc6dbbb6ceb3", "ligne": 4435, "tableau": "p147-t114"}
+{"controle": "chevron-seul", "tableau": "p037-t206"}
+{"controle": "chevron-seul", "tableau": "p145-t587"}
+{"controle": "chevron-seul", "tableau": "p148-t136"}
+{"controle": "en-tete-repete", "tableau": "p020-t215"}
+{"controle": "en-tete-repete", "tableau": "p119-t140"}
+{"controle": "plusieurs-montants", "tableau": "p147-t114"}

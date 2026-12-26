@@ -1,4 +1,17 @@
-{"cellule": "115 000 000 340 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat", "documents": ["plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat"], "id": "3a4e5eed55ab7fc5", "ligne": 981, "tableau": "p040-t594"}
-{"cellule": "109 200 000 348 400 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat", "documents": ["plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat"], "id": "7261392d84953f93", "ligne": 980, "tableau": "p040-t594"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat", "documents": ["plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat"], "id": "28574c5d4efc137d", "ligne": 252, "texte": "### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat", "documents": ["plf-2013-pap-gestion-du-patrimoine-immobilier-de-l-etat"], "id": "89225117a197c254", "ligne": 592, "texte": "### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p041-t517"}
+{"controle": "chevron-seul", "tableau": "p041-t671"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t380"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t380"}
+{"controle": "en-tete-repete", "tableau": "p023-t221"}
+{"controle": "en-tete-repete", "tableau": "p024-t170"}
+{"controle": "en-tete-repete", "tableau": "p034-t254"}
+{"controle": "en-tete-repete", "tableau": "p034-t372"}
+{"controle": "en-tete-repete", "tableau": "p035-t255"}
+{"controle": "en-tete-repete", "tableau": "p035-t372"}
+{"controle": "en-tete-repete", "tableau": "p037-t221"}
+{"controle": "en-tete-repete", "tableau": "p038-t170"}
+{"controle": "plusieurs-montants", "tableau": "p040-t594"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 27}

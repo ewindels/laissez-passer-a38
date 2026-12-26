@@ -1,4 +1,12 @@
-{"cellule": "9 800 9 800", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-gestion-des-finances-publiques", "documents": ["plf-2019-pap-gestion-des-finances-publiques"], "id": "226dcfd45a564995", "ligne": 7031, "tableau": "p179-t138"}
-{"cellule": "111 087 809 111 087 809", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-gestion-des-finances-publiques", "documents": ["plf-2019-pap-gestion-des-finances-publiques"], "id": "33c078a465185007", "ligne": 6558, "tableau": "p163-t326"}
-{"cellule": "9 800 9 800", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-gestion-des-finances-publiques", "documents": ["plf-2019-pap-gestion-des-finances-publiques"], "id": "806f41d70f8c57e9", "ligne": 7031, "tableau": "p179-t138"}
-{"cellule": "111 087 809 111 087 809", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-gestion-des-finances-publiques", "documents": ["plf-2019-pap-gestion-des-finances-publiques"], "id": "c15d28b33e76d6a0", "ligne": 6558, "tableau": "p163-t326"}
+{"controle": "chevron-seul", "tableau": "p141-t564"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p041-t612"}
+{"controle": "en-tete-repete", "tableau": "p043-t389"}
+{"controle": "en-tete-repete", "tableau": "p096-t389"}
+{"controle": "en-tete-repete", "tableau": "p105-t586"}
+{"controle": "en-tete-repete", "tableau": "p145-t268"}
+{"controle": "en-tete-repete", "tableau": "p147-t389"}
+{"controle": "en-tete-repete", "tableau": "p152-t182"}
+{"controle": "en-tete-repete", "tableau": "p179-t376"}
+{"controle": "montant-en-double", "tableau": "p163-t326"}
+{"controle": "montant-en-double", "tableau": "p179-t138"}

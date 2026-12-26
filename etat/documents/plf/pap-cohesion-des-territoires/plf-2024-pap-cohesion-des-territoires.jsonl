@@ -1,2 +1,15 @@
-{"cellule": "29 29", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2024-pap-cohesion-des-territoires", "documents": ["plf-2024-pap-cohesion-des-territoires"], "id": "3499a06c2a559f77", "ligne": 4396, "tableau": "p140-t602"}
-{"cellule": "29 29", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2024-pap-cohesion-des-territoires", "documents": ["plf-2024-pap-cohesion-des-territoires"], "id": "efc0e12fc14d251e", "ligne": 4396, "tableau": "p140-t602"}
+{"controle": "chevron-seul", "tableau": "p204-t275"}
+{"controle": "en-tete-repete", "tableau": "p036-t446"}
+{"controle": "en-tete-repete", "tableau": "p036-t624"}
+{"controle": "en-tete-repete", "tableau": "p060-t446"}
+{"controle": "en-tete-repete", "tableau": "p096-t446"}
+{"controle": "en-tete-repete", "tableau": "p102-t151"}
+{"controle": "en-tete-repete", "tableau": "p102-t398"}
+{"controle": "en-tete-repete", "tableau": "p103-t151"}
+{"controle": "en-tete-repete", "tableau": "p156-t446"}
+{"controle": "en-tete-repete", "tableau": "p158-t437"}
+{"controle": "en-tete-repete", "tableau": "p159-t507"}
+{"controle": "en-tete-repete", "tableau": "p198-t446"}
+{"controle": "en-tete-repete", "tableau": "p199-t180"}
+{"controle": "en-tete-repete", "tableau": "p200-t179"}
+{"controle": "montant-en-double", "tableau": "p140-t602"}

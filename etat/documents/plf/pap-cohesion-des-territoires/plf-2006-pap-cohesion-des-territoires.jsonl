@@ -1,8 +1,39 @@
-{"cellule": "5 700 000 5 700 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "4deabda46886d57d", "ligne": 4544, "tableau": "p115-t292"}
-{"cellule": "5 700 000 5 700 000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "581020cfb88cbe0a", "ligne": 4544, "tableau": "p115-t292"}
-{"cellule": "480 000 000 385 000 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "21ec82569cf5ea27", "ligne": 4545, "tableau": "p115-t292"}
-{"cellule": "462 000 000 395 000 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "65bbb952124bfd53", "ligne": 4545, "tableau": "p115-t292"}
-{"actions": ["plf-2006-pap-cohesion-des-territoires#p084-t244:r2c5", "plf-2006-pap-cohesion-des-territoires#p084-t244:r3c5", "plf-2006-pap-cohesion-des-territoires#p084-t244:r6c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "0887af04f041380e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p135", "statut": "prevision", "unite": "euro"}, "somme": 213904200.0, "tableau": "p084-t244", "total": {"source": "plf-2006-pap-cohesion-des-territoires#p084-t244:r7c5", "valeur": 1216704200.0}}
-{"actions": ["plf-2006-pap-cohesion-des-territoires#p084-t421:r2c5", "plf-2006-pap-cohesion-des-territoires#p084-t421:r3c5", "plf-2006-pap-cohesion-des-territoires#p084-t421:r6c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "5c5956756dfa242b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p135", "statut": "prevision", "unite": "euro"}, "somme": 281489200.0, "tableau": "p084-t421", "total": {"source": "plf-2006-pap-cohesion-des-territoires#p084-t421:r7c5", "valeur": 1231589200.0}}
-{"actions": ["plf-2006-pap-cohesion-des-territoires#p084-t244:r2c4", "plf-2006-pap-cohesion-des-territoires#p084-t244:r3c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "af84362a23ae94bd", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p135", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 57000000.0, "tableau": "p084-t244", "total": {"source": "plf-2006-pap-cohesion-des-territoires#p084-t244:r7c4", "valeur": 1054000000.0}}
-{"actions": ["plf-2006-pap-cohesion-des-territoires#p084-t421:r2c4", "plf-2006-pap-cohesion-des-territoires#p084-t421:r3c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-cohesion-des-territoires", "documents": ["plf-2006-pap-cohesion-des-territoires"], "id": "fbebf9babe790c64", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p135", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 125000000.0, "tableau": "p084-t421", "total": {"source": "plf-2006-pap-cohesion-des-territoires#p084-t421:r7c4", "valeur": 1069300000.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t382"}
+{"controle": "en-tete-repete", "tableau": "p018-t107"}
+{"controle": "en-tete-repete", "tableau": "p020-t583"}
+{"controle": "en-tete-repete", "tableau": "p025-t263"}
+{"controle": "en-tete-repete", "tableau": "p026-t241"}
+{"controle": "en-tete-repete", "tableau": "p027-t455"}
+{"controle": "en-tete-repete", "tableau": "p030-t106"}
+{"controle": "en-tete-repete", "tableau": "p034-t244"}
+{"controle": "en-tete-repete", "tableau": "p034-t379"}
+{"controle": "en-tete-repete", "tableau": "p048-t510"}
+{"controle": "en-tete-repete", "tableau": "p049-t143"}
+{"controle": "en-tete-repete", "tableau": "p049-t328"}
+{"controle": "en-tete-repete", "tableau": "p056-t411"}
+{"controle": "en-tete-repete", "tableau": "p058-t108"}
+{"controle": "en-tete-repete", "tableau": "p060-t633"}
+{"controle": "en-tete-repete", "tableau": "p063-t106"}
+{"controle": "en-tete-repete", "tableau": "p066-t244"}
+{"controle": "en-tete-repete", "tableau": "p066-t374"}
+{"controle": "en-tete-repete", "tableau": "p072-t372"}
+{"controle": "en-tete-repete", "tableau": "p075-t436"}
+{"controle": "en-tete-repete", "tableau": "p077-t240"}
+{"controle": "en-tete-repete", "tableau": "p080-t395"}
+{"controle": "en-tete-repete", "tableau": "p082-t106"}
+{"controle": "en-tete-repete", "tableau": "p084-t244"}
+{"controle": "en-tete-repete", "tableau": "p084-t421"}
+{"controle": "en-tete-repete", "tableau": "p098-t536"}
+{"controle": "en-tete-repete", "tableau": "p103-t499"}
+{"controle": "en-tete-repete", "tableau": "p113-t257"}
+{"controle": "en-tete-repete", "tableau": "p114-t241"}
+{"controle": "en-tete-repete", "tableau": "p119-t106"}
+{"controle": "montant-en-double", "tableau": "p115-t292"}
+{"controle": "plusieurs-montants", "tableau": "p115-t292"}
+{"controle": "somme-des-actions", "tableau": "p084-t244"}
+{"controle": "somme-des-actions", "tableau": "p084-t421"}

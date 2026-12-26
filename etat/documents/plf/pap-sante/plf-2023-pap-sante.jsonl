@@ -1,1 +1,5 @@
-{"cellule": "1 930 400 000 1 930 400 000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2023-pap-sante", "documents": ["plf-2023-pap-sante"], "id": "9f72c9acae349ee6", "ligne": 412, "tableau": "p015-t250"}
+{"controle": "chevron-seul", "tableau": "p079-t312"}
+{"controle": "chevron-seul", "tableau": "p096-t305"}
+{"controle": "en-tete-repete", "tableau": "p031-t425"}
+{"controle": "en-tete-repete", "tableau": "p073-t425"}
+{"controle": "montant-en-double", "tableau": "p015-t250"}

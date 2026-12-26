@@ -1,4 +1,11 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "80af653141cd5adb", "ligne": 877, "tableau": "p041-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "ad50b954d920a933", "ligne": 533, "tableau": "p026-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "83a3b7f4c1e65da1", "ligne": 653, "texte": "### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2010-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "83b6a41c1836cc12", "ligne": 931, "texte": "### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p048-t401"}
+{"controle": "en-tete-repete", "tableau": "p050-t236"}
+{"controle": "en-tete-repete", "tableau": "p054-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p026-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t173"}
+{"controle": "titre-ministre-colle", "page": 31}
+{"controle": "titre-ministre-colle", "page": 45}

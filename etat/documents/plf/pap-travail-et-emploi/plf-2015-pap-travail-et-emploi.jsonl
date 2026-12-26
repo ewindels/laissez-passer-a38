@@ -1,19 +1,59 @@
-{"cellule": "94 94", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "0693131ea608bb6b", "ligne": 4236, "tableau": "p130-t428"}
-{"cellule": "15 15", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "1a1220dc2feafa9b", "ligne": 2091, "tableau": "p063-t428"}
-{"cellule": "20 20", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "3ea87ac4b9842f81", "ligne": 6899, "tableau": "p208-t428"}
-{"cellule": "22 22", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "3f0e34cb78e3205c", "ligne": 6904, "tableau": "p208-t428"}
-{"cellule": "3 219 3 219", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "519239468cd86e5d", "ligne": 2095, "tableau": "p063-t428"}
-{"cellule": "66 66", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "56003fe240f4e194", "ligne": 6899, "tableau": "p208-t428"}
-{"cellule": "87 87", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "59254f0759a18028", "ligne": 4236, "tableau": "p130-t428"}
-{"cellule": "3 219 3 219", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "62c0f3d80f099c36", "ligne": 2093, "tableau": "p063-t428"}
-{"cellule": "46 742 46 742", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "63e3b280afe7476d", "ligne": 2093, "tableau": "p063-t428"}
-{"cellule": "76 76", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "7cd1df223416c3d4", "ligne": 5281, "tableau": "p161-t453"}
-{"cellule": "15 15", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "97fa882e192ce63a", "ligne": 2091, "tableau": "p063-t428"}
-{"cellule": "2 680 2 680", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "d91f2295af5809cb", "ligne": 2095, "tableau": "p063-t428"}
-{"cellule": "2 680 2 680", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "db88c77e178c9ac8", "ligne": 2093, "tableau": "p063-t428"}
-{"cellule": "46 094 46 094", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "deda2668b2ef5d23", "ligne": 2093, "tableau": "p063-t428"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "21bc2cbde83dfe67", "ligne": 604, "page": 24, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "2aa2e5b4305e92ee", "ligne": 1037, "page": 33, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "7fe4fe9e6d82a8d3", "ligne": 3317, "page": 103, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "e0565cb270802df1", "ligne": 683, "page": 25, "paragraphes": 10}
-{"controle": "tableau-une-colonne", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "8dcecb8a3737416c", "ligne": 3491, "tableau": "p108-t130"}
+{"controle": "chevron-seul", "tableau": "p031-t342"}
+{"controle": "chevron-seul", "tableau": "p063-t428"}
+{"controle": "chevron-seul", "tableau": "p099-t342"}
+{"controle": "chevron-seul", "tableau": "p130-t428"}
+{"controle": "chevron-seul", "tableau": "p152-t342"}
+{"controle": "chevron-seul", "tableau": "p161-t453"}
+{"controle": "chevron-seul", "tableau": "p161-t637"}
+{"controle": "chevron-seul", "tableau": "p192-t325"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p012-t257"}
+{"controle": "en-tete-repete", "tableau": "p028-t254"}
+{"controle": "en-tete-repete", "tableau": "p028-t499"}
+{"controle": "en-tete-repete", "tableau": "p029-t255"}
+{"controle": "en-tete-repete", "tableau": "p029-t499"}
+{"controle": "en-tete-repete", "tableau": "p031-t342"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p059-t376"}
+{"controle": "en-tete-repete", "tableau": "p067-t450"}
+{"controle": "en-tete-repete", "tableau": "p067-t640"}
+{"controle": "en-tete-repete", "tableau": "p070-t451"}
+{"controle": "en-tete-repete", "tableau": "p070-t641"}
+{"controle": "en-tete-repete", "tableau": "p073-t358"}
+{"controle": "en-tete-repete", "tableau": "p073-t548"}
+{"controle": "en-tete-repete", "tableau": "p094-t254"}
+{"controle": "en-tete-repete", "tableau": "p095-t254"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p097-t254"}
+{"controle": "en-tete-repete", "tableau": "p099-t342"}
+{"controle": "en-tete-repete", "tableau": "p102-t221"}
+{"controle": "en-tete-repete", "tableau": "p132-t155"}
+{"controle": "en-tete-repete", "tableau": "p132-t345"}
+{"controle": "en-tete-repete", "tableau": "p149-t254"}
+{"controle": "en-tete-repete", "tableau": "p149-t438"}
+{"controle": "en-tete-repete", "tableau": "p150-t255"}
+{"controle": "en-tete-repete", "tableau": "p150-t438"}
+{"controle": "en-tete-repete", "tableau": "p152-t342"}
+{"controle": "en-tete-repete", "tableau": "p154-t221"}
+{"controle": "en-tete-repete", "tableau": "p164-t648"}
+{"controle": "en-tete-repete", "tableau": "p165-t157"}
+{"controle": "en-tete-repete", "tableau": "p184-t254"}
+{"controle": "en-tete-repete", "tableau": "p185-t254"}
+{"controle": "en-tete-repete", "tableau": "p186-t255"}
+{"controle": "en-tete-repete", "tableau": "p186-t515"}
+{"controle": "en-tete-repete", "tableau": "p188-t221"}
+{"controle": "en-tete-repete", "tableau": "p191-t529"}
+{"controle": "en-tete-repete", "tableau": "p196-t170"}
+{"controle": "en-tete-repete", "tableau": "p211-t305"}
+{"controle": "en-tete-repete", "tableau": "p211-t496"}
+{"controle": "en-tete-repete", "tableau": "p213-t442"}
+{"controle": "en-tete-repete", "tableau": "p213-t632"}
+{"controle": "montant-en-double", "tableau": "p063-t428"}
+{"controle": "montant-en-double", "tableau": "p130-t428"}
+{"controle": "montant-en-double", "tableau": "p161-t453"}
+{"controle": "montant-en-double", "tableau": "p208-t428"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "tableau-une-colonne", "tableau": "p108-t130"}

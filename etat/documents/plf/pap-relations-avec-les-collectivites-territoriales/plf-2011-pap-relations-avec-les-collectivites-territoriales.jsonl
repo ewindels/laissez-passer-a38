@@ -1,7 +1,34 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "10cc19f0b1628945", "ligne": 561, "tableau": "p029-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "5950c4d6ddca3a16", "ligne": 1164, "tableau": "p060-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "b65f2841b3c574c6", "ligne": 901, "tableau": "p046-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "eeceb9d6de872756", "ligne": 1713, "tableau": "p080-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "1d343fb52769acce", "ligne": 695, "texte": "### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "f3da75505de4ad4d", "ligne": 249, "texte": "### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2011-pap-relations-avec-les-collectivites-territoriales"], "id": "faf34403439ae802", "ligne": 1000, "texte": "### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
+{"controle": "en-tete-repete", "tableau": "p009-t137"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t400"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t401"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t254"}
+{"controle": "en-tete-repete", "tableau": "p039-t400"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t401"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p045-t221"}
+{"controle": "en-tete-repete", "tableau": "p053-t254"}
+{"controle": "en-tete-repete", "tableau": "p053-t380"}
+{"controle": "en-tete-repete", "tableau": "p054-t255"}
+{"controle": "en-tete-repete", "tableau": "p054-t380"}
+{"controle": "en-tete-repete", "tableau": "p059-t221"}
+{"controle": "en-tete-repete", "tableau": "p067-t254"}
+{"controle": "en-tete-repete", "tableau": "p067-t434"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t434"}
+{"controle": "en-tete-repete", "tableau": "p070-t236"}
+{"controle": "en-tete-repete", "tableau": "p078-t221"}
+{"controle": "en-tete-repete", "tableau": "p100-t701"}
+{"controle": "suivi-cp-en-grille", "tableau": "p029-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p046-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p060-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p080-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 37}
+{"controle": "titre-ministre-colle", "page": 51}

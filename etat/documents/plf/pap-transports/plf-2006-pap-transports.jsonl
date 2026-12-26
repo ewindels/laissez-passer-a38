@@ -1,30 +1,71 @@
-{"cellule": "135 979 197 135 979 197", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "0d53d0ffad68f499", "ligne": 8862, "tableau": "p209-t094"}
-{"cellule": "137 610 947 137 610 947", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "0d9264f39676882c", "ligne": 8862, "tableau": "p209-t094"}
-{"cellule": "17 772 580 17 772 580", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "24d0927d8bc00e46", "ligne": 8865, "tableau": "p209-t094"}
-{"cellule": "17 561 838 17 561 838", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "387f564dda9d07b6", "ligne": 8864, "tableau": "p209-t094"}
-{"cellule": "17 772 580 17 772 580", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "61df714193a15da3", "ligne": 8864, "tableau": "p209-t094"}
-{"cellule": "17 561 838 17 561 838", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "77cf5bcdfd46f88d", "ligne": 8865, "tableau": "p209-t094"}
-{"cellule": "137 610 947 137 610 947", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "7f9ba9c0010a1e02", "ligne": 8861, "tableau": "p209-t094"}
-{"cellule": "135 979 197 135 979 197", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "ddc79ca8d5b76170", "ligne": 8861, "tableau": "p209-t094"}
-{"actions": ["plf-2006-pap-transports#p126-t244:r0c3", "plf-2006-pap-transports#p126-t244:r4c3", "plf-2006-pap-transports#p126-t244:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "0581db2afc8ab72d", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p205", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 21076400.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-transports#p126-t244:r6c3", "valeur": 24762400.0}}
-{"actions": ["plf-2006-pap-transports#p160-t244:r2c6", "plf-2006-pap-transports#p160-t244:r3c6", "plf-2006-pap-transports#p160-t244:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "1cd5699f2e33f999", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p225", "statut": "prevision", "unite": "euro"}, "somme": 91686294.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-transports#p160-t244:r7c6", "valeur": 146004563.0}}
-{"actions": ["plf-2006-pap-transports#p126-t413:r0c3", "plf-2006-pap-transports#p126-t413:r4c3", "plf-2006-pap-transports#p126-t413:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "26cff814ff609b05", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p205", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 21076400.0, "tableau": "p126-t413", "total": {"source": "plf-2006-pap-transports#p126-t413:r6c3", "valeur": 24762400.0}}
-{"actions": ["plf-2006-pap-transports#p126-t244:r0c4", "plf-2006-pap-transports#p126-t244:r4c4", "plf-2006-pap-transports#p126-t244:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "39ca443ac49d1a5c", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p205", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 19681000.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-transports#p126-t244:r6c4", "valeur": 20595000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t244:r2c3", "plf-2006-pap-transports#p160-t244:r3c3", "plf-2006-pap-transports#p160-t244:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "3a1d1456bc5751df", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p225", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 11490000.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-transports#p160-t244:r7c3", "valeur": 29500000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t421:r2c2", "plf-2006-pap-transports#p160-t421:r3c2", "plf-2006-pap-transports#p160-t421:r4c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "405a611f89a68fb5", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p225", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 28076294.0, "tableau": "p160-t421", "total": {"source": "plf-2006-pap-transports#p160-t421:r7c2", "valeur": 54404563.0}}
-{"actions": ["plf-2006-pap-transports#p126-t244:r0c5", "plf-2006-pap-transports#p126-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "51f91dfa9b20fc52", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p205", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 75273000.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-transports#p126-t244:r6c5", "valeur": 81176000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t421:r2c3", "plf-2006-pap-transports#p160-t421:r3c3", "plf-2006-pap-transports#p160-t421:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "5a929d0199b775b4", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p225", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 10350000.0, "tableau": "p160-t421", "total": {"source": "plf-2006-pap-transports#p160-t421:r7c3", "valeur": 28360000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t421:r2c5", "plf-2006-pap-transports#p160-t421:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "60251e2bd4160745", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p225", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 56560000.0, "tableau": "p160-t421", "total": {"source": "plf-2006-pap-transports#p160-t421:r7c5", "valeur": 58200000.0}}
-{"actions": ["plf-2006-pap-transports#p126-t413:r0c4", "plf-2006-pap-transports#p126-t413:r4c4", "plf-2006-pap-transports#p126-t413:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "7444372ee4f27bba", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p205", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 20585000.0, "tableau": "p126-t413", "total": {"source": "plf-2006-pap-transports#p126-t413:r6c4", "valeur": 21495000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t244:r2c5", "plf-2006-pap-transports#p160-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "82468385bddf6351", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p225", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 36960000.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-transports#p160-t244:r7c5", "valeur": 38600000.0}}
-{"actions": ["plf-2006-pap-transports#p126-t413:r0c6", "plf-2006-pap-transports#p126-t413:r3c6", "plf-2006-pap-transports#p126-t413:r4c6", "plf-2006-pap-transports#p126-t413:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "9d86522be5d931f5", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p205", "statut": "prevision", "unite": "euro"}, "somme": 132348400.0, "tableau": "p126-t413", "total": {"source": "plf-2006-pap-transports#p126-t413:r6c6", "valeur": 142847400.0}}
-{"actions": ["plf-2006-pap-transports#p160-t421:r2c4", "plf-2006-pap-transports#p160-t421:r3c4", "plf-2006-pap-transports#p160-t421:r4c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "a6144f2e1bacfe5c", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p225", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 15550000.0, "tableau": "p160-t421", "total": {"source": "plf-2006-pap-transports#p160-t421:r7c4", "valeur": 24790000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t244:r2c2", "plf-2006-pap-transports#p160-t244:r3c2", "plf-2006-pap-transports#p160-t244:r4c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "aa893e25853d21df", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p225", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 28076294.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-transports#p160-t244:r7c2", "valeur": 54404563.0}}
-{"actions": ["plf-2006-pap-transports#p007-t153:r38c6", "plf-2006-pap-transports#p007-t153:r39c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "ac39ea131c9849dc", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p217", "statut": "prevision", "unite": "euro"}, "somme": 5700000.0, "tableau": "p007-t153", "total": {"source": "plf-2006-pap-transports#p007-t153:r36c6", "valeur": 3837371892.0}}
-{"actions": ["plf-2006-pap-transports#p126-t244:r0c6", "plf-2006-pap-transports#p126-t244:r3c6", "plf-2006-pap-transports#p126-t244:r4c6", "plf-2006-pap-transports#p126-t244:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "b36546747d7193e4", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p205", "statut": "prevision", "unite": "euro"}, "somme": 131444400.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-transports#p126-t244:r6c6", "valeur": 141947400.0}}
-{"actions": ["plf-2006-pap-transports#p126-t413:r0c5", "plf-2006-pap-transports#p126-t413:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "bfd68a821d2e84c4", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p205", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 75273000.0, "tableau": "p126-t413", "total": {"source": "plf-2006-pap-transports#p126-t413:r6c5", "valeur": 81176000.0}}
-{"actions": ["plf-2006-pap-transports#p007-t153:r38c3", "plf-2006-pap-transports#p007-t153:r39c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "bfe1b851c8b3e006", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p217", "statut": "prevision", "unite": "euro"}, "somme": 5700000.0, "tableau": "p007-t153", "total": {"source": "plf-2006-pap-transports#p007-t153:r36c3", "valeur": 3843631892.0}}
-{"actions": ["plf-2006-pap-transports#p007-t153:r38c5", "plf-2006-pap-transports#p007-t153:r39c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "d36d59876b2465b9", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "cp", "programme": "p217", "statut": "prevision", "unite": "euro"}, "somme": 8373930.0, "tableau": "p007-t153", "total": {"source": "plf-2006-pap-transports#p007-t153:r36c5", "valeur": 3735868949.0}}
-{"actions": ["plf-2006-pap-transports#p160-t244:r2c4", "plf-2006-pap-transports#p160-t244:r3c4", "plf-2006-pap-transports#p160-t244:r4c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "d5a5fa0553b07efe", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p225", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 15160000.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-transports#p160-t244:r7c4", "valeur": 23500000.0}}
-{"actions": ["plf-2006-pap-transports#p160-t421:r2c6", "plf-2006-pap-transports#p160-t421:r3c6", "plf-2006-pap-transports#p160-t421:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "db8003dcf0ef3c8d", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p225", "statut": "prevision", "unite": "euro"}, "somme": 110536294.0, "tableau": "p160-t421", "total": {"source": "plf-2006-pap-transports#p160-t421:r7c6", "valeur": 165754563.0}}
-{"actions": ["plf-2006-pap-transports#p007-t153:r38c2", "plf-2006-pap-transports#p007-t153:r39c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-transports", "documents": ["plf-2006-pap-transports"], "id": "de024db4728dc688", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p217", "statut": "prevision", "unite": "euro"}, "somme": 8373930.0, "tableau": "p007-t153", "total": {"source": "plf-2006-pap-transports#p007-t153:r36c2", "valeur": 3743049746.0}}
+{"controle": "chevron-seul", "tableau": "p009-t154"}
+{"controle": "chevron-seul", "tableau": "p060-t115"}
+{"controle": "chevron-seul", "tableau": "p148-t396"}
+{"controle": "chevron-seul", "tableau": "p214-t244"}
+{"controle": "chevron-seul", "tableau": "p216-t101"}
+{"controle": "chevron-seul", "tableau": "p217-t174"}
+{"controle": "chevron-seul", "tableau": "p219-t101"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p009-t154"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p012-t395"}
+{"controle": "en-tete-repete", "tableau": "p020-t518"}
+{"controle": "en-tete-repete", "tableau": "p023-t206"}
+{"controle": "en-tete-repete", "tableau": "p025-t635"}
+{"controle": "en-tete-repete", "tableau": "p028-t612"}
+{"controle": "en-tete-repete", "tableau": "p032-t078"}
+{"controle": "en-tete-repete", "tableau": "p032-t415"}
+{"controle": "en-tete-repete", "tableau": "p033-t078"}
+{"controle": "en-tete-repete", "tableau": "p033-t244"}
+{"controle": "en-tete-repete", "tableau": "p035-t534"}
+{"controle": "en-tete-repete", "tableau": "p037-t130"}
+{"controle": "en-tete-repete", "tableau": "p040-t244"}
+{"controle": "en-tete-repete", "tableau": "p040-t438"}
+{"controle": "en-tete-repete", "tableau": "p052-t563"}
+{"controle": "en-tete-repete", "tableau": "p054-t594"}
+{"controle": "en-tete-repete", "tableau": "p063-t268"}
+{"controle": "en-tete-repete", "tableau": "p065-t130"}
+{"controle": "en-tete-repete", "tableau": "p068-t244"}
+{"controle": "en-tete-repete", "tableau": "p068-t459"}
+{"controle": "en-tete-repete", "tableau": "p082-t322"}
+{"controle": "en-tete-repete", "tableau": "p082-t596"}
+{"controle": "en-tete-repete", "tableau": "p091-t122"}
+{"controle": "en-tete-repete", "tableau": "p105-t501"}
+{"controle": "en-tete-repete", "tableau": "p106-t241"}
+{"controle": "en-tete-repete", "tableau": "p109-t535"}
+{"controle": "en-tete-repete", "tableau": "p112-t106"}
+{"controle": "en-tete-repete", "tableau": "p116-t244"}
+{"controle": "en-tete-repete", "tableau": "p116-t366"}
+{"controle": "en-tete-repete", "tableau": "p124-t160"}
+{"controle": "en-tete-repete", "tableau": "p126-t244"}
+{"controle": "en-tete-repete", "tableau": "p126-t413"}
+{"controle": "en-tete-repete", "tableau": "p146-t475"}
+{"controle": "en-tete-repete", "tableau": "p147-t571"}
+{"controle": "en-tete-repete", "tableau": "p149-t291"}
+{"controle": "en-tete-repete", "tableau": "p155-t125"}
+{"controle": "en-tete-repete", "tableau": "p157-t106"}
+{"controle": "en-tete-repete", "tableau": "p160-t244"}
+{"controle": "en-tete-repete", "tableau": "p160-t421"}
+{"controle": "en-tete-repete", "tableau": "p175-t117"}
+{"controle": "en-tete-repete", "tableau": "p179-t255"}
+{"controle": "en-tete-repete", "tableau": "p186-t125"}
+{"controle": "en-tete-repete", "tableau": "p188-t130"}
+{"controle": "en-tete-repete", "tableau": "p192-t244"}
+{"controle": "en-tete-repete", "tableau": "p192-t382"}
+{"controle": "en-tete-repete", "tableau": "p206-t241"}
+{"controle": "en-tete-repete", "tableau": "p207-t241"}
+{"controle": "en-tete-repete", "tableau": "p212-t130"}
+{"controle": "en-tete-repete", "tableau": "p214-t244"}
+{"controle": "en-tete-repete", "tableau": "p216-t101"}
+{"controle": "en-tete-repete", "tableau": "p217-t174"}
+{"controle": "en-tete-repete", "tableau": "p219-t101"}
+{"controle": "en-tete-repete", "tableau": "p241-t122"}
+{"controle": "en-tete-repete", "tableau": "p269-t125"}
+{"controle": "en-tete-repete", "tableau": "p273-t078"}
+{"controle": "montant-en-double", "tableau": "p209-t094"}
+{"controle": "somme-des-actions", "tableau": "p007-t153"}
+{"controle": "somme-des-actions", "tableau": "p126-t244"}
+{"controle": "somme-des-actions", "tableau": "p126-t413"}
+{"controle": "somme-des-actions", "tableau": "p160-t244"}
+{"controle": "somme-des-actions", "tableau": "p160-t421"}

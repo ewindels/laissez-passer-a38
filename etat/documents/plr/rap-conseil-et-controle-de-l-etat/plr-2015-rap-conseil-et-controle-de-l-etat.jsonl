@@ -1,2 +1,7 @@
-{"cellule": "185,8 185,8", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2015-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2015-rap-conseil-et-controle-de-l-etat"], "id": "59747311767f6026", "ligne": 3833, "tableau": "p101-t178"}
-{"cellule": "65 65", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2015-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2015-rap-conseil-et-controle-de-l-etat"], "id": "7a76b2722bb0a146", "ligne": 2897, "tableau": "p077-t269"}
+{"controle": "en-tete-repete", "tableau": "p043-t418"}
+{"controle": "en-tete-repete", "tableau": "p046-t561"}
+{"controle": "en-tete-repete", "tableau": "p077-t269"}
+{"controle": "en-tete-repete", "tableau": "p110-t195"}
+{"controle": "en-tete-repete", "tableau": "p129-t354"}
+{"controle": "montant-en-double", "tableau": "p077-t269"}
+{"controle": "montant-en-double", "tableau": "p101-t178"}

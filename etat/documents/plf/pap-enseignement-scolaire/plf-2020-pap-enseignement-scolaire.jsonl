@@ -1,12 +1,27 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "439bb91eaa256a6f", "ligne": 15101, "texte": "Socle Exécution 2019 retraitée 727,44 Prévision Exécution 2019 hors CAS Pensions 729,64 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : -2,20 -"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "4e8e58e52ef81359", "ligne": 4973, "texte": "Socle Exécution 2019 retraitée 22 185,98 Prévision Exécution 2019 hors CAS Pensions 22 146,51 Impact des mesures de transfert et de périmètre 2019-2020 -7,59 Débasage de dépenses au profil atypique : "}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "b5fde28fcbb1c6ec", "ligne": 7585, "texte": "Socle Exécution 2019 retraitée 2 167,13 Prévision Exécution 2019 hors CAS Pensions 2 162,25 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 4,8"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "db95456192aef995", "ligne": 12357, "texte": "Socle Exécution 2019 retraitée 1 162,88 Prévision Exécution 2019 hors CAS Pensions 1 147,90 Impact des mesures de transfert et de périmètre 2019-2020 9,84 Débasage de dépenses au profil atypique : 5,1"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "ea7a9db3b1f57157", "ligne": 2066, "texte": "Socle Exécution 2019 retraitée 14 379,24 Prévision Exécution 2019 hors CAS Pensions 14 344,64 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 3"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "fcb649ebf9eb3e54", "ligne": 9802, "texte": "Socle Exécution 2019 retraitée 6 749,44 Prévision Exécution 2019 hors CAS Pensions 6 740,58 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 8,8"}
-{"cellule": "361 188 298 233 155 279 233 120 279 35 000 128 033 019", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "01872b79b033ec30", "ligne": 15086, "tableau": "p390-t171"}
-{"cellule": "599 452 907 460 674 992 460 674 992 138 777 915", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "01d87107ae2280be", "ligne": 12283, "tableau": "p321-t136"}
-{"cellule": "587 610 606 448 671 535 448 671 535 138 939 071", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "a02a2e5b6768240b", "ligne": 12283, "tableau": "p321-t136"}
-{"cellule": "365 714 139 232 494 632 232 461 632 33 000 133 219 507", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "bcf071aa92500882", "ligne": 15086, "tableau": "p390-t171"}
-{"cellule": "949 197 311 572 849 771 572 849 771 376 347 540", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "ca67c5ce717f2c8a", "ligne": 7500, "tableau": "p198-t392"}
-{"cellule": "972 525 811 562 200 272 562 200 272 410 325 539", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-enseignement-scolaire", "documents": ["plf-2020-pap-enseignement-scolaire"], "id": "cb60843b66fe25f6", "ligne": 7500, "tableau": "p198-t392"}
+{"controle": "chevron-seul", "tableau": "p041-t168"}
+{"controle": "chevron-seul", "tableau": "p042-t350"}
+{"controle": "chevron-seul", "tableau": "p067-t473"}
+{"controle": "chevron-seul", "tableau": "p081-t607"}
+{"controle": "chevron-seul", "tableau": "p140-t510"}
+{"controle": "chevron-seul", "tableau": "p143-t581"}
+{"controle": "chevron-seul", "tableau": "p147-t420"}
+{"controle": "chevron-seul", "tableau": "p266-t421"}
+{"controle": "chevron-seul", "tableau": "p269-t154"}
+{"controle": "chevron-seul", "tableau": "p271-t496"}
+{"controle": "chevron-seul", "tableau": "p273-t262"}
+{"controle": "chevron-seul", "tableau": "p330-t214"}
+{"controle": "en-tete-repete", "tableau": "p125-t425"}
+{"controle": "en-tete-repete", "tableau": "p194-t425"}
+{"controle": "en-tete-repete", "tableau": "p194-t601"}
+{"controle": "en-tete-repete", "tableau": "p273-t262"}
+{"controle": "en-tete-repete", "tableau": "p277-t142"}
+{"controle": "en-tete-repete", "tableau": "p386-t425"}
+{"controle": "masse-salariale-en-texte", "page": 135}
+{"controle": "masse-salariale-en-texte", "page": 200}
+{"controle": "masse-salariale-en-texte", "page": 258}
+{"controle": "masse-salariale-en-texte", "page": 322}
+{"controle": "masse-salariale-en-texte", "page": 390}
+{"controle": "masse-salariale-en-texte", "page": 62}
+{"controle": "plusieurs-montants", "tableau": "p198-t392"}
+{"controle": "plusieurs-montants", "tableau": "p321-t136"}
+{"controle": "plusieurs-montants", "tableau": "p390-t171"}

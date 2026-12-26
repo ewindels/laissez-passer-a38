@@ -1,7 +1,32 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "4ef162124828a8ab", "ligne": 493, "tableau": "p028-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "593316560cd5a586", "ligne": 832, "tableau": "p044-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "9a3a8d616a37ab74", "ligne": 1102, "tableau": "p058-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "ef0d75d790777de0", "ligne": 1665, "tableau": "p079-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "531eb6ecc87274fa", "ligne": 641, "texte": "### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "a670050447abd420", "ligne": 939, "texte": "### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2009-pap-relations-avec-les-collectivites-territoriales"], "id": "e09ee9c5a67e2949", "ligne": 231, "texte": "### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
+{"controle": "en-tete-repete", "tableau": "p012-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t400"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t401"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p037-t400"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p038-t401"}
+{"controle": "en-tete-repete", "tableau": "p040-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "en-tete-repete", "tableau": "p051-t254"}
+{"controle": "en-tete-repete", "tableau": "p051-t380"}
+{"controle": "en-tete-repete", "tableau": "p052-t255"}
+{"controle": "en-tete-repete", "tableau": "p052-t380"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p065-t254"}
+{"controle": "en-tete-repete", "tableau": "p065-t434"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t434"}
+{"controle": "en-tete-repete", "tableau": "p068-t342"}
+{"controle": "en-tete-repete", "tableau": "p069-t236"}
+{"controle": "en-tete-repete", "tableau": "p077-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p028-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p044-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p058-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p079-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 35}
+{"controle": "titre-ministre-colle", "page": 49}

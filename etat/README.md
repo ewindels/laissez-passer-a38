@@ -5,10 +5,15 @@ l'atelier (`a38md.etat`), jamais à la main, et se met à jour dans chaque *pull
 
 - `resume.md` : les points par famille de tableaux, et les anomalies par détecteur.
 - `documents/<chemin du document>.jsonl` : les anomalies d'un document, au même chemin que le document dans
-  `documents/`. Une ligne par anomalie, triée par détecteur et par `id`. Une anomalie qui touche deux documents
-  (une contradiction) est dans les deux fichiers, avec le même `id`. Un document sans anomalie n'a pas de fichier.
+  `documents/`. Un document sans anomalie n'a pas de fichier.
 
-L'`id` d'une anomalie est stable : il ne dépend que du détecteur et de ce qu'elle désigne (pour une ligne de texte, son contenu, pas son numéro). Les points eux-mêmes
+Une ligne par anomalie, triée, et rien que ce qu'il faut pour la retrouver : son détecteur (`controle`) et son lieu.
+Le lieu est un `tableau` (`p042-t122`) ou une `page` ; une contradiction nomme ses `tableaux`
+(`plf-2026-vm-t1#p028-t129`), et s'écrit dans le fichier de chacun de leurs documents. `hors-vocabulaire` donne
+en plus le `tag` qui manque. Un détecteur donne une anomalie par tableau ou par page, quel que soit le nombre de
+cas : le lieu suffit pour aller voir. Le reste se retrouve en relançant le détecteur.
+
+Les points eux-mêmes
 ne sont pas ici : chaque valeur d'un tableau, avec ses tags (`referentiels/vocabulaires/`).
 
 ## État ou issue
@@ -37,7 +42,9 @@ resserre le détecteur, et sa *pull request* montre les anomalies qu'il perd.
 | `plusieurs-montants` | sur le texte de tous les documents : une cellule dont une suite de chiffres groupés dépasse 10^15, ce qu'aucun montant n'atteint, même en milliers d'euros : plusieurs montants, ou une rangée entière, lus dans une seule cellule (le document) | 50 sur 50 (26 décembre 2026) : 32 confirmés sur le PDF (les montants y sont séparés), les autres lisibles sans doute (un libellé et plusieurs montants) |
 | `tableau-une-colonne` | sur le texte de tous les documents : un tableau d'une seule colonne dont au moins deux cellules portent trois nombres ou plus : un graphique ou un tableau lu en une colonne (le document) | 50 sur 50 relus (26 décembre 2026) |
 | `titre-numero` | dans les textes de l'Assemblée : un titre fait d'un seul numéro (1 à 3 chiffres), le numéro d'alinéa imprimé en marge (le document) | 50 sur 50 relus avec la ligne qui suit (26 décembre 2026) |
-| `nombres-isoles` | sur le texte de tous les documents : une page qui a trois paragraphes ou plus faits d'un seul nombre, hors tableau : le texte d'un graphique (axes, valeurs), des numéros d'alinéa, ou un tableau lu en paragraphes. Une anomalie par page (le document) | 50 pages sur 50 relues : texte qui ne se lit pas (26 décembre 2026) |
+| `nombres-isoles` | sur le texte de tous les documents : une page qui a trois paragraphes ou plus faits d'un seul nombre, hors tableau : le texte d'un graphique (axes, valeurs), des numéros d'alinéa, ou un tableau lu en paragraphes (le document) | 50 pages sur 50 relues : texte qui ne se lit pas (26 décembre 2026) |
+| `en-tete-repete` | deux colonnes d'un tableau ont le même en-tête : une rangée d'en-tête restée dans le corps, ou une cellule fusionnée qui couvre des colonnes sans les nommer (le document) | exacte par construction : deux colonnes ne peuvent pas avoir le même chemin |
+| `chevron-seul` | une rangée dont la première cellule n'est qu'une marque de niveau « › » : une ligne de suite prise pour une sous-rangée, ou une cellule fusionnée en hauteur, qui se répète (`docs/format.md`, section 5.5) (le document) | exacte par construction |
 | `suivi-cp-en-grille` | dans les PAP et RAP : le formulaire « Suivi des crédits de paiement » lu en grille, avec une rangée de codes « (3) \| (4) \| (5) » ; il s'écrit une rangée par case (le document) | exacte par construction (forme décidée) |
 | `suivi-cp-bandeau-fondu` | dans les RAP : le bandeau « AUTORISATIONS D'ENGAGEMENT » du même formulaire fondu dans le premier libellé (le document) | exacte par construction |
 | `masse-salariale-en-texte` | dans les PAP : le haut du tableau des facteurs d'évolution de la masse salariale lu en paragraphe (« Socle Exécution 2019 retraitée 278,28 … ») (le document) | exacte par construction |

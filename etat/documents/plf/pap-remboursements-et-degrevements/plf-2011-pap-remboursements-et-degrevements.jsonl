@@ -1,6 +1,15 @@
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "38f44a4e120008f7", "ligne": 648, "page": 30, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "6f9a584fcddeba9c", "ligne": 1158, "page": 51, "paragraphes": 9}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "c68ae81133d4aed4", "ligne": 537, "tableau": "p026-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "d3909304cc62258b", "ligne": 1040, "tableau": "p048-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "3638fa422f727d1d", "ligne": 133, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-remboursements-et-degrevements", "documents": ["plf-2011-pap-remboursements-et-degrevements"], "id": "cf4f133e0d61283e", "ligne": 765, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
+{"controle": "en-tete-repete", "tableau": "p008-t244"}
+{"controle": "en-tete-repete", "tableau": "p013-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t236"}
+{"controle": "en-tete-repete", "tableau": "p047-t221"}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "suivi-cp-en-grille", "tableau": "p026-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p048-t173"}
+{"controle": "titre-ministre-colle", "page": 11}
+{"controle": "titre-ministre-colle", "page": 35}

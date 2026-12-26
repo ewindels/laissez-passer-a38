@@ -1,14 +1,25 @@
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "3f3b49a72903962a", "ligne": 546, "page": 23, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "a7e34bc738fc3192", "ligne": 753, "page": 32, "paragraphes": 29}
-{"cellule": "Au 30/06/202 0 774 170 3 100 264 226 0 590 14 94 251 331 401 700 340", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "3dc1bc39166a233b", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Fin 2015 800 200 3 100 350 0 24 590 88 84 321 314 401 700 400", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "46781384089aaaba", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "117 105 489 151 497 129 212 15", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "46d7f1da5f51a492", "ligne": 3824, "tableau": "p135-t113"}
-{"cellule": "Au 30/06/202 2 734 210 3 100 264 226 0 590 14 94 251 265 401 700 336", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "5d9b20921cae2141", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Fin 2014 800 200 3 100 365 0 60 350 138 84 321 314 401 425 300", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "9c901233fed2bed8", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Mi 2016 800 200 3 100 155 195 24 590 88 84 321 314 401 700 400", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "9ccbb0893aea03df", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Au 30/06/201 9 800 170 3 108 264 226 0 590 14 94 321 331 401 700 340", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "9ec341530d94a8c9", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "au 01/01/201 7 800 170 3 108 192 226 0 590 14 94 321 314 401 700 340", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "c91adb8a5a5eb1d5", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Au 01/01/201 8 800 170 3 108 243 226 0 590 14 94 321 314 401 700 340", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "d0b1208c37c08efd", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Au 30/06/202 3 734 210 3 100 264 226 0 590 14 94 251 265 401 700 336", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "d299347dca3e8294", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "Au 30/06/202 1 774 170 3 100 264 226 0 590 14 94 251 331 401 700 336", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "d515597429bb7ef5", "ligne": 897, "tableau": "p034-t137"}
-{"cellule": "LFI 2014 800 200 3 100 365 0 150 400 150 100 335 330 410 425 300", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-investissements-d-avenir", "documents": ["plf-2025-jaune-investissements-d-avenir"], "id": "d9ae4920ddbacea4", "ligne": 897, "tableau": "p034-t137"}
+{"controle": "chevron-seul", "tableau": "p049-t236"}
+{"controle": "chevron-seul", "tableau": "p103-t170"}
+{"controle": "chevron-seul", "tableau": "p170-t397"}
+{"controle": "chevron-seul", "tableau": "p183-t158"}
+{"controle": "en-tete-repete", "tableau": "p020-t113"}
+{"controle": "en-tete-repete", "tableau": "p033-t137"}
+{"controle": "en-tete-repete", "tableau": "p037-t133"}
+{"controle": "en-tete-repete", "tableau": "p041-t113"}
+{"controle": "en-tete-repete", "tableau": "p049-t236"}
+{"controle": "en-tete-repete", "tableau": "p112-t437"}
+{"controle": "en-tete-repete", "tableau": "p119-t566"}
+{"controle": "en-tete-repete", "tableau": "p123-t725"}
+{"controle": "en-tete-repete", "tableau": "p130-t449"}
+{"controle": "en-tete-repete", "tableau": "p133-t592"}
+{"controle": "en-tete-repete", "tableau": "p134-t480"}
+{"controle": "en-tete-repete", "tableau": "p135-t694"}
+{"controle": "en-tete-repete", "tableau": "p138-t133"}
+{"controle": "en-tete-repete", "tableau": "p139-t516"}
+{"controle": "en-tete-repete", "tableau": "p153-t721"}
+{"controle": "en-tete-repete", "tableau": "p154-t263"}
+{"controle": "en-tete-repete", "tableau": "p199-t113"}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "plusieurs-montants", "tableau": "p034-t137"}
+{"controle": "plusieurs-montants", "tableau": "p135-t113"}

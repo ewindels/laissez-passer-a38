@@ -1,16 +1,65 @@
-{"cellule": "54 54", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "330060073b9592b9", "ligne": 11536, "tableau": "p318-t184"}
-{"cellule": "43 43", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "d6cfb861d0c84d92", "ligne": 11536, "tableau": "p318-t184"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "34391352faa884bf", "ligne": 932, "page": 34, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "7b4ba3b0c57bde8a", "ligne": 13168, "page": 360, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "962d428bea9dbb02", "ligne": 2864, "page": 88, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "970b6b8a9f325bcb", "ligne": 4146, "page": 122, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "c2fcb815c0fc7677", "ligne": 10556, "page": 292, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "c5f285517be5894d", "ligne": 210, "page": 13, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "f34735a51658b352", "ligne": 6152, "page": 174, "paragraphes": 3}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "1c54e872032d2905", "ligne": 8497, "tableau": "p233-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "48696d969f13c7a1", "ligne": 1933, "tableau": "p059-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "09ac73aad69e5467", "ligne": 5164, "texte": "### VIE DE L’ÉLÈVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "79a30b0c005062f0", "ligne": 6984, "texte": "### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "847dc88f953c38a7", "ligne": 637, "texte": "### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "87148041e29f4eff", "ligne": 2451, "texte": "### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VINCENT PEILLON, MINISTRE DE L’ÉDUCATION NATIONALE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-enseignement-scolaire", "documents": ["plr-2013-rap-enseignement-scolaire"], "id": "b67e7547e644fe6a", "ligne": 12417, "texte": "### ENSEIGNEMENT TECHNIQUE AGRICOLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT"}
+{"controle": "chevron-seul", "tableau": "p108-t518"}
+{"controle": "chevron-seul", "tableau": "p116-t113"}
+{"controle": "chevron-seul", "tableau": "p170-t113"}
+{"controle": "chevron-seul", "tableau": "p229-t113"}
+{"controle": "chevron-seul", "tableau": "p288-t113"}
+{"controle": "chevron-seul", "tableau": "p302-t565"}
+{"controle": "en-tete-repete", "tableau": "p044-t255"}
+{"controle": "en-tete-repete", "tableau": "p044-t534"}
+{"controle": "en-tete-repete", "tableau": "p045-t377"}
+{"controle": "en-tete-repete", "tableau": "p054-t135"}
+{"controle": "en-tete-repete", "tableau": "p061-t207"}
+{"controle": "en-tete-repete", "tableau": "p063-t461"}
+{"controle": "en-tete-repete", "tableau": "p065-t323"}
+{"controle": "en-tete-repete", "tableau": "p102-t255"}
+{"controle": "en-tete-repete", "tableau": "p103-t254"}
+{"controle": "en-tete-repete", "tableau": "p104-t377"}
+{"controle": "en-tete-repete", "tableau": "p108-t342"}
+{"controle": "en-tete-repete", "tableau": "p108-t518"}
+{"controle": "en-tete-repete", "tableau": "p115-t389"}
+{"controle": "en-tete-repete", "tableau": "p133-t361"}
+{"controle": "en-tete-repete", "tableau": "p159-t255"}
+{"controle": "en-tete-repete", "tableau": "p159-t516"}
+{"controle": "en-tete-repete", "tableau": "p160-t377"}
+{"controle": "en-tete-repete", "tableau": "p164-t342"}
+{"controle": "en-tete-repete", "tableau": "p164-t510"}
+{"controle": "en-tete-repete", "tableau": "p169-t365"}
+{"controle": "en-tete-repete", "tableau": "p218-t255"}
+{"controle": "en-tete-repete", "tableau": "p219-t254"}
+{"controle": "en-tete-repete", "tableau": "p220-t377"}
+{"controle": "en-tete-repete", "tableau": "p228-t352"}
+{"controle": "en-tete-repete", "tableau": "p276-t255"}
+{"controle": "en-tete-repete", "tableau": "p277-t254"}
+{"controle": "en-tete-repete", "tableau": "p278-t377"}
+{"controle": "en-tete-repete", "tableau": "p287-t377"}
+{"controle": "en-tete-repete", "tableau": "p320-t458"}
+{"controle": "en-tete-repete", "tableau": "p320-t649"}
+{"controle": "en-tete-repete", "tableau": "p323-t155"}
+{"controle": "en-tete-repete", "tableau": "p323-t346"}
+{"controle": "en-tete-repete", "tableau": "p325-t446"}
+{"controle": "en-tete-repete", "tableau": "p325-t637"}
+{"controle": "en-tete-repete", "tableau": "p328-t155"}
+{"controle": "en-tete-repete", "tableau": "p328-t346"}
+{"controle": "en-tete-repete", "tableau": "p331-t155"}
+{"controle": "en-tete-repete", "tableau": "p331-t346"}
+{"controle": "en-tete-repete", "tableau": "p348-t255"}
+{"controle": "en-tete-repete", "tableau": "p348-t493"}
+{"controle": "en-tete-repete", "tableau": "p349-t377"}
+{"controle": "en-tete-repete", "tableau": "p352-t342"}
+{"controle": "en-tete-repete", "tableau": "p356-t364"}
+{"controle": "en-tete-repete", "tableau": "p371-t163"}
+{"controle": "montant-en-double", "tableau": "p318-t184"}
+{"controle": "nombres-isoles", "page": 122}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 174}
+{"controle": "nombres-isoles", "page": 292}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 360}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p059-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p233-t170"}
+{"controle": "titre-ministre-colle", "page": 145}
+{"controle": "titre-ministre-colle", "page": 195}
+{"controle": "titre-ministre-colle", "page": 23}
+{"controle": "titre-ministre-colle", "page": 339}
+{"controle": "titre-ministre-colle", "page": 73}

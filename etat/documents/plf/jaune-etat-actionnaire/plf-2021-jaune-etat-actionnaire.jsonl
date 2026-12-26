@@ -1,21 +1,18 @@
-{"cellule": "25,68 % 25,68 %", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "5a208bbe51f0cd55", "ligne": 988, "tableau": "p035-t355"}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "3e8050c982eec4ab", "ligne": 1037, "page": 37, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "4bc80286f585e490", "ligne": 1465, "page": 45, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "6dc245912fcf640e", "ligne": 160, "page": 11, "paragraphes": 11}
-{"cellule": "2016 › Énergie 319 797 335 248 355 793 366 903 › Engie (ex-GDF Suez) 152 175 151 480 158 505 170 475 › Eramet 12 777 12 590 12 705 13 097 › EDF 154 845 152 033 165 790 164 727", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "04415593a9287504", "ligne": 4442, "tableau": "p138-t240"}
-{"cellule": "Transports 417 858 433 189 440 054 445 113", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "12cc45cf5241d103", "ligne": 4452, "tableau": "p138-t240"}
-{"cellule": "Énergie 319 797 335 248 355 793 366 903 › Engie (ex-GDF Suez) 152 175 151 480 158 505 170 475 › Eramet 12 777 12 590 12 705 13 097 › EDF 154 845 152 033 165 790 164 727", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "1d4a981e7988bb5f", "ligne": 4442, "tableau": "p138-t240"}
-{"cellule": "Rémunération des dirigeants des entreprises à participation publique au titre du mandat social pour l’année 2020 Variable Total Fixe (montant (montant maximal) maximal) 350 000 100 000 450 000", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "1e4b0437dd9a68ab", "ligne": 4084, "tableau": "p127-t270"}
-{"cellule": "Rémunération des dirigeants des entreprises à participation publique au titre du mandat social pour l’année 2020 Variable Total Fixe (montant (montant maximal) maximal) 350 000 100 000 450 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "24df28bea55e2610", "ligne": 4084, "tableau": "p127-t270"}
-{"cellule": "Rémunération des dirigeants des entreprises à participation publique au titre du mandat social pour l’année 2020 Variable Total Fixe (montant (montant maximal) maximal) 350 000 100 000 450 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "2a87627495d36770", "ligne": 4053, "tableau": "p126-t270"}
-{"cellule": "2019 › Énergie 319 797 335 248 355 793 366 903 › Engie (ex-GDF Suez) 152 175 151 480 158 505 170 475 › Eramet 12 777 12 590 12 705 13 097 › EDF 154 845 152 033 165 790 164 727", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "33fe126fc2f136e5", "ligne": 4442, "tableau": "p138-t240"}
-{"cellule": "Groupe SNCF 269 885 271 090 272 721 276 350", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "45ff3f79c9d610b3", "ligne": 4456, "tableau": "p138-t240"}
-{"cellule": "Orange 155 202 151 556 150 711 146 768", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "5ddcf72d5296b9ac", "ligne": 4450, "tableau": "p138-t240"}
-{"cellule": "Airbus 133 782 129 442 133 671 134 931", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "745a5d208baa63ec", "ligne": 4458, "tableau": "p138-t240"}
-{"cellule": "Rémunération des dirigeants des entreprises à participation publique au titre du mandat social pour l’année 2020 Variable Total Fixe (montant (montant maximal) maximal) 350 000 100 000 450 000", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "98a599b8e5ed57ca", "ligne": 4053, "tableau": "p126-t270"}
-{"cellule": "La Poste 251 249 253 219 251 219 249 304", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "9f7cb114301c0524", "ligne": 4449, "tableau": "p138-t240"}
-{"cellule": "2017 › Énergie 319 797 335 248 355 793 366 903 › Engie (ex-GDF Suez) 152 175 151 480 158 505 170 475 › Eramet 12 777 12 590 12 705 13 097 › EDF 154 845 152 033 165 790 164 727", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "a0579adfff22f697", "ligne": 4442, "tableau": "p138-t240"}
-{"cellule": "Services et Finance 420 818 419 212 416 110 410 285", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "c27ef9d54966bea9", "ligne": 4447, "tableau": "p138-t240"}
-{"cellule": "2018 › Énergie 319 797 335 248 355 793 366 903 › Engie (ex-GDF Suez) 152 175 151 480 158 505 170 475 › Eramet 12 777 12 590 12 705 13 097 › EDF 154 845 152 033 165 790 164 727", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "dccd16525c89365d", "ligne": 4442, "tableau": "p138-t240"}
-{"cellule": "Industrie 408 638 454 087 496 604 514 978", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "e570795bd674d2bb", "ligne": 4457, "tableau": "p138-t240"}
-{"cellule": "Renault 124 849 181 344 183 002 179 565", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-etat-actionnaire", "documents": ["plf-2021-jaune-etat-actionnaire"], "id": "f48e267e4719ddf5", "ligne": 4461, "tableau": "p138-t240"}
+{"controle": "chevron-seul", "tableau": "p011-t250"}
+{"controle": "chevron-seul", "tableau": "p110-t133"}
+{"controle": "chevron-seul", "tableau": "p115-t133"}
+{"controle": "chevron-seul", "tableau": "p116-t133"}
+{"controle": "chevron-seul", "tableau": "p128-t294"}
+{"controle": "chevron-seul", "tableau": "p129-t126"}
+{"controle": "en-tete-repete", "tableau": "p035-t355"}
+{"controle": "en-tete-repete", "tableau": "p037-t526"}
+{"controle": "en-tete-repete", "tableau": "p039-t466"}
+{"controle": "en-tete-repete", "tableau": "p126-t270"}
+{"controle": "en-tete-repete", "tableau": "p127-t270"}
+{"controle": "montant-en-double", "tableau": "p035-t355"}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "plusieurs-montants", "tableau": "p126-t270"}
+{"controle": "plusieurs-montants", "tableau": "p127-t270"}
+{"controle": "plusieurs-montants", "tableau": "p138-t240"}

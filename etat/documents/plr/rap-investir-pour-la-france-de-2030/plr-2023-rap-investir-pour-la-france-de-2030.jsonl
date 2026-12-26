@@ -1,9 +1,6 @@
-{"cellule": "Total des CP consommés 350 000 000 465 000 000 31 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "04c6e6e529ecf87d", "ligne": 1448, "tableau": "p048-t476"}
-{"cellule": "Total des CP consommés 270 000 000 133 000 000 65 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "06d17bb94185833a", "ligne": 2041, "tableau": "p067-t136"}
-{"cellule": "Total des CP prévus en LFI 350 000 000 465 000 000 31 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "1fe1745810942e3b", "ligne": 1447, "tableau": "p048-t476"}
-{"cellule": "Total des CP consommés 1 500 000 000 643 128 199", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "475cd9e506031028", "ligne": 3461, "tableau": "p112-t473"}
-{"cellule": "Total des CP consommés 600 000 000 755 821 863", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "73827ceac4373f9e", "ligne": 3500, "tableau": "p113-t362"}
-{"cellule": "Total des CP prévus en LFI 1 500 000 000 733 128 199", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "7ef6d4d8524aba32", "ligne": 3457, "tableau": "p112-t473"}
-{"cellule": "Total des CP prévus en LFI 270 000 000 103 000 000 45 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "8937abcc63c18d39", "ligne": 2040, "tableau": "p067-t136"}
-{"cellule": "Total des CP prévus en LFI 600 000 000 815 821 863", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "cbd1280790d32e39", "ligne": 3499, "tableau": "p113-t362"}
-{"cellule": "Total des AE consommées 1 505 000 000 372 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-investir-pour-la-france-de-2030", "documents": ["plr-2023-rap-investir-pour-la-france-de-2030"], "id": "cbf1ff83750d4073", "ligne": 3441, "tableau": "p112-t244"}
+{"controle": "chevron-seul", "tableau": "p095-t140"}
+{"controle": "plusieurs-montants", "tableau": "p048-t476"}
+{"controle": "plusieurs-montants", "tableau": "p067-t136"}
+{"controle": "plusieurs-montants", "tableau": "p112-t244"}
+{"controle": "plusieurs-montants", "tableau": "p112-t473"}
+{"controle": "plusieurs-montants", "tableau": "p113-t362"}

@@ -1,18 +1,20 @@
-{"codes": ["U+F0B7"], "controle": "caractere-prive", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "9efb106f4c81b315", "ligne": 1799, "texte": "[^71]: 71 La taxe doit être payée par tout exploitant d'une installation soumise à autorisation ayant l'une des activités suivantes : stockage, traitement thermique ou transfert de déchets non dangere"}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "0090006ee95b9f76", "ligne": 1591, "page": 52, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "45403e286223401a", "ligne": 1811, "page": 57, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "55a1c80da3a6c8ab", "ligne": 1045, "page": 35, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "5d470aa3942dedcd", "ligne": 2302, "page": 69, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "83bdb658e6a5cb29", "ligne": 1987, "page": 62, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "8488d52fa1f0566a", "ligne": 2364, "page": 70, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "b0764033fadcdd6d", "ligne": 765, "page": 28, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "bd9347df6f98577f", "ligne": 1843, "page": 58, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "d696d65886ddeb81", "ligne": 2589, "page": 75, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "d89802fc880b93ae", "ligne": 2238, "page": 68, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "e42d8a5a7543da6b", "ligne": 1318, "page": 45, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "e6d5ac899373a6ba", "ligne": 2176, "page": 67, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "e75ac907bdaace50", "ligne": 699, "page": 27, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "f3a5dea3bbcaa454", "ligne": 1109, "page": 37, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "f73486f734279339", "ligne": 911, "page": 33, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "f7c3944fb4b41517", "ligne": 1503, "page": 50, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "cpo-2019-fiscalite-environnementale-rp1", "documents": ["cpo-2019-fiscalite-environnementale-rp1"], "id": "fb95a4468b142aec", "ligne": 1079, "page": 36, "paragraphes": 8}
+{"controle": "caractere-prive", "page": 56}
+{"controle": "chevron-seul", "tableau": "p083-t097"}
+{"controle": "chevron-seul", "tableau": "p087-t088"}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 50}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 58}
+{"controle": "nombres-isoles", "page": 62}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 68}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "nombres-isoles", "page": 75}

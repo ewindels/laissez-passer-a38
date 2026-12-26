@@ -1,2 +1,2 @@
-{"cellule": "923 703 824 923 703 824", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-sante", "documents": ["plf-2018-pap-sante"], "id": "9662a62f8aea5fe4", "ligne": 2814, "tableau": "p086-t634"}
-{"cellule": "923 703 824 923 703 824", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-sante", "documents": ["plf-2018-pap-sante"], "id": "bf0de499fd7523ba", "ligne": 2814, "tableau": "p086-t634"}
+{"controle": "chevron-seul", "tableau": "p063-t130"}
+{"controle": "montant-en-double", "tableau": "p086-t634"}

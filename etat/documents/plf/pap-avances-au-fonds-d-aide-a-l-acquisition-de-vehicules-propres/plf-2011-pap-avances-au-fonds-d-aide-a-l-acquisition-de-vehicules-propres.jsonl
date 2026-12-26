@@ -1,3 +1,6 @@
-{"cellule": "12 000 000 12 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres"], "id": "2f5b3d4622e53ea0", "ligne": 709, "tableau": "p040-t239"}
-{"cellule": "12 000 000 12 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres"], "id": "7069da49e7647453", "ligne": 709, "tableau": "p040-t239"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres", "documents": ["plf-2011-pap-avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres"], "id": "53479e9070615e3c", "ligne": 430, "tableau": "p026-t173"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p035-t236"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "montant-en-double", "tableau": "p040-t239"}
+{"controle": "suivi-cp-en-grille", "tableau": "p026-t173"}

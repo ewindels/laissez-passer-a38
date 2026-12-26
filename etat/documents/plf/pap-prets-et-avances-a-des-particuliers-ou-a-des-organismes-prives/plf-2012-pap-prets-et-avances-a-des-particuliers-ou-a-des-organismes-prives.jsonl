@@ -1,8 +1,15 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "0ca41a844ca83f24", "ligne": 1364, "tableau": "p066-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "135fc6ee3d2bf69d", "ligne": 1115, "tableau": "p053-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "a512fd039c4bf382", "ligne": 517, "tableau": "p025-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "f9ab875c2a70fdae", "ligne": 846, "tableau": "p040-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "3ea6056fcb3670e2", "ligne": 598, "texte": "### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "4704ba0579b7920a", "ligne": 1188, "texte": "### PRÊTS ET AVANCES AU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "52217e55eefe3dde", "ligne": 267, "texte": "### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2012-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "81ea9448c0e1560c", "ligne": 906, "texte": "### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p053-t173"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p052-t221"}
+{"controle": "en-tete-repete", "tableau": "p062-t236"}
+{"controle": "en-tete-repete", "tableau": "p065-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p040-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p053-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p066-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 29}
+{"controle": "titre-ministre-colle", "page": 43}
+{"controle": "titre-ministre-colle", "page": 57}

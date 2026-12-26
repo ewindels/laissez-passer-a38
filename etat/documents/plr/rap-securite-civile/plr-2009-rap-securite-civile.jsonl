@@ -1,9 +1,27 @@
-{"cellule": "-240 710 -240 710", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "bddff066da5eccc6", "ligne": 2773, "tableau": "p083-t358"}
-{"cellule": "112 900 799 112 900 799", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "bfc1b5a43c9ad60b", "ligne": 2773, "tableau": "p083-t358"}
-{"cellule": "17 310 916 17 310 916", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "cb343afe872bc2dc", "ligne": 2779, "tableau": "p083-t358-x309"}
-{"cellule": "192 110 142 168 780 616", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "0e530c074d012216", "ligne": 2773, "tableau": "p083-t358"}
-{"cellule": "166 040 287 142 710 761", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "26efdcb87bb8ba19", "ligne": 2779, "tableau": "p083-t358-x309"}
-{"cellule": "27 389 849 6 045 132 504 038 535 758 34 474 778", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "485588cbe4849cfd", "ligne": 1300, "tableau": "p043-t597"}
-{"cellule": "304 770 231 281 440 705", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "51c379cc0b6fb5d2", "ligne": 2773, "tableau": "p083-t358"}
-{"cellule": "183 351 203 160 021 677", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "7c4840edf3a37b8d", "ligne": 2779, "tableau": "p083-t358-x309"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "b62407d7dc67a857", "ligne": 1286, "tableau": "p043-t184"}
+{"controle": "chevron-seul", "tableau": "p024-t342"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t470"}
+{"controle": "en-tete-repete", "tableau": "p020-t377"}
+{"controle": "en-tete-repete", "tableau": "p024-t342"}
+{"controle": "en-tete-repete", "tableau": "p025-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t446"}
+{"controle": "en-tete-repete", "tableau": "p031-t168"}
+{"controle": "en-tete-repete", "tableau": "p036-t135"}
+{"controle": "en-tete-repete", "tableau": "p038-t113"}
+{"controle": "en-tete-repete", "tableau": "p038-t300"}
+{"controle": "en-tete-repete", "tableau": "p043-t597"}
+{"controle": "en-tete-repete", "tableau": "p063-t255"}
+{"controle": "en-tete-repete", "tableau": "p063-t444"}
+{"controle": "en-tete-repete", "tableau": "p064-t377"}
+{"controle": "en-tete-repete", "tableau": "p068-t342"}
+{"controle": "en-tete-repete", "tableau": "p069-t236"}
+{"controle": "en-tete-repete", "tableau": "p077-t135"}
+{"controle": "en-tete-repete", "tableau": "p078-t669"}
+{"controle": "en-tete-repete", "tableau": "p096-t256"}
+{"controle": "en-tete-repete", "tableau": "p096-t430"}
+{"controle": "montant-en-double", "tableau": "p083-t358"}
+{"controle": "montant-en-double", "tableau": "p083-t358-x309"}
+{"controle": "plusieurs-montants", "tableau": "p043-t597"}
+{"controle": "plusieurs-montants", "tableau": "p083-t358"}
+{"controle": "plusieurs-montants", "tableau": "p083-t358-x309"}
+{"controle": "suivi-cp-en-grille", "tableau": "p043-t184"}

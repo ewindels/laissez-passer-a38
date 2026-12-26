@@ -1,4 +1,15 @@
-{"cellule": "0,00 0,00", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2020-neb-investir-pour-la-france-de-2030", "documents": ["cour-des-comptes-2020-neb-investir-pour-la-france-de-2030"], "id": "21e93a2e156fd344", "ligne": 597, "tableau": "p034-t182"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-investir-pour-la-france-de-2030", "documents": ["cour-des-comptes-2020-neb-investir-pour-la-france-de-2030"], "id": "1404221cf8f0c698", "ligne": 1179, "page": 68, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-investir-pour-la-france-de-2030", "documents": ["cour-des-comptes-2020-neb-investir-pour-la-france-de-2030"], "id": "821368f0c08ec3d9", "ligne": 726, "page": 42, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-investir-pour-la-france-de-2030", "documents": ["cour-des-comptes-2020-neb-investir-pour-la-france-de-2030"], "id": "b09bc0bf31a4e94b", "ligne": 760, "page": 43, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p014-t215"}
+{"controle": "chevron-seul", "tableau": "p082-t252"}
+{"controle": "chevron-seul", "tableau": "p089-t166"}
+{"controle": "chevron-seul", "tableau": "p095-t208"}
+{"controle": "chevron-seul", "tableau": "p111-t205"}
+{"controle": "chevron-seul", "tableau": "p122-t166"}
+{"controle": "en-tete-repete", "tableau": "p082-t252"}
+{"controle": "en-tete-repete", "tableau": "p120-t165"}
+{"controle": "en-tete-repete", "tableau": "p122-t166"}
+{"controle": "en-tete-repete", "tableau": "p123-t165"}
+{"controle": "en-tete-repete", "tableau": "p135-t234"}
+{"controle": "montant-en-double", "tableau": "p034-t182"}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 68}

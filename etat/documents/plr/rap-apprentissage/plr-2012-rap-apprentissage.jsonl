@@ -1,5 +1,16 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-apprentissage", "documents": ["plr-2012-rap-apprentissage"], "id": "af9524993b99d4e7", "ligne": 1262, "page": 44, "paragraphes": 4}
-{"cellule": "575 000 000 560 098 301", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2012-rap-apprentissage", "documents": ["plr-2012-rap-apprentissage"], "id": "5c27ea3b688bc3c7", "ligne": 150, "tableau": "p009-t242"}
-{"cellule": "575 000 000 653 471 771", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-apprentissage", "documents": ["plr-2012-rap-apprentissage"], "id": "da6b0975579b960c", "ligne": 150, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-apprentissage", "documents": ["plr-2012-rap-apprentissage"], "id": "10604a91b1c84f33", "ligne": 396, "tableau": "p021-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-apprentissage", "documents": ["plr-2012-rap-apprentissage"], "id": "5becd41cdccdf811", "ligne": 802, "tableau": "p031-t170"}
+{"controle": "chevron-seul", "tableau": "p018-t255"}
+{"controle": "chevron-seul", "tableau": "p018-t395"}
+{"controle": "chevron-seul", "tableau": "p027-t255"}
+{"controle": "chevron-seul", "tableau": "p027-t401"}
+{"controle": "chevron-seul", "tableau": "p040-t255"}
+{"controle": "chevron-seul", "tableau": "p040-t429"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t395"}
+{"controle": "en-tete-repete", "tableau": "p027-t255"}
+{"controle": "en-tete-repete", "tableau": "p027-t401"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t429"}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p021-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p031-t170"}

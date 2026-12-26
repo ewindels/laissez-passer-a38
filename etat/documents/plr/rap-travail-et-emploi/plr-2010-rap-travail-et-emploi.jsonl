@@ -1,9 +1,69 @@
-{"cellule": "500 000 000 500 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "067f99cbc5da0d7e", "ligne": 9514, "tableau": "p284-t358-x292"}
-{"cellule": "500 000 000 500 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "0ca92f791e3953da", "ligne": 9514, "tableau": "p284-t358-x292"}
-{"cellule": "500 000 000 500 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "63b3c2f20069a468", "ligne": 9508, "tableau": "p284-t358"}
-{"cellule": "500 000 000 500 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "92cec709d3147a24", "ligne": 9508, "tableau": "p284-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "22485e6e2109d678", "ligne": 8331, "tableau": "p252-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "8fb080a5f6197929", "ligne": 1462, "tableau": "p054-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "c5c8d0d03caac14b", "ligne": 6729, "tableau": "p209-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "e03ff2beea2da6e6", "ligne": 4621, "tableau": "p148-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-travail-et-emploi", "documents": ["plr-2010-rap-travail-et-emploi"], "id": "efdd50769bb99bd1", "ligne": 9265, "texte": "### INVESTISSEMENTS DANS LA FORMATION EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ"}
+{"controle": "chevron-seul", "tableau": "p029-t427"}
+{"controle": "chevron-seul", "tableau": "p031-t342"}
+{"controle": "chevron-seul", "tableau": "p092-t213"}
+{"controle": "chevron-seul", "tableau": "p116-t403"}
+{"controle": "chevron-seul", "tableau": "p120-t342"}
+{"controle": "chevron-seul", "tableau": "p122-t605"}
+{"controle": "chevron-seul", "tableau": "p155-t315"}
+{"controle": "chevron-seul", "tableau": "p195-t342"}
+{"controle": "chevron-seul", "tableau": "p279-t274"}
+{"controle": "en-tete-repete", "tableau": "p024-t254"}
+{"controle": "en-tete-repete", "tableau": "p025-t254"}
+{"controle": "en-tete-repete", "tableau": "p026-t255"}
+{"controle": "en-tete-repete", "tableau": "p026-t524"}
+{"controle": "en-tete-repete", "tableau": "p027-t377"}
+{"controle": "en-tete-repete", "tableau": "p029-t427"}
+{"controle": "en-tete-repete", "tableau": "p031-t342"}
+{"controle": "en-tete-repete", "tableau": "p033-t236"}
+{"controle": "en-tete-repete", "tableau": "p049-t221"}
+{"controle": "en-tete-repete", "tableau": "p092-t213"}
+{"controle": "en-tete-repete", "tableau": "p093-t570"}
+{"controle": "en-tete-repete", "tableau": "p094-t131"}
+{"controle": "en-tete-repete", "tableau": "p096-t155"}
+{"controle": "en-tete-repete", "tableau": "p096-t346"}
+{"controle": "en-tete-repete", "tableau": "p110-t254"}
+{"controle": "en-tete-repete", "tableau": "p111-t254"}
+{"controle": "en-tete-repete", "tableau": "p112-t255"}
+{"controle": "en-tete-repete", "tableau": "p113-t254"}
+{"controle": "en-tete-repete", "tableau": "p114-t377"}
+{"controle": "en-tete-repete", "tableau": "p116-t403"}
+{"controle": "en-tete-repete", "tableau": "p120-t342"}
+{"controle": "en-tete-repete", "tableau": "p122-t605"}
+{"controle": "en-tete-repete", "tableau": "p124-t236"}
+{"controle": "en-tete-repete", "tableau": "p139-t221"}
+{"controle": "en-tete-repete", "tableau": "p153-t244"}
+{"controle": "en-tete-repete", "tableau": "p190-t254"}
+{"controle": "en-tete-repete", "tableau": "p190-t502"}
+{"controle": "en-tete-repete", "tableau": "p191-t255"}
+{"controle": "en-tete-repete", "tableau": "p191-t441"}
+{"controle": "en-tete-repete", "tableau": "p192-t377"}
+{"controle": "en-tete-repete", "tableau": "p195-t342"}
+{"controle": "en-tete-repete", "tableau": "p197-t236"}
+{"controle": "en-tete-repete", "tableau": "p207-t221"}
+{"controle": "en-tete-repete", "tableau": "p215-t629"}
+{"controle": "en-tete-repete", "tableau": "p216-t131"}
+{"controle": "en-tete-repete", "tableau": "p226-t254"}
+{"controle": "en-tete-repete", "tableau": "p227-t254"}
+{"controle": "en-tete-repete", "tableau": "p228-t255"}
+{"controle": "en-tete-repete", "tableau": "p228-t530"}
+{"controle": "en-tete-repete", "tableau": "p229-t377"}
+{"controle": "en-tete-repete", "tableau": "p233-t236"}
+{"controle": "en-tete-repete", "tableau": "p245-t162"}
+{"controle": "en-tete-repete", "tableau": "p246-t620"}
+{"controle": "en-tete-repete", "tableau": "p250-t300"}
+{"controle": "en-tete-repete", "tableau": "p264-t400"}
+{"controle": "en-tete-repete", "tableau": "p264-t591"}
+{"controle": "en-tete-repete", "tableau": "p267-t155"}
+{"controle": "en-tete-repete", "tableau": "p267-t346"}
+{"controle": "en-tete-repete", "tableau": "p277-t254"}
+{"controle": "en-tete-repete", "tableau": "p277-t462"}
+{"controle": "en-tete-repete", "tableau": "p279-t274"}
+{"controle": "en-tete-repete", "tableau": "p280-t236"}
+{"controle": "en-tete-repete", "tableau": "p283-t221"}
+{"controle": "montant-en-double", "tableau": "p284-t358"}
+{"controle": "montant-en-double", "tableau": "p284-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p054-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p148-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p209-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p252-t184"}
+{"controle": "titre-ministre-colle", "page": 275}

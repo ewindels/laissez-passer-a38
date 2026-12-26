@@ -1,32 +1,175 @@
-{"cellule": "30 30", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "2bc9f279955c3136", "ligne": 15406, "tableau": "p310-t674"}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "4aa04dc4b744a315", "ligne": 3439, "page": 83, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "4e757da71d46c5cf", "ligne": 1084, "page": 29, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "5d0fc506c0b5ebf1", "ligne": 9936, "page": 218, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "fc4fb6cb97a207ea", "ligne": 7137, "page": 160, "paragraphes": 7}
-{"cellule": "2 320 213 535 000 400 000 220 000 301 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "7110f3dcd08314ab", "ligne": 1533, "tableau": "p039-t107"}
-{"actions": ["plf-2006-pap-defense#p054-t174:r2c4", "plf-2006-pap-defense#p054-t174:r3c4", "plf-2006-pap-defense#p054-t174:r4c4", "plf-2006-pap-defense#p054-t174:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "00b9937c91f42967", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 440549714.0, "tableau": "p054-t174", "total": {"source": "plf-2006-pap-defense#p054-t174:r9c4", "valeur": 478197825.0}}
-{"actions": ["plf-2006-pap-defense#p190-t244:r12c2", "plf-2006-pap-defense#p190-t244:r34c2", "plf-2006-pap-defense#p190-t244:r58c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "00ba177b5df335c2", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p146", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 125539809.0, "tableau": "p190-t244", "total": {"source": "plf-2006-pap-defense#p190-t244:r87c2", "valeur": 1011997530.0}}
-{"actions": ["plf-2006-pap-defense#p054-t174:r2c2", "plf-2006-pap-defense#p054-t174:r3c2", "plf-2006-pap-defense#p054-t174:r4c2", "plf-2006-pap-defense#p054-t174:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "01dbd7226e915d0f", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 15331097185.0, "tableau": "p054-t174", "total": {"source": "plf-2006-pap-defense#p054-t174:r9c2", "valeur": 15806949128.0}}
-{"actions": ["plf-2006-pap-defense#p010-t244:r0c2", "plf-2006-pap-defense#p010-t244:r12c2", "plf-2006-pap-defense#p010-t244:r13c2", "plf-2006-pap-defense#p010-t244:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "02936fa78dbf6b73", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p144", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 120066072.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-defense#p010-t244:r14c2", "valeur": 569633640.0}}
-{"actions": ["plf-2006-pap-defense#p010-t244:r0c3", "plf-2006-pap-defense#p010-t244:r12c3", "plf-2006-pap-defense#p010-t244:r13c3", "plf-2006-pap-defense#p010-t244:r1c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "06adbcc57dc91898", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p144", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 43374714.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-defense#p010-t244:r14c3", "valeur": 1086918253.0}}
-{"actions": ["plf-2006-pap-defense#p190-t244:r12c4", "plf-2006-pap-defense#p190-t244:r34c4", "plf-2006-pap-defense#p190-t244:r58c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "11be841644b7844c", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p146", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 5919640000.0, "tableau": "p190-t244", "total": {"source": "plf-2006-pap-defense#p190-t244:r87c4", "valeur": 8828131629.0}}
-{"actions": ["plf-2006-pap-defense#p144-t487:r0c6", "plf-2006-pap-defense#p144-t487:r10c6", "plf-2006-pap-defense#p144-t487:r1c6", "plf-2006-pap-defense#p144-t487:r2c6", "plf-2006-pap-defense#p144-t487:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "12d62bf344871912", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p212", "statut": "prevision", "unite": "euro"}, "somme": 2801759763.0, "tableau": "p144-t487", "total": {"source": "plf-2006-pap-defense#p144-t487:r11c6", "valeur": 2908033563.0}}
-{"actions": ["plf-2006-pap-defense#p010-t244:r0c6", "plf-2006-pap-defense#p010-t244:r12c6", "plf-2006-pap-defense#p010-t244:r13c6", "plf-2006-pap-defense#p010-t244:r1c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "148cbb41094dd073", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p144", "statut": "prevision", "unite": "euro"}, "somme": 185376286.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-defense#p010-t244:r14c6", "valeur": 1793965537.0}}
-{"actions": ["plf-2006-pap-defense#p054-t386:r2c4", "plf-2006-pap-defense#p054-t386:r3c4", "plf-2006-pap-defense#p054-t386:r4c4", "plf-2006-pap-defense#p054-t386:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "2224aa6c8add6b0b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "cp", "programme": "p178", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 508167714.0, "tableau": "p054-t386", "total": {"source": "plf-2006-pap-defense#p054-t386:r9c4", "valeur": 544315825.0}}
-{"actions": ["plf-2006-pap-defense#p050-t244:r21c6", "plf-2006-pap-defense#p050-t244:r35c6", "plf-2006-pap-defense#p050-t244:r48c6", "plf-2006-pap-defense#p050-t244:r52c6", "plf-2006-pap-defense#p050-t244:r53c6", "plf-2006-pap-defense#p050-t244:r8c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "2ad3d2082d5217f2", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p178", "statut": "prevision", "unite": "euro"}, "somme": 20740326506.0, "tableau": "p050-t244", "total": {"source": "plf-2006-pap-defense#p050-t244:r54c6", "valeur": 21605878083.0}}
-{"actions": ["plf-2006-pap-defense#p010-t529:r0c6", "plf-2006-pap-defense#p010-t529:r12c6", "plf-2006-pap-defense#p010-t529:r13c6", "plf-2006-pap-defense#p010-t529:r1c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "345f38affbac1f1e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p144", "statut": "prevision", "unite": "euro"}, "somme": 174994957.0, "tableau": "p010-t529", "total": {"source": "plf-2006-pap-defense#p010-t529:r14c6", "valeur": 1642974537.0}}
-{"actions": ["plf-2006-pap-defense#p054-t386:r2c6", "plf-2006-pap-defense#p054-t386:r3c6", "plf-2006-pap-defense#p054-t386:r4c6", "plf-2006-pap-defense#p054-t386:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "451d2072262813f0", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "cp", "programme": "p178", "statut": "prevision", "unite": "euro"}, "somme": 20635872455.0, "tableau": "p054-t386", "total": {"source": "plf-2006-pap-defense#p054-t386:r9c6", "valeur": 21167135519.0}}
-{"actions": ["plf-2006-pap-defense#p054-t386:r2c3", "plf-2006-pap-defense#p054-t386:r3c3", "plf-2006-pap-defense#p054-t386:r4c3", "plf-2006-pap-defense#p054-t386:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "627b7b382a5e14bb", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "cp", "programme": "p178", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 4793677456.0, "tableau": "p054-t386", "total": {"source": "plf-2006-pap-defense#p054-t386:r9c3", "valeur": 4812940466.0}}
-{"actions": ["plf-2006-pap-defense#p054-t174:r2c3", "plf-2006-pap-defense#p054-t174:r3c3", "plf-2006-pap-defense#p054-t174:r4c3", "plf-2006-pap-defense#p054-t174:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "63de9b19c2e0dfcf", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 5469464456.0, "tableau": "p054-t174", "total": {"source": "plf-2006-pap-defense#p054-t174:r9c3", "valeur": 5486587466.0}}
-{"actions": ["plf-2006-pap-defense#p050-t244:r21c3", "plf-2006-pap-defense#p050-t244:r35c3", "plf-2006-pap-defense#p050-t244:r48c3", "plf-2006-pap-defense#p050-t244:r52c3", "plf-2006-pap-defense#p050-t244:r8c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "663421c76df12530", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 5570858424.0, "tableau": "p050-t244", "total": {"source": "plf-2006-pap-defense#p050-t244:r54c3", "valeur": 5637598292.0}}
-{"actions": ["plf-2006-pap-defense#p050-t244:r21c4", "plf-2006-pap-defense#p050-t244:r35c4", "plf-2006-pap-defense#p050-t244:r48c4", "plf-2006-pap-defense#p050-t244:r8c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "6719c28ac690c740", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 444550685.0, "tableau": "p050-t244", "total": {"source": "plf-2006-pap-defense#p050-t244:r54c4", "valeur": 500244685.0}}
-{"actions": ["plf-2006-pap-defense#p144-t244:r2c4", "plf-2006-pap-defense#p144-t244:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "817054b78504f281", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p212", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 1161913976.0, "tableau": "p144-t244", "total": {"source": "plf-2006-pap-defense#p144-t244:r11c4", "valeur": 1254825656.0}}
-{"actions": ["plf-2006-pap-defense#p010-t529:r0c2", "plf-2006-pap-defense#p010-t529:r12c2", "plf-2006-pap-defense#p010-t529:r13c2", "plf-2006-pap-defense#p010-t529:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "866b507c0d7e9f1f", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p144", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 120066072.0, "tableau": "p010-t529", "total": {"source": "plf-2006-pap-defense#p010-t529:r14c2", "valeur": 569633640.0}}
-{"actions": ["plf-2006-pap-defense#p144-t244:r0c6", "plf-2006-pap-defense#p144-t244:r10c6", "plf-2006-pap-defense#p144-t244:r1c6", "plf-2006-pap-defense#p144-t244:r2c6", "plf-2006-pap-defense#p144-t244:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "bb81b5317bdcd91b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p212", "statut": "prevision", "unite": "euro"}, "somme": 2951400413.0, "tableau": "p144-t244", "total": {"source": "plf-2006-pap-defense#p144-t244:r11c6", "valeur": 3044312093.0}}
-{"actions": ["plf-2006-pap-defense#p010-t529:r0c3", "plf-2006-pap-defense#p010-t529:r12c3", "plf-2006-pap-defense#p010-t529:r13c3", "plf-2006-pap-defense#p010-t529:r1c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "c1ced5318e08c49e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p144", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 32996385.0, "tableau": "p010-t529", "total": {"source": "plf-2006-pap-defense#p010-t529:r14c3", "valeur": 928443397.0}}
-{"actions": ["plf-2006-pap-defense#p190-t244:r12c5", "plf-2006-pap-defense#p190-t244:r34c5", "plf-2006-pap-defense#p190-t244:r58c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "c901c0d23a535257", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p146", "statut": "prevision", "unite": "euro"}, "somme": 6186418802.0, "tableau": "p190-t244", "total": {"source": "plf-2006-pap-defense#p190-t244:r87c5", "valeur": 10528048031.0}}
-{"actions": ["plf-2006-pap-defense#p054-t386:r2c2", "plf-2006-pap-defense#p054-t386:r3c2", "plf-2006-pap-defense#p054-t386:r4c2", "plf-2006-pap-defense#p054-t386:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "c982f34a483bb709", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "cp", "programme": "p178", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 15331097185.0, "tableau": "p054-t386", "total": {"source": "plf-2006-pap-defense#p054-t386:r9c2", "valeur": 15806949128.0}}
-{"actions": ["plf-2006-pap-defense#p050-t244:r21c2", "plf-2006-pap-defense#p050-t244:r35c2", "plf-2006-pap-defense#p050-t244:r48c2", "plf-2006-pap-defense#p050-t244:r52c2", "plf-2006-pap-defense#p050-t244:r53c2", "plf-2006-pap-defense#p050-t244:r8c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "c99202a5ac51d4cf", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p178", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 14724567397.0, "tableau": "p050-t244", "total": {"source": "plf-2006-pap-defense#p050-t244:r54c2", "valeur": 15353043511.0}}
-{"actions": ["plf-2006-pap-defense#p190-t244:r12c3", "plf-2006-pap-defense#p190-t244:r34c3", "plf-2006-pap-defense#p190-t244:r58c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "d4490f8564a554d4", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p146", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 141238993.0, "tableau": "p190-t244", "total": {"source": "plf-2006-pap-defense#p190-t244:r87c3", "valeur": 687918872.0}}
-{"actions": ["plf-2006-pap-defense#p054-t174:r2c6", "plf-2006-pap-defense#p054-t174:r3c6", "plf-2006-pap-defense#p054-t174:r4c6", "plf-2006-pap-defense#p054-t174:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "ec5cf061582cd6e6", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p178", "statut": "prevision", "unite": "euro"}, "somme": 21244042455.0, "tableau": "p054-t174", "total": {"source": "plf-2006-pap-defense#p054-t174:r9c6", "valeur": 21774665519.0}}
-{"actions": ["plf-2006-pap-defense#p144-t487:r2c4", "plf-2006-pap-defense#p144-t487:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-defense", "documents": ["plf-2006-pap-defense"], "id": "ee7d30a201739474", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p212", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 1069292976.0, "tableau": "p144-t487", "total": {"source": "plf-2006-pap-defense#p144-t487:r11c4", "valeur": 1175566776.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "chevron-seul", "tableau": "p031-t521"}
+{"controle": "chevron-seul", "tableau": "p100-t124"}
+{"controle": "chevron-seul", "tableau": "p115-t193"}
+{"controle": "chevron-seul", "tableau": "p116-t607"}
+{"controle": "chevron-seul", "tableau": "p139-t246"}
+{"controle": "chevron-seul", "tableau": "p163-t122"}
+{"controle": "chevron-seul", "tableau": "p170-t327"}
+{"controle": "chevron-seul", "tableau": "p173-t226"}
+{"controle": "chevron-seul", "tableau": "p175-t226"}
+{"controle": "chevron-seul", "tableau": "p238-t542"}
+{"controle": "chevron-seul", "tableau": "p240-t473"}
+{"controle": "chevron-seul", "tableau": "p244-t399"}
+{"controle": "chevron-seul", "tableau": "p247-t391"}
+{"controle": "chevron-seul", "tableau": "p249-t391"}
+{"controle": "chevron-seul", "tableau": "p254-t589"}
+{"controle": "chevron-seul", "tableau": "p256-t242"}
+{"controle": "chevron-seul", "tableau": "p258-t108"}
+{"controle": "chevron-seul", "tableau": "p261-t208"}
+{"controle": "chevron-seul", "tableau": "p261-t376"}
+{"controle": "chevron-seul", "tableau": "p263-t360"}
+{"controle": "chevron-seul", "tableau": "p266-t124"}
+{"controle": "chevron-seul", "tableau": "p268-t313"}
+{"controle": "chevron-seul", "tableau": "p270-t420"}
+{"controle": "chevron-seul", "tableau": "p271-t718"}
+{"controle": "chevron-seul", "tableau": "p272-t124"}
+{"controle": "chevron-seul", "tableau": "p273-t369"}
+{"controle": "chevron-seul", "tableau": "p273-t503"}
+{"controle": "chevron-seul", "tableau": "p311-t078"}
+{"controle": "chevron-seul", "tableau": "p322-t107"}
+{"controle": "chevron-seul", "tableau": "p322-t236"}
+{"controle": "chevron-seul", "tableau": "p330-t391"}
+{"controle": "chevron-seul", "tableau": "p337-t283"}
+{"controle": "chevron-seul", "tableau": "p352-t578"}
+{"controle": "chevron-seul", "tableau": "p360-t598"}
+{"controle": "chevron-seul", "tableau": "p362-t189"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t529"}
+{"controle": "en-tete-repete", "tableau": "p026-t125"}
+{"controle": "en-tete-repete", "tableau": "p030-t171"}
+{"controle": "en-tete-repete", "tableau": "p030-t534"}
+{"controle": "en-tete-repete", "tableau": "p031-t124"}
+{"controle": "en-tete-repete", "tableau": "p031-t521"}
+{"controle": "en-tete-repete", "tableau": "p043-t267"}
+{"controle": "en-tete-repete", "tableau": "p043-t415"}
+{"controle": "en-tete-repete", "tableau": "p044-t246"}
+{"controle": "en-tete-repete", "tableau": "p047-t136"}
+{"controle": "en-tete-repete", "tableau": "p050-t244"}
+{"controle": "en-tete-repete", "tableau": "p051-t598"}
+{"controle": "en-tete-repete", "tableau": "p054-t174"}
+{"controle": "en-tete-repete", "tableau": "p054-t386"}
+{"controle": "en-tete-repete", "tableau": "p080-t078"}
+{"controle": "en-tete-repete", "tableau": "p084-t154"}
+{"controle": "en-tete-repete", "tableau": "p086-t122"}
+{"controle": "en-tete-repete", "tableau": "p095-t140"}
+{"controle": "en-tete-repete", "tableau": "p103-t605"}
+{"controle": "en-tete-repete", "tableau": "p104-t549"}
+{"controle": "en-tete-repete", "tableau": "p124-t236"}
+{"controle": "en-tete-repete", "tableau": "p138-t268"}
+{"controle": "en-tete-repete", "tableau": "p139-t246"}
+{"controle": "en-tete-repete", "tableau": "p141-t136"}
+{"controle": "en-tete-repete", "tableau": "p144-t244"}
+{"controle": "en-tete-repete", "tableau": "p144-t487"}
+{"controle": "en-tete-repete", "tableau": "p161-t154"}
+{"controle": "en-tete-repete", "tableau": "p162-t392"}
+{"controle": "en-tete-repete", "tableau": "p163-t122"}
+{"controle": "en-tete-repete", "tableau": "p170-t327"}
+{"controle": "en-tete-repete", "tableau": "p171-t331"}
+{"controle": "en-tete-repete", "tableau": "p172-t407"}
+{"controle": "en-tete-repete", "tableau": "p173-t456"}
+{"controle": "en-tete-repete", "tableau": "p174-t506"}
+{"controle": "en-tete-repete", "tableau": "p175-t453"}
+{"controle": "en-tete-repete", "tableau": "p183-t367"}
+{"controle": "en-tete-repete", "tableau": "p184-t241"}
+{"controle": "en-tete-repete", "tableau": "p186-t136"}
+{"controle": "en-tete-repete", "tableau": "p190-t244"}
+{"controle": "en-tete-repete", "tableau": "p219-t182"}
+{"controle": "en-tete-repete", "tableau": "p219-t533"}
+{"controle": "en-tete-repete", "tableau": "p222-t078"}
+{"controle": "en-tete-repete", "tableau": "p225-t284"}
+{"controle": "en-tete-repete", "tableau": "p227-t284"}
+{"controle": "en-tete-repete", "tableau": "p229-t078"}
+{"controle": "en-tete-repete", "tableau": "p231-t078"}
+{"controle": "en-tete-repete", "tableau": "p233-t078"}
+{"controle": "en-tete-repete", "tableau": "p235-t268"}
+{"controle": "en-tete-repete", "tableau": "p237-t302"}
+{"controle": "en-tete-repete", "tableau": "p239-t300"}
+{"controle": "en-tete-repete", "tableau": "p241-t300"}
+{"controle": "en-tete-repete", "tableau": "p243-t229"}
+{"controle": "en-tete-repete", "tableau": "p244-t559"}
+{"controle": "en-tete-repete", "tableau": "p246-t078"}
+{"controle": "en-tete-repete", "tableau": "p248-t078"}
+{"controle": "en-tete-repete", "tableau": "p250-t078"}
+{"controle": "en-tete-repete", "tableau": "p251-t447"}
+{"controle": "en-tete-repete", "tableau": "p253-t229"}
+{"controle": "en-tete-repete", "tableau": "p255-t092"}
+{"controle": "en-tete-repete", "tableau": "p256-t501"}
+{"controle": "en-tete-repete", "tableau": "p258-t305"}
+{"controle": "en-tete-repete", "tableau": "p260-t078"}
+{"controle": "en-tete-repete", "tableau": "p262-t078"}
+{"controle": "en-tete-repete", "tableau": "p263-t519"}
+{"controle": "en-tete-repete", "tableau": "p264-t595"}
+{"controle": "en-tete-repete", "tableau": "p266-t284"}
+{"controle": "en-tete-repete", "tableau": "p269-t078"}
+{"controle": "en-tete-repete", "tableau": "p271-t078"}
+{"controle": "en-tete-repete", "tableau": "p272-t284"}
+{"controle": "en-tete-repete", "tableau": "p274-t078"}
+{"controle": "en-tete-repete", "tableau": "p275-t318"}
+{"controle": "en-tete-repete", "tableau": "p279-t322"}
+{"controle": "en-tete-repete", "tableau": "p280-t617"}
+{"controle": "en-tete-repete", "tableau": "p282-t493"}
+{"controle": "en-tete-repete", "tableau": "p284-t225"}
+{"controle": "en-tete-repete", "tableau": "p286-t286"}
+{"controle": "en-tete-repete", "tableau": "p288-t078"}
+{"controle": "en-tete-repete", "tableau": "p289-t480"}
+{"controle": "en-tete-repete", "tableau": "p294-t078"}
+{"controle": "en-tete-repete", "tableau": "p295-t530"}
+{"controle": "en-tete-repete", "tableau": "p296-t688"}
+{"controle": "en-tete-repete", "tableau": "p297-t210"}
+{"controle": "en-tete-repete", "tableau": "p299-t078"}
+{"controle": "en-tete-repete", "tableau": "p300-t469"}
+{"controle": "en-tete-repete", "tableau": "p302-t498"}
+{"controle": "en-tete-repete", "tableau": "p304-t210"}
+{"controle": "en-tete-repete", "tableau": "p306-t078"}
+{"controle": "en-tete-repete", "tableau": "p307-t477"}
+{"controle": "en-tete-repete", "tableau": "p311-t078"}
+{"controle": "en-tete-repete", "tableau": "p311-t470"}
+{"controle": "en-tete-repete", "tableau": "p313-t078"}
+{"controle": "en-tete-repete", "tableau": "p314-t578"}
+{"controle": "en-tete-repete", "tableau": "p316-t568"}
+{"controle": "en-tete-repete", "tableau": "p318-t078"}
+{"controle": "en-tete-repete", "tableau": "p319-t208"}
+{"controle": "en-tete-repete", "tableau": "p322-t236"}
+{"controle": "en-tete-repete", "tableau": "p323-t078"}
+{"controle": "en-tete-repete", "tableau": "p325-t078"}
+{"controle": "en-tete-repete", "tableau": "p326-t563"}
+{"controle": "en-tete-repete", "tableau": "p328-t338"}
+{"controle": "en-tete-repete", "tableau": "p331-t078"}
+{"controle": "en-tete-repete", "tableau": "p333-t078"}
+{"controle": "en-tete-repete", "tableau": "p334-t547"}
+{"controle": "en-tete-repete", "tableau": "p336-t278"}
+{"controle": "en-tete-repete", "tableau": "p337-t562"}
+{"controle": "en-tete-repete", "tableau": "p339-t108"}
+{"controle": "en-tete-repete", "tableau": "p340-t616"}
+{"controle": "en-tete-repete", "tableau": "p343-t078"}
+{"controle": "en-tete-repete", "tableau": "p344-t496"}
+{"controle": "en-tete-repete", "tableau": "p346-t346"}
+{"controle": "en-tete-repete", "tableau": "p348-t078"}
+{"controle": "en-tete-repete", "tableau": "p350-t207"}
+{"controle": "en-tete-repete", "tableau": "p351-t534"}
+{"controle": "en-tete-repete", "tableau": "p353-t322"}
+{"controle": "en-tete-repete", "tableau": "p356-t078"}
+{"controle": "en-tete-repete", "tableau": "p361-t108"}
+{"controle": "en-tete-repete", "tableau": "p362-t335"}
+{"controle": "en-tete-repete", "tableau": "p363-t322"}
+{"controle": "en-tete-repete", "tableau": "p363-t545"}
+{"controle": "en-tete-repete", "tableau": "p364-t241"}
+{"controle": "en-tete-repete", "tableau": "p367-t136"}
+{"controle": "montant-en-double", "tableau": "p310-t674"}
+{"controle": "nombres-isoles", "page": 160}
+{"controle": "nombres-isoles", "page": 218}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 83}
+{"controle": "plusieurs-montants", "tableau": "p039-t107"}
+{"controle": "somme-des-actions", "tableau": "p010-t244"}
+{"controle": "somme-des-actions", "tableau": "p010-t529"}
+{"controle": "somme-des-actions", "tableau": "p050-t244"}
+{"controle": "somme-des-actions", "tableau": "p054-t174"}
+{"controle": "somme-des-actions", "tableau": "p054-t386"}
+{"controle": "somme-des-actions", "tableau": "p144-t244"}
+{"controle": "somme-des-actions", "tableau": "p144-t487"}
+{"controle": "somme-des-actions", "tableau": "p190-t244"}

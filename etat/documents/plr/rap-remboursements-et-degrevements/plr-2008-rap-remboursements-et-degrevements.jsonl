@@ -1,3 +1,9 @@
-{"controle": "suivi-cp-en-grille", "doc": "plr-2008-rap-remboursements-et-degrevements", "documents": ["plr-2008-rap-remboursements-et-degrevements"], "id": "94a56dedcbc05738", "ligne": 1102, "tableau": "p045-t173"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-remboursements-et-degrevements", "documents": ["plr-2008-rap-remboursements-et-degrevements"], "id": "553f1da60bbe2cac", "ligne": 859, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-remboursements-et-degrevements", "documents": ["plr-2008-rap-remboursements-et-degrevements"], "id": "583c8749e5328b51", "ligne": 173, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "en-tete-repete", "tableau": "p013-t254"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p041-t236"}
+{"controle": "suivi-cp-en-grille", "tableau": "p045-t173"}
+{"controle": "titre-ministre-colle", "page": 11}
+{"controle": "titre-ministre-colle", "page": 35}

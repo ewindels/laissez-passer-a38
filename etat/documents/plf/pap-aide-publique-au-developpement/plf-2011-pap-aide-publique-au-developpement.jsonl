@@ -1,8 +1,40 @@
-{"cellule": "804 000 000 804 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "6316352f80aa4c5d", "ligne": 2905, "tableau": "p101-t272"}
-{"cellule": "804 000 000 804 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "b819ed3a670e82cb", "ligne": 2905, "tableau": "p101-t272"}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "2881c207b20a53fb", "ligne": 1718, "page": 69, "paragraphes": 3}
-{"cellule": "470 196 717 352 934 217", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "4bfde7f1f4b56061", "ligne": 1015, "tableau": "p042-t275"}
-{"cellule": "470 196 717 352 934 217", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "9a8770af5b489c1a", "ligne": 1015, "tableau": "p042-t275"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "4a3615757cda2527", "ligne": 2394, "tableau": "p087-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "8be2265205cc8e65", "ligne": 3769, "tableau": "p131-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-aide-publique-au-developpement", "documents": ["plf-2011-pap-aide-publique-au-developpement"], "id": "ab82479c7b2ea97a", "ligne": 737, "tableau": "p033-t173"}
+{"controle": "chevron-seul", "tableau": "p023-t342"}
+{"controle": "chevron-seul", "tableau": "p072-t397"}
+{"controle": "chevron-seul", "tableau": "p073-t118"}
+{"controle": "chevron-seul", "tableau": "p080-t524"}
+{"controle": "chevron-seul", "tableau": "p122-t342"}
+{"controle": "en-tete-repete", "tableau": "p009-t344"}
+{"controle": "en-tete-repete", "tableau": "p013-t244"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t421"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t421"}
+{"controle": "en-tete-repete", "tableau": "p023-t342"}
+{"controle": "en-tete-repete", "tableau": "p024-t236"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t254"}
+{"controle": "en-tete-repete", "tableau": "p056-t450"}
+{"controle": "en-tete-repete", "tableau": "p057-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t462"}
+{"controle": "en-tete-repete", "tableau": "p059-t236"}
+{"controle": "en-tete-repete", "tableau": "p074-t221"}
+{"controle": "en-tete-repete", "tableau": "p078-t556"}
+{"controle": "en-tete-repete", "tableau": "p079-t624"}
+{"controle": "en-tete-repete", "tableau": "p084-t247"}
+{"controle": "en-tete-repete", "tableau": "p084-t454"}
+{"controle": "en-tete-repete", "tableau": "p106-t428"}
+{"controle": "en-tete-repete", "tableau": "p106-t605"}
+{"controle": "en-tete-repete", "tableau": "p108-t297"}
+{"controle": "en-tete-repete", "tableau": "p119-t254"}
+{"controle": "en-tete-repete", "tableau": "p119-t421"}
+{"controle": "en-tete-repete", "tableau": "p120-t255"}
+{"controle": "en-tete-repete", "tableau": "p120-t421"}
+{"controle": "en-tete-repete", "tableau": "p122-t342"}
+{"controle": "en-tete-repete", "tableau": "p123-t236"}
+{"controle": "en-tete-repete", "tableau": "p130-t221"}
+{"controle": "montant-en-double", "tableau": "p101-t272"}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "plusieurs-montants", "tableau": "p042-t275"}
+{"controle": "suivi-cp-en-grille", "tableau": "p033-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p087-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p131-t173"}

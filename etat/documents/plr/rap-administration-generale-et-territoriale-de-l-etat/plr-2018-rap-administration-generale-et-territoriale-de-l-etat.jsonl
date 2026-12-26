@@ -1,2 +1,8 @@
-{"cellule": "24 24", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2018-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2018-rap-administration-generale-et-territoriale-de-l-etat"], "id": "07dddeb8c7eb1fc2", "ligne": 5892, "tableau": "p148-t149"}
-{"cellule": "93 93", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2018-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2018-rap-administration-generale-et-territoriale-de-l-etat"], "id": "3bcdef9825a4f9b3", "ligne": 5892, "tableau": "p148-t149"}
+{"controle": "chevron-seul", "tableau": "p129-t556"}
+{"controle": "en-tete-repete", "tableau": "p061-t409"}
+{"controle": "en-tete-repete", "tableau": "p061-t622"}
+{"controle": "en-tete-repete", "tableau": "p141-t506"}
+{"controle": "en-tete-repete", "tableau": "p142-t131"}
+{"controle": "en-tete-repete", "tableau": "p145-t293"}
+{"controle": "en-tete-repete", "tableau": "p145-t507"}
+{"controle": "montant-en-double", "tableau": "p148-t149"}

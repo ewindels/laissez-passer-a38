@@ -1,6 +1,9 @@
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "c41bbf513ac96359", "ligne": 869, "page": 36, "paragraphes": 3}
-{"cellule": "110 500 000 106 977 168", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "c62f66a63171fa07", "ligne": 130, "tableau": "p009-t242"}
-{"cellule": "110 500 000 120 579 837", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "eb8874a1808a6fbf", "ligne": 130, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "9c333ce0a8aa7114", "ligne": 455, "tableau": "p023-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "78847aa24392e97c", "ligne": 594, "texte": "### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-developpement-agricole-et-rural", "documents": ["plr-2013-rap-developpement-agricole-et-rural"], "id": "de69f01d6c0d49b1", "ligne": 212, "texte": "### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t418"}
+{"controle": "en-tete-repete", "tableau": "p032-t255"}
+{"controle": "en-tete-repete", "tableau": "p032-t418"}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p023-t170"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 27}

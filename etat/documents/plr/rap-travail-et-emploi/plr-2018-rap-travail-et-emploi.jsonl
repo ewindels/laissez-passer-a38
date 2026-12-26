@@ -1,2 +1,15 @@
-{"cellule": "7 710 7 710", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2018-rap-travail-et-emploi", "documents": ["plr-2018-rap-travail-et-emploi"], "id": "7b5471708cf7b5ff", "ligne": 4735, "tableau": "p144-t149"}
-{"cellule": "7 367 7 367", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2018-rap-travail-et-emploi", "documents": ["plr-2018-rap-travail-et-emploi"], "id": "b55d1e04136e9c15", "ligne": 4735, "tableau": "p144-t149"}
+{"controle": "en-tete-repete", "tableau": "p074-t317"}
+{"controle": "en-tete-repete", "tableau": "p074-t530"}
+{"controle": "en-tete-repete", "tableau": "p080-t155"}
+{"controle": "en-tete-repete", "tableau": "p080-t368"}
+{"controle": "en-tete-repete", "tableau": "p128-t671"}
+{"controle": "en-tete-repete", "tableau": "p143-t168"}
+{"controle": "en-tete-repete", "tableau": "p143-t381"}
+{"controle": "en-tete-repete", "tableau": "p145-t491"}
+{"controle": "en-tete-repete", "tableau": "p146-t131"}
+{"controle": "en-tete-repete", "tableau": "p180-t544"}
+{"controle": "en-tete-repete", "tableau": "p181-t131"}
+{"controle": "en-tete-repete", "tableau": "p208-t514"}
+{"controle": "en-tete-repete", "tableau": "p231-t218"}
+{"controle": "en-tete-repete", "tableau": "p231-t431"}
+{"controle": "montant-en-double", "tableau": "p144-t149"}

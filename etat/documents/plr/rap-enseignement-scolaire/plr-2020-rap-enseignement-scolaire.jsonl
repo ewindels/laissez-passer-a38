@@ -1,22 +1,26 @@
-{"cellule": "Total des CP prévus en LFI 972 133 579 10 386 625 0 484 146 621 170 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "0e208f623c801acd", "ligne": 14317, "tableau": "p339-t590"}
-{"cellule": "Total des AE ouvertes 33 466 385 795 100 633 181 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "14eb7dfdf95ed401", "ligne": 3333, "tableau": "p090-t262"}
-{"cellule": "Total des AE ouvertes 960 871 757 509 872 767 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "1697ec7083b7bba5", "ligne": 14246, "tableau": "p338-t262"}
-{"cellule": "Total des AE consommées 924 865 085 11 438 716 17 714 495 974 085 989 119", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "1e21ca6e852389e0", "ligne": 14297, "tableau": "p339-t331"}
-{"cellule": "Total des CP ouverts 960 871 757 510 621 968 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "54a3d88c6bb24c34", "ligne": 14270, "tableau": "p338-t578"}
-{"cellule": "Total des CP ouverts 6 928 388 771 804 072 938 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "54e4649423790b46", "ligne": 7501, "tableau": "p187-t688"}
-{"cellule": "Total des AE ouvertes 1 534 526 999 949 870 040 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "56f66daede52bf94", "ligne": 9567, "tableau": "p236-t262"}
-{"cellule": "Total des CP consommés 1 577 011 456 548 100 493 104 900 413 33 925 689 1 550", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "56f90366d6393c77", "ligne": 9672, "tableau": "p238-t136"}
-{"cellule": "Total des AE prévues en LFI 6 806 107 381 3 993 091 790 441 595", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "6121099924411b0a", "ligne": 7541, "tableau": "p188-t584"}
-{"cellule": "Total des CP consommés 924 865 085 10 723 459 17 714 496 054 092 989 119", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "65d542bfed884c51", "ligne": 14318, "tableau": "p339-t590"}
-{"cellule": "Total des AE prévues en LFI 1 615 491 741 566 496 902 109 036 915 15 526 388 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "6ae96b04d9be80e7", "ligne": 9637, "tableau": "p237-t497"}
-{"cellule": "Total des CP consommés 1 517 084 279 530 992 680 113 017 852 26 951 851", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "7fb0366413f06eb6", "ligne": 9602, "tableau": "p236-t645"}
-{"cellule": "Total des CP prévus en LFI 6 834 608 875 2 843 091 799 323 571", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "9c5484f2aaface9b", "ligne": 7498, "tableau": "p187-t688"}
-{"cellule": "Total des AE consommées 1 577 011 456 565 976 361 127 082 292 49 497 940 -198 450", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "a521296d8312e00c", "ligne": 9638, "tableau": "p237-t497"}
-{"cellule": "Total des AE consommées 6 833 789 235 3 093 868 789 837 767", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "a99679719ea97192", "ligne": 7542, "tableau": "p188-t584"}
-{"cellule": "Total des CP consommés 6 918 756 665 1 288 553 801 575 067", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "b15df4e8ef691fc2", "ligne": 7502, "tableau": "p187-t688"}
-{"cellule": "Total des AE prévues en LFI 972 133 579 10 386 625 0 484 146 621 170 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "c6ac989f22ec6fc1", "ligne": 14296, "tableau": "p339-t331"}
-{"cellule": "Total des CP prévus en LFI 1 604 959 793 553 693 617 62 860 280 8 026 388", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "d32b959fc99493d2", "ligne": 9598, "tableau": "p236-t645"}
-{"cellule": "Total des AE ouvertes 6 928 388 771 804 071 925 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "e357be39a9a4733e", "ligne": 7463, "tableau": "p187-t262"}
-{"cellule": "Total des CP ouverts 33 466 385 795 100 633 181 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "eb47405cb90cce3b", "ligne": 3373, "tableau": "p090-t710"}
-{"cellule": "Total des CP ouverts 1 534 526 999 688 267 369 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "f8421da09d86faff", "ligne": 9601, "tableau": "p236-t645"}
-{"cellule": "Total des CP prévus en LFI 1 615 491 741 574 104 545 78 310 280 8 026 388 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-enseignement-scolaire", "documents": ["plr-2020-rap-enseignement-scolaire"], "id": "fcbe1e4fb45cfca1", "ligne": 9671, "tableau": "p238-t136"}
+{"controle": "chevron-seul", "tableau": "p264-t152"}
+{"controle": "chevron-seul", "tableau": "p273-t631"}
+{"controle": "en-tete-repete", "tableau": "p306-t501"}
+{"controle": "en-tete-repete", "tableau": "p307-t142"}
+{"controle": "en-tete-repete", "tableau": "p311-t205"}
+{"controle": "en-tete-repete", "tableau": "p311-t499"}
+{"controle": "en-tete-repete", "tableau": "p316-t205"}
+{"controle": "en-tete-repete", "tableau": "p316-t499"}
+{"controle": "en-tete-repete", "tableau": "p321-t205"}
+{"controle": "en-tete-repete", "tableau": "p321-t499"}
+{"controle": "en-tete-repete", "tableau": "p327-t205"}
+{"controle": "en-tete-repete", "tableau": "p327-t499"}
+{"controle": "en-tete-repete", "tableau": "p359-t227"}
+{"controle": "plusieurs-montants", "tableau": "p090-t262"}
+{"controle": "plusieurs-montants", "tableau": "p090-t710"}
+{"controle": "plusieurs-montants", "tableau": "p187-t262"}
+{"controle": "plusieurs-montants", "tableau": "p187-t688"}
+{"controle": "plusieurs-montants", "tableau": "p188-t584"}
+{"controle": "plusieurs-montants", "tableau": "p236-t262"}
+{"controle": "plusieurs-montants", "tableau": "p236-t645"}
+{"controle": "plusieurs-montants", "tableau": "p237-t497"}
+{"controle": "plusieurs-montants", "tableau": "p238-t136"}
+{"controle": "plusieurs-montants", "tableau": "p338-t262"}
+{"controle": "plusieurs-montants", "tableau": "p338-t578"}
+{"controle": "plusieurs-montants", "tableau": "p339-t331"}
+{"controle": "plusieurs-montants", "tableau": "p339-t590"}

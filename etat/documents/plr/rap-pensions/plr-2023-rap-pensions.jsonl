@@ -1,12 +1,7 @@
-{"cellule": "Total des AE prévues en LFI 60 996 717 833 350 000 2 700 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "01a3366e1d54c23b", "ligne": 794, "tableau": "p033-t244"}
-{"cellule": "754 845 956 765 807 252", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "08610fc051006006", "ligne": 2042, "tableau": "p067-t254"}
-{"cellule": "754 845 956 765 807 252", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "12b45a8af64b5472", "ligne": 2042, "tableau": "p067-t254"}
-{"cellule": "Total des AE prévues en LFI 57 684 426 487 350 000 2 650 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "3b7ff24a4f3d8273", "ligne": 839, "tableau": "p034-t245"}
-{"cellule": "Total des CP prévus en LFI 57 684 426 487 350 000 2 650 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "4f9a547c8ff06442", "ligne": 856, "tableau": "p034-t433"}
-{"cellule": "Total des CP prévus en LFI 60 996 717 833 350 000 2 700 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "903585e63979aa56", "ligne": 814, "tableau": "p033-t473"}
-{"cellule": "510 180 857 527 090 481", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "a6ff0ffc1d1089d7", "ligne": 2041, "tableau": "p067-t254"}
-{"cellule": "754 845 956 765 807 252", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "b069ba6574bab600", "ligne": 2042, "tableau": "p067-t254"}
-{"cellule": "754 845 956 765 807 252", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "b0c2185d1bad493a", "ligne": 2042, "tableau": "p067-t254"}
-{"cellule": "510 180 857 527 090 481", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "be0d2ea36f3bd551", "ligne": 2041, "tableau": "p067-t254"}
-{"cellule": "510 180 857 527 090 481", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "d0aa94a8f99e880e", "ligne": 2041, "tableau": "p067-t254"}
-{"cellule": "510 180 857 527 090 481", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2023-rap-pensions", "documents": ["plr-2023-rap-pensions"], "id": "f1503c6c02baaab9", "ligne": 2041, "tableau": "p067-t254"}
+{"controle": "en-tete-repete", "tableau": "p038-t447"}
+{"controle": "en-tete-repete", "tableau": "p040-t689"}
+{"controle": "plusieurs-montants", "tableau": "p033-t244"}
+{"controle": "plusieurs-montants", "tableau": "p033-t473"}
+{"controle": "plusieurs-montants", "tableau": "p034-t245"}
+{"controle": "plusieurs-montants", "tableau": "p034-t433"}
+{"controle": "plusieurs-montants", "tableau": "p067-t254"}

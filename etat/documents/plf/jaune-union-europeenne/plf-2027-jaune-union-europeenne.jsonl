@@ -1,10 +1,28 @@
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "2df9209a838735c1", "ligne": 292, "page": 10, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "f60de5a4684214fa", "ligne": 2157, "page": 78, "paragraphes": 3}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "085cb493ab579155", "ligne": 6341, "tableau": "p210-t085"}
-{"cellule": "Total M€courants 2021 2022 2023 2024 2025 2026 2027 2021-2027 FEAGA 7 269 7 289 7 281 7 280 7 280 7 280 7 280 50 961 dont paiements directs 6 725 6 745 7 285 7 285 7 285 7 285 7 285 49 895 FEADER 2 59", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "1d1221f3357b63c1", "ligne": 2926, "tableau": "p098-t355"}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "6d3b67188bf095fd", "ligne": 6341, "tableau": "p210-t085"}
-{"cellule": "1 062 220 589 594 215 203 117 877", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "9b9dd6b651831e1b", "ligne": 420, "tableau": "p014-t111"}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "aef1cf8f77fcca19", "ligne": 6341, "tableau": "p210-t085"}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "b60c89d7c01d4772", "ligne": 6341, "tableau": "p210-t085"}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "d1b6bf25bb276aa7", "ligne": 6341, "tableau": "p210-t085"}
-{"cellule": "2025 2026 2027 Budget Final Budget initial Prévision CE CP CE CP CE CP 1 143 843 2 155 2 049 2 312 1 895 174 151 177 189 175 194 211 132 178 211 180 115 309 204 283 188 453 189 336 242 327 271 290 183", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-union-europeenne", "documents": ["plf-2027-jaune-union-europeenne"], "id": "e4cab06af7259506", "ligne": 6341, "tableau": "p210-t085"}
+{"controle": "chevron-seul", "tableau": "p012-t288"}
+{"controle": "chevron-seul", "tableau": "p017-t111"}
+{"controle": "chevron-seul", "tableau": "p040-t268"}
+{"controle": "chevron-seul", "tableau": "p129-t166"}
+{"controle": "chevron-seul", "tableau": "p149-t369"}
+{"controle": "chevron-seul", "tableau": "p149-t533"}
+{"controle": "chevron-seul", "tableau": "p169-t300"}
+{"controle": "en-tete-repete", "tableau": "p040-t268"}
+{"controle": "en-tete-repete", "tableau": "p085-t125"}
+{"controle": "en-tete-repete", "tableau": "p091-t096"}
+{"controle": "en-tete-repete", "tableau": "p095-t217"}
+{"controle": "en-tete-repete", "tableau": "p129-t166"}
+{"controle": "en-tete-repete", "tableau": "p149-t369"}
+{"controle": "en-tete-repete", "tableau": "p163-t189"}
+{"controle": "en-tete-repete", "tableau": "p167-t110"}
+{"controle": "en-tete-repete", "tableau": "p201-t127"}
+{"controle": "en-tete-repete", "tableau": "p202-t125"}
+{"controle": "en-tete-repete", "tableau": "p202-t474"}
+{"controle": "en-tete-repete", "tableau": "p203-t444"}
+{"controle": "en-tete-repete", "tableau": "p208-t125"}
+{"controle": "en-tete-repete", "tableau": "p210-t085"}
+{"controle": "en-tete-repete", "tableau": "p214-t089"}
+{"controle": "en-tete-repete", "tableau": "p217-t089"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 78}
+{"controle": "plusieurs-montants", "tableau": "p014-t111"}
+{"controle": "plusieurs-montants", "tableau": "p098-t355"}
+{"controle": "plusieurs-montants", "tableau": "p210-t085"}

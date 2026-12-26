@@ -1,8 +1,32 @@
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "191719c9a2a0815f", "ligne": 1843, "page": 63, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "65d5086df0733de6", "ligne": 2675, "page": 91, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "841d9c09ca19ef6c", "ligne": 539, "page": 26, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "a92916f850e20e91", "ligne": 2416, "page": 82, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "617c780599fb26d3", "ligne": 2082, "tableau": "p070-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "64915e0fd6e613e1", "ligne": 1052, "tableau": "p040-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "c96f6f25b693fc9d", "ligne": 2772, "tableau": "p094-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2009-pap-conseil-et-controle-de-l-etat"], "id": "774d28dd7ff39c0c", "ligne": 1640, "texte": "### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p037-t692"}
+{"controle": "en-tete-repete", "tableau": "p012-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t503"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t483"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p034-t221"}
+{"controle": "en-tete-repete", "tableau": "p035-t656"}
+{"controle": "en-tete-repete", "tableau": "p037-t692"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p058-t405"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t405"}
+{"controle": "en-tete-repete", "tableau": "p061-t236"}
+{"controle": "en-tete-repete", "tableau": "p068-t221"}
+{"controle": "en-tete-repete", "tableau": "p069-t163"}
+{"controle": "en-tete-repete", "tableau": "p077-t254"}
+{"controle": "en-tete-repete", "tableau": "p077-t442"}
+{"controle": "en-tete-repete", "tableau": "p078-t255"}
+{"controle": "en-tete-repete", "tableau": "p078-t442"}
+{"controle": "en-tete-repete", "tableau": "p080-t236"}
+{"controle": "en-tete-repete", "tableau": "p088-t221"}
+{"controle": "en-tete-repete", "tableau": "p090-t636"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 63}
+{"controle": "nombres-isoles", "page": 82}
+{"controle": "nombres-isoles", "page": 91}
+{"controle": "suivi-cp-en-grille", "tableau": "p040-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p070-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p094-t173"}
+{"controle": "titre-ministre-colle", "page": 55}

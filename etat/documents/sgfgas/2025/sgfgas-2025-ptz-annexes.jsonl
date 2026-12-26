@@ -1,5 +1,22 @@
-{"cellule": "234 240 212 216 234 246 246 256", "colonne": 5, "controle": "plusieurs-montants", "doc": "sgfgas-2025-ptz-annexes", "documents": ["sgfgas-2025-ptz-annexes"], "id": "06751c12dfa076fe", "ligne": 952, "tableau": "p020-t252"}
-{"cellule": "192 695 210 752 226 519 249 852", "colonne": 3, "controle": "plusieurs-montants", "doc": "sgfgas-2025-ptz-annexes", "documents": ["sgfgas-2025-ptz-annexes"], "id": "2aa55386f085111f", "ligne": 933, "tableau": "p020-t084"}
-{"cellule": "238 692 243 751 251 492 213 237 164 088 128 424 140 932 148 098", "colonne": 3, "controle": "plusieurs-montants", "doc": "sgfgas-2025-ptz-annexes", "documents": ["sgfgas-2025-ptz-annexes"], "id": "ecb674dc6b23a88a", "ligne": 952, "tableau": "p020-t252"}
-{"controle": "tableau-une-colonne", "doc": "sgfgas-2025-ptz-annexes", "documents": ["sgfgas-2025-ptz-annexes"], "id": "8368316f24d0a1cc", "ligne": 287, "tableau": "p006-t078"}
-{"controle": "tableau-une-colonne", "doc": "sgfgas-2025-ptz-annexes", "documents": ["sgfgas-2025-ptz-annexes"], "id": "fa0cebe87d3e3568", "ligne": 220, "tableau": "p005-t078"}
+{"controle": "chevron-seul", "tableau": "p003-t070"}
+{"controle": "chevron-seul", "tableau": "p004-t070"}
+{"controle": "chevron-seul", "tableau": "p005-t069"}
+{"controle": "chevron-seul", "tableau": "p006-t069"}
+{"controle": "chevron-seul", "tableau": "p008-t272"}
+{"controle": "en-tete-repete", "tableau": "p003-t070"}
+{"controle": "en-tete-repete", "tableau": "p003-t355"}
+{"controle": "en-tete-repete", "tableau": "p004-t070"}
+{"controle": "en-tete-repete", "tableau": "p004-t351"}
+{"controle": "en-tete-repete", "tableau": "p005-t069"}
+{"controle": "en-tete-repete", "tableau": "p005-t324"}
+{"controle": "en-tete-repete", "tableau": "p006-t069"}
+{"controle": "en-tete-repete", "tableau": "p006-t324"}
+{"controle": "en-tete-repete", "tableau": "p015-t077"}
+{"controle": "en-tete-repete", "tableau": "p016-t080"}
+{"controle": "en-tete-repete", "tableau": "p020-t084"}
+{"controle": "en-tete-repete", "tableau": "p021-t119"}
+{"controle": "en-tete-repete", "tableau": "p021-t308"}
+{"controle": "plusieurs-montants", "tableau": "p020-t084"}
+{"controle": "plusieurs-montants", "tableau": "p020-t252"}
+{"controle": "tableau-une-colonne", "tableau": "p005-t078"}
+{"controle": "tableau-une-colonne", "tableau": "p006-t078"}

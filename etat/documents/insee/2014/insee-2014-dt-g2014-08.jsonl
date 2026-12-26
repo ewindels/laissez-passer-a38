@@ -1,2 +1,7 @@
-{"codes": ["U+F8F1", "U+F8F2"], "controle": "caractere-prive", "doc": "insee-2014-dt-g2014-08", "documents": ["insee-2014-dt-g2014-08"], "id": "b352e57ec2ea5dab", "ligne": 367, "texte": "#####  "}
-{"codes": ["U+F8F3"], "controle": "caractere-prive", "doc": "insee-2014-dt-g2014-08", "documents": ["insee-2014-dt-g2014-08"], "id": "b764ead1b1e1200c", "ligne": 373, "texte": "##### "}
+{"controle": "caractere-prive", "page": 14}
+{"controle": "chevron-seul", "tableau": "p023-t156"}
+{"controle": "chevron-seul", "tableau": "p027-t164"}
+{"controle": "chevron-seul", "tableau": "p028-t127"}
+{"controle": "chevron-seul", "tableau": "p030-t095"}
+{"controle": "chevron-seul", "tableau": "p035-t051"}
+{"controle": "en-tete-repete", "tableau": "p011-t138"}

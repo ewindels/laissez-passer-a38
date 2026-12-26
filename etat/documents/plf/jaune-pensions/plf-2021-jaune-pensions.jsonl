@@ -1,38 +1,112 @@
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "04d7abfda4ef1d4d", "ligne": 3617, "page": 100, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "064f02946cf0c103", "ligne": 2339, "page": 70, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "1b979dbb638febfb", "ligne": 5362, "page": 141, "paragraphes": 74}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "431a760bce11b089", "ligne": 4763, "page": 136, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "44749aaa4bc7c69d", "ligne": 446, "page": 16, "paragraphes": 23}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "95c5de4bb6057bbf", "ligne": 5218, "page": 139, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "9fc6ee33a23e347b", "ligne": 4915, "page": 138, "paragraphes": 107}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "b22eb86bcede2b17", "ligne": 4537, "page": 130, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "d213f66a52fe4a65", "ligne": 878, "page": 30, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "d58c5ed0186eb971", "ligne": 5603, "page": 142, "paragraphes": 38}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "ed3e7f8a746453d5", "ligne": 3147, "page": 89, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "fad491045d0bfb5a", "ligne": 5309, "page": 140, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "ff45be0c8e31cbc3", "ligne": 829, "page": 29, "paragraphes": 11}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "032d79e29696abaf", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "1 306 1 322 1 277 1 332 1 332 1 356 1 355 438 440 437 443 446 452 454 57,1% 57,2% 54,6% 56,8% 56,8% 57,1% 56,7% 56,6% 56,6% 54,0% 55,4% 55,6% 55,8% 55,4% 590 592 609 626 631 632 635", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "107e13960dbfac25", "ligne": 7581, "tableau": "p182-t160"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "12f8bcb503130d4e", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "1bfce0cc74930221", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "1eaff18538a8c6e3", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "32b91965160be360", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "1 390 1 404 1 374 1 475 1 480 1 489 1 498 454 457 450 465 468 471 472 59,7% 59,6% 57,6% 61,1% 61,3% 61,3% 61,4% 59,6% 59,4% 57,5% 60,5% 60,8% 60,7% 60,7% 604 610 635 648 658 660 661", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "349ba7048d1a8cd8", "ligne": 7580, "tableau": "p182-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "4f2420815829848f", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "6e59e19eae07855c", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "703463c977293a1f", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "< 35 ans 35 36 2 1 37 3 38 7 2 1 1 1 0 39 15 6 2 0 0 0 40 16 11 4 0 1 1 0 0 41 12 18 4 2 0 2 1 1 0 42 21 12 3 1 2 0 1 2 1 1 0 43 12 19 8 4 5 1 0 1 1 0 0 44 10 23 3 6 2 2 2 2 1 1 0 45 13 11 2 3 4 3 0 1", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "8909aeb61249bae1", "ligne": 8065, "tableau": "p193-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 13, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "97b537e65e6b5e09", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "9d1e5f1d29ab1606", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "a48ae48f30c3898f", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "af8e5595c1f8dc87", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "c532f75eb13d003a", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 14, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "cfc58645451804b2", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 13, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "e23ca4a63a4a15ea", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "Effectifs 2 357 2 269 2 026 1 613 1 910 1 631 1 980 177 219 184 184 117 159 181 2 350 3 203 3 555 3 241 3 623 3 351 4 043", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "e4731ae1a18f80c6", "ligne": 8063, "tableau": "p193-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 310 357 350 310 160 318 431", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "e4e5b075847c1aba", "ligne": 7949, "tableau": "p191-t160"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "e917c59021f201bd", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 199 231 239 319 390 362 330", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "f1de3066173fb17e", "ligne": 7833, "tableau": "p189-t193"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "fca506c1d224072a", "ligne": 7578, "tableau": "p182-t160"}
-{"cellule": "2009 2010 2011 2012 2013 2014 2015 2 103 2 135 2 079 2 240 2 212 2 214 2 218 635 665 650 675 672 673 673 67,6% 70,1% 68,5% 71,0% 70,5% 70,5% 70,4% 941 886 902 930 950 964 971 › 2 006 2 034 1 975 2 158", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "ff711a741eebdaaf", "ligne": 7578, "tableau": "p182-t160"}
-{"controle": "tableau-une-colonne", "doc": "plf-2021-jaune-pensions", "documents": ["plf-2021-jaune-pensions"], "id": "c85c1f19366c7047", "ligne": 8060, "tableau": "p193-t160"}
+{"controle": "chevron-seul", "tableau": "p009-t274"}
+{"controle": "chevron-seul", "tableau": "p027-t193"}
+{"controle": "chevron-seul", "tableau": "p029-t441"}
+{"controle": "chevron-seul", "tableau": "p036-t112"}
+{"controle": "chevron-seul", "tableau": "p062-t130"}
+{"controle": "chevron-seul", "tableau": "p062-t434"}
+{"controle": "chevron-seul", "tableau": "p064-t253"}
+{"controle": "chevron-seul", "tableau": "p066-t527"}
+{"controle": "chevron-seul", "tableau": "p072-t287"}
+{"controle": "chevron-seul", "tableau": "p079-t165"}
+{"controle": "chevron-seul", "tableau": "p094-t226"}
+{"controle": "chevron-seul", "tableau": "p095-t460"}
+{"controle": "chevron-seul", "tableau": "p102-t192"}
+{"controle": "chevron-seul", "tableau": "p118-t406"}
+{"controle": "chevron-seul", "tableau": "p119-t165"}
+{"controle": "chevron-seul", "tableau": "p120-t122"}
+{"controle": "chevron-seul", "tableau": "p128-t198"}
+{"controle": "chevron-seul", "tableau": "p128-t615"}
+{"controle": "chevron-seul", "tableau": "p145-t556"}
+{"controle": "chevron-seul", "tableau": "p147-t104"}
+{"controle": "chevron-seul", "tableau": "p148-t510"}
+{"controle": "chevron-seul", "tableau": "p151-t115"}
+{"controle": "chevron-seul", "tableau": "p153-t324"}
+{"controle": "chevron-seul", "tableau": "p153-t588"}
+{"controle": "chevron-seul", "tableau": "p165-t160"}
+{"controle": "chevron-seul", "tableau": "p166-t160"}
+{"controle": "chevron-seul", "tableau": "p168-t160"}
+{"controle": "chevron-seul", "tableau": "p179-t160"}
+{"controle": "chevron-seul", "tableau": "p180-t450"}
+{"controle": "chevron-seul", "tableau": "p188-t171"}
+{"controle": "en-tete-repete", "tableau": "p009-t274"}
+{"controle": "en-tete-repete", "tableau": "p010-t096"}
+{"controle": "en-tete-repete", "tableau": "p018-t554"}
+{"controle": "en-tete-repete", "tableau": "p019-t630"}
+{"controle": "en-tete-repete", "tableau": "p021-t175"}
+{"controle": "en-tete-repete", "tableau": "p021-t323"}
+{"controle": "en-tete-repete", "tableau": "p024-t217"}
+{"controle": "en-tete-repete", "tableau": "p028-t193"}
+{"controle": "en-tete-repete", "tableau": "p036-t112"}
+{"controle": "en-tete-repete", "tableau": "p039-t121"}
+{"controle": "en-tete-repete", "tableau": "p043-t122"}
+{"controle": "en-tete-repete", "tableau": "p050-t127"}
+{"controle": "en-tete-repete", "tableau": "p053-t720"}
+{"controle": "en-tete-repete", "tableau": "p055-t127"}
+{"controle": "en-tete-repete", "tableau": "p057-t111"}
+{"controle": "en-tete-repete", "tableau": "p060-t454"}
+{"controle": "en-tete-repete", "tableau": "p061-t189"}
+{"controle": "en-tete-repete", "tableau": "p066-t283"}
+{"controle": "en-tete-repete", "tableau": "p066-t527"}
+{"controle": "en-tete-repete", "tableau": "p071-t520"}
+{"controle": "en-tete-repete", "tableau": "p072-t114"}
+{"controle": "en-tete-repete", "tableau": "p072-t287"}
+{"controle": "en-tete-repete", "tableau": "p072-t579"}
+{"controle": "en-tete-repete", "tableau": "p073-t113"}
+{"controle": "en-tete-repete", "tableau": "p073-t285"}
+{"controle": "en-tete-repete", "tableau": "p073-t492"}
+{"controle": "en-tete-repete", "tableau": "p075-t114"}
+{"controle": "en-tete-repete", "tableau": "p075-t399"}
+{"controle": "en-tete-repete", "tableau": "p076-t452"}
+{"controle": "en-tete-repete", "tableau": "p079-t165"}
+{"controle": "en-tete-repete", "tableau": "p081-t128"}
+{"controle": "en-tete-repete", "tableau": "p094-t226"}
+{"controle": "en-tete-repete", "tableau": "p096-t344"}
+{"controle": "en-tete-repete", "tableau": "p097-t142"}
+{"controle": "en-tete-repete", "tableau": "p114-t243"}
+{"controle": "en-tete-repete", "tableau": "p118-t406"}
+{"controle": "en-tete-repete", "tableau": "p119-t165"}
+{"controle": "en-tete-repete", "tableau": "p120-t122"}
+{"controle": "en-tete-repete", "tableau": "p124-t225"}
+{"controle": "en-tete-repete", "tableau": "p126-t111"}
+{"controle": "en-tete-repete", "tableau": "p126-t583"}
+{"controle": "en-tete-repete", "tableau": "p128-t198"}
+{"controle": "en-tete-repete", "tableau": "p128-t615"}
+{"controle": "en-tete-repete", "tableau": "p134-t380"}
+{"controle": "en-tete-repete", "tableau": "p147-t104"}
+{"controle": "en-tete-repete", "tableau": "p151-t407"}
+{"controle": "en-tete-repete", "tableau": "p152-t615"}
+{"controle": "en-tete-repete", "tableau": "p153-t139"}
+{"controle": "en-tete-repete", "tableau": "p154-t320"}
+{"controle": "en-tete-repete", "tableau": "p165-t160"}
+{"controle": "en-tete-repete", "tableau": "p168-t160"}
+{"controle": "en-tete-repete", "tableau": "p170-t177"}
+{"controle": "en-tete-repete", "tableau": "p172-t148"}
+{"controle": "en-tete-repete", "tableau": "p173-t160"}
+{"controle": "en-tete-repete", "tableau": "p174-t160"}
+{"controle": "en-tete-repete", "tableau": "p182-t160"}
+{"controle": "en-tete-repete", "tableau": "p187-t160"}
+{"controle": "en-tete-repete", "tableau": "p188-t171"}
+{"controle": "en-tete-repete", "tableau": "p189-t193"}
+{"controle": "en-tete-repete", "tableau": "p190-t160"}
+{"controle": "en-tete-repete", "tableau": "p190-t405"}
+{"controle": "en-tete-repete", "tableau": "p191-t160"}
+{"controle": "en-tete-repete", "tableau": "p192-t160"}
+{"controle": "en-tete-repete", "tableau": "p194-t158"}
+{"controle": "nombres-isoles", "page": 100}
+{"controle": "nombres-isoles", "page": 130}
+{"controle": "nombres-isoles", "page": 136}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 139}
+{"controle": "nombres-isoles", "page": 140}
+{"controle": "nombres-isoles", "page": 141}
+{"controle": "nombres-isoles", "page": 142}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "plusieurs-montants", "tableau": "p182-t160"}
+{"controle": "plusieurs-montants", "tableau": "p189-t193"}
+{"controle": "plusieurs-montants", "tableau": "p191-t160"}
+{"controle": "plusieurs-montants", "tableau": "p193-t160"}
+{"controle": "tableau-une-colonne", "tableau": "p193-t160"}

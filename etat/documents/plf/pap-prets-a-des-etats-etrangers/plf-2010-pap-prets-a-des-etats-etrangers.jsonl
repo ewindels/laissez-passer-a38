@@ -1,3 +1,14 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-prets-a-des-etats-etrangers", "documents": ["plf-2010-pap-prets-a-des-etats-etrangers"], "id": "0361a604c99e13ae", "ligne": 748, "tableau": "p039-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-prets-a-des-etats-etrangers", "documents": ["plf-2010-pap-prets-a-des-etats-etrangers"], "id": "d1c5fa568b48e0c5", "ligne": 463, "tableau": "p025-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-prets-a-des-etats-etrangers", "documents": ["plf-2010-pap-prets-a-des-etats-etrangers"], "id": "335bb2fb7769d969", "ligne": 527, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t403"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t403"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t236"}
+{"controle": "en-tete-repete", "tableau": "p038-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t236"}
+{"controle": "en-tete-repete", "tableau": "p051-t221"}
+{"controle": "en-tete-repete", "tableau": "p052-t125"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p039-t173"}
+{"controle": "titre-ministre-colle", "page": 29}

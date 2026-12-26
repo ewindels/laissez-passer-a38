@@ -1,6 +1,36 @@
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "7fc5fbb54748bdf5", "ligne": 1866, "page": 67, "paragraphes": 3}
-{"cellule": "420 272 514 436 939 180 Autorisations Crédits de d’engagement paiement", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "10a204a3c7ee5c46", "ligne": 2935, "tableau": "p093-t415"}
-{"cellule": "420 272 514 436 939 180 Autorisations Crédits de d’engagement paiement", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "c3106b9942cafe24", "ligne": 2935, "tableau": "p093-t415"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "426e4605c67943f1", "ligne": 737, "tableau": "p031-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "b7c34ed261c038e4", "ligne": 3885, "tableau": "p124-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-aide-publique-au-developpement", "documents": ["plf-2012-pap-aide-publique-au-developpement"], "id": "dafc0bf1f113830e", "ligne": 2542, "tableau": "p084-t173"}
+{"controle": "chevron-seul", "tableau": "p017-t509"}
+{"controle": "chevron-seul", "tableau": "p021-t342"}
+{"controle": "chevron-seul", "tableau": "p115-t342"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p017-t509"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t421"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p030-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t254"}
+{"controle": "en-tete-repete", "tableau": "p056-t434"}
+{"controle": "en-tete-repete", "tableau": "p057-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t434"}
+{"controle": "en-tete-repete", "tableau": "p059-t236"}
+{"controle": "en-tete-repete", "tableau": "p072-t221"}
+{"controle": "en-tete-repete", "tableau": "p076-t359"}
+{"controle": "en-tete-repete", "tableau": "p077-t461"}
+{"controle": "en-tete-repete", "tableau": "p083-t344"}
+{"controle": "en-tete-repete", "tableau": "p093-t415"}
+{"controle": "en-tete-repete", "tableau": "p101-t390"}
+{"controle": "en-tete-repete", "tableau": "p101-t580"}
+{"controle": "en-tete-repete", "tableau": "p103-t297"}
+{"controle": "en-tete-repete", "tableau": "p103-t487"}
+{"controle": "en-tete-repete", "tableau": "p112-t254"}
+{"controle": "en-tete-repete", "tableau": "p112-t421"}
+{"controle": "en-tete-repete", "tableau": "p113-t255"}
+{"controle": "en-tete-repete", "tableau": "p113-t421"}
+{"controle": "en-tete-repete", "tableau": "p115-t342"}
+{"controle": "en-tete-repete", "tableau": "p116-t236"}
+{"controle": "en-tete-repete", "tableau": "p123-t221"}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "plusieurs-montants", "tableau": "p093-t415"}
+{"controle": "suivi-cp-en-grille", "tableau": "p031-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p084-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p124-t173"}

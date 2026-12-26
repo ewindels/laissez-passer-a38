@@ -1,8 +1,9 @@
-{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "c1ccf73efb736800", "ligne": 1698, "tableau": "p052-t136"}
-{"cellule": "23 757 835 300 000 291 678 554 107 702 394 44 448 990 446 677 282", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "0a50b568222bf76a", "ligne": 1346, "tableau": "p044-t478"}
-{"cellule": "169 456 638 107 816 187 4 013 136", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "3793b527f18d4262", "ligne": 1301, "tableau": "p044-t180"}
-{"cellule": "360 671 162 131 768 913 115 211 419 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "49c1903fdb615758", "ligne": 6096, "tableau": "p162-t308"}
-{"cellule": "155 079 655 105 760 381 4 081 746", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "626f8ee0082e4fcb", "ligne": 1331, "tableau": "p044-t478"}
-{"cellule": "38 394 911 2 847 344 692 139 475", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "8ea67b6ca73b9d44", "ligne": 1346, "tableau": "p044-t478"}
-{"cellule": "282 238 160 109 541 187 44 380 380 439 007 071", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "98410fbc744e82e7", "ligne": 1317, "tableau": "p044-t180"}
-{"cellule": "14 337 076 245 462 193", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2019-pap-direction-de-l-action-du-gouvernement"], "id": "efd0ebeefa2f7f2b", "ligne": 1346, "tableau": "p044-t478"}
+{"controle": "en-tete-repete", "tableau": "p048-t496"}
+{"controle": "en-tete-repete", "tableau": "p050-t476"}
+{"controle": "en-tete-repete", "tableau": "p126-t463"}
+{"controle": "en-tete-repete", "tableau": "p145-t357"}
+{"controle": "en-tete-repete", "tableau": "p159-t463"}
+{"controle": "montant-en-double", "tableau": "p052-t136"}
+{"controle": "plusieurs-montants", "tableau": "p044-t180"}
+{"controle": "plusieurs-montants", "tableau": "p044-t478"}
+{"controle": "plusieurs-montants", "tableau": "p162-t308"}

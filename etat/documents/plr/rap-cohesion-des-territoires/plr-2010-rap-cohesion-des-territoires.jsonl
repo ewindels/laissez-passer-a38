@@ -1,12 +1,54 @@
-{"cellule": "656 108 857 656 108 857", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "43f8e8e4abe79d30", "ligne": 3355, "tableau": "p114-t358-x292"}
-{"cellule": "-20 420 686 -20 420 686", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "59c30559be04571a", "ligne": 3349, "tableau": "p114-t358"}
-{"cellule": "546 704 342 546 704 342", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "83d3f816f251195d", "ligne": 3355, "tableau": "p114-t358-x292"}
-{"cellule": "2 728 817 206 2 728 817 206", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "8451e483da13e71e", "ligne": 3349, "tableau": "p114-t358"}
-{"cellule": "3 127 386 089 3 127 386 089", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "b6b8b4be475a835a", "ligne": 3349, "tableau": "p114-t358"}
-{"cellule": "-378 148 197 -378 148 197", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "eb909affe7edca38", "ligne": 3349, "tableau": "p114-t358"}
-{"cellule": "109 404 515 109 404 515", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "efc53119932f3795", "ligne": 3355, "tableau": "p114-t358-x292"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "4e4a97019fb72020", "ligne": 5143, "tableau": "p169-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "63cc86952f665ae2", "ligne": 959, "tableau": "p037-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "b9c30b27dbd6ce7b", "ligne": 6504, "tableau": "p211-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "c0dc3b1269d1f707", "ligne": 1987, "tableau": "p073-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-cohesion-des-territoires", "documents": ["plr-2010-rap-cohesion-des-territoires"], "id": "bee2ecbb9f1ea7b3", "ligne": 6204, "texte": "#### RÉNOVATION THERMIQUE DES LOGEMENTS MINISTRE CONCERNE : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT"}
+{"controle": "chevron-seul", "tableau": "p026-t137"}
+{"controle": "chevron-seul", "tableau": "p064-t274"}
+{"controle": "chevron-seul", "tableau": "p092-t342"}
+{"controle": "chevron-seul", "tableau": "p152-t342"}
+{"controle": "chevron-seul", "tableau": "p204-t274"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t464"}
+{"controle": "en-tete-repete", "tableau": "p022-t377"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p025-t518"}
+{"controle": "en-tete-repete", "tableau": "p026-t137"}
+{"controle": "en-tete-repete", "tableau": "p028-t236"}
+{"controle": "en-tete-repete", "tableau": "p061-t255"}
+{"controle": "en-tete-repete", "tableau": "p061-t424"}
+{"controle": "en-tete-repete", "tableau": "p062-t377"}
+{"controle": "en-tete-repete", "tableau": "p064-t274"}
+{"controle": "en-tete-repete", "tableau": "p065-t342"}
+{"controle": "en-tete-repete", "tableau": "p066-t236"}
+{"controle": "en-tete-repete", "tableau": "p087-t255"}
+{"controle": "en-tete-repete", "tableau": "p087-t493"}
+{"controle": "en-tete-repete", "tableau": "p088-t377"}
+{"controle": "en-tete-repete", "tableau": "p092-t342"}
+{"controle": "en-tete-repete", "tableau": "p097-t597"}
+{"controle": "en-tete-repete", "tableau": "p098-t290"}
+{"controle": "en-tete-repete", "tableau": "p099-t236"}
+{"controle": "en-tete-repete", "tableau": "p113-t320"}
+{"controle": "en-tete-repete", "tableau": "p113-t508"}
+{"controle": "en-tete-repete", "tableau": "p130-t613"}
+{"controle": "en-tete-repete", "tableau": "p131-t131"}
+{"controle": "en-tete-repete", "tableau": "p135-t572"}
+{"controle": "en-tete-repete", "tableau": "p136-t131"}
+{"controle": "en-tete-repete", "tableau": "p147-t255"}
+{"controle": "en-tete-repete", "tableau": "p147-t464"}
+{"controle": "en-tete-repete", "tableau": "p148-t377"}
+{"controle": "en-tete-repete", "tableau": "p152-t342"}
+{"controle": "en-tete-repete", "tableau": "p153-t221"}
+{"controle": "en-tete-repete", "tableau": "p155-t236"}
+{"controle": "en-tete-repete", "tableau": "p180-t552"}
+{"controle": "en-tete-repete", "tableau": "p181-t131"}
+{"controle": "en-tete-repete", "tableau": "p188-t363"}
+{"controle": "en-tete-repete", "tableau": "p188-t554"}
+{"controle": "en-tete-repete", "tableau": "p190-t152"}
+{"controle": "en-tete-repete", "tableau": "p202-t254"}
+{"controle": "en-tete-repete", "tableau": "p202-t439"}
+{"controle": "en-tete-repete", "tableau": "p204-t274"}
+{"controle": "en-tete-repete", "tableau": "p205-t236"}
+{"controle": "en-tete-repete", "tableau": "p210-t221"}
+{"controle": "montant-en-double", "tableau": "p114-t358"}
+{"controle": "montant-en-double", "tableau": "p114-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p037-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p073-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p169-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p211-t184"}
+{"controle": "titre-ministre-colle", "page": 199}

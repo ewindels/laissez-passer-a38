@@ -1,6 +1,8 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "25676f497d0c6539", "ligne": 198, "page": 13, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "4ddac4b76255b41b", "ligne": 906, "page": 40, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "c6c5de21e7431244", "ligne": 594, "page": 26, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "c85e3d654f0f1dc3", "ligne": 526, "page": 25, "paragraphes": 14}
-{"cellule": "391 318 414 436 157 120", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "55a371136a08ef46", "ligne": 460, "tableau": "p023-t134"}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2023-neb-economie", "documents": ["cour-des-comptes-2023-neb-economie"], "id": "a26c9ee05f1038f6", "ligne": 539, "tableau": "p025-t223"}
+{"controle": "chevron-seul", "tableau": "p044-t138"}
+{"controle": "en-tete-repete", "tableau": "p060-t204"}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "plusieurs-montants", "tableau": "p023-t134"}
+{"controle": "tableau-une-colonne", "tableau": "p025-t223"}

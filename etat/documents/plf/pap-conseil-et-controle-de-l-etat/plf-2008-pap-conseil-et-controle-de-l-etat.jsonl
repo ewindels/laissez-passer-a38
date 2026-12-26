@@ -1,9 +1,37 @@
-{"cellule": "1 200 000 1 200 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "058eb76aa2327a5b", "ligne": 1900, "tableau": "p065-t364"}
-{"cellule": "1 900 000 1 900 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "7730a20e39ed3c9b", "ligne": 1900, "tableau": "p065-t364"}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "003599d63ac8203f", "ligne": 2419, "page": 83, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "94ff266ed23758f6", "ligne": 1534, "page": 55, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "fc2b8a5fc375d349", "ligne": 2157, "page": 75, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "401baca41e2d250d", "ligne": 1789, "tableau": "p062-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "6efe50dce93f7b1f", "ligne": 2489, "tableau": "p086-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "7c0abcdf210060da", "ligne": 860, "tableau": "p033-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2008-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2008-pap-conseil-et-controle-de-l-etat"], "id": "35ab7c106dd3329e", "ligne": 1323, "texte": "### CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p014-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t483"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t483"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t483"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t221"}
+{"controle": "en-tete-repete", "tableau": "p029-t472"}
+{"controle": "en-tete-repete", "tableau": "p049-t254"}
+{"controle": "en-tete-repete", "tableau": "p049-t429"}
+{"controle": "en-tete-repete", "tableau": "p050-t255"}
+{"controle": "en-tete-repete", "tableau": "p050-t372"}
+{"controle": "en-tete-repete", "tableau": "p051-t255"}
+{"controle": "en-tete-repete", "tableau": "p051-t372"}
+{"controle": "en-tete-repete", "tableau": "p053-t236"}
+{"controle": "en-tete-repete", "tableau": "p060-t221"}
+{"controle": "en-tete-repete", "tableau": "p061-t137"}
+{"controle": "en-tete-repete", "tableau": "p069-t254"}
+{"controle": "en-tete-repete", "tableau": "p069-t442"}
+{"controle": "en-tete-repete", "tableau": "p070-t255"}
+{"controle": "en-tete-repete", "tableau": "p070-t442"}
+{"controle": "en-tete-repete", "tableau": "p071-t255"}
+{"controle": "en-tete-repete", "tableau": "p071-t442"}
+{"controle": "en-tete-repete", "tableau": "p073-t236"}
+{"controle": "en-tete-repete", "tableau": "p081-t221"}
+{"controle": "en-tete-repete", "tableau": "p083-t188"}
+{"controle": "montant-en-double", "tableau": "p065-t364"}
+{"controle": "nombres-isoles", "page": 55}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "nombres-isoles", "page": 83}
+{"controle": "suivi-cp-en-grille", "tableau": "p033-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p062-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p086-t173"}
+{"controle": "titre-ministre-colle", "page": 47}

@@ -1,4 +1,4 @@
-{"cellule": "29,3 29,3", "colonne": 4, "controle": "montant-en-double", "doc": "cour-des-comptes-2017-neb-agriculture", "documents": ["cour-des-comptes-2017-neb-agriculture"], "id": "4988fb0f6c05c6c9", "ligne": 282, "tableau": "p016-t193"}
-{"cellule": "11,8 11,8", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2017-neb-agriculture", "documents": ["cour-des-comptes-2017-neb-agriculture"], "id": "57bb417ff5eb8a5e", "ligne": 282, "tableau": "p016-t193"}
-{"cellule": "17,3 17,3", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2017-neb-agriculture", "documents": ["cour-des-comptes-2017-neb-agriculture"], "id": "c5f9709f87cd50ce", "ligne": 282, "tableau": "p016-t193"}
-{"cellule": "652,1 652,1", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2017-neb-agriculture", "documents": ["cour-des-comptes-2017-neb-agriculture"], "id": "de6a701926fed0f9", "ligne": 285, "tableau": "p016-t193"}
+{"controle": "chevron-seul", "tableau": "p042-t216"}
+{"controle": "en-tete-repete", "tableau": "p016-t193"}
+{"controle": "en-tete-repete", "tableau": "p042-t216"}
+{"controle": "montant-en-double", "tableau": "p016-t193"}

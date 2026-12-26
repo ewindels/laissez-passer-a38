@@ -1,7 +1,43 @@
-{"cellule": "60 60", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "041c65b2ba3d5844", "ligne": 4146, "tableau": "p129-t410"}
-{"cellule": "4 661 4 661", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "0486f7b6eec7229b", "ligne": 4144, "tableau": "p129-t410"}
-{"cellule": "4 748 4 748", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "64e664d5c692baab", "ligne": 4154, "tableau": "p129-t410"}
-{"cellule": "6 353 6 353", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "cf225d4a2b870831", "ligne": 4144, "tableau": "p129-t410"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "6e9b959a3f6ebf76", "ligne": 4718, "texte": "### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "df56de06dc37ce88", "ligne": 365, "texte": "### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-action-exterieure-de-l-etat", "documents": ["plf-2015-pap-action-exterieure-de-l-etat"], "id": "f603e034792529c1", "ligne": 5566, "texte": "### CONFÉRENCE ’PARIS CLIMAT 2015’ MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL"}
+{"controle": "chevron-seul", "tableau": "p050-t365"}
+{"controle": "chevron-seul", "tableau": "p107-t375"}
+{"controle": "chevron-seul", "tableau": "p163-t137"}
+{"controle": "chevron-seul", "tableau": "p167-t139"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p015-t244"}
+{"controle": "en-tete-repete", "tableau": "p030-t199"}
+{"controle": "en-tete-repete", "tableau": "p041-t254"}
+{"controle": "en-tete-repete", "tableau": "p041-t450"}
+{"controle": "en-tete-repete", "tableau": "p042-t255"}
+{"controle": "en-tete-repete", "tableau": "p042-t451"}
+{"controle": "en-tete-repete", "tableau": "p044-t221"}
+{"controle": "en-tete-repete", "tableau": "p047-t226"}
+{"controle": "en-tete-repete", "tableau": "p049-t135"}
+{"controle": "en-tete-repete", "tableau": "p054-t170"}
+{"controle": "en-tete-repete", "tableau": "p095-t254"}
+{"controle": "en-tete-repete", "tableau": "p095-t487"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p096-t467"}
+{"controle": "en-tete-repete", "tableau": "p098-t221"}
+{"controle": "en-tete-repete", "tableau": "p106-t367"}
+{"controle": "en-tete-repete", "tableau": "p110-t170"}
+{"controle": "en-tete-repete", "tableau": "p133-t462"}
+{"controle": "en-tete-repete", "tableau": "p133-t652"}
+{"controle": "en-tete-repete", "tableau": "p136-t600"}
+{"controle": "en-tete-repete", "tableau": "p137-t131"}
+{"controle": "en-tete-repete", "tableau": "p139-t255"}
+{"controle": "en-tete-repete", "tableau": "p139-t445"}
+{"controle": "en-tete-repete", "tableau": "p143-t155"}
+{"controle": "en-tete-repete", "tableau": "p143-t345"}
+{"controle": "en-tete-repete", "tableau": "p157-t254"}
+{"controle": "en-tete-repete", "tableau": "p157-t413"}
+{"controle": "en-tete-repete", "tableau": "p158-t255"}
+{"controle": "en-tete-repete", "tableau": "p158-t413"}
+{"controle": "en-tete-repete", "tableau": "p160-t221"}
+{"controle": "en-tete-repete", "tableau": "p162-t135"}
+{"controle": "en-tete-repete", "tableau": "p178-t254"}
+{"controle": "en-tete-repete", "tableau": "p178-t421"}
+{"controle": "en-tete-repete", "tableau": "p180-t221"}
+{"controle": "montant-en-double", "tableau": "p129-t410"}
+{"controle": "titre-ministre-colle", "page": 149}
+{"controle": "titre-ministre-colle", "page": 175}
+{"controle": "titre-ministre-colle", "page": 17}

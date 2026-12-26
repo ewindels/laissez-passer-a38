@@ -1,7 +1,14 @@
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "881d3e5e587f1f94", "ligne": 418, "page": 22, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "c0b7f0663fd5411e", "ligne": 1336, "page": 48, "paragraphes": 4}
-{"cellule": "825 000 000 813 707 288", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "2cbd9581856d00ea", "ligne": 144, "tableau": "p009-t242"}
-{"cellule": "688 000 000 675 742 004", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "f01d880a6a0705f5", "ligne": 144, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "a5598bb88962070f", "ligne": 893, "tableau": "p035-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "719df7e007c6f2f2", "ligne": 655, "texte": "### CONTRACTUALISATION POUR LE DÉVELOPPEMENT ET LA MODERNISATION DE L’APPRENTISSAGE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROF"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-apprentissage", "documents": ["plr-2013-rap-apprentissage"], "id": "c589f9ad2d4dcb68", "ligne": 1045, "texte": "### INCITATIONS FINANCIÈRES EN DIRECTION DES ENTREPRISES RESPECTANT LES QUOTAS EN ALTERNANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MICHEL SAPIN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMA"}
+{"controle": "chevron-seul", "tableau": "p020-t274"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t395"}
+{"controle": "en-tete-repete", "tableau": "p020-t274"}
+{"controle": "en-tete-repete", "tableau": "p031-t255"}
+{"controle": "en-tete-repete", "tableau": "p031-t429"}
+{"controle": "en-tete-repete", "tableau": "p044-t255"}
+{"controle": "en-tete-repete", "tableau": "p044-t429"}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p035-t170"}
+{"controle": "titre-ministre-colle", "page": 27}
+{"controle": "titre-ministre-colle", "page": 39}

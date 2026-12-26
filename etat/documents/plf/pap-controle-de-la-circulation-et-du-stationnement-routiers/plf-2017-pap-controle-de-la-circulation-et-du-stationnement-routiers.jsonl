@@ -1,4 +1,4 @@
-{"cellule": "664 790 165 664 790 165", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "09bcc877f87abd9d", "ligne": 1883, "tableau": "p062-t358"}
-{"cellule": "438 776 184 438 776 184", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "47ba7664a93491b6", "ligne": 2083, "tableau": "p070-t434"}
-{"cellule": "438 776 184 438 776 184", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "7f407b5d4d6de717", "ligne": 2083, "tableau": "p070-t434"}
-{"cellule": "664 790 165 664 790 165", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2017-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "81a0c6013110ff3b", "ligne": 1883, "tableau": "p062-t358"}
+{"controle": "en-tete-repete", "tableau": "p050-t168"}
+{"controle": "en-tete-repete", "tableau": "p050-t373"}
+{"controle": "montant-en-double", "tableau": "p062-t358"}
+{"controle": "montant-en-double", "tableau": "p070-t434"}

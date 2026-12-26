@@ -1,7 +1,44 @@
-{"cellule": "29 000 000 29 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "1b1b56c98fa09991", "ligne": 3325, "tableau": "p113-t546"}
-{"cellule": "29 000 000 29 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "251896f38421cb59", "ligne": 3325, "tableau": "p113-t546"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "0ef4c2402f5f8d47", "ligne": 1782, "tableau": "p070-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "35cf228e2da32437", "ligne": 3241, "tableau": "p111-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "63baeef78ffe656c", "ligne": 4149, "tableau": "p142-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "98ae8cbc0bcfceef", "ligne": 845, "tableau": "p037-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "43b9741e066943c8", "ligne": 3543, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p025-t342"}
+{"controle": "chevron-seul", "tableau": "p026-t137"}
+{"controle": "chevron-seul", "tableau": "p101-t342"}
+{"controle": "en-tete-repete", "tableau": "p015-t244"}
+{"controle": "en-tete-repete", "tableau": "p022-t254"}
+{"controle": "en-tete-repete", "tableau": "p022-t384"}
+{"controle": "en-tete-repete", "tableau": "p023-t255"}
+{"controle": "en-tete-repete", "tableau": "p023-t385"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p026-t137"}
+{"controle": "en-tete-repete", "tableau": "p027-t236"}
+{"controle": "en-tete-repete", "tableau": "p036-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t254"}
+{"controle": "en-tete-repete", "tableau": "p056-t384"}
+{"controle": "en-tete-repete", "tableau": "p057-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t385"}
+{"controle": "en-tete-repete", "tableau": "p059-t236"}
+{"controle": "en-tete-repete", "tableau": "p069-t221"}
+{"controle": "en-tete-repete", "tableau": "p082-t155"}
+{"controle": "en-tete-repete", "tableau": "p082-t345"}
+{"controle": "en-tete-repete", "tableau": "p085-t155"}
+{"controle": "en-tete-repete", "tableau": "p085-t345"}
+{"controle": "en-tete-repete", "tableau": "p087-t587"}
+{"controle": "en-tete-repete", "tableau": "p088-t131"}
+{"controle": "en-tete-repete", "tableau": "p090-t155"}
+{"controle": "en-tete-repete", "tableau": "p090-t345"}
+{"controle": "en-tete-repete", "tableau": "p098-t254"}
+{"controle": "en-tete-repete", "tableau": "p098-t413"}
+{"controle": "en-tete-repete", "tableau": "p099-t255"}
+{"controle": "en-tete-repete", "tableau": "p099-t413"}
+{"controle": "en-tete-repete", "tableau": "p101-t342"}
+{"controle": "en-tete-repete", "tableau": "p102-t236"}
+{"controle": "en-tete-repete", "tableau": "p110-t221"}
+{"controle": "en-tete-repete", "tableau": "p124-t254"}
+{"controle": "en-tete-repete", "tableau": "p124-t372"}
+{"controle": "en-tete-repete", "tableau": "p125-t255"}
+{"controle": "en-tete-repete", "tableau": "p125-t372"}
+{"controle": "en-tete-repete", "tableau": "p141-t221"}
+{"controle": "montant-en-double", "tableau": "p113-t546"}
+{"controle": "suivi-cp-en-grille", "tableau": "p037-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p070-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p111-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p142-t173"}
+{"controle": "titre-ministre-colle", "page": 121}

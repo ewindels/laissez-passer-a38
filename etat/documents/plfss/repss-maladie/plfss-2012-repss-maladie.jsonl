@@ -1,32 +1,39 @@
-{"cellule": "33,2 % 33,2 %", "colonne": 4, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "bd6ff8597b21114f", "ligne": 2278, "tableau": "p095-t305"}
-{"cellule": "78,3 78,3", "colonne": 1, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "bfc983f519f27bc6", "ligne": 2089, "tableau": "p084-t293"}
-{"cellule": "13,9 % 13,9 %", "colonne": 4, "controle": "montant-en-double", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "f97a8a68dd18ccb5", "ligne": 2277, "tableau": "p095-t305"}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "101e06995346d80c", "ligne": 1714, "page": 67, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "179153ad062c5a69", "ligne": 258, "page": 12, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "19d20008312ac05b", "ligne": 1588, "page": 64, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "1f9dfb9c151b621a", "ligne": 989, "page": 42, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "1faa8db70621655a", "ligne": 2206, "page": 94, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "2711e354f3898a33", "ligne": 643, "page": 30, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "37beede7dc5159ee", "ligne": 327, "page": 16, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "3ee7812d2d75e737", "ligne": 1623, "page": 65, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "4bfdeb844f10f9ef", "ligne": 453, "page": 18, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "4cd5d90b96366989", "ligne": 1844, "page": 72, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "4d3eeda13895f15c", "ligne": 60, "page": 4, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "5885e897c9955ffc", "ligne": 1169, "page": 45, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "60784021f68637bd", "ligne": 1935, "page": 74, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "6a4e65411b90817d", "ligne": 1220, "page": 48, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "6a5b6908a1f1e32b", "ligne": 88, "page": 6, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "703d33331c95127d", "ligne": 1086, "page": 43, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "7341bca2bd9fe6ac", "ligne": 1139, "page": 44, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "753ff0c0ae0050eb", "ligne": 1300, "page": 51, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "7bac4a71de33211b", "ligne": 808, "page": 36, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "9eaa2433943cce47", "ligne": 1673, "page": 66, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "abd756b8ac1a981c", "ligne": 1780, "page": 69, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "bf504450da7ff543", "ligne": 1263, "page": 50, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "cb6c3e167f1b81ca", "ligne": 900, "page": 38, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "cb760f738d180cea", "ligne": 194, "page": 10, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "d22a2dcc97989150", "ligne": 227, "page": 11, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "dd09aa6ea4e1763e", "ligne": 1972, "page": 75, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "e475f8b8b1fd9f47", "ligne": 1368, "page": 52, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "f590940dcb186035", "ligne": 1743, "page": 68, "paragraphes": 6}
-{"cellule": "98 032 115 121 151 208", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2012-repss-maladie", "documents": ["plfss-2012-repss-maladie"], "id": "32a54eab8ec1c06f", "ligne": 709, "tableau": "p032-t162"}
+{"controle": "chevron-seul", "tableau": "p065-t104"}
+{"controle": "chevron-seul", "tableau": "p095-t305"}
+{"controle": "chevron-seul", "tableau": "p097-t256"}
+{"controle": "chevron-seul", "tableau": "p154-t477"}
+{"controle": "chevron-seul", "tableau": "p155-t381"}
+{"controle": "en-tete-repete", "tableau": "p104-t382"}
+{"controle": "en-tete-repete", "tableau": "p110-t513"}
+{"controle": "en-tete-repete", "tableau": "p146-t362"}
+{"controle": "montant-en-double", "tableau": "p084-t293"}
+{"controle": "montant-en-double", "tableau": "p095-t305"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 18}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "nombres-isoles", "page": 4}
+{"controle": "nombres-isoles", "page": 50}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "nombres-isoles", "page": 65}
+{"controle": "nombres-isoles", "page": 66}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 68}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "nombres-isoles", "page": 6}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "nombres-isoles", "page": 94}
+{"controle": "plusieurs-montants", "tableau": "p032-t162"}

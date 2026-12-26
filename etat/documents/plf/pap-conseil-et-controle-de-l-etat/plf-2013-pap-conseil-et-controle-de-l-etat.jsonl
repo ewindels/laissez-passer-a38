@@ -1,5 +1,28 @@
-{"cellule": "1 300 000 1 300 000", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2013-pap-conseil-et-controle-de-l-etat"], "id": "a18fb1aec997e5fa", "ligne": 2056, "tableau": "p063-t193"}
-{"cellule": "92 92", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2013-pap-conseil-et-controle-de-l-etat"], "id": "e2060b9b20b7dd96", "ligne": 2057, "tableau": "p063-t193"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2013-pap-conseil-et-controle-de-l-etat"], "id": "24c0232f506923aa", "ligne": 2228, "texte": "### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2013-pap-conseil-et-controle-de-l-etat"], "id": "3d02d2b588db6aa5", "ligne": 1566, "texte": "### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2013-pap-conseil-et-controle-de-l-etat"], "id": "bd71497710770a19", "ligne": 328, "texte": "### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p033-t239"}
+{"controle": "chevron-seul", "tableau": "p086-t512"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p015-t244"}
+{"controle": "en-tete-repete", "tableau": "p027-t254"}
+{"controle": "en-tete-repete", "tableau": "p027-t495"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t496"}
+{"controle": "en-tete-repete", "tableau": "p030-t221"}
+{"controle": "en-tete-repete", "tableau": "p031-t561"}
+{"controle": "en-tete-repete", "tableau": "p032-t640"}
+{"controle": "en-tete-repete", "tableau": "p056-t254"}
+{"controle": "en-tete-repete", "tableau": "p056-t405"}
+{"controle": "en-tete-repete", "tableau": "p057-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t405"}
+{"controle": "en-tete-repete", "tableau": "p059-t221"}
+{"controle": "en-tete-repete", "tableau": "p061-t394"}
+{"controle": "en-tete-repete", "tableau": "p063-t193"}
+{"controle": "en-tete-repete", "tableau": "p078-t254"}
+{"controle": "en-tete-repete", "tableau": "p078-t503"}
+{"controle": "en-tete-repete", "tableau": "p079-t255"}
+{"controle": "en-tete-repete", "tableau": "p079-t442"}
+{"controle": "en-tete-repete", "tableau": "p081-t221"}
+{"controle": "en-tete-repete", "tableau": "p084-t620"}
+{"controle": "montant-en-double", "tableau": "p063-t193"}
+{"controle": "titre-ministre-colle", "page": 17}
+{"controle": "titre-ministre-colle", "page": 49}
+{"controle": "titre-ministre-colle", "page": 69}

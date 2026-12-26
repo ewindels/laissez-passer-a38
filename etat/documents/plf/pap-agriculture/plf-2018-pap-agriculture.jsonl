@@ -1,2 +1,5 @@
-{"cellule": "480 392 865 480 392 865", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-agriculture", "documents": ["plf-2018-pap-agriculture"], "id": "09aa9e5b50efae14", "ligne": 1852, "tableau": "p063-t499"}
-{"cellule": "480 392 865 480 392 865", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-agriculture", "documents": ["plf-2018-pap-agriculture"], "id": "be78e48b88fbbd50", "ligne": 1852, "tableau": "p063-t499"}
+{"controle": "en-tete-repete", "tableau": "p104-t573"}
+{"controle": "en-tete-repete", "tableau": "p105-t130"}
+{"controle": "en-tete-repete", "tableau": "p123-t476"}
+{"controle": "en-tete-repete", "tableau": "p167-t140"}
+{"controle": "montant-en-double", "tableau": "p063-t499"}

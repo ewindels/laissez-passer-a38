@@ -1,6 +1,43 @@
-{"cellule": "29 29", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "20472821d306df48", "ligne": 2596, "tableau": "p079-t410"}
-{"cellule": "14 14", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "d839af302f032990", "ligne": 2587, "tableau": "p079-t410"}
-{"cellule": "29 29", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "f5751c3260805109", "ligne": 2596, "tableau": "p079-t410"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "30514203e0c5b8b7", "ligne": 829, "page": 29, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "1cd51178ad8161b7", "ligne": 5231, "texte": "### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2015-pap-direction-de-l-action-du-gouvernement"], "id": "b38dfee3fc27347c", "ligne": 3386, "texte": "### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p040-t342"}
+{"controle": "chevron-seul", "tableau": "p048-t137"}
+{"controle": "chevron-seul", "tableau": "p079-t410"}
+{"controle": "chevron-seul", "tableau": "p082-t553"}
+{"controle": "chevron-seul", "tableau": "p118-t243"}
+{"controle": "chevron-seul", "tableau": "p134-t335"}
+{"controle": "chevron-seul", "tableau": "p136-t137"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p037-t506"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p038-t492"}
+{"controle": "en-tete-repete", "tableau": "p040-t342"}
+{"controle": "en-tete-repete", "tableau": "p041-t221"}
+{"controle": "en-tete-repete", "tableau": "p042-t145"}
+{"controle": "en-tete-repete", "tableau": "p042-t460"}
+{"controle": "en-tete-repete", "tableau": "p045-t520"}
+{"controle": "en-tete-repete", "tableau": "p052-t170"}
+{"controle": "en-tete-repete", "tableau": "p082-t155"}
+{"controle": "en-tete-repete", "tableau": "p082-t345"}
+{"controle": "en-tete-repete", "tableau": "p082-t553"}
+{"controle": "en-tete-repete", "tableau": "p083-t650"}
+{"controle": "en-tete-repete", "tableau": "p084-t157"}
+{"controle": "en-tete-repete", "tableau": "p087-t414"}
+{"controle": "en-tete-repete", "tableau": "p087-t604"}
+{"controle": "en-tete-repete", "tableau": "p090-t297"}
+{"controle": "en-tete-repete", "tableau": "p090-t487"}
+{"controle": "en-tete-repete", "tableau": "p092-t385"}
+{"controle": "en-tete-repete", "tableau": "p092-t575"}
+{"controle": "en-tete-repete", "tableau": "p095-t155"}
+{"controle": "en-tete-repete", "tableau": "p095-t345"}
+{"controle": "en-tete-repete", "tableau": "p127-t254"}
+{"controle": "en-tete-repete", "tableau": "p127-t471"}
+{"controle": "en-tete-repete", "tableau": "p128-t255"}
+{"controle": "en-tete-repete", "tableau": "p128-t472"}
+{"controle": "en-tete-repete", "tableau": "p130-t221"}
+{"controle": "en-tete-repete", "tableau": "p134-t135"}
+{"controle": "en-tete-repete", "tableau": "p165-t221"}
+{"controle": "en-tete-repete", "tableau": "p168-t356"}
+{"controle": "montant-en-double", "tableau": "p079-t410"}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "titre-ministre-colle", "page": 101}
+{"controle": "titre-ministre-colle", "page": 155}

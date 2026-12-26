@@ -1,7 +1,41 @@
-{"controle": "suivi-cp-en-grille", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "ac9ffac88237d278", "ligne": 2791, "tableau": "p095-t174"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "e8f754fdb949f139", "ligne": 795, "tableau": "p031-t174"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "0136e5c10f0c1996", "ligne": 1025, "texte": "### ARTE-FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "2b2ffc581e87e7fa", "ligne": 292, "texte": "### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "659796f97b3d2139", "ligne": 2442, "texte": "### RADIO FRANCE INTERNATIONALE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "cbdb6700f2e518dc", "ligne": 2891, "texte": "### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2008-rap-avances-a-l-audiovisuel-public"], "id": "cf792f61e8c881f1", "ligne": 1736, "texte": "### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "chevron-seul", "tableau": "p041-t173"}
+{"controle": "chevron-seul", "tableau": "p054-t170"}
+{"controle": "chevron-seul", "tableau": "p056-t224"}
+{"controle": "chevron-seul", "tableau": "p057-t134"}
+{"controle": "chevron-seul", "tableau": "p058-t159"}
+{"controle": "chevron-seul", "tableau": "p059-t159"}
+{"controle": "chevron-seul", "tableau": "p076-t170"}
+{"controle": "chevron-seul", "tableau": "p112-t170"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t402"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p041-t173"}
+{"controle": "en-tete-repete", "tableau": "p043-t255"}
+{"controle": "en-tete-repete", "tableau": "p043-t402"}
+{"controle": "en-tete-repete", "tableau": "p045-t342"}
+{"controle": "en-tete-repete", "tableau": "p046-t236"}
+{"controle": "en-tete-repete", "tableau": "p056-t224"}
+{"controle": "en-tete-repete", "tableau": "p057-t134"}
+{"controle": "en-tete-repete", "tableau": "p058-t159"}
+{"controle": "en-tete-repete", "tableau": "p059-t159"}
+{"controle": "en-tete-repete", "tableau": "p065-t255"}
+{"controle": "en-tete-repete", "tableau": "p065-t402"}
+{"controle": "en-tete-repete", "tableau": "p067-t342"}
+{"controle": "en-tete-repete", "tableau": "p068-t236"}
+{"controle": "en-tete-repete", "tableau": "p081-t126"}
+{"controle": "en-tete-repete", "tableau": "p086-t255"}
+{"controle": "en-tete-repete", "tableau": "p086-t402"}
+{"controle": "en-tete-repete", "tableau": "p088-t342"}
+{"controle": "en-tete-repete", "tableau": "p089-t236"}
+{"controle": "en-tete-repete", "tableau": "p102-t255"}
+{"controle": "en-tete-repete", "tableau": "p102-t402"}
+{"controle": "en-tete-repete", "tableau": "p104-t342"}
+{"controle": "en-tete-repete", "tableau": "p105-t236"}
+{"controle": "suivi-cp-en-grille", "tableau": "p031-t174"}
+{"controle": "suivi-cp-en-grille", "tableau": "p095-t174"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 39}
+{"controle": "titre-ministre-colle", "page": 61}
+{"controle": "titre-ministre-colle", "page": 83}
+{"controle": "titre-ministre-colle", "page": 99}

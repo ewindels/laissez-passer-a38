@@ -1,3 +1,12 @@
-{"cellule": "› -33 195 25 936 17 846 7 258 801 648 202 153", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2017-neb-enseignement-scolaire", "documents": ["cour-des-comptes-2017-neb-enseignement-scolaire"], "id": "3e447ba4f005a6ec", "ligne": 755, "tableau": "p032-t227"}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2017-neb-enseignement-scolaire", "documents": ["cour-des-comptes-2017-neb-enseignement-scolaire"], "id": "1a3a02634f32132f", "ligne": 301, "tableau": "p017-t254"}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2017-neb-enseignement-scolaire", "documents": ["cour-des-comptes-2017-neb-enseignement-scolaire"], "id": "844cfd5e0b924200", "ligne": 682, "tableau": "p032-t209"}
+{"controle": "chevron-seul", "tableau": "p013-t298"}
+{"controle": "chevron-seul", "tableau": "p050-t418"}
+{"controle": "chevron-seul", "tableau": "p059-t203"}
+{"controle": "chevron-seul", "tableau": "p060-t176"}
+{"controle": "en-tete-repete", "tableau": "p023-t232"}
+{"controle": "en-tete-repete", "tableau": "p025-t225"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p026-t194"}
+{"controle": "en-tete-repete", "tableau": "p037-t206"}
+{"controle": "plusieurs-montants", "tableau": "p032-t227"}
+{"controle": "tableau-une-colonne", "tableau": "p017-t254"}
+{"controle": "tableau-une-colonne", "tableau": "p032-t209"}

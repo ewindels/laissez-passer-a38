@@ -1,2 +1,2 @@
-{"cellule": "268 800 000 268 800 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2019-pap-avances-a-divers-services-de-l-etat"], "id": "39e23f131f51eff1", "ligne": 741, "tableau": "p033-t409"}
-{"cellule": "268 800 000 268 800 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2019-pap-avances-a-divers-services-de-l-etat"], "id": "c61a0c7785261410", "ligne": 741, "tableau": "p033-t409"}
+{"controle": "en-tete-repete", "tableau": "p033-t409"}
+{"controle": "montant-en-double", "tableau": "p033-t409"}

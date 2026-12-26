@@ -1,10 +1,12 @@
-{"cellule": "Total des AE consommées 159 510 590 67 541 427 13 739 112 1 483 270 160 285 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "0f9c2913c57a2202", "ligne": 639, "tableau": "p023-t189"}
-{"cellule": "Total des AE consommées 12 613 829 26 386 096 618 955 288 -800", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "1333f2a339d14b74", "ligne": 2735, "tableau": "p074-t410"}
-{"cellule": "Total des CP prévus en LFI 160 602 988 42 850 000 15 642 589 1 527 811 726 688 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "1a0466a64983ac3b", "ligne": 657, "tableau": "p023-t415"}
-{"cellule": "Total des AE prévues en LFI 160 602 988 42 850 000 12 186 130 1 528 375 463 300 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "6a68626e154312c2", "ligne": 638, "tableau": "p023-t189"}
-{"cellule": "Total des CP consommés 13 166 175 7 968 583 570 805 564 12 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "85f9578e399e73e5", "ligne": 2765, "tableau": "p075-t136"}
-{"cellule": "Total des AE prévues en LFI 1 165 101 2 640 000 770 763 131 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "8690ba6447508435", "ligne": 2734, "tableau": "p074-t410"}
-{"cellule": "Total des CP consommés 12 448 374 11 525 548 674 962 014", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "871ab21a9a946d5c", "ligne": 2703, "tableau": "p073-t602"}
-{"cellule": "Total des CP consommés 159 510 590 66 525 835 14 378 168 1 486 559 813 937 678", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "b4619a0860480caa", "ligne": 658, "tableau": "p023-t415"}
-{"cellule": "Total des CP prévus en LFI 1 089 101 481 378 601 704 192", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "d6e51a0af01c3cca", "ligne": 2699, "tableau": "p073-t602"}
-{"cellule": "Total des CP prévus en LFI 1 165 101 6 390 000 617 317 843 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-outre-mer", "documents": ["plr-2021-rap-outre-mer"], "id": "fd350a279b5a3d7e", "ligne": 2764, "tableau": "p075-t136"}
+{"controle": "chevron-seul", "tableau": "p030-t578"}
+{"controle": "chevron-seul", "tableau": "p128-t399"}
+{"controle": "en-tete-repete", "tableau": "p034-t312"}
+{"controle": "en-tete-repete", "tableau": "p036-t119"}
+{"controle": "en-tete-repete", "tableau": "p038-t189"}
+{"controle": "en-tete-repete", "tableau": "p063-t204"}
+{"controle": "en-tete-repete", "tableau": "p063-t489"}
+{"controle": "plusieurs-montants", "tableau": "p023-t189"}
+{"controle": "plusieurs-montants", "tableau": "p023-t415"}
+{"controle": "plusieurs-montants", "tableau": "p073-t602"}
+{"controle": "plusieurs-montants", "tableau": "p074-t410"}
+{"controle": "plusieurs-montants", "tableau": "p075-t136"}

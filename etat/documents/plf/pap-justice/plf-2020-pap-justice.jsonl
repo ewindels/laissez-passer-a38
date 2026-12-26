@@ -1,7 +1,29 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "1c6677ab0a6c85dd", "ligne": 9041, "texte": "Socle Exécution 2019 retraitée 136,40 Prévision Exécution 2019 hors CAS Pensions 136,64 Impact des mesures de transfert et de périmètre 2019-2020 0,21 Débasage de dépenses au profil atypique : -0,45 -"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "2dca1e5374b870a5", "ligne": 10968, "texte": "Socle Exécution 2019 retraitée 2,32 Prévision Exécution 2019 hors CAS Pensions 2,32 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 0,00 - GIPA"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "366b76bfda5c409a", "ligne": 4316, "texte": "Socle Exécution 2019 retraitée 1 654,03 Prévision Exécution 2019 hors CAS Pensions 1 676,23 Impact des mesures de transfert et de périmètre 2019-2020 -1,22 Débasage de dépenses au profil atypique : -2"}
-{"cellule": "209 078 463 155 392 847 155 252 822 140 025 53 685 616", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "0c38b9d6fee57522", "ligne": 6282, "tableau": "p166-t366"}
-{"cellule": "897 955 603 697 559 637 695 953 173 1 606 4 64 200 395 966", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "0c95985e6e952de8", "ligne": 2235, "tableau": "p063-t480"}
-{"cellule": "211 684 924 156 963 140 156 823 140 140 000 54 721 784", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "34693bfc82e8de48", "ligne": 6282, "tableau": "p166-t366"}
-{"cellule": "909 024 394 703 974 544 701 340 036 2 634 50 8 205 049 850", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-justice", "documents": ["plf-2020-pap-justice"], "id": "e7b14ed8983dc486", "ligne": 2235, "tableau": "p063-t480"}
+{"controle": "chevron-seul", "tableau": "p070-t214"}
+{"controle": "chevron-seul", "tableau": "p122-t214"}
+{"controle": "chevron-seul", "tableau": "p160-t368"}
+{"controle": "chevron-seul", "tableau": "p160-t616"}
+{"controle": "chevron-seul", "tableau": "p161-t282"}
+{"controle": "chevron-seul", "tableau": "p161-t517"}
+{"controle": "chevron-seul", "tableau": "p162-t214"}
+{"controle": "chevron-seul", "tableau": "p162-t476"}
+{"controle": "chevron-seul", "tableau": "p252-t211"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p057-t621"}
+{"controle": "en-tete-repete", "tableau": "p062-t190"}
+{"controle": "en-tete-repete", "tableau": "p066-t495"}
+{"controle": "en-tete-repete", "tableau": "p115-t143"}
+{"controle": "en-tete-repete", "tableau": "p118-t351"}
+{"controle": "en-tete-repete", "tableau": "p160-t616"}
+{"controle": "en-tete-repete", "tableau": "p161-t517"}
+{"controle": "en-tete-repete", "tableau": "p162-t476"}
+{"controle": "en-tete-repete", "tableau": "p165-t736"}
+{"controle": "en-tete-repete", "tableau": "p166-t194"}
+{"controle": "en-tete-repete", "tableau": "p199-t425"}
+{"controle": "en-tete-repete", "tableau": "p200-t150"}
+{"controle": "en-tete-repete", "tableau": "p200-t343"}
+{"controle": "en-tete-repete", "tableau": "p238-t164"}
+{"controle": "masse-salariale-en-texte", "page": 116}
+{"controle": "masse-salariale-en-texte", "page": 239}
+{"controle": "masse-salariale-en-texte", "page": 287}
+{"controle": "plusieurs-montants", "tableau": "p063-t480"}
+{"controle": "plusieurs-montants", "tableau": "p166-t366"}

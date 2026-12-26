@@ -1,3 +1,8 @@
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva", "documents": ["cpo-2015-tva"], "id": "c1f2d7483e81c199", "ligne": 2345, "page": 128, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva", "documents": ["cpo-2015-tva"], "id": "c6d8203d8d4137ef", "ligne": 3530, "page": 191, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva", "documents": ["cpo-2015-tva"], "id": "e399caad7613eb29", "ligne": 3582, "page": 193, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p084-t248"}
+{"controle": "chevron-seul", "tableau": "p186-t206"}
+{"controle": "en-tete-repete", "tableau": "p063-t305"}
+{"controle": "en-tete-repete", "tableau": "p084-t248"}
+{"controle": "en-tete-repete", "tableau": "p139-t308"}
+{"controle": "nombres-isoles", "page": 128}
+{"controle": "nombres-isoles", "page": 191}
+{"controle": "nombres-isoles", "page": 193}

@@ -1,18 +1,20 @@
-{"cellule": "0,01 0,01", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "f92df198bbfc7a49", "ligne": 1712, "tableau": "p056-t075"}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "027767ab74a66019", "ligne": 863, "page": 30, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "142ead8a25d28692", "ligne": 1018, "page": 34, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "2316852ab1f57230", "ligne": 629, "page": 25, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "328594bb3be759ad", "ligne": 1094, "page": 37, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "34745d7b6c0ff8df", "ligne": 589, "page": 24, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "57b20d013409a781", "ligne": 787, "page": 27, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "5cb2bd2ec5c4bf19", "ligne": 1467, "page": 49, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "5d18996fb974370e", "ligne": 1221, "page": 41, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "6a6c504d6a5a01b4", "ligne": 1264, "page": 42, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "7a54ac1950442538", "ligne": 1415, "page": 48, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "7d39620bb0d72a31", "ligne": 977, "page": 33, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "a86d7d0d74d4086c", "ligne": 546, "page": 23, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "b407a93222288ec4", "ligne": 267, "page": 13, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "c9d5a5fcc973a7d4", "ligne": 1537, "page": 51, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "ccdfc5ee2f61802e", "ligne": 914, "page": 32, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "d905baa02cc95f2e", "ligne": 738, "page": 26, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-renovation-energetique", "documents": ["plf-2027-jaune-renovation-energetique"], "id": "e2c8ad572474fa3c", "ligne": 480, "page": 21, "paragraphes": 11}
+{"controle": "chevron-seul", "tableau": "p053-t264"}
+{"controle": "en-tete-repete", "tableau": "p054-t079"}
+{"controle": "montant-en-double", "tableau": "p056-t075"}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 21}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "nombres-isoles", "page": 51}

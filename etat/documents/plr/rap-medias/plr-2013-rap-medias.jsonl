@@ -1,13 +1,33 @@
-{"cellule": "48 48", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "14904832249e631a", "ligne": 2854, "tableau": "p090-t233"}
-{"cellule": "13 13", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "21bdc3d37528c970", "ligne": 2855, "tableau": "p090-t233"}
-{"cellule": "50 50", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "647781243543742b", "ligne": 2854, "tableau": "p090-t233"}
-{"cellule": "49 49", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "6765ea0b8cfddac3", "ligne": 2854, "tableau": "p090-t233"}
-{"cellule": "13 13", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "77b08586569d8469", "ligne": 2855, "tableau": "p090-t233"}
-{"cellule": "18 18", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "d5a45bad508c8944", "ligne": 2855, "tableau": "p090-t233"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "4ae9de44c37ef4ce", "ligne": 3348, "page": 106, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "6b925f624e67c71d", "ligne": 906, "page": 36, "paragraphes": 6}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "01ccb238758aadcd", "ligne": 2150, "tableau": "p071-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "f6e847922092ce1f", "ligne": 4404, "tableau": "p135-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "582689a8c2e30e70", "ligne": 360, "texte": "### PRESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "5d6ecc2cf73332bf", "ligne": 3020, "texte": "### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-medias", "documents": ["plr-2013-rap-medias"], "id": "c91687609d146223", "ligne": 3692, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p033-t137"}
+{"controle": "chevron-seul", "tableau": "p047-t113"}
+{"controle": "chevron-seul", "tableau": "p104-t342"}
+{"controle": "chevron-seul", "tableau": "p122-t225"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t425"}
+{"controle": "en-tete-repete", "tableau": "p029-t377"}
+{"controle": "en-tete-repete", "tableau": "p032-t342"}
+{"controle": "en-tete-repete", "tableau": "p033-t137"}
+{"controle": "en-tete-repete", "tableau": "p047-t113"}
+{"controle": "en-tete-repete", "tableau": "p065-t255"}
+{"controle": "en-tete-repete", "tableau": "p065-t425"}
+{"controle": "en-tete-repete", "tableau": "p066-t377"}
+{"controle": "en-tete-repete", "tableau": "p083-t280"}
+{"controle": "en-tete-repete", "tableau": "p083-t471"}
+{"controle": "en-tete-repete", "tableau": "p086-t535"}
+{"controle": "en-tete-repete", "tableau": "p087-t131"}
+{"controle": "en-tete-repete", "tableau": "p089-t337"}
+{"controle": "en-tete-repete", "tableau": "p089-t528"}
+{"controle": "en-tete-repete", "tableau": "p100-t255"}
+{"controle": "en-tete-repete", "tableau": "p100-t441"}
+{"controle": "en-tete-repete", "tableau": "p101-t377"}
+{"controle": "en-tete-repete", "tableau": "p104-t342"}
+{"controle": "en-tete-repete", "tableau": "p131-t255"}
+{"controle": "en-tete-repete", "tableau": "p131-t395"}
+{"controle": "montant-en-double", "tableau": "p090-t233"}
+{"controle": "nombres-isoles", "page": 106}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p071-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p135-t170"}
+{"controle": "titre-ministre-colle", "page": 115}
+{"controle": "titre-ministre-colle", "page": 17}
+{"controle": "titre-ministre-colle", "page": 95}

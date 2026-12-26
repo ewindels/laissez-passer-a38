@@ -1,6 +1,12 @@
-{"cellule": "110 000 000 110 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "1bbf5bb89f2b0652", "ligne": 5760, "tableau": "p164-t507"}
-{"cellule": "110 000 000 110 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "30572baea6bc0095", "ligne": 5760, "tableau": "p164-t507"}
-{"cellule": "757 561 767 757 561 767", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "482962f998b32d63", "ligne": 2075, "tableau": "p060-t230"}
-{"cellule": "398 706 841 398 706 841", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "6c97a0977690d578", "ligne": 4223, "tableau": "p121-t353"}
-{"cellule": "398 706 841 398 706 841", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "767af5a6716d5b70", "ligne": 4223, "tableau": "p121-t353"}
-{"cellule": "757 561 767 757 561 767", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-action-exterieure-de-l-etat", "documents": ["plf-2018-pap-action-exterieure-de-l-etat"], "id": "958498c80ac7cdf7", "ligne": 2075, "tableau": "p060-t230"}
+{"controle": "chevron-seul", "tableau": "p138-t441"}
+{"controle": "chevron-seul", "tableau": "p157-t609"}
+{"controle": "en-tete-repete", "tableau": "p046-t475"}
+{"controle": "en-tete-repete", "tableau": "p058-t312"}
+{"controle": "en-tete-repete", "tableau": "p059-t703"}
+{"controle": "en-tete-repete", "tableau": "p105-t140"}
+{"controle": "en-tete-repete", "tableau": "p131-t501"}
+{"controle": "en-tete-repete", "tableau": "p132-t130"}
+{"controle": "en-tete-repete", "tableau": "p153-t389"}
+{"controle": "montant-en-double", "tableau": "p060-t230"}
+{"controle": "montant-en-double", "tableau": "p121-t353"}
+{"controle": "montant-en-double", "tableau": "p164-t507"}

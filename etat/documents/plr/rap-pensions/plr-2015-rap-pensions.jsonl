@@ -1,3 +1,2 @@
-{"cellule": "52 788 900 000 52 788 900 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-pensions", "documents": ["plr-2015-rap-pensions"], "id": "00c15f91b4511fcb", "ligne": 1151, "tableau": "p038-t138"}
-{"cellule": "1 170 676 456 1 170 676 456", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-pensions", "documents": ["plr-2015-rap-pensions"], "id": "2a261a6861a14913", "ligne": 1151, "tableau": "p038-t138"}
-{"cellule": "990 530 156 990 530 156", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-pensions", "documents": ["plr-2015-rap-pensions"], "id": "b2327a9513349cd4", "ligne": 1151, "tableau": "p038-t138"}
+{"controle": "chevron-seul", "tableau": "p029-t346"}
+{"controle": "montant-en-double", "tableau": "p038-t138"}

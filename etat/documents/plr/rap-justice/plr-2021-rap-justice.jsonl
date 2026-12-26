@@ -1,29 +1,43 @@
-{"cellule": "50 50", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "37a8c5fd00418553", "ligne": 4059, "tableau": "p109-t136"}
-{"cellule": "54 54", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "65c0e6379869c13c", "ligne": 4059, "tableau": "p109-t136"}
-{"cellule": "Total des CP consommés 527 020 805 87 867 107 12 992 312 234 402 189 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "0895634c44b279d7", "ligne": 7662, "tableau": "p201-t380"}
-{"cellule": "484 341 865 419 332 129", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "0c8e77b38c550f5f", "ligne": 9412, "tableau": "p246-t189"}
-{"cellule": "Total des CP consommés 182 467 561 257 374 185 32 912 203 2 949 090 -2 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "13dcfb22881fee90", "ligne": 11062, "tableau": "p288-t528"}
-{"cellule": "Total des AE consommées 2 604 477 736 631 417 292 1 107 463 640 13 962 833", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "1e1c6f68746d6008", "ligne": 5360, "tableau": "p144-t189"}
-{"cellule": "Total des CP prévus en LFI 2 631 461 209 921 910 024 391 823 769 13 600 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "2dce98903c936989", "ligne": 5376, "tableau": "p144-t388"}
-{"cellule": "Total des AE ouvertes 194 752 029 494 726 039 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "32de5a14b504d908", "ligne": 10984, "tableau": "p287-t250"}
-{"cellule": "Total des CP prévus en LFI 2 385 737 027 899 119 128 214 010 000 1 720 300", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "34f45a207dd8d133", "ligne": 2150, "tableau": "p062-t658"}
-{"cellule": "Total des CP ouverts 559 891 388 370 779 415 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "38d66cdf604287b2", "ligne": 7622, "tableau": "p200-t502"}
-{"cellule": "Total des AE consommées 182 467 561 278 183 818 26 560 411 2 522 522 -2 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "42cb1a7fe03f783b", "ligne": 11039, "tableau": "p288-t272"}
-{"cellule": "Total des AE consommées 2 382 754 024 981 738 610 462 796 370 1 707 674", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "4df7e3de91f76c2e", "ligne": 2126, "tableau": "p062-t381"}
-{"cellule": "Total des CP prévus en LFI 182 510 844 173 975 273 142 170 591 1 850 000 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "507f58cefa9a54a6", "ligne": 11061, "tableau": "p288-t528"}
-{"cellule": "Total des AE consommées 527 020 805 101 831 457 23 741 737 231 457 901 33", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "684b75677d29a5ea", "ligne": 7645, "tableau": "p201-t189"}
-{"cellule": "Total des AE consommées 3 565 625 462 582 415", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "6fdd0b3cae1384c2", "ligne": 9419, "tableau": "p246-t189"}
-{"cellule": "Total des CP prévus en LFI 536 153 301 84 379 831 24 043 818 249 014 198 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "76cf0360af926ad5", "ligne": 7661, "tableau": "p201-t380"}
-{"cellule": "484 341 865 419 369 857", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "7726e91bcaf6aa93", "ligne": 9429, "tableau": "p246-t423"}
-{"cellule": "Total des CP prévus en LFI 1 952 350 528 560 547", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "857d4ca7d7ce1646", "ligne": 9435, "tableau": "p246-t423"}
-{"cellule": "Total des AE prévues en LFI 182 510 844 196 485 237 71 670 328 1 610 000 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "97d8588d1029882a", "ligne": 11038, "tableau": "p288-t272"}
-{"cellule": "Total des CP ouverts 194 752 029 339 004 037 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "a1270ab33772d740", "ligne": 11010, "tableau": "p287-t554"}
-{"cellule": "Total des AE prévues en LFI 2 631 461 209 640 242 788 297 090 000 13 600 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "a713e7f410525630", "ligne": 5359, "tableau": "p144-t189"}
-{"cellule": "Total des AE prévues en LFI 536 153 301 101 805 619 43 960 000 249 014 198 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "abf8fc22267084c1", "ligne": 7644, "tableau": "p201-t189"}
-{"cellule": "Total des CP consommés 2 604 477 736 922 440 562 322 297 321 14 224 790", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "b545f15bff64ac09", "ligne": 5377, "tableau": "p144-t388"}
-{"cellule": "Total des CP consommés 2 454 635 299 1 048 431 747 146 590 579 31 727 403", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "cb0aa5794015da21", "ligne": 2096, "tableau": "p061-t588"}
-{"cellule": "Total des AE prévues en LFI 1 952 350 528 560 547", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "cfc5e0c11ae55191", "ligne": 9418, "tableau": "p246-t189"}
-{"cellule": "Total des CP consommés 2 382 754 024 955 650 826 139 974 004 1 732 674", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "dbe83b022a8cacfe", "ligne": 2151, "tableau": "p062-t658"}
-{"cellule": "Total des AE prévues en LFI 2 385 737 027 899 119 128 323 730 000 1 720 300", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "e094b67cea703ae9", "ligne": 2125, "tableau": "p062-t381"}
-{"cellule": "Total des AE ouvertes 559 891 388 423 429 231 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "ecdd8789ae866041", "ligne": 7602, "tableau": "p200-t263"}
-{"cellule": "Total des CP consommés 2 495 423 462 736 977", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-justice", "documents": ["plr-2021-rap-justice"], "id": "f235a1a7c73d5fbf", "ligne": 9436, "tableau": "p246-t423"}
+{"controle": "chevron-seul", "tableau": "p085-t224"}
+{"controle": "chevron-seul", "tableau": "p206-t272"}
+{"controle": "chevron-seul", "tableau": "p207-t208"}
+{"controle": "chevron-seul", "tableau": "p208-t128"}
+{"controle": "chevron-seul", "tableau": "p258-t238"}
+{"controle": "en-tete-repete", "tableau": "p077-t136"}
+{"controle": "en-tete-repete", "tableau": "p081-t595"}
+{"controle": "en-tete-repete", "tableau": "p105-t458"}
+{"controle": "en-tete-repete", "tableau": "p106-t204"}
+{"controle": "en-tete-repete", "tableau": "p106-t489"}
+{"controle": "en-tete-repete", "tableau": "p113-t213"}
+{"controle": "en-tete-repete", "tableau": "p113-t498"}
+{"controle": "en-tete-repete", "tableau": "p153-t310"}
+{"controle": "en-tete-repete", "tableau": "p185-t204"}
+{"controle": "en-tete-repete", "tableau": "p185-t489"}
+{"controle": "en-tete-repete", "tableau": "p206-t530"}
+{"controle": "en-tete-repete", "tableau": "p207-t466"}
+{"controle": "en-tete-repete", "tableau": "p208-t401"}
+{"controle": "en-tete-repete", "tableau": "p214-t114"}
+{"controle": "en-tete-repete", "tableau": "p217-t630"}
+{"controle": "en-tete-repete", "tableau": "p298-t136"}
+{"controle": "en-tete-repete", "tableau": "p333-t138"}
+{"controle": "en-tete-repete", "tableau": "p339-t454"}
+{"controle": "en-tete-repete", "tableau": "p340-t141"}
+{"controle": "en-tete-repete", "tableau": "p344-t213"}
+{"controle": "en-tete-repete", "tableau": "p344-t498"}
+{"controle": "en-tete-repete", "tableau": "p361-t119"}
+{"controle": "montant-en-double", "tableau": "p109-t136"}
+{"controle": "plusieurs-montants", "tableau": "p061-t588"}
+{"controle": "plusieurs-montants", "tableau": "p062-t381"}
+{"controle": "plusieurs-montants", "tableau": "p062-t658"}
+{"controle": "plusieurs-montants", "tableau": "p144-t189"}
+{"controle": "plusieurs-montants", "tableau": "p144-t388"}
+{"controle": "plusieurs-montants", "tableau": "p200-t263"}
+{"controle": "plusieurs-montants", "tableau": "p200-t502"}
+{"controle": "plusieurs-montants", "tableau": "p201-t189"}
+{"controle": "plusieurs-montants", "tableau": "p201-t380"}
+{"controle": "plusieurs-montants", "tableau": "p246-t189"}
+{"controle": "plusieurs-montants", "tableau": "p246-t423"}
+{"controle": "plusieurs-montants", "tableau": "p287-t250"}
+{"controle": "plusieurs-montants", "tableau": "p287-t554"}
+{"controle": "plusieurs-montants", "tableau": "p288-t272"}
+{"controle": "plusieurs-montants", "tableau": "p288-t528"}

@@ -1,8 +1,8 @@
-{"cellule": "Total des CP consommés 68 825 672 313 831 704 1 350 050 14 894 239", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "1be4bbc3a5eb7fe5", "ligne": 608, "tableau": "p022-t503"}
-{"cellule": "Total des CP consommés 49 253 616 350 502 113 924 000 28 459 424", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "23e9b92a068e8609", "ligne": 651, "tableau": "p023-t384"}
-{"cellule": "Total des AE prévues en LFI 13 000 000 696 843 385 0 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "450c51285b46b1e3", "ligne": 582, "tableau": "p022-t244"}
-{"cellule": "Total des AE consommées 75 011 634 135 351 356 924 000 49 256 785", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "5d5b24aba2f5f82d", "ligne": 632, "tableau": "p023-t175"}
-{"cellule": "Total des AE prévues en LFI 4 600 000 140 686 250 73 970 000 39 393 750 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "ba9bfc19cb960dfa", "ligne": 1669, "tableau": "p054-t175"}
-{"cellule": "Total des CP prévus en LFI 12 000 000 515 867 705 0 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "c328477c09fbf7e0", "ligne": 604, "tableau": "p022-t503"}
-{"cellule": "Total des CP prévus en LFI 4 600 000 124 960 000 47 288 000 30 602 000 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "e43287ff28ebc564", "ligne": 1686, "tableau": "p054-t362"}
-{"cellule": "Total des AE consommées 68 117 936 195 210 502 1 575 500 84 595 193", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-transformation-et-fonction-publiques", "documents": ["plr-2024-rap-transformation-et-fonction-publiques"], "id": "ebaf400a10d892a4", "ligne": 586, "tableau": "p022-t244"}
+{"controle": "en-tete-repete", "tableau": "p144-t219"}
+{"controle": "en-tete-repete", "tableau": "p144-t504"}
+{"controle": "plusieurs-montants", "tableau": "p022-t244"}
+{"controle": "plusieurs-montants", "tableau": "p022-t503"}
+{"controle": "plusieurs-montants", "tableau": "p023-t175"}
+{"controle": "plusieurs-montants", "tableau": "p023-t384"}
+{"controle": "plusieurs-montants", "tableau": "p054-t175"}
+{"controle": "plusieurs-montants", "tableau": "p054-t362"}

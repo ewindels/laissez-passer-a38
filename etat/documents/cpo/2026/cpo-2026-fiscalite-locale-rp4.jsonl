@@ -1,9 +1,15 @@
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "37b44f34699e95bc", "ligne": 1506, "page": 64, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "5f004392db9339c1", "ligne": 1669, "page": 70, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "641a06ea0681ecb8", "ligne": 2524, "page": 104, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "65b46d723d2e6e93", "ligne": 2160, "page": 91, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "821daee25cb0d62c", "ligne": 1615, "page": 69, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "be3b614570af36d9", "ligne": 2455, "page": 102, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "e1158ea388d94339", "ligne": 2415, "page": 100, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "e15b39533cbceabb", "ligne": 674, "page": 29, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale-rp4", "documents": ["cpo-2026-fiscalite-locale-rp4"], "id": "edd3116e88ccc2a0", "ligne": 2566, "page": 106, "paragraphes": 7}
+{"controle": "chevron-seul", "tableau": "p064-t488"}
+{"controle": "chevron-seul", "tableau": "p088-t096"}
+{"controle": "chevron-seul", "tableau": "p102-t111"}
+{"controle": "chevron-seul", "tableau": "p142-t090"}
+{"controle": "en-tete-repete", "tableau": "p088-t096"}
+{"controle": "en-tete-repete", "tableau": "p092-t247"}
+{"controle": "nombres-isoles", "page": 100}
+{"controle": "nombres-isoles", "page": 102}
+{"controle": "nombres-isoles", "page": 104}
+{"controle": "nombres-isoles", "page": 106}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "nombres-isoles", "page": 91}

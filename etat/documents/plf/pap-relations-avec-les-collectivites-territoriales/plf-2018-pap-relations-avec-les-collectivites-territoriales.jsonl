@@ -1,12 +1,8 @@
-{"cellule": "140 208 046 140 208 046", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "053035777c6a9ea0", "ligne": 1349, "tableau": "p046-t516"}
-{"cellule": "130 308 258 130 308 258", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "0a6cbdeef5a59945", "ligne": 775, "tableau": "p029-t289"}
-{"cellule": "265 337 672 265 337 672", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "2f3088ddf87867c3", "ligne": 852, "tableau": "p030-t732"}
-{"cellule": "265 337 672 265 337 672", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "3943329c4e3a1b30", "ligne": 852, "tableau": "p030-t732"}
-{"cellule": "140 208 046 140 208 046", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "452ea777625fc60d", "ligne": 1349, "tableau": "p046-t516"}
-{"cellule": "211 855 969 211 855 969", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "5ccb5321e195f18d", "ligne": 818, "tableau": "p030-t156"}
-{"cellule": "908 104 567 908 104 567", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "630ae890f03d8f87", "ligne": 885, "tableau": "p031-t507"}
-{"cellule": "461 855 969 461 855 969", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "64e3312c4f7cd320", "ligne": 818, "tableau": "p030-t156"}
-{"cellule": "227 575 588 227 575 588", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "6a17d1f5b7635cae", "ligne": 926, "tableau": "p032-t554"}
-{"cellule": "908 104 567 908 104 567", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "781df8a8369605b5", "ligne": 885, "tableau": "p031-t507"}
-{"cellule": "227 575 588 227 575 588", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "89e2328314bd4f79", "ligne": 926, "tableau": "p032-t554"}
-{"cellule": "130 308 258 130 308 258", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2018-pap-relations-avec-les-collectivites-territoriales"], "id": "b4137ffabec9d3a3", "ligne": 775, "tableau": "p029-t289"}
+{"controle": "chevron-seul", "tableau": "p025-t214"}
+{"controle": "en-tete-repete", "tableau": "p025-t214"}
+{"controle": "montant-en-double", "tableau": "p029-t289"}
+{"controle": "montant-en-double", "tableau": "p030-t156"}
+{"controle": "montant-en-double", "tableau": "p030-t732"}
+{"controle": "montant-en-double", "tableau": "p031-t507"}
+{"controle": "montant-en-double", "tableau": "p032-t554"}
+{"controle": "montant-en-double", "tableau": "p046-t516"}

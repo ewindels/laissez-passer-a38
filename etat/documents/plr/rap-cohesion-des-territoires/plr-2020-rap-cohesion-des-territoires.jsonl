@@ -1,13 +1,22 @@
-{"cellule": "26 26", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "665b8f51d1ff3c3e", "ligne": 4915, "tableau": "p145-t161"}
-{"cellule": "28 28", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "718fbee8778b9636", "ligne": 4915, "tableau": "p145-t161"}
-{"cellule": "24 24", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "deb4187594b0c08e", "ligne": 4915, "tableau": "p145-t161"}
-{"cellule": "Total des AE ouvertes 3 240 041 564 694 059 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "3b25a6368bd76edd", "ligne": 8608, "tableau": "p248-t262"}
-{"cellule": "Total des CP ouverts 3 240 041 567 201 933 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "6c4ef4720e69fa09", "ligne": 8630, "tableau": "p248-t516"}
-{"cellule": "Total des AE prévues en LFI 85 366 864 5 900 000 199 903 280 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "77b08b39086ea596", "ligne": 3247, "tableau": "p098-t262"}
-{"cellule": "Total des AE consommées 84 030 602 3 196 123 597 826 253 3 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "8a4e6b43090c9f3f", "ligne": 3248, "tableau": "p098-t262"}
-{"cellule": "Total des CP consommés 77 670 965 2 923 177 560 865 465 3 193 965", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "9cc500b72bc99108", "ligne": 3271, "tableau": "p098-t518"}
-{"cellule": "Total des CP consommés 19 379 032 14 283 556 274 773 195 106 010 240 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "dce64ddcb63bd9f9", "ligne": 5616, "tableau": "p164-t483"}
-{"cellule": "Total des AE consommées 19 379 032 16 098 680 274 773 146 607 509 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "ddaa5f9056166b52", "ligne": 5597, "tableau": "p164-t262"}
-{"cellule": "Total des CP prévus en LFI 80 866 864 5 900 000 194 403 280 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "e6d7d19976e66c16", "ligne": 3270, "tableau": "p098-t518"}
-{"cellule": "Total des CP consommés 1 019 293 33 165 882 1 201 378 437 961 363 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "f53324939dd4b32b", "ligne": 8674, "tableau": "p249-t483"}
-{"cellule": "Total des AE consommées 1 019 293 32 297 060 545 415 437 763 788 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-cohesion-des-territoires", "documents": ["plr-2020-rap-cohesion-des-territoires"], "id": "fea423314bfedb1b", "ligne": 8655, "tableau": "p249-t262"}
+{"controle": "en-tete-repete", "tableau": "p137-t205"}
+{"controle": "en-tete-repete", "tableau": "p137-t499"}
+{"controle": "en-tete-repete", "tableau": "p142-t178"}
+{"controle": "en-tete-repete", "tableau": "p142-t387"}
+{"controle": "en-tete-repete", "tableau": "p143-t142"}
+{"controle": "en-tete-repete", "tableau": "p146-t515"}
+{"controle": "en-tete-repete", "tableau": "p147-t499"}
+{"controle": "en-tete-repete", "tableau": "p151-t298"}
+{"controle": "en-tete-repete", "tableau": "p151-t493"}
+{"controle": "en-tete-repete", "tableau": "p152-t142"}
+{"controle": "en-tete-repete", "tableau": "p173-t551"}
+{"controle": "en-tete-repete", "tableau": "p200-t284"}
+{"controle": "en-tete-repete", "tableau": "p200-t578"}
+{"controle": "montant-en-double", "tableau": "p145-t161"}
+{"controle": "plusieurs-montants", "tableau": "p098-t262"}
+{"controle": "plusieurs-montants", "tableau": "p098-t518"}
+{"controle": "plusieurs-montants", "tableau": "p164-t262"}
+{"controle": "plusieurs-montants", "tableau": "p164-t483"}
+{"controle": "plusieurs-montants", "tableau": "p248-t262"}
+{"controle": "plusieurs-montants", "tableau": "p248-t516"}
+{"controle": "plusieurs-montants", "tableau": "p249-t262"}
+{"controle": "plusieurs-montants", "tableau": "p249-t483"}

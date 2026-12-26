@@ -1,6 +1,29 @@
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "8599898ec0d7f18b", "ligne": 1345, "texte": " 1 200 000 € en AE et 960 000 € en CP pour le financement du réseau d’innovation et de transfert agricole ;"}
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "9a173fd067f400ab", "ligne": 1343, "texte": " 400 000 € en AE=CP délégués à FranceAgriMer pour le soutien aux interprofessions pêche de La Réunion « ARIPA » ;"}
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "cbff4ead8ba6040f", "ligne": 1349, "texte": " par ailleurs, des « crédits CIOM » ont également été exécutés par la Direction de l’agriculture et de la forêt de Mayotte (996 235 € en AE et 664 779 € en CP), la Direction de l’agriculture et de la"}
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "ef9d2c4b8fef28bf", "ligne": 1347, "texte": " 1 118 € en AE et 8 389 € en CP pour le reliquat du financement d’études mises en œuvre par le ministère ;"}
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "fc6bff64f107d207", "ligne": 1341, "texte": " 28 837 000 € en AE et 36 097 232 € en CP délégués à l’ODEADOM, dont 25 636 800 € engagés au titre du complément POSEI ;"}
-{"cellule": "336 888 659 291 418 346 406 248 148", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2014-rap-agriculture", "documents": ["plr-2014-rap-agriculture"], "id": "89b0a457c0c3d4e0", "ligne": 1256, "tableau": "p040-t511"}
+{"controle": "caractere-prive", "page": 42}
+{"controle": "chevron-seul", "tableau": "p044-t675"}
+{"controle": "en-tete-repete", "tableau": "p051-t607"}
+{"controle": "en-tete-repete", "tableau": "p062-t454"}
+{"controle": "en-tete-repete", "tableau": "p062-t641"}
+{"controle": "en-tete-repete", "tableau": "p068-t218"}
+{"controle": "en-tete-repete", "tableau": "p068-t404"}
+{"controle": "en-tete-repete", "tableau": "p070-t584"}
+{"controle": "en-tete-repete", "tableau": "p071-t130"}
+{"controle": "en-tete-repete", "tableau": "p072-t494"}
+{"controle": "en-tete-repete", "tableau": "p072-t681"}
+{"controle": "en-tete-repete", "tableau": "p074-t579"}
+{"controle": "en-tete-repete", "tableau": "p075-t130"}
+{"controle": "en-tete-repete", "tableau": "p076-t174"}
+{"controle": "en-tete-repete", "tableau": "p077-t224"}
+{"controle": "en-tete-repete", "tableau": "p077-t411"}
+{"controle": "en-tete-repete", "tableau": "p079-t280"}
+{"controle": "en-tete-repete", "tableau": "p079-t466"}
+{"controle": "en-tete-repete", "tableau": "p107-t324"}
+{"controle": "en-tete-repete", "tableau": "p112-t650"}
+{"controle": "en-tete-repete", "tableau": "p113-t144"}
+{"controle": "en-tete-repete", "tableau": "p115-t430"}
+{"controle": "en-tete-repete", "tableau": "p115-t617"}
+{"controle": "en-tete-repete", "tableau": "p172-t254"}
+{"controle": "en-tete-repete", "tableau": "p172-t441"}
+{"controle": "en-tete-repete", "tableau": "p200-t150"}
+{"controle": "en-tete-repete", "tableau": "p220-t560"}
+{"controle": "en-tete-repete", "tableau": "p221-t130"}
+{"controle": "plusieurs-montants", "tableau": "p040-t511"}

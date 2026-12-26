@@ -1,11 +1,22 @@
-{"cellule": "188 846 545 188 846 545", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "2097ceeef5264f90", "ligne": 8749, "tableau": "p260-t562"}
-{"cellule": "1 277 1 277", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "2cf3105afaea82e4", "ligne": 12230, "tableau": "p356-t337"}
-{"cellule": "251 415 663 251 415 663", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "3ef8c6ec179dc92f", "ligne": 2630, "tableau": "p077-t613"}
-{"cellule": "691 467 824 691 467 824", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "43db0c0fbcee9c55", "ligne": 13926, "tableau": "p414-t681"}
-{"cellule": "612 700 000 612 700 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "4ab079feb573dd10", "ligne": 11654, "tableau": "p341-t342"}
-{"cellule": "206 040 570 206 040 570", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "639334ecd06a1e80", "ligne": 8560, "tableau": "p253-t542"}
-{"cellule": "612 700 000 612 700 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "7c4c6591462c1f24", "ligne": 11654, "tableau": "p341-t342"}
-{"cellule": "691 467 824 691 467 824", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "839e25131aa0aca5", "ligne": 13926, "tableau": "p414-t681"}
-{"cellule": "188 846 545 188 846 545", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "9bf3336b40854422", "ligne": 8749, "tableau": "p260-t562"}
-{"cellule": "206 040 570 206 040 570", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "a8a43242c4b52af5", "ligne": 8560, "tableau": "p253-t542"}
-{"cellule": "251 415 663 251 415 663", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-ecologie", "documents": ["plf-2018-pap-ecologie"], "id": "ce0a88f5a497cdb3", "ligne": 2630, "tableau": "p077-t613"}
+{"controle": "chevron-seul", "tableau": "p036-t372"}
+{"controle": "chevron-seul", "tableau": "p039-t537"}
+{"controle": "chevron-seul", "tableau": "p104-t130"}
+{"controle": "chevron-seul", "tableau": "p217-t461"}
+{"controle": "chevron-seul", "tableau": "p223-t168"}
+{"controle": "chevron-seul", "tableau": "p398-t511"}
+{"controle": "chevron-seul", "tableau": "p444-t191"}
+{"controle": "en-tete-repete", "tableau": "p302-t521"}
+{"controle": "en-tete-repete", "tableau": "p303-t582"}
+{"controle": "en-tete-repete", "tableau": "p352-t180"}
+{"controle": "en-tete-repete", "tableau": "p352-t386"}
+{"controle": "en-tete-repete", "tableau": "p395-t350"}
+{"controle": "en-tete-repete", "tableau": "p395-t569"}
+{"controle": "en-tete-repete", "tableau": "p400-t414"}
+{"controle": "en-tete-repete", "tableau": "p400-t620"}
+{"controle": "en-tete-repete", "tableau": "p438-t379"}
+{"controle": "montant-en-double", "tableau": "p077-t613"}
+{"controle": "montant-en-double", "tableau": "p253-t542"}
+{"controle": "montant-en-double", "tableau": "p260-t562"}
+{"controle": "montant-en-double", "tableau": "p341-t342"}
+{"controle": "montant-en-double", "tableau": "p356-t337"}
+{"controle": "montant-en-double", "tableau": "p414-t681"}

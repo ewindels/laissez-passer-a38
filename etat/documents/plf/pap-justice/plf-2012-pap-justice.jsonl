@@ -1,12 +1,74 @@
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "4383a20e20d9b069", "ligne": 7827, "page": 238, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "45836ff6a2d01e9a", "ligne": 1027, "page": 41, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "4e40085d1df54aec", "ligne": 5309, "page": 159, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "724e86e6d8917189", "ligne": 659, "page": 29, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "9cf24f518caa593e", "ligne": 682, "page": 30, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "dcce740d79fbbd62", "ligne": 7858, "page": 239, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "24cfacf8a1afc627", "ligne": 7105, "tableau": "p213-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "566f38abf8a4b5a9", "ligne": 1631, "tableau": "p055-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "acd3935b6a9fe173", "ligne": 5819, "tableau": "p173-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "de082a061d3c9ceb", "ligne": 8486, "tableau": "p252-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "e058b0814c07bdfd", "ligne": 3940, "tableau": "p116-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-justice", "documents": ["plf-2012-pap-justice"], "id": "ba97e69b2e3bf482", "ligne": 9637, "texte": "### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS"}
+{"controle": "chevron-seul", "tableau": "p048-t187"}
+{"controle": "chevron-seul", "tableau": "p109-t346"}
+{"controle": "chevron-seul", "tableau": "p114-t438"}
+{"controle": "chevron-seul", "tableau": "p167-t315"}
+{"controle": "chevron-seul", "tableau": "p248-t612"}
+{"controle": "en-tete-repete", "tableau": "p014-t244"}
+{"controle": "en-tete-repete", "tableau": "p023-t254"}
+{"controle": "en-tete-repete", "tableau": "p023-t479"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t500"}
+{"controle": "en-tete-repete", "tableau": "p026-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "en-tete-repete", "tableau": "p046-t135"}
+{"controle": "en-tete-repete", "tableau": "p046-t627"}
+{"controle": "en-tete-repete", "tableau": "p052-t670"}
+{"controle": "en-tete-repete", "tableau": "p053-t180"}
+{"controle": "en-tete-repete", "tableau": "p073-t473"}
+{"controle": "en-tete-repete", "tableau": "p073-t663"}
+{"controle": "en-tete-repete", "tableau": "p086-t254"}
+{"controle": "en-tete-repete", "tableau": "p086-t421"}
+{"controle": "en-tete-repete", "tableau": "p087-t255"}
+{"controle": "en-tete-repete", "tableau": "p087-t421"}
+{"controle": "en-tete-repete", "tableau": "p089-t236"}
+{"controle": "en-tete-repete", "tableau": "p106-t221"}
+{"controle": "en-tete-repete", "tableau": "p108-t476"}
+{"controle": "en-tete-repete", "tableau": "p108-t604"}
+{"controle": "en-tete-repete", "tableau": "p115-t180"}
+{"controle": "en-tete-repete", "tableau": "p135-t155"}
+{"controle": "en-tete-repete", "tableau": "p135-t345"}
+{"controle": "en-tete-repete", "tableau": "p144-t254"}
+{"controle": "en-tete-repete", "tableau": "p144-t450"}
+{"controle": "en-tete-repete", "tableau": "p145-t255"}
+{"controle": "en-tete-repete", "tableau": "p145-t450"}
+{"controle": "en-tete-repete", "tableau": "p147-t236"}
+{"controle": "en-tete-repete", "tableau": "p163-t221"}
+{"controle": "en-tete-repete", "tableau": "p166-t135"}
+{"controle": "en-tete-repete", "tableau": "p166-t553"}
+{"controle": "en-tete-repete", "tableau": "p196-t254"}
+{"controle": "en-tete-repete", "tableau": "p196-t426"}
+{"controle": "en-tete-repete", "tableau": "p197-t255"}
+{"controle": "en-tete-repete", "tableau": "p197-t426"}
+{"controle": "en-tete-repete", "tableau": "p199-t342"}
+{"controle": "en-tete-repete", "tableau": "p200-t236"}
+{"controle": "en-tete-repete", "tableau": "p212-t221"}
+{"controle": "en-tete-repete", "tableau": "p232-t254"}
+{"controle": "en-tete-repete", "tableau": "p232-t442"}
+{"controle": "en-tete-repete", "tableau": "p233-t255"}
+{"controle": "en-tete-repete", "tableau": "p233-t443"}
+{"controle": "en-tete-repete", "tableau": "p235-t236"}
+{"controle": "en-tete-repete", "tableau": "p245-t221"}
+{"controle": "en-tete-repete", "tableau": "p247-t572"}
+{"controle": "en-tete-repete", "tableau": "p248-t366"}
+{"controle": "en-tete-repete", "tableau": "p272-t401"}
+{"controle": "en-tete-repete", "tableau": "p272-t591"}
+{"controle": "en-tete-repete", "tableau": "p273-t131"}
+{"controle": "en-tete-repete", "tableau": "p275-t155"}
+{"controle": "en-tete-repete", "tableau": "p275-t345"}
+{"controle": "en-tete-repete", "tableau": "p277-t297"}
+{"controle": "en-tete-repete", "tableau": "p285-t254"}
+{"controle": "en-tete-repete", "tableau": "p285-t380"}
+{"controle": "en-tete-repete", "tableau": "p292-t221"}
+{"controle": "en-tete-repete", "tableau": "p293-t445"}
+{"controle": "nombres-isoles", "page": 159}
+{"controle": "nombres-isoles", "page": 238}
+{"controle": "nombres-isoles", "page": 239}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "suivi-cp-en-grille", "tableau": "p055-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p116-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p173-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p213-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p252-t173"}
+{"controle": "titre-ministre-colle", "page": 283}

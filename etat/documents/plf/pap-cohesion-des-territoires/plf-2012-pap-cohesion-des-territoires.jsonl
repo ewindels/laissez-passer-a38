@@ -1,8 +1,61 @@
-{"cellule": "30 30", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "32773fff79795fee", "ligne": 4125, "tableau": "p141-t606"}
-{"cellule": "30 30", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "5c48cc1c8d45bdc6", "ligne": 4125, "tableau": "p141-t606"}
-{"cellule": "28 28", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "fa31ceadfedbbf82", "ligne": 4125, "tableau": "p141-t606"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "10a619a5d6a2014d", "ligne": 3313, "tableau": "p117-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "96f3c0843e25b03d", "ligne": 952, "tableau": "p039-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "bac7e9f355a23f0b", "ligne": 1978, "tableau": "p073-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "fbf837879c517979", "ligne": 5190, "tableau": "p175-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-cohesion-des-territoires", "documents": ["plf-2012-pap-cohesion-des-territoires"], "id": "34f764d554819dda", "ligne": 4300, "texte": "### POLITIQUE DE LA VILLE ET GRAND PARIS MINISTRE CONCERNÉ : MAURICE LEROY, MINISTRE DE LA VILLE"}
+{"controle": "chevron-seul", "tableau": "p024-t137"}
+{"controle": "chevron-seul", "tableau": "p066-t180"}
+{"controle": "chevron-seul", "tableau": "p090-t342"}
+{"controle": "chevron-seul", "tableau": "p096-t137"}
+{"controle": "chevron-seul", "tableau": "p149-t423"}
+{"controle": "chevron-seul", "tableau": "p153-t342"}
+{"controle": "chevron-seul", "tableau": "p154-t162"}
+{"controle": "en-tete-repete", "tableau": "p013-t244"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t438"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t438"}
+{"controle": "en-tete-repete", "tableau": "p023-t342"}
+{"controle": "en-tete-repete", "tableau": "p023-t514"}
+{"controle": "en-tete-repete", "tableau": "p024-t137"}
+{"controle": "en-tete-repete", "tableau": "p026-t236"}
+{"controle": "en-tete-repete", "tableau": "p038-t221"}
+{"controle": "en-tete-repete", "tableau": "p050-t544"}
+{"controle": "en-tete-repete", "tableau": "p051-t131"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p058-t413"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t413"}
+{"controle": "en-tete-repete", "tableau": "p061-t310"}
+{"controle": "en-tete-repete", "tableau": "p061-t549"}
+{"controle": "en-tete-repete", "tableau": "p062-t236"}
+{"controle": "en-tete-repete", "tableau": "p072-t221"}
+{"controle": "en-tete-repete", "tableau": "p087-t254"}
+{"controle": "en-tete-repete", "tableau": "p087-t446"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t446"}
+{"controle": "en-tete-repete", "tableau": "p090-t342"}
+{"controle": "en-tete-repete", "tableau": "p095-t486"}
+{"controle": "en-tete-repete", "tableau": "p096-t137"}
+{"controle": "en-tete-repete", "tableau": "p097-t236"}
+{"controle": "en-tete-repete", "tableau": "p116-t221"}
+{"controle": "en-tete-repete", "tableau": "p137-t647"}
+{"controle": "en-tete-repete", "tableau": "p138-t157"}
+{"controle": "en-tete-repete", "tableau": "p140-t535"}
+{"controle": "en-tete-repete", "tableau": "p141-t131"}
+{"controle": "en-tete-repete", "tableau": "p149-t423"}
+{"controle": "en-tete-repete", "tableau": "p150-t254"}
+{"controle": "en-tete-repete", "tableau": "p150-t454"}
+{"controle": "en-tete-repete", "tableau": "p151-t255"}
+{"controle": "en-tete-repete", "tableau": "p151-t454"}
+{"controle": "en-tete-repete", "tableau": "p153-t342"}
+{"controle": "en-tete-repete", "tableau": "p154-t162"}
+{"controle": "en-tete-repete", "tableau": "p156-t236"}
+{"controle": "en-tete-repete", "tableau": "p173-t221"}
+{"controle": "en-tete-repete", "tableau": "p196-t470"}
+{"controle": "en-tete-repete", "tableau": "p196-t660"}
+{"controle": "en-tete-repete", "tableau": "p200-t155"}
+{"controle": "en-tete-repete", "tableau": "p200-t345"}
+{"controle": "en-tete-repete", "tableau": "p202-t637"}
+{"controle": "en-tete-repete", "tableau": "p203-t157"}
+{"controle": "montant-en-double", "tableau": "p141-t606"}
+{"controle": "suivi-cp-en-grille", "tableau": "p039-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p073-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p117-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p175-t173"}
+{"controle": "titre-ministre-colle", "page": 147}

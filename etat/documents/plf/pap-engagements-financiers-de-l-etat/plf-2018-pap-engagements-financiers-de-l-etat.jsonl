@@ -1,6 +1,4 @@
-{"cellule": "141 800 000 141 800 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "33e2ceba9e80319e", "ligne": 2902, "tableau": "p104-t633"}
-{"cellule": "962 000 000 962 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "dbe9b09701c43e1d", "ligne": 1094, "tableau": "p037-t230"}
-{"cellule": "962 000 000 962 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "ed01412c891e8fa3", "ligne": 1094, "tableau": "p037-t230"}
-{"cellule": "141 800 000 141 800 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "f0035adcfbbcb2ba", "ligne": 2902, "tableau": "p104-t633"}
-{"controle": "nombres-isoles", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "917835d1d480fd91", "ligne": 311, "page": 13, "paragraphes": 3}
-{"cellule": "195 416 762 230 947 579 230 947 579 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2018-pap-engagements-financiers-de-l-etat", "documents": ["plf-2018-pap-engagements-financiers-de-l-etat"], "id": "97acabd589ad9746", "ligne": 3715, "tableau": "p136-t315"}
+{"controle": "montant-en-double", "tableau": "p037-t230"}
+{"controle": "montant-en-double", "tableau": "p104-t633"}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "plusieurs-montants", "tableau": "p136-t315"}

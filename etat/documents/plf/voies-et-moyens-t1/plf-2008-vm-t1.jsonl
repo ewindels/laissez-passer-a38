@@ -1,50 +1,46 @@
-{"cellules": ["plf-2008-vm-t1#p010-t114:r10c1", "plf-2008-vm-t1#p010-t114:r13c1"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "0a0505875e5c0fb2", "libelles": ["-Autres remboursements et dégrèvements", "A déduire : Remboursements et dégrèvements dont"], "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2007, "grandeur": "remboursements-et-degrevements", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"cellules": ["plf-2008-vm-t1#p010-t114:r14c1", "plf-2008-vm-t1#p010-t114:r19c1", "plf-2008-vm-t1#p010-t114:r21c1"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "4875f9c06cc2f3b4", "libelles": ["A'. Recettes fiscales nettes", "Recettes nettes totales du budget général, y compris fonds de concours (A'+B-C+D)", "Recettes totales nettes des prélèvements (A'+B-C)"], "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2007, "grandeur": "recette-nette", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"cellules": ["plf-2008-vm-t1#p010-t114:r14c2", "plf-2008-vm-t1#p010-t114:r19c2"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "9234f79f98e393ef", "libelles": ["A'. Recettes fiscales nettes", "Recettes totales nettes des prélèvements (A'+B-C)"], "sens": {"administration": "etat", "budget": "budget-general", "edition": 2008, "etape": "prevision-revisee", "exercice": 2007, "grandeur": "recette-nette", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"cellules": ["plf-2008-vm-t1#p010-t114:r14c6", "plf-2008-vm-t1#p010-t114:r19c6", "plf-2008-vm-t1#p010-t114:r21c6"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "c73edd0b6aa40af7", "libelles": ["A'. Recettes fiscales nettes", "Recettes nettes totales du budget général, y compris fonds de concours (A'+B-C+D)", "Recettes totales nettes des prélèvements (A'+B-C)"], "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2008, "grandeur": "recette-nette", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"cellules": ["plf-2008-vm-t1#p010-t114:r10c6", "plf-2008-vm-t1#p010-t114:r13c6"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "f23e0d642878c2a8", "libelles": ["-Autres remboursements et dégrèvements", "A déduire : Remboursements et dégrèvements dont"], "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2008, "grandeur": "remboursements-et-degrevements", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"cellules": ["plf-2008-vm-t1#p010-t114:r10c2", "plf-2008-vm-t1#p010-t114:r13c2"], "controle": "cellules-indiscernables", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "fb07a7c6543533d3", "libelles": ["-Autres remboursements et dégrèvements", "A déduire : Remboursements et dégrèvements dont"], "sens": {"administration": "etat", "budget": "budget-general", "edition": 2008, "etape": "prevision-revisee", "exercice": 2007, "grandeur": "remboursements-et-degrevements", "statut": "prevision", "unite": "euro"}, "tableau": "p010-t114"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r16c1", "id": "04adf54c68392354", "libelle": "C. Prélèvements sur les recettes de l'État", "points": 3, "tag": "composante:c-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r0c1", "id": "1381840003374682", "libelle": "A. Recettes fiscales", "points": 3, "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r20c1", "id": "19ffdc8240f4cbc5", "libelle": "D. Fonds de concours et recettes assimilées", "points": 2, "tag": "composante:d-fonds-de-concours-et-recettes-assimilees"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r18c1", "id": "48a8eca029334f02", "libelle": "2. Prélèvements sur les recettes de l'État au profit des Communautés européennes", "points": 3, "tag": "composante:2-prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r7c1", "id": "788837b0d5db7db0", "libelle": "6. Taxe sur la valeur ajoutée", "points": 3, "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r11c1", "id": "79f26847495feef9", "libelle": "-Restitutions d'impôt sur les sociétés", "points": 3, "tag": "composante:restitutions-d-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r1c1", "id": "7b867c89b76b2900", "libelle": "1. Impôt sur le revenu", "points": 3, "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p032-t122:r0c2", "id": "88f228729b8bb2ee", "libelle": "Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés", "points": 3, "tag": "composante:impot-sur-les-societes-et-contribution-sociale-sur-les-benefices-des-societes"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r12c1", "id": "a35464e94cde0283", "libelle": "-Remboursements de TVA", "points": 3, "tag": "composante:remboursements-de-tva"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r3c1", "id": "b0b46fc4aac32e61", "libelle": "3. Impôt sur les sociétés et CSB", "points": 3, "tag": "composante:3-impot-sur-les-societes-et-csb"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r2c1", "id": "b42470000f0eb1d8", "libelle": "2. Autres impôts directs perçus par voie d'émission de rôles", "points": 3, "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p052-t104:r0c2", "id": "c792ade6fefce365", "libelle": "Enregistrement, timbre, autres contributions et taxes indirectes", "points": 3, "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r15c1", "id": "c80c0a64e31e613e", "libelle": "B. Recettes non fiscales", "points": 3, "tag": "composante:b-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p040-t122:r0c2", "id": "ce46ea6fb535a8f0", "libelle": "Autres impôts directs et taxes assimilées", "points": 3, "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r6c1", "id": "d1bb8f0feb1cdc8e", "libelle": "5. Taxe intérieure sur les produits pétroliers", "points": 3, "tag": "composante:5-taxe-interieure-sur-les-produits-petroliers"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r5c1", "id": "da018a80ff9d1c31", "libelle": "4. Autres impôts directs et taxes assimilées", "points": 3, "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r9c1", "id": "e939e4a3cedf7349", "libelle": "7. Enregistrement, timbre, autres contributions et taxes indirectes", "points": 3, "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "exemple": "plf-2008-vm-t1#p010-t114:r17c1", "id": "e9713441d877a278", "libelle": "1. Prélèvements sur les recettes de l'État au profit des collectivités territoriales", "points": 3, "tag": "composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
-{"cellule": "18 400 000 18 400 000", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "000db5827c42cb7c", "ligne": 2720, "tableau": "p106-t115"}
-{"cellule": "-6 000 -6 000", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "02fb7b485f08447f", "ligne": 989, "tableau": "p044-t122"}
-{"cellule": "8 635 000 8 635 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "0d4482079a30f295", "ligne": 1066, "tableau": "p048-t122"}
-{"cellule": "57 057 050 57 057 050", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "2e9efdb317151aee", "ligne": 349, "tableau": "p020-t122"}
-{"cellule": "56 764 000 56 764 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "370017bd4a7b2714", "ligne": 349, "tableau": "p020-t122"}
-{"cellule": "16 892 510 16 892 510", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "38ff565c0f3fd7d3", "ligne": 989, "tableau": "p044-t122"}
-{"cellule": "18 696 000 18 696 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "425df9e0c9548a5b", "ligne": 2720, "tableau": "p106-t115"}
-{"cellule": "173 115 000 173 115 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "476858df5008dd57", "ligne": 1066, "tableau": "p048-t122"}
-{"cellule": "18 004 772 18 004 772", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "47d294167e825c0e", "ligne": 989, "tableau": "p044-t122"}
-{"cellule": "60 495 000 60 495 000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "4871dc3a19b5dc4a", "ligne": 349, "tableau": "p020-t122"}
-{"cellule": "6 620 000 6 620 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "57001bf5fbe093b3", "ligne": 599, "tableau": "p030-t122"}
-{"cellule": "17 550 000 17 550 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "573e212aad70b18d", "ligne": 989, "tableau": "p044-t122"}
-{"cellule": "-260 000 -260 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "6e66fefbed27f7b5", "ligne": 599, "tableau": "p030-t122"}
-{"cellule": "6 200 000 6 200 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "75f9f01bcfebd8ed", "ligne": 599, "tableau": "p030-t122"}
-{"cellule": "174 786 200 174 786 200", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "a0a2f056736587cd", "ligne": 1066, "tableau": "p048-t122"}
-{"cellule": "5 133 500 5 133 500", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "b31c70052d2bf7be", "ligne": 349, "tableau": "p020-t122"}
-{"cellule": "179 426 180 179 426 180", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "b78a6c833e5aa9d8", "ligne": 1066, "tableau": "p048-t122"}
-{"cellule": "16 837 700 16 837 700", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "f2c978766de0f5d9", "ligne": 2720, "tableau": "p106-t115"}
-{"cellule": "1 562 300 1 562 300", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "f4b1805befecbe0a", "ligne": 2720, "tableau": "p106-t115"}
-{"cellule": "6 360 000 6 360 000", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "fa78a4a621532190", "ligne": 599, "tableau": "p030-t122"}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "1129eb6b1749f5ed", "ligne": 707, "page": 35, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "44f986ab63b4666e", "ligne": 1353, "page": 57, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "9cbfa285c60580dc", "ligne": 1194, "page": 54, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "d8a366e37b5a6de5", "ligne": 1262, "page": 55, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "eb48c8e9a4e81bc8", "ligne": 1673, "page": 66, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-vm-t1", "documents": ["plf-2008-vm-t1"], "id": "f29d5149832f76f0", "ligne": 420, "page": 23, "paragraphes": 8}
+{"controle": "cellules-indiscernables", "tableau": "p010-t114"}
+{"controle": "chevron-seul", "tableau": "p011-t124"}
+{"controle": "chevron-seul", "tableau": "p015-t080"}
+{"controle": "en-tete-repete", "tableau": "p020-t122"}
+{"controle": "en-tete-repete", "tableau": "p030-t122"}
+{"controle": "en-tete-repete", "tableau": "p040-t122"}
+{"controle": "en-tete-repete", "tableau": "p044-t122"}
+{"controle": "en-tete-repete", "tableau": "p045-t446"}
+{"controle": "en-tete-repete", "tableau": "p048-t122"}
+{"controle": "en-tete-repete", "tableau": "p052-t104"}
+{"controle": "en-tete-repete", "tableau": "p070-t100"}
+{"controle": "en-tete-repete", "tableau": "p074-t136"}
+{"controle": "en-tete-repete", "tableau": "p076-t107"}
+{"controle": "en-tete-repete", "tableau": "p080-t122"}
+{"controle": "en-tete-repete", "tableau": "p094-t114"}
+{"controle": "en-tete-repete", "tableau": "p098-t107"}
+{"controle": "en-tete-repete", "tableau": "p106-t115"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:1-impot-sur-le-revenu"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:2-prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:3-impot-sur-les-societes-et-csb"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:5-taxe-interieure-sur-les-produits-petroliers"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:a-recettes-fiscales"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:b-recettes-non-fiscales"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:c-prelevements-sur-les-recettes-de-l-etat"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:d-fonds-de-concours-et-recettes-assimilees"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:remboursements-de-tva"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:restitutions-d-impot-sur-les-societes"}
+{"controle": "hors-vocabulaire", "tableau": "p032-t122", "tag": "composante:impot-sur-les-societes-et-contribution-sociale-sur-les-benefices-des-societes"}
+{"controle": "hors-vocabulaire", "tableau": "p040-t122", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
+{"controle": "hors-vocabulaire", "tableau": "p052-t104", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
+{"controle": "montant-en-double", "tableau": "p020-t122"}
+{"controle": "montant-en-double", "tableau": "p030-t122"}
+{"controle": "montant-en-double", "tableau": "p044-t122"}
+{"controle": "montant-en-double", "tableau": "p048-t122"}
+{"controle": "montant-en-double", "tableau": "p106-t115"}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "nombres-isoles", "page": 55}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 66}

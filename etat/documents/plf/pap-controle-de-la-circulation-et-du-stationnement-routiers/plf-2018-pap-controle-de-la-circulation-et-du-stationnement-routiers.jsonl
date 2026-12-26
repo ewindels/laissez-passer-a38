@@ -1,5 +1,4 @@
-{"cellule": "486 570 013 486 570 013", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "a36d151722aa977a", "ligne": 2058, "tableau": "p068-t346"}
-{"cellule": "486 570 013 486 570 013", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "b204c5366273af29", "ligne": 2058, "tableau": "p068-t346"}
-{"cellule": "516 557 675 516 557 675", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "d4162d27b36e5edf", "ligne": 1860, "tableau": "p060-t358"}
-{"cellule": "516 557 675 516 557 675", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "e4c65a3a71b0fd06", "ligne": 1860, "tableau": "p060-t358"}
-{"controle": "nombres-isoles", "doc": "plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plf-2018-pap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "88770e1583883c0c", "ligne": 135, "page": 10, "paragraphes": 9}
+{"controle": "chevron-seul", "tableau": "p050-t130"}
+{"controle": "montant-en-double", "tableau": "p060-t358"}
+{"controle": "montant-en-double", "tableau": "p068-t346"}
+{"controle": "nombres-isoles", "page": 10}

@@ -1,10 +1,27 @@
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "056dfd00d438e860", "ligne": 2962, "page": 134, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "0645e581b97537ff", "ligne": 2803, "page": 128, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "55aab95f61dffe5a", "ligne": 3988, "page": 187, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "d5c5e9de13288835", "ligne": 5496, "page": 252, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "d704ef83d5eb3882", "ligne": 6114, "page": 277, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "d816945106cbd01e", "ligne": 4086, "page": 190, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "f03713deccd4c29e", "ligne": 6047, "page": 276, "paragraphes": 12}
-{"cellule": "383 404 47 207 42 988 47 417 124 367 121 425", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "70c5c27e6538f81b", "ligne": 2698, "tableau": "p121-t088"}
-{"cellule": "386 539 487 565 325 032 397 297 51 584 13,3% 56 050 11,5% 44 156 13,6% 47 853 12,0% 31 420 8,1% 28 688 5,9% 22 179 6,8% 27 653 7,0% 42 463 11,0% 40 444 8,3% 31 977 9,8% 41 259 10,4% 78 326 20,3% 91 95", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "b77bda5b49494e7f", "ligne": 2698, "tableau": "p121-t088"}
-{"cellule": "407 010 49 994 38 777 46 990 148 991 122 258", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-formation-professionnelle", "documents": ["plf-2026-jaune-formation-professionnelle"], "id": "fb9d2a3ca47bba99", "ligne": 2698, "tableau": "p121-t088"}
+{"controle": "chevron-seul", "tableau": "p213-t028"}
+{"controle": "chevron-seul", "tableau": "p230-t455"}
+{"controle": "en-tete-repete", "tableau": "p028-t122"}
+{"controle": "en-tete-repete", "tableau": "p032-t114"}
+{"controle": "en-tete-repete", "tableau": "p033-t302"}
+{"controle": "en-tete-repete", "tableau": "p038-t114"}
+{"controle": "en-tete-repete", "tableau": "p039-t202"}
+{"controle": "en-tete-repete", "tableau": "p042-t114"}
+{"controle": "en-tete-repete", "tableau": "p043-t322"}
+{"controle": "en-tete-repete", "tableau": "p045-t098"}
+{"controle": "en-tete-repete", "tableau": "p063-t082"}
+{"controle": "en-tete-repete", "tableau": "p064-t075"}
+{"controle": "en-tete-repete", "tableau": "p084-t485"}
+{"controle": "en-tete-repete", "tableau": "p097-t511"}
+{"controle": "en-tete-repete", "tableau": "p103-t170"}
+{"controle": "en-tete-repete", "tableau": "p104-t382"}
+{"controle": "en-tete-repete", "tableau": "p213-t028"}
+{"controle": "en-tete-repete", "tableau": "p226-t379"}
+{"controle": "en-tete-repete", "tableau": "p252-t656"}
+{"controle": "nombres-isoles", "page": 128}
+{"controle": "nombres-isoles", "page": 134}
+{"controle": "nombres-isoles", "page": 187}
+{"controle": "nombres-isoles", "page": 190}
+{"controle": "nombres-isoles", "page": 252}
+{"controle": "nombres-isoles", "page": 276}
+{"controle": "nombres-isoles", "page": 277}
+{"controle": "plusieurs-montants", "tableau": "p121-t088"}

@@ -1,201 +1,225 @@
-{"cellule": "4,13 4,13", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0df3228147737447", "ligne": 24142, "tableau": "p518-t147"}
-{"cellule": "125,00 125,00", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "14ad1fc9f563c475", "ligne": 24143, "tableau": "p518-t147"}
-{"cellule": "48,0 48,0", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "21a078adc087e04e", "ligne": 660, "tableau": "p023-t146"}
-{"cellule": "19,8 19,8", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "689865f3c9214f48", "ligne": 8945, "tableau": "p192-t442"}
-{"cellule": "22,7 22,7", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "69d3b69116d92a7b", "ligne": 22149, "tableau": "p473-t270"}
-{"cellule": "60,0 60,0", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9a05b9c0534f37fd", "ligne": 13568, "tableau": "p304-t139"}
-{"cellule": "50 50", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c2b9b00924bba7c0", "ligne": 22206, "tableau": "p475-t138"}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "006b9a83558d3a0a", "ligne": 21353, "page": 454, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "02d1851d7e7db575", "ligne": 864, "page": 29, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0515611c43dd6960", "ligne": 263, "page": 13, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "055e88a1346b2a8c", "ligne": 18295, "page": 398, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "056d063b1375797f", "ligne": 15090, "page": 332, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0701e9fd4b8c0ee8", "ligne": 2355, "page": 59, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "09731c7c80b26ace", "ligne": 2421, "page": 60, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0d2082e8b3a227cc", "ligne": 13762, "page": 309, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "11724ac1262028c5", "ligne": 11873, "page": 260, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "16fcab5bb9a24261", "ligne": 21019, "page": 450, "paragraphes": 34}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1b47fd1d3d7e6733", "ligne": 8003, "page": 168, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1b4b75cfd44c1959", "ligne": 14773, "page": 328, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1c6130cb3b4f916a", "ligne": 20975, "page": 449, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1d042368b3edd5d4", "ligne": 17503, "page": 379, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1d6dec1229c3b997", "ligne": 1945, "page": 52, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1db08b97ae175885", "ligne": 17009, "page": 367, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "244bc61f0a1a6fc4", "ligne": 13236, "page": 297, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "27da440388da2c65", "ligne": 8964, "page": 193, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "28f28cc2f1072487", "ligne": 4671, "page": 92, "paragraphes": 37}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "29c4e3d59fe8dd42", "ligne": 21141, "page": 451, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "31925606f2e2d4e5", "ligne": 23587, "page": 503, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "34c3f25ba2f6f8dc", "ligne": 14854, "page": 330, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "34f74444f96a3001", "ligne": 2179, "page": 56, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "35e9833d886c5b15", "ligne": 11733, "page": 258, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "364fd615ef772c8d", "ligne": 1172, "page": 36, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "3898c943bfe06ad6", "ligne": 10403, "page": 229, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "406eae8e41b52939", "ligne": 195, "page": 12, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4405b84487037668", "ligne": 13022, "page": 289, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "454c19e0a1292da8", "ligne": 17728, "page": 383, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "455cfdcb4c386b8e", "ligne": 20180, "page": 433, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "45abfeee2b29eb7d", "ligne": 11693, "page": 257, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "479b731a6e2ea5b2", "ligne": 2943, "page": 72, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4d356618f9acfe71", "ligne": 12908, "page": 287, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4eaa04229cdc132b", "ligne": 1666, "page": 47, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4fbedbdbed76f00d", "ligne": 23833, "page": 509, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "506692dfa67be868", "ligne": 18365, "page": 400, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "51f33e8b1a30146c", "ligne": 6724, "page": 141, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "52b622c4e3e39b73", "ligne": 1561, "page": 46, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "534281892c02b789", "ligne": 7008, "page": 151, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "58826c4efac06680", "ligne": 22908, "page": 493, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5a9c57a3acd1b79e", "ligne": 4273, "page": 90, "paragraphes": 35}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5af278d7a94e9515", "ligne": 1857, "page": 51, "paragraphes": 25}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5f9200d4fb544a1b", "ligne": 6552, "page": 137, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "60126ea1440a9b0f", "ligne": 7368, "page": 158, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "6acb0d68e79872a4", "ligne": 2459, "page": 61, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "709906eca4a2929e", "ligne": 22995, "page": 495, "paragraphes": 26}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "78199a533fb37a37", "ligne": 7436, "page": 159, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7abc893b9381ae74", "ligne": 7614, "page": 162, "paragraphes": 28}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7ca3baaefcbfdbbf", "ligne": 20102, "page": 431, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7cca177b393288cc", "ligne": 5709, "page": 118, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7d29eac69e2db968", "ligne": 18492, "page": 402, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7d32bff37c76356b", "ligne": 23179, "page": 496, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7eb2a8551550fecd", "ligne": 2091, "page": 54, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "811f292231f6887b", "ligne": 5180, "page": 106, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8550bbc4f1c1c32f", "ligne": 2003, "page": 53, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8586ffb04521dbde", "ligne": 12001, "page": 263, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "85b107d0cbad2654", "ligne": 16580, "page": 360, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8829abb6d1d90a86", "ligne": 24541, "page": 524, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "88659fecd5d937a7", "ligne": 18848, "page": 407, "paragraphes": 70}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "89ab4b61ea5ba2dc", "ligne": 9809, "page": 213, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8ace70d200675a41", "ligne": 13701, "page": 308, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8c394d7fdbb520f8", "ligne": 24313, "page": 522, "paragraphes": 42}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "90d87b2a5396e778", "ligne": 5113, "page": 104, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "92cca6dc6f3b6a3a", "ligne": 8615, "page": 185, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "93ed0305303997a3", "ligne": 5833, "page": 120, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "93ff3b15fbf82c9a", "ligne": 116, "page": 10, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "94d76908dc30d18a", "ligne": 21260, "page": 453, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9669adda82588c56", "ligne": 998, "page": 35, "paragraphes": 66}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9bee82ac55a9ac47", "ligne": 9338, "page": 203, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9c420d422c4f1921", "ligne": 3693, "page": 87, "paragraphes": 29}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9ec2a6e1ac86e905", "ligne": 4081, "page": 89, "paragraphes": 64}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a120d0225aced0a6", "ligne": 3308, "page": 79, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a30fdc724cb1898b", "ligne": 20582, "page": 442, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a72198a89655c7b9", "ligne": 1255, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ac6b2c4be29ee43f", "ligne": 6103, "page": 126, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ad4eb57cadec65ef", "ligne": 14136, "page": 314, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ad7224cb79074536", "ligne": 7058, "page": 152, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "af466c37f8f6fc8a", "ligne": 1413, "page": 43, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b029df5eb6f8e76e", "ligne": 2229, "page": 57, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b5254faee7185576", "ligne": 13310, "page": 298, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b7444316719bd426", "ligne": 20526, "page": 441, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b83889422d5b326d", "ligne": 6196, "page": 129, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b979dbaaa89e47f2", "ligne": 15172, "page": 333, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "bcba50bf8b57b1c8", "ligne": 20705, "page": 444, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c0c423f1e5e6b341", "ligne": 324, "page": 14, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "caa9addc76ce66e2", "ligne": 4377, "page": 91, "paragraphes": 101}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "cd1477614b727faa", "ligne": 12374, "page": 275, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d0288300f1f4e853", "ligne": 23438, "page": 500, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d0756673932b4add", "ligne": 18568, "page": 403, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d88a534629cce3f0", "ligne": 13920, "page": 312, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "da19e48e44e8e19e", "ligne": 20066, "page": 430, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "dc826a72e6d74396", "ligne": 6463, "page": 134, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "e140c6346203508d", "ligne": 14970, "page": 331, "paragraphes": 29}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "e529b2fccfb28ff0", "ligne": 8200, "page": 171, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "e8a2d91586813ec1", "ligne": 18706, "page": 406, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ee018f1d6360d959", "ligne": 3400, "page": 81, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ef900c02a0bf3aaf", "ligne": 10903, "page": 240, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f0372e0fe81c4295", "ligne": 7512, "page": 161, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f1244c143f9efb35", "ligne": 7722, "page": 163, "paragraphes": 23}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f34cd4b31bff6693", "ligne": 16157, "page": 352, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f4ee4964dc5eccc9", "ligne": 24480, "page": 523, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "faf4d024abb96d77", "ligne": 1785, "page": 49, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "fd01d26a6619e6f9", "ligne": 2299, "page": 58, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "fd15cc412c290cfb", "ligne": 5026, "page": 103, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ff9bafe708e8b8ec", "ligne": 3783, "page": 88, "paragraphes": 105}
-{"cellule": "475 852 443 200 31 120 28 694 133 770 125 745 31 434 29 236 25 066 23 439 47 155 43 477 19 303 17 992 10 323 9 562 37 122 34 601 24 733 22 916 46 065 42 900 27 696 25 406 42 065 39 233", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "053d1de7fbb3f3d0", "ligne": 8872, "tableau": "p190-t139"}
-{"cellule": "3 376 580 1 020 924 767 291 1 342 155 143 458 248 345 84 90 129 11 2 2 1 1 275 123 11 366", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0cb5fbc1e126d5bd", "ligne": 12841, "tableau": "p285-t138"}
-{"cellule": "701 649 345 537 168 295 79 193 225 177", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "0ccd39bad0e282d2", "ligne": 13437, "tableau": "p300-t136"}
-{"cellule": "Total Effectifs ETP › 22 194 21 535 36 212 35 403 9 701 9 500 133 698 129 051 816 123 794 987 2 772 2 725 169 655 167 556 133 634 132 624 77 541 75 653 8 604 8 396 16 988 16 500 8 629 8 422 8 359 8 07", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1b2864546a9ea001", "ligne": 10294, "tableau": "p226-t138"}
-{"cellule": "701 2 321 3 022 1 407 2 908 4 315 3 497 2 567 6 064 8 734 1 311 10 045 168 416 584 591 322 913 79 295 374 371 261 632 470 161 631 1 855 569 2 424", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "1f57e30fb06d1a05", "ligne": 13441, "tableau": "p300-t136"}
-{"cellule": "2 403 180 724 190 424 70 859 160 817", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "210b2b710cbacccb", "ligne": 23557, "tableau": "p503-t150"}
-{"cellule": "1 527 244 418 095 176 269", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "225142a764c42a4f", "ligne": 14404, "tableau": "p320-t139"}
-{"cellule": "1 043 338 131 867 328 079 288 180 65 836 87 061 8 300", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "236831c5d87053ec", "ligne": 14333, "tableau": "p318-t126"}
-{"cellule": "693 854 271 237 422 617", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "276627656bb90e65", "ligne": 13214, "tableau": "p296-t137"}
-{"cellule": "2017 2018 › 1 338 768 1 338 996 143 748 162 024 308 142 307 388 172 054 169 895", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "2838f65818056071", "ligne": 9397, "tableau": "p203-t501"}
-{"cellule": "2017 Effectifs ETP physiques › 31 640 29 968 262 547 260 629 11 315 10 895 141 651 135 768 1 049 903 995 359 3 540 3 468 292 400 288 222 143 763 141 295 87 197 82 457 11 739 11 422 19 483 18 829 10 11", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "28d373f8b0b8fd45", "ligne": 9197, "tableau": "p199-t138"}
-{"cellule": "Catégorie B Effectifs ETP › 6 888 6 621 11 371 11 161 2 152 2 095 54 681 52 637 21 635 20 868 471 465 119 661 118 768 107 594 107 049 21 027 20 221 1 830 1 795 4 090 3 944 1 715 1 655 2 375 2 289 15 9", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "2d6c3e2f9e4a979f", "ligne": 10294, "tableau": "p226-t138"}
-{"cellule": "2 222 612 1 240 700 687 616 582 329 349 237", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "2e821a0e6e79eac9", "ligne": 13438, "tableau": "p300-t136"}
-{"cellule": "693 853 270 235 423 618", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "2f11eccf262ab750", "ligne": 13215, "tableau": "p296-t137"}
-{"cellule": "256 515 109 876 146 639", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "2f7b7261492123d5", "ligne": 12277, "tableau": "p272-t137"}
-{"cellule": "Brigadiers-chefs - Exapro 3022 1 522 5 464 6 986 1 185 4 185 5 370 Gardiens de la paix - Interne 2923 3 214 7 474 10 688 1 993 4 920 6 913 Contrôleurs principaux des finances publiques - Exapro 661 4 ", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "318ba8aae2f22369", "ligne": 13442, "tableau": "p300-t136"}
-{"cellule": "600 76 524 453 289 152 137", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "33d50f5f61828949", "ligne": 16718, "tableau": "p362-t138"}
-{"cellule": "255 255 138 138 117 117", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "36a0ddb658057b7b", "ligne": 13572, "tableau": "p304-t139"}
-{"cellule": "2 126 422 1 020 596 467 291 1 342 155 110 412 114 171 84 90 80 11 2 2 1 1 275 123 8 894", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "3bc59e3ea7403f31", "ligne": 12841, "tableau": "p285-t138"}
-{"cellule": "3 022 2 213 661 629 584 455 374 309 304 267", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "3c9672761dbfbcd7", "ligne": 13438, "tableau": "p300-t136"}
-{"cellule": "Fonctionnaires Effectifs ETP physiques › 22 194 21 535 36 212 35 403 9 701 9 500 133 698 129 051 816 123 794 987 2 772 2 725 169 655 167 556 133 634 132 624 77 541 75 653 8 604 8 396 16 988 16 500 8 6", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "3e96a1e658c73c8c", "ligne": 9197, "tableau": "p199-t138"}
-{"cellule": "316 1 264 85 72 108 187 033 294 392 494 13 020 11 898 0 10 054 988", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "42a20fe9c945a9c3", "ligne": 20859, "tableau": "p446-t123"}
-{"cellule": "101 697 854 902 956 599", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "45950235e70df5ae", "ligne": 10124, "tableau": "p219-t358"}
-{"cellule": "1 104 881 223 252 677 56 621", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "46ceb746d1b1e40d", "ligne": 16716, "tableau": "p362-t138"}
-{"cellule": "411 158 253 392 798 139 499 160", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "47ec9c6d75442633", "ligne": 16714, "tableau": "p362-t138"}
-{"cellule": "6 128 2 335 1 233 531 731 250 502 281 2,0 2,2", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4afab9db180e8f56", "ligne": 13409, "tableau": "p299-t138"}
-{"cellule": "840 262 624 266 448 439 360 63 273 82", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4bd5005603a771c3", "ligne": 13439, "tableau": "p300-t136"}
-{"cellule": "282 520 115 430 167 090", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "4ceb1925f3a19136", "ligne": 12277, "tableau": "p272-t137"}
-{"cellule": "332 528 267 511 162 379", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5162b69a2d33a38f", "ligne": 12513, "tableau": "p277-t140"}
-{"cellule": "2017 Effectifs ETP › 22 547 21 851 35 326 34 497 9 788 9 577 136 132 131 168 815 031 791 800 2 785 2 739 169 123 166 869 131 621 130 606 75 721 73 794 8 613 8 460 17 519 16 977 8 886 8 662 8 633 8 316", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "52875eb1aaa3c86a", "ligne": 10294, "tableau": "p226-t138"}
-{"cellule": "30 556 46 041 35 446 486 858 1 577 768 8 061 333 834 117 365 22 913 9 836 72 653 69 526", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "566eb87f7414dc9f", "ligne": 20857, "tableau": "p446-t123"}
-{"cellule": "1 068 175 996 351 96 560 90 546 113 003 105 126 334 589 310 648 88 615 83 204 128 383 120 180 124 136 116 098 83 597 78 382 99 292 92 170", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "582f5864a1328f81", "ligne": 8870, "tableau": "p190-t139"}
-{"cellule": "Catégorie indéterminée Effectifs ETP › 893 853 56 50 522 487 380 282 1 503 1 203 395 374 2 165 2 072 949 879 610 582 341 327 12 10 6 4 6 6 799 729 › 7 676 6 970", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5a7f6802eefac9d0", "ligne": 10321, "tableau": "p227-t138"}
-{"cellule": "Catégorie A Effectifs ETP › 12 750 12 473 7 456 7 375 4 236 4 179 43 228 42 325 764 619 745 595 875 870 18 212 18 061 11 220 11 161 15 933 15 665 4 616 4 571 9 052 8 888 5 135 5 064 3 917 3 824 17 120", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "5fbf7d176b443cb8", "ligne": 10294, "tableau": "p226-t138"}
-{"cellule": "914 210 616 419 239 177 222 243 76 155", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "615e58df03600a9e", "ligne": 13437, "tableau": "p300-t136"}
-{"cellule": "Total › 1 607 11 042 18 861 48 917 30 098 30 583 27 417 23 917 83 982 58 053 56 352 84 212 141 207 29 586 221 909 166 457 122 872 50 689 89 295 162 960 62 315 23 058", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "64c7ec656ee89961", "ligne": 20157, "tableau": "p432-t136"}
-{"cellule": "79 440 1 887 491 150 317 53 3 417 31 194 434 143 137 101 20 1 060 48 246 1 453 348 13 216 33 2 357", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "67574c5ab83427a4", "ligne": 13534, "tableau": "p303-t139"}
-{"cellule": "Femmes › 683 3 057 11 591 27 586 18 898 18 609 17 695 11 672 49 777 32 225 33 773 58 006 93 224 13 667 149 136 113 742 82 950 27 587 53 472 85 759 22 899 13 475", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "675f40a7baae528a", "ligne": 20157, "tableau": "p432-t136"}
-{"cellule": "296 340 120 553 175 787 15 727 25 449 5 395 19 437 617", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "6c88a1ecb171e9d3", "ligne": 16714, "tableau": "p362-t138"}
-{"cellule": "401 583 374 570 13 471 12 301 86 317 80 626 171 079 159 948 12 497 11 228 75 257 70 787 42 962 39 680", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "6d834179d9fc0728", "ligne": 8893, "tableau": "p191-t139"}
-{"cellule": "123 927 131 940 85 713 1 905 801 3 514 346 85 159 1 894 038 928 205 126 467 16 729 450 096 368 112", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7218fb13aace0379", "ligne": 20849, "tableau": "p446-t123"}
-{"cellule": "Présents H F Total › 87 189 276 0 16 16 70 162 232 17 11 28 0 5 5 87 194 281 › 953 364 1 317 121 213 334 266 30 296 105 11 116 178 53 231 29 3 32 37 0 37 14 3 17 20 11 31 47 35 82 16 0 16 120 5 125 31", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "7947f706be42c33a", "ligne": 13607, "tableau": "p305-t138"}
-{"cellule": "264 666 242 327 105 346 96 839 56 471 51 695 22 587 20 369 38 885 35 589 41 377 37 835", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "79c117e1f458d228", "ligne": 8892, "tableau": "p191-t139"}
-{"cellule": "Catégorie hiérarchique (2) › A B C › 0 110 1 244 1 291 2 175 1 160 261 683 25 295 7 514 16 729 53 953 101 456 9 174 169 291 146 120 121 307 50 652 89 227 162 951 62 314 7 766", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8564f475daf0b58f", "ligne": 20157, "tableau": "p432-t136"}
-{"cellule": "308 130 178 307 521 222 299", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "858b6b13e17263ea", "ligne": 16717, "tableau": "p362-t138"}
-{"cellule": "812 017 226 542 119 888 13 608", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8a7a026927c41c44", "ligne": 14413, "tableau": "p320-t139"}
-{"cellule": "1,8 3,1 9,2 16,0 1,0 5,4 8,9 2,0 7,9 9,1 › 2 321 3 022 1 567 2 216 316 661 92 629 416 584 160 455 295 374 116 309 79 304 90 267", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "8e16f2f5b8217f51", "ligne": 13435, "tableau": "p300-t136"}
-{"cellule": "454 162 420 045 216 343 200 574 100 392 92 810 38 967 35 842 50 468 46 818 47 992 44 002", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "97785c1938676085", "ligne": 8869, "tableau": "p190-t139"}
-{"cellule": "Autres catégories et statuts (2) Effectifs ETP physiques › 4 773 4 386 18 265 18 175 68 61 738 682 141 084 132 010 47 45 2 197 2 083 998 958 255 247 117 106 158 156 74 74 84 82 2 193 2 183", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9a7a719306212794", "ligne": 9197, "tableau": "p199-t138"}
-{"cellule": "Écart constaté entre Plafond Consommation consommation 2019 et d'autorisation Transferts en cours des emplois 2019 plafond 2019 corrigé des d'emplois 2019 de gestion 2019 en ETPT transferts en cours d", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9ad2311fcc5d698f", "ligne": 9861, "tableau": "p214-t125"}
-{"cellule": "54 407 122 928 75 498 656 240 2 586 762 80 151 648 049 182 495 47 199 16 729 153 610 163 949", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "9bff70e7b4b335f4", "ligne": 20851, "tableau": "p446-t123"}
-{"cellule": "1 382 350 616 434 239 177 222 266 76 155", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a02586afa13537bd", "ligne": 13440, "tableau": "p300-t136"}
-{"cellule": "7,7 2,2 1,8 4,4 2,6 2,4 1,3 3,4 2,2 3,3 › 826 1 740 258 468 624 1 240 248 667 448 687 439 616 360 582 57 300 273 349 82 237", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a300b85a3121d815", "ligne": 13435, "tableau": "p300-t136"}
-{"cellule": "9 334 2 023 742 261 45 142 238 177 20 35 13 017 8 527 1 755 430 130 18 80 202 141 5 9 11 297 807 268 312 131 27 62 36 36 15 26 1 720", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "a55cf581cf67de63", "ligne": 13571, "tableau": "p304-t139"}
-{"cellule": "259 294 301 247 256 246 205", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b0193c5279d0e478", "ligne": 12511, "tableau": "p277-t140"}
-{"cellule": "861 924 123 568 985 492", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b0b7fdde077c5466", "ligne": 11390, "tableau": "p252-t375"}
-{"cellule": "30 872 47 305 35 531 558 966 1 764 801 8 355 726 328 130 385 34 811 10 001 82 707 70 514", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b5e05cccd77f825e", "ligne": 20855, "tableau": "p446-t123"}
-{"cellule": "701 648 425 537 168 299 79 193 226 174", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b6d9593c0746c288", "ligne": 13440, "tableau": "p300-t136"}
-{"cellule": "4 364 960 517 116 264 1 259 56", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "b8a640ca7723986b", "ligne": 11937, "tableau": "p261-t311"}
-{"cellule": "2 349 170 510 178 106 67 869 152 645", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ba51f657abf1426e", "ligne": 23553, "tableau": "p503-t150"}
-{"cellule": "460 952 425 303 27 160 24 697 51 611 47 851 98 061 90 588 7 260 6 644 33 642 31 354 12 629 11 511 19 285 17 563 14 692 13 340 122 462 113 416 18 994 17 682 12 278 11 114 25 284 23 292 17 594 16 251", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "bc73f418026ac0d4", "ligne": 8873, "tableau": "p190-t139"}
-{"cellule": "Total Effectifs ETP physiques › 31 097 29 431 262 708 nd 11 276 10 872 139 436 133 837 1 064 682 1 007 296 3 409 3 334 295 393 nd 147 837 145 224 88 975 84 263 11 747 11 389 19 079 18 488 9 948 9 662 ", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "bcb38a392dfc0f68", "ligne": 9197, "tableau": "p199-t138"}
-{"cellule": "13 17 29 719 191 909 297 359 656", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c0217d73a5a364ef", "ligne": 12347, "tableau": "p274-t138"}
-{"cellule": "196 332 238 273 129 164", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c0f2f78e5a26ce04", "ligne": 12512, "tableau": "p277-t140"}
-{"cellule": "Catégorie B Effectifs ETP › 539 396 1 024 950 5 5 240 230 6 231 5 649 30 30 1 624 956 1 413 747 4 771 2 779 669 587 296 277 238 221 58 57 85 81 › 14 073 10 651", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c192197e40d0746a", "ligne": 10321, "tableau": "p227-t138"}
-{"cellule": "2 943 1 954 4 897 635 471 1106 1 039 1 242 2 281 904 505 1409 559 1 238 1 797 348 1 118 1466 281 488 769 424 116 540 149 613 762 496 279 775", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "c4b3cc0efabeeb51", "ligne": 13441, "tableau": "p300-t136"}
-{"cellule": "1 251 420 1 671 15 25 40 121 84 205 607 152 759 508 159 667 283 252 535", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "cc305afe31cf7b94", "ligne": 12486, "tableau": "p276-t139"}
-{"cellule": "167 090 115 430 282 520", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "cc7717048ea51984", "ligne": 12541, "tableau": "p278-t138"}
-{"cellule": "Professeur du 2nd degré du ministère de l'Éducation nationale - Interne 2 280 18 136 14 363 32 499 9 745 7 331 17 076 Professeur du 2nd degré du ministère de l'Éducation nationale - Réservé 2 162 2 33", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "cce5b1f91cf98613", "ligne": 13442, "tableau": "p300-t136"}
-{"cellule": "Présents en 2017 et en 2018 › 3 782 100 1 035 347 352 515 132 771", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d423b0d078ce3d2e", "ligne": 14123, "tableau": "p314-t139"}
-{"cellule": "441 194 635 217 258 475", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d538817a6e0b3889", "ligne": 13478, "tableau": "p301-t435"}
-{"cellule": "3 840 953 1 017 493 309 142 358 314 5 525 902 18,4", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d5e467884ae5cb42", "ligne": 9023, "tableau": "p194-t139"}
-{"cellule": "Inscrits H F Total › 207 392 599 0 20 20 186 352 538 21 20 41 0 5 5 207 397 604 › 1 493 544 2 037 178 313 491 374 43 417 195 18 213 243 65 308 62 9 71 60 1 61 25 7 32 27 11 38 109 68 177 36 2 38 184 7", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d6a09445b97c5bee", "ligne": 13607, "tableau": "p305-t138"}
-{"cellule": "Admis H F Total › 2 476 2 050 4 526 688 1 581 2 269 1 687 362 2 049 95 59 154 6 48 54 › 366 262 628 357 262 619 9 0 9", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "dea0a57ccc094ef0", "ligne": 13456, "tableau": "p301-t138"}
-{"cellule": "Catégorie A Effectifs ETP › 2 174 1 848 7 750 7 486 929 779 1 810 1 753 38 917 35 138 118 114 1 577 1 333 801 589 2 968 2 483 1 606 1 585 1 339 1 278 843 795 496 484 756 730 › 20 375 19 011", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "e1a3d394e548dc6a", "ligne": 10321, "tableau": "p227-t138"}
-{"cellule": "198 25 173 198 282 156 126", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "e2ac087cf55eca0b", "ligne": 16718, "tableau": "p362-t138"}
-{"cellule": "735 303 432 706 680 186 494", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ea61b8af175a5608", "ligne": 16717, "tableau": "p362-t138"}
-{"cellule": "3 782 100 1 035 347 352 515 132 771", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ead0dab06b3433a0", "ligne": 14417, "tableau": "p320-t139"}
-{"cellule": "2018 Catégorie C Effectifs ETP › 503 392 482 455 46 34 2 350 1 708 60 758 38 245 38 38 10 324 9 682 9 823 9 209 2 713 2 402 369 347 266 247 146 135 120 112 1 041 982 › 78 890 54 532", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "eb9133695d16f9a6", "ligne": 10321, "tableau": "p227-t138"}
-{"cellule": "326 557 136 758 189 799 15 517 38 501 8 406 29 575 520", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ebca44ce03a43e3f", "ligne": 16714, "tableau": "p362-t138"}
-{"cellule": "Concours externe › F H Total 282 207 489 209 326 535 46 18 64 1 335 1 343 2 678 15 500 6 437 21 937 48 41 89 1 373 2 637 4 010 1 318 2 093 3 411 118 61 179 149 118 267 267 429 696", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "ed9a05db0e2e7bed", "ligne": 12483, "tableau": "p276-t139"}
-{"cellule": "Recrutés H F Total › 2 454 2 046 4 500 689 1 583 2 272 1 664 356 2 020 95 59 154 6 48 54 › 226 258 484 217 258 475 9 0 9", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f5e9feeef1607784", "ligne": 13456, "tableau": "p301-t138"}
-{"cellule": "3 829 237 1 070 470 308 424 356 189 5 564 320 19,2", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f6bc8068d6972cb6", "ligne": 9023, "tableau": "p194-t139"}
-{"cellule": "523 295 496 874 47 712 45 444 49 204 46 984 191 320 180 819 40 269 38 521 58 957 56 340 52 510 50 060 36 795 34 985 46 528 43 721", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "f8ad6a998d0e17e7", "ligne": 8870, "tableau": "p190-t139"}
-{"cellule": "4 355 4 817,00 1 605 1 854,00 448,00 230,00 42,00 135,00 224,00 165,00 4,00 19,00 7 938,00 263 123 18 79 190 130 1 6 6 770 462 249 185 107 24 56 34 35 3 13 1 168", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "fa40560387b10dee", "ligne": 13570, "tableau": "p304-t139"}
-{"cellule": "2017 2018 › 1 962 712 1 978 303 487 537 491 980 2 450 249 2 470 283 › 1 381 376 1 381 624 520 861 533 791 1 902 237 1 915 415", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "fb5002bd3139af19", "ligne": 8940, "tableau": "p192-t442"}
-{"controle": "tableau-une-colonne", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "3aab5790234ea97c", "ligne": 13505, "tableau": "p302-t126"}
-{"controle": "tableau-une-colonne", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "6660017db590d128", "ligne": 5116, "tableau": "p104-t287"}
-{"controle": "tableau-une-colonne", "doc": "plf-2021-jaune-fonction-publique", "documents": ["plf-2021-jaune-fonction-publique"], "id": "d75fb63f46235abe", "ligne": 5029, "tableau": "p103-t148"}
+{"controle": "chevron-seul", "tableau": "p073-t356"}
+{"controle": "chevron-seul", "tableau": "p115-t135"}
+{"controle": "chevron-seul", "tableau": "p134-t410"}
+{"controle": "chevron-seul", "tableau": "p186-t126"}
+{"controle": "chevron-seul", "tableau": "p198-t138"}
+{"controle": "chevron-seul", "tableau": "p225-t138"}
+{"controle": "chevron-seul", "tableau": "p230-t138"}
+{"controle": "chevron-seul", "tableau": "p235-t146"}
+{"controle": "chevron-seul", "tableau": "p236-t141"}
+{"controle": "chevron-seul", "tableau": "p259-t146"}
+{"controle": "chevron-seul", "tableau": "p260-t146"}
+{"controle": "chevron-seul", "tableau": "p261-t311"}
+{"controle": "chevron-seul", "tableau": "p318-t126"}
+{"controle": "chevron-seul", "tableau": "p320-t139"}
+{"controle": "chevron-seul", "tableau": "p346-t140"}
+{"controle": "chevron-seul", "tableau": "p347-t140"}
+{"controle": "chevron-seul", "tableau": "p348-t150"}
+{"controle": "chevron-seul", "tableau": "p351-t139"}
+{"controle": "chevron-seul", "tableau": "p358-t152"}
+{"controle": "chevron-seul", "tableau": "p359-t318"}
+{"controle": "chevron-seul", "tableau": "p368-t138"}
+{"controle": "chevron-seul", "tableau": "p369-t372"}
+{"controle": "chevron-seul", "tableau": "p373-t139"}
+{"controle": "chevron-seul", "tableau": "p381-t139"}
+{"controle": "chevron-seul", "tableau": "p384-t141"}
+{"controle": "chevron-seul", "tableau": "p385-t126"}
+{"controle": "chevron-seul", "tableau": "p387-t435"}
+{"controle": "chevron-seul", "tableau": "p388-t139"}
+{"controle": "chevron-seul", "tableau": "p416-t142"}
+{"controle": "chevron-seul", "tableau": "p418-t156"}
+{"controle": "chevron-seul", "tableau": "p429-t147"}
+{"controle": "chevron-seul", "tableau": "p446-t123"}
+{"controle": "chevron-seul", "tableau": "p471-t138"}
+{"controle": "chevron-seul", "tableau": "p493-t153"}
+{"controle": "chevron-seul", "tableau": "p498-t148"}
+{"controle": "chevron-seul", "tableau": "p499-t148"}
+{"controle": "chevron-seul", "tableau": "p505-t139"}
+{"controle": "chevron-seul", "tableau": "p507-t138"}
+{"controle": "chevron-seul", "tableau": "p508-t139"}
+{"controle": "en-tete-repete", "tableau": "p045-t230"}
+{"controle": "en-tete-repete", "tableau": "p057-t128"}
+{"controle": "en-tete-repete", "tableau": "p112-t293"}
+{"controle": "en-tete-repete", "tableau": "p139-t332"}
+{"controle": "en-tete-repete", "tableau": "p157-t361"}
+{"controle": "en-tete-repete", "tableau": "p181-t138"}
+{"controle": "en-tete-repete", "tableau": "p182-t146"}
+{"controle": "en-tete-repete", "tableau": "p184-t162"}
+{"controle": "en-tete-repete", "tableau": "p190-t139"}
+{"controle": "en-tete-repete", "tableau": "p238-t139"}
+{"controle": "en-tete-repete", "tableau": "p280-t139"}
+{"controle": "en-tete-repete", "tableau": "p281-t142"}
+{"controle": "en-tete-repete", "tableau": "p282-t141"}
+{"controle": "en-tete-repete", "tableau": "p284-t128"}
+{"controle": "en-tete-repete", "tableau": "p284-t441"}
+{"controle": "en-tete-repete", "tableau": "p285-t138"}
+{"controle": "en-tete-repete", "tableau": "p306-t138"}
+{"controle": "en-tete-repete", "tableau": "p315-t139"}
+{"controle": "en-tete-repete", "tableau": "p316-t141"}
+{"controle": "en-tete-repete", "tableau": "p343-t140"}
+{"controle": "en-tete-repete", "tableau": "p356-t138"}
+{"controle": "en-tete-repete", "tableau": "p362-t138"}
+{"controle": "en-tete-repete", "tableau": "p378-t164"}
+{"controle": "en-tete-repete", "tableau": "p382-t142"}
+{"controle": "en-tete-repete", "tableau": "p384-t141"}
+{"controle": "en-tete-repete", "tableau": "p385-t126"}
+{"controle": "en-tete-repete", "tableau": "p420-t136"}
+{"controle": "en-tete-repete", "tableau": "p423-t136"}
+{"controle": "en-tete-repete", "tableau": "p424-t136"}
+{"controle": "en-tete-repete", "tableau": "p425-t135"}
+{"controle": "en-tete-repete", "tableau": "p426-t135"}
+{"controle": "en-tete-repete", "tableau": "p427-t135"}
+{"controle": "en-tete-repete", "tableau": "p428-t135"}
+{"controle": "en-tete-repete", "tableau": "p445-t146"}
+{"controle": "en-tete-repete", "tableau": "p466-t154"}
+{"controle": "en-tete-repete", "tableau": "p467-t129"}
+{"controle": "en-tete-repete", "tableau": "p492-t138"}
+{"controle": "en-tete-repete", "tableau": "p503-t150"}
+{"controle": "en-tete-repete", "tableau": "p512-t139"}
+{"controle": "montant-en-double", "tableau": "p023-t146"}
+{"controle": "montant-en-double", "tableau": "p192-t442"}
+{"controle": "montant-en-double", "tableau": "p304-t139"}
+{"controle": "montant-en-double", "tableau": "p473-t270"}
+{"controle": "montant-en-double", "tableau": "p475-t138"}
+{"controle": "montant-en-double", "tableau": "p518-t147"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 104}
+{"controle": "nombres-isoles", "page": 106}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 118}
+{"controle": "nombres-isoles", "page": 120}
+{"controle": "nombres-isoles", "page": 126}
+{"controle": "nombres-isoles", "page": 129}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 134}
+{"controle": "nombres-isoles", "page": 137}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 141}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 151}
+{"controle": "nombres-isoles", "page": 152}
+{"controle": "nombres-isoles", "page": 158}
+{"controle": "nombres-isoles", "page": 159}
+{"controle": "nombres-isoles", "page": 161}
+{"controle": "nombres-isoles", "page": 162}
+{"controle": "nombres-isoles", "page": 163}
+{"controle": "nombres-isoles", "page": 168}
+{"controle": "nombres-isoles", "page": 171}
+{"controle": "nombres-isoles", "page": 185}
+{"controle": "nombres-isoles", "page": 193}
+{"controle": "nombres-isoles", "page": 203}
+{"controle": "nombres-isoles", "page": 213}
+{"controle": "nombres-isoles", "page": 229}
+{"controle": "nombres-isoles", "page": 240}
+{"controle": "nombres-isoles", "page": 257}
+{"controle": "nombres-isoles", "page": 258}
+{"controle": "nombres-isoles", "page": 260}
+{"controle": "nombres-isoles", "page": 263}
+{"controle": "nombres-isoles", "page": 275}
+{"controle": "nombres-isoles", "page": 287}
+{"controle": "nombres-isoles", "page": 289}
+{"controle": "nombres-isoles", "page": 297}
+{"controle": "nombres-isoles", "page": 298}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 308}
+{"controle": "nombres-isoles", "page": 309}
+{"controle": "nombres-isoles", "page": 312}
+{"controle": "nombres-isoles", "page": 314}
+{"controle": "nombres-isoles", "page": 328}
+{"controle": "nombres-isoles", "page": 330}
+{"controle": "nombres-isoles", "page": 331}
+{"controle": "nombres-isoles", "page": 332}
+{"controle": "nombres-isoles", "page": 333}
+{"controle": "nombres-isoles", "page": 352}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 360}
+{"controle": "nombres-isoles", "page": 367}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 379}
+{"controle": "nombres-isoles", "page": 383}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 398}
+{"controle": "nombres-isoles", "page": 400}
+{"controle": "nombres-isoles", "page": 402}
+{"controle": "nombres-isoles", "page": 403}
+{"controle": "nombres-isoles", "page": 406}
+{"controle": "nombres-isoles", "page": 407}
+{"controle": "nombres-isoles", "page": 430}
+{"controle": "nombres-isoles", "page": 431}
+{"controle": "nombres-isoles", "page": 433}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 441}
+{"controle": "nombres-isoles", "page": 442}
+{"controle": "nombres-isoles", "page": 444}
+{"controle": "nombres-isoles", "page": 449}
+{"controle": "nombres-isoles", "page": 450}
+{"controle": "nombres-isoles", "page": 451}
+{"controle": "nombres-isoles", "page": 453}
+{"controle": "nombres-isoles", "page": 454}
+{"controle": "nombres-isoles", "page": 46}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 493}
+{"controle": "nombres-isoles", "page": 495}
+{"controle": "nombres-isoles", "page": 496}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "nombres-isoles", "page": 500}
+{"controle": "nombres-isoles", "page": 503}
+{"controle": "nombres-isoles", "page": 509}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 522}
+{"controle": "nombres-isoles", "page": 523}
+{"controle": "nombres-isoles", "page": 524}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 53}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "nombres-isoles", "page": 56}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 58}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 60}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 79}
+{"controle": "nombres-isoles", "page": 81}
+{"controle": "nombres-isoles", "page": 87}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "nombres-isoles", "page": 90}
+{"controle": "nombres-isoles", "page": 91}
+{"controle": "nombres-isoles", "page": 92}
+{"controle": "plusieurs-montants", "tableau": "p190-t139"}
+{"controle": "plusieurs-montants", "tableau": "p191-t139"}
+{"controle": "plusieurs-montants", "tableau": "p192-t442"}
+{"controle": "plusieurs-montants", "tableau": "p194-t139"}
+{"controle": "plusieurs-montants", "tableau": "p199-t138"}
+{"controle": "plusieurs-montants", "tableau": "p203-t501"}
+{"controle": "plusieurs-montants", "tableau": "p214-t125"}
+{"controle": "plusieurs-montants", "tableau": "p219-t358"}
+{"controle": "plusieurs-montants", "tableau": "p226-t138"}
+{"controle": "plusieurs-montants", "tableau": "p227-t138"}
+{"controle": "plusieurs-montants", "tableau": "p252-t375"}
+{"controle": "plusieurs-montants", "tableau": "p261-t311"}
+{"controle": "plusieurs-montants", "tableau": "p272-t137"}
+{"controle": "plusieurs-montants", "tableau": "p274-t138"}
+{"controle": "plusieurs-montants", "tableau": "p276-t139"}
+{"controle": "plusieurs-montants", "tableau": "p277-t140"}
+{"controle": "plusieurs-montants", "tableau": "p278-t138"}
+{"controle": "plusieurs-montants", "tableau": "p285-t138"}
+{"controle": "plusieurs-montants", "tableau": "p296-t137"}
+{"controle": "plusieurs-montants", "tableau": "p299-t138"}
+{"controle": "plusieurs-montants", "tableau": "p300-t136"}
+{"controle": "plusieurs-montants", "tableau": "p301-t138"}
+{"controle": "plusieurs-montants", "tableau": "p301-t435"}
+{"controle": "plusieurs-montants", "tableau": "p303-t139"}
+{"controle": "plusieurs-montants", "tableau": "p304-t139"}
+{"controle": "plusieurs-montants", "tableau": "p305-t138"}
+{"controle": "plusieurs-montants", "tableau": "p314-t139"}
+{"controle": "plusieurs-montants", "tableau": "p318-t126"}
+{"controle": "plusieurs-montants", "tableau": "p320-t139"}
+{"controle": "plusieurs-montants", "tableau": "p362-t138"}
+{"controle": "plusieurs-montants", "tableau": "p432-t136"}
+{"controle": "plusieurs-montants", "tableau": "p446-t123"}
+{"controle": "plusieurs-montants", "tableau": "p503-t150"}
+{"controle": "tableau-une-colonne", "tableau": "p103-t148"}
+{"controle": "tableau-une-colonne", "tableau": "p104-t287"}
+{"controle": "tableau-une-colonne", "tableau": "p302-t126"}

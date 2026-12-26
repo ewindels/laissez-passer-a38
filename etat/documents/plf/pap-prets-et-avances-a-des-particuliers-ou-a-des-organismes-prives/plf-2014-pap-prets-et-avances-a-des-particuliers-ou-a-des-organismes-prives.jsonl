@@ -1,6 +1,11 @@
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "1aac51d6baa6ca41", "ligne": 698, "page": 31, "paragraphes": 3}
-{"cellule": "300 000 000 300 000 000 300 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "7bd4e54abcd0d8f1", "ligne": 1292, "tableau": "p051-t571"}
-{"cellule": "300 000 000 300 000 000 300 000 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "cdd3fe708cf68df7", "ligne": 1292, "tableau": "p051-t571"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "6e8385609753b543", "ligne": 247, "texte": "### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "853d3c47ba4f05a2", "ligne": 769, "texte": "### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2014-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "859c6baa8429b677", "ligne": 464, "texte": "### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "en-tete-repete", "tableau": "p019-t221"}
+{"controle": "en-tete-repete", "tableau": "p020-t170"}
+{"controle": "en-tete-repete", "tableau": "p030-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t254"}
+{"controle": "en-tete-repete", "tableau": "p048-t453"}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "plusieurs-montants", "tableau": "p051-t571"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 23}
+{"controle": "titre-ministre-colle", "page": 33}

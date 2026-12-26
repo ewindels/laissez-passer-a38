@@ -1,6 +1,6 @@
-{"cellule": "709 300 000 709 300 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "0579229181e2030a", "ligne": 2213, "tableau": "p076-t230"}
-{"cellule": "862 100 000 862 100 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "8ac52ec878b137c9", "ligne": 1118, "tableau": "p043-t581"}
-{"cellule": "965 200 000 965 200 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "992e9dd8483b4bbb", "ligne": 2255, "tableau": "p077-t156"}
-{"cellule": "965 200 000 965 200 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "b1041f57ec1a5cc3", "ligne": 2255, "tableau": "p077-t156"}
-{"cellule": "709 300 000 709 300 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "c2d61d0bd9b17955", "ligne": 2213, "tableau": "p076-t230"}
-{"cellule": "900 000 000 900 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-pensions", "documents": ["plf-2019-pap-pensions"], "id": "e8bbd2229a7d263f", "ligne": 1118, "tableau": "p043-t581"}
+{"controle": "chevron-seul", "tableau": "p063-t646"}
+{"controle": "en-tete-repete", "tableau": "p014-t129"}
+{"controle": "en-tete-repete", "tableau": "p065-t433"}
+{"controle": "montant-en-double", "tableau": "p043-t581"}
+{"controle": "montant-en-double", "tableau": "p076-t230"}
+{"controle": "montant-en-double", "tableau": "p077-t156"}

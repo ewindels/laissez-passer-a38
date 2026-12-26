@@ -1,11 +1,24 @@
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "06ef6441cbde87b7", "ligne": 5777, "page": 183, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "65ff5cb396397c86", "ligne": 6288, "page": 199, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "6f44d472c4c051a3", "ligne": 3732, "page": 124, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "703ec6e30a2f1ee5", "ligne": 5678, "page": 182, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "a176fd4de8ca8daf", "ligne": 5304, "page": 171, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "a3077d23e8ac90f9", "ligne": 4805, "page": 152, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "d5e947c58bedbae3", "ligne": 6334, "page": 200, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "f47f43dd0ec988d2", "ligne": 3023, "page": 105, "paragraphes": 10}
-{"cellule": "1 982 1 834 1 322 1 617 1 910 1 573 1 232 1 329 2 614 2 748 2 174 2 443 915 841 717 684 845 787 613 557 644 608 378 587 140 62 56 72 4 999 3 933 3 146 3 557 2 152 1 739 1 386 1 688 2 093 2 021 1 195 1", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "9d3f94886ef6aa7f", "ligne": 5750, "tableau": "p182-t553"}
-{"cellule": "192 950 897 142 055 506", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "ae79d5cc8136bdd7", "ligne": 2804, "tableau": "p096-t510"}
-{"cellule": "2 769 2 880 1 970 2 660 2 621 2 734 2 093 2 337 4 350 4 589 3 534 4 377 1 286 1 368 1 226 1 110 1 195 1 254 997 953 1 092 1 117 721 1 053 170 110 106 136 6 407 6 722 5 268 6 126 3 016 3 050 2 269 2 83", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-formation-professionnelle", "documents": ["plf-2023-jaune-formation-professionnelle"], "id": "d28c81393514bf06", "ligne": 5750, "tableau": "p182-t553"}
+{"controle": "chevron-seul", "tableau": "p100-t668"}
+{"controle": "chevron-seul", "tableau": "p118-t671"}
+{"controle": "chevron-seul", "tableau": "p120-t085"}
+{"controle": "chevron-seul", "tableau": "p154-t592"}
+{"controle": "chevron-seul", "tableau": "p201-t659"}
+{"controle": "en-tete-repete", "tableau": "p038-t114"}
+{"controle": "en-tete-repete", "tableau": "p053-t556"}
+{"controle": "en-tete-repete", "tableau": "p059-t353"}
+{"controle": "en-tete-repete", "tableau": "p065-t602"}
+{"controle": "en-tete-repete", "tableau": "p091-t371"}
+{"controle": "en-tete-repete", "tableau": "p134-t085"}
+{"controle": "en-tete-repete", "tableau": "p182-t553"}
+{"controle": "en-tete-repete", "tableau": "p185-t354"}
+{"controle": "en-tete-repete", "tableau": "p186-t456"}
+{"controle": "nombres-isoles", "page": 105}
+{"controle": "nombres-isoles", "page": 124}
+{"controle": "nombres-isoles", "page": 152}
+{"controle": "nombres-isoles", "page": 171}
+{"controle": "nombres-isoles", "page": 182}
+{"controle": "nombres-isoles", "page": 183}
+{"controle": "nombres-isoles", "page": 199}
+{"controle": "nombres-isoles", "page": 200}
+{"controle": "plusieurs-montants", "tableau": "p096-t510"}
+{"controle": "plusieurs-montants", "tableau": "p182-t553"}

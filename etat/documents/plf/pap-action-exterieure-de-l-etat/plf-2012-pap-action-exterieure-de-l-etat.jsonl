@@ -1,9 +1,60 @@
-{"cellule": "19.800.000 19.800.000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "ab2fd205d65d9f35", "ligne": 6382, "tableau": "p185-t474"}
-{"cellule": "42.280.000 42.280.000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "ba2ead8a9beb58cd", "ligne": 6382, "tableau": "p185-t474"}
-{"cellule": "22.480.000 22.480.000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "d9bafb5b41f83ee5", "ligne": 6382, "tableau": "p185-t474"}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "e1a5fccaa3c5fbb2", "ligne": 682, "page": 28, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "1cb35f4471f2f322", "ligne": 1922, "tableau": "p061-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "2d19a0f79b6ab2a6", "ligne": 6326, "tableau": "p184-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "a356881d837bfbf5", "ligne": 4381, "tableau": "p128-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "fa884258f930dcf7", "ligne": 7068, "tableau": "p210-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-action-exterieure-de-l-etat", "documents": ["plf-2012-pap-action-exterieure-de-l-etat"], "id": "fc66e979038795db", "ligne": 6826, "texte": "### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8 MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES"}
+{"controle": "chevron-seul", "tableau": "p077-t601"}
+{"controle": "chevron-seul", "tableau": "p119-t137"}
+{"controle": "chevron-seul", "tableau": "p181-t437"}
+{"controle": "chevron-seul", "tableau": "p185-t557"}
+{"controle": "chevron-seul", "tableau": "p194-t642"}
+{"controle": "chevron-seul", "tableau": "p195-t198"}
+{"controle": "chevron-seul", "tableau": "p199-t546"}
+{"controle": "en-tete-repete", "tableau": "p015-t244"}
+{"controle": "en-tete-repete", "tableau": "p022-t254"}
+{"controle": "en-tete-repete", "tableau": "p022-t450"}
+{"controle": "en-tete-repete", "tableau": "p023-t255"}
+{"controle": "en-tete-repete", "tableau": "p023-t451"}
+{"controle": "en-tete-repete", "tableau": "p025-t236"}
+{"controle": "en-tete-repete", "tableau": "p050-t221"}
+{"controle": "en-tete-repete", "tableau": "p054-t359"}
+{"controle": "en-tete-repete", "tableau": "p055-t324"}
+{"controle": "en-tete-repete", "tableau": "p059-t491"}
+{"controle": "en-tete-repete", "tableau": "p074-t185"}
+{"controle": "en-tete-repete", "tableau": "p077-t601"}
+{"controle": "en-tete-repete", "tableau": "p080-t394"}
+{"controle": "en-tete-repete", "tableau": "p095-t254"}
+{"controle": "en-tete-repete", "tableau": "p095-t467"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p096-t467"}
+{"controle": "en-tete-repete", "tableau": "p098-t236"}
+{"controle": "en-tete-repete", "tableau": "p114-t221"}
+{"controle": "en-tete-repete", "tableau": "p116-t707"}
+{"controle": "en-tete-repete", "tableau": "p118-t150"}
+{"controle": "en-tete-repete", "tableau": "p149-t155"}
+{"controle": "en-tete-repete", "tableau": "p149-t345"}
+{"controle": "en-tete-repete", "tableau": "p153-t155"}
+{"controle": "en-tete-repete", "tableau": "p153-t345"}
+{"controle": "en-tete-repete", "tableau": "p157-t155"}
+{"controle": "en-tete-repete", "tableau": "p157-t345"}
+{"controle": "en-tete-repete", "tableau": "p166-t254"}
+{"controle": "en-tete-repete", "tableau": "p166-t413"}
+{"controle": "en-tete-repete", "tableau": "p167-t255"}
+{"controle": "en-tete-repete", "tableau": "p167-t413"}
+{"controle": "en-tete-repete", "tableau": "p169-t236"}
+{"controle": "en-tete-repete", "tableau": "p174-t367"}
+{"controle": "en-tete-repete", "tableau": "p177-t221"}
+{"controle": "en-tete-repete", "tableau": "p179-t482"}
+{"controle": "en-tete-repete", "tableau": "p180-t423"}
+{"controle": "en-tete-repete", "tableau": "p185-t557"}
+{"controle": "en-tete-repete", "tableau": "p194-t642"}
+{"controle": "en-tete-repete", "tableau": "p195-t198"}
+{"controle": "en-tete-repete", "tableau": "p203-t254"}
+{"controle": "en-tete-repete", "tableau": "p203-t491"}
+{"controle": "en-tete-repete", "tableau": "p204-t255"}
+{"controle": "en-tete-repete", "tableau": "p204-t491"}
+{"controle": "en-tete-repete", "tableau": "p206-t236"}
+{"controle": "en-tete-repete", "tableau": "p209-t221"}
+{"controle": "en-tete-repete", "tableau": "p211-t312"}
+{"controle": "montant-en-double", "tableau": "p185-t474"}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "suivi-cp-en-grille", "tableau": "p061-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p128-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p184-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p210-t173"}
+{"controle": "titre-ministre-colle", "page": 201}

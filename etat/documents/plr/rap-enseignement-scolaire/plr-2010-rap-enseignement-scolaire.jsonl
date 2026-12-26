@@ -1,14 +1,89 @@
-{"cellule": "254 810 917 254 810 917", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "8141a9f580819f86", "ligne": 12688, "tableau": "p356-t358-x292"}
-{"cellule": "-34 408 -34 408", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "c872ac95deacff68", "ligne": 12682, "tableau": "p356-t358"}
-{"cellule": "276 675 954 276 675 954", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "d8cdc0495ae2e590", "ligne": 12682, "tableau": "p356-t358"}
-{"cellule": "1 533 165 924 745 881 948", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "0d3dfeadf5e58924", "ligne": 12682, "tableau": "p356-t358"}
-{"cellule": "1 015 790 923 228 506 947", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "37a398494a6b9ad6", "ligne": 12688, "tableau": "p356-t358-x292"}
-{"cellule": "1 256 524 378 469 240 402", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "8da71be5ebe19099", "ligne": 12682, "tableau": "p356-t358"}
-{"cellule": "1 270 601 840 483 317 864", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "d8831c2b97883eee", "ligne": 12688, "tableau": "p356-t358-x292"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "19627a91704e266d", "ligne": 13975, "tableau": "p395-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "3faec7e1dfd8906f", "ligne": 7911, "tableau": "p228-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "80c8399ddd9d528f", "ligne": 9959, "tableau": "p285-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "b993e10f1a8c53b3", "ligne": 1727, "tableau": "p057-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "f0c958b951db628e", "ligne": 5894, "tableau": "p173-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "f29d9adf8f0377cd", "ligne": 4067, "tableau": "p122-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-enseignement-scolaire", "documents": ["plr-2010-rap-enseignement-scolaire"], "id": "bce1149a70c4659b", "ligne": 13592, "texte": "### INTERNATS D’EXCELLENCE ET ÉGALITÉ DES CHANCES MINISTRE CONCERNÉ : LUC CHATEL, MINISTRE DE L’ÉDUCATION NATIONALE, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE"}
+{"controle": "chevron-seul", "tableau": "p027-t154"}
+{"controle": "chevron-seul", "tableau": "p051-t476"}
+{"controle": "chevron-seul", "tableau": "p086-t518"}
+{"controle": "chevron-seul", "tableau": "p115-t347"}
+{"controle": "chevron-seul", "tableau": "p261-t571"}
+{"controle": "chevron-seul", "tableau": "p294-t651"}
+{"controle": "chevron-seul", "tableau": "p351-t137"}
+{"controle": "chevron-seul", "tableau": "p387-t274"}
+{"controle": "en-tete-repete", "tableau": "p027-t154"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p030-t534"}
+{"controle": "en-tete-repete", "tableau": "p031-t377"}
+{"controle": "en-tete-repete", "tableau": "p035-t236"}
+{"controle": "en-tete-repete", "tableau": "p050-t662"}
+{"controle": "en-tete-repete", "tableau": "p052-t289"}
+{"controle": "en-tete-repete", "tableau": "p080-t255"}
+{"controle": "en-tete-repete", "tableau": "p081-t254"}
+{"controle": "en-tete-repete", "tableau": "p082-t377"}
+{"controle": "en-tete-repete", "tableau": "p086-t342"}
+{"controle": "en-tete-repete", "tableau": "p086-t518"}
+{"controle": "en-tete-repete", "tableau": "p088-t236"}
+{"controle": "en-tete-repete", "tableau": "p114-t387"}
+{"controle": "en-tete-repete", "tableau": "p116-t113"}
+{"controle": "en-tete-repete", "tableau": "p127-t550"}
+{"controle": "en-tete-repete", "tableau": "p133-t510"}
+{"controle": "en-tete-repete", "tableau": "p148-t255"}
+{"controle": "en-tete-repete", "tableau": "p148-t488"}
+{"controle": "en-tete-repete", "tableau": "p149-t377"}
+{"controle": "en-tete-repete", "tableau": "p153-t342"}
+{"controle": "en-tete-repete", "tableau": "p153-t510"}
+{"controle": "en-tete-repete", "tableau": "p154-t236"}
+{"controle": "en-tete-repete", "tableau": "p167-t493"}
+{"controle": "en-tete-repete", "tableau": "p168-t568"}
+{"controle": "en-tete-repete", "tableau": "p196-t255"}
+{"controle": "en-tete-repete", "tableau": "p197-t254"}
+{"controle": "en-tete-repete", "tableau": "p198-t377"}
+{"controle": "en-tete-repete", "tableau": "p202-t236"}
+{"controle": "en-tete-repete", "tableau": "p223-t531"}
+{"controle": "en-tete-repete", "tableau": "p224-t635"}
+{"controle": "en-tete-repete", "tableau": "p229-t488"}
+{"controle": "en-tete-repete", "tableau": "p255-t254"}
+{"controle": "en-tete-repete", "tableau": "p256-t255"}
+{"controle": "en-tete-repete", "tableau": "p257-t254"}
+{"controle": "en-tete-repete", "tableau": "p258-t377"}
+{"controle": "en-tete-repete", "tableau": "p261-t571"}
+{"controle": "en-tete-repete", "tableau": "p264-t236"}
+{"controle": "en-tete-repete", "tableau": "p279-t535"}
+{"controle": "en-tete-repete", "tableau": "p280-t588"}
+{"controle": "en-tete-repete", "tableau": "p309-t458"}
+{"controle": "en-tete-repete", "tableau": "p309-t649"}
+{"controle": "en-tete-repete", "tableau": "p310-t325"}
+{"controle": "en-tete-repete", "tableau": "p311-t658"}
+{"controle": "en-tete-repete", "tableau": "p312-t157"}
+{"controle": "en-tete-repete", "tableau": "p312-t362"}
+{"controle": "en-tete-repete", "tableau": "p314-t352"}
+{"controle": "en-tete-repete", "tableau": "p314-t543"}
+{"controle": "en-tete-repete", "tableau": "p317-t155"}
+{"controle": "en-tete-repete", "tableau": "p317-t346"}
+{"controle": "en-tete-repete", "tableau": "p317-t564"}
+{"controle": "en-tete-repete", "tableau": "p319-t364"}
+{"controle": "en-tete-repete", "tableau": "p319-t555"}
+{"controle": "en-tete-repete", "tableau": "p321-t566"}
+{"controle": "en-tete-repete", "tableau": "p322-t131"}
+{"controle": "en-tete-repete", "tableau": "p322-t336"}
+{"controle": "en-tete-repete", "tableau": "p335-t255"}
+{"controle": "en-tete-repete", "tableau": "p335-t493"}
+{"controle": "en-tete-repete", "tableau": "p336-t377"}
+{"controle": "en-tete-repete", "tableau": "p340-t342"}
+{"controle": "en-tete-repete", "tableau": "p341-t236"}
+{"controle": "en-tete-repete", "tableau": "p350-t654"}
+{"controle": "en-tete-repete", "tableau": "p352-t135"}
+{"controle": "en-tete-repete", "tableau": "p367-t456"}
+{"controle": "en-tete-repete", "tableau": "p369-t113"}
+{"controle": "en-tete-repete", "tableau": "p385-t254"}
+{"controle": "en-tete-repete", "tableau": "p385-t469"}
+{"controle": "en-tete-repete", "tableau": "p387-t274"}
+{"controle": "en-tete-repete", "tableau": "p388-t236"}
+{"controle": "en-tete-repete", "tableau": "p394-t221"}
+{"controle": "montant-en-double", "tableau": "p356-t358"}
+{"controle": "montant-en-double", "tableau": "p356-t358-x292"}
+{"controle": "plusieurs-montants", "tableau": "p356-t358"}
+{"controle": "plusieurs-montants", "tableau": "p356-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p057-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p122-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p173-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p228-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p285-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p395-t184"}
+{"controle": "titre-ministre-colle", "page": 381}

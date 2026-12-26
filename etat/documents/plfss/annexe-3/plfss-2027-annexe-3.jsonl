@@ -1,3 +1,5 @@
-{"controle": "nombres-isoles", "doc": "plfss-2027-annexe-3", "documents": ["plfss-2027-annexe-3"], "id": "00f47d0b44d72d90", "ligne": 671, "page": 24, "paragraphes": 36}
-{"cellule": "304 243 301 491 282 739 18 752 1 000 1 752 2 206", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2027-annexe-3", "documents": ["plfss-2027-annexe-3"], "id": "b9b76c48c9722b7c", "ligne": 556, "tableau": "p020-t548"}
-{"cellule": "2024 627 840 597 882 304 243 282 739 18 752 1 000 1 752 6 946 238 330 128 196 85 201 25 598 16 764 633 12 597 6 300 3 362 384 2 552 97 537 13 100 17 445 49 435 5 228 4 071 8 258 49 480 343 -1 460 -1 1", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2027-annexe-3", "documents": ["plfss-2027-annexe-3"], "id": "fea88e2641bdca7c", "ligne": 517, "tableau": "p019-t098"}
+{"controle": "chevron-seul", "tableau": "p014-t071"}
+{"controle": "en-tete-repete", "tableau": "p014-t071"}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "plusieurs-montants", "tableau": "p019-t098"}
+{"controle": "plusieurs-montants", "tableau": "p020-t548"}

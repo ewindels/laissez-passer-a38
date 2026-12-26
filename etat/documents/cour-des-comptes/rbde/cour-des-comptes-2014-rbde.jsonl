@@ -1,14 +1,22 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "0cc43aa5b58fd763", "ligne": 2773, "page": 114, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "1803edcb0a5e1865", "ligne": 1296, "page": 52, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "4b493d8d7fffe808", "ligne": 2889, "page": 117, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "63299f4c257f3e92", "ligne": 1683, "page": 69, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "7edf17a095d3cd8c", "ligne": 3327, "page": 132, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "829b84cc11fd3d0b", "ligne": 4160, "page": 160, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "8fd19b3427843eb7", "ligne": 3271, "page": 131, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "905c89e09f44dec9", "ligne": 3473, "page": 137, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "b758140b71c1b583", "ligne": 3006, "page": 122, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "c38a29720680a90a", "ligne": 4431, "page": 173, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "e0478b58297653c2", "ligne": 4006, "page": 153, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "e47b7d4041417d8c", "ligne": 1478, "page": 62, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "fbafd91500d65ae5", "ligne": 3925, "page": 152, "paragraphes": 7}
-{"cellule": "681 630 630 630 603 570 532", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2014-rbde", "documents": ["cour-des-comptes-2014-rbde"], "id": "5820cc362645333e", "ligne": 4149, "tableau": "p160-t359"}
+{"controle": "chevron-seul", "tableau": "p219-t202"}
+{"controle": "en-tete-repete", "tableau": "p028-t338"}
+{"controle": "en-tete-repete", "tableau": "p035-t204"}
+{"controle": "en-tete-repete", "tableau": "p135-t203"}
+{"controle": "en-tete-repete", "tableau": "p152-t626"}
+{"controle": "en-tete-repete", "tableau": "p234-t196"}
+{"controle": "en-tete-repete", "tableau": "p237-t241"}
+{"controle": "en-tete-repete", "tableau": "p238-t173"}
+{"controle": "nombres-isoles", "page": 114}
+{"controle": "nombres-isoles", "page": 117}
+{"controle": "nombres-isoles", "page": 122}
+{"controle": "nombres-isoles", "page": 131}
+{"controle": "nombres-isoles", "page": 132}
+{"controle": "nombres-isoles", "page": 137}
+{"controle": "nombres-isoles", "page": 152}
+{"controle": "nombres-isoles", "page": 153}
+{"controle": "nombres-isoles", "page": 160}
+{"controle": "nombres-isoles", "page": 173}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 62}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "plusieurs-montants", "tableau": "p160-t359"}

@@ -1,9 +1,33 @@
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "2e81eec31bdb4e73", "ligne": 3409, "page": 103, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "88cd3a27d85fec78", "ligne": 886, "page": 33, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "98c6607d149338fb", "ligne": 2112, "page": 65, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "a0fd37596e207d6d", "ligne": 3334, "page": 102, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "d5cba6033f1bd3a0", "ligne": 3134, "page": 96, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "f3abc177ee5a9e6c", "ligne": 959, "page": 34, "paragraphes": 7}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "409e94c70bfdb41c", "ligne": 3695, "tableau": "p109-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6a945e0228f5af8d", "ligne": 1259, "tableau": "p040-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2011-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6e2c2742b90334fa", "ligne": 2378, "tableau": "p072-t173"}
+{"controle": "chevron-seul", "tableau": "p071-t137"}
+{"controle": "en-tete-repete", "tableau": "p009-t137"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p035-t199"}
+{"controle": "en-tete-repete", "tableau": "p047-t165"}
+{"controle": "en-tete-repete", "tableau": "p048-t221"}
+{"controle": "en-tete-repete", "tableau": "p052-t155"}
+{"controle": "en-tete-repete", "tableau": "p052-t332"}
+{"controle": "en-tete-repete", "tableau": "p059-t254"}
+{"controle": "en-tete-repete", "tableau": "p059-t438"}
+{"controle": "en-tete-repete", "tableau": "p060-t255"}
+{"controle": "en-tete-repete", "tableau": "p060-t438"}
+{"controle": "en-tete-repete", "tableau": "p062-t236"}
+{"controle": "en-tete-repete", "tableau": "p069-t221"}
+{"controle": "en-tete-repete", "tableau": "p070-t661"}
+{"controle": "en-tete-repete", "tableau": "p087-t254"}
+{"controle": "en-tete-repete", "tableau": "p087-t450"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t451"}
+{"controle": "en-tete-repete", "tableau": "p090-t236"}
+{"controle": "en-tete-repete", "tableau": "p099-t221"}
+{"controle": "en-tete-repete", "tableau": "p101-t225"}
+{"controle": "nombres-isoles", "page": 102}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 65}
+{"controle": "nombres-isoles", "page": 96}
+{"controle": "suivi-cp-en-grille", "tableau": "p040-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p072-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p109-t173"}

@@ -1,3 +1,14 @@
-{"codes": ["U+F0B7"], "controle": "caractere-prive", "doc": "plr-2016-rap-outre-mer", "documents": ["plr-2016-rap-outre-mer"], "id": "63dfe06a3caaab96", "ligne": 1998, "texte": "####  En Nouvelle-Calédonie"}
-{"codes": ["U+F0B7"], "controle": "caractere-prive", "doc": "plr-2016-rap-outre-mer", "documents": ["plr-2016-rap-outre-mer"], "id": "f3d0bf4f0c6fc845", "ligne": 2010, "texte": "####  A Wallis et Futuna"}
-{"controle": "nombres-isoles", "doc": "plr-2016-rap-outre-mer", "documents": ["plr-2016-rap-outre-mer"], "id": "9fe5228aeb7fab49", "ligne": 1599, "page": 50, "paragraphes": 10}
+{"controle": "caractere-prive", "page": 61}
+{"controle": "chevron-seul", "tableau": "p037-t140"}
+{"controle": "chevron-seul", "tableau": "p044-t465"}
+{"controle": "chevron-seul", "tableau": "p086-t300"}
+{"controle": "chevron-seul", "tableau": "p089-t136"}
+{"controle": "en-tete-repete", "tableau": "p037-t140"}
+{"controle": "en-tete-repete", "tableau": "p040-t138"}
+{"controle": "en-tete-repete", "tableau": "p043-t456"}
+{"controle": "en-tete-repete", "tableau": "p044-t465"}
+{"controle": "en-tete-repete", "tableau": "p067-t608"}
+{"controle": "en-tete-repete", "tableau": "p068-t130"}
+{"controle": "en-tete-repete", "tableau": "p089-t136"}
+{"controle": "en-tete-repete", "tableau": "p131-t354"}
+{"controle": "nombres-isoles", "page": 50}

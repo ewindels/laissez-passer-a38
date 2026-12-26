@@ -1,5 +1,9 @@
-{"cellule": "50 50", "colonne": 4, "controle": "montant-en-double", "doc": "assemblee-nationale-2014-r2436-temps-de-travail", "documents": ["assemblee-nationale-2014-r2436-temps-de-travail"], "id": "a9b33ef48e49c684", "ligne": 2570, "tableau": "p115-t157"}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2014-r2436-temps-de-travail", "documents": ["assemblee-nationale-2014-r2436-temps-de-travail"], "id": "17150b036615414c", "ligne": 1612, "page": 76, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2014-r2436-temps-de-travail", "documents": ["assemblee-nationale-2014-r2436-temps-de-travail"], "id": "c3fa60029445eaf9", "ligne": 2035, "page": 94, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2014-r2436-temps-de-travail", "documents": ["assemblee-nationale-2014-r2436-temps-de-travail"], "id": "d4d58b0f363b210a", "ligne": 2124, "page": 96, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2014-r2436-temps-de-travail", "documents": ["assemblee-nationale-2014-r2436-temps-de-travail"], "id": "f284bb22bfd3083a", "ligne": 2077, "page": 95, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p095-t177"}
+{"controle": "chevron-seul", "tableau": "p135-t307"}
+{"controle": "chevron-seul", "tableau": "p142-t132"}
+{"controle": "chevron-seul", "tableau": "p152-t132"}
+{"controle": "montant-en-double", "tableau": "p115-t157"}
+{"controle": "nombres-isoles", "page": 76}
+{"controle": "nombres-isoles", "page": 94}
+{"controle": "nombres-isoles", "page": 95}
+{"controle": "nombres-isoles", "page": 96}

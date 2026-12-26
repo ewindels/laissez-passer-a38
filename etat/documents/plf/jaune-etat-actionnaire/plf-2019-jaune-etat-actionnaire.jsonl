@@ -1,9 +1,21 @@
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "4d0f19c6b33e35f4", "ligne": 1426, "page": 32, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "7e62978798992813", "ligne": 1323, "page": 31, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "8ad291fb1320fd63", "ligne": 1263, "page": 30, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "8ae27e95e3197ed4", "ligne": 385, "page": 14, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "e930d4aa92aa40bb", "ligne": 904, "page": 24, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "f479cd2c60152d2d", "ligne": 1032, "page": 26, "paragraphes": 11}
-{"cellule": "58 490 398 169 129 442", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "c7debccdc914660d", "ligne": 3923, "tableau": "p122-t115"}
-{"cellule": "53 987 412 018 136 574", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "d60ab5e1e576c23d", "ligne": 3923, "tableau": "p122-t115"}
-{"cellule": "58 305 412 269 133 782", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2019-jaune-etat-actionnaire", "documents": ["plf-2019-jaune-etat-actionnaire"], "id": "da627b25cc830c9f", "ligne": 3923, "tableau": "p122-t115"}
+{"controle": "chevron-seul", "tableau": "p011-t203"}
+{"controle": "chevron-seul", "tableau": "p025-t231"}
+{"controle": "chevron-seul", "tableau": "p030-t111"}
+{"controle": "chevron-seul", "tableau": "p096-t122"}
+{"controle": "chevron-seul", "tableau": "p102-t137"}
+{"controle": "chevron-seul", "tableau": "p114-t048"}
+{"controle": "chevron-seul", "tableau": "p115-t153"}
+{"controle": "chevron-seul", "tableau": "p118-t128"}
+{"controle": "en-tete-repete", "tableau": "p024-t497"}
+{"controle": "en-tete-repete", "tableau": "p026-t502"}
+{"controle": "en-tete-repete", "tableau": "p095-t050"}
+{"controle": "en-tete-repete", "tableau": "p113-t126"}
+{"controle": "en-tete-repete", "tableau": "p120-t114"}
+{"controle": "en-tete-repete", "tableau": "p120-t375"}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "plusieurs-montants", "tableau": "p122-t115"}

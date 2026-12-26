@@ -1,2 +1,19 @@
-{"cellule": "90 000 206 577 730 109 079 405 414 991 582", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2027-pap-outre-mer", "documents": ["plf-2027-pap-outre-mer"], "id": "052df0c9a92a1e03", "ligne": 278, "tableau": "p013-t169"}
-{"cellule": "903 000 107 536 273 138 082 297 11 795 813", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2027-pap-outre-mer", "documents": ["plf-2027-pap-outre-mer"], "id": "fde3b9de05fa0ae0", "ligne": 278, "tableau": "p013-t169"}
+{"controle": "chevron-seul", "tableau": "p037-t314"}
+{"controle": "chevron-seul", "tableau": "p081-t314"}
+{"controle": "chevron-seul", "tableau": "p123-t314"}
+{"controle": "en-tete-repete", "tableau": "p027-t427"}
+{"controle": "en-tete-repete", "tableau": "p034-t325"}
+{"controle": "en-tete-repete", "tableau": "p049-t668"}
+{"controle": "en-tete-repete", "tableau": "p050-t323"}
+{"controle": "en-tete-repete", "tableau": "p069-t427"}
+{"controle": "en-tete-repete", "tableau": "p071-t481"}
+{"controle": "en-tete-repete", "tableau": "p072-t271"}
+{"controle": "en-tete-repete", "tableau": "p083-t213"}
+{"controle": "en-tete-repete", "tableau": "p094-t519"}
+{"controle": "en-tete-repete", "tableau": "p097-t394"}
+{"controle": "en-tete-repete", "tableau": "p104-t341"}
+{"controle": "en-tete-repete", "tableau": "p105-t172"}
+{"controle": "en-tete-repete", "tableau": "p124-t213"}
+{"controle": "en-tete-repete", "tableau": "p130-t434"}
+{"controle": "en-tete-repete", "tableau": "p132-t172"}
+{"controle": "plusieurs-montants", "tableau": "p013-t169"}

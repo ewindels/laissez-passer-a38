@@ -1,1 +1,5 @@
-{"cellule": "1 003 1 003", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2021-rap-immigration-asile-et-integration", "documents": ["plr-2021-rap-immigration-asile-et-integration"], "id": "202afeacac562d6d", "ligne": 1877, "tableau": "p057-t524"}
+{"controle": "en-tete-repete", "tableau": "p054-t204"}
+{"controle": "en-tete-repete", "tableau": "p054-t489"}
+{"controle": "en-tete-repete", "tableau": "p089-t204"}
+{"controle": "en-tete-repete", "tableau": "p089-t489"}
+{"controle": "montant-en-double", "tableau": "p057-t524"}

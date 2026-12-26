@@ -1,8 +1,13 @@
-{"cellule": "134,9 134,9", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "08b854b08b3ba0bd", "ligne": 555, "tableau": "p030-t256"}
-{"cellule": "166,8 166,8", "colonne": 0, "controle": "montant-en-double", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "aef09cdfe6ee6076", "ligne": 555, "tableau": "p030-t256"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "12c7e4f02dbc219b", "ligne": 2877, "page": 132, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "346d1cc826dc45d8", "ligne": 1243, "page": 58, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "471a9ce513324c68", "ligne": 560, "page": 30, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "78cce8d08bf5ad1c", "ligne": 1350, "page": 62, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "a55448226f30aba9", "ligne": 699, "page": 35, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-cohesion-territoires", "documents": ["cour-des-comptes-2019-neb-cohesion-territoires"], "id": "cf630fe7d0381d75", "ligne": 1220, "page": 57, "paragraphes": 3}
+{"controle": "chevron-seul", "tableau": "p078-t206"}
+{"controle": "chevron-seul", "tableau": "p153-t216"}
+{"controle": "en-tete-repete", "tableau": "p027-t508"}
+{"controle": "en-tete-repete", "tableau": "p033-t434"}
+{"controle": "en-tete-repete", "tableau": "p067-t354"}
+{"controle": "en-tete-repete", "tableau": "p128-t288"}
+{"controle": "montant-en-double", "tableau": "p030-t256"}
+{"controle": "nombres-isoles", "page": 132}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 58}
+{"controle": "nombres-isoles", "page": 62}

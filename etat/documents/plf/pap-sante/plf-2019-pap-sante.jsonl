@@ -1,2 +1,2 @@
-{"cellule": "934 900 000 934 900 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-sante", "documents": ["plf-2019-pap-sante"], "id": "4901a2fcd0bb3f92", "ligne": 2293, "tableau": "p070-t642"}
-{"cellule": "934 900 000 934 900 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-sante", "documents": ["plf-2019-pap-sante"], "id": "67d8b6b9e7bfacaa", "ligne": 2293, "tableau": "p070-t642"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "montant-en-double", "tableau": "p070-t642"}

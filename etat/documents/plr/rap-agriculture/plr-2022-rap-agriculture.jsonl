@@ -1,15 +1,29 @@
-{"cellule": "40 40", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "653c547a37722f4f", "ligne": 5072, "tableau": "p120-t161"}
-{"cellule": "41 41", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "d1dfa8fb2338ec6f", "ligne": 5072, "tableau": "p120-t161"}
-{"cellule": "40 40", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "fd9bf84af6b3f1e2", "ligne": 5072, "tableau": "p120-t161"}
-{"cellule": "Total des AE consommées 319 591 381 181 061 829 403 030 107 225 867 3 739 448", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "09e0949d9c248620", "ligne": 5783, "tableau": "p139-t426"}
-{"cellule": "Total des AE prévues en LFI 335 839 436 163 200 076 2 670 000 96 076 854 2 150 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "0cb57ced438b551a", "ligne": 5782, "tableau": "p139-t426"}
-{"cellule": "Total des AE ouvertes 553 837 180 104 558 438 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "20df0fb13dba7bf7", "ligne": 8352, "tableau": "p203-t263"}
-{"cellule": "Total des CP ouverts 343 473 604 502 071 199 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "28e02457835dd9e8", "ligne": 5752, "tableau": "p138-t604"}
-{"cellule": "Total des CP consommés 323 779 106 257 298 788 191 350 208 069 002 2 342 240", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "40d54471a6a2206c", "ligne": 5753, "tableau": "p138-t604"}
-{"cellule": "Total des CP consommés 594 538 912 2 757 672 1 274 962 157 510 836 590", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "970d5f952ee71345", "ligne": 1249, "tableau": "p036-t136"}
-{"cellule": "Total des CP prévus en LFI 335 839 436 163 798 541 2 670 000 94 574 939 1 862 500", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "b5ad4b2f25b30d09", "ligne": 5807, "tableau": "p139-t711"}
-{"cellule": "Total des AE consommées 589 230 870 2 676 107 1 262 955 986 510 815 370", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "d6a42263ceb681ba", "ligne": 1219, "tableau": "p035-t448"}
-{"cellule": "Total des CP consommés 609 320 176 4 123 620 2 377 449 415 292 160 552", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "d7fadc100170d697", "ligne": 1187, "tableau": "p034-t613"}
-{"cellule": "Total des CP consommés 319 591 381 180 860 946 408 177 104 756 808 2 646 700", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "e6571dd77712e2f0", "ligne": 5808, "tableau": "p139-t711"}
-{"cellule": "Total des CP prévus en LFI 343 157 504 165 838 613 3 341 000 96 588 215 2 372 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "f6ab82f5014b08b5", "ligne": 5749, "tableau": "p138-t604"}
-{"cellule": "Total des AE ouvertes 343 473 604 522 139 511 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-agriculture", "documents": ["plr-2022-rap-agriculture"], "id": "ff9725bd92e7608d", "ligne": 5724, "tableau": "p138-t263"}
+{"controle": "en-tete-repete", "tableau": "p084-t416"}
+{"controle": "en-tete-repete", "tableau": "p085-t141"}
+{"controle": "en-tete-repete", "tableau": "p090-t213"}
+{"controle": "en-tete-repete", "tableau": "p090-t498"}
+{"controle": "en-tete-repete", "tableau": "p096-t278"}
+{"controle": "en-tete-repete", "tableau": "p096-t563"}
+{"controle": "en-tete-repete", "tableau": "p102-t204"}
+{"controle": "en-tete-repete", "tableau": "p102-t489"}
+{"controle": "en-tete-repete", "tableau": "p106-t442"}
+{"controle": "en-tete-repete", "tableau": "p107-t141"}
+{"controle": "en-tete-repete", "tableau": "p112-t213"}
+{"controle": "en-tete-repete", "tableau": "p112-t498"}
+{"controle": "en-tete-repete", "tableau": "p117-t361"}
+{"controle": "en-tete-repete", "tableau": "p117-t646"}
+{"controle": "en-tete-repete", "tableau": "p123-t213"}
+{"controle": "en-tete-repete", "tableau": "p123-t498"}
+{"controle": "en-tete-repete", "tableau": "p187-t213"}
+{"controle": "en-tete-repete", "tableau": "p187-t498"}
+{"controle": "en-tete-repete", "tableau": "p239-t396"}
+{"controle": "en-tete-repete", "tableau": "p240-t141"}
+{"controle": "montant-en-double", "tableau": "p120-t161"}
+{"controle": "plusieurs-montants", "tableau": "p034-t613"}
+{"controle": "plusieurs-montants", "tableau": "p035-t448"}
+{"controle": "plusieurs-montants", "tableau": "p036-t136"}
+{"controle": "plusieurs-montants", "tableau": "p138-t263"}
+{"controle": "plusieurs-montants", "tableau": "p138-t604"}
+{"controle": "plusieurs-montants", "tableau": "p139-t426"}
+{"controle": "plusieurs-montants", "tableau": "p139-t711"}
+{"controle": "plusieurs-montants", "tableau": "p203-t263"}

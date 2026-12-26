@@ -1,8 +1,41 @@
-{"cellule": "46 817 000 46 817 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "593bb09040caa306", "ligne": 3704, "tableau": "p118-t160"}
-{"cellule": "46 817 000 46 817 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "e1935298911437fd", "ligne": 3704, "tableau": "p118-t160"}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "750059f592b653df", "ligne": 2107, "page": 74, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "b3e852031d6c1d3b", "ligne": 673, "page": 30, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "ce59715300f46f08", "ligne": 1853, "page": 67, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "0467fc96b7037697", "ligne": 744, "tableau": "p032-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "340c818ba4308ab9", "ligne": 2873, "tableau": "p097-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-aide-publique-au-developpement", "documents": ["plf-2009-pap-aide-publique-au-developpement"], "id": "6c0778bccf00bf07", "ligne": 4628, "tableau": "p148-t173"}
+{"controle": "chevron-seul", "tableau": "p021-t342"}
+{"controle": "chevron-seul", "tableau": "p139-t342"}
+{"controle": "en-tete-repete", "tableau": "p012-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t421"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t421"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p031-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t297"}
+{"controle": "en-tete-repete", "tableau": "p048-t512"}
+{"controle": "en-tete-repete", "tableau": "p057-t254"}
+{"controle": "en-tete-repete", "tableau": "p057-t478"}
+{"controle": "en-tete-repete", "tableau": "p058-t255"}
+{"controle": "en-tete-repete", "tableau": "p058-t479"}
+{"controle": "en-tete-repete", "tableau": "p060-t236"}
+{"controle": "en-tete-repete", "tableau": "p078-t221"}
+{"controle": "en-tete-repete", "tableau": "p082-t689"}
+{"controle": "en-tete-repete", "tableau": "p084-t448"}
+{"controle": "en-tete-repete", "tableau": "p091-t340"}
+{"controle": "en-tete-repete", "tableau": "p091-t500"}
+{"controle": "en-tete-repete", "tableau": "p092-t519"}
+{"controle": "en-tete-repete", "tableau": "p093-t151"}
+{"controle": "en-tete-repete", "tableau": "p094-t410"}
+{"controle": "en-tete-repete", "tableau": "p123-t532"}
+{"controle": "en-tete-repete", "tableau": "p124-t131"}
+{"controle": "en-tete-repete", "tableau": "p125-t609"}
+{"controle": "en-tete-repete", "tableau": "p126-t157"}
+{"controle": "en-tete-repete", "tableau": "p137-t255"}
+{"controle": "en-tete-repete", "tableau": "p137-t421"}
+{"controle": "en-tete-repete", "tableau": "p139-t342"}
+{"controle": "en-tete-repete", "tableau": "p140-t236"}
+{"controle": "en-tete-repete", "tableau": "p147-t221"}
+{"controle": "montant-en-double", "tableau": "p118-t160"}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "suivi-cp-en-grille", "tableau": "p032-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p097-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p148-t173"}

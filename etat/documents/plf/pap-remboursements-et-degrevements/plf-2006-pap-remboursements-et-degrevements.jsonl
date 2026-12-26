@@ -1,8 +1,17 @@
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "2c937bbe50e587dd", "ligne": 1321, "page": 38, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "4a4258ac5fde6c23", "ligne": 642, "page": 22, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "bc9aa3ac7b3bd093", "ligne": 1166, "page": 36, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "dd0450b3daf2179d", "ligne": 540, "page": 21, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "ea35e8c741bf3a5b", "ligne": 707, "page": 23, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "f4158d1ec746ab33", "ligne": 1252, "page": 37, "paragraphes": 16}
-{"actions": ["plf-2006-pap-remboursements-et-degrevements#p026-t244:r0c2", "plf-2006-pap-remboursements-et-degrevements#p026-t244:r1c2", "plf-2006-pap-remboursements-et-degrevements#p026-t244:r2c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "5413e82c8bc2d527", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p201", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 12640000000.0, "tableau": "p026-t244", "total": {"source": "plf-2006-pap-remboursements-et-degrevements#p026-t244:r5c2", "valeur": 13340000000.0}}
-{"actions": ["plf-2006-pap-remboursements-et-degrevements#p012-t174:r0c2", "plf-2006-pap-remboursements-et-degrevements#p012-t174:r1c2", "plf-2006-pap-remboursements-et-degrevements#p012-t174:r2c2", "plf-2006-pap-remboursements-et-degrevements#p012-t174:r3c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-remboursements-et-degrevements", "documents": ["plf-2006-pap-remboursements-et-degrevements"], "id": "7ed13b1068b08d2b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2005, "grandeur": "ae", "programme": "p200", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 48591000000.0, "tableau": "p012-t174", "total": {"source": "plf-2006-pap-remboursements-et-degrevements#p012-t174:r6c2", "valeur": 57648760000.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p012-t174"}
+{"controle": "en-tete-repete", "tableau": "p024-t325"}
+{"controle": "en-tete-repete", "tableau": "p026-t244"}
+{"controle": "en-tete-repete", "tableau": "p038-t314"}
+{"controle": "nombres-isoles", "page": 21}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "somme-des-actions", "tableau": "p012-t174"}
+{"controle": "somme-des-actions", "tableau": "p026-t244"}

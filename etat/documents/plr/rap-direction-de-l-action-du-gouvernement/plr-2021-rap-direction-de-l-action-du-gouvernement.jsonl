@@ -1,8 +1,10 @@
-{"cellule": "Total des AE consommées 215 178 220 368 117 908 25 758 234 48 485 752 2 393 671", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "03132188c19f5249", "ligne": 1563, "tableau": "p042-t456"}
-{"cellule": "Total des AE ouvertes 237 992 843 542 120 606 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "4f23b2c169cfd8bf", "ligne": 1500, "tableau": "p041-t263"}
-{"cellule": "Total des CP consommés 225 553 273 369 026 949 25 133 809 51 944 628 2 116 205", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "8e1aae38d84139bc", "ligne": 1531, "tableau": "p041-t626"}
-{"cellule": "Total des CP ouverts 237 992 843 552 560 441 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "9c688562d5badbe1", "ligne": 1530, "tableau": "p041-t626"}
-{"cellule": "Total des AE prévues en LFI 225 370 136 318 565 850 117 408 689 46 207 246 2 837 595", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "ad5eaf29cd8389c2", "ligne": 1562, "tableau": "p042-t456"}
-{"cellule": "Total des CP prévus en LFI 225 370 136 298 843 656 117 172 322 45 807 513 2 837 595", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "b26d21eb7a2d4ebb", "ligne": 1592, "tableau": "p043-t136"}
-{"cellule": "Total des CP consommés 215 178 220 326 445 057 27 583 594 48 128 799 2 489 671", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "bce77b792e5219f8", "ligne": 1593, "tableau": "p043-t136"}
-{"cellule": "Total des CP prévus en LFI 236 548 927 299 527 108 122 699 592 46 037 746 2 549 089", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2021-rap-direction-de-l-action-du-gouvernement"], "id": "e55c98f19eb1d3c8", "ligne": 1527, "tableau": "p041-t626"}
+{"controle": "en-tete-repete", "tableau": "p098-t213"}
+{"controle": "en-tete-repete", "tableau": "p098-t498"}
+{"controle": "en-tete-repete", "tableau": "p103-t406"}
+{"controle": "en-tete-repete", "tableau": "p104-t141"}
+{"controle": "en-tete-repete", "tableau": "p108-t490"}
+{"controle": "en-tete-repete", "tableau": "p109-t141"}
+{"controle": "plusieurs-montants", "tableau": "p041-t263"}
+{"controle": "plusieurs-montants", "tableau": "p041-t626"}
+{"controle": "plusieurs-montants", "tableau": "p042-t456"}
+{"controle": "plusieurs-montants", "tableau": "p043-t136"}

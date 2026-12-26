@@ -1,4 +1,7 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "0da86a4e00493949", "ligne": 522, "tableau": "p026-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "761fe1c900b9a6eb", "ligne": 878, "tableau": "p041-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "27cee70cdc0bff7d", "ligne": 646, "texte": "### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "80469f33e692986b", "ligne": 238, "texte": "### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p026-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 31}

@@ -1,13 +1,45 @@
-{"cellule": "40 900 000 40 900 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "3928fffb5c5540a3", "ligne": 2353, "tableau": "p079-t160"}
-{"cellule": "40 900 000 40 900 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "ba943bb55bad0405", "ligne": 2353, "tableau": "p079-t160"}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "1ab6f31654020165", "ligne": 898, "page": 41, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "4615f2f20f54c806", "ligne": 1093, "page": 44, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "47a628c005015e9a", "ligne": 3345, "page": 112, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "aa0009bc63bb83e8", "ligne": 1243, "page": 45, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "c195e1d38f333790", "ligne": 1354, "page": 46, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "e71cc90ea8bbfafe", "ligne": 1055, "page": 43, "paragraphes": 7}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "564ac1d8c3aa9624", "ligne": 2155, "tableau": "p074-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "7fd0d480490067e0", "ligne": 1466, "tableau": "p049-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "9f572bce6bfb8c5a", "ligne": 3777, "tableau": "p128-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "b4480ff3e7427d2a", "ligne": 3157, "tableau": "p106-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-engagements-financiers-de-l-etat", "documents": ["plf-2012-pap-engagements-financiers-de-l-etat"], "id": "2272e5ade269bc35", "ligne": 3600, "texte": "#### MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p043-t426"}
+{"controle": "chevron-seul", "tableau": "p044-t470"}
+{"controle": "chevron-seul", "tableau": "p057-t154"}
+{"controle": "chevron-seul", "tableau": "p091-t342"}
+{"controle": "chevron-seul", "tableau": "p094-t533"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p016-t254"}
+{"controle": "en-tete-repete", "tableau": "p016-t397"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t397"}
+{"controle": "en-tete-repete", "tableau": "p019-t236"}
+{"controle": "en-tete-repete", "tableau": "p042-t221"}
+{"controle": "en-tete-repete", "tableau": "p044-t453"}
+{"controle": "en-tete-repete", "tableau": "p057-t154"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p058-t529"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t530"}
+{"controle": "en-tete-repete", "tableau": "p061-t236"}
+{"controle": "en-tete-repete", "tableau": "p073-t221"}
+{"controle": "en-tete-repete", "tableau": "p088-t254"}
+{"controle": "en-tete-repete", "tableau": "p088-t392"}
+{"controle": "en-tete-repete", "tableau": "p089-t255"}
+{"controle": "en-tete-repete", "tableau": "p089-t393"}
+{"controle": "en-tete-repete", "tableau": "p091-t342"}
+{"controle": "en-tete-repete", "tableau": "p094-t533"}
+{"controle": "en-tete-repete", "tableau": "p095-t236"}
+{"controle": "en-tete-repete", "tableau": "p105-t221"}
+{"controle": "en-tete-repete", "tableau": "p121-t254"}
+{"controle": "en-tete-repete", "tableau": "p121-t380"}
+{"controle": "en-tete-repete", "tableau": "p122-t255"}
+{"controle": "en-tete-repete", "tableau": "p122-t380"}
+{"controle": "en-tete-repete", "tableau": "p127-t221"}
+{"controle": "montant-en-double", "tableau": "p079-t160"}
+{"controle": "nombres-isoles", "page": 112}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 46}
+{"controle": "suivi-cp-en-grille", "tableau": "p049-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p074-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p106-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p128-t173"}
+{"controle": "titre-ministre-colle", "page": 119}

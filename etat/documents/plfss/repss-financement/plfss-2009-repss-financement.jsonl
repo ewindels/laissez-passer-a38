@@ -1,8 +1,16 @@
-{"cellule": "100 % 100 %", "colonne": 2, "controle": "montant-en-double", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "34aebb8ed58e2eb5", "ligne": 144, "tableau": "p009-t170"}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "24ee7f3c5a4d749f", "ligne": 624, "page": 26, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "39c7d179e7b03628", "ligne": 727, "page": 31, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "5f95d7808b13e8cd", "ligne": 560, "page": 24, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "69a82dd0a45144d3", "ligne": 980, "page": 44, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "c9f5639383c69ed4", "ligne": 1092, "page": 48, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "f3a07bcaa58fbf08", "ligne": 874, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2009-repss-financement", "documents": ["plfss-2009-repss-financement"], "id": "faadd1aca4012e2c", "ligne": 700, "page": 30, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p009-t170"}
+{"controle": "chevron-seul", "tableau": "p044-t193"}
+{"controle": "chevron-seul", "tableau": "p058-t275"}
+{"controle": "chevron-seul", "tableau": "p079-t547"}
+{"controle": "chevron-seul", "tableau": "p086-t337"}
+{"controle": "en-tete-repete", "tableau": "p009-t170"}
+{"controle": "en-tete-repete", "tableau": "p058-t275"}
+{"controle": "en-tete-repete", "tableau": "p059-t276"}
+{"controle": "montant-en-double", "tableau": "p009-t170"}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 48}

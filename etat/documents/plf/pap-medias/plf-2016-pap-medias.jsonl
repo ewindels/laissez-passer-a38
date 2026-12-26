@@ -1,2 +1,10 @@
-{"cellule": "48 48", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-medias", "documents": ["plf-2016-pap-medias"], "id": "30ddc6cc437d1a36", "ligne": 2131, "tableau": "p075-t426"}
-{"cellule": "55 55", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-medias", "documents": ["plf-2016-pap-medias"], "id": "d0100b43fa4c771f", "ligne": 2129, "tableau": "p075-t426"}
+{"controle": "en-tete-repete", "tableau": "p079-t154"}
+{"controle": "en-tete-repete", "tableau": "p079-t342"}
+{"controle": "en-tete-repete", "tableau": "p082-t610"}
+{"controle": "en-tete-repete", "tableau": "p083-t130"}
+{"controle": "en-tete-repete", "tableau": "p085-t242"}
+{"controle": "en-tete-repete", "tableau": "p085-t428"}
+{"controle": "en-tete-repete", "tableau": "p086-t456"}
+{"controle": "en-tete-repete", "tableau": "p088-t154"}
+{"controle": "en-tete-repete", "tableau": "p088-t342"}
+{"controle": "montant-en-double", "tableau": "p075-t426"}

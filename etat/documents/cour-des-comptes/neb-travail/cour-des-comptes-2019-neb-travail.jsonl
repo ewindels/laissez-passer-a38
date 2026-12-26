@@ -1,4 +1,6 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-travail", "documents": ["cour-des-comptes-2019-neb-travail"], "id": "f6202cf038c7a4c2", "ligne": 618, "page": 31, "paragraphes": 6}
-{"cellule": "Systèmes d'information 360 000 7 908 442 8 268 442 2 708 355 2 708 355 5 560 088 Communication 6 808 918 6 808 918 3 631 581 3 631 581 3 177 338 P155**** Prestations 166 210 166 210 0 0 166 210 Etudes", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-neb-travail", "documents": ["cour-des-comptes-2019-neb-travail"], "id": "1fd45b805b849510", "ligne": 2314, "tableau": "p098-t587"}
-{"cellule": "Total Mission Travail et emploi***** 1 307 540 433 3 070 538 290 4 378 078 722 857 254 167 2 323 996 796 3 181 250 963 1 196 827 759", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-neb-travail", "documents": ["cour-des-comptes-2019-neb-travail"], "id": "8b378b6e8f7493f6", "ligne": 2315, "tableau": "p098-t587"}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2019-neb-travail", "documents": ["cour-des-comptes-2019-neb-travail"], "id": "33c7e1cb5145dd1e", "ligne": 2312, "tableau": "p098-t587"}
+{"controle": "en-tete-repete", "tableau": "p018-t189"}
+{"controle": "en-tete-repete", "tableau": "p025-t209"}
+{"controle": "en-tete-repete", "tableau": "p030-t210"}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "plusieurs-montants", "tableau": "p098-t587"}
+{"controle": "tableau-une-colonne", "tableau": "p098-t587"}

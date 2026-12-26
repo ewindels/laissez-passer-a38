@@ -1,4 +1,27 @@
-{"cellule": "70 000 70 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2013-pap-regimes-sociaux-et-de-retraite"], "id": "52153cf3f5d0884e", "ligne": 2161, "tableau": "p068-t633"}
-{"cellule": "70 000 70 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2013-pap-regimes-sociaux-et-de-retraite"], "id": "9ad53c6c1a65e345", "ligne": 2161, "tableau": "p068-t633"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2013-pap-regimes-sociaux-et-de-retraite"], "id": "409d9745b1eaddad", "ligne": 1713, "texte": "#### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2013-pap-regimes-sociaux-et-de-retraite"], "id": "8f7c95c2c2ca489e", "ligne": 207, "texte": "#### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t413"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t413"}
+{"controle": "en-tete-repete", "tableau": "p023-t221"}
+{"controle": "en-tete-repete", "tableau": "p024-t170"}
+{"controle": "en-tete-repete", "tableau": "p039-t254"}
+{"controle": "en-tete-repete", "tableau": "p039-t392"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t393"}
+{"controle": "en-tete-repete", "tableau": "p042-t221"}
+{"controle": "en-tete-repete", "tableau": "p051-t152"}
+{"controle": "en-tete-repete", "tableau": "p051-t491"}
+{"controle": "en-tete-repete", "tableau": "p052-t476"}
+{"controle": "en-tete-repete", "tableau": "p052-t666"}
+{"controle": "en-tete-repete", "tableau": "p061-t254"}
+{"controle": "en-tete-repete", "tableau": "p061-t519"}
+{"controle": "en-tete-repete", "tableau": "p062-t255"}
+{"controle": "en-tete-repete", "tableau": "p062-t520"}
+{"controle": "en-tete-repete", "tableau": "p064-t221"}
+{"controle": "en-tete-repete", "tableau": "p067-t127"}
+{"controle": "en-tete-repete", "tableau": "p068-t324"}
+{"controle": "montant-en-double", "tableau": "p068-t633"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 57}

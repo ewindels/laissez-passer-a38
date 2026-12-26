@@ -1,1 +1,8 @@
-{"cellule": "21 21", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2015-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "5cd1fb7623f6e6f6", "ligne": 1895, "tableau": "p060-t486"}
+{"controle": "chevron-seul", "tableau": "p055-t313"}
+{"controle": "chevron-seul", "tableau": "p057-t161"}
+{"controle": "chevron-seul", "tableau": "p084-t313"}
+{"controle": "en-tete-repete", "tableau": "p055-t313"}
+{"controle": "en-tete-repete", "tableau": "p063-t508"}
+{"controle": "en-tete-repete", "tableau": "p064-t130"}
+{"controle": "en-tete-repete", "tableau": "p084-t313"}
+{"controle": "montant-en-double", "tableau": "p060-t486"}

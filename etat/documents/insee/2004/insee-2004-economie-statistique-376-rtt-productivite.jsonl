@@ -1,4 +1,11 @@
-{"controle": "nombres-isoles", "doc": "insee-2004-economie-statistique-376-rtt-productivite", "documents": ["insee-2004-economie-statistique-376-rtt-productivite"], "id": "16d17bc864a3916d", "ligne": 996, "page": 28, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "insee-2004-economie-statistique-376-rtt-productivite", "documents": ["insee-2004-economie-statistique-376-rtt-productivite"], "id": "189c46cf074d58d9", "ligne": 475, "page": 12, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "insee-2004-economie-statistique-376-rtt-productivite", "documents": ["insee-2004-economie-statistique-376-rtt-productivite"], "id": "8d437cc7a45bde2e", "ligne": 579, "page": 14, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "insee-2004-economie-statistique-376-rtt-productivite", "documents": ["insee-2004-economie-statistique-376-rtt-productivite"], "id": "96468fa770fafcfa", "ligne": 238, "page": 8, "paragraphes": 28}
+{"controle": "chevron-seul", "tableau": "p017-t120"}
+{"controle": "chevron-seul", "tableau": "p033-t173"}
+{"controle": "chevron-seul", "tableau": "p034-t105"}
+{"controle": "chevron-seul", "tableau": "p035-t132"}
+{"controle": "en-tete-repete", "tableau": "p006-t566"}
+{"controle": "en-tete-repete", "tableau": "p009-t518"}
+{"controle": "en-tete-repete", "tableau": "p027-t215"}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 8}

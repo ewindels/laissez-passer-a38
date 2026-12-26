@@ -1,5 +1,15 @@
-{"cellule": "390 000 000 390 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2017-pap-sport-jeunesse-et-vie-associative"], "id": "05813baca54ebd86", "ligne": 3252, "tableau": "p107-t156"}
-{"cellule": "17 963 17 963", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2017-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2017-pap-sport-jeunesse-et-vie-associative"], "id": "38722160b9446538", "ligne": 3437, "tableau": "p112-t508"}
-{"cellule": "390 000 000 390 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2017-pap-sport-jeunesse-et-vie-associative"], "id": "80d5d502cf3daa97", "ligne": 3252, "tableau": "p107-t156"}
-{"cellule": "84 84", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2017-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2017-pap-sport-jeunesse-et-vie-associative"], "id": "b82b88f290c8b1c1", "ligne": 2210, "tableau": "p073-t628"}
-{"cellule": "88 88", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2017-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2017-pap-sport-jeunesse-et-vie-associative"], "id": "db610a8d52b3a560", "ligne": 2516, "tableau": "p081-t130"}
+{"controle": "chevron-seul", "tableau": "p074-t156"}
+{"controle": "en-tete-repete", "tableau": "p068-t452"}
+{"controle": "en-tete-repete", "tableau": "p068-t658"}
+{"controle": "en-tete-repete", "tableau": "p073-t168"}
+{"controle": "en-tete-repete", "tableau": "p073-t373"}
+{"controle": "en-tete-repete", "tableau": "p076-t254"}
+{"controle": "en-tete-repete", "tableau": "p076-t459"}
+{"controle": "en-tete-repete", "tableau": "p080-t168"}
+{"controle": "en-tete-repete", "tableau": "p080-t373"}
+{"controle": "en-tete-repete", "tableau": "p111-t386"}
+{"controle": "en-tete-repete", "tableau": "p111-t592"}
+{"controle": "montant-en-double", "tableau": "p073-t628"}
+{"controle": "montant-en-double", "tableau": "p081-t130"}
+{"controle": "montant-en-double", "tableau": "p107-t156"}
+{"controle": "montant-en-double", "tableau": "p112-t508"}

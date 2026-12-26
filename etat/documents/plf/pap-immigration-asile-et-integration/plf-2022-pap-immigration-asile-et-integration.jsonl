@@ -1,2 +1,1 @@
-{"cellule": "1 168 1 168", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-immigration-asile-et-integration", "documents": ["plf-2022-pap-immigration-asile-et-integration"], "id": "07243d80cb731db3", "ligne": 2758, "tableau": "p083-t530"}
-{"cellule": "1 187 1 187", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-immigration-asile-et-integration", "documents": ["plf-2022-pap-immigration-asile-et-integration"], "id": "80148a6be4a4bd02", "ligne": 2758, "tableau": "p083-t530"}
+{"controle": "montant-en-double", "tableau": "p083-t530"}

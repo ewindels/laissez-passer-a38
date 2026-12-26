@@ -1,12 +1,102 @@
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "32ceba3d02ecefd2", "ligne": 2532, "page": 84, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "3da2d92d40a9b3c0", "ligne": 6536, "page": 212, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "408d36c43aac00da", "ligne": 9324, "page": 289, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "af15f0c0f0437ff1", "ligne": 653, "page": 29, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "e17526dd139bc303", "ligne": 2867, "page": 93, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "e74276dbd6ef37c5", "ligne": 8109, "page": 256, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "0bcdae244508e602", "ligne": 4223, "tableau": "p135-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "156f3d2c5b2f4ffd", "ligne": 5772, "tableau": "p184-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "3f4d3b1fd43610a6", "ligne": 9692, "tableau": "p298-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "8f6879cfe8c0c55e", "ligne": 1646, "tableau": "p057-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "b0440ae4f86ab6aa", "ligne": 12129, "tableau": "p360-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-enseignement-scolaire", "documents": ["plf-2010-pap-enseignement-scolaire"], "id": "f9eb7c4d69349c2c", "ligne": 7961, "tableau": "p253-t173"}
+{"controle": "chevron-seul", "tableau": "p032-t614"}
+{"controle": "chevron-seul", "tableau": "p037-t580"}
+{"controle": "chevron-seul", "tableau": "p038-t335"}
+{"controle": "chevron-seul", "tableau": "p053-t137"}
+{"controle": "chevron-seul", "tableau": "p055-t226"}
+{"controle": "chevron-seul", "tableau": "p087-t544"}
+{"controle": "chevron-seul", "tableau": "p089-t477"}
+{"controle": "chevron-seul", "tableau": "p091-t510"}
+{"controle": "chevron-seul", "tableau": "p094-t274"}
+{"controle": "chevron-seul", "tableau": "p131-t635"}
+{"controle": "chevron-seul", "tableau": "p181-t458"}
+{"controle": "chevron-seul", "tableau": "p183-t216"}
+{"controle": "chevron-seul", "tableau": "p219-t151"}
+{"controle": "chevron-seul", "tableau": "p220-t446"}
+{"controle": "chevron-seul", "tableau": "p223-t139"}
+{"controle": "chevron-seul", "tableau": "p224-t512"}
+{"controle": "chevron-seul", "tableau": "p251-t481"}
+{"controle": "chevron-seul", "tableau": "p287-t220"}
+{"controle": "chevron-seul", "tableau": "p295-t533"}
+{"controle": "chevron-seul", "tableau": "p314-t181"}
+{"controle": "chevron-seul", "tableau": "p357-t528"}
+{"controle": "chevron-seul", "tableau": "p370-t139"}
+{"controle": "en-tete-repete", "tableau": "p015-t244"}
+{"controle": "en-tete-repete", "tableau": "p024-t254"}
+{"controle": "en-tete-repete", "tableau": "p024-t463"}
+{"controle": "en-tete-repete", "tableau": "p025-t255"}
+{"controle": "en-tete-repete", "tableau": "p025-t463"}
+{"controle": "en-tete-repete", "tableau": "p027-t236"}
+{"controle": "en-tete-repete", "tableau": "p050-t221"}
+{"controle": "en-tete-repete", "tableau": "p052-t602"}
+{"controle": "en-tete-repete", "tableau": "p055-t226"}
+{"controle": "en-tete-repete", "tableau": "p074-t254"}
+{"controle": "en-tete-repete", "tableau": "p075-t254"}
+{"controle": "en-tete-repete", "tableau": "p076-t255"}
+{"controle": "en-tete-repete", "tableau": "p077-t254"}
+{"controle": "en-tete-repete", "tableau": "p079-t318"}
+{"controle": "en-tete-repete", "tableau": "p079-t482"}
+{"controle": "en-tete-repete", "tableau": "p080-t236"}
+{"controle": "en-tete-repete", "tableau": "p126-t221"}
+{"controle": "en-tete-repete", "tableau": "p129-t253"}
+{"controle": "en-tete-repete", "tableau": "p131-t635"}
+{"controle": "en-tete-repete", "tableau": "p156-t254"}
+{"controle": "en-tete-repete", "tableau": "p156-t438"}
+{"controle": "en-tete-repete", "tableau": "p157-t255"}
+{"controle": "en-tete-repete", "tableau": "p157-t438"}
+{"controle": "en-tete-repete", "tableau": "p159-t342"}
+{"controle": "en-tete-repete", "tableau": "p159-t506"}
+{"controle": "en-tete-repete", "tableau": "p160-t236"}
+{"controle": "en-tete-repete", "tableau": "p170-t340"}
+{"controle": "en-tete-repete", "tableau": "p177-t221"}
+{"controle": "en-tete-repete", "tableau": "p179-t366"}
+{"controle": "en-tete-repete", "tableau": "p181-t458"}
+{"controle": "en-tete-repete", "tableau": "p204-t254"}
+{"controle": "en-tete-repete", "tableau": "p205-t254"}
+{"controle": "en-tete-repete", "tableau": "p206-t255"}
+{"controle": "en-tete-repete", "tableau": "p207-t254"}
+{"controle": "en-tete-repete", "tableau": "p209-t236"}
+{"controle": "en-tete-repete", "tableau": "p247-t221"}
+{"controle": "en-tete-repete", "tableau": "p249-t354"}
+{"controle": "en-tete-repete", "tableau": "p251-t481"}
+{"controle": "en-tete-repete", "tableau": "p271-t254"}
+{"controle": "en-tete-repete", "tableau": "p271-t509"}
+{"controle": "en-tete-repete", "tableau": "p272-t255"}
+{"controle": "en-tete-repete", "tableau": "p272-t509"}
+{"controle": "en-tete-repete", "tableau": "p274-t236"}
+{"controle": "en-tete-repete", "tableau": "p290-t221"}
+{"controle": "en-tete-repete", "tableau": "p293-t492"}
+{"controle": "en-tete-repete", "tableau": "p295-t533"}
+{"controle": "en-tete-repete", "tableau": "p320-t316"}
+{"controle": "en-tete-repete", "tableau": "p320-t493"}
+{"controle": "en-tete-repete", "tableau": "p322-t310"}
+{"controle": "en-tete-repete", "tableau": "p322-t488"}
+{"controle": "en-tete-repete", "tableau": "p324-t367"}
+{"controle": "en-tete-repete", "tableau": "p324-t544"}
+{"controle": "en-tete-repete", "tableau": "p326-t354"}
+{"controle": "en-tete-repete", "tableau": "p326-t531"}
+{"controle": "en-tete-repete", "tableau": "p328-t480"}
+{"controle": "en-tete-repete", "tableau": "p328-t658"}
+{"controle": "en-tete-repete", "tableau": "p330-t493"}
+{"controle": "en-tete-repete", "tableau": "p330-t670"}
+{"controle": "en-tete-repete", "tableau": "p340-t254"}
+{"controle": "en-tete-repete", "tableau": "p340-t470"}
+{"controle": "en-tete-repete", "tableau": "p341-t255"}
+{"controle": "en-tete-repete", "tableau": "p341-t470"}
+{"controle": "en-tete-repete", "tableau": "p343-t342"}
+{"controle": "en-tete-repete", "tableau": "p344-t236"}
+{"controle": "en-tete-repete", "tableau": "p354-t221"}
+{"controle": "en-tete-repete", "tableau": "p356-t334"}
+{"controle": "en-tete-repete", "tableau": "p357-t528"}
+{"controle": "en-tete-repete", "tableau": "p371-t167"}
+{"controle": "nombres-isoles", "page": 212}
+{"controle": "nombres-isoles", "page": 256}
+{"controle": "nombres-isoles", "page": 289}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 84}
+{"controle": "nombres-isoles", "page": 93}
+{"controle": "suivi-cp-en-grille", "tableau": "p057-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p135-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p184-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p253-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p298-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p360-t173"}

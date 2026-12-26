@@ -1,25 +1,174 @@
-{"cellule": "77 881 248 77 881 248", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "63e8f3f8c2e11b4c", "ligne": 3337, "tableau": "p088-t458"}
-{"cellule": "950 264 590 950 264 590", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "864368665812f757", "ligne": 3213, "tableau": "p085-t413"}
-{"cellule": "31 699 884 31 699 884", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "a160cc5c59c6ce5f", "ligne": 3337, "tableau": "p088-t458"}
-{"cellule": "2 652 2 652", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "b13669ec99d0c933", "ligne": 22714, "tableau": "p591-t518"}
-{"cellule": "976 115 101 976 115 101", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "b35ce93f9cb2ca7a", "ligne": 3213, "tableau": "p085-t413"}
-{"cellule": "109 581 132 109 581 132", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "d169b68ee458b8e5", "ligne": 3337, "tableau": "p088-t458"}
-{"cellule": "25 850 511 25 850 511", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "e400db65985bb77a", "ligne": 3213, "tableau": "p085-t413"}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "0a166c8c2a9045dd", "ligne": 1522, "page": 43, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "1832c83f1468c324", "ligne": 1251, "page": 38, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "1ecfbc11282f42be", "ligne": 6300, "page": 142, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "3ccba3be0d54e19c", "ligne": 5718, "page": 132, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "3e356450c7de20cc", "ligne": 1403, "page": 41, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "48012b1c3a13dffe", "ligne": 1319, "page": 39, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "4a9f51df21294881", "ligne": 4455, "page": 111, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "52a752876b1a829a", "ligne": 5515, "page": 129, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "5690a7abff31d470", "ligne": 5163, "page": 123, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "752237c7be246062", "ligne": 6521, "page": 145, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "7a1295aa291c1569", "ligne": 6040, "page": 138, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "81446aa141dee255", "ligne": 3848, "page": 101, "paragraphes": 32}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "8b9a8bcb6f276239", "ligne": 5314, "page": 126, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "9b1dedad20949933", "ligne": 6853, "page": 151, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "b287aad11314f396", "ligne": 4868, "page": 118, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "fbbe7e605a81a6fa", "ligne": 7272, "page": 159, "paragraphes": 20}
-{"cellule": "1 415 1 255 920 929 495 326", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "2e97c4ee39a5d445", "ligne": 22713, "tableau": "p591-t518"}
-{"controle": "tableau-une-colonne", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "687eb6f1c68bc342", "ligne": 1406, "tableau": "p041-t381"}
+{"controle": "chevron-seul", "tableau": "p043-t642"}
+{"controle": "chevron-seul", "tableau": "p057-t137"}
+{"controle": "chevron-seul", "tableau": "p060-t502"}
+{"controle": "chevron-seul", "tableau": "p061-t179"}
+{"controle": "chevron-seul", "tableau": "p061-t602"}
+{"controle": "chevron-seul", "tableau": "p201-t609"}
+{"controle": "chevron-seul", "tableau": "p367-t154"}
+{"controle": "chevron-seul", "tableau": "p422-t342"}
+{"controle": "chevron-seul", "tableau": "p478-t342"}
+{"controle": "chevron-seul", "tableau": "p483-t288"}
+{"controle": "chevron-seul", "tableau": "p570-t342"}
+{"controle": "en-tete-repete", "tableau": "p012-t257"}
+{"controle": "en-tete-repete", "tableau": "p024-t425"}
+{"controle": "en-tete-repete", "tableau": "p029-t137"}
+{"controle": "en-tete-repete", "tableau": "p035-t145"}
+{"controle": "en-tete-repete", "tableau": "p037-t143"}
+{"controle": "en-tete-repete", "tableau": "p046-t254"}
+{"controle": "en-tete-repete", "tableau": "p047-t254"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p049-t254"}
+{"controle": "en-tete-repete", "tableau": "p051-t342"}
+{"controle": "en-tete-repete", "tableau": "p052-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t394"}
+{"controle": "en-tete-repete", "tableau": "p105-t571"}
+{"controle": "en-tete-repete", "tableau": "p106-t131"}
+{"controle": "en-tete-repete", "tableau": "p107-t569"}
+{"controle": "en-tete-repete", "tableau": "p108-t131"}
+{"controle": "en-tete-repete", "tableau": "p109-t522"}
+{"controle": "en-tete-repete", "tableau": "p110-t131"}
+{"controle": "en-tete-repete", "tableau": "p112-t155"}
+{"controle": "en-tete-repete", "tableau": "p112-t345"}
+{"controle": "en-tete-repete", "tableau": "p115-t639"}
+{"controle": "en-tete-repete", "tableau": "p116-t157"}
+{"controle": "en-tete-repete", "tableau": "p116-t323"}
+{"controle": "en-tete-repete", "tableau": "p116-t520"}
+{"controle": "en-tete-repete", "tableau": "p122-t155"}
+{"controle": "en-tete-repete", "tableau": "p122-t345"}
+{"controle": "en-tete-repete", "tableau": "p124-t565"}
+{"controle": "en-tete-repete", "tableau": "p125-t131"}
+{"controle": "en-tete-repete", "tableau": "p127-t629"}
+{"controle": "en-tete-repete", "tableau": "p128-t144"}
+{"controle": "en-tete-repete", "tableau": "p131-t155"}
+{"controle": "en-tete-repete", "tableau": "p131-t345"}
+{"controle": "en-tete-repete", "tableau": "p135-t480"}
+{"controle": "en-tete-repete", "tableau": "p135-t670"}
+{"controle": "en-tete-repete", "tableau": "p136-t153"}
+{"controle": "en-tete-repete", "tableau": "p136-t356"}
+{"controle": "en-tete-repete", "tableau": "p140-t554"}
+{"controle": "en-tete-repete", "tableau": "p141-t131"}
+{"controle": "en-tete-repete", "tableau": "p144-t232"}
+{"controle": "en-tete-repete", "tableau": "p144-t422"}
+{"controle": "en-tete-repete", "tableau": "p146-t621"}
+{"controle": "en-tete-repete", "tableau": "p147-t131"}
+{"controle": "en-tete-repete", "tableau": "p150-t206"}
+{"controle": "en-tete-repete", "tableau": "p150-t396"}
+{"controle": "en-tete-repete", "tableau": "p152-t633"}
+{"controle": "en-tete-repete", "tableau": "p153-t144"}
+{"controle": "en-tete-repete", "tableau": "p156-t613"}
+{"controle": "en-tete-repete", "tableau": "p157-t131"}
+{"controle": "en-tete-repete", "tableau": "p157-t292"}
+{"controle": "en-tete-repete", "tableau": "p157-t495"}
+{"controle": "en-tete-repete", "tableau": "p174-t254"}
+{"controle": "en-tete-repete", "tableau": "p174-t440"}
+{"controle": "en-tete-repete", "tableau": "p175-t255"}
+{"controle": "en-tete-repete", "tableau": "p175-t441"}
+{"controle": "en-tete-repete", "tableau": "p177-t342"}
+{"controle": "en-tete-repete", "tableau": "p178-t137"}
+{"controle": "en-tete-repete", "tableau": "p179-t221"}
+{"controle": "en-tete-repete", "tableau": "p180-t170"}
+{"controle": "en-tete-repete", "tableau": "p195-t241"}
+{"controle": "en-tete-repete", "tableau": "p195-t431"}
+{"controle": "en-tete-repete", "tableau": "p222-t254"}
+{"controle": "en-tete-repete", "tableau": "p223-t254"}
+{"controle": "en-tete-repete", "tableau": "p224-t255"}
+{"controle": "en-tete-repete", "tableau": "p225-t254"}
+{"controle": "en-tete-repete", "tableau": "p227-t342"}
+{"controle": "en-tete-repete", "tableau": "p228-t221"}
+{"controle": "en-tete-repete", "tableau": "p230-t170"}
+{"controle": "en-tete-repete", "tableau": "p259-t304"}
+{"controle": "en-tete-repete", "tableau": "p259-t494"}
+{"controle": "en-tete-repete", "tableau": "p262-t528"}
+{"controle": "en-tete-repete", "tableau": "p263-t131"}
+{"controle": "en-tete-repete", "tableau": "p268-t155"}
+{"controle": "en-tete-repete", "tableau": "p268-t345"}
+{"controle": "en-tete-repete", "tableau": "p269-t614"}
+{"controle": "en-tete-repete", "tableau": "p277-t155"}
+{"controle": "en-tete-repete", "tableau": "p277-t345"}
+{"controle": "en-tete-repete", "tableau": "p279-t529"}
+{"controle": "en-tete-repete", "tableau": "p280-t131"}
+{"controle": "en-tete-repete", "tableau": "p284-t355"}
+{"controle": "en-tete-repete", "tableau": "p293-t154"}
+{"controle": "en-tete-repete", "tableau": "p295-t445"}
+{"controle": "en-tete-repete", "tableau": "p295-t635"}
+{"controle": "en-tete-repete", "tableau": "p297-t620"}
+{"controle": "en-tete-repete", "tableau": "p298-t131"}
+{"controle": "en-tete-repete", "tableau": "p321-t221"}
+{"controle": "en-tete-repete", "tableau": "p335-t621"}
+{"controle": "en-tete-repete", "tableau": "p336-t131"}
+{"controle": "en-tete-repete", "tableau": "p343-t456"}
+{"controle": "en-tete-repete", "tableau": "p343-t646"}
+{"controle": "en-tete-repete", "tableau": "p349-t266"}
+{"controle": "en-tete-repete", "tableau": "p349-t456"}
+{"controle": "en-tete-repete", "tableau": "p355-t479"}
+{"controle": "en-tete-repete", "tableau": "p367-t154"}
+{"controle": "en-tete-repete", "tableau": "p373-t254"}
+{"controle": "en-tete-repete", "tableau": "p373-t519"}
+{"controle": "en-tete-repete", "tableau": "p374-t255"}
+{"controle": "en-tete-repete", "tableau": "p374-t520"}
+{"controle": "en-tete-repete", "tableau": "p376-t221"}
+{"controle": "en-tete-repete", "tableau": "p393-t619"}
+{"controle": "en-tete-repete", "tableau": "p394-t131"}
+{"controle": "en-tete-repete", "tableau": "p413-t254"}
+{"controle": "en-tete-repete", "tableau": "p415-t254"}
+{"controle": "en-tete-repete", "tableau": "p417-t255"}
+{"controle": "en-tete-repete", "tableau": "p419-t254"}
+{"controle": "en-tete-repete", "tableau": "p422-t342"}
+{"controle": "en-tete-repete", "tableau": "p423-t221"}
+{"controle": "en-tete-repete", "tableau": "p451-t155"}
+{"controle": "en-tete-repete", "tableau": "p451-t345"}
+{"controle": "en-tete-repete", "tableau": "p459-t155"}
+{"controle": "en-tete-repete", "tableau": "p459-t345"}
+{"controle": "en-tete-repete", "tableau": "p478-t342"}
+{"controle": "en-tete-repete", "tableau": "p480-t221"}
+{"controle": "en-tete-repete", "tableau": "p482-t478"}
+{"controle": "en-tete-repete", "tableau": "p482-t650"}
+{"controle": "en-tete-repete", "tableau": "p499-t155"}
+{"controle": "en-tete-repete", "tableau": "p499-t345"}
+{"controle": "en-tete-repete", "tableau": "p502-t206"}
+{"controle": "en-tete-repete", "tableau": "p502-t396"}
+{"controle": "en-tete-repete", "tableau": "p505-t155"}
+{"controle": "en-tete-repete", "tableau": "p505-t345"}
+{"controle": "en-tete-repete", "tableau": "p508-t155"}
+{"controle": "en-tete-repete", "tableau": "p508-t345"}
+{"controle": "en-tete-repete", "tableau": "p520-t221"}
+{"controle": "en-tete-repete", "tableau": "p541-t254"}
+{"controle": "en-tete-repete", "tableau": "p541-t391"}
+{"controle": "en-tete-repete", "tableau": "p542-t255"}
+{"controle": "en-tete-repete", "tableau": "p542-t385"}
+{"controle": "en-tete-repete", "tableau": "p544-t221"}
+{"controle": "en-tete-repete", "tableau": "p557-t376"}
+{"controle": "en-tete-repete", "tableau": "p557-t567"}
+{"controle": "en-tete-repete", "tableau": "p567-t254"}
+{"controle": "en-tete-repete", "tableau": "p567-t399"}
+{"controle": "en-tete-repete", "tableau": "p568-t255"}
+{"controle": "en-tete-repete", "tableau": "p568-t393"}
+{"controle": "en-tete-repete", "tableau": "p570-t342"}
+{"controle": "en-tete-repete", "tableau": "p570-t514"}
+{"controle": "en-tete-repete", "tableau": "p571-t221"}
+{"controle": "en-tete-repete", "tableau": "p573-t236"}
+{"controle": "en-tete-repete", "tableau": "p587-t399"}
+{"controle": "en-tete-repete", "tableau": "p587-t589"}
+{"controle": "en-tete-repete", "tableau": "p590-t550"}
+{"controle": "en-tete-repete", "tableau": "p591-t131"}
+{"controle": "montant-en-double", "tableau": "p085-t413"}
+{"controle": "montant-en-double", "tableau": "p088-t458"}
+{"controle": "montant-en-double", "tableau": "p591-t518"}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "nombres-isoles", "page": 111}
+{"controle": "nombres-isoles", "page": 118}
+{"controle": "nombres-isoles", "page": 123}
+{"controle": "nombres-isoles", "page": 126}
+{"controle": "nombres-isoles", "page": 129}
+{"controle": "nombres-isoles", "page": 132}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 142}
+{"controle": "nombres-isoles", "page": 145}
+{"controle": "nombres-isoles", "page": 151}
+{"controle": "nombres-isoles", "page": 159}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "plusieurs-montants", "tableau": "p591-t518"}
+{"controle": "tableau-une-colonne", "tableau": "p041-t381"}

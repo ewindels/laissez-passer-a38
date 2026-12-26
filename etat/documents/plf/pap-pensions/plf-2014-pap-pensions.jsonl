@@ -1,8 +1,25 @@
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "beba44bfb44645c5", "ligne": 287, "page": 11, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "e98de7d3b1efa6f8", "ligne": 182, "page": 10, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "f8beab2c52ab352d", "ligne": 373, "page": 13, "paragraphes": 21}
-{"cellule": "100 000 100 000 100 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "2e031d10119f173b", "ligne": 1422, "tableau": "p043-t375"}
-{"cellule": "100 000 100 000 100 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "dc167088952c856f", "ligne": 1422, "tableau": "p043-t375"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "550787f1b2f77d0b", "ligne": 1974, "texte": "### PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "d182c4a540c950f6", "ligne": 881, "texte": "### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2014-pap-pensions", "documents": ["plf-2014-pap-pensions"], "id": "e8b7f0f4dae0c651", "ligne": 1449, "texte": "### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "en-tete-repete", "tableau": "p036-t254"}
+{"controle": "en-tete-repete", "tableau": "p036-t429"}
+{"controle": "en-tete-repete", "tableau": "p037-t255"}
+{"controle": "en-tete-repete", "tableau": "p037-t429"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t170"}
+{"controle": "en-tete-repete", "tableau": "p052-t254"}
+{"controle": "en-tete-repete", "tableau": "p052-t426"}
+{"controle": "en-tete-repete", "tableau": "p053-t255"}
+{"controle": "en-tete-repete", "tableau": "p053-t426"}
+{"controle": "en-tete-repete", "tableau": "p055-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t488"}
+{"controle": "en-tete-repete", "tableau": "p064-t254"}
+{"controle": "en-tete-repete", "tableau": "p064-t479"}
+{"controle": "en-tete-repete", "tableau": "p065-t255"}
+{"controle": "en-tete-repete", "tableau": "p065-t480"}
+{"controle": "en-tete-repete", "tableau": "p067-t221"}
+{"controle": "en-tete-repete", "tableau": "p068-t170"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "plusieurs-montants", "tableau": "p043-t375"}
+{"controle": "titre-ministre-colle", "page": 27}
+{"controle": "titre-ministre-colle", "page": 45}
+{"controle": "titre-ministre-colle", "page": 61}

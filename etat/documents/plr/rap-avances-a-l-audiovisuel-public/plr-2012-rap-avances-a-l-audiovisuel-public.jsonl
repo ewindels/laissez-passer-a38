@@ -1,11 +1,32 @@
-{"cellule": "3 290 400 000 3 290 400 000", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "f2b52d1720dfd493", "ligne": 162, "tableau": "p009-t242"}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "4ac5d8c1103441a9", "ligne": 2950, "page": 92, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "4d40bdb1d2bcb0be", "ligne": 857, "page": 32, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "735363f3316e6944", "ligne": 2483, "page": 78, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "8c9d83be87b665df", "ligne": 1578, "page": 54, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "8edf77819c7a37e4", "ligne": 3822, "page": 116, "paragraphes": 4}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "30fb7cdd17ca7444", "ligne": 287, "texte": "### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "7fbbc0f421a2ae40", "ligne": 1974, "texte": "### RADIO FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "82d5331d32d948c7", "ligne": 3373, "texte": "### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "a94949576e670c6d", "ligne": 1093, "texte": "### ARTE FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2012-rap-avances-a-l-audiovisuel-public"], "id": "d4b9bf401a568f1b", "ligne": 2752, "texte": "### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p059-t123"}
+{"controle": "chevron-seul", "tableau": "p061-t113"}
+{"controle": "chevron-seul", "tableau": "p062-t113"}
+{"controle": "chevron-seul", "tableau": "p098-t277"}
+{"controle": "en-tete-repete", "tableau": "p027-t255"}
+{"controle": "en-tete-repete", "tableau": "p027-t402"}
+{"controle": "en-tete-repete", "tableau": "p030-t342"}
+{"controle": "en-tete-repete", "tableau": "p050-t255"}
+{"controle": "en-tete-repete", "tableau": "p050-t402"}
+{"controle": "en-tete-repete", "tableau": "p059-t123"}
+{"controle": "en-tete-repete", "tableau": "p060-t113"}
+{"controle": "en-tete-repete", "tableau": "p062-t113"}
+{"controle": "en-tete-repete", "tableau": "p073-t255"}
+{"controle": "en-tete-repete", "tableau": "p073-t402"}
+{"controle": "en-tete-repete", "tableau": "p076-t342"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t402"}
+{"controle": "en-tete-repete", "tableau": "p097-t134"}
+{"controle": "en-tete-repete", "tableau": "p111-t255"}
+{"controle": "en-tete-repete", "tableau": "p111-t402"}
+{"controle": "en-tete-repete", "tableau": "p114-t342"}
+{"controle": "montant-en-double", "tableau": "p009-t242"}
+{"controle": "nombres-isoles", "page": 116}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "nombres-isoles", "page": 78}
+{"controle": "nombres-isoles", "page": 92}
+{"controle": "titre-ministre-colle", "page": 103}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 39}
+{"controle": "titre-ministre-colle", "page": 63}
+{"controle": "titre-ministre-colle", "page": 85}

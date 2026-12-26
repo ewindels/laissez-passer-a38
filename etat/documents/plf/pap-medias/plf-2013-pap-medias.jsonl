@@ -1,9 +1,42 @@
-{"cellule": "51 51", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "040a14c62bd6fb07", "ligne": 2220, "tableau": "p078-t561"}
-{"cellule": "18 18", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "23c3f2df62d263fd", "ligne": 2221, "tableau": "p078-t561"}
-{"cellule": "18 18", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "63a81d687ae29e3f", "ligne": 2221, "tableau": "p078-t561"}
-{"cellule": "17 17", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "a733266426a329fc", "ligne": 2221, "tableau": "p078-t561"}
-{"cellule": "52 52", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "c050b4d8896d4dda", "ligne": 2220, "tableau": "p078-t561"}
-{"cellule": "50 50", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "d69ecee7e39f3992", "ligne": 2220, "tableau": "p078-t561"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "2c17831154757122", "ligne": 305, "texte": "### PRESSE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "8e3839676dacc924", "ligne": 2330, "texte": "### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-medias", "documents": ["plf-2013-pap-medias"], "id": "ea500a0588ca566b", "ligne": 2871, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p027-t342"}
+{"controle": "chevron-seul", "tableau": "p028-t137"}
+{"controle": "chevron-seul", "tableau": "p090-t342"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p013-t244"}
+{"controle": "en-tete-repete", "tableau": "p024-t254"}
+{"controle": "en-tete-repete", "tableau": "p024-t392"}
+{"controle": "en-tete-repete", "tableau": "p025-t255"}
+{"controle": "en-tete-repete", "tableau": "p025-t385"}
+{"controle": "en-tete-repete", "tableau": "p027-t342"}
+{"controle": "en-tete-repete", "tableau": "p028-t137"}
+{"controle": "en-tete-repete", "tableau": "p029-t221"}
+{"controle": "en-tete-repete", "tableau": "p030-t170"}
+{"controle": "en-tete-repete", "tableau": "p054-t254"}
+{"controle": "en-tete-repete", "tableau": "p054-t384"}
+{"controle": "en-tete-repete", "tableau": "p055-t255"}
+{"controle": "en-tete-repete", "tableau": "p055-t385"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p058-t170"}
+{"controle": "en-tete-repete", "tableau": "p073-t155"}
+{"controle": "en-tete-repete", "tableau": "p073-t345"}
+{"controle": "en-tete-repete", "tableau": "p075-t394"}
+{"controle": "en-tete-repete", "tableau": "p075-t583"}
+{"controle": "en-tete-repete", "tableau": "p078-t155"}
+{"controle": "en-tete-repete", "tableau": "p078-t345"}
+{"controle": "en-tete-repete", "tableau": "p087-t254"}
+{"controle": "en-tete-repete", "tableau": "p087-t392"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t413"}
+{"controle": "en-tete-repete", "tableau": "p090-t342"}
+{"controle": "en-tete-repete", "tableau": "p091-t221"}
+{"controle": "en-tete-repete", "tableau": "p092-t170"}
+{"controle": "en-tete-repete", "tableau": "p114-t254"}
+{"controle": "en-tete-repete", "tableau": "p114-t372"}
+{"controle": "en-tete-repete", "tableau": "p115-t255"}
+{"controle": "en-tete-repete", "tableau": "p115-t372"}
+{"controle": "en-tete-repete", "tableau": "p117-t221"}
+{"controle": "en-tete-repete", "tableau": "p118-t170"}
+{"controle": "montant-en-double", "tableau": "p078-t561"}
+{"controle": "titre-ministre-colle", "page": 101}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 83}

@@ -1,20 +1,68 @@
-{"cellule": "12.000.000 12.000.000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "14a2ce8133ab45a8", "ligne": 3775, "tableau": "p087-t103"}
-{"cellule": "2 600 000 2 600 000", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "3bf0d092d887accf", "ligne": 5254, "tableau": "p121-t540"}
-{"cellule": "63.000.000 63.000.000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "5c87ae598ae0bf9d", "ligne": 3773, "tableau": "p087-t103"}
-{"cellule": "12.000.000 12.000.000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "fc2448413f04a0ed", "ligne": 3776, "tableau": "p087-t103"}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t244:r0c2", "plf-2006-pap-politique-des-territoires#p160-t244:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "2a02e94f98bedc31", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p162", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 1406760.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t244:r12c2", "valeur": 1411760.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t400:r2c5", "plf-2006-pap-politique-des-territoires#p092-t400:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "34723da646f8cbaa", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p223", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 15052000.0, "tableau": "p092-t400", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t400:r5c5", "valeur": 15387000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t244:r2c5", "plf-2006-pap-politique-des-territoires#p092-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "36deab0abf9f6454", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p223", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 16542000.0, "tableau": "p092-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t244:r5c5", "valeur": 16877000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t244:r2c6", "plf-2006-pap-politique-des-territoires#p092-t244:r3c6", "plf-2006-pap-politique-des-territoires#p092-t244:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "37ba497e01ba23a3", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p223", "statut": "prevision", "unite": "euro"}, "somme": 42454000.0, "tableau": "p092-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t244:r5c6", "valeur": 79788000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p128-t416:r2c6", "plf-2006-pap-politique-des-territoires#p128-t416:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "4cccafa7557c7108", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p112", "statut": "prevision", "unite": "euro"}, "somme": 166607650.0, "tableau": "p128-t416", "total": {"source": "plf-2006-pap-politique-des-territoires#p128-t416:r6c6", "valeur": 275507650.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t244:r0c5", "plf-2006-pap-politique-des-territoires#p160-t244:r1c5", "plf-2006-pap-politique-des-territoires#p160-t244:r2c5", "plf-2006-pap-politique-des-territoires#p160-t244:r5c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "53385af516fd0206", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 45704110.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t244:r12c5", "valeur": 134827560.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t244:r2c3", "plf-2006-pap-politique-des-territoires#p092-t244:r3c3", "plf-2006-pap-politique-des-territoires#p092-t244:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "55ed518a561d30c2", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p223", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 11678000.0, "tableau": "p092-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t244:r5c3", "valeur": 41343000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t400:r2c3", "plf-2006-pap-politique-des-territoires#p092-t400:r3c3", "plf-2006-pap-politique-des-territoires#p092-t400:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "664fc03709e1231e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p223", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 11678000.0, "tableau": "p092-t400", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t400:r5c3", "valeur": 41343000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t400:r2c2", "plf-2006-pap-politique-des-territoires#p092-t400:r3c2", "plf-2006-pap-politique-des-territoires#p092-t400:r4c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "7373a9dc5f8faaf7", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p223", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 14034000.0, "tableau": "p092-t400", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t400:r5c2", "valeur": 21368000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t485:r0c4", "plf-2006-pap-politique-des-territoires#p160-t485:r1c4", "plf-2006-pap-politique-des-territoires#p160-t485:r2c4", "plf-2006-pap-politique-des-territoires#p160-t485:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "7cc1827cdec9986d", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p162", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 17916470.0, "tableau": "p160-t485", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t485:r12c4", "valeur": 77669520.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t485:r0c5", "plf-2006-pap-politique-des-territoires#p160-t485:r1c5", "plf-2006-pap-politique-des-territoires#p160-t485:r2c5", "plf-2006-pap-politique-des-territoires#p160-t485:r5c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "8077a14f87afe6cf", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 21416230.0, "tableau": "p160-t485", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t485:r12c5", "valeur": 81174280.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t400:r2c6", "plf-2006-pap-politique-des-territoires#p092-t400:r3c6", "plf-2006-pap-politique-des-territoires#p092-t400:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "8f0829beaffe5325", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p223", "statut": "prevision", "unite": "euro"}, "somme": 40964000.0, "tableau": "p092-t400", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t400:r5c6", "valeur": 78298000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p092-t244:r2c2", "plf-2006-pap-politique-des-territoires#p092-t244:r3c2", "plf-2006-pap-politique-des-territoires#p092-t244:r4c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "b453cac702e21032", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p223", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 14034000.0, "tableau": "p092-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p092-t244:r5c2", "valeur": 21368000.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t244:r0c4", "plf-2006-pap-politique-des-territoires#p160-t244:r1c4", "plf-2006-pap-politique-des-territoires#p160-t244:r2c4", "plf-2006-pap-politique-des-territoires#p160-t244:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "c37534c7ab252a15", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p162", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 36751350.0, "tableau": "p160-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t244:r12c4", "valeur": 125869800.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p128-t244:r2c6", "plf-2006-pap-politique-des-territoires#p128-t244:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "e1d8273beb502f86", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p112", "statut": "prevision", "unite": "euro"}, "somme": 239613650.0, "tableau": "p128-t244", "total": {"source": "plf-2006-pap-politique-des-territoires#p128-t244:r6c6", "valeur": 382013650.0}}
-{"actions": ["plf-2006-pap-politique-des-territoires#p160-t485:r0c2", "plf-2006-pap-politique-des-territoires#p160-t485:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-politique-des-territoires", "documents": ["plf-2006-pap-politique-des-territoires"], "id": "f2bc422a6a4c7b0e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p162", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 1306760.0, "tableau": "p160-t485", "total": {"source": "plf-2006-pap-politique-des-territoires#p160-t485:r12c2", "valeur": 1311760.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t129"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t464"}
+{"controle": "en-tete-repete", "tableau": "p020-t174"}
+{"controle": "en-tete-repete", "tableau": "p021-t097"}
+{"controle": "en-tete-repete", "tableau": "p021-t275"}
+{"controle": "en-tete-repete", "tableau": "p022-t170"}
+{"controle": "en-tete-repete", "tableau": "p022-t692"}
+{"controle": "en-tete-repete", "tableau": "p023-t426"}
+{"controle": "en-tete-repete", "tableau": "p023-t563"}
+{"controle": "en-tete-repete", "tableau": "p024-t532"}
+{"controle": "en-tete-repete", "tableau": "p026-t122"}
+{"controle": "en-tete-repete", "tableau": "p034-t264"}
+{"controle": "en-tete-repete", "tableau": "p035-t241"}
+{"controle": "en-tete-repete", "tableau": "p040-t130"}
+{"controle": "en-tete-repete", "tableau": "p044-t244"}
+{"controle": "en-tete-repete", "tableau": "p044-t467"}
+{"controle": "en-tete-repete", "tableau": "p053-t712"}
+{"controle": "en-tete-repete", "tableau": "p054-t561"}
+{"controle": "en-tete-repete", "tableau": "p055-t107"}
+{"controle": "en-tete-repete", "tableau": "p056-t259"}
+{"controle": "en-tete-repete", "tableau": "p056-t631"}
+{"controle": "en-tete-repete", "tableau": "p057-t117"}
+{"controle": "en-tete-repete", "tableau": "p058-t536"}
+{"controle": "en-tete-repete", "tableau": "p059-t517"}
+{"controle": "en-tete-repete", "tableau": "p067-t125"}
+{"controle": "en-tete-repete", "tableau": "p069-t136"}
+{"controle": "en-tete-repete", "tableau": "p072-t244"}
+{"controle": "en-tete-repete", "tableau": "p072-t382"}
+{"controle": "en-tete-repete", "tableau": "p083-t240"}
+{"controle": "en-tete-repete", "tableau": "p084-t277"}
+{"controle": "en-tete-repete", "tableau": "p085-t241"}
+{"controle": "en-tete-repete", "tableau": "p087-t285"}
+{"controle": "en-tete-repete", "tableau": "p089-t130"}
+{"controle": "en-tete-repete", "tableau": "p092-t244"}
+{"controle": "en-tete-repete", "tableau": "p092-t400"}
+{"controle": "en-tete-repete", "tableau": "p108-t462"}
+{"controle": "en-tete-repete", "tableau": "p109-t443"}
+{"controle": "en-tete-repete", "tableau": "p117-t125"}
+{"controle": "en-tete-repete", "tableau": "p118-t241"}
+{"controle": "en-tete-repete", "tableau": "p120-t131"}
+{"controle": "en-tete-repete", "tableau": "p125-t130"}
+{"controle": "en-tete-repete", "tableau": "p128-t244"}
+{"controle": "en-tete-repete", "tableau": "p128-t416"}
+{"controle": "en-tete-repete", "tableau": "p146-t509"}
+{"controle": "en-tete-repete", "tableau": "p152-t368"}
+{"controle": "en-tete-repete", "tableau": "p153-t241"}
+{"controle": "en-tete-repete", "tableau": "p154-t396"}
+{"controle": "en-tete-repete", "tableau": "p157-t136"}
+{"controle": "en-tete-repete", "tableau": "p160-t244"}
+{"controle": "en-tete-repete", "tableau": "p160-t485"}
+{"controle": "en-tete-repete", "tableau": "p170-t250"}
+{"controle": "en-tete-repete", "tableau": "p170-t637"}
+{"controle": "en-tete-repete", "tableau": "p171-t411"}
+{"controle": "en-tete-repete", "tableau": "p172-t638"}
+{"controle": "en-tete-repete", "tableau": "p173-t413"}
+{"controle": "en-tete-repete", "tableau": "p187-t568"}
+{"controle": "montant-en-double", "tableau": "p087-t103"}
+{"controle": "montant-en-double", "tableau": "p121-t540"}
+{"controle": "somme-des-actions", "tableau": "p092-t244"}
+{"controle": "somme-des-actions", "tableau": "p092-t400"}
+{"controle": "somme-des-actions", "tableau": "p128-t244"}
+{"controle": "somme-des-actions", "tableau": "p128-t416"}
+{"controle": "somme-des-actions", "tableau": "p160-t244"}
+{"controle": "somme-des-actions", "tableau": "p160-t485"}

@@ -1,7 +1,39 @@
-{"cellule": "2 335 2 335", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "03f15fa7fa64fa65", "ligne": 1828, "tableau": "p070-t428"}
-{"cellule": "65 65", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "0d3d4a815d1db497", "ligne": 1830, "tableau": "p070-t428"}
-{"cellule": "50 50", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "48195206e0570743", "ligne": 1832, "tableau": "p070-t428"}
-{"cellule": "3 124 3 124", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "ee4dffff6ae95ed2", "ligne": 1838, "tableau": "p070-t428"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "1265aee1f8f0179a", "ligne": 2798, "page": 101, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "4a12ef1ff6096552", "ligne": 248, "texte": "### PRESSE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-medias", "documents": ["plf-2015-pap-medias"], "id": "9c8a4f8b547a2d62", "ligne": 2536, "texte": "### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
+{"controle": "chevron-seul", "tableau": "p029-t342"}
+{"controle": "chevron-seul", "tableau": "p030-t137"}
+{"controle": "chevron-seul", "tableau": "p099-t342"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p026-t254"}
+{"controle": "en-tete-repete", "tableau": "p026-t384"}
+{"controle": "en-tete-repete", "tableau": "p027-t255"}
+{"controle": "en-tete-repete", "tableau": "p027-t385"}
+{"controle": "en-tete-repete", "tableau": "p029-t342"}
+{"controle": "en-tete-repete", "tableau": "p030-t137"}
+{"controle": "en-tete-repete", "tableau": "p031-t221"}
+{"controle": "en-tete-repete", "tableau": "p032-t170"}
+{"controle": "en-tete-repete", "tableau": "p055-t254"}
+{"controle": "en-tete-repete", "tableau": "p055-t391"}
+{"controle": "en-tete-repete", "tableau": "p056-t255"}
+{"controle": "en-tete-repete", "tableau": "p056-t392"}
+{"controle": "en-tete-repete", "tableau": "p058-t221"}
+{"controle": "en-tete-repete", "tableau": "p063-t522"}
+{"controle": "en-tete-repete", "tableau": "p074-t410"}
+{"controle": "en-tete-repete", "tableau": "p074-t600"}
+{"controle": "en-tete-repete", "tableau": "p077-t602"}
+{"controle": "en-tete-repete", "tableau": "p078-t131"}
+{"controle": "en-tete-repete", "tableau": "p080-t537"}
+{"controle": "en-tete-repete", "tableau": "p081-t131"}
+{"controle": "en-tete-repete", "tableau": "p081-t339"}
+{"controle": "en-tete-repete", "tableau": "p083-t216"}
+{"controle": "en-tete-repete", "tableau": "p083-t406"}
+{"controle": "en-tete-repete", "tableau": "p084-t568"}
+{"controle": "en-tete-repete", "tableau": "p096-t254"}
+{"controle": "en-tete-repete", "tableau": "p096-t392"}
+{"controle": "en-tete-repete", "tableau": "p097-t255"}
+{"controle": "en-tete-repete", "tableau": "p097-t426"}
+{"controle": "en-tete-repete", "tableau": "p099-t342"}
+{"controle": "en-tete-repete", "tableau": "p100-t221"}
+{"controle": "montant-en-double", "tableau": "p070-t428"}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 91}

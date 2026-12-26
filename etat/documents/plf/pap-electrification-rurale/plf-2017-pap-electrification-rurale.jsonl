@@ -1,3 +1,2 @@
-{"cellule": "172 000 000 172 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-electrification-rurale", "documents": ["plf-2017-pap-electrification-rurale"], "id": "52ac3277051d3c1f", "ligne": 523, "tableau": "p023-t398"}
-{"cellule": "172 000 000 172 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-electrification-rurale", "documents": ["plf-2017-pap-electrification-rurale"], "id": "82d3099966851e07", "ligne": 523, "tableau": "p023-t398"}
-{"cellule": "369 600 000 189 409 697 146 642 520 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2017-pap-electrification-rurale", "documents": ["plf-2017-pap-electrification-rurale"], "id": "824962a05ae2809a", "ligne": 491, "tableau": "p022-t322"}
+{"controle": "montant-en-double", "tableau": "p023-t398"}
+{"controle": "plusieurs-montants", "tableau": "p022-t322"}

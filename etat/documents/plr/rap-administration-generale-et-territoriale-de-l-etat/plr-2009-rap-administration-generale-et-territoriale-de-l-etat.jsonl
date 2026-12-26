@@ -1,11 +1,42 @@
-{"cellule": "-259 873 -259 873", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "3e8c591097bcb765", "ligne": 5074, "tableau": "p144-t358"}
-{"cellule": "51 178 107 51 178 107", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "44c1311b0a226ac7", "ligne": 5080, "tableau": "p144-t358-x292"}
-{"cellule": "1 116 293 1 116 293", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "b7ba80922ceba0fd", "ligne": 2742, "tableau": "p082-t358"}
-{"cellule": "204 339 072 204 339 072", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "c187bdd512382ae4", "ligne": 5074, "tableau": "p144-t358"}
-{"cellule": "614 867 742 313 240 084", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "1fafc5c9ffa73fe5", "ligne": 5080, "tableau": "p144-t358-x292"}
-{"cellule": "617 579 823 315 952 165", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "458a7e1cf63c81c1", "ligne": 5074, "tableau": "p144-t358"}
-{"cellule": "563 689 635 262 061 977", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "557bbf8329395656", "ligne": 5080, "tableau": "p144-t358-x292"}
-{"cellule": "821 659 022 520 031 364", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "c603ec46ada4ddc9", "ligne": 5074, "tableau": "p144-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "2e5fb84f321a1946", "ligne": 1437, "tableau": "p046-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "dfffd267cfc60fdc", "ligne": 3760, "tableau": "p111-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-administration-generale-et-territoriale-de-l-etat", "documents": ["plr-2009-rap-administration-generale-et-territoriale-de-l-etat"], "id": "4179a10a15ce5969", "ligne": 2140, "texte": "### ADMINISTRATION TERRITORIALE : EXPÉRIMENTATIONS CHORUS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
+{"controle": "chevron-seul", "tableau": "p025-t369"}
+{"controle": "chevron-seul", "tableau": "p073-t369"}
+{"controle": "en-tete-repete", "tableau": "p010-t407"}
+{"controle": "en-tete-repete", "tableau": "p021-t254"}
+{"controle": "en-tete-repete", "tableau": "p021-t546"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p022-t509"}
+{"controle": "en-tete-repete", "tableau": "p023-t377"}
+{"controle": "en-tete-repete", "tableau": "p025-t369"}
+{"controle": "en-tete-repete", "tableau": "p029-t236"}
+{"controle": "en-tete-repete", "tableau": "p041-t716"}
+{"controle": "en-tete-repete", "tableau": "p057-t454"}
+{"controle": "en-tete-repete", "tableau": "p057-t627"}
+{"controle": "en-tete-repete", "tableau": "p069-t254"}
+{"controle": "en-tete-repete", "tableau": "p069-t546"}
+{"controle": "en-tete-repete", "tableau": "p070-t255"}
+{"controle": "en-tete-repete", "tableau": "p070-t509"}
+{"controle": "en-tete-repete", "tableau": "p071-t377"}
+{"controle": "en-tete-repete", "tableau": "p073-t369"}
+{"controle": "en-tete-repete", "tableau": "p075-t236"}
+{"controle": "en-tete-repete", "tableau": "p078-t458"}
+{"controle": "en-tete-repete", "tableau": "p099-t255"}
+{"controle": "en-tete-repete", "tableau": "p099-t493"}
+{"controle": "en-tete-repete", "tableau": "p100-t377"}
+{"controle": "en-tete-repete", "tableau": "p103-t236"}
+{"controle": "en-tete-repete", "tableau": "p109-t573"}
+{"controle": "en-tete-repete", "tableau": "p112-t586"}
+{"controle": "en-tete-repete", "tableau": "p127-t255"}
+{"controle": "en-tete-repete", "tableau": "p127-t511"}
+{"controle": "en-tete-repete", "tableau": "p128-t377"}
+{"controle": "en-tete-repete", "tableau": "p132-t236"}
+{"controle": "en-tete-repete", "tableau": "p140-t348"}
+{"controle": "en-tete-repete", "tableau": "p153-t400"}
+{"controle": "en-tete-repete", "tableau": "p153-t573"}
+{"controle": "montant-en-double", "tableau": "p082-t358"}
+{"controle": "montant-en-double", "tableau": "p144-t358"}
+{"controle": "montant-en-double", "tableau": "p144-t358-x292"}
+{"controle": "plusieurs-montants", "tableau": "p144-t358"}
+{"controle": "plusieurs-montants", "tableau": "p144-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p046-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p111-t184"}
+{"controle": "titre-ministre-colle", "page": 67}

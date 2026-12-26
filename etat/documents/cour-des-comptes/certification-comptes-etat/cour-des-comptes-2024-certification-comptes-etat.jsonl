@@ -1,1 +1,3 @@
-{"cellule": "503 622 19 774 480 115 126 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2024-certification-comptes-etat", "documents": ["cour-des-comptes-2024-certification-comptes-etat"], "id": "f90c4023657e2fec", "ligne": 895, "tableau": "p042-t309"}
+{"controle": "en-tete-repete", "tableau": "p042-t309"}
+{"controle": "en-tete-repete", "tableau": "p043-t176"}
+{"controle": "plusieurs-montants", "tableau": "p042-t309"}

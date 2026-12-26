@@ -1,8 +1,5 @@
-{"cellule": "Total des AE consommées 3 021 291 039 122 764 083 484", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "1fe33cb40f27038b", "ligne": 599, "tableau": "p020-t658"}
-{"cellule": "Total des CP consommés 279 3 333 709 460 133 988 264 654", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "700f9d97c3c62b39", "ligne": 529, "tableau": "p019-t410"}
-{"cellule": "Total des CP prévus en LFI 0 4 259 000 000 122 796 014 673", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "9125cf52b44688f7", "ligne": 525, "tableau": "p019-t410"}
-{"cellule": "Total des CP prévus en LFI 3 299 000 000 120 682 941 162", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "9547e75d8f347289", "ligne": 669, "tableau": "p022-t190"}
-{"cellule": "Total des AE prévues en LFI 0 4 259 000 000 122 796 014 673", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "b71b93867eb5c2db", "ligne": 454, "tableau": "p018-t244"}
-{"cellule": "Total des AE prévues en LFI 3 299 000 000 120 682 941 162", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "d525604645f7a4bc", "ligne": 598, "tableau": "p020-t658"}
-{"cellule": "Total des AE consommées 279 3 333 073 699 133 990 521 440", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "dd05b9bfaa42882e", "ligne": 458, "tableau": "p018-t244"}
-{"cellule": "Total des CP consommés 3 021 238 898 122 761 719 837", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-remboursements-et-degrevements", "documents": ["plr-2023-rap-remboursements-et-degrevements"], "id": "f2c716ef8c1d6594", "ligne": 670, "tableau": "p022-t190"}
+{"controle": "en-tete-repete", "tableau": "p030-t587"}
+{"controle": "plusieurs-montants", "tableau": "p018-t244"}
+{"controle": "plusieurs-montants", "tableau": "p019-t410"}
+{"controle": "plusieurs-montants", "tableau": "p020-t658"}
+{"controle": "plusieurs-montants", "tableau": "p022-t190"}

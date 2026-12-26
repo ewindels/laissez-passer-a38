@@ -1,5 +1,14 @@
-{"cellule": "65 65", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2027-pap-sport-jeunesse-et-vie-associative"], "id": "5c5c4085f5a5de7f", "ligne": 2047, "tableau": "p068-t172"}
-{"cellule": "73 73", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2027-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2027-pap-sport-jeunesse-et-vie-associative"], "id": "7c353e616952a9d3", "ligne": 3768, "tableau": "p127-t172"}
-{"cellule": "67 67", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2027-pap-sport-jeunesse-et-vie-associative"], "id": "8d61acbbadc4b0ff", "ligne": 2047, "tableau": "p068-t172"}
-{"cellule": "62 62", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2027-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2027-pap-sport-jeunesse-et-vie-associative"], "id": "e5f7144859e1f1bc", "ligne": 3768, "tableau": "p127-t172"}
-{"cellule": "112 300 000 149 043 650 144 843 650 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2027-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2027-pap-sport-jeunesse-et-vie-associative"], "id": "238e03fe58a2341a", "ligne": 3555, "tableau": "p120-t413"}
+{"controle": "en-tete-repete", "tableau": "p040-t151"}
+{"controle": "en-tete-repete", "tableau": "p044-t156"}
+{"controle": "en-tete-repete", "tableau": "p046-t375"}
+{"controle": "en-tete-repete", "tableau": "p047-t130"}
+{"controle": "en-tete-repete", "tableau": "p052-t172"}
+{"controle": "en-tete-repete", "tableau": "p056-t498"}
+{"controle": "en-tete-repete", "tableau": "p060-t406"}
+{"controle": "en-tete-repete", "tableau": "p088-t427"}
+{"controle": "en-tete-repete", "tableau": "p096-t497"}
+{"controle": "en-tete-repete", "tableau": "p102-t262"}
+{"controle": "en-tete-repete", "tableau": "p121-t213"}
+{"controle": "montant-en-double", "tableau": "p068-t172"}
+{"controle": "montant-en-double", "tableau": "p127-t172"}
+{"controle": "plusieurs-montants", "tableau": "p120-t413"}

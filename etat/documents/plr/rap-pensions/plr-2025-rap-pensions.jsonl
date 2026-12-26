@@ -1,12 +1,9 @@
-{"cellule": "505 813 499 499 614 854", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "00ca3383dfd3813e", "ligne": 2217, "tableau": "p072-t254"}
-{"cellule": "662 080 762 676 077 739", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "10d8c23ab88dc5cd", "ligne": 2218, "tableau": "p072-t254"}
-{"cellule": "Total des AE prévues en LFI 65 976 724 224 350 000 2 900 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "10de7d44d086f550", "ligne": 834, "tableau": "p034-t244"}
-{"cellule": "662 080 762 676 077 739", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "1223d2f169b029ac", "ligne": 2218, "tableau": "p072-t254"}
-{"cellule": "662 080 762 676 077 739", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "1abb020fddc4f2b9", "ligne": 2218, "tableau": "p072-t254"}
-{"cellule": "505 813 499 499 614 854", "colonne": 7, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "1afbb1c17c09c3ba", "ligne": 2217, "tableau": "p072-t254"}
-{"cellule": "Total des AE prévues en LFI 64 231 092 692 350 000 2 900 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "36ce106c134b7ac0", "ligne": 879, "tableau": "p035-t175"}
-{"cellule": "Total des CP prévus en LFI 64 231 092 692 350 000 2 900 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "59ca87c1990583f6", "ligne": 896, "tableau": "p035-t362"}
-{"cellule": "662 080 762 676 077 739", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "d7c52e524f88d5d6", "ligne": 2218, "tableau": "p072-t254"}
-{"cellule": "Total des CP prévus en LFI 65 976 724 224 350 000 2 900 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "d8a6f93f47a9cbe6", "ligne": 854, "tableau": "p034-t473"}
-{"cellule": "505 813 499 499 614 854", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "e4006d2da79427d0", "ligne": 2217, "tableau": "p072-t254"}
-{"cellule": "505 813 499 499 614 854", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2025-rap-pensions", "documents": ["plr-2025-rap-pensions"], "id": "fa44480156991bbf", "ligne": 2217, "tableau": "p072-t254"}
+{"controle": "en-tete-repete", "tableau": "p040-t446"}
+{"controle": "en-tete-repete", "tableau": "p040-t588"}
+{"controle": "en-tete-repete", "tableau": "p042-t675"}
+{"controle": "en-tete-repete", "tableau": "p043-t128"}
+{"controle": "plusieurs-montants", "tableau": "p034-t244"}
+{"controle": "plusieurs-montants", "tableau": "p034-t473"}
+{"controle": "plusieurs-montants", "tableau": "p035-t175"}
+{"controle": "plusieurs-montants", "tableau": "p035-t362"}
+{"controle": "plusieurs-montants", "tableau": "p072-t254"}

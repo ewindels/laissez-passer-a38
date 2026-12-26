@@ -1,7 +1,13 @@
-{"cellule": "29 344 131 29 344 131", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "05a22b387987514f", "ligne": 978, "tableau": "p040-t358-x292"}
-{"cellule": "61 875 837 61 875 837", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "2298fe57dd3a3b18", "ligne": 978, "tableau": "p040-t358-x292"}
-{"cellule": "32 531 706 32 531 706", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "2a713075105f3af4", "ligne": 978, "tableau": "p040-t358-x292"}
-{"cellule": "94 959 626 94 959 626", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "af35b6fe8274ff57", "ligne": 972, "tableau": "p040-t358"}
-{"cellule": "30 136 349 30 136 349", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "b89da2300f001448", "ligne": 972, "tableau": "p040-t358"}
-{"cellule": "64 823 276 64 823 276", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "fc19a95624494022", "ligne": 972, "tableau": "p040-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-developpement-agricole-et-rural", "documents": ["plr-2010-rap-developpement-agricole-et-rural"], "id": "828610c110584ca4", "ligne": 536, "tableau": "p025-t184"}
+{"controle": "chevron-seul", "tableau": "p020-t274"}
+{"controle": "chevron-seul", "tableau": "p035-t274"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t418"}
+{"controle": "en-tete-repete", "tableau": "p020-t274"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p033-t255"}
+{"controle": "en-tete-repete", "tableau": "p033-t418"}
+{"controle": "en-tete-repete", "tableau": "p035-t274"}
+{"controle": "en-tete-repete", "tableau": "p036-t236"}
+{"controle": "montant-en-double", "tableau": "p040-t358"}
+{"controle": "montant-en-double", "tableau": "p040-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t184"}

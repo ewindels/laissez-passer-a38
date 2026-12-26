@@ -1,32 +1,90 @@
-{"cellule": "10 10", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "3fb1e0cdf8c2c845", "ligne": 13771, "tableau": "p344-t370"}
-{"cellule": "10 10", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "b41c2d19d0adff7a", "ligne": 13771, "tableau": "p344-t370"}
-{"cellule": "Total des CP consommés 1 582 683 954 428 504 862 32 365 249", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "0136f708d9d2f4c7", "ligne": 17337, "tableau": "p433-t303"}
-{"cellule": "Total des CP prévus en LFI 337 333 954 352 674 543 2 476 908", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "074d8224ac279ea1", "ligne": 19495, "tableau": "p497-t432"}
-{"cellule": "Total des AE prévues en LFI 416 934 735 13 406 996 509 34 048 782 148 454 042 153 785 744", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "078647cde9533a9c", "ligne": 2404, "tableau": "p063-t466"}
-{"cellule": "Total des CP consommés 410 980 597 13 549 933 621 40 916 223 160 457 268 163 279 159", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "1673c3a168e0d39d", "ligne": 2437, "tableau": "p064-t136"}
-{"cellule": "Total des CP consommés 331 809 852 384 814 406 2 196 974", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "1c9225ed5a425508", "ligne": 19496, "tableau": "p497-t432"}
-{"cellule": "Total des CP prévus en LFI 1 597 898 971 101 025 600 30 196 204", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "29deeb0170835b09", "ligne": 17336, "tableau": "p433-t303"}
-{"cellule": "Total des CP ouverts 250 725 237 164 224 338 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "2ec40557865df25e", "ligne": 21716, "tableau": "p555-t467"}
-{"cellule": "Total des CP prévus en LFI 502 701 836 106 697 667 2 520 792 442 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "3c470a1ce2e24fb6", "ligne": 7688, "tableau": "p191-t503"}
-{"cellule": "Total des AE consommées 418 735 660 14 170 071 707 115 319 955 178 168 592 90 191 102", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "43ca86d64818494d", "ligne": 2339, "tableau": "p062-t244"}
-{"cellule": "101 367 089 104 587 022 85 143 686 85 398 191 16 223 403 19 188 831", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "468336d91e255b26", "ligne": 17839, "tableau": "p448-t657"}
-{"cellule": "Total des AE consommées 338 363 238 2 161 131 233 948 565 3 760 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "5ecf0724adaec4b5", "ligne": 19437, "tableau": "p496-t244"}
-{"cellule": "Total des AE prévues en LFI 5 843 207 359 0 1 760 920 947 136 118 916", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "7320c8d2984c2bfe", "ligne": 9805, "tableau": "p250-t175"}
-{"cellule": "Total des AE consommées 5 756 167 410 0 1 723 439 368 136 821 319", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "7a91ddee50594e81", "ligne": 9806, "tableau": "p250-t175"}
-{"cellule": "Total des CP prévus en LFI 416 934 735 13 406 996 509 41 917 082 148 454 042 198 535 444", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "7c351b9e52713a77", "ligne": 2436, "tableau": "p064-t136"}
-{"cellule": "Total des AE consommées 331 697 397 393 802 928 6 036 974", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "804d061bbdb36fb8", "ligne": 19479, "tableau": "p497-t244"}
-{"cellule": "Total des AE consommées 410 980 597 13 553 363 826 37 608 708 160 750 241 104 760 795", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "8583e339544e1431", "ligne": 2405, "tableau": "p063-t466"}
-{"cellule": "Total des AE ouvertes 250 725 237 254 418 003 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "8939be490f60344b", "ligne": 21698, "tableau": "p555-t244"}
-{"cellule": "Total des AE prévues en LFI 422 468 964 14 063 693 809 51 414 782 151 254 042 516 976 046", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "931378366c10b475", "ligne": 2335, "tableau": "p062-t244"}
-{"cellule": "Total des CP prévus en LFI 422 468 964 14 063 693 809 49 699 882 151 254 042 220 683 946", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "a5148041d72148b5", "ligne": 2367, "tableau": "p062-t620"}
-{"cellule": "Total des AE prévues en LFI 502 701 836 112 920 167 2 520 792 442 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "a94be5aa34e1ee3a", "ligne": 7666, "tableau": "p191-t244"}
-{"cellule": "Total des CP consommés 1 640 381 337 408 344 138 29 936 135", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "b8f4ed3840ec302d", "ligne": 17188, "tableau": "p430-t413"}
-{"cellule": "Total des AE prévues en LFI 337 333 954 275 769 400 6 476 908", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "bd1ce4ccfc09fbf3", "ligne": 19478, "tableau": "p497-t244"}
-{"cellule": "Total des CP prévus en LFI 1 659 606 475 109 000 000 32 223 403", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "ce67e559e5b87737", "ligne": 17184, "tableau": "p430-t413"}
-{"cellule": "Total des CP consommés 418 735 660 14 171 916 093 114 730 197 174 994 209 138 171 955", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "d5161bc91fb70c73", "ligne": 2371, "tableau": "p062-t620"}
-{"cellule": "101 367 089 104 587 022 85 143 686 85 398 191 16 223 403 19 188 831", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "e3ae6abd1ed4311b", "ligne": 17839, "tableau": "p448-t657"}
-{"cellule": "Total des AE consommées 479 758 289 1 722 371 2 381 157 291 102 342 951", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "e4fc52c2d7950f43", "ligne": 7716, "tableau": "p192-t245"}
-{"cellule": "Total des CP consommés 338 363 238 2 161 131 489 786 397 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "e71b294243b32724", "ligne": 19457, "tableau": "p496-t481"}
-{"cellule": "101 367 089 104 587 022 85 143 686 85 398 191 16 223 403 19 188 831", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "e79bd66a650cbde2", "ligne": 17839, "tableau": "p448-t657"}
-{"cellule": "Total des AE consommées 1 582 979 995 182 213 073 17 702 867", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "e859034718571a8b", "ligne": 17265, "tableau": "p432-t175"}
-{"cellule": "101 367 089 104 587 022 85 143 686 85 398 191 16 223 403 19 188 831", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2023-rap-recherche", "documents": ["plr-2023-rap-recherche"], "id": "fe5825b3f32cd450", "ligne": 17839, "tableau": "p448-t657"}
+{"controle": "chevron-seul", "tableau": "p288-t562"}
+{"controle": "chevron-seul", "tableau": "p289-t673"}
+{"controle": "chevron-seul", "tableau": "p537-t718"}
+{"controle": "chevron-seul", "tableau": "p541-t468"}
+{"controle": "chevron-seul", "tableau": "p543-t542"}
+{"controle": "chevron-seul", "tableau": "p545-t694"}
+{"controle": "chevron-seul", "tableau": "p547-t484"}
+{"controle": "en-tete-repete", "tableau": "p132-t491"}
+{"controle": "en-tete-repete", "tableau": "p133-t141"}
+{"controle": "en-tete-repete", "tableau": "p141-t413"}
+{"controle": "en-tete-repete", "tableau": "p142-t141"}
+{"controle": "en-tete-repete", "tableau": "p151-t425"}
+{"controle": "en-tete-repete", "tableau": "p152-t141"}
+{"controle": "en-tete-repete", "tableau": "p158-t439"}
+{"controle": "en-tete-repete", "tableau": "p159-t141"}
+{"controle": "en-tete-repete", "tableau": "p164-t229"}
+{"controle": "en-tete-repete", "tableau": "p164-t514"}
+{"controle": "en-tete-repete", "tableau": "p170-t229"}
+{"controle": "en-tete-repete", "tableau": "p170-t514"}
+{"controle": "en-tete-repete", "tableau": "p223-t214"}
+{"controle": "en-tete-repete", "tableau": "p223-t499"}
+{"controle": "en-tete-repete", "tableau": "p288-t562"}
+{"controle": "en-tete-repete", "tableau": "p295-t480"}
+{"controle": "en-tete-repete", "tableau": "p296-t141"}
+{"controle": "en-tete-repete", "tableau": "p301-t229"}
+{"controle": "en-tete-repete", "tableau": "p301-t514"}
+{"controle": "en-tete-repete", "tableau": "p307-t229"}
+{"controle": "en-tete-repete", "tableau": "p307-t514"}
+{"controle": "en-tete-repete", "tableau": "p315-t229"}
+{"controle": "en-tete-repete", "tableau": "p315-t514"}
+{"controle": "en-tete-repete", "tableau": "p319-t403"}
+{"controle": "en-tete-repete", "tableau": "p320-t141"}
+{"controle": "en-tete-repete", "tableau": "p327-t229"}
+{"controle": "en-tete-repete", "tableau": "p327-t514"}
+{"controle": "en-tete-repete", "tableau": "p332-t229"}
+{"controle": "en-tete-repete", "tableau": "p332-t514"}
+{"controle": "en-tete-repete", "tableau": "p337-t356"}
+{"controle": "en-tete-repete", "tableau": "p337-t641"}
+{"controle": "en-tete-repete", "tableau": "p341-t429"}
+{"controle": "en-tete-repete", "tableau": "p342-t141"}
+{"controle": "en-tete-repete", "tableau": "p347-t551"}
+{"controle": "en-tete-repete", "tableau": "p348-t141"}
+{"controle": "en-tete-repete", "tableau": "p356-t229"}
+{"controle": "en-tete-repete", "tableau": "p356-t514"}
+{"controle": "en-tete-repete", "tableau": "p361-t229"}
+{"controle": "en-tete-repete", "tableau": "p361-t514"}
+{"controle": "en-tete-repete", "tableau": "p366-t383"}
+{"controle": "en-tete-repete", "tableau": "p367-t141"}
+{"controle": "en-tete-repete", "tableau": "p370-t555"}
+{"controle": "en-tete-repete", "tableau": "p371-t141"}
+{"controle": "en-tete-repete", "tableau": "p376-t229"}
+{"controle": "en-tete-repete", "tableau": "p376-t514"}
+{"controle": "en-tete-repete", "tableau": "p408-t501"}
+{"controle": "en-tete-repete", "tableau": "p409-t141"}
+{"controle": "en-tete-repete", "tableau": "p448-t657"}
+{"controle": "en-tete-repete", "tableau": "p451-t270"}
+{"controle": "en-tete-repete", "tableau": "p454-t157"}
+{"controle": "en-tete-repete", "tableau": "p477-t219"}
+{"controle": "en-tete-repete", "tableau": "p477-t504"}
+{"controle": "en-tete-repete", "tableau": "p481-t554"}
+{"controle": "en-tete-repete", "tableau": "p482-t141"}
+{"controle": "en-tete-repete", "tableau": "p515-t214"}
+{"controle": "en-tete-repete", "tableau": "p515-t499"}
+{"controle": "en-tete-repete", "tableau": "p522-t229"}
+{"controle": "en-tete-repete", "tableau": "p522-t514"}
+{"controle": "en-tete-repete", "tableau": "p527-t229"}
+{"controle": "en-tete-repete", "tableau": "p527-t514"}
+{"controle": "en-tete-repete", "tableau": "p579-t229"}
+{"controle": "en-tete-repete", "tableau": "p579-t514"}
+{"controle": "en-tete-repete", "tableau": "p583-t539"}
+{"controle": "en-tete-repete", "tableau": "p584-t141"}
+{"controle": "montant-en-double", "tableau": "p344-t370"}
+{"controle": "plusieurs-montants", "tableau": "p062-t244"}
+{"controle": "plusieurs-montants", "tableau": "p062-t620"}
+{"controle": "plusieurs-montants", "tableau": "p063-t466"}
+{"controle": "plusieurs-montants", "tableau": "p064-t136"}
+{"controle": "plusieurs-montants", "tableau": "p191-t244"}
+{"controle": "plusieurs-montants", "tableau": "p191-t503"}
+{"controle": "plusieurs-montants", "tableau": "p192-t245"}
+{"controle": "plusieurs-montants", "tableau": "p250-t175"}
+{"controle": "plusieurs-montants", "tableau": "p430-t413"}
+{"controle": "plusieurs-montants", "tableau": "p432-t175"}
+{"controle": "plusieurs-montants", "tableau": "p433-t303"}
+{"controle": "plusieurs-montants", "tableau": "p448-t657"}
+{"controle": "plusieurs-montants", "tableau": "p496-t244"}
+{"controle": "plusieurs-montants", "tableau": "p496-t481"}
+{"controle": "plusieurs-montants", "tableau": "p497-t244"}
+{"controle": "plusieurs-montants", "tableau": "p497-t432"}
+{"controle": "plusieurs-montants", "tableau": "p555-t244"}
+{"controle": "plusieurs-montants", "tableau": "p555-t467"}

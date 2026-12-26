@@ -1,36 +1,30 @@
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "0033d96c83bb68eb", "ligne": 2595, "page": 88, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "0092b514d03703b3", "ligne": 1045, "page": 40, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "088473506f3e3c0a", "ligne": 2652, "page": 89, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "0f22df3f7fec1342", "ligne": 2005, "page": 74, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "14d58c017853be99", "ligne": 2064, "page": 75, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "236ad2d6d14c058e", "ligne": 935, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "28db350a56949ea0", "ligne": 3095, "page": 101, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "39a00a85c5d98c7c", "ligne": 615, "page": 30, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "73b9eb6b19e01c3d", "ligne": 3032, "page": 100, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "9ce5595db17e01fc", "ligne": 202, "page": 11, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "aba40143c49b21cd", "ligne": 2123, "page": 76, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "b0c9036eaab10c4d", "ligne": 1826, "page": 68, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "b6a54da98cea4bac", "ligne": 1158, "page": 42, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "b7f19dec63f4ae6b", "ligne": 1881, "page": 69, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "bc9f540dec993d56", "ligne": 2192, "page": 77, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "dd547ad561b8ab0b", "ligne": 988, "page": 39, "paragraphes": 10}
-{"cellule": "Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "056c3a7b12704f7c", "ligne": 4004, "tableau": "p131-t229"}
-{"cellule": "Services et Finance 420 818 419 212 416 110 410 285 404 912 398 473 388 899 384 133", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "1203d896120daba7", "ligne": 4418, "tableau": "p143-t224"}
-{"cellule": "La Poste 251 249 253 219 251 219 249 304 248 906 244 980 238 033 232 726", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "3097adaef0aa972b", "ligne": 4420, "tableau": "p143-t224"}
-{"cellule": "Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "35c067fab24f5f96", "ligne": 4004, "tableau": "p131-t229"}
-{"cellule": "2022 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "40e2804faa3dd765", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 13 764 ", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "4d2cecdaabb28bdb", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "Orange 155 202 151 556 150 711 146 768 142 150 139 698 136 430 137 094", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "5fffbdcd41f4198e", "ligne": 4421, "tableau": "p143-t224"}
-{"cellule": "2023 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "6265465aa32c5f34", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "Renault 124 849 181 344 183 002 179 565 170 158 156 466 105 812 105 497", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "6dee419bbe363a5d", "ligne": 4415, "tableau": "p143-t224"}
-{"cellule": "2018 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "7f1ae6faf4cc0871", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "2020 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "8c698e9eb0022e82", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "2021 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "8edc32582e1016d7", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "2019 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "a8da41230d11f925", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "Groupe SNCF 269 885 271 090 272 721 276 350 271 509 270 296 276 271 282 786", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "c0db2fc0c7a3a273", "ligne": 4427, "tableau": "p143-t224"}
-{"cellule": "2016 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "cf5949bf50ef1625", "ligne": 4408, "tableau": "p143-t224"}
-{"cellule": "Industrie 408 638 454 087 496 604 514 978 484 835 465 368 433 437 442 759", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "dadea8fd1b879f71", "ligne": 4411, "tableau": "p143-t224"}
-{"cellule": "Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "e329c5d68bcfbd2a", "ligne": 4004, "tableau": "p131-t229"}
-{"cellule": "Transports 417 858 433 189 440 054 445 113 431 848 427 022 441 178 455 747", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "e7ebe72b4e3b7caa", "ligne": 4423, "tableau": "p143-t224"}
-{"cellule": "Airbus 133 782 129 442 133 671 134 931 131 349 126 495 134 267 147 893", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "f6d21eb80e495de4", "ligne": 4412, "tableau": "p143-t224"}
-{"cellule": "2017 › Énergie 319 797 335 248 355 793 366 903 370 829 371 967 301 146 304 444 › Engie 152 175 151 480 158 505 170 475 173 398 171 754 96 116 96 816 › Eramet 12 777 12 590 12 705 13 097 13 129 13 373 ", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2025-jaune-etat-actionnaire", "documents": ["plf-2025-jaune-etat-actionnaire"], "id": "fc7d9a247a7a3445", "ligne": 4408, "tableau": "p143-t224"}
+{"controle": "chevron-seul", "tableau": "p043-t142"}
+{"controle": "chevron-seul", "tableau": "p113-t131"}
+{"controle": "chevron-seul", "tableau": "p115-t131"}
+{"controle": "chevron-seul", "tableau": "p116-t131"}
+{"controle": "chevron-seul", "tableau": "p118-t131"}
+{"controle": "chevron-seul", "tableau": "p121-t131"}
+{"controle": "chevron-seul", "tableau": "p122-t131"}
+{"controle": "chevron-seul", "tableau": "p133-t260"}
+{"controle": "en-tete-repete", "tableau": "p033-t288"}
+{"controle": "en-tete-repete", "tableau": "p131-t229"}
+{"controle": "en-tete-repete", "tableau": "p132-t125"}
+{"controle": "en-tete-repete", "tableau": "p140-t494"}
+{"controle": "nombres-isoles", "page": 100}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 68}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "nombres-isoles", "page": 76}
+{"controle": "nombres-isoles", "page": 77}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "plusieurs-montants", "tableau": "p131-t229"}
+{"controle": "plusieurs-montants", "tableau": "p143-t224"}

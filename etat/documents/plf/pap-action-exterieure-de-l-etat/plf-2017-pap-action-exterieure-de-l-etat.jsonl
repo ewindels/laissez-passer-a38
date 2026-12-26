@@ -1,10 +1,19 @@
-{"cellule": "396 113 143 396 113 143", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "147c57089526cd33", "ligne": 4154, "tableau": "p118-t318"}
-{"cellule": "75 575 658 75 575 658", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "341fe95d7f226b75", "ligne": 4180, "tableau": "p119-t164"}
-{"cellule": "75 575 658 75 575 658", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "7c6680d93ca81ade", "ligne": 4180, "tableau": "p119-t164"}
-{"cellule": "110 000 000 110 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "81745e759b1412c7", "ligne": 5753, "tableau": "p163-t710"}
-{"cellule": "124 343 243 124 343 243", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "84f5232176882c00", "ligne": 2435, "tableau": "p065-t684"}
-{"cellule": "396 113 143 396 113 143", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "a3b6a3a8ce4a06e1", "ligne": 4154, "tableau": "p118-t318"}
-{"cellule": "795 244 298 795 244 298", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "ad3a7927ef911e68", "ligne": 2178, "tableau": "p060-t377"}
-{"cellule": "795 244 298 795 244 298", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "c0eb7436528c292f", "ligne": 2178, "tableau": "p060-t377"}
-{"cellule": "119 205 279 119 205 279", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "e4db9522d377dcc4", "ligne": 2435, "tableau": "p065-t684"}
-{"cellule": "110 000 000 110 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-action-exterieure-de-l-etat", "documents": ["plf-2017-pap-action-exterieure-de-l-etat"], "id": "eb6505e5766fc51d", "ligne": 5753, "tableau": "p163-t710"}
+{"controle": "chevron-seul", "tableau": "p137-t434"}
+{"controle": "chevron-seul", "tableau": "p156-t140"}
+{"controle": "en-tete-repete", "tableau": "p044-t476"}
+{"controle": "en-tete-repete", "tableau": "p060-t194"}
+{"controle": "en-tete-repete", "tableau": "p102-t439"}
+{"controle": "en-tete-repete", "tableau": "p125-t168"}
+{"controle": "en-tete-repete", "tableau": "p125-t373"}
+{"controle": "en-tete-repete", "tableau": "p129-t302"}
+{"controle": "en-tete-repete", "tableau": "p129-t508"}
+{"controle": "en-tete-repete", "tableau": "p132-t368"}
+{"controle": "en-tete-repete", "tableau": "p132-t586"}
+{"controle": "en-tete-repete", "tableau": "p136-t437"}
+{"controle": "en-tete-repete", "tableau": "p136-t642"}
+{"controle": "en-tete-repete", "tableau": "p151-t153"}
+{"controle": "montant-en-double", "tableau": "p060-t377"}
+{"controle": "montant-en-double", "tableau": "p065-t684"}
+{"controle": "montant-en-double", "tableau": "p118-t318"}
+{"controle": "montant-en-double", "tableau": "p119-t164"}
+{"controle": "montant-en-double", "tableau": "p163-t710"}

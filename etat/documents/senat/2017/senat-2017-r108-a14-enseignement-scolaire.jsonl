@@ -1,17 +1,19 @@
-{"controle": "masse-salariale-en-texte", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "c6717589079d25a1", "ligne": 660, "texte": "Socle Exécution"}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "028cec54bd432d73", "ligne": 691, "page": 15, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "0a1bcfad5b017d4c", "ligne": 429, "page": 9, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "0cba845669bb27da", "ligne": 1557, "page": 39, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "0d4b33cf6dcef0ef", "ligne": 1695, "page": 42, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "2bee04b0f9cd18f4", "ligne": 1506, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "6180f2bb4a257466", "ligne": 644, "page": 14, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "6525f7d3991b9926", "ligne": 821, "page": 18, "paragraphes": 31}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "74abe9ae0b48fa74", "ligne": 1635, "page": 41, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "92bb898917086f95", "ligne": 923, "page": 19, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "db7c0024207b68b6", "ligne": 244, "page": 8, "paragraphes": 67}
-{"controle": "nombres-isoles", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "e3d2e02fc72dca63", "ligne": 515, "page": 11, "paragraphes": 15}
-{"cellule": "917 886 800 750 750 750 750", "colonne": 0, "controle": "plusieurs-montants", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "5e2a2706d6cc21fe", "ligne": 933, "tableau": "p019-t166"}
-{"cellule": "1 310 1 310 1 311 25% 26% 1 243 1 210 23% 1 176 1 137 24% 1 097 1 066 1 047 952 952 952 950 950 952", "colonne": 0, "controle": "plusieurs-montants", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "a6b8ae3e6a3839e0", "ligne": 831, "tableau": "p018-t124"}
-{"cellule": "846 846 838 817 806 806 806 806 794 652 574", "colonne": 0, "controle": "plusieurs-montants", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "b2b15d5be0bb9877", "ligne": 832, "tableau": "p018-t124"}
-{"controle": "tableau-une-colonne", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "28e3a8ded607bc0a", "ligne": 926, "tableau": "p019-t166"}
-{"controle": "tableau-une-colonne", "doc": "senat-2017-r108-a14-enseignement-scolaire", "documents": ["senat-2017-r108-a14-enseignement-scolaire"], "id": "9b64459492339528", "ligne": 826, "tableau": "p018-t124"}
+{"controle": "en-tete-repete", "tableau": "p021-t132"}
+{"controle": "en-tete-repete", "tableau": "p031-t132"}
+{"controle": "en-tete-repete", "tableau": "p043-t137"}
+{"controle": "masse-salariale-en-texte", "page": 14}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "nombres-isoles", "page": 18}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 8}
+{"controle": "nombres-isoles", "page": 9}
+{"controle": "plusieurs-montants", "tableau": "p018-t124"}
+{"controle": "plusieurs-montants", "tableau": "p019-t166"}
+{"controle": "tableau-une-colonne", "tableau": "p018-t124"}
+{"controle": "tableau-une-colonne", "tableau": "p019-t166"}

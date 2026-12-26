@@ -1,3 +1,6 @@
-{"cellule": "4 300 4 300", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2013-neb-recettes-fiscales", "documents": ["cour-des-comptes-2013-neb-recettes-fiscales"], "id": "55c210d8ef5696dd", "ligne": 1227, "tableau": "p047-t208"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2013-neb-recettes-fiscales", "documents": ["cour-des-comptes-2013-neb-recettes-fiscales"], "id": "6ca12533a63f0856", "ligne": 142, "page": 8, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2013-neb-recettes-fiscales", "documents": ["cour-des-comptes-2013-neb-recettes-fiscales"], "id": "8190c540310d7b65", "ligne": 292, "page": 14, "paragraphes": 7}
+{"controle": "chevron-seul", "tableau": "p020-t173"}
+{"controle": "chevron-seul", "tableau": "p039-t201"}
+{"controle": "en-tete-repete", "tableau": "p047-t208"}
+{"controle": "montant-en-double", "tableau": "p047-t208"}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 8}

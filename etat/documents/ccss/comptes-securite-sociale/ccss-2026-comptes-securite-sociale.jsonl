@@ -1,40 +1,72 @@
-{"cellule": "0,00 0,00", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "0f7b9fa57fb4a614", "ligne": 2166, "tableau": "p059-t112"}
-{"cellule": "10,60% 10,60%", "colonne": 4, "controle": "montant-en-double", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "7b9cca63203bb90e", "ligne": 2568, "tableau": "p067-t093"}
-{"cellule": "11,1% 11,1%", "colonne": 4, "controle": "montant-en-double", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "a4f9a9b02622a609", "ligne": 2574, "tableau": "p067-t093"}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "0104c9b8f41bf63a", "ligne": 8638, "page": 219, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "04ec4ca67d40b208", "ligne": 7592, "page": 201, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "07e8ff9a6d224daa", "ligne": 2152, "page": 59, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "091de60956607d52", "ligne": 5278, "page": 146, "paragraphes": 40}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "15cfac396046a63f", "ligne": 7503, "page": 199, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "278072a17db29f00", "ligne": 8769, "page": 223, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "503fe7b5fb552c27", "ligne": 5424, "page": 147, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "51340de15e6ccd96", "ligne": 436, "page": 16, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "565a1e1a76bf776b", "ligne": 1815, "page": 53, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "57e93d329bd685aa", "ligne": 1992, "page": 57, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "8c8932ac8b28f9cc", "ligne": 8538, "page": 217, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "8f3d6ecac1eb14f3", "ligne": 4002, "page": 111, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "ac6ce7af870baead", "ligne": 7135, "page": 193, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "b117256862ea4e24", "ligne": 7011, "page": 191, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "b929745a7d4847a9", "ligne": 1463, "page": 47, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "c25c4a419a0f1c73", "ligne": 1703, "page": 51, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "c569bfa3c5c24af9", "ligne": 4283, "page": 117, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "ca1e7c6ae6caffd1", "ligne": 5536, "page": 148, "paragraphes": 24}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "d173abb9260181b6", "ligne": 8875, "page": 225, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "d4f30e4b223e4aa3", "ligne": 6558, "page": 179, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "dae05f448ea242de", "ligne": 2767, "page": 71, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "e50ea70e80345cc3", "ligne": 6906, "page": 189, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "ee3f7e749d219cae", "ligne": 5651, "page": 150, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "faa4ca101d32c31c", "ligne": 7304, "page": 195, "paragraphes": 10}
-{"cellule": "147 448 151 399 146 766 144 036 145 605", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "24bfbef1a1d58be2", "ligne": 4517, "tableau": "p123-t082"}
-{"cellule": "288 512 287 929 261 528 582 2 458 741 39 1 677 1 2 369 816", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "43a93d016c71c3a4", "ligne": 999, "tableau": "p035-t093"}
-{"cellule": "Invalidité 2025 2026 (p) 2027 (p) 2024 2025 2026 (p) 2027 (p) 556 649 726 211 390 217 165 224 875 233 833 432 436 461 257 404 254 945 252 706 248 505 69 73 78 3 173 3 904 3 579 3 333 7 6 5 10 711 10 1", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "495f79f3e55f1e86", "ligne": 8165, "tableau": "p210-t601"}
-{"cellule": "304 243 49 480 6 946 238 674 128 196 12 941 97 537 - 1 460 12 226 17 732", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "734446dadeaededa", "ligne": 416, "tableau": "p015-t380"}
-{"cellule": "2024 1 860 1 545 1 078 11 424 32 316 124 81 110 6 291 3 906 864 411 382 259 3 84 9 5 14 1 050 821 1 2 386 46", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "89bc0114cb068676", "ligne": 2748, "tableau": "p071-t079"}
-{"cellule": "3 322 1 634 921 761 875 135 104 58 22 12 5 1 1", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "99e7f428bbd63eff", "ligne": 9074, "tableau": "p229-t563"}
-{"cellule": "› 4 146 4 100 4 154 4 408 4 414 0,1% 6,4% 1 912 1 976 1 117 1 013 1 087 1 077 1 075 -0,2% -3,8% 396 399 5 263 5 114 5 240 5 486 5 488 0,1% 4,3% 2 308 2 375 650 863 814 772 772 -0,1% 18,7% 209 236 5 91", "colonne": 0, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "9a414f3d43f74fc6", "ligne": 4443, "tableau": "p121-t099"}
-{"cellule": "123 810 180 658 141 700 38 959 9 258 3 443 37,2% 8 820 6 190 70,2% 438", "colonne": 4, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "ad8cfd663cfed92e", "ligne": 7471, "tableau": "p199-t080"}
-{"cellule": "85 306 89 147 84 782 81 777 82 752 33 669 33 704 33 433 33 626 33 785 13 245 13 165 13 180 13 058 13 311 15 112 15 258 15 234 15 400 15 551 116 125 137 175 206", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "b69e0bfee42608b7", "ligne": 4516, "tableau": "p123-t082"}
-{"cellule": "160 859 160 880 146 956 137 423 3 316 116 987 7 459 9 400 260 3 845 5 688 13 926 47 -72 393", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "c146b8e837a41a15", "ligne": 6487, "tableau": "p177-t079"}
-{"controle": "tableau-une-colonne", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "6972a22aae4c8e86", "ligne": 6863, "tableau": "p189-t085"}
-{"controle": "tableau-une-colonne", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "92f9d79991d955e7", "ligne": 7575, "tableau": "p201-t103"}
-{"controle": "tableau-une-colonne", "doc": "ccss-2026-comptes-securite-sociale", "documents": ["ccss-2026-comptes-securite-sociale"], "id": "e33e9829a9115e94", "ligne": 8708, "tableau": "p221-t076"}
+{"controle": "chevron-seul", "tableau": "p111-t246"}
+{"controle": "chevron-seul", "tableau": "p117-t083"}
+{"controle": "chevron-seul", "tableau": "p117-t486"}
+{"controle": "chevron-seul", "tableau": "p131-t478"}
+{"controle": "chevron-seul", "tableau": "p137-t520"}
+{"controle": "chevron-seul", "tableau": "p138-t323"}
+{"controle": "chevron-seul", "tableau": "p175-t076"}
+{"controle": "chevron-seul", "tableau": "p199-t576"}
+{"controle": "chevron-seul", "tableau": "p225-t486"}
+{"controle": "chevron-seul", "tableau": "p241-t443"}
+{"controle": "en-tete-repete", "tableau": "p057-t628"}
+{"controle": "en-tete-repete", "tableau": "p065-t087"}
+{"controle": "en-tete-repete", "tableau": "p115-t503"}
+{"controle": "en-tete-repete", "tableau": "p119-t084"}
+{"controle": "en-tete-repete", "tableau": "p131-t478"}
+{"controle": "en-tete-repete", "tableau": "p157-t454"}
+{"controle": "en-tete-repete", "tableau": "p175-t076"}
+{"controle": "en-tete-repete", "tableau": "p189-t220"}
+{"controle": "en-tete-repete", "tableau": "p191-t232"}
+{"controle": "en-tete-repete", "tableau": "p193-t220"}
+{"controle": "en-tete-repete", "tableau": "p195-t211"}
+{"controle": "en-tete-repete", "tableau": "p199-t265"}
+{"controle": "en-tete-repete", "tableau": "p199-t540"}
+{"controle": "en-tete-repete", "tableau": "p201-t268"}
+{"controle": "en-tete-repete", "tableau": "p202-t630"}
+{"controle": "en-tete-repete", "tableau": "p205-t508"}
+{"controle": "en-tete-repete", "tableau": "p207-t364"}
+{"controle": "en-tete-repete", "tableau": "p207-t595"}
+{"controle": "en-tete-repete", "tableau": "p209-t299"}
+{"controle": "en-tete-repete", "tableau": "p209-t535"}
+{"controle": "en-tete-repete", "tableau": "p223-t362"}
+{"controle": "en-tete-repete", "tableau": "p231-t085"}
+{"controle": "en-tete-repete", "tableau": "p235-t398"}
+{"controle": "en-tete-repete", "tableau": "p241-t443"}
+{"controle": "montant-en-double", "tableau": "p059-t112"}
+{"controle": "montant-en-double", "tableau": "p067-t093"}
+{"controle": "nombres-isoles", "page": 111}
+{"controle": "nombres-isoles", "page": 117}
+{"controle": "nombres-isoles", "page": 146}
+{"controle": "nombres-isoles", "page": 147}
+{"controle": "nombres-isoles", "page": 148}
+{"controle": "nombres-isoles", "page": 150}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 179}
+{"controle": "nombres-isoles", "page": 189}
+{"controle": "nombres-isoles", "page": 191}
+{"controle": "nombres-isoles", "page": 193}
+{"controle": "nombres-isoles", "page": 195}
+{"controle": "nombres-isoles", "page": 199}
+{"controle": "nombres-isoles", "page": 201}
+{"controle": "nombres-isoles", "page": 217}
+{"controle": "nombres-isoles", "page": 219}
+{"controle": "nombres-isoles", "page": 223}
+{"controle": "nombres-isoles", "page": 225}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 53}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 71}
+{"controle": "plusieurs-montants", "tableau": "p015-t380"}
+{"controle": "plusieurs-montants", "tableau": "p035-t093"}
+{"controle": "plusieurs-montants", "tableau": "p071-t079"}
+{"controle": "plusieurs-montants", "tableau": "p121-t099"}
+{"controle": "plusieurs-montants", "tableau": "p123-t082"}
+{"controle": "plusieurs-montants", "tableau": "p177-t079"}
+{"controle": "plusieurs-montants", "tableau": "p199-t080"}
+{"controle": "plusieurs-montants", "tableau": "p210-t601"}
+{"controle": "plusieurs-montants", "tableau": "p229-t563"}
+{"controle": "tableau-une-colonne", "tableau": "p189-t085"}
+{"controle": "tableau-une-colonne", "tableau": "p201-t103"}
+{"controle": "tableau-une-colonne", "tableau": "p221-t076"}

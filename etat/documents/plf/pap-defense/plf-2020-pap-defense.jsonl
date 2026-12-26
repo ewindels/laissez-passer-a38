@@ -1,6 +1,12 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "906f1b9689f47fa1", "ligne": 8730, "texte": "Socle Exécution 2019 retraitée 11 607,12 Prévision Exécution 2019 hors CAS Pensions 12 214,37 Impact des mesures de transfert et de périmètre 2019-2020 -13,39 Débasage de dépenses au profil atypique :"}
-{"cellule": "10 007 016 397 8 570 767 921 685 224 763 6 645 62 9 360 1 239 91 3 798 142 612 411 1 293 636 065", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "433cd6f07fb927bb", "ligne": 8712, "tableau": "p246-t238"}
-{"cellule": "9 907 476 955 8 454 869 344 707 884 544 6 525 3 67 559 1 221 6 17 241 146 716 541 1 305 891 070", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "443ece9d906b32e5", "ligne": 8712, "tableau": "p246-t238"}
-{"cellule": "› 08.47 – Assurer la mobilité - Hélicoptère NH 46 161 807 376 647 492 787 328 90", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "80db060f43ff4fb1", "ligne": 11691, "tableau": "p328-t164"}
-{"cellule": "20 551 944 766 12 097 075 422 258 633 544", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "9ed35462c7db6363", "ligne": 8714, "tableau": "p246-t238"}
-{"cellule": "20 659 130 456 12 088 362 535 249 482 467", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-defense", "documents": ["plf-2020-pap-defense"], "id": "beb70ae57e232612", "ligne": 8714, "tableau": "p246-t238"}
+{"controle": "chevron-seul", "tableau": "p031-t214"}
+{"controle": "chevron-seul", "tableau": "p099-t256"}
+{"controle": "chevron-seul", "tableau": "p261-t214"}
+{"controle": "chevron-seul", "tableau": "p343-t256"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p093-t425"}
+{"controle": "en-tete-repete", "tableau": "p233-t425"}
+{"controle": "en-tete-repete", "tableau": "p234-t150"}
+{"controle": "en-tete-repete", "tableau": "p234-t335"}
+{"controle": "masse-salariale-en-texte", "page": 247}
+{"controle": "plusieurs-montants", "tableau": "p246-t238"}
+{"controle": "plusieurs-montants", "tableau": "p328-t164"}

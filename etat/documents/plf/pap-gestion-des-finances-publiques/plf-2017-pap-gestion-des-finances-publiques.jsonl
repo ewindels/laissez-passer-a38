@@ -1,1 +1,13 @@
-{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2017-pap-gestion-des-finances-publiques", "documents": ["plf-2017-pap-gestion-des-finances-publiques"], "id": "d0133cfdb4474f10", "ligne": 6159, "tableau": "p162-t462"}
+{"controle": "en-tete-repete", "tableau": "p046-t564"}
+{"controle": "en-tete-repete", "tableau": "p048-t476"}
+{"controle": "en-tete-repete", "tableau": "p105-t490"}
+{"controle": "en-tete-repete", "tableau": "p113-t256"}
+{"controle": "en-tete-repete", "tableau": "p159-t164"}
+{"controle": "en-tete-repete", "tableau": "p161-t140"}
+{"controle": "en-tete-repete", "tableau": "p172-t209"}
+{"controle": "en-tete-repete", "tableau": "p204-t376"}
+{"controle": "en-tete-repete", "tableau": "p218-t326"}
+{"controle": "en-tete-repete", "tableau": "p218-t532"}
+{"controle": "en-tete-repete", "tableau": "p222-t168"}
+{"controle": "en-tete-repete", "tableau": "p222-t373"}
+{"controle": "montant-en-double", "tableau": "p162-t462"}

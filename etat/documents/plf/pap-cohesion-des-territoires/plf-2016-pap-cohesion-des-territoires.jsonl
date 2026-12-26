@@ -1,2 +1,9 @@
-{"cellule": "218 332 385 218 332 385", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-cohesion-des-territoires", "documents": ["plf-2016-pap-cohesion-des-territoires"], "id": "58bf5a52899e5a29", "ligne": 4052, "tableau": "p141-t286"}
-{"cellule": "220 824 071 220 824 071", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-cohesion-des-territoires", "documents": ["plf-2016-pap-cohesion-des-territoires"], "id": "944d1e95c93e14be", "ligne": 4052, "tableau": "p141-t286"}
+{"controle": "en-tete-repete", "tableau": "p119-t202"}
+{"controle": "en-tete-repete", "tableau": "p123-t504"}
+{"controle": "en-tete-repete", "tableau": "p124-t130"}
+{"controle": "en-tete-repete", "tableau": "p127-t168"}
+{"controle": "en-tete-repete", "tableau": "p127-t354"}
+{"controle": "en-tete-repete", "tableau": "p129-t168"}
+{"controle": "en-tete-repete", "tableau": "p129-t354"}
+{"controle": "en-tete-repete", "tableau": "p139-t288"}
+{"controle": "montant-en-double", "tableau": "p141-t286"}

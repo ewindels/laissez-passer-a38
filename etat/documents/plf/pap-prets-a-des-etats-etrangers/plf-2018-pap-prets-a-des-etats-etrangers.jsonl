@@ -1,4 +1,4 @@
-{"cellule": "900 000 000 900 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-prets-a-des-etats-etrangers", "documents": ["plf-2018-pap-prets-a-des-etats-etrangers"], "id": "3ed2a4cffba1f955", "ligne": 509, "tableau": "p023-t632"}
-{"cellule": "453 100 000 453 100 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-pap-prets-a-des-etats-etrangers", "documents": ["plf-2018-pap-prets-a-des-etats-etrangers"], "id": "79bf8a80db4db5f2", "ligne": 509, "tableau": "p023-t632"}
-{"cellule": "268 450 000 268 450 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-prets-a-des-etats-etrangers", "documents": ["plf-2018-pap-prets-a-des-etats-etrangers"], "id": "b02aeea694b34499", "ligne": 814, "tableau": "p034-t472"}
-{"cellule": "268 450 000 268 450 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-pap-prets-a-des-etats-etrangers", "documents": ["plf-2018-pap-prets-a-des-etats-etrangers"], "id": "e2b22cd29809a0e0", "ligne": 814, "tableau": "p034-t472"}
+{"controle": "en-tete-repete", "tableau": "p023-t632"}
+{"controle": "en-tete-repete", "tableau": "p034-t472"}
+{"controle": "montant-en-double", "tableau": "p023-t632"}
+{"controle": "montant-en-double", "tableau": "p034-t472"}

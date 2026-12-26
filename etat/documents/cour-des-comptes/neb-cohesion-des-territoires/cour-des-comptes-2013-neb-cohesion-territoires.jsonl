@@ -1,4 +1,2 @@
-{"cellule": "0,01 0,01", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2013-neb-cohesion-territoires", "documents": ["cour-des-comptes-2013-neb-cohesion-territoires"], "id": "1d172ad62655ec64", "ligne": 174, "tableau": "p009-t193"}
-{"cellule": "0,01 0,01", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2013-neb-cohesion-territoires", "documents": ["cour-des-comptes-2013-neb-cohesion-territoires"], "id": "629cfa52ef2d829f", "ligne": 181, "tableau": "p009-t193"}
-{"cellule": "-15,00 -15,00", "colonne": 4, "controle": "montant-en-double", "doc": "cour-des-comptes-2013-neb-cohesion-territoires", "documents": ["cour-des-comptes-2013-neb-cohesion-territoires"], "id": "8afad1ccf5ac7af3", "ligne": 174, "tableau": "p009-t193"}
-{"cellule": "-816,13 -816,13", "colonne": 5, "controle": "montant-en-double", "doc": "cour-des-comptes-2013-neb-cohesion-territoires", "documents": ["cour-des-comptes-2013-neb-cohesion-territoires"], "id": "d616ab8f4f4e2893", "ligne": 174, "tableau": "p009-t193"}
+{"controle": "chevron-seul", "tableau": "p021-t267"}
+{"controle": "montant-en-double", "tableau": "p009-t193"}

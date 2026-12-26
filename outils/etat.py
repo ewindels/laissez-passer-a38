@@ -1,8 +1,8 @@
 """Vérifie la forme de l'état du corpus (`etat/`, voir son README).
 
 L'état est écrit par l'atelier (`a38md.etat`). Le vérificateur ne recalcule pas l'état : il vérifie que chaque
-ligne se lit, que les anomalies d'un fichier sont triées et uniques, et qu'un fichier d'anomalies répond à un
-document.
+ligne se lit et ne porte que son détecteur et son lieu, que les anomalies d'un fichier sont triées et uniques,
+et qu'un fichier d'anomalies répond à un document.
 """
 
 import json
@@ -40,14 +40,14 @@ def verifier():
             es.append(
                 "un fichier d'anomalies répond à un document (même chemin, en .jsonl)"
             )
-        cles = []
+        textes = []
         for n, a in _lignes(f, es):
-            if not all(isinstance(a.get(c), str) for c in ("id", "controle")):
-                es.append(f"ligne {n} : il faut id et controle")
-            else:
-                cles.append((a["controle"], a["id"]))
-        if cles != sorted(cles) or len(set(cles)) != len(cles):
-            es.append("les anomalies sont triées par contrôle et par id, sans doublon")
+            lieux = [c for c in ("tableau", "page", "tableaux") if c in a]
+            if not isinstance(a.get("controle"), str) or len(lieux) != 1 or set(a) - {"controle", "tag", *lieux}:
+                es.append(f"ligne {n} : controle et un seul lieu (tableau, page ou tableaux), rien d'autre que tag")
+            textes.append(json.dumps(a, ensure_ascii=False, sort_keys=True))
+        if textes != sorted(set(textes)):
+            es.append("les anomalies sont triées, sans doublon")
         if es:
             erreurs[f"etat/documents/{rel}"] = es
     return erreurs

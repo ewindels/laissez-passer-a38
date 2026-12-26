@@ -1,6 +1,58 @@
-{"cellule": "13 13", "colonne": 6, "controle": "montant-en-double", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "3e93a0c806380245", "ligne": 3297, "tableau": "p097-t587"}
-{"cellule": "19 19", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "ed6d80f10cd7ab15", "ligne": 3297, "tableau": "p097-t587"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "2afe10fea7d164b9", "ligne": 2122, "page": 66, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "aee9a538c65ec30b", "ligne": 6924, "page": 196, "paragraphes": 5}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "9e646df52731c988", "ligne": 4537, "texte": "### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-economie", "documents": ["plr-2013-rap-economie"], "id": "c2a98bcdeff51003", "ligne": 5947, "texte": "### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p043-t372"}
+{"controle": "chevron-seul", "tableau": "p052-t350"}
+{"controle": "chevron-seul", "tableau": "p061-t493"}
+{"controle": "chevron-seul", "tableau": "p097-t587"}
+{"controle": "chevron-seul", "tableau": "p121-t174"}
+{"controle": "chevron-seul", "tableau": "p152-t373"}
+{"controle": "chevron-seul", "tableau": "p186-t256"}
+{"controle": "chevron-seul", "tableau": "p192-t504"}
+{"controle": "en-tete-repete", "tableau": "p034-t254"}
+{"controle": "en-tete-repete", "tableau": "p035-t254"}
+{"controle": "en-tete-repete", "tableau": "p036-t255"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p038-t377"}
+{"controle": "en-tete-repete", "tableau": "p043-t372"}
+{"controle": "en-tete-repete", "tableau": "p052-t350"}
+{"controle": "en-tete-repete", "tableau": "p054-t221"}
+{"controle": "en-tete-repete", "tableau": "p059-t575"}
+{"controle": "en-tete-repete", "tableau": "p061-t161"}
+{"controle": "en-tete-repete", "tableau": "p101-t155"}
+{"controle": "en-tete-repete", "tableau": "p101-t346"}
+{"controle": "en-tete-repete", "tableau": "p104-t166"}
+{"controle": "en-tete-repete", "tableau": "p104-t357"}
+{"controle": "en-tete-repete", "tableau": "p106-t155"}
+{"controle": "en-tete-repete", "tableau": "p106-t346"}
+{"controle": "en-tete-repete", "tableau": "p107-t174"}
+{"controle": "en-tete-repete", "tableau": "p108-t361"}
+{"controle": "en-tete-repete", "tableau": "p108-t552"}
+{"controle": "en-tete-repete", "tableau": "p110-t350"}
+{"controle": "en-tete-repete", "tableau": "p110-t541"}
+{"controle": "en-tete-repete", "tableau": "p112-t630"}
+{"controle": "en-tete-repete", "tableau": "p113-t144"}
+{"controle": "en-tete-repete", "tableau": "p114-t482"}
+{"controle": "en-tete-repete", "tableau": "p114-t673"}
+{"controle": "en-tete-repete", "tableau": "p117-t177"}
+{"controle": "en-tete-repete", "tableau": "p117-t368"}
+{"controle": "en-tete-repete", "tableau": "p120-t384"}
+{"controle": "en-tete-repete", "tableau": "p120-t576"}
+{"controle": "en-tete-repete", "tableau": "p121-t174"}
+{"controle": "en-tete-repete", "tableau": "p122-t337"}
+{"controle": "en-tete-repete", "tableau": "p122-t528"}
+{"controle": "en-tete-repete", "tableau": "p141-t255"}
+{"controle": "en-tete-repete", "tableau": "p141-t488"}
+{"controle": "en-tete-repete", "tableau": "p142-t377"}
+{"controle": "en-tete-repete", "tableau": "p151-t327"}
+{"controle": "en-tete-repete", "tableau": "p151-t685"}
+{"controle": "en-tete-repete", "tableau": "p180-t254"}
+{"controle": "en-tete-repete", "tableau": "p180-t509"}
+{"controle": "en-tete-repete", "tableau": "p181-t255"}
+{"controle": "en-tete-repete", "tableau": "p181-t464"}
+{"controle": "en-tete-repete", "tableau": "p182-t377"}
+{"controle": "en-tete-repete", "tableau": "p186-t256"}
+{"controle": "en-tete-repete", "tableau": "p191-t135"}
+{"controle": "en-tete-repete", "tableau": "p191-t554"}
+{"controle": "montant-en-double", "tableau": "p097-t587"}
+{"controle": "nombres-isoles", "page": 196}
+{"controle": "nombres-isoles", "page": 66}
+{"controle": "titre-ministre-colle", "page": 131}
+{"controle": "titre-ministre-colle", "page": 169}

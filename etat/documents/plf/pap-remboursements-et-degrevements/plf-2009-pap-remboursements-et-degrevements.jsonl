@@ -1,8 +1,18 @@
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "0aafe1d46eb3910c", "ligne": 1233, "page": 53, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "331813e3b166086f", "ligne": 600, "page": 31, "paragraphes": 40}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "a264e5d1ebb874cc", "ligne": 397, "page": 23, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "db9ae4de824a651d", "ligne": 792, "page": 34, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "f6f9a7bf9928cd10", "ligne": 740, "page": 33, "paragraphes": 9}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "66585b40dd5f5084", "ligne": 555, "tableau": "p029-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "2050f80b7cf1f2cd", "ligne": 852, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-remboursements-et-degrevements", "documents": ["plf-2009-pap-remboursements-et-degrevements"], "id": "dc2550caf7647674", "ligne": 137, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "en-tete-repete", "tableau": "p008-t242"}
+{"controle": "en-tete-repete", "tableau": "p013-t254"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t254"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p049-t221"}
+{"controle": "en-tete-repete", "tableau": "p050-t125"}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 53}
+{"controle": "suivi-cp-en-grille", "tableau": "p029-t173"}
+{"controle": "titre-ministre-colle", "page": 11}
+{"controle": "titre-ministre-colle", "page": 37}

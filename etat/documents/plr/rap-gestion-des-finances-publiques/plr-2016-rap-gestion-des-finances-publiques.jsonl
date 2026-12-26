@@ -1,3 +1,11 @@
-{"controle": "nombres-isoles", "doc": "plr-2016-rap-gestion-des-finances-publiques", "documents": ["plr-2016-rap-gestion-des-finances-publiques"], "id": "c204e0e4cff95119", "ligne": 1852, "page": 57, "paragraphes": 6}
-{"cellule": "484 012 397 072 208 175 341 591 52,43 %", "colonne": 8, "controle": "plusieurs-montants", "doc": "plr-2016-rap-gestion-des-finances-publiques", "documents": ["plr-2016-rap-gestion-des-finances-publiques"], "id": "492245178f674177", "ligne": 4941, "tableau": "p127-t182"}
-{"cellule": "484 012 397 072 208 175 341 591 52,43 %", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2016-rap-gestion-des-finances-publiques", "documents": ["plr-2016-rap-gestion-des-finances-publiques"], "id": "950d46ca663d57e5", "ligne": 4941, "tableau": "p127-t182"}
+{"controle": "chevron-seul", "tableau": "p164-t609"}
+{"controle": "en-tete-repete", "tableau": "p058-t150"}
+{"controle": "en-tete-repete", "tableau": "p127-t182"}
+{"controle": "en-tete-repete", "tableau": "p168-t355"}
+{"controle": "en-tete-repete", "tableau": "p176-t182"}
+{"controle": "en-tete-repete", "tableau": "p249-t154"}
+{"controle": "en-tete-repete", "tableau": "p249-t368"}
+{"controle": "en-tete-repete", "tableau": "p253-t154"}
+{"controle": "en-tete-repete", "tableau": "p253-t368"}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "plusieurs-montants", "tableau": "p127-t182"}

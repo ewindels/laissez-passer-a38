@@ -1,9 +1,12 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "11082c3c2604c65e", "ligne": 574, "page": 28, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "1cee9d1420cc87be", "ligne": 678, "page": 31, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "380f96e769b9e715", "ligne": 477, "page": 25, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "52acedd254b6b131", "ligne": 361, "page": 19, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "532cbaf2bbaea648", "ligne": 1118, "page": 49, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "9dfae7ccf4fe5af6", "ligne": 176, "page": 11, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "e9158f902720257a", "ligne": 1487, "page": 66, "paragraphes": 8}
-{"cellule": "› 40 54 40 641 630 630 491 476 461 461", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "5d0de94c631b12cb", "ligne": 370, "tableau": "p019-t428"}
-{"cellule": "578 881 17 462 831 796 611 187 79 50 56 43", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2018-neb-defense", "documents": ["cour-des-comptes-2018-neb-defense"], "id": "ddabb3d6de92690c", "ligne": 369, "tableau": "p019-t428"}
+{"controle": "chevron-seul", "tableau": "p026-t245"}
+{"controle": "chevron-seul", "tableau": "p053-t206"}
+{"controle": "en-tete-repete", "tableau": "p018-t218"}
+{"controle": "en-tete-repete", "tableau": "p026-t245"}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "nombres-isoles", "page": 66}
+{"controle": "plusieurs-montants", "tableau": "p019-t428"}

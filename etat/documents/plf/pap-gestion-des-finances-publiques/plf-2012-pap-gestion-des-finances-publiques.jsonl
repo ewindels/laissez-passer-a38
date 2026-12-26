@@ -1,10 +1,63 @@
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "078d20afb2e5200f", "ligne": 5739, "page": 177, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "3945f03637ac4378", "ligne": 1499, "page": 61, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "4d8c460b8c1d080e", "ligne": 9575, "page": 286, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "dd0a877be40a3ae4", "ligne": 8044, "page": 243, "paragraphes": 5}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "0670a304bab5dbec", "ligne": 6459, "tableau": "p196-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "1c0c32489135ab06", "ligne": 2025, "tableau": "p072-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "343f91dfde994e79", "ligne": 8560, "tableau": "p255-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "5c8fe594aca60d9d", "ligne": 10510, "tableau": "p319-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "978525de7e611347", "ligne": 4610, "tableau": "p140-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-gestion-des-finances-publiques", "documents": ["plf-2012-pap-gestion-des-finances-publiques"], "id": "f7590e632780d1ef", "ligne": 9721, "tableau": "p291-t173"}
+{"controle": "chevron-seul", "tableau": "p208-t113"}
+{"controle": "chevron-seul", "tableau": "p220-t128"}
+{"controle": "en-tete-repete", "tableau": "p017-t244"}
+{"controle": "en-tete-repete", "tableau": "p028-t254"}
+{"controle": "en-tete-repete", "tableau": "p028-t509"}
+{"controle": "en-tete-repete", "tableau": "p029-t255"}
+{"controle": "en-tete-repete", "tableau": "p029-t509"}
+{"controle": "en-tete-repete", "tableau": "p031-t342"}
+{"controle": "en-tete-repete", "tableau": "p032-t236"}
+{"controle": "en-tete-repete", "tableau": "p062-t221"}
+{"controle": "en-tete-repete", "tableau": "p064-t664"}
+{"controle": "en-tete-repete", "tableau": "p065-t462"}
+{"controle": "en-tete-repete", "tableau": "p108-t254"}
+{"controle": "en-tete-repete", "tableau": "p108-t475"}
+{"controle": "en-tete-repete", "tableau": "p109-t255"}
+{"controle": "en-tete-repete", "tableau": "p109-t475"}
+{"controle": "en-tete-repete", "tableau": "p111-t236"}
+{"controle": "en-tete-repete", "tableau": "p129-t221"}
+{"controle": "en-tete-repete", "tableau": "p131-t633"}
+{"controle": "en-tete-repete", "tableau": "p163-t254"}
+{"controle": "en-tete-repete", "tableau": "p163-t455"}
+{"controle": "en-tete-repete", "tableau": "p164-t255"}
+{"controle": "en-tete-repete", "tableau": "p164-t463"}
+{"controle": "en-tete-repete", "tableau": "p166-t236"}
+{"controle": "en-tete-repete", "tableau": "p187-t221"}
+{"controle": "en-tete-repete", "tableau": "p190-t240"}
+{"controle": "en-tete-repete", "tableau": "p194-t339"}
+{"controle": "en-tete-repete", "tableau": "p220-t128"}
+{"controle": "en-tete-repete", "tableau": "p221-t254"}
+{"controle": "en-tete-repete", "tableau": "p221-t499"}
+{"controle": "en-tete-repete", "tableau": "p222-t255"}
+{"controle": "en-tete-repete", "tableau": "p222-t499"}
+{"controle": "en-tete-repete", "tableau": "p224-t236"}
+{"controle": "en-tete-repete", "tableau": "p242-t221"}
+{"controle": "en-tete-repete", "tableau": "p245-t135"}
+{"controle": "en-tete-repete", "tableau": "p245-t679"}
+{"controle": "en-tete-repete", "tableau": "p260-t394"}
+{"controle": "en-tete-repete", "tableau": "p279-t254"}
+{"controle": "en-tete-repete", "tableau": "p279-t446"}
+{"controle": "en-tete-repete", "tableau": "p280-t255"}
+{"controle": "en-tete-repete", "tableau": "p280-t372"}
+{"controle": "en-tete-repete", "tableau": "p282-t236"}
+{"controle": "en-tete-repete", "tableau": "p290-t221"}
+{"controle": "en-tete-repete", "tableau": "p305-t254"}
+{"controle": "en-tete-repete", "tableau": "p305-t384"}
+{"controle": "en-tete-repete", "tableau": "p306-t255"}
+{"controle": "en-tete-repete", "tableau": "p306-t385"}
+{"controle": "en-tete-repete", "tableau": "p308-t236"}
+{"controle": "en-tete-repete", "tableau": "p318-t221"}
+{"controle": "en-tete-repete", "tableau": "p328-t216"}
+{"controle": "en-tete-repete", "tableau": "p328-t406"}
+{"controle": "en-tete-repete", "tableau": "p330-t384"}
+{"controle": "en-tete-repete", "tableau": "p330-t574"}
+{"controle": "nombres-isoles", "page": 177}
+{"controle": "nombres-isoles", "page": 243}
+{"controle": "nombres-isoles", "page": 286}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "suivi-cp-en-grille", "tableau": "p072-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p140-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p196-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p255-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p291-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p319-t173"}

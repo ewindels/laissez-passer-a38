@@ -1,2 +1,3 @@
-{"cellule": "2010 › LFI Physique AE CP › 547 547 199 199 360 000 1 185 1 185 › 360 000 1 931 1 931 › 166 166 50 000 92 92", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2014-neb-travail", "documents": ["cour-des-comptes-2014-neb-travail"], "id": "3b78f8ecae408dd7", "ligne": 1174, "tableau": "p045-t203"}
-{"cellule": "2010 › Réalisé Physique AE CP › 786 786 173 173 374 667 1 878 1 878 › 374 667 2 837 2 837 › 96 96 113 495 440 440", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2014-neb-travail", "documents": ["cour-des-comptes-2014-neb-travail"], "id": "71b9f5bd26fa6fbe", "ligne": 1174, "tableau": "p045-t203"}
+{"controle": "en-tete-repete", "tableau": "p002-t423"}
+{"controle": "en-tete-repete", "tableau": "p027-t558"}
+{"controle": "plusieurs-montants", "tableau": "p045-t203"}

@@ -1,8 +1,35 @@
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "fc838212925b9d56", "ligne": 2443, "page": 106, "paragraphes": 25}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "1d146552f30fbec4", "ligne": 942, "tableau": "p046-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "50317737db690ad1", "ligne": 1202, "tableau": "p060-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "85d4ca019d57a7d6", "ligne": 574, "tableau": "p029-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "8f25fbd43cbfc8f1", "ligne": 1763, "tableau": "p081-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "25f29aa25aed8b19", "ligne": 261, "texte": "### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "2dec15a127c2dac9", "ligne": 735, "texte": "### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2010-pap-relations-avec-les-collectivites-territoriales"], "id": "fff007eacb6740c4", "ligne": 1039, "texte": "### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES"}
+{"controle": "chevron-seul", "tableau": "p106-t249"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t400"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t401"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t254"}
+{"controle": "en-tete-repete", "tableau": "p039-t400"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t401"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p045-t221"}
+{"controle": "en-tete-repete", "tableau": "p053-t254"}
+{"controle": "en-tete-repete", "tableau": "p053-t380"}
+{"controle": "en-tete-repete", "tableau": "p054-t255"}
+{"controle": "en-tete-repete", "tableau": "p054-t380"}
+{"controle": "en-tete-repete", "tableau": "p059-t221"}
+{"controle": "en-tete-repete", "tableau": "p067-t254"}
+{"controle": "en-tete-repete", "tableau": "p067-t434"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t434"}
+{"controle": "en-tete-repete", "tableau": "p070-t342"}
+{"controle": "en-tete-repete", "tableau": "p071-t236"}
+{"controle": "en-tete-repete", "tableau": "p079-t221"}
+{"controle": "nombres-isoles", "page": 106}
+{"controle": "suivi-cp-en-grille", "tableau": "p029-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p046-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p060-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p081-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 37}
+{"controle": "titre-ministre-colle", "page": 51}

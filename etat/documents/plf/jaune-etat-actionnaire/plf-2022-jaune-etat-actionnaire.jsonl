@@ -1,21 +1,18 @@
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "32a010140883a17c", "ligne": 1460, "page": 45, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "bd07586d93fac121", "ligne": 173, "page": 11, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "c248b3f28eb685ce", "ligne": 1396, "page": 44, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "e2aac5b15e412586", "ligne": 974, "page": 33, "paragraphes": 9}
-{"cellule": "Airbus 133 782 129 442 133 671 134 931 131 349", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "1a93573289a55978", "ligne": 4197, "tableau": "p130-t240"}
-{"cellule": "Rémunération attribuée en 2021 Part variable (montant Total Fixe maximal (montant versé en maximal) 2022) 350 000 100 000 450 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "212191bb965cd689", "ligne": 3788, "tableau": "p120-t270"}
-{"cellule": "Transports 417 858 433 189 440 054 445 113 431 848", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "2571ec1329a2a9b1", "ligne": 4208, "tableau": "p130-t240"}
-{"cellule": "2016 › Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "25c1853a90b34739", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "La Poste 251 249 253 219 251 219 249 304 248 906", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "33f3c48ea68156bb", "ligne": 4205, "tableau": "p130-t240"}
-{"cellule": "Renault 124 849 181 344 183 002 179 565 170 158", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "47d7ce92e8c58848", "ligne": 4200, "tableau": "p130-t240"}
-{"cellule": "Rémunération attribuée en 2021 Part variable (montant Total Fixe maximal (montant versé en maximal) 2022) 350 000 100 000 450 000", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "5acfee2ee77abbaa", "ligne": 3788, "tableau": "p120-t270"}
-{"cellule": "2019 › Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "6c6f00e465951046", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "Orange 155 202 151 556 150 711 146 768 142 150", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "77842c6844e46411", "ligne": 4206, "tableau": "p130-t240"}
-{"cellule": "2017 › Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "92eef4ba669c85ab", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "Groupe SNCF 269 885 271 090 272 721 276 350 271 509", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "9b84cde454a73c09", "ligne": 4212, "tableau": "p130-t240"}
-{"cellule": "Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "c0e49a80ef5f697e", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "Industrie 408 638 454 087 496 604 514 978 484 835", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "da07f65a11d3f3bd", "ligne": 4196, "tableau": "p130-t240"}
-{"cellule": "2020 › Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "df02678fa55eb8c9", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "Services et Finance 420 818 419 212 416 110 410 285 404 912", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "ecbaee68d5879852", "ligne": 4203, "tableau": "p130-t240"}
-{"cellule": "2018 › Énergie 319 797 335 248 355 793 366 903 370 829 › Engie 152 175 151 480 158 505 170 475 173 398 › Eramet 12 777 12 590 12 705 13 097 13 129 › EDF 154 845 152 033 165 790 164 727 165 200", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "ecf63377a5cab07b", "ligne": 4191, "tableau": "p130-t240"}
-{"cellule": "Rémunération attribuée en 2021 Part variable (montant Total Fixe maximal (montant versé en maximal) 2022) 350 000 100 000 450 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-etat-actionnaire", "documents": ["plf-2022-jaune-etat-actionnaire"], "id": "f52d02ec2bb47cb5", "ligne": 3788, "tableau": "p120-t270"}
+{"controle": "chevron-seul", "tableau": "p011-t258"}
+{"controle": "chevron-seul", "tableau": "p104-t133"}
+{"controle": "chevron-seul", "tableau": "p105-t133"}
+{"controle": "chevron-seul", "tableau": "p108-t133"}
+{"controle": "chevron-seul", "tableau": "p122-t294"}
+{"controle": "chevron-seul", "tableau": "p123-t126"}
+{"controle": "en-tete-repete", "tableau": "p034-t273"}
+{"controle": "en-tete-repete", "tableau": "p116-t266"}
+{"controle": "en-tete-repete", "tableau": "p117-t126"}
+{"controle": "en-tete-repete", "tableau": "p120-t270"}
+{"controle": "en-tete-repete", "tableau": "p121-t270"}
+{"controle": "en-tete-repete", "tableau": "p127-t600"}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "plusieurs-montants", "tableau": "p120-t270"}
+{"controle": "plusieurs-montants", "tableau": "p130-t240"}

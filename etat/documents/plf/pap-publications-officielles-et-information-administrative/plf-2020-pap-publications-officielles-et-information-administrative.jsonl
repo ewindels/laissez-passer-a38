@@ -1,2 +1,12 @@
-{"cellule": "3 977 098 3 977 098", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2020-pap-publications-officielles-et-information-administrative", "documents": ["plf-2020-pap-publications-officielles-et-information-administrative"], "id": "15cdbef31254b97b", "ligne": 1541, "tableau": "p048-t375"}
-{"cellule": "4 477 098 4 477 098", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2020-pap-publications-officielles-et-information-administrative", "documents": ["plf-2020-pap-publications-officielles-et-information-administrative"], "id": "5a997b41c7a76c71", "ligne": 1541, "tableau": "p048-t375"}
+{"controle": "en-tete-repete", "tableau": "p016-t233"}
+{"controle": "en-tete-repete", "tableau": "p026-t207"}
+{"controle": "en-tete-repete", "tableau": "p026-t515"}
+{"controle": "en-tete-repete", "tableau": "p029-t236"}
+{"controle": "en-tete-repete", "tableau": "p030-t179"}
+{"controle": "en-tete-repete", "tableau": "p043-t207"}
+{"controle": "en-tete-repete", "tableau": "p043-t515"}
+{"controle": "en-tete-repete", "tableau": "p046-t606"}
+{"controle": "en-tete-repete", "tableau": "p051-t236"}
+{"controle": "en-tete-repete", "tableau": "p053-t679"}
+{"controle": "en-tete-repete", "tableau": "p054-t391"}
+{"controle": "montant-en-double", "tableau": "p048-t375"}

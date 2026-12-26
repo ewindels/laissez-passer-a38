@@ -1,9 +1,7 @@
-{"cellule": "76 76", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "89f78eed2b0b141d", "ligne": 286, "tableau": "p014-t407"}
-{"cellule": "34 34", "colonne": 5, "controle": "montant-en-double", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "9498f5ac4851a2ad", "ligne": 286, "tableau": "p014-t407"}
-{"cellule": "75 75", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "a8dd4aaa83d96037", "ligne": 286, "tableau": "p014-t407"}
-{"cellule": "57 57", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "ae91e7bfa64963ea", "ligne": 286, "tableau": "p014-t407"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "10207d6a925d2760", "ligne": 217, "page": 13, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "2349665d97a0a3e1", "ligne": 295, "page": 14, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "61bccb1b9551e29b", "ligne": 187, "page": 12, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "e0a2a7b33c011585", "ligne": 321, "page": 15, "paragraphes": 8}
-{"cellule": "424 424 424 424 424 335 334 333 324 324 314", "colonne": 6, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2023-neb-credits-non-repartis", "documents": ["cour-des-comptes-2023-neb-credits-non-repartis"], "id": "e561af7ed70e1c19", "ligne": 284, "tableau": "p014-t407"}
+{"controle": "en-tete-repete", "tableau": "p011-t357"}
+{"controle": "montant-en-double", "tableau": "p014-t407"}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "plusieurs-montants", "tableau": "p014-t407"}

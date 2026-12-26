@@ -1,46 +1,99 @@
-{"cellule": "1,33 1,33", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "146a45f3c7713124", "ligne": 4728, "tableau": "p112-t492"}
-{"cellule": "-1 202 -1 202", "colonne": 3, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "2a5d49d8c3b9902e", "ligne": 10575, "tableau": "p241-t406"}
-{"cellule": "1,41 1,41", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "36429d07c04e1eec", "ligne": 4729, "tableau": "p112-t492"}
-{"cellule": "1,25 1,25", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3755649ce5b97cd4", "ligne": 4727, "tableau": "p112-t492"}
-{"cellule": "1 204 1 204", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "80f7077cff9b23d4", "ligne": 4905, "tableau": "p116-t375"}
-{"cellule": "-3 229 -3 229", "colonne": 4, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "92409409e26cc7e7", "ligne": 10578, "tableau": "p241-t406"}
-{"cellule": "-2 962 -2 962", "colonne": 3, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "ee8cdfe90b44eaa5", "ligne": 10574, "tableau": "p241-t406"}
-{"cellule": "91 91", "colonne": 3, "controle": "montant-en-double", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "f6dad1e5374c0a2e", "ligne": 10577, "tableau": "p241-t406"}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "030ed7ffe8595c34", "ligne": 1009, "page": 27, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "1b9e6464660c741c", "ligne": 3379, "page": 75, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "30e8abf5d4b19c03", "ligne": 1460, "page": 39, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "339524260dca7015", "ligne": 10996, "page": 255, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3544399335c892f0", "ligne": 671, "page": 19, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3718217646d55fff", "ligne": 1077, "page": 29, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "38bea1a250e44d3b", "ligne": 4923, "page": 116, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "39f2420498c7c1d5", "ligne": 5356, "page": 123, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3b3c3310a85ec880", "ligne": 410, "page": 12, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3bfae55e9d039058", "ligne": 7498, "page": 175, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "3f00416f04d699b0", "ligne": 2863, "page": 65, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "4394f091494b5e00", "ligne": 9819, "page": 223, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "4764f6b1c8fb20ce", "ligne": 3263, "page": 73, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "5ec5d694507d0489", "ligne": 6459, "page": 149, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "5f0bb570a5894d50", "ligne": 801, "page": 22, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "6d7f7beccaf78212", "ligne": 5551, "page": 126, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "76bf44c54877fb57", "ligne": 1945, "page": 47, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "7be1e7ffd26f39c6", "ligne": 5755, "page": 131, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "887425b8c017e39c", "ligne": 922, "page": 25, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "8c11b158846e4a64", "ligne": 9402, "page": 215, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "8e52be56859c1d5d", "ligne": 11509, "page": 271, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "a061524b2f7478ad", "ligne": 8798, "page": 203, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "a264cecbdbd82acb", "ligne": 5848, "page": 133, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "a7e1fb5b702bd8bf", "ligne": 5936, "page": 135, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "a8286aeebb9a7c38", "ligne": 5617, "page": 127, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "b44cec2b4a58021e", "ligne": 869, "page": 24, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "cd334b08ea2414b6", "ligne": 4540, "page": 105, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "d33c85ea9680b47f", "ligne": 5245, "page": 121, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "d45e68fe42cc0669", "ligne": 5104, "page": 119, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "d50749cf8708d483", "ligne": 2122, "page": 51, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "dd19970e6029bb93", "ligne": 732, "page": 20, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "de70189a6d718226", "ligne": 9588, "page": 219, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "eb2057016b6a75f6", "ligne": 10331, "page": 235, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "fd554fbc8177c089", "ligne": 1747, "page": 43, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "fe6be95ab7b3b8de", "ligne": 4259, "page": 99, "paragraphes": 17}
-{"cellule": "589 3 776 1 233 5 588 3 233 2 355 281 161 119 425", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "474a8b40ff14ebbb", "ligne": 4242, "tableau": "p099-t100"}
-{"cellule": "482 567 994 239 384 447", "colonne": 2, "controle": "plusieurs-montants", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "a8e0251d3bee691d", "ligne": 3167, "tableau": "p069-t077"}
-{"cellule": "480 566 943 237 383 447", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2019-comptes-securite-sociale", "documents": ["ccss-2019-comptes-securite-sociale"], "id": "c1aa96c68f4be79d", "ligne": 3167, "tableau": "p069-t077"}
+{"controle": "chevron-seul", "tableau": "p117-t594"}
+{"controle": "chevron-seul", "tableau": "p237-t070"}
+{"controle": "chevron-seul", "tableau": "p274-t077"}
+{"controle": "chevron-seul", "tableau": "p305-t541"}
+{"controle": "en-tete-repete", "tableau": "p016-t149"}
+{"controle": "en-tete-repete", "tableau": "p021-t054"}
+{"controle": "en-tete-repete", "tableau": "p023-t129"}
+{"controle": "en-tete-repete", "tableau": "p026-t225"}
+{"controle": "en-tete-repete", "tableau": "p039-t080"}
+{"controle": "en-tete-repete", "tableau": "p055-t474"}
+{"controle": "en-tete-repete", "tableau": "p057-t093"}
+{"controle": "en-tete-repete", "tableau": "p059-t070"}
+{"controle": "en-tete-repete", "tableau": "p073-t619"}
+{"controle": "en-tete-repete", "tableau": "p075-t077"}
+{"controle": "en-tete-repete", "tableau": "p083-t081"}
+{"controle": "en-tete-repete", "tableau": "p087-t070"}
+{"controle": "en-tete-repete", "tableau": "p095-t054"}
+{"controle": "en-tete-repete", "tableau": "p104-t196"}
+{"controle": "en-tete-repete", "tableau": "p112-t492"}
+{"controle": "en-tete-repete", "tableau": "p117-t594"}
+{"controle": "en-tete-repete", "tableau": "p119-t572"}
+{"controle": "en-tete-repete", "tableau": "p122-t193"}
+{"controle": "en-tete-repete", "tableau": "p145-t331"}
+{"controle": "en-tete-repete", "tableau": "p151-t077"}
+{"controle": "en-tete-repete", "tableau": "p153-t097"}
+{"controle": "en-tete-repete", "tableau": "p157-t093"}
+{"controle": "en-tete-repete", "tableau": "p171-t077"}
+{"controle": "en-tete-repete", "tableau": "p175-t298"}
+{"controle": "en-tete-repete", "tableau": "p177-t431"}
+{"controle": "en-tete-repete", "tableau": "p179-t358"}
+{"controle": "en-tete-repete", "tableau": "p181-t367"}
+{"controle": "en-tete-repete", "tableau": "p189-t077"}
+{"controle": "en-tete-repete", "tableau": "p192-t341"}
+{"controle": "en-tete-repete", "tableau": "p195-t077"}
+{"controle": "en-tete-repete", "tableau": "p203-t077"}
+{"controle": "en-tete-repete", "tableau": "p205-t077"}
+{"controle": "en-tete-repete", "tableau": "p205-t658"}
+{"controle": "en-tete-repete", "tableau": "p207-t077"}
+{"controle": "en-tete-repete", "tableau": "p207-t427"}
+{"controle": "en-tete-repete", "tableau": "p207-t588"}
+{"controle": "en-tete-repete", "tableau": "p209-t474"}
+{"controle": "en-tete-repete", "tableau": "p211-t077"}
+{"controle": "en-tete-repete", "tableau": "p213-t077"}
+{"controle": "en-tete-repete", "tableau": "p217-t410"}
+{"controle": "en-tete-repete", "tableau": "p219-t343"}
+{"controle": "en-tete-repete", "tableau": "p221-t324"}
+{"controle": "en-tete-repete", "tableau": "p224-t586"}
+{"controle": "en-tete-repete", "tableau": "p227-t079"}
+{"controle": "en-tete-repete", "tableau": "p227-t227"}
+{"controle": "en-tete-repete", "tableau": "p227-t406"}
+{"controle": "en-tete-repete", "tableau": "p227-t596"}
+{"controle": "en-tete-repete", "tableau": "p229-t077"}
+{"controle": "en-tete-repete", "tableau": "p231-t080"}
+{"controle": "en-tete-repete", "tableau": "p237-t070"}
+{"controle": "en-tete-repete", "tableau": "p241-t406"}
+{"controle": "en-tete-repete", "tableau": "p273-t498"}
+{"controle": "en-tete-repete", "tableau": "p274-t077"}
+{"controle": "en-tete-repete", "tableau": "p285-t456"}
+{"controle": "en-tete-repete", "tableau": "p297-t077"}
+{"controle": "montant-en-double", "tableau": "p112-t492"}
+{"controle": "montant-en-double", "tableau": "p116-t375"}
+{"controle": "montant-en-double", "tableau": "p241-t406"}
+{"controle": "nombres-isoles", "page": 105}
+{"controle": "nombres-isoles", "page": 116}
+{"controle": "nombres-isoles", "page": 119}
+{"controle": "nombres-isoles", "page": 121}
+{"controle": "nombres-isoles", "page": 123}
+{"controle": "nombres-isoles", "page": 126}
+{"controle": "nombres-isoles", "page": 127}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 131}
+{"controle": "nombres-isoles", "page": 133}
+{"controle": "nombres-isoles", "page": 135}
+{"controle": "nombres-isoles", "page": 149}
+{"controle": "nombres-isoles", "page": 175}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 203}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 215}
+{"controle": "nombres-isoles", "page": 219}
+{"controle": "nombres-isoles", "page": 223}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 235}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 255}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 271}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 65}
+{"controle": "nombres-isoles", "page": 73}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "nombres-isoles", "page": 99}
+{"controle": "plusieurs-montants", "tableau": "p069-t077"}
+{"controle": "plusieurs-montants", "tableau": "p099-t100"}

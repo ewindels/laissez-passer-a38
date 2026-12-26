@@ -1,14 +1,17 @@
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "2622d1cb0dbd684d", "ligne": 1196, "page": 39, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "2d62c798701c6701", "ligne": 1605, "page": 52, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "2f7884115ffc49c3", "ligne": 1127, "page": 37, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "6b45925576433d3c", "ligne": 1978, "page": 61, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "a079763fe2ad413b", "ligne": 2357, "page": 67, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "a2dbe4553a1b3212", "ligne": 1039, "page": 34, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "c042e0121cdd152a", "ligne": 2609, "page": 77, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "cb675507a25f3c98", "ligne": 2037, "page": 63, "paragraphes": 92}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "cc041e1d364e666e", "ligne": 745, "page": 28, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "dc4580ab758281a9", "ligne": 1789, "page": 57, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "e424d4855804b3ce", "ligne": 1527, "page": 51, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "f9f762605cda157e", "ligne": 911, "page": 33, "paragraphes": 39}
-{"controle": "nombres-isoles", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "fd7ed360a84fa6f6", "ligne": 827, "page": 29, "paragraphes": 3}
-{"controle": "tableau-une-colonne", "doc": "cpo-2023-fiscalite-logement-rp4", "documents": ["cpo-2023-fiscalite-logement-rp4"], "id": "255c5a69e83f74aa", "ligne": 3712, "tableau": "p118-t097"}
+{"controle": "chevron-seul", "tableau": "p017-t457"}
+{"controle": "chevron-seul", "tableau": "p057-t110"}
+{"controle": "chevron-seul", "tableau": "p067-t224"}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "nombres-isoles", "page": 63}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 77}
+{"controle": "tableau-une-colonne", "tableau": "p118-t097"}

@@ -1,5 +1,21 @@
-{"cellule": "-5 063 114 -5 063 114", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2018-rap-cohesion-des-territoires", "documents": ["plr-2018-rap-cohesion-des-territoires"], "id": "023f7373d160cf5c", "ligne": 5361, "tableau": "p165-t480"}
-{"cellule": "-5 063 114 -5 063 114", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2018-rap-cohesion-des-territoires", "documents": ["plr-2018-rap-cohesion-des-territoires"], "id": "3d9b2d745de6887b", "ligne": 5361, "tableau": "p165-t480"}
-{"cellule": "Action 01 › AE CP › 14 582 998 19 132 750 173 705 193 156 14 409 293 18 939 594", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-cohesion-des-territoires", "documents": ["plr-2018-rap-cohesion-des-territoires"], "id": "102ecdffaf236d33", "ligne": 5355, "tableau": "p165-t480"}
-{"cellule": "Total › AE CP › 14 582 998 19 132 750 173 705 193 156 14 409 293 18 939 594", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2018-rap-cohesion-des-territoires", "documents": ["plr-2018-rap-cohesion-des-territoires"], "id": "187d37015825f467", "ligne": 5355, "tableau": "p165-t480"}
-{"cellule": "121 031 868 108 472 232", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2018-rap-cohesion-des-territoires", "documents": ["plr-2018-rap-cohesion-des-territoires"], "id": "aa249bbcf68a613c", "ligne": 5357, "tableau": "p165-t480"}
+{"controle": "chevron-seul", "tableau": "p065-t161"}
+{"controle": "en-tete-repete", "tableau": "p130-t330"}
+{"controle": "en-tete-repete", "tableau": "p130-t544"}
+{"controle": "en-tete-repete", "tableau": "p135-t155"}
+{"controle": "en-tete-repete", "tableau": "p135-t368"}
+{"controle": "en-tete-repete", "tableau": "p138-t231"}
+{"controle": "en-tete-repete", "tableau": "p138-t444"}
+{"controle": "en-tete-repete", "tableau": "p142-t476"}
+{"controle": "en-tete-repete", "tableau": "p143-t131"}
+{"controle": "en-tete-repete", "tableau": "p166-t114"}
+{"controle": "en-tete-repete", "tableau": "p170-t577"}
+{"controle": "en-tete-repete", "tableau": "p215-t661"}
+{"controle": "en-tete-repete", "tableau": "p217-t621"}
+{"controle": "en-tete-repete", "tableau": "p220-t291"}
+{"controle": "en-tete-repete", "tableau": "p223-t133"}
+{"controle": "en-tete-repete", "tableau": "p224-t646"}
+{"controle": "en-tete-repete", "tableau": "p226-t656"}
+{"controle": "en-tete-repete", "tableau": "p277-t438"}
+{"controle": "en-tete-repete", "tableau": "p277-t652"}
+{"controle": "montant-en-double", "tableau": "p165-t480"}
+{"controle": "plusieurs-montants", "tableau": "p165-t480"}

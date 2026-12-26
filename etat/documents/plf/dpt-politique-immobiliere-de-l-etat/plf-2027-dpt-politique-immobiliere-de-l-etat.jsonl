@@ -1,2 +1,16 @@
-{"controle": "nombres-isoles", "doc": "plf-2027-dpt-politique-immobiliere-de-l-etat", "documents": ["plf-2027-dpt-politique-immobiliere-de-l-etat"], "id": "45929ccd78f5954d", "ligne": 5843, "page": 157, "paragraphes": 12}
-{"cellule": "256 737 958 228 463 815 2 275 646 679 Infrastructure Local d’activité Logement Terrain", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2027-dpt-politique-immobiliere-de-l-etat", "documents": ["plf-2027-dpt-politique-immobiliere-de-l-etat"], "id": "ba55cbb17bb620f8", "ligne": 5547, "tableau": "p150-t119"}
+{"controle": "chevron-seul", "tableau": "p016-t127"}
+{"controle": "chevron-seul", "tableau": "p237-t113"}
+{"controle": "chevron-seul", "tableau": "p238-t581"}
+{"controle": "chevron-seul", "tableau": "p296-t580"}
+{"controle": "en-tete-repete", "tableau": "p012-t192"}
+{"controle": "en-tete-repete", "tableau": "p013-t606"}
+{"controle": "en-tete-repete", "tableau": "p017-t179"}
+{"controle": "en-tete-repete", "tableau": "p019-t114"}
+{"controle": "en-tete-repete", "tableau": "p027-t372"}
+{"controle": "en-tete-repete", "tableau": "p046-t417"}
+{"controle": "en-tete-repete", "tableau": "p116-t113"}
+{"controle": "en-tete-repete", "tableau": "p150-t119"}
+{"controle": "en-tete-repete", "tableau": "p222-t596"}
+{"controle": "en-tete-repete", "tableau": "p296-t580"}
+{"controle": "nombres-isoles", "page": 157}
+{"controle": "plusieurs-montants", "tableau": "p150-t119"}

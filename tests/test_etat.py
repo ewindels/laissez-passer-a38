@@ -28,12 +28,13 @@ class TestEtat(unittest.TestCase):
         self.assertEqual(etat.verifier(), {})
 
     def test_refus(self):
-        a = '{"controle": "contradiction", "id": "a"}\n'
-        b = '{"controle": "contradiction", "id": "b"}\n'
+        a = '{"controle": "montant-en-double", "tableau": "p001-t001"}\n'
+        b = '{"controle": "nombres-isoles", "page": 3}\n'
         self.assertEqual(self.erreurs(a + b), "")
         self.assertIn("triées", self.erreurs(b + a))
         self.assertIn("triées", self.erreurs(a + a))
-        self.assertIn("il faut", self.erreurs('{"id": "a"}\n'))
+        self.assertIn("un seul lieu", self.erreurs('{"controle": "x"}\n'))
+        self.assertIn("un seul lieu", self.erreurs('{"controle": "x", "page": 1, "exemple": "y"}\n'))
         self.assertIn("illisible", self.erreurs("{\n"))
         self.assertIn("répond à un document", self.erreurs(a, chemin="plf/pap-culture/plf-2099-pap-culture"))
 

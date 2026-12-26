@@ -1,8 +1,52 @@
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "1bd12e8a7ce51bd9", "ligne": 1972, "tableau": "p075-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "3ee415065dfea3a6", "ligne": 3479, "tableau": "p123-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "9f2d7d28efa736fc", "ligne": 6615, "tableau": "p221-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "a7394c00fc90b10c", "ligne": 5369, "tableau": "p183-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "ffd2808628462323", "ligne": 1033, "tableau": "p037-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "7403d954a8c79586", "ligne": 1579, "texte": "#### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "b5493d602a0315f7", "ligne": 6366, "texte": "#### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES E"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-cohesion-des-territoires", "documents": ["plr-2013-rap-cohesion-des-territoires"], "id": "d24e39974c56918a", "ligne": 340, "texte": "#### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT"}
+{"controle": "chevron-seul", "tableau": "p033-t432"}
+{"controle": "chevron-seul", "tableau": "p113-t342"}
+{"controle": "chevron-seul", "tableau": "p119-t391"}
+{"controle": "chevron-seul", "tableau": "p179-t162"}
+{"controle": "chevron-seul", "tableau": "p221-t170"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t493"}
+{"controle": "en-tete-repete", "tableau": "p029-t377"}
+{"controle": "en-tete-repete", "tableau": "p033-t256"}
+{"controle": "en-tete-repete", "tableau": "p033-t432"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t447"}
+{"controle": "en-tete-repete", "tableau": "p069-t377"}
+{"controle": "en-tete-repete", "tableau": "p072-t372"}
+{"controle": "en-tete-repete", "tableau": "p073-t137"}
+{"controle": "en-tete-repete", "tableau": "p106-t254"}
+{"controle": "en-tete-repete", "tableau": "p107-t254"}
+{"controle": "en-tete-repete", "tableau": "p108-t255"}
+{"controle": "en-tete-repete", "tableau": "p108-t533"}
+{"controle": "en-tete-repete", "tableau": "p109-t377"}
+{"controle": "en-tete-repete", "tableau": "p113-t342"}
+{"controle": "en-tete-repete", "tableau": "p119-t137"}
+{"controle": "en-tete-repete", "tableau": "p119-t391"}
+{"controle": "en-tete-repete", "tableau": "p120-t221"}
+{"controle": "en-tete-repete", "tableau": "p147-t184"}
+{"controle": "en-tete-repete", "tableau": "p148-t155"}
+{"controle": "en-tete-repete", "tableau": "p148-t346"}
+{"controle": "en-tete-repete", "tableau": "p149-t174"}
+{"controle": "en-tete-repete", "tableau": "p152-t155"}
+{"controle": "en-tete-repete", "tableau": "p152-t346"}
+{"controle": "en-tete-repete", "tableau": "p155-t155"}
+{"controle": "en-tete-repete", "tableau": "p155-t346"}
+{"controle": "en-tete-repete", "tableau": "p156-t426"}
+{"controle": "en-tete-repete", "tableau": "p174-t255"}
+{"controle": "en-tete-repete", "tableau": "p174-t493"}
+{"controle": "en-tete-repete", "tableau": "p175-t377"}
+{"controle": "en-tete-repete", "tableau": "p178-t342"}
+{"controle": "en-tete-repete", "tableau": "p179-t162"}
+{"controle": "en-tete-repete", "tableau": "p200-t416"}
+{"controle": "en-tete-repete", "tableau": "p200-t607"}
+{"controle": "en-tete-repete", "tableau": "p204-t288"}
+{"controle": "en-tete-repete", "tableau": "p205-t177"}
+{"controle": "en-tete-repete", "tableau": "p205-t368"}
+{"controle": "en-tete-repete", "tableau": "p219-t221"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p037-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p075-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p123-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p183-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p221-t170"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 213}
+{"controle": "titre-ministre-colle", "page": 61}

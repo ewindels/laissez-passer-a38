@@ -1,5 +1,20 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2012-rap-regimes-sociaux-et-de-retraite"], "id": "06f333c197117ed5", "ligne": 1130, "page": 40, "paragraphes": 7}
-{"cellule": "250 000 000 376 353 133 SOCIALES EMPLOYEURS POUR LES", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2012-rap-regimes-sociaux-et-de-retraite"], "id": "dcfb03bd2e695512", "ligne": 1994, "tableau": "p064-t252"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2012-rap-regimes-sociaux-et-de-retraite"], "id": "9d479ce1d96b5721", "ligne": 656, "tableau": "p025-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2012-rap-regimes-sociaux-et-de-retraite"], "id": "e53e9e6605748ce8", "ligne": 2014, "tableau": "p065-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2012-rap-regimes-sociaux-et-de-retraite"], "id": "446d8e2a7eb3233d", "ligne": 237, "texte": "### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t441"}
+{"controle": "en-tete-repete", "tableau": "p027-t647"}
+{"controle": "en-tete-repete", "tableau": "p028-t431"}
+{"controle": "en-tete-repete", "tableau": "p036-t255"}
+{"controle": "en-tete-repete", "tableau": "p036-t418"}
+{"controle": "en-tete-repete", "tableau": "p037-t377"}
+{"controle": "en-tete-repete", "tableau": "p047-t318"}
+{"controle": "en-tete-repete", "tableau": "p047-t509"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p059-t254"}
+{"controle": "en-tete-repete", "tableau": "p060-t255"}
+{"controle": "en-tete-repete", "tableau": "p060-t530"}
+{"controle": "en-tete-repete", "tableau": "p063-t221"}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "plusieurs-montants", "tableau": "p064-t252"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p025-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p065-t170"}
+{"controle": "titre-ministre-colle", "page": 13}

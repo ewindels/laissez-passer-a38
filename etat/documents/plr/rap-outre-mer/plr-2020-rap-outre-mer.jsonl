@@ -1,5 +1,10 @@
-{"cellule": "Total des AE consommées 23 758 387 415 528 745 789 690 12 000 800", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-outre-mer", "documents": ["plr-2020-rap-outre-mer"], "id": "2c41b3fe8b8d13f7", "ligne": 2744, "tableau": "p074-t454"}
-{"cellule": "Total des CP consommés 154 165 418 65 895 589 21 538 873 1 457 381 527 636 118", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-outre-mer", "documents": ["plr-2020-rap-outre-mer"], "id": "2e8ce6211f8acf62", "ligne": 640, "tableau": "p021-t475"}
-{"cellule": "Total des CP prévus en LFI 1 165 101 6 390 000 617 317 843 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-outre-mer", "documents": ["plr-2020-rap-outre-mer"], "id": "3b99a4da32cfd065", "ligne": 2708, "tableau": "p073-t644"}
-{"cellule": "Total des CP consommés 13 166 175 7 968 583 570 805 564 12 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-outre-mer", "documents": ["plr-2020-rap-outre-mer"], "id": "745a8109f2c4ac59", "ligne": 2712, "tableau": "p073-t644"}
-{"cellule": "Total des CP consommés 23 649 409 522 818 682 911 908 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-outre-mer", "documents": ["plr-2020-rap-outre-mer"], "id": "cfbc6736ebe6b129", "ligne": 2774, "tableau": "p075-t136"}
+{"controle": "chevron-seul", "tableau": "p087-t234"}
+{"controle": "en-tete-repete", "tableau": "p033-t249"}
+{"controle": "en-tete-repete", "tableau": "p037-t217"}
+{"controle": "en-tete-repete", "tableau": "p062-t402"}
+{"controle": "en-tete-repete", "tableau": "p063-t142"}
+{"controle": "en-tete-repete", "tableau": "p103-t643"}
+{"controle": "plusieurs-montants", "tableau": "p021-t475"}
+{"controle": "plusieurs-montants", "tableau": "p073-t644"}
+{"controle": "plusieurs-montants", "tableau": "p074-t454"}
+{"controle": "plusieurs-montants", "tableau": "p075-t136"}

@@ -1,11 +1,27 @@
-{"cellule": "-406 928 -406 928", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "0bb5c31fcf3f18f6", "ligne": 1354, "tableau": "p043-t358"}
-{"cellule": "121 416 481 121 416 481", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "2a6784b572ef031c", "ligne": 2707, "tableau": "p079-t358"}
-{"cellule": "15 033 940 15 033 940", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "5004657ecdcc6a3f", "ligne": 2713, "tableau": "p079-t358-x309"}
-{"cellule": "36 868 535 36 868 535", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "63ed5e1904c6bc21", "ligne": 1354, "tableau": "p043-t358"}
-{"cellule": "26 968 447 26 968 447", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "7e127aa785333dfd", "ligne": 1360, "tableau": "p043-t358-x309"}
-{"cellule": "-1 296 283 -1 296 283", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "e42da1d59ee23d61", "ligne": 2707, "tableau": "p079-t358"}
-{"cellule": "216 558 704 192 115 435", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "315133c750b27318", "ligne": 2713, "tableau": "p079-t358-x309"}
-{"cellule": "338 591 731 314 148 462", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "5f247abc2e6fc224", "ligne": 2707, "tableau": "p079-t358"}
-{"cellule": "271 443 489 116 778 420", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "617acf7afe71d8d8", "ligne": 1354, "tableau": "p043-t358"}
-{"cellule": "218 471 533 194 028 264", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "de34196e32a210e0", "ligne": 2707, "tableau": "p079-t358"}
-{"cellule": "231 592 644 207 149 375", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-securite-civile", "documents": ["plr-2010-rap-securite-civile"], "id": "f6ce9c697b1a9e66", "ligne": 2713, "tableau": "p079-t358-x309"}
+{"controle": "chevron-seul", "tableau": "p024-t342"}
+{"controle": "chevron-seul", "tableau": "p037-t150"}
+{"controle": "chevron-seul", "tableau": "p039-t135"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t470"}
+{"controle": "en-tete-repete", "tableau": "p020-t377"}
+{"controle": "en-tete-repete", "tableau": "p024-t342"}
+{"controle": "en-tete-repete", "tableau": "p025-t236"}
+{"controle": "en-tete-repete", "tableau": "p031-t693"}
+{"controle": "en-tete-repete", "tableau": "p036-t386"}
+{"controle": "en-tete-repete", "tableau": "p038-t586"}
+{"controle": "en-tete-repete", "tableau": "p039-t135"}
+{"controle": "en-tete-repete", "tableau": "p042-t174"}
+{"controle": "en-tete-repete", "tableau": "p063-t255"}
+{"controle": "en-tete-repete", "tableau": "p063-t444"}
+{"controle": "en-tete-repete", "tableau": "p064-t377"}
+{"controle": "en-tete-repete", "tableau": "p069-t342"}
+{"controle": "en-tete-repete", "tableau": "p070-t236"}
+{"controle": "en-tete-repete", "tableau": "p090-t476"}
+{"controle": "en-tete-repete", "tableau": "p090-t667"}
+{"controle": "montant-en-double", "tableau": "p043-t358"}
+{"controle": "montant-en-double", "tableau": "p043-t358-x309"}
+{"controle": "montant-en-double", "tableau": "p079-t358"}
+{"controle": "montant-en-double", "tableau": "p079-t358-x309"}
+{"controle": "plusieurs-montants", "tableau": "p043-t358"}
+{"controle": "plusieurs-montants", "tableau": "p079-t358"}
+{"controle": "plusieurs-montants", "tableau": "p079-t358-x309"}

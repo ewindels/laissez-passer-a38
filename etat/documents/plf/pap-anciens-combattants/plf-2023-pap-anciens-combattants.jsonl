@@ -1,2 +1,13 @@
-{"cellule": "16 16", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-anciens-combattants", "documents": ["plf-2023-pap-anciens-combattants"], "id": "369ed67efc8fcd1f", "ligne": 2373, "tableau": "p061-t427"}
-{"cellule": "16 16", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-anciens-combattants", "documents": ["plf-2023-pap-anciens-combattants"], "id": "52e18ee864f9df12", "ligne": 2373, "tableau": "p061-t427"}
+{"controle": "chevron-seul", "tableau": "p033-t274"}
+{"controle": "chevron-seul", "tableau": "p034-t596"}
+{"controle": "chevron-seul", "tableau": "p038-t412"}
+{"controle": "chevron-seul", "tableau": "p049-t150"}
+{"controle": "en-tete-repete", "tableau": "p031-t395"}
+{"controle": "en-tete-repete", "tableau": "p039-t464"}
+{"controle": "en-tete-repete", "tableau": "p039-t739"}
+{"controle": "en-tete-repete", "tableau": "p041-t624"}
+{"controle": "en-tete-repete", "tableau": "p042-t604"}
+{"controle": "en-tete-repete", "tableau": "p044-t561"}
+{"controle": "en-tete-repete", "tableau": "p056-t309"}
+{"controle": "en-tete-repete", "tableau": "p073-t425"}
+{"controle": "montant-en-double", "tableau": "p061-t427"}

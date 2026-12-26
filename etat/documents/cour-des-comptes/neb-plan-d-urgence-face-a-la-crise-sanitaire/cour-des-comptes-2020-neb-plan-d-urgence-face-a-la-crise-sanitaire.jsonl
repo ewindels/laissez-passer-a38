@@ -1,11 +1,12 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "05069869e88509df", "ligne": 305, "page": 19, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "0c86042e7f0e8c67", "ligne": 970, "page": 45, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "2b64f4d995604b55", "ligne": 993, "page": 46, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "3790e163040c6807", "ligne": 379, "page": 20, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "504fbcae21d1b7c0", "ligne": 531, "page": 26, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "bec4201e35b0f5fd", "ligne": 472, "page": 25, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "e0cfa3becd5cddfb", "ligne": 47, "page": 3, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "ea5f70a1bf9dfe49", "ligne": 806, "page": 38, "paragraphes": 8}
-{"cellule": "1 110 000 1 242 000 1 282 000 1 149 000 578 000 510 000 454 000 467 000 643 000 635 000 11,3 12,4 12,9 12,2 8,2 7,6 7,1 6,4 7,5 7,5", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "9c01816b27049026", "ligne": 1705, "tableau": "p082-t218"}
-{"cellule": "865 000 972 000 883 000 405 000 234 000 155 000 149 000 253 000 434 000 291 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "b350f9683412c084", "ligne": 1708, "tableau": "p082-t218"}
-{"cellule": "1 024 000 1 173 000 1 063 000 496 000 290 000 182 000 184 000 293 000 490 000 313 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire", "documents": ["cour-des-comptes-2020-neb-plan-d-urgence-face-a-la-crise-sanitaire"], "id": "cc323b059a871dfa", "ligne": 1707, "tableau": "p082-t218"}
+{"controle": "chevron-seul", "tableau": "p060-t192"}
+{"controle": "en-tete-repete", "tableau": "p060-t192"}
+{"controle": "en-tete-repete", "tableau": "p065-t377"}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 3}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 46}
+{"controle": "plusieurs-montants", "tableau": "p082-t218"}

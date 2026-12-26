@@ -1,1 +1,8 @@
-{"controle": "contradiction", "documents": ["plf-2024-pap-engagements-financiers-de-l-etat"], "id": "1b0368939495c479", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2024, "grandeur": "cp", "programme": "p344", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2024-pap-engagements-financiers-de-l-etat#p124-t401:r2c3"], "valeur": 185850311.0}, {"sources": ["plf-2024-pap-engagements-financiers-de-l-etat#p012-t250:r37c4", "plf-2024-pap-engagements-financiers-de-l-etat#p126-t261:r1c6"], "valeur": 187669310.0}]}
+{"controle": "chevron-seul", "tableau": "p085-t275"}
+{"controle": "chevron-seul", "tableau": "p098-t300"}
+{"controle": "chevron-seul", "tableau": "p108-t300"}
+{"controle": "contradiction", "tableaux": ["plf-2024-pap-engagements-financiers-de-l-etat#p012-t250", "plf-2024-pap-engagements-financiers-de-l-etat#p124-t401", "plf-2024-pap-engagements-financiers-de-l-etat#p126-t261"]}
+{"controle": "en-tete-repete", "tableau": "p078-t446"}
+{"controle": "en-tete-repete", "tableau": "p081-t663"}
+{"controle": "en-tete-repete", "tableau": "p084-t420"}
+{"controle": "en-tete-repete", "tableau": "p114-t567"}

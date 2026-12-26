@@ -1,9 +1,11 @@
-{"cellule": "38 376 135 38 376 135", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "27dddf4251471912", "ligne": 1041, "tableau": "p042-t358-x292"}
-{"cellule": "63 153 146 63 153 146", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "3ad33146baeb0216", "ligne": 1041, "tableau": "p042-t358-x292"}
-{"cellule": "24 777 011 24 777 011", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "919e44a951a99f24", "ligne": 1041, "tableau": "p042-t358-x292"}
-{"cellule": "25 224 031 25 224 031", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "d9a37a4dc52639ac", "ligne": 1035, "tableau": "p042-t358"}
-{"cellule": "68 065 464 68 065 464", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "f76818f14587fdca", "ligne": 1035, "tableau": "p042-t358"}
-{"cellule": "93 289 495 93 289 495", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "fcd303a6baedae4f", "ligne": 1035, "tableau": "p042-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "462dfa2f3300e964", "ligne": 574, "tableau": "p027-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "00420de5f73b9449", "ligne": 687, "texte": "### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-developpement-agricole-et-rural", "documents": ["plr-2009-rap-developpement-agricole-et-rural"], "id": "5f52d7cce7517a6a", "ligne": 229, "texte": "### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t418"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p035-t255"}
+{"controle": "en-tete-repete", "tableau": "p035-t418"}
+{"controle": "en-tete-repete", "tableau": "p038-t236"}
+{"controle": "montant-en-double", "tableau": "p042-t358"}
+{"controle": "montant-en-double", "tableau": "p042-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p027-t184"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 31}

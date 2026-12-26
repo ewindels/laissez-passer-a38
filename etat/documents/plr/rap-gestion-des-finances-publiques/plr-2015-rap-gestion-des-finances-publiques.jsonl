@@ -1,3 +1,15 @@
-{"cellule": "5 002 5 002", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-gestion-des-finances-publiques", "documents": ["plr-2015-rap-gestion-des-finances-publiques"], "id": "44e6a6d1087a0943", "ligne": 9554, "tableau": "p247-t581"}
-{"cellule": "12 477 12 477", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-gestion-des-finances-publiques", "documents": ["plr-2015-rap-gestion-des-finances-publiques"], "id": "894ed993d20e7215", "ligne": 9554, "tableau": "p247-t581"}
-{"cellule": "2 572 2 572", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-gestion-des-finances-publiques", "documents": ["plr-2015-rap-gestion-des-finances-publiques"], "id": "c137305fcf0bd672", "ligne": 9554, "tableau": "p247-t581"}
+{"controle": "chevron-seul", "tableau": "p135-t368"}
+{"controle": "chevron-seul", "tableau": "p146-t216"}
+{"controle": "chevron-seul", "tableau": "p173-t411"}
+{"controle": "en-tete-repete", "tableau": "p059-t150"}
+{"controle": "en-tete-repete", "tableau": "p060-t597"}
+{"controle": "en-tete-repete", "tableau": "p096-t210"}
+{"controle": "en-tete-repete", "tableau": "p123-t173"}
+{"controle": "en-tete-repete", "tableau": "p135-t368"}
+{"controle": "en-tete-repete", "tableau": "p177-t468"}
+{"controle": "en-tete-repete", "tableau": "p187-t195"}
+{"controle": "en-tete-repete", "tableau": "p261-t154"}
+{"controle": "en-tete-repete", "tableau": "p261-t357"}
+{"controle": "en-tete-repete", "tableau": "p264-t154"}
+{"controle": "en-tete-repete", "tableau": "p264-t357"}
+{"controle": "montant-en-double", "tableau": "p247-t581"}

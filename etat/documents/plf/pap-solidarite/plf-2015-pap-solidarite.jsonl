@@ -1,15 +1,45 @@
-{"cellule": "8 888 8 888", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "00fb980099da1181", "ligne": 4718, "tableau": "p163-t506"}
-{"cellule": "22 096 183 22 096 183", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "1ba419028569a7c4", "ligne": 4641, "tableau": "p161-t643"}
-{"cellule": "32 32", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "21a486bfeb292602", "ligne": 1379, "tableau": "p054-t449"}
-{"cellule": "25 25", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "2c0f6c5f3ba6d826", "ligne": 1377, "tableau": "p054-t449"}
-{"cellule": "22 096 183 22 096 183", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "417f0cbec0ceea87", "ligne": 4641, "tableau": "p161-t643"}
-{"cellule": "1 449 993 1 449 993", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "4b58d40a5d29f9ec", "ligne": 3250, "tableau": "p118-t676"}
-{"cellule": "8 888 8 888", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "5a2cbf9866083851", "ligne": 4716, "tableau": "p163-t506"}
-{"cellule": "32 32", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "600a86aaf01ce0b0", "ligne": 1377, "tableau": "p054-t449"}
-{"cellule": "1 449 993 1 449 993", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "a64b6d222ac1f542", "ligne": 3250, "tableau": "p118-t676"}
-{"cellule": "18 18", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "bb4ea0b0e41a2bd9", "ligne": 1379, "tableau": "p054-t449"}
-{"cellule": "25 25", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "e39415408914408f", "ligne": 1379, "tableau": "p054-t449"}
-{"cellule": "18 18", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "f2d172e210095ff8", "ligne": 1377, "tableau": "p054-t449"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "6f2e914aba2558b4", "ligne": 1766, "page": 67, "paragraphes": 4}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "b85345f776b57c3b", "ligne": 2758, "texte": "### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-solidarite", "documents": ["plf-2015-pap-solidarite"], "id": "f466cdba76024690", "ligne": 1646, "texte": "### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES"}
+{"controle": "chevron-seul", "tableau": "p034-t342"}
+{"controle": "chevron-seul", "tableau": "p054-t449"}
+{"controle": "chevron-seul", "tableau": "p075-t342"}
+{"controle": "chevron-seul", "tableau": "p077-t444"}
+{"controle": "chevron-seul", "tableau": "p078-t286"}
+{"controle": "chevron-seul", "tableau": "p151-t526"}
+{"controle": "chevron-seul", "tableau": "p163-t506"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p013-t244"}
+{"controle": "en-tete-repete", "tableau": "p031-t254"}
+{"controle": "en-tete-repete", "tableau": "p031-t463"}
+{"controle": "en-tete-repete", "tableau": "p032-t255"}
+{"controle": "en-tete-repete", "tableau": "p032-t463"}
+{"controle": "en-tete-repete", "tableau": "p034-t342"}
+{"controle": "en-tete-repete", "tableau": "p035-t612"}
+{"controle": "en-tete-repete", "tableau": "p037-t221"}
+{"controle": "en-tete-repete", "tableau": "p055-t537"}
+{"controle": "en-tete-repete", "tableau": "p056-t131"}
+{"controle": "en-tete-repete", "tableau": "p072-t254"}
+{"controle": "en-tete-repete", "tableau": "p072-t467"}
+{"controle": "en-tete-repete", "tableau": "p073-t255"}
+{"controle": "en-tete-repete", "tableau": "p073-t467"}
+{"controle": "en-tete-repete", "tableau": "p075-t342"}
+{"controle": "en-tete-repete", "tableau": "p077-t444"}
+{"controle": "en-tete-repete", "tableau": "p078-t286"}
+{"controle": "en-tete-repete", "tableau": "p080-t221"}
+{"controle": "en-tete-repete", "tableau": "p110-t342"}
+{"controle": "en-tete-repete", "tableau": "p111-t221"}
+{"controle": "en-tete-repete", "tableau": "p112-t170"}
+{"controle": "en-tete-repete", "tableau": "p138-t254"}
+{"controle": "en-tete-repete", "tableau": "p139-t254"}
+{"controle": "en-tete-repete", "tableau": "p140-t255"}
+{"controle": "en-tete-repete", "tableau": "p141-t254"}
+{"controle": "en-tete-repete", "tableau": "p143-t221"}
+{"controle": "en-tete-repete", "tableau": "p146-t248"}
+{"controle": "en-tete-repete", "tableau": "p150-t170"}
+{"controle": "en-tete-repete", "tableau": "p168-t155"}
+{"controle": "en-tete-repete", "tableau": "p168-t345"}
+{"controle": "montant-en-double", "tableau": "p054-t449"}
+{"controle": "montant-en-double", "tableau": "p118-t676"}
+{"controle": "montant-en-double", "tableau": "p161-t643"}
+{"controle": "montant-en-double", "tableau": "p163-t506"}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "titre-ministre-colle", "page": 61}
+{"controle": "titre-ministre-colle", "page": 97}

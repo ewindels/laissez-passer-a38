@@ -1,10 +1,35 @@
-{"controle": "contradiction", "documents": ["plf-2023-pap-ecologie"], "id": "098885eb7af8977c", "sens": {"action": "p203-50", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2023, "grandeur": "ae", "programme": "p203", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2023-pap-ecologie#p053-t263:r17c4", "plf-2023-pap-ecologie#p060-t258:r8c3"], "valeur": 158185730.0}, {"sources": ["plf-2023-pap-ecologie#p016-t250:r18c1"], "valeur": 5504059158185730.0}]}
-{"controle": "contradiction", "documents": ["plf-2023-pap-ecologie"], "id": "4d7802934f88f927", "sens": {"action": "p203-50", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2023, "grandeur": "cp", "programme": "p203", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2023-pap-ecologie#p054-t164:r17c4", "plf-2023-pap-ecologie#p060-t258:r8c6"], "valeur": 158185730.0}, {"sources": ["plf-2023-pap-ecologie#p016-t250:r18c4"], "valeur": 5971059158185730.0}]}
-{"cellule": "1 025 1 025", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "8f1316e7321002ad", "ligne": 4070, "tableau": "p107-t167"}
-{"cellule": "1 025 1 025", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "e29cb5a4dc0f34c6", "ligne": 4070, "tableau": "p107-t167"}
-{"cellule": "5 971 059 158 185 730", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "1451afec37adcf24", "ligne": 496, "tableau": "p016-t250"}
-{"cellule": "5 504 059 158 185 730", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "67b3cb1148b66c09", "ligne": 496, "tableau": "p016-t250"}
-{"actions": ["plf-2023-pap-ecologie#p016-t250:r11c4", "plf-2023-pap-ecologie#p016-t250:r13c4", "plf-2023-pap-ecologie#p016-t250:r15c4", "plf-2023-pap-ecologie#p016-t250:r17c4", "plf-2023-pap-ecologie#p016-t250:r18c4", "plf-2023-pap-ecologie#p016-t250:r22c4", "plf-2023-pap-ecologie#p016-t250:r5c4", "plf-2023-pap-ecologie#p016-t250:r7c4", "plf-2023-pap-ecologie#p016-t250:r9c4"], "controle": "somme-des-actions", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "a47bf493d1b0b719", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2023, "grandeur": "cp", "programme": "p203", "statut": "prevision", "unite": "euro"}, "somme": 5971063072626282.0, "tableau": "p016-t250", "total": {"source": "plf-2023-pap-ecologie#p016-t250:r1c4", "valeur": 4072626282.0}}
-{"actions": ["plf-2023-pap-ecologie#p016-t250:r10c4", "plf-2023-pap-ecologie#p016-t250:r12c4", "plf-2023-pap-ecologie#p016-t250:r14c4", "plf-2023-pap-ecologie#p016-t250:r16c4", "plf-2023-pap-ecologie#p016-t250:r21c4", "plf-2023-pap-ecologie#p016-t250:r23c4", "plf-2023-pap-ecologie#p016-t250:r4c4", "plf-2023-pap-ecologie#p016-t250:r6c4", "plf-2023-pap-ecologie#p016-t250:r8c4"], "controle": "somme-des-actions", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "b8a1efdba1906c06", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2022, "grandeur": "cp", "programme": "p203", "statut": "prevision", "unite": "euro"}, "somme": 3863552099.0, "tableau": "p016-t250", "total": {"source": "plf-2023-pap-ecologie#p016-t250:r0c4", "valeur": 3869523159.0}}
-{"actions": ["plf-2023-pap-ecologie#p016-t250:r10c1", "plf-2023-pap-ecologie#p016-t250:r12c1", "plf-2023-pap-ecologie#p016-t250:r14c1", "plf-2023-pap-ecologie#p016-t250:r16c1", "plf-2023-pap-ecologie#p016-t250:r21c1", "plf-2023-pap-ecologie#p016-t250:r23c1", "plf-2023-pap-ecologie#p016-t250:r4c1", "plf-2023-pap-ecologie#p016-t250:r6c1", "plf-2023-pap-ecologie#p016-t250:r8c1"], "controle": "somme-des-actions", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "bf6aafe99ee70b03", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2022, "grandeur": "ae", "programme": "p203", "statut": "prevision", "unite": "euro"}, "somme": 3819202598.0, "tableau": "p016-t250", "total": {"source": "plf-2023-pap-ecologie#p016-t250:r0c1", "valeur": 3824706658.0}}
-{"actions": ["plf-2023-pap-ecologie#p016-t250:r11c1", "plf-2023-pap-ecologie#p016-t250:r13c1", "plf-2023-pap-ecologie#p016-t250:r15c1", "plf-2023-pap-ecologie#p016-t250:r17c1", "plf-2023-pap-ecologie#p016-t250:r18c1", "plf-2023-pap-ecologie#p016-t250:r22c1", "plf-2023-pap-ecologie#p016-t250:r5c1", "plf-2023-pap-ecologie#p016-t250:r7c1", "plf-2023-pap-ecologie#p016-t250:r9c1"], "controle": "somme-des-actions", "doc": "plf-2023-pap-ecologie", "documents": ["plf-2023-pap-ecologie"], "id": "c98c3ff2c6844fb1", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2023, "grandeur": "ae", "programme": "p203", "statut": "prevision", "unite": "euro"}, "somme": 5504062840845046.0, "tableau": "p016-t250", "total": {"source": "plf-2023-pap-ecologie#p016-t250:r1c1", "valeur": 3840845046.0}}
+{"controle": "chevron-seul", "tableau": "p049-t546"}
+{"controle": "chevron-seul", "tableau": "p051-t128"}
+{"controle": "chevron-seul", "tableau": "p052-t318"}
+{"controle": "chevron-seul", "tableau": "p248-t214"}
+{"controle": "chevron-seul", "tableau": "p318-t348"}
+{"controle": "chevron-seul", "tableau": "p320-t220"}
+{"controle": "chevron-seul", "tableau": "p484-t274"}
+{"controle": "chevron-seul", "tableau": "p496-t274"}
+{"controle": "contradiction", "tableaux": ["plf-2023-pap-ecologie#p016-t250", "plf-2023-pap-ecologie#p053-t263", "plf-2023-pap-ecologie#p060-t258"]}
+{"controle": "contradiction", "tableaux": ["plf-2023-pap-ecologie#p016-t250", "plf-2023-pap-ecologie#p054-t164", "plf-2023-pap-ecologie#p060-t258"]}
+{"controle": "en-tete-repete", "tableau": "p056-t425"}
+{"controle": "en-tete-repete", "tableau": "p059-t313"}
+{"controle": "en-tete-repete", "tableau": "p066-t368"}
+{"controle": "en-tete-repete", "tableau": "p125-t425"}
+{"controle": "en-tete-repete", "tableau": "p126-t150"}
+{"controle": "en-tete-repete", "tableau": "p173-t425"}
+{"controle": "en-tete-repete", "tableau": "p174-t179"}
+{"controle": "en-tete-repete", "tableau": "p174-t409"}
+{"controle": "en-tete-repete", "tableau": "p178-t438"}
+{"controle": "en-tete-repete", "tableau": "p247-t446"}
+{"controle": "en-tete-repete", "tableau": "p288-t425"}
+{"controle": "en-tete-repete", "tableau": "p289-t150"}
+{"controle": "en-tete-repete", "tableau": "p289-t327"}
+{"controle": "en-tete-repete", "tableau": "p289-t503"}
+{"controle": "en-tete-repete", "tableau": "p293-t460"}
+{"controle": "en-tete-repete", "tableau": "p362-t425"}
+{"controle": "en-tete-repete", "tableau": "p366-t150"}
+{"controle": "en-tete-repete", "tableau": "p366-t458"}
+{"controle": "en-tete-repete", "tableau": "p367-t178"}
+{"controle": "en-tete-repete", "tableau": "p369-t390"}
+{"controle": "en-tete-repete", "tableau": "p438-t425"}
+{"controle": "en-tete-repete", "tableau": "p438-t609"}
+{"controle": "montant-en-double", "tableau": "p107-t167"}
+{"controle": "plusieurs-montants", "tableau": "p016-t250"}
+{"controle": "somme-des-actions", "tableau": "p016-t250"}

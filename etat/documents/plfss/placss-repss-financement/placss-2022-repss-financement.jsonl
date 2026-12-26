@@ -1,7 +1,11 @@
-{"cellule": "18% 18%", "colonne": 11, "controle": "montant-en-double", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "1f4a263e70c46ff3", "ligne": 1950, "tableau": "p095-t282"}
-{"cellule": "19% 19%", "colonne": 6, "controle": "montant-en-double", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "cf5dcf2260f8a68b", "ligne": 1950, "tableau": "p095-t282"}
-{"controle": "nombres-isoles", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "050d3af4d7a31c37", "ligne": 2323, "page": 114, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "1a40ac62c355206b", "ligne": 2553, "page": 122, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "1d161651b7f82fca", "ligne": 2475, "page": 121, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "1f55db39bbd20c58", "ligne": 1376, "page": 72, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "placss-2022-repss-financement", "documents": ["placss-2022-repss-financement"], "id": "39cb45ca9efd5cd8", "ligne": 491, "page": 32, "paragraphes": 18}
+{"controle": "chevron-seul", "tableau": "p057-t068"}
+{"controle": "chevron-seul", "tableau": "p115-t071"}
+{"controle": "chevron-seul", "tableau": "p125-t122"}
+{"controle": "chevron-seul", "tableau": "p126-t061"}
+{"controle": "en-tete-repete", "tableau": "p113-t101"}
+{"controle": "montant-en-double", "tableau": "p095-t282"}
+{"controle": "nombres-isoles", "page": 114}
+{"controle": "nombres-isoles", "page": 121}
+{"controle": "nombres-isoles", "page": 122}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 72}

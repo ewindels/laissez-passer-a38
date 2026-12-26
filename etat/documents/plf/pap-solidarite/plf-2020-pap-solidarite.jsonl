@@ -1,3 +1,13 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-solidarite", "documents": ["plf-2020-pap-solidarite"], "id": "f1364afb6913c565", "ligne": 4404, "texte": "Socle Exécution 2019 retraitée 413,82 Prévision Exécution 2019 hors CAS Pensions 514,27 Impact des mesures de transfert et de périmètre 2019-2020 - 100,61 Débasage de dépenses au profil atypique : 0,1"}
-{"cellule": "213 461 299 157 990 138 157 990 138 55 471 161", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-solidarite", "documents": ["plf-2020-pap-solidarite"], "id": "4880a821f6492e7d", "ligne": 4380, "tableau": "p136-t136"}
-{"cellule": "273 425 570 203 540 733 203 540 733 69 884 837", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-solidarite", "documents": ["plf-2020-pap-solidarite"], "id": "e0830cf34046810c", "ligne": 4380, "tableau": "p136-t136"}
+{"controle": "chevron-seul", "tableau": "p038-t214"}
+{"controle": "chevron-seul", "tableau": "p088-t477"}
+{"controle": "chevron-seul", "tableau": "p106-t214"}
+{"controle": "en-tete-repete", "tableau": "p034-t425"}
+{"controle": "en-tete-repete", "tableau": "p035-t552"}
+{"controle": "en-tete-repete", "tableau": "p072-t425"}
+{"controle": "en-tete-repete", "tableau": "p074-t350"}
+{"controle": "en-tete-repete", "tableau": "p074-t712"}
+{"controle": "en-tete-repete", "tableau": "p075-t726"}
+{"controle": "en-tete-repete", "tableau": "p088-t477"}
+{"controle": "en-tete-repete", "tableau": "p103-t425"}
+{"controle": "masse-salariale-en-texte", "page": 137}
+{"controle": "plusieurs-montants", "tableau": "p136-t136"}

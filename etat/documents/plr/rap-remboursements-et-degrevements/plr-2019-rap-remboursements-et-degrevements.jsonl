@@ -1,4 +1,2 @@
-{"cellule": "Total 2 509 428 623 272 513 5 532 467 334", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2019-rap-remboursements-et-degrevements", "documents": ["plr-2019-rap-remboursements-et-degrevements"], "id": "014ffa65d140e71e", "ligne": 1079, "tableau": "p033-t114"}
-{"cellule": "Total 689 074 499 1 836 950 308 757 185 128 258 547 137", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2019-rap-remboursements-et-degrevements", "documents": ["plr-2019-rap-remboursements-et-degrevements"], "id": "275069ba72ad5cbe", "ligne": 1255, "tableau": "p037-t114"}
-{"cellule": "Autres titres 689 074 499 1 836 950 308 757 185 128 258 547 137", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2019-rap-remboursements-et-degrevements", "documents": ["plr-2019-rap-remboursements-et-degrevements"], "id": "5c5bf8b298ac634e", "ligne": 1255, "tableau": "p037-t114"}
-{"cellule": "Autres titres 2 509 428 623 272 513 5 532 467 334", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2019-rap-remboursements-et-degrevements", "documents": ["plr-2019-rap-remboursements-et-degrevements"], "id": "9b4fd3ea9be1b1ea", "ligne": 1079, "tableau": "p033-t114"}
+{"controle": "plusieurs-montants", "tableau": "p033-t114"}
+{"controle": "plusieurs-montants", "tableau": "p037-t114"}

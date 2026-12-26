@@ -1,27 +1,43 @@
-{"cellule": "4 653 4 653", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "d65c85d1a539c72e", "ligne": 3056, "tableau": "p087-t253"}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "0ea9420eab281baa", "ligne": 1045, "page": 35, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "1c031d8f3108f6f8", "ligne": 5200, "page": 140, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "2e9d8aa1370dde88", "ligne": 7195, "page": 191, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "4a0769c5d80b014e", "ligne": 3348, "page": 93, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "4c3d9b3b1adf7351", "ligne": 628, "page": 22, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "4e043959dd12c294", "ligne": 2244, "page": 59, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "59b65744c17de1e7", "ligne": 1479, "page": 45, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "7ad9c25b39592bb9", "ligne": 7296, "page": 193, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "85be5eede007d58c", "ligne": 241, "page": 10, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "b5ef21e331540bd2", "ligne": 4760, "page": 129, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "b74e23fcc28d49bd", "ligne": 6983, "page": 187, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "b7cb3528b95a24ac", "ligne": 3986, "page": 111, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "df5527dfd2a54334", "ligne": 3668, "page": 102, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "f645893ff9bed0b5", "ligne": 584, "page": 21, "paragraphes": 8}
-{"cellule": "2021 Evol Evol Eco. Compt. Ecart Eco. comp (%) t. (%) › 194 456 194 331 211 018 211 273 212 545 212 809 231 348 231 248 -100 › 105 746 105 367 -379 11,1 10,7 91 376 91 064 -312 14,2 13,7 14 370 14 303", "colonne": 4, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "2500985e0b6a602e", "ligne": 3054, "tableau": "p087-t253"}
-{"cellule": "33 600 121 900 155 500", "colonne": 2, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "36e0bbbb5f08b8c9", "ligne": 5117, "tableau": "p138-t186"}
-{"cellule": "6 721 4 281 259 3 224 833 551 116 118", "colonne": 3, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "7bf6a305e09094cc", "ligne": 3135, "tableau": "p089-t076"}
-{"cellule": "320 800 158 400 479 200", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "802b1a2179c302e7", "ligne": 5117, "tableau": "p138-t186"}
-{"cellule": "354 400 280 300 634 800", "colonne": 3, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "bf93df46dd8274bd", "ligne": 5117, "tableau": "p138-t186"}
-{"cellule": "199 371 199 241 218 600 218 587 220 128 220 123 238 788 238 430 -358", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "c314315df44fbf2f", "ligne": 3060, "tableau": "p087-t253"}
-{"cellule": "6 630 4 367 287 3 299 865 512 103 132", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "c81c106376cc3935", "ligne": 3135, "tableau": "p089-t076"}
-{"cellule": "2019 137 125 129 583 129 235 129 251 117 111 110 277 3 204 92 791 6 832 7 212 239 2 690 4 144 12 144 -4 47 -63 348 5 946 5 946 3 716 93 369 1 768 0 0 1 551 45 135 717 106 426 89 007 88 282 472 253 2 2", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "cf498840bd470183", "ligne": 5983, "tableau": "p159-t082"}
-{"cellule": "2020 Eco. Compt. › 194 456 194 331 211 018 211 273 212 545 212 809 231 348 231 248 -100 › 95 168 95 163 80 032 80 062 15 136 15 101 90 485 90 750 74 804 75 141 15 680 15 609 24 652 24 649 11 955 11 95", "colonne": 2, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "d0fe930f8303f08c", "ligne": 3054, "tableau": "p087-t253"}
-{"cellule": "200 291 200 159 219 547 219 536 221 074 221 072 239 784 239 428 -356", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "d188a2fde05e7591", "ligne": 3062, "tableau": "p087-t253"}
-{"cellule": "2019 Eco. Compt. › 194 456 194 331 211 018 211 273 212 545 212 809 231 348 231 248 -100 › 89 800 89 629 77 756 77 591 12 044 12 038 82 273 82 287 67 683 67 730 14 590 14 556 21 553 21 563 9 576 9 576 ", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "ed2066b57f482591", "ligne": 3054, "tableau": "p087-t253"}
-{"cellule": "2020 2020 Pro forma Pro forma Eco Compt. › 194 456 194 331 211 018 211 273 212 545 212 809 231 348 231 248 -100 › 95 168 95 163 80 032 80 062 15 136 15 101 90 485 90 750 74 804 75 141 15 680 15 609 26", "colonne": 3, "controle": "plusieurs-montants", "doc": "ccss-2022-comptes-juillet", "documents": ["ccss-2022-comptes-juillet"], "id": "f4c57487dd170d41", "ligne": 3054, "tableau": "p087-t253"}
+{"controle": "chevron-seul", "tableau": "p057-t276"}
+{"controle": "chevron-seul", "tableau": "p059-t076"}
+{"controle": "chevron-seul", "tableau": "p102-t402"}
+{"controle": "chevron-seul", "tableau": "p111-t659"}
+{"controle": "chevron-seul", "tableau": "p114-t068"}
+{"controle": "chevron-seul", "tableau": "p119-t071"}
+{"controle": "chevron-seul", "tableau": "p159-t082"}
+{"controle": "en-tete-repete", "tableau": "p011-t260"}
+{"controle": "en-tete-repete", "tableau": "p035-t082"}
+{"controle": "en-tete-repete", "tableau": "p039-t078"}
+{"controle": "en-tete-repete", "tableau": "p041-t083"}
+{"controle": "en-tete-repete", "tableau": "p047-t084"}
+{"controle": "en-tete-repete", "tableau": "p053-t084"}
+{"controle": "en-tete-repete", "tableau": "p059-t418"}
+{"controle": "en-tete-repete", "tableau": "p061-t092"}
+{"controle": "en-tete-repete", "tableau": "p089-t307"}
+{"controle": "en-tete-repete", "tableau": "p089-t451"}
+{"controle": "en-tete-repete", "tableau": "p089-t694"}
+{"controle": "en-tete-repete", "tableau": "p095-t303"}
+{"controle": "en-tete-repete", "tableau": "p119-t071"}
+{"controle": "en-tete-repete", "tableau": "p151-t089"}
+{"controle": "en-tete-repete", "tableau": "p169-t080"}
+{"controle": "en-tete-repete", "tableau": "p185-t258"}
+{"controle": "en-tete-repete", "tableau": "p203-t090"}
+{"controle": "montant-en-double", "tableau": "p087-t253"}
+{"controle": "nombres-isoles", "page": 102}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 111}
+{"controle": "nombres-isoles", "page": 129}
+{"controle": "nombres-isoles", "page": 140}
+{"controle": "nombres-isoles", "page": 187}
+{"controle": "nombres-isoles", "page": 191}
+{"controle": "nombres-isoles", "page": 193}
+{"controle": "nombres-isoles", "page": 21}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 93}
+{"controle": "plusieurs-montants", "tableau": "p087-t253"}
+{"controle": "plusieurs-montants", "tableau": "p089-t076"}
+{"controle": "plusieurs-montants", "tableau": "p138-t186"}
+{"controle": "plusieurs-montants", "tableau": "p159-t082"}

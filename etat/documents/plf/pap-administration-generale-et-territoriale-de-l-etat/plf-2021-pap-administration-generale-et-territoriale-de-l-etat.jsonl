@@ -1,3 +1,6 @@
-{"controle": "nombres-isoles", "doc": "plf-2021-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2021-pap-administration-generale-et-territoriale-de-l-etat"], "id": "a0e13928b41dc16d", "ligne": 2592, "page": 64, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2021-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2021-pap-administration-generale-et-territoriale-de-l-etat"], "id": "c1039a53a06182b3", "ligne": 2537, "page": 63, "paragraphes": 3}
-{"cellule": "685 566 299 304 804 199 128 343 823 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2021-pap-administration-generale-et-territoriale-de-l-etat"], "id": "58c1f3c69f8a2fd7", "ligne": 5193, "tableau": "p131-t185"}
+{"controle": "chevron-seul", "tableau": "p052-t188"}
+{"controle": "chevron-seul", "tableau": "p131-t185"}
+{"controle": "chevron-seul", "tableau": "p139-t168"}
+{"controle": "nombres-isoles", "page": 63}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "plusieurs-montants", "tableau": "p131-t185"}
