@@ -424,8 +424,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
-COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 21
@@ -4752,8 +4750,6 @@ L'effectif total au 31 décembre 2018 est de 8 987 ETPT et se décompose en :
 
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
-SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
 - Objectifs et indicateurs de performance — p. 123
@@ -6880,8 +6876,6 @@ Pour la première année de mise en œuvre du modèle économique sur les produi
 ### PROGRAMME 215
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 182

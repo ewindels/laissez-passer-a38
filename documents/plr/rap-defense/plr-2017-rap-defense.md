@@ -669,8 +669,6 @@ Il se compose des opérations suivantes :
 
 ### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
-ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
 - Objectifs et indicateurs de performance — p. 29
@@ -3649,8 +3647,6 @@ Les effectifs progressent, conformément au COP. S’agissant des emplois sous p
 ### PROGRAMME 178
 
 ### PRÉPARATION ET EMPLOI DES FORCES
-
-PRÉPARATION ET EMPLOI DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98
@@ -7166,8 +7162,6 @@ En 2017, l'École navale n'a pas été en mesure de réaliser les recrutements n
 ### PROGRAMME 212
 
 ### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
-SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 202
@@ -14414,8 +14408,6 @@ L'exécution du projet PING s'est en revanche poursuivie en 2017, au travers de 
 ### PROGRAMME 146
 
 ### ÉQUIPEMENT DES FORCES
-
-ÉQUIPEMENT DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 370

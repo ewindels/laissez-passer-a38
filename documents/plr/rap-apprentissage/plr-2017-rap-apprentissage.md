@@ -214,8 +214,6 @@ L’écart entre les recettes prévues et les recettes réalisées tient au dyna
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 16
@@ -506,8 +504,6 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 ### PROGRAMME 790
 
 ### CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
-
-CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24

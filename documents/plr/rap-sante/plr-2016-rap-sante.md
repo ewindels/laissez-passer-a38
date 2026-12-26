@@ -413,8 +413,6 @@ Le programme 204 comprend 477 M€ de dépenses et 469 M€ de coûts, soit un �
 
 ### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
-PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 27
@@ -4046,8 +4044,6 @@ L’exécution porte sur la période allant du 1er janvier au 30 avril.
 ### PROGRAMME 183
 
 ### PROTECTION MALADIE
-
-PROTECTION MALADIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 108

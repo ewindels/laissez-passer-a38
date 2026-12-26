@@ -114,8 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-ÉGALITÉ DES TERRITOIRES ET LOGEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -537,8 +535,6 @@ L’écart entre les coûts directs (700 M€) et les dépenses directes (828 M�
 ### PROGRAMME 177
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
-HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1617,8 +1613,6 @@ DÉPENSES D’INTERVENTION
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-AIDE À L'ACCÈS AU LOGEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 59
@@ -2198,8 +2192,6 @@ En 2015, un versement avait été effectué au fonds GURL pour un montant de 3 7
 ### PROGRAMME 135
 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
-URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 76
@@ -4791,8 +4783,6 @@ En exécution 2016, le niveau des emplois de l’ANCOLS s’établit à 149,7 ET
 ### PROGRAMME 337
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES
-
-CONDUITE ET PILOTAGE DES POLITIQUES DU LOGEMENT ET DE L’ÉGALITÉ DES TERRITOIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 152

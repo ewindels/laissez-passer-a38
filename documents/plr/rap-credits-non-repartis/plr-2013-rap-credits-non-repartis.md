@@ -157,8 +157,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 15

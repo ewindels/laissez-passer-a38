@@ -3312,8 +3312,6 @@ Les contributions au programme 144 « Environnement et prospective de la défens
 
 ##### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
-PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 90
 - Objectifs et indicateurs de performance — p. 94
@@ -14338,8 +14336,6 @@ Les autres actions du programme 212 « Soutien de la politique de la défense »
 ##### PROGRAMME 146
 
 ##### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
-
-ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN,MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 376

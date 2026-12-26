@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-AIDE PUBLIQUE AU DÉVELOPPEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -546,8 +544,6 @@ Le programme 346 a été créé spécifiquement en 2016 pour permettre le renfor
 #### PROGRAMME 110
 
 #### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1728,8 +1724,6 @@ Le montant de CP pour l’année 2016 s’est élevé à 18,54 M€ et correspon
 #### PROGRAMME 209
 
 #### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52
@@ -4027,8 +4021,6 @@ En ne tenant pas compte des retraits d'engagement juridique (-1,5M€ en AE), le
 #### PROGRAMME 346
 
 #### RENFORCEMENT DES FONDS PROPRES DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT
-
-RENFORCEMENT DES FONDS PROPRES DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106

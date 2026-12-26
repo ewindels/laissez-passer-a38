@@ -403,8 +403,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 21
@@ -2614,8 +2612,6 @@ Au total, les coûts complets constatés pour le programme 106 sont inférieurs 
 
 #### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT
 
-HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 84
 - Objectifs et indicateurs de performance — p. 88
@@ -4330,8 +4326,6 @@ Au total, les coûts complets constatés en 2012 pour le programme 157 sont sup�
 #### PROGRAMME 137
 
 #### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 130

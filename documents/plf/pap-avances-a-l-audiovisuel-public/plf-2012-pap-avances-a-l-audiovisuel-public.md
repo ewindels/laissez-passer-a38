@@ -240,8 +240,6 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 16
@@ -893,8 +891,6 @@ Au total, la dotation publique globale de France Télévisions pour l’année 2
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-ARTE FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 36
 - Présentation des crédits et des dépenses fiscales — p. 38
@@ -1474,8 +1470,6 @@ Pour l’année 2012, le budget présenté est celui qui figure dans le projet d
 ### PROGRAMME 843
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
-RADIO FRANCE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
@@ -2119,8 +2113,6 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 78
 - Présentation des crédits et des dépenses fiscales — p. 79
@@ -2532,8 +2524,6 @@ Finalement, le résultat net de l'exercice est prévu à 0,1 M€.
 ### PROGRAMME 845
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
-INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 94

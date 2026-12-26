@@ -8518,8 +8518,6 @@ Suite à la fusion des fonctions supports des ministères sociaux, les investiss
 
 #### MINISTRE CONCERNÉ : FRANÇOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
-MINISTRE CONCERNÉ : FRANÇOIS REBSAMEN, MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 234
 - Objectifs et indicateurs de performance — p. 236

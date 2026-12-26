@@ -215,8 +215,6 @@ En 2015, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 15
@@ -1223,8 +1221,6 @@ L’exécution s’inscrit  en deçà de la prévision de la LFR (-107 M€), da
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42

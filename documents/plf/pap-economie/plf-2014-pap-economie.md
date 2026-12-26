@@ -3640,8 +3640,6 @@ Conventionnellement, et dans la mesure où la plupart des agents de la DGCIS exe
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 110
 - Objectifs et indicateurs de performance — p. 113
@@ -4776,8 +4774,6 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 140
@@ -6277,8 +6273,6 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 ### PROGRAMME 406
 
 ### INNOVATION MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
-
-INNOVATION MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 186

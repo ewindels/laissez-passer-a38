@@ -153,8 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 18
@@ -1122,8 +1120,6 @@ Cette spécificité comptable a été introduite depuis 2014 pour homogénéiser
 ### PROGRAMME 150
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
-FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
@@ -6199,8 +6195,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE ÉTUDIANTE
 
-VIE ÉTUDIANTE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 158
 - Objectifs et indicateurs de performance — p. 163
@@ -8144,8 +8138,6 @@ Par rapport au Budget initial (DPGECP 2016), le nombre d’ETPT exécutés est i
 ### PROGRAMME 172
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 210
@@ -13784,8 +13776,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### RECHERCHE SPATIALE
 
-RECHERCHE SPATIALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 346
 - Objectifs et indicateurs de performance — p. 349
@@ -15065,8 +15055,6 @@ En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 ### PROGRAMME 190
 
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 380
@@ -17611,8 +17599,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 ### PROGRAMME 192
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
-
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 448
@@ -20265,8 +20251,6 @@ Le schéma d’emploi n’a pas été totalement respecté en ETP mais il l’a 
 
 ### RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-RECHERCHE DUALE (CIVILE ET MILITAIRE)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 510
 - Objectifs et indicateurs de performance — p. 512
@@ -21078,8 +21062,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 186
 
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
-
-RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 532
@@ -22336,8 +22318,6 @@ L’écart entre le montant prévisionnel de crédits à recevoir en 2016 et le 
 ### PROGRAMME 142
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 564

@@ -97,8 +97,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-AIDE PUBLIQUE AU DÉVELOPPEMENT
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Indicateurs principaux de la mission — p. 12

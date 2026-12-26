@@ -148,8 +148,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -884,8 +882,6 @@ L’écart entre les coûts directs définitifs (2 504 M€) et les dépenses di
 ### PROGRAMME 203
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
-INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -4282,8 +4278,6 @@ VNF bénéficiait d’une autorisation au titre de son plafond d’emploi de 4 4
 
 ### SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 114
 - Objectifs et indicateurs de performance — p. 116
@@ -5866,8 +5860,6 @@ Depuis sa création, la mise en œuvre du projet pédagogique de l’ENSM s’es
 ### PROGRAMME 113
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
-
-PAYSAGES, EAU ET BIODIVERSITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 152
@@ -9507,8 +9499,6 @@ Concernant les emplois hors plafond, ceux-ci sont essentiellement en 2017 des co
 
 ### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 246
 - Objectifs et indicateurs de performance — p. 250
@@ -11581,8 +11571,6 @@ En 2017,14 ETPT relèvent de l’apprentissage et 6 ETPT sont des contractuels f
 ### PROGRAMME 181
 
 ### PRÉVENTION DES RISQUES
-
-PRÉVENTION DES RISQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 300
@@ -14895,8 +14883,6 @@ Le plafond d’emplois de l’INERIS était fixé à 533 ETPT pour 2017, soit -2
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-ÉNERGIE, CLIMAT ET APRÈS-MINES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 378
 - Objectifs et indicateurs de performance — p. 379
@@ -16562,8 +16548,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-SERVICE PUBLIC DE L'ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 424
 - Objectifs et indicateurs de performance — p. 426
@@ -17182,8 +17166,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 217
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 442

@@ -201,8 +201,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 
 ### VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
 
-VERSEMENT DE LA FRANCE À LA GRÈCE AU TITRE DE LA RESTITUTION À CET ÉTAT DES REVENUS PERÇUS SUR LES TITRES GRECS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 15

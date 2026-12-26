@@ -275,8 +275,6 @@ Aucune recette ne sera constatée au cours de l’année 2012 sur le compte. En 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -582,8 +580,6 @@ Pour les AE comme pour les CP, il est important de garder en mémoire que la con
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 30
 - Présentation des crédits et des dépenses fiscales — p. 31
@@ -866,8 +862,6 @@ Par ailleurs, si les conditions sont réunies, et en particulier une reprise des
 
 ### PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
 - Présentation des crédits et des dépenses fiscales — p. 45
@@ -1120,8 +1114,6 @@ Compte tenu de la pluriannualité des engagements du programme 853 évoquée ci-
 ### PROGRAMME 854
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56

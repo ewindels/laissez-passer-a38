@@ -4264,8 +4264,6 @@ Le montant total des crédits du programme « Gendarmerie nationale », après d
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 124
 - Objectifs et indicateurs de performance — p. 126
@@ -5757,8 +5755,6 @@ Le montant total des crédits du programme « Sécurité et éducation routière
 ### PROGRAMME 161
 
 ### SÉCURITÉ CIVILE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
-
-SÉCURITÉ CIVILE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 158

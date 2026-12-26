@@ -237,8 +237,6 @@ Pour 2016, comme pour 2015 et 2014, la contribution des gestionnaires de réseau
 
 ### ÉLECTRIFICATION RURALE
 
-ÉLECTRIFICATION RURALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -886,8 +884,6 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 ### PROGRAMME 794
 
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
-
-OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34

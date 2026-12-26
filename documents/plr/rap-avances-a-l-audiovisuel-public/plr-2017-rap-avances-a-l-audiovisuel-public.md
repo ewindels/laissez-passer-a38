@@ -311,8 +311,6 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 #### FRANCE TÉLÉVISIONS
 
-FRANCE TÉLÉVISIONS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -957,8 +955,6 @@ S’agissant de la masse salariale, le nombre d’ETP est quasi-conforme au budg
 #### PROGRAMME 842
 
 #### ARTE FRANCE
-
-ARTE FRANCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 36
@@ -1631,8 +1627,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 
 #### RADIO FRANCE
 
-RADIO FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 57
@@ -2215,8 +2209,6 @@ Les investissements, correspondant aux acquisitions d’immobilisations réalis�
 #### PROGRAMME 844
 
 #### FRANCE MÉDIAS MONDE
-
-FRANCE MÉDIAS MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
@@ -2905,8 +2897,6 @@ Cette évolution maîtrisée de la masse salariale s’explique par la réalisat
 #### PROGRAMME 845
 
 #### INSTITUT NATIONAL DE L'AUDIOVISUEL
-
-INSTITUT NATIONAL DE L'AUDIOVISUEL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98
@@ -3647,8 +3637,6 @@ La part la plus importante des investissements est réalisée par la Directions 
 #### PROGRAMME 847
 
 #### TV5 MONDE
-
-TV5 MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120

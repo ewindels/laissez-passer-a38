@@ -374,8 +374,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Présentation des crédits et des dépenses fiscales — p. 21
@@ -719,8 +717,6 @@ Deux effets de sens contraire expliquent que le taux effectif de versement soit 
 ### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34
@@ -1289,8 +1285,6 @@ La dépense est ainsi principalement (à plus de 39 % en AE et 63 % en CP) exéc
 ### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES : EXPÉRIMENTATIONS CHORUS
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52

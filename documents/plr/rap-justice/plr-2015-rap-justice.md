@@ -119,8 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### JUSTICE
 
-JUSTICE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -758,8 +756,6 @@ Elles s’élèvent à un montant net de 7 M€, dont 6,8 M€ consacrés à l�
 ### JUSTICE JUDICIAIRE
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -4070,8 +4066,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104
 - Objectifs et indicateurs de performance — p. 107
@@ -6389,8 +6383,6 @@ Compte tenu du plan de charge de l’école dont le schéma de recrutement de pe
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162
 - Objectifs et indicateurs de performance — p. 164
@@ -7866,8 +7858,6 @@ Pour l’année 2015, la consommation correspond à une subvention dédiée au f
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 198
 - Objectifs et indicateurs de performance — p. 201
@@ -8978,8 +8968,6 @@ DÉPENSES D’INTERVENTION
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 228
@@ -11291,8 +11279,6 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 ### MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-MINISTRE CONCERNÉE EN 2015 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 286

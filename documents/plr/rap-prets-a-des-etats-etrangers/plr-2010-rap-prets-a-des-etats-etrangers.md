@@ -326,8 +326,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Présentation des crédits et des dépenses fiscales — p. 19
@@ -683,8 +681,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32
 - Présentation des crédits et des dépenses fiscales — p. 33
@@ -1023,8 +1019,6 @@ La différence entre AE consommées (113,68 M€) et CP consommés (119,43 M€)
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46
 - Présentation des crédits et des dépenses fiscales — p. 47
@@ -1350,8 +1344,6 @@ En 2010, la consommation de CP correspond aux neuf dixièmes de la dotation de l
 ### PROGRAMME 854
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 58

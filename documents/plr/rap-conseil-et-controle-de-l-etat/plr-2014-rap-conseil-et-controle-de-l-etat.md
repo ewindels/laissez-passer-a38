@@ -439,8 +439,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 24
@@ -2223,8 +2221,6 @@ La variation de l’écart entre dépenses directes et coûts directs entre 2013
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
 - Objectifs et indicateurs de performance — p. 65
@@ -3179,8 +3175,6 @@ DÉPENSES DE FONCTIONNEMENT
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 84
@@ -4845,8 +4839,6 @@ L’écart entre dépenses directes et coûts directs a fortement diminué entre
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126

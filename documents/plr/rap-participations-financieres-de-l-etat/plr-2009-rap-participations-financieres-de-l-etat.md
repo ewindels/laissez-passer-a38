@@ -294,8 +294,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Présentation des crédits et des dépenses fiscales — p. 19
@@ -910,8 +908,6 @@ Un retrait d’engagement suite à la clôture d'un engagement juridique antéri
 ### PROGRAMME 732
 
 ### DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
-DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38

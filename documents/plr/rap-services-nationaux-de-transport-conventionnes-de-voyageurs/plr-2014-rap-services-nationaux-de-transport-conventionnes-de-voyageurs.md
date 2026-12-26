@@ -236,8 +236,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -667,8 +665,6 @@ Les crédits de l’action n° 2 ont permis :
 ### MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

@@ -348,8 +348,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18

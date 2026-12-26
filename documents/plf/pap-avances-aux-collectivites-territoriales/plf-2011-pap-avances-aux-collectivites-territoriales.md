@@ -654,8 +654,6 @@ Aucun crédit n’est ouvert en 2011 au titre de cette action.
 
 ### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 33
 - Présentation du programme et des actions — p. 36

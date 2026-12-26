@@ -225,8 +225,6 @@ Cette contribution est assise sur le nombre de kilowattheures distribués à des
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -837,8 +835,6 @@ Le Comité restreint qui s’est réuni en 2014 a validé des opérations qui se
 ### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES, DÉCLARATIONS D’UTILITÉ PUBLIQUE ET INTEMPÉRIES
 
 ### MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉE : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34

@@ -7267,8 +7267,6 @@ En raison du poids des effectifs du ministère du travail mobilisés à la polit
 
 #### FORMATION ET MUTATIONS ÉCONOMIQUES
 
-FORMATION ET MUTATIONS ÉCONOMIQUES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 208
 - Objectifs et indicateurs de performance — p. 210

@@ -111,8 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
-ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -581,8 +579,6 @@ Pour le programme 307, les facteurs expliquant la différence de 9,7 M€ entre 
 ### PROGRAMME 307
 
 ### ADMINISTRATION TERRITORIALE
-
-ADMINISTRATION TERRITORIALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -2641,8 +2637,6 @@ CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
-VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
 - Objectifs et indicateurs de performance — p. 72
@@ -3655,8 +3649,6 @@ L’écart avec la consommation affichée de 98 000 € en AE et 93 000 € en C
 ### PROGRAMME 216
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96

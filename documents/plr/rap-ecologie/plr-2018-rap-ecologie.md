@@ -640,8 +640,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
-INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 29
@@ -4187,8 +4185,6 @@ VNF bénéficiait d’une autorisation au titre de son plafond d’emplois de 4 
 
 ### AFFAIRES MARITIMES
 
-AFFAIRES MARITIMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104
 - Objectifs et indicateurs de performance — p. 106
@@ -5586,8 +5582,6 @@ La priorité de l’établissement sera donc de parvenir en 2019 à la stabilisa
 ### PROGRAMME 113
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
-
-PAYSAGES, EAU ET BIODIVERSITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 140
@@ -9219,8 +9213,6 @@ Concernant les emplois hors plafond (56 ETPT), ceux-ci sont essentiellement en 2
 
 ### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
-EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 236
 - Objectifs et indicateurs de performance — p. 239
@@ -11503,8 +11495,6 @@ L’établissement comptait en conséquence 2 712 ETP au 31 décembre 2018.
 ### PROGRAMME 181
 
 ### PRÉVENTION DES RISQUES
-
-PRÉVENTION DES RISQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 294
@@ -14622,8 +14612,6 @@ Le plafond d’emplois de l’INERIS était fixé à 522 ETPT pour 2018, soit -2
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-ÉNERGIE, CLIMAT ET APRÈS-MINES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 370
 - Objectifs et indicateurs de performance — p. 371
@@ -16352,8 +16340,6 @@ Le CITEPA a respecté son plafond d’emplois 2018 ainsi que son schéma d’emp
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-SERVICE PUBLIC DE L'ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 418
 - Objectifs et indicateurs de performance — p. 420
@@ -16951,8 +16937,6 @@ ACTION N° 07 Fermeture de la centrale de Fessenheim
 ### PROGRAMME 217
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 436

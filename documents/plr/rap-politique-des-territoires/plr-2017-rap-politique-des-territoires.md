@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-POLITIQUE DES TERRITOIRES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -601,8 +599,6 @@ Comme en 2016, l’écart en 2017 entre dépenses directes et coûts directs est
 ### PROGRAMME 112
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
-IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -2204,8 +2200,6 @@ Les crédits exécutés au titre de l’assistance technique par les BOP région
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
 - Objectifs et indicateurs de performance — p. 72
@@ -3400,8 +3394,6 @@ L’action 19 dédiée à l’accompagnement des marins-pêcheurs comporte :
 ### PROGRAMME 147
 
 ### POLITIQUE DE LA VILLE
-
-POLITIQUE DE LA VILLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102

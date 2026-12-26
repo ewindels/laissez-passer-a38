@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 10
@@ -365,8 +363,6 @@ Au titre du programme 122, le différentiel entre les coûts directs et les dép
 ### PROGRAMME 119
 
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
-CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
@@ -1445,8 +1441,6 @@ En 2018, les CP de la DSIL générés par les pactes État-métropoles de 2017 s
 ### PROGRAMME 122
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
-
-CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50

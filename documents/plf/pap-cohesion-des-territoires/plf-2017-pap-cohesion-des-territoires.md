@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-ÉGALITÉ DES TERRITOIRES ET LOGEMENT
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 12

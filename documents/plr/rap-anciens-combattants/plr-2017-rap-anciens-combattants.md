@@ -467,8 +467,6 @@ Le solde résiduel s’explique par diverses autres charges calculées à hauteu
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE
 
-LIENS ENTRE LA NATION ET SON ARMÉE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 25
@@ -1324,8 +1322,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 169
 
 ### RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
-
-RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46
@@ -3491,8 +3487,6 @@ L’écart entre la prévision et la réalisation sous plafond est essentielleme
 ### PROGRAMME 158
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
-
-INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98

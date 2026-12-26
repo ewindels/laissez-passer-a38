@@ -294,8 +294,6 @@ Au total, les recettes s’élèvent à 3 221,8 M€.
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 18
@@ -1121,8 +1119,6 @@ Le résultat avant impôt est à l’équilibre à 0,1 M€.
 ### ARTE FRANCE
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42
@@ -2011,8 +2007,6 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Présentation des crédits et des dépenses fiscales — p. 70
@@ -2839,8 +2833,6 @@ BILAN
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Présentation des crédits et des dépenses fiscales — p. 93
@@ -3428,8 +3420,6 @@ Amortissement / écarts d'acquisition, intérêts minoritaires, autres (0,5) (0,
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL
 
 ### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 110

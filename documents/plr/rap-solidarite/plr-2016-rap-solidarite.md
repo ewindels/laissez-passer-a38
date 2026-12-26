@@ -116,8 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -634,8 +632,6 @@ L’année 2016 a été marquée par la création de la prime d’activité, iss
 ### PROGRAMME 304
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
-INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -2255,8 +2251,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### HANDICAP ET DÉPENDANCE
 
-HANDICAP ET DÉPENDANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
 - Objectifs et indicateurs de performance — p. 79
@@ -3582,8 +3576,6 @@ Un montant de 480 000 € en AE et 472 000 en CP a été consommé au titre des 
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 116
 - Objectifs et indicateurs de performance — p. 120
@@ -4626,8 +4618,6 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 ### PROGRAMME 124
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146

@@ -100,8 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13
@@ -461,8 +459,6 @@ Les écarts entre les dépenses directes et les coûts directs ont une double or
 ### PRESSE
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1695,8 +1691,6 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 ### LIVRE ET INDUSTRIES CULTURELLES
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56
@@ -3478,8 +3472,6 @@ En 2015, la Cinémathèque française s’est encore largement impliquée dans l
 ### CONTRIBUTION À L'AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102

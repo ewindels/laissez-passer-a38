@@ -288,8 +288,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 22
 - Présentation du programme et des actions — p. 25

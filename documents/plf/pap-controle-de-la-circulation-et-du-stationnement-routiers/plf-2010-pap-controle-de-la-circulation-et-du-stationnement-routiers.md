@@ -185,8 +185,6 @@ Le produit des amendes résultant des infractions au code de la route, perçu pa
 
 #### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 16
@@ -982,8 +980,6 @@ L’une des composantes essentielles de la politique de développement des dispo
 #### FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
 #### MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
-
-MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 40

@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
-ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -459,8 +457,6 @@ L’écart entre dépenses directes et coûts directs sur le programme 158 « In
 ### PROGRAMME 167
 
 ### LIENS ENTRE LA NATION ET SON ARMÉE
-
-LIENS ENTRE LA NATION ET SON ARMÉE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1308,8 +1304,6 @@ Il y a un écart de 135 425 €, en AE et en CP, entre l’exécution par opéra
 ### PROGRAMME 169
 
 ### RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
-
-RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48
@@ -3470,8 +3464,6 @@ La diminution du nombre d’ETPT en 2016 correspond à la baisse du plafond d’
 ### PROGRAMME 158
 
 ### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
-
-INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102

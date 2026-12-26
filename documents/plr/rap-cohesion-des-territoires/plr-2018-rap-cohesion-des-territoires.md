@@ -580,8 +580,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
-HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 26
@@ -1483,8 +1481,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 109
 
 ### AIDE À L'ACCÈS AU LOGEMENT
-
-AIDE À L'ACCÈS AU LOGEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52
@@ -4782,8 +4778,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
-IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
 - Objectifs et indicateurs de performance — p. 152
@@ -6423,8 +6417,6 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 
 ### INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
-INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 196
 - Objectifs et indicateurs de performance — p. 198
@@ -7733,8 +7725,6 @@ L’opération d’aménagement de la station touristique de Port-la-Nouvelle a 
 ### PROGRAMME 147
 
 ### POLITIQUE DE LA VILLE
-
-POLITIQUE DE LA VILLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 230

@@ -274,8 +274,6 @@ OBJECTIF : S'adresser au public le plus large dans un environnement numérique
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1115,8 +1113,6 @@ COMPTE DE RÉSULTAT NATURE
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42
 - Objectifs et indicateurs de performance — p. 44
@@ -1729,8 +1725,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 ### RADIO FRANCE
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64
@@ -2834,8 +2828,6 @@ Le compte de résultat analytique 2014 de France Médias Monde se présente comm
 ### INSTITUT NATIONAL DE L'AUDIOVISUEL
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98

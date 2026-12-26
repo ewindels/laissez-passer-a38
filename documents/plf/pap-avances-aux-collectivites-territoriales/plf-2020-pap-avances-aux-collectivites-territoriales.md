@@ -92,8 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
-AVANCES AUX COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Présentation de la programmation pluriannuelle — p. 9

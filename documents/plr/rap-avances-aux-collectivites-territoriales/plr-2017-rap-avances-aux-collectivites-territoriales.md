@@ -213,8 +213,6 @@ Ce compte de concours financiers est composé de deux sections :
 
 ### AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE
 
-AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 15
@@ -432,8 +430,6 @@ Aucune avance n’a été octroyée au titre de l’année 2017. Aucune dépense
 ### PROGRAMME 833
 
 ### AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
-
-AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22

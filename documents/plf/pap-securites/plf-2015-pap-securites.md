@@ -2457,8 +2457,6 @@ Ainsi, le montant total des crédits du programme « Police nationale », après
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-GENDARMERIE NATIONALE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
 - Objectifs et indicateurs de performance — p. 80
@@ -4316,8 +4314,6 @@ Le montant total des crédits du programme « Gendarmerie nationale », après d
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 124
 - Objectifs et indicateurs de performance — p. 126
@@ -5152,8 +5148,6 @@ Ainsi, le montant total des crédits du programme « Sécurité et éducation ro
 ### PROGRAMME 161
 
 ### SÉCURITÉ CIVILE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-SÉCURITÉ CIVILE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 148

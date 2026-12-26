@@ -125,8 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
-ENGAGEMENTS FINANCIERS DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 10
@@ -474,8 +472,6 @@ En 2016, l’écart entre les coûts directs et les dépenses directes est princ
 ### PROGRAMME 117
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
-CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1304,8 +1300,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 ### PROGRAMME 114
 
 ### APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
-APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44
@@ -2287,8 +2281,6 @@ Au 31 décembre 2016, les sinistres pris en charge sur cette facilité (d’un m
 
 ### ÉPARGNE
 
-ÉPARGNE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
 - Objectifs et indicateurs de performance — p. 76
@@ -2947,8 +2939,6 @@ La dépense au titre de 2016 s’élève à 0,964 M€, soit une baisse de 28 % 
 
 ### MAJORATION DE RENTES
 
-MAJORATION DE RENTES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96
 - Présentation des crédits et des dépenses fiscales — p. 97
@@ -3281,8 +3271,6 @@ Les demandes de remboursement en 2016, au titre de 2015, ont émané de 29 soci�
 ### PROGRAMME 336
 
 ### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
-
-DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 108
@@ -3846,8 +3834,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### PROGRAMME 344
 
 ### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
-
-FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 128

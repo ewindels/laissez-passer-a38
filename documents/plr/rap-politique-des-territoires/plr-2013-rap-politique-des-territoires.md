@@ -2008,8 +2008,6 @@ Les coûts directs sont constitués, pour le programme 112, des charges (hors im
 
 ### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
-INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  JEAN-MARC AYRAULT, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Objectifs et indicateurs de performance — p. 70

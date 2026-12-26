@@ -103,8 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### POLITIQUE DES TERRITOIRES
 
-POLITIQUE DES TERRITOIRES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -537,8 +535,6 @@ Enfin, le rattachement des charges à l’exercice explique l’écart restant e
 ### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -2147,8 +2143,6 @@ La consolidation des emplois de l’organisme Business France, issu de la fusion
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
 - Objectifs et indicateurs de performance — p. 72
@@ -3416,8 +3410,6 @@ La rédaction d'un guide technique destiné aux agriculteurs et aux éleveurs a 
 ### POLITIQUE DE LA VILLE
 
 ### MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
-
-MINISTRES CONCERNÉS : MANUEL VALLS, PREMIER MINISTRE PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104

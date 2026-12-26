@@ -104,8 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
-AIDE PUBLIQUE AU DÉVELOPPEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -472,8 +470,6 @@ L'écart entre les coûts directs et les dépenses directes en 2017, qui s'élè
 ### PROGRAMME 110
 
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1657,8 +1653,6 @@ Le montant de CP pour l’année 2017 s’est élevé à 23,21 M€ et correspon
 ### PROGRAMME 209
 
 ### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52

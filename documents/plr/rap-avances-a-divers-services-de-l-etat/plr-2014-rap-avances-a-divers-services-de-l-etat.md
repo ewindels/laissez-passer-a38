@@ -262,8 +262,6 @@ En cas de tirage de l’avance octroyée à l’ONIAM en 2014, le remboursement 
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -554,8 +552,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 ### AVANCES À DES ORGANISMES DISTINCTS DE L'ÉTAT ET GÉRANT DES SERVICES PUBLICS
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -878,8 +874,6 @@ Sur l’exercice 2014, aucun crédit n’a été mobilisé par l’AEFE ou par u
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 36
 - Objectifs et indicateurs de performance — p. 37
@@ -1194,8 +1188,6 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 ### AVANCES À L'OFFICE NATIONAL D'INDEMNISATION DES ACCIDENTS MÉDICAUX, DES AFFECTIONS IATROGÈNES ET DES INFECTIONS NOSOCOMIALES (ONIAM) AU TITRE DE L'INDEMNISATION DES VICTIMES DU BENFLUOREX
 
 ### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46

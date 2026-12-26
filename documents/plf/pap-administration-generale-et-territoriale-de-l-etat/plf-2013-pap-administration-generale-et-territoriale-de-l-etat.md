@@ -1799,8 +1799,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 
 ### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 58

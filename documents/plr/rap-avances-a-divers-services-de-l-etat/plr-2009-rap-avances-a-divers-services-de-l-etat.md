@@ -254,8 +254,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -585,8 +583,6 @@ Le schéma présenté ci-dessous a permis d’une part de tenir compte des contr
 ### PROGRAMME 823
 
 ### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
-AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -1003,8 +999,6 @@ L’article 13 de la loi de finances rectificative n° 2009-431 du 20 avril 2009
 ### PROGRAMME 824
 
 ### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
-AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44

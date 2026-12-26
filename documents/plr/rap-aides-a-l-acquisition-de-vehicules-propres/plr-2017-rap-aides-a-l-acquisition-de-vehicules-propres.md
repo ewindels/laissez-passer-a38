@@ -215,8 +215,6 @@ L’estimation des recettes en 2017 a suivi le processus d’estimation des ann�
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 15
@@ -527,8 +525,6 @@ DÉPENSES D’INTERVENTION
 ### PROGRAMME 792
 
 ### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
-
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24

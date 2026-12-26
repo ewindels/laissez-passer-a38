@@ -97,8 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### OUTRE-MER
 
-OUTRE-MER
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 10
@@ -426,8 +424,6 @@ L’écart de près de 11 M€ entre les dépenses directes et les coûts direct
 ### EMPLOI OUTRE-MER
 
 ### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
-
-MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -2435,8 +2431,6 @@ Le sous-plafond est en deçà du plafond ouvert en loi de finances en raison de 
 ### CONDITIONS DE VIE OUTRE-MER
 
 ### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
-
-MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74

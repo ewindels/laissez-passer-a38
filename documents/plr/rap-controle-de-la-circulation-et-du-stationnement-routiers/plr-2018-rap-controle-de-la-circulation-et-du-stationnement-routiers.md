@@ -323,8 +323,6 @@ La hausse du produit constaté en section « Amendes forfaitaires majorées ou h
 
 ### STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
-STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 20
@@ -1261,8 +1259,6 @@ Au titre des dépenses informatiques, ont été financés en 2018 :
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42
 - Objectifs et indicateurs de performance — p. 44
@@ -1908,8 +1904,6 @@ Les 11 nouveaux recrutements autorisés (+ 6 ETP sous plafond d’emplois et + 5
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
 - Présentation des crédits et des dépenses fiscales — p. 63
@@ -2188,8 +2182,6 @@ a) Aménagements et équipements améliorant la sécurité des usagers et l'acc�
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L'ÉTAT
-
-DÉSENDETTEMENT DE L'ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74

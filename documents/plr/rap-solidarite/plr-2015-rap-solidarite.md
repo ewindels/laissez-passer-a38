@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -594,8 +592,6 @@ En 2015, l’EHB relatif à l’AAH a été fiabilisé en intégrant, pour la pr
 ### INCLUSION SOCIALE, PROTECTION DES PERSONNES ET ÉCONOMIE SOCIALE ET SOLIDAIRE
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -2187,8 +2183,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 78
 - Objectifs et indicateurs de performance — p. 83
@@ -3599,8 +3593,6 @@ Un montant de 507 778 € en AE=CP a été consommé au titre des subventions na
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 124
 - Objectifs et indicateurs de performance — p. 128
@@ -4677,8 +4669,6 @@ DÉPENSES D’INTERVENTION
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
-
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154

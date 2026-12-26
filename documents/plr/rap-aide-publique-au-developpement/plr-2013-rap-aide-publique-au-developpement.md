@@ -291,8 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18

@@ -519,8 +519,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### JUSTICE JUDICIAIRE
 
-JUSTICE JUDICIAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 23
@@ -3368,8 +3366,6 @@ Les autres emplois en fonction dans l'opérateur rémunérés par l’État par 
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-ADMINISTRATION PÉNITENTIAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 98
@@ -5489,8 +5485,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 146
 - Objectifs et indicateurs de performance — p. 149
@@ -6946,8 +6940,6 @@ Cette dépense correspond à la subvention dédiée au financement du festival d
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 184
 - Objectifs et indicateurs de performance — p. 187
@@ -8188,8 +8180,6 @@ La croissance des dépenses tient à la participation d'une fédération et du G
 ### PROGRAMME 310
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
-CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 216
@@ -10963,8 +10953,6 @@ Bien que disposant d’un ETPT sous plafond au PAP 2018, le GIP MRDJ n’a pas f
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 282

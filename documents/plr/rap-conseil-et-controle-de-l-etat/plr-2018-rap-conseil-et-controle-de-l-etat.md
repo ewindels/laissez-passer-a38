@@ -393,8 +393,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ### CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
-CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1631,8 +1629,6 @@ En 2018, 476 ETPT ont été affectés à cette action, dont 1 membre du Conseil 
 
 ### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
-CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50
 - Objectifs et indicateurs de performance — p. 51
@@ -2437,8 +2433,6 @@ Les dépenses de communication sont prépondérantes dans cette action (85%), à
 ### PROGRAMME 164
 
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
-
-COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
@@ -3918,8 +3912,6 @@ Les dépenses d'intervention du programme 164, totalisant 0,04 M€, corresponde
 ### PROGRAMME 340
 
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
-
-HAUT CONSEIL DES FINANCES PUBLIQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 108

@@ -108,8 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DÉFENSE
 
-DÉFENSE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -626,8 +624,6 @@ Au sein la mission « Défense », les coûts directs des programmes 178 « Pré
 ### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -3009,8 +3005,6 @@ L’augmentation des effectifs hors plafond est liée au dynamisme des activité
 ### PRÉPARATION ET EMPLOI DES FORCES
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 82
@@ -7275,8 +7269,6 @@ DÉPENSES DE FONCTIONNEMENT
 ### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 190
@@ -13486,8 +13478,6 @@ Ces deux projets ont été sélectionnés par le secrétariat général pour la 
 ### ÉQUIPEMENT DES FORCES
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 326

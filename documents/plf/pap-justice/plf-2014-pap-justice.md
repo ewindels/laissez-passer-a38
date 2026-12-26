@@ -3974,8 +3974,6 @@ A l’instar des années précédentes, les déversements internes et externes d
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 130
 - Objectifs et indicateurs de performance — p. 132
@@ -5150,8 +5148,6 @@ La prise en compte de l’impact des dépenses de formation dans l’action de p
 ### PROGRAMME 101
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 166
@@ -7789,8 +7785,6 @@ Seules les actions « État-major » et « Évaluation, contrôle, études et re
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 248

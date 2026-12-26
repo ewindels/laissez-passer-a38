@@ -103,8 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Tableau d’équilibre — p. 10
@@ -484,8 +482,6 @@ En 2016, l’écart constaté entre les coûts directs et les dépenses directes
 ### PROGRAMME 623
 
 ### ÉDITION ET DIFFUSION
-
-ÉDITION ET DIFFUSION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1183,8 +1179,6 @@ Le tableau présenté ci-dessous retrace l’ensemble des opérations d’invest
 ### PROGRAMME 624
 
 ### PILOTAGE ET RESSOURCES HUMAINES
-
-PILOTAGE ET RESSOURCES HUMAINES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44

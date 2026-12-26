@@ -206,8 +206,6 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 
 #### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
-RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -1709,8 +1707,6 @@ Les crédits de fonctionnement des services des affaires maritimes inscrits sur 
 #### PROGRAMME 195
 
 #### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58

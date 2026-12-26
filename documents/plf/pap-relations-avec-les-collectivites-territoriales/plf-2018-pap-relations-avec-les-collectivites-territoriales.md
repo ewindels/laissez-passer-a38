@@ -103,8 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 11

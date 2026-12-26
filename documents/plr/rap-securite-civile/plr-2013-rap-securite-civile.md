@@ -330,8 +330,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1950,8 +1948,6 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 ### PROGRAMME 128
 
 ### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
-
-COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62

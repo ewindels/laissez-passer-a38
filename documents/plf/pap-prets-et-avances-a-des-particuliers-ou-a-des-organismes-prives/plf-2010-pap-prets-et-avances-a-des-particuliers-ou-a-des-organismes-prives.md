@@ -246,8 +246,6 @@ Le remboursement des prêts bonifiés seront accordés dans le cadre des régime
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -650,8 +648,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 
 ### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 32
 - Présentation des crédits et des dépenses fiscales — p. 33
@@ -925,8 +921,6 @@ Dans une situation où la confiance des tiers a été altérée, les prêts FDES
 ### PROGRAMME 863
 
 ### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
-PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 46

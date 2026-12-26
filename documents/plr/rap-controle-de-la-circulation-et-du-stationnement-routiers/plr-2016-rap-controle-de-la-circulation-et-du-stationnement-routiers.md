@@ -303,8 +303,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 
 ### RADARS
 
-RADARS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1087,8 +1085,6 @@ Une partie du budget des études (1 M€ en AE et 0,57 M€ en CP) a été exéc
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
-FICHIER NATIONAL DU PERMIS DE CONDUIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 36
 - Objectifs et indicateurs de performance — p. 37
@@ -1468,8 +1464,6 @@ L’écart en AE et CP sur l’exécution budgétaire 2016 s’explique par un r
 ### PROGRAMME 753
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
-
-CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48
@@ -2096,8 +2090,6 @@ L’ensemble des recrutements autorisés (+6 ETPT en LFI 2016) ont été réalis
 
 ### CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
-CONTRIBUTION À L'ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 66
 - Présentation des crédits et des dépenses fiscales — p. 67
@@ -2389,8 +2381,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L'ÉTAT
-
-DÉSENDETTEMENT DE L'ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 76

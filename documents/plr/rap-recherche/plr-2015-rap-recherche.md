@@ -145,8 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 18
@@ -1157,8 +1155,6 @@ Il est à noter que les charges calculées entrant dans la composition des coût
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
@@ -5802,8 +5798,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 156
 - Objectifs et indicateurs de performance — p. 160
@@ -7516,8 +7510,6 @@ En 2015, le nombre d’ETP sous plafond rémunérés par le réseau a diminué d
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 204
@@ -12303,8 +12295,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 326
 - Objectifs et indicateurs de performance — p. 329
@@ -13582,8 +13572,6 @@ Concernant les écarts entre prévision et réalisation, pour le CNES en tant qu
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 ### MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
-
-MINISTRE CONCERNÉ : SÉGOLÈNE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 362
@@ -16027,8 +16015,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
 
-MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 430
 - Objectifs et indicateurs de performance — p. 434
@@ -18450,8 +18436,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 490
 - Objectifs et indicateurs de performance — p. 492
@@ -19266,8 +19250,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
 ### MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
-MINISTRE CONCERNÉE EN 2015 : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 512
@@ -20311,8 +20293,6 @@ Les montants indiqués correspondent aux consommations réalisées au titre des 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 542

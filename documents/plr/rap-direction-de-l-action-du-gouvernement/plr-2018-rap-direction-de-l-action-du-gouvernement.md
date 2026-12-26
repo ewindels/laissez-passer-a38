@@ -382,8 +382,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 20
@@ -4380,8 +4378,6 @@ L’exécution du plafond d’emploi 2018 a été conforme aux prévisions.
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-PROTECTION DES DROITS ET LIBERTÉS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 112
 - Objectifs et indicateurs de performance — p. 113
@@ -6206,8 +6202,6 @@ L’essentiel des dépenses de fonctionnement consistent en remboursement aux se
 ### PROGRAMME 333
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
-
-MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 158

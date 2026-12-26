@@ -248,8 +248,6 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 17
@@ -1385,8 +1383,6 @@ Dans la continuité des années précédentes, les coûts de soutien représente
 
 ### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
 - Objectifs et indicateurs de performance — p. 49
@@ -2344,8 +2340,6 @@ Les coûts de soutien représentent une part quasi-nulle (0,10% des crédits) da
 ### PROGRAMME 145
 
 ### ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 74
@@ -3333,8 +3327,6 @@ Les fonctions soutien ne représentent qu’une part négligeable (0,009%) du mo
 ### PROGRAMME 168
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 104

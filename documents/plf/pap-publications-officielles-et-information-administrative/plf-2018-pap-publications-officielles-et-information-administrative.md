@@ -99,8 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Évaluation des recettes — p. 13

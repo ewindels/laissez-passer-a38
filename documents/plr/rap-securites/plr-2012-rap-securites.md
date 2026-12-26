@@ -3041,8 +3041,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
-GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 88
 - Objectifs et indicateurs de performance — p. 91

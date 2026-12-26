@@ -630,8 +630,6 @@ Aucun crédit n’est ouvert en 2010 au titre de cette action.
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 32
 - Présentation des crédits et des dépenses fiscales — p. 33

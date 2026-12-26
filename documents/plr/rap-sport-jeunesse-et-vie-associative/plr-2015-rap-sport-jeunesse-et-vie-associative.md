@@ -98,8 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
-SPORT, JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13
@@ -460,8 +458,6 @@ L’appréciation globale de ce programme ne peut se faire qu’en tenant compte
 ### SPORT
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
-
-MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -2767,8 +2763,6 @@ Le MNS consomme l’intégralité du plafond d’emplois qui lui est alloué en 
 ### JEUNESSE ET VIE ASSOCIATIVE
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
-
-MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 80

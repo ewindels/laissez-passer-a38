@@ -1492,8 +1492,6 @@ Les capitaux propres part du groupe s’élèvent à 131,3 Md€ au 31 décemb
 
 ### FICHES ENTREPRISES
 
-FICHES ENTREPRISES
-
 <!-- sommaire -->
 - Énergie — p. 48
 - Industrie — p. 60

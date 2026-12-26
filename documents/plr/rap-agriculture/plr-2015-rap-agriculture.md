@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
-AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -521,8 +519,6 @@ Enfin, les reprises de provisions, en hausse de 2,4 M€ en 2014 à 3,2 M€, co
 ### ÉCONOMIE ET DÉVELOPPEMENT DURABLE DE L'AGRICULTURE ET DES TERRITOIRES
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -3133,8 +3129,6 @@ L'ODEADOM a respecté le plafond d'emplois qui lui était assigné pour 2015.
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90
 - Objectifs et indicateurs de performance — p. 91
@@ -4437,8 +4431,6 @@ L’ONF respecte en 2015 son plafond d’emplois.
 ### SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 124
@@ -6989,8 +6981,6 @@ Les effectifs de l’établissement s’élèvent à 1281 ETPT sous plafond et 3
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 182

@@ -315,8 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1554,8 +1552,6 @@ La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette d
 ### PROGRAMME 209
 
 ### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

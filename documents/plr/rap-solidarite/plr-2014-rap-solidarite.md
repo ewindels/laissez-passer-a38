@@ -431,8 +431,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 22
@@ -2925,8 +2923,6 @@ Le programme 106 est un programme sur lequel sont imputés 248 M€ de dépense.
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 96
@@ -4393,8 +4389,6 @@ Toutefois, ce sont les informations relatives aux engagements hors bilan (EHB) f
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 ### MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
-
-MINISTRE CONCERNÉE : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 140

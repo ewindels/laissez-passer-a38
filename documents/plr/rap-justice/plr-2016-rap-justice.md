@@ -127,8 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### JUSTICE
 
-JUSTICE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -759,8 +757,6 @@ Les coûts directs, d’un montant de 4,1 M€ sont inférieurs de 0,2 M€ aux 
 ### PROGRAMME 166
 
 ### JUSTICE JUDICIAIRE
-
-JUSTICE JUDICIAIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -4029,8 +4025,6 @@ La différence de 22 ETPT entre le prévisionnel 2016 et le réalisé 2016 s’e
 
 ### ADMINISTRATION PÉNITENTIAIRE
 
-ADMINISTRATION PÉNITENTIAIRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104
 - Objectifs et indicateurs de performance — p. 107
@@ -6585,8 +6579,6 @@ En 2016, l’ENAP a consommé 234 ETPT, soit un niveau proche de son plafond ini
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 166
 - Objectifs et indicateurs de performance — p. 168
@@ -8008,8 +8000,6 @@ Ces dépenses correspondent à l'engagement de travaux sur le PTF de Marseille.
 
 ### ACCÈS AU DROIT ET À LA JUSTICE
 
-ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 202
 - Objectifs et indicateurs de performance — p. 205
@@ -9106,8 +9096,6 @@ Ont été dépensés 2 500 € en AE et en CP pour soutenir, au titre de la rés
 ### PROGRAMME 310
 
 ### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
-CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 230
@@ -11749,8 +11737,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 288

@@ -274,8 +274,6 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17

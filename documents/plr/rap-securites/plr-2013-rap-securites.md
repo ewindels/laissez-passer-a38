@@ -2853,8 +2853,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### GENDARMERIE NATIONALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
-GENDARMERIE NATIONALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86
 - Objectifs et indicateurs de performance — p. 89
@@ -4694,8 +4692,6 @@ Le coût complet du programme « Gendarmerie nationale » après prise en compte
 ### PROGRAMME 207
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
-
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 142

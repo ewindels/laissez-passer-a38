@@ -4158,8 +4158,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 132
 - Objectifs et indicateurs de performance — p. 134
@@ -5647,8 +5645,6 @@ Après avoir effectué le retraitement des missions du secteur public entre les 
 ### PROGRAMME 101
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 172
@@ -8241,8 +8237,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié, pour
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 250

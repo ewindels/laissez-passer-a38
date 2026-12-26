@@ -152,8 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 19
@@ -1077,8 +1075,6 @@ En conclusion, le coût de cette politique publique est inférieur à ce que lai
 ### PROGRAMME 150
 
 ### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
-FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
@@ -6189,8 +6185,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### VIE ÉTUDIANTE
 
-VIE ÉTUDIANTE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 158
 - Objectifs et indicateurs de performance — p. 162
@@ -7968,8 +7962,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMME 172
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 202
@@ -13861,8 +13853,6 @@ Irstea est actionnaire des SATT AxLR et Grand Centre et partenaire de la SATT Ou
 
 ### RECHERCHE SPATIALE
 
-RECHERCHE SPATIALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 338
 - Objectifs et indicateurs de performance — p. 341
@@ -15215,8 +15205,6 @@ Enfin, en tant que bénéficiaire final du PIA 2, en plus de la partie totalemen
 ### PROGRAMME 190
 
 ### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 372
@@ -17814,8 +17802,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 440
 - Objectifs et indicateurs de performance — p. 445
@@ -20128,8 +20114,6 @@ Concernant les contrats aidés, les chiffres indiqués pour 2017 correspondent a
 
 ### RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
-RECHERCHE DUALE (CIVILE ET MILITAIRE)
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 496
 - Objectifs et indicateurs de performance — p. 497
@@ -20851,8 +20835,6 @@ DÉPENSES DE FONCTIONNEMENT
 ### PROGRAMME 186
 
 ### RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
-
-RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 514
@@ -21874,8 +21856,6 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 ### PROGRAMME 142
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 546

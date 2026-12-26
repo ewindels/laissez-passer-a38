@@ -6328,8 +6328,6 @@ Les coûts directs des actions comprennent des charges décaissées (personnel, 
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 160
 - Objectifs et indicateurs de performance — p. 162
@@ -8369,8 +8367,6 @@ De plus, les soldes des charges à payer et des provisions pour risques et charg
 ### PROGRAMME 101
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 210
@@ -11692,8 +11688,6 @@ Le déversement des coûts directs du programme vers les autres programmes est s
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 304

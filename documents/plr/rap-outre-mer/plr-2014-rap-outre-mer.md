@@ -2196,8 +2196,6 @@ La baisse des coûts directs entre 2013 et 2014 s’explique notamment par des c
 
 #### MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-MINISTRE CONCERNÉE : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Objectifs et indicateurs de performance — p. 69

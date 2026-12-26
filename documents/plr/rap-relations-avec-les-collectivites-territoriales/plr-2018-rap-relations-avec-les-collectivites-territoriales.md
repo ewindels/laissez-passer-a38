@@ -306,8 +306,6 @@ Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation 
 
 ### CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
-CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1373,8 +1371,6 @@ Les montants qui se trouvent enregistrés dans cette action résultent d'erreurs
 ### PROGRAMME 122
 
 ### CONCOURS SPÉCIFIQUES ET ADMINISTRATION
-
-CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

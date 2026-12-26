@@ -364,8 +364,6 @@ Le sous-indicateur 2.2.5 « Part du partenariat dans le budget d’Atout France 
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 21
@@ -4715,8 +4713,6 @@ La variation crédits directs/coûts complets s’explique par le volume de l’
 
 ### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
-FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 150
 - Objectifs et indicateurs de performance — p. 153
@@ -5560,8 +5556,6 @@ Le coût complet du programme s’élève à 496,7 M€. Le programme 151 reçoi
 ### PROGRAMME 341
 
 ### CONFÉRENCE ’PARIS CLIMAT 2015’ MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
-
-CONFÉRENCE ’PARIS CLIMAT 2015’ MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DEVELOPPEMENT INTERNATIONAL
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 176

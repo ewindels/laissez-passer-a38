@@ -3413,8 +3413,6 @@ La contribution du programme « soutien de la politique de défense » représen
 
 ## INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE LA DÉFENSE
 
-INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 102
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 103

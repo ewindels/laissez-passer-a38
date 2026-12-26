@@ -260,8 +260,6 @@ En conséquence, un amendement a minoré de 290,5 M€ les autorisations d’eng
 
 ### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
-DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17

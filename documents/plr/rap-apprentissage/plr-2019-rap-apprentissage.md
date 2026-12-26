@@ -107,8 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
-FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Équilibre du compte et recettes — p. 9

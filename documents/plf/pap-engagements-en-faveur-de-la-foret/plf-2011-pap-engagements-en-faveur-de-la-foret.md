@@ -431,8 +431,6 @@ Le Partenariat se réunit régulièrement au niveau politique ou technique, la F
 
 ### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
-MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 26
 - Présentation des crédits et des dépenses fiscales — p. 27

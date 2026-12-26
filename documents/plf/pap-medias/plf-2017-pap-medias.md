@@ -99,8 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
-MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13

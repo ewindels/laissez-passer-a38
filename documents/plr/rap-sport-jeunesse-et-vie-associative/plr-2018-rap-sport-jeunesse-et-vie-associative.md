@@ -447,8 +447,6 @@ Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le ser
 
 ### SPORT
 
-SPORT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 26
@@ -3186,8 +3184,6 @@ L’établissement mène actuellement une réflexion afin de stabiliser ces empl
 ### PROGRAMME 163
 
 ### JEUNESSE ET VIE ASSOCIATIVE
-
-JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90

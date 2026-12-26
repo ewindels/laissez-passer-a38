@@ -376,8 +376,6 @@ Indicateur 151-1.1 : Délais de traitement des documents administratifs et des d
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
 - Objectifs et indicateurs de performance — p. 20

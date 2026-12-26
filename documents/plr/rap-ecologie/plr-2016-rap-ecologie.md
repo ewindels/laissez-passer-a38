@@ -153,8 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -815,8 +813,6 @@ L’écart entre les coûts directs (2 638 M€) et les dépenses directes (1 95
 ### PROGRAMME 203
 
 ### INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
-INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -4232,8 +4228,6 @@ L’EPA VNF bénéficiait d’une autorisation au titre de son plafond d’emplo
 
 ### SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
 
-SÉCURITÉ ET AFFAIRES MARITIMES, PÊCHE ET AQUACULTURE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 114
 - Objectifs et indicateurs de performance — p. 116
@@ -5760,8 +5754,6 @@ La mise en œuvre du projet pédagogique de l’ENSM s’est traduite par une dy
 
 ### MÉTÉOROLOGIE
 
-MÉTÉOROLOGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 154
 - Objectifs et indicateurs de performance — p. 156
@@ -6719,8 +6711,6 @@ Le montant correspond au financement d’un dossier PIA par voie de fonds de con
 ### PROGRAMME 113
 
 ### PAYSAGES, EAU ET BIODIVERSITÉ
-
-PAYSAGES, EAU ET BIODIVERSITÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 182
@@ -10844,8 +10834,6 @@ Le total des emplois comptabilise les personnels rattachés au Parc national de 
 
 ### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE
 
-INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 286
 - Objectifs et indicateurs de performance — p. 288
@@ -12063,8 +12051,6 @@ L’IGN a perçu 1,9 M€ au titre du programme d’investissements d’avenir n
 ### PROGRAMME 181
 
 ### PRÉVENTION DES RISQUES
-
-PRÉVENTION DES RISQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 320
@@ -15540,8 +15526,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### ÉNERGIE, CLIMAT ET APRÈS-MINES
 
-ÉNERGIE, CLIMAT ET APRÈS-MINES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 400
 - Objectifs et indicateurs de performance — p. 401
@@ -17167,8 +17151,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### SERVICE PUBLIC DE L'ÉNERGIE
 
-SERVICE PUBLIC DE L'ÉNERGIE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 442
 - Présentation des crédits et des dépenses fiscales — p. 444
@@ -17736,8 +17718,6 @@ En raison de la création tardive du programme, les crédits du Médiateur natio
 ### PROGRAMME 217
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 458

@@ -250,8 +250,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 089 M€, co
 
 ### MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
 
-MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE LA MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits et des dépenses fiscales — p. 16
@@ -1226,8 +1224,6 @@ Une enveloppe de 0,35 M€ est destinée à couvrir les dépenses des services a
 
 ### MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
 - Présentation des crédits et des dépenses fiscales — p. 45
@@ -1505,8 +1501,6 @@ CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT
 ### BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER
 
 ### ET DES COLLECTIVITÉS TERRITORIALES
-
-ET DES COLLECTIVITÉS TERRITORIALES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58
@@ -1848,8 +1842,6 @@ CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLI
 
 ### ET DES COLLECTIVITÉS TERRITORIALES
 
-ET DES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 72
 - Présentation des crédits et des dépenses fiscales — p. 73
@@ -2062,8 +2054,6 @@ En 2011, ces dépenses, d’un montant de 627,09 M€, se décomposent comme sui
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
-
-DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 84

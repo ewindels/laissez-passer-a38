@@ -1156,8 +1156,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ### MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : ÉRIC WŒRTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 42
 - Présentation des crédits et des dépenses fiscales — p. 43

@@ -9636,8 +9636,6 @@ Ce programme a pour finalité de regrouper sur un programme unique dédié pour 
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
 
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 284
 - Présentation des crédits et des dépenses fiscales — p. 285

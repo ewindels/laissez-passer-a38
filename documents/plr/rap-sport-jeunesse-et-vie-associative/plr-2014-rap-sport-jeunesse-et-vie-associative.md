@@ -4345,8 +4345,6 @@ Enfin, le compte 40111 “fournisseurs achats” a lui aussi connu une forte bai
 
 ### MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
 
-MINISTRE CONCERNÉ : PATRICK KANNER, MINISTRE DE LA VILLE, DE LA JEUNESSE ET DES SPORTS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 122
 - Objectifs et indicateurs de performance — p. 124

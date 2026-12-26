@@ -306,8 +306,6 @@ Il n’y a pas d’écart constate. L’absence de recette sur la section s’ex
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
 
-PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -635,8 +633,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
 - Objectifs et indicateurs de performance — p. 29
@@ -963,8 +959,6 @@ Le traitement de la dette du Zimbabwe, initialement prévu en 2016 dans le cadre
 
 ### PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
-PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
 - Présentation des crédits et des dépenses fiscales — p. 41
@@ -1243,8 +1237,6 @@ L’absence de consommation des CP s’explique par l’opération de souscripti
 ### PROGRAMME 854
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
-
-PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50

@@ -102,8 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-DIRECTION DE L'ACTION DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -557,8 +555,6 @@ Les charges à payer 2015 doivent être ajoutées aux dépenses directes 2015 po
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -4430,8 +4426,6 @@ Le plafond d'emploi et le schéma d'emploi 2015 ont été respectés. L'emploi h
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 112
 - Objectifs et indicateurs de performance — p. 114
@@ -6631,8 +6625,6 @@ Les crédits de fonctionnement de la Haute autorité pour la transparence de la 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162

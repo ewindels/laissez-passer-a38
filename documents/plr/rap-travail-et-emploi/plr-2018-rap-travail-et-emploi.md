@@ -391,8 +391,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### ACCÈS ET RETOUR À L'EMPLOI
 
-ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 26
@@ -2636,8 +2634,6 @@ En 2018, le nombre d’emplois sous plafond rémunérés par l’opérateur s’
 
 ### ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
-ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 84
 - Objectifs et indicateurs de performance — p. 90
@@ -4868,8 +4864,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
-AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 148
 - Objectifs et indicateurs de performance — p. 152
@@ -6177,8 +6171,6 @@ La consommation des emplois sous plafond s’élève à 71 ETPT en 2018, contre 
 ### PROGRAMME 155
 
 ### CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
-CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 186

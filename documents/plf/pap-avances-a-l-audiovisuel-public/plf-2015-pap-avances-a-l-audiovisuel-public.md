@@ -295,8 +295,6 @@ En outre-mer, il progresse de 1 €, du fait, exclusivement, de son indexation s
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 19
@@ -1043,8 +1041,6 @@ Dans ce cadre, les principaux enjeux de l’année 2015 identifiés à ce jour, 
 
 ### ARTE FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-ARTE FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 40
 - Objectifs et indicateurs de performance — p. 42
@@ -1513,8 +1509,6 @@ Le maintien des objectifs d’investissements dans les programmes demeurant la p
 ### PROGRAMME 843
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-RADIO FRANCE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
@@ -2112,8 +2106,6 @@ Le chantier de réhabilitation de la Maison de la radio se poursuivra en 2015. L
 ### PROGRAMME 844
 
 ### FRANCE MÉDIAS MONDE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-FRANCE MÉDIAS MONDE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
@@ -2787,8 +2779,6 @@ Sur ces bases, le résultat net de l’exercice 2015 est prévu à l’équilibr
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
-INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 94
 - Objectifs et indicateurs de performance — p. 96
@@ -3340,8 +3330,6 @@ LES COMPTES PREVISIONNELS DE L’INA EN 2015 (sous réserve de l’approbation d
 ### PROGRAMME 847
 
 ### TV5 MONDE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-TV5 MONDE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 110

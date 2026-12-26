@@ -2836,8 +2836,6 @@ A ce stade et malgré le peu de recul que permet le caractère récent de l’ex
 
 ### MAJORATION DE RENTES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MAJORATION DE RENTES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 112
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 113

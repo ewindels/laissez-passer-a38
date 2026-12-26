@@ -3436,8 +3436,6 @@ Un seul programme d’une autre mission a une incidence sur le programme 313 : S
 
 ### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
-ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 106
 - Présentation des crédits et des dépenses fiscales — p. 108

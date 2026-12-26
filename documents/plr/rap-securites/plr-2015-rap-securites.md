@@ -107,8 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-SÉCURITÉS
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -674,8 +672,6 @@ Le programme 207 ne comprend plus depuis le 1er janvier 2015 de crédits de rém
 ### POLICE NATIONALE
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -3173,8 +3169,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86
 - Objectifs et indicateurs de performance — p. 89
@@ -5414,8 +5408,6 @@ L’action 05 regroupe l’ensemble des missions de nature militaire, accomplies
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 136
 - Objectifs et indicateurs de performance — p. 138
@@ -6398,8 +6390,6 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 ### SÉCURITÉ CIVILE
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162

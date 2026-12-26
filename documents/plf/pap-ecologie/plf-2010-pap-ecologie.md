@@ -150,8 +150,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ###### ÉCOLOGIE, DÉVELOPPEMENT ET AMÉNAGEMENT DURABLES
 
-ÉCOLOGIE, DÉVELOPPEMENT ET AMÉNAGEMENT DURABLES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 10
 - Indicateurs principaux de la mission — p. 14

@@ -2445,8 +2445,6 @@ L‘importance de l’écart constaté sur l’action 01 « Soutien aux entrepri
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VICTORIN LUREL, MINISTRE DES OUTRE-MER
 
-CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  VICTORIN LUREL, MINISTRE DES OUTRE-MER
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 72
 - Objectifs et indicateurs de performance — p. 74

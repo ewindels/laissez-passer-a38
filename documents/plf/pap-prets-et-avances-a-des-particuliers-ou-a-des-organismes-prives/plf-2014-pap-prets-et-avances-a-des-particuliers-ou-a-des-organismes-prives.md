@@ -994,8 +994,6 @@ Les prêts du fonds de soutien à la filière automobile visent à accompagner, 
 
 ### PRÊTS AUX PETITES ET MOYENNES ENTREPRISES
 
-PRÊTS AUX PETITES ET MOYENNES ENTREPRISES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
 - Objectifs et indicateurs de performance — p. 45

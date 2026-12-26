@@ -98,8 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-IMMIGRATION, ASILE ET INTÉGRATION
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 12
@@ -409,8 +407,6 @@ Cet écart a également pour origine des charges à payer, en augmentation très
 ### IMMIGRATION ET ASILE
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -2061,8 +2057,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
 ### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
-
-MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 58

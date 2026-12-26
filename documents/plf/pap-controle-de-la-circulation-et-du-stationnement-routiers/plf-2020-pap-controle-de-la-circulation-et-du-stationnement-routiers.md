@@ -102,8 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
-CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
-
 <!-- sommaire -->
 - Présentation du compte — p. 8
 - Présentation de la programmation pluriannuelle — p. 11

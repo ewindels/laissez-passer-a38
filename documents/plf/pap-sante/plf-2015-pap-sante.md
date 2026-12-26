@@ -3044,8 +3044,6 @@ Les crédits indirects déversés par le programme 124 prennent spécifiquement 
 
 ### PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
-PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 98
 - Objectifs et indicateurs de performance — p. 99

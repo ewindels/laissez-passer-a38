@@ -3422,8 +3422,6 @@ b) en coûts complets : le coût des fonctions soutien déversé sur le programm
 
 #### MINISTRE CONCERNÉ : FRANCOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ETAT.
 
-MINISTRE CONCERNÉ : FRANCOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS, ET DE LA RÉFORME DE L’ETAT.
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100
 - Présentation des crédits et des dépenses fiscales — p. 102

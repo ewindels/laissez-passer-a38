@@ -310,8 +310,6 @@ L’absence de recette sur la section s’explique par le fait que la Grèce ne 
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
 
-PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -656,8 +654,6 @@ Enfin, dans le cadre des travaux du Contrôle général économique et financier
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
 - Objectifs et indicateurs de performance — p. 29
@@ -961,8 +957,6 @@ Le traitement de la dette du Zimbabwe, initialement prévu en 2017 dans le cadre
 
 ### PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
-PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
 - Présentation des crédits et des dépenses fiscales — p. 41
@@ -1207,8 +1201,6 @@ Le produit de la souscription a transité par le compte d’affectation spécial
 ### PROGRAMME 854
 
 ### PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
-
-PRÊTS AUX ÉTATS MEMBRES DE L'UNION EUROPÉENNE DONT LA MONNAIE EST L'EURO
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

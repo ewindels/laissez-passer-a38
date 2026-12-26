@@ -430,8 +430,6 @@ Indicateur 302-2.1 : Délai moyen d’immobilisation des marchandises dédouané
 
 ### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 20
 - Objectifs et indicateurs de performance — p. 23
@@ -3303,8 +3301,6 @@ La projection pour les années 2013 à 2015 tient notamment compte d’une prév
 
 ### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 88
 - Objectifs et indicateurs de performance — p. 90
@@ -4604,8 +4600,6 @@ Les crédits de support ainsi ventilés dans le programme « Stratégie des fina
 ### PROGRAMME 218
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 120
@@ -6288,8 +6282,6 @@ Les écarts entre crédits directs et crédits complets s’expliquent au regard
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
-FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 166
 - Objectifs et indicateurs de performance — p. 168
@@ -7806,8 +7798,6 @@ PRESENTATION DES FONCTIONS DE SOUTIEN ET MODALITES DE VENTILATION AU SEIN DU PRO
 ### PROGRAMME 309
 
 ### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
-
-ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 216

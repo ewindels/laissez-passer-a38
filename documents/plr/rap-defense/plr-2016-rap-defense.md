@@ -116,8 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### DÉFENSE
 
-DÉFENSE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -706,8 +704,6 @@ Les principales opérations identifiées en comptabilité générale sont les su
 #### PROGRAMME 144
 
 #### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
-ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
@@ -3469,8 +3465,6 @@ L’écart entre la réalisation et la prévision en 2016 s’explique par la mo
 #### PROGRAMME 178
 
 #### PRÉPARATION ET EMPLOI DES FORCES
-
-PRÉPARATION ET EMPLOI DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 96
@@ -7351,8 +7345,6 @@ DÉPENSES DE FONCTIONNEMENT
 #### PROGRAMME 212
 
 #### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
-SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 194
@@ -14007,8 +13999,6 @@ En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 #### PROGRAMME 146
 
 #### ÉQUIPEMENT DES FORCES
-
-ÉQUIPEMENT DES FORCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 354

@@ -258,8 +258,6 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 
 ### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
-SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 17
@@ -558,8 +556,6 @@ Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’�
 ### PROGRAMME 765
 
 ### ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
-
-ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26

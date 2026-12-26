@@ -321,8 +321,6 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 #### FRANCE TÉLÉVISIONS
 
-FRANCE TÉLÉVISIONS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 17
@@ -1039,8 +1037,6 @@ Le programme régional (métropole et outre-mer) est sensiblement stable par rap
 
 #### ARTE FRANCE
 
-ARTE FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 38
 - Objectifs et indicateurs de performance — p. 40
@@ -1735,8 +1731,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 #### PROGRAMME 843
 
 #### RADIO FRANCE
-
-RADIO FRANCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 58
@@ -2462,8 +2456,6 @@ La diminution du besoin de financement par rapport au budget 2016 est liée au d
 #### PROGRAMME 844
 
 #### FRANCE MÉDIAS MONDE
-
-FRANCE MÉDIAS MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 78
@@ -3295,8 +3287,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 #### PROGRAMME 845
 
 #### INSTITUT NATIONAL DE L'AUDIOVISUEL
-
-INSTITUT NATIONAL DE L'AUDIOVISUEL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
@@ -4138,8 +4128,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 #### PROGRAMME 847
 
 #### TV5 MONDE
-
-TV5 MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126

@@ -106,8 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
-ACTION EXTÉRIEURE DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -587,8 +585,6 @@ Les reprises sur provisions les plus significatives on trait aux paiements effec
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
-MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -3704,8 +3700,6 @@ Les dépenses indiquées ci-dessus relèvent du titre 3 de l'action 7. Il s’ag
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
 - Objectifs et indicateurs de performance — p. 107
@@ -6432,8 +6426,6 @@ L’Institut français respecte le plafond d’emplois fixé à 145 ETPT, avec u
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
-MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170
 - Objectifs et indicateurs de performance — p. 172
@@ -7736,8 +7728,6 @@ Les crédits issus du fonds européen FSI ont également couvert les frais relat
 ### CONFÉRENCE 'PARIS CLIMAT 2015'
 
 ### MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
-
-MINISTRE CONCERNÉ EN 2015 : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 204

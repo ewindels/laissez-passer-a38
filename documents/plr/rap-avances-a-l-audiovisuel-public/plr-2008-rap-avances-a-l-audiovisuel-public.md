@@ -291,8 +291,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 18
@@ -1022,8 +1020,6 @@ BILAN CONSOLIDE - PASSIF
 
 ### ARTE-FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-ARTE-FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
 - Présentation des crédits et des dépenses fiscales — p. 42
@@ -1731,8 +1727,6 @@ BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 
 ### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
 - Présentation des crédits et des dépenses fiscales — p. 64
@@ -2435,8 +2429,6 @@ Bilan – passif :
 
 ### RADIO FRANCE INTERNATIONALE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
-RADIO FRANCE INTERNATIONALE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 84
 - Présentation des crédits et des dépenses fiscales — p. 85
@@ -2881,8 +2873,6 @@ Par ailleurs, au regard de la situation des capitaux propres de RFI qui sont dev
 ### PROGRAMME 845
 
 ### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
-
-INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100

@@ -114,8 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉGALITÉ DES TERRITOIRES ET LOGEMENT
 
-ÉGALITÉ DES TERRITOIRES ET LOGEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 12
@@ -533,8 +531,6 @@ L’écart entre les coûts directs définitifs (552 M€) et les dépenses dire
 ### PROGRAMME 177
 
 ### HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
-HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1676,8 +1672,6 @@ DÉPENSES D’INTERVENTION
 
 ### AIDE À L'ACCÈS AU LOGEMENT
 
-AIDE À L'ACCÈS AU LOGEMENT
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 59
@@ -2283,8 +2277,6 @@ La convention État-Action Logement du 2 décembre 2014 prévoit l’arrêt de l
 ### PROGRAMME 135
 
 ### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
-URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 76

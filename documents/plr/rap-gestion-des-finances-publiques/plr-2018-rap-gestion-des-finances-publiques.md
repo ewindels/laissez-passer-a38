@@ -3565,8 +3565,6 @@ Enfin, en matière de fiscalité indirecte, la DGFiP a poursuivi les travaux rel
 
 ### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
-CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90
 - Objectifs et indicateurs de performance — p. 92
@@ -5539,8 +5537,6 @@ La consommation de crédits d’intervention, d’un montant de 0,09 M€ en AE 
 
 ### FACILITATION ET SÉCURISATION DES ÉCHANGES
 
-FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 136
 - Objectifs et indicateurs de performance — p. 138
@@ -7224,8 +7220,6 @@ Par ailleurs, la Douane a participé au financement de plusieurs organisations i
 ### PROGRAMME 148
 
 ### FONCTION PUBLIQUE
-
-FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 176

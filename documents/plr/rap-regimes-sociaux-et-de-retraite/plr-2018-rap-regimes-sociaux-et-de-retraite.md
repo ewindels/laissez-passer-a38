@@ -259,8 +259,6 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 
 ### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
 
-RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -983,8 +981,6 @@ L’année 2018 se distingue ainsi significativement de l’année 2017 qui avai
 
 ### RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
-RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32
 - Objectifs et indicateurs de performance — p. 33
@@ -1657,8 +1653,6 @@ La deuxième convention d’objectif et de gestion (COG) de l’Enim a été sig
 ### PROGRAMME 195
 
 ### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
-
-RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52

@@ -5744,8 +5744,6 @@ Les coûts directs des actions comprennent des charges décaissées (personnel, 
 
 ### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
-PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 164
 - Objectifs et indicateurs de performance — p. 167
@@ -7662,8 +7660,6 @@ La méthode de calcul des coûts complets des actions de politique publique a é
 ### PROGRAMME 101
 
 ### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 214
@@ -10845,8 +10841,6 @@ La méthode de calcul des coûts complets des actions de politique publique a é
 ### PROGRAMME 335
 
 ### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
-
-CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 :  CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 308

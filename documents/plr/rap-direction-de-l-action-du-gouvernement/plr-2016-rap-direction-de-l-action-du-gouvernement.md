@@ -110,8 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### DIRECTION DE L'ACTION DU GOUVERNEMENT
 
-DIRECTION DE L'ACTION DU GOUVERNEMENT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -537,8 +535,6 @@ Le rattachement des charges à l’exercice Les charges à rattacher à l’exer
 ### PROGRAMME 129
 
 ### COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
-COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -4847,8 +4843,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PROTECTION DES DROITS ET LIBERTÉS
 
-PROTECTION DES DROITS ET LIBERTÉS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 118
 - Objectifs et indicateurs de performance — p. 120
@@ -6953,8 +6947,6 @@ Les dépenses de fonctionnement correspondent principalement aux honoraires des 
 ### PROGRAMME 333
 
 ### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
-
-MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 168

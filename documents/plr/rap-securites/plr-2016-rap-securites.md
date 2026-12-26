@@ -115,8 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SÉCURITÉS
 
-SÉCURITÉS
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -589,8 +587,6 @@ L’écart de -11 M€ entre les coûts directs et les dépenses directes du pro
 ### PROGRAMME 176
 
 ### POLICE NATIONALE
-
-POLICE NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -3415,8 +3411,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### GENDARMERIE NATIONALE
 
-GENDARMERIE NATIONALE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
 - Objectifs et indicateurs de performance — p. 95
@@ -5600,8 +5594,6 @@ ACTION N° 05 Exercice des missions militaires
 
 ### SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
-SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 142
 - Objectifs et indicateurs de performance — p. 145
@@ -6549,8 +6541,6 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 ### PROGRAMME 161
 
 ### SÉCURITÉ CIVILE
-
-SÉCURITÉ CIVILE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 170

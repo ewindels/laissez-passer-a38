@@ -577,8 +577,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 30
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 32
@@ -1385,8 +1383,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 59
@@ -1986,8 +1982,6 @@ Le futur transfert au CNC du recouvrement de la taxe sur le prix des entrées au
 
 ## MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
-MINISTRE CONCERNÉ : RENAUD DONNEDIEU DE VABRES, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 78
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 79
@@ -2425,8 +2419,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
-MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 100
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 101
@@ -2858,8 +2850,6 @@ L’installation et l’exploitation d’un centre de « Back-up » multi-infrac
 
 ## MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 118
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 119
@@ -3259,8 +3249,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
-MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 136
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 137
@@ -3619,8 +3607,6 @@ Ils doivent également permettre, en 2007, le développement d’une base de don
 ## PROGRAMME 776 : INNOVATION ET PARTENARIAT
 
 ## MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
-
-MINISTRE CONCERNÉ : DOMINIQUE BUSSEREAU, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 150
@@ -4068,8 +4054,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 170
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 171
@@ -4330,8 +4314,6 @@ Ce taux de participation au désendettement de l’État est une fraction interm
 ## PROGRAMME 722 : DÉPENSES IMMOBILIÈRES
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 184
@@ -4771,8 +4753,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 731 : OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 204
@@ -5386,8 +5366,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 224
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 225
@@ -5966,8 +5944,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 248
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 249
@@ -6522,8 +6498,6 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 268
@@ -7770,8 +7744,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 316
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 317
@@ -8029,8 +8001,6 @@ DÉPENSES D’INTERVENTION
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 330
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 331
@@ -8262,8 +8232,6 @@ DÉPENSES D’INTERVENTION
 ## PROGRAMME 813 : RELATIONS AVEC L’UNION DES COMORES
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 342
@@ -8629,8 +8597,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 362
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 363
@@ -8909,8 +8875,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 378
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 379
@@ -9169,8 +9133,6 @@ Répondant soit à des situations d'urgence -qu'il s'agisse d'assurer la continu
 ## PROGRAMME 824 : AVANCES À DES SERVICES DE L’ÉTAT
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 390
@@ -9605,8 +9567,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 ## PROGRAMME 822 : TÉLÉVISION
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 410
@@ -10131,8 +10091,6 @@ Les dépenses d’ARTE France devraient se décomposer en 2007 comme suit :
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 430
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 431
@@ -10623,8 +10581,6 @@ La dotation publique allouée à RFI au titre de la redevance en PLF 2007 s’é
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 450
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 451
@@ -11109,8 +11065,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 472
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 473
@@ -11466,8 +11420,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 ## PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 488
@@ -12009,8 +11961,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 512
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 513
@@ -12276,8 +12226,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 526
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 527
@@ -12525,8 +12473,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 538
@@ -12943,8 +12889,6 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 ## MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
 
-MINISTRE CONCERNÉ : JEAN-FRANÇOIS COPÉ, MINISTRE DÉLÉGUÉ AU BUDGET ET A LA RÉFORME DE L’ÉTAT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 558
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 559
@@ -13339,8 +13283,6 @@ Pour 2007, le crédit demandé est augmenté de 60 000 € par rapport à 2006.
 ## PROGRAMME 862 : PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
 
 ## MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
-MINISTRE CONCERNÉ : THIERRY BRETON : MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 574

@@ -125,8 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENSEIGNEMENT SCOLAIRE
 
-ENSEIGNEMENT SCOLAIRE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 15
@@ -914,8 +912,6 @@ L'écart entre les coûts directs et les dépenses directes, négatif à hauteur
 ### PROGRAMME 140
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30
@@ -2202,8 +2198,6 @@ ACTION N° 07 Personnels en situations diverses
 ### PROGRAMME 141
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 66
@@ -4328,8 +4322,6 @@ ACTION N° 13 Personnels en situations diverses
 
 ### VIE DE L'ÉLÈVE
 
-VIE DE L'ÉLÈVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 122
 - Objectifs et indicateurs de performance — p. 126
@@ -6027,8 +6019,6 @@ Les subventions attribuées aux associations assurant la mise en œuvre des poli
 ### PROGRAMME 139
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 166
@@ -7841,8 +7831,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 ### PROGRAMME 214
 
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
-SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 210
@@ -12241,8 +12229,6 @@ Ce projet qui s’appuie sur l’application numérique Mathador a notamment pou
 ### PROGRAMME 143
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
-
-ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 312

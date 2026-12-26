@@ -6533,8 +6533,6 @@ Le programme 151 «Français à l’étranger et affaires consulaires» reçoit 
 
 ### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
 
-PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 196
 - Présentation des crédits et des dépenses fiscales — p. 197

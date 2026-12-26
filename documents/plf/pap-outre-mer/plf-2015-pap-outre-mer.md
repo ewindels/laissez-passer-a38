@@ -1607,8 +1607,6 @@ Les déversements opérés en CAC majorent au global les crédits directs du pro
 
 ### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
 
-CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ : GEORGE PAU-LANGEVIN, MINISTRE DES OUTRE-MER
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
 - Objectifs et indicateurs de performance — p. 58

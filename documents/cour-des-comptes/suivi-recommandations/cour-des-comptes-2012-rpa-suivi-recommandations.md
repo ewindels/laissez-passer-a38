@@ -739,8 +739,6 @@ Dans le prolongement de cette enquête et de celle qu’elle avait réalisée en
 
 #### SOMMAIRE DES REPONSES
 
-SOMMAIRE DES REPONSES
-
 <!-- sommaire -->
 - Ministre du travail, de l’emploi et de la santé — p. 40
 - Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 41
@@ -1020,8 +1018,6 @@ Enfin, au-delà des juridictions administratives, comme le rappelle fréquemment
 <!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
-
-SOMMAIRE DES REPONSES
 
 <!-- sommaire -->
 - Premier ministre — p. 56
@@ -3503,8 +3499,6 @@ Dans cette perspective, la Cour recommande de :
 <!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
-
-SOMMAIRE DES REPONSES
 
 <!-- sommaire -->
 - Ministre du travail, de l’emploi et de la santé — p. 194
@@ -6061,8 +6055,6 @@ En conséquence, la Cour recommande :
 
 #### SOMMAIRE DES REPONSES
 
-SOMMAIRE DES REPONSES
-
 <!-- sommaire -->
 - Ministre du travail, de l’emploi et de la santé — p. 340
 - Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 345
@@ -6893,8 +6885,6 @@ Elle leur recommande :
 
 #### SOMMAIRE DES REPONSES
 
-SOMMAIRE DES REPONSES
-
 <!-- sommaire -->
 - Ministre du travail, de l’emploi et de la santé — p. 382
 - Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement — p. 385
@@ -7474,8 +7464,6 @@ Ainsi, la Cour réitère ses recommandations antérieures et en formule cinq sup
 <!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
-
-SOMMAIRE DES REPONSES
 
 <!-- sommaire -->
 - Ministre de l’économie, des finances et de l’industrie — p. 416

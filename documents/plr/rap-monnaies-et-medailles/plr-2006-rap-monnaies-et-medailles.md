@@ -350,8 +350,6 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTIVITÉS RÉGALIENNES
 
-ACTIVITÉS RÉGALIENNES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
 - Présentation des crédits et des dépenses fiscales — p. 21
@@ -1173,8 +1171,6 @@ D’importantes réalisations ont été menées en matière d’investissement p
 ## PROGRAMME 632
 
 ## ACTIVITÉS COMMERCIALES
-
-ACTIVITÉS COMMERCIALES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46

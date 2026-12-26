@@ -321,8 +321,6 @@ L'ensemble des recettes PVe et carnets à souches a néanmoins diminué à mi-an
 
 ### RADARS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-RADARS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -928,8 +926,6 @@ Depuis la LFI 2013, le programme 751 participe, à concurrence de 4,2 M€, aux 
 
 ### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 34
 - Objectifs et indicateurs de performance — p. 35
@@ -1178,8 +1174,6 @@ Assistance à maîtrise d’ouvrage Le développement de l’application FAETON 
 ### PROGRAMME 753
 
 ### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
-CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44
@@ -1599,8 +1593,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
-CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58
 - Présentation des crédits et des dépenses fiscales — p. 59
@@ -1823,8 +1815,6 @@ En 2015, les dépenses du programme 754, d’un montant de 667,19 M€, se déco
 ### PROGRAMME 755
 
 ### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
-
-DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 66

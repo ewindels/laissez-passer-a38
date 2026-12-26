@@ -226,8 +226,6 @@ La progression de la masse salariale, assiette de la taxe d’apprentissage, a c
 
 ### RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
-RÉPARTITION RÉGIONALE DE LA RESSOURCE CONSACRÉE AU DÉVELOPPEMENT DE L'APPRENTISSAGE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
 - Présentation des crédits et des dépenses fiscales — p. 18
@@ -517,8 +515,6 @@ Le versement auprès des conseils régionaux a fait l’objet d’un acte de ges
 ### PROGRAMME 790
 
 ### CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
-
-CORRECTION FINANCIÈRE DES DISPARITÉS RÉGIONALES DE TAXE D'APPRENTISSAGE ET INCITATIONS AU DÉVELOPPEMENT DE L'APPRENTISSAGE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26

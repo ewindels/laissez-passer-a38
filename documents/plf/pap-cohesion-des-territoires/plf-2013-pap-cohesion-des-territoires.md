@@ -310,8 +310,6 @@ Indicateur 177-1.2 : Proportion des demandes adressées aux SIAO qui débouchent
 
 #### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
-PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
 - Objectifs et indicateurs de performance — p. 18
@@ -1327,8 +1325,6 @@ Le coût complet des dépenses prévisibles 2013 du programme 177 s’élève à
 #### PROGRAMME 109
 
 #### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
-
-AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 48

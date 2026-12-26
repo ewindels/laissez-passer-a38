@@ -106,8 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMMIGRATION, ASILE ET INTÉGRATION
 
-IMMIGRATION, ASILE ET INTÉGRATION
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 12
@@ -416,8 +414,6 @@ Les écarts concernent principalement le programme 303 en raison :
 ### PROGRAMME 303
 
 ### IMMIGRATION ET ASILE
-
-IMMIGRATION ET ASILE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -2036,8 +2032,6 @@ Les 17 ETPT sont mis à disposition par le programme 216.
 ### PROGRAMME 104
 
 ### INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
-
-INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62

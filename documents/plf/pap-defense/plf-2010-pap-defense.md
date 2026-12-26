@@ -107,8 +107,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ### DÉFENSE
 
-DÉFENSE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Indicateurs principaux de la mission — p. 11

@@ -86,8 +86,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Tableau d’équilibre — p. 10

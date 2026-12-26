@@ -294,8 +294,6 @@ La politique de dynamisation de la gestion du patrimoine immatériel de l’Éta
 
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
-MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
 - Présentation des crédits et des dépenses fiscales — p. 21

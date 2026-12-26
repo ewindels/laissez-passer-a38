@@ -747,8 +747,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
 - Objectifs et indicateurs de performance — p. 30
@@ -2037,8 +2035,6 @@ ACTION N° 07 Personnels en situations diverses
 ### PROGRAMME 141
 
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62
@@ -4176,8 +4172,6 @@ ACTION N° 13 Personnels en situations diverses
 
 ### VIE DE L'ÉLÈVE
 
-VIE DE L'ÉLÈVE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 120
 - Objectifs et indicateurs de performance — p. 123
@@ -5805,8 +5799,6 @@ Une subvention attribuée à l’Union sportive de l’enseignement du premier d
 ### PROGRAMME 139
 
 ### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162
@@ -7515,8 +7507,6 @@ L’exécution retracée ici correspond à une erreur d’imputation. Ces crédi
 ### PROGRAMME 214
 
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
-SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 204
@@ -11960,8 +11950,6 @@ L’établissement a par ailleurs consommé 19 ETPT hors plafond correspondant �
 ### PROGRAMME 143
 
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
-
-ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 306

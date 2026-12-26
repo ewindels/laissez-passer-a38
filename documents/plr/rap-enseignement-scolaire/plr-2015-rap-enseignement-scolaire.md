@@ -117,8 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ENSEIGNEMENT SCOLAIRE
 
-ENSEIGNEMENT SCOLAIRE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 16
@@ -843,8 +841,6 @@ Les charges à payer, dont le montant est en hausse (8,2 M€ en 2015 contre 7,1
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32
@@ -2188,8 +2184,6 @@ ACTION N° 07 Personnels en situations diverses
 ### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
@@ -4354,8 +4348,6 @@ La dépense effectuée concerne des frais de déplacement.
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126
 - Objectifs et indicateurs de performance — p. 130
@@ -6173,8 +6165,6 @@ La subvention attribuée à l’Union sportive de l’enseignement du premier de
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 174
 - Objectifs et indicateurs de performance — p. 177
@@ -7963,8 +7953,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 ### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 ### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 216
@@ -11546,8 +11534,6 @@ L’établissement a eu recours en 2015 à des emplois hors plafond (48 ETPT) co
 ### ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 ### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 304

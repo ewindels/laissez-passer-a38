@@ -3028,8 +3028,6 @@ En 2006, l’écart global entre la prévision de dépenses et la consommation d
 
 ### VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
-VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
-
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 110
 - Rappel de la présentation du programme — p. 114

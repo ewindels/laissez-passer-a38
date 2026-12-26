@@ -100,8 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Évaluation des recettes — p. 13
@@ -534,8 +532,6 @@ La méthodologie n’a pas évolué entre le PLF 2016 et le PLF 2017.
 ### ÉDITION ET DIFFUSION
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24
@@ -1107,8 +1103,6 @@ TABLEAU RECAPITULATIF DE L'ENSEMBLE DES PROJETS D'INVESTISSEMENT
 ### PILOTAGE ET RESSOURCES HUMAINES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 46

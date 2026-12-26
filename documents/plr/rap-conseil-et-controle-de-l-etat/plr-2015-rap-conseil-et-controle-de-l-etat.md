@@ -106,8 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### CONSEIL ET CONTRÔLE DE L'ÉTAT
 
-CONSEIL ET CONTRÔLE DE L'ÉTAT
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 13
@@ -640,8 +638,6 @@ Il convient de souligner que l’écart en 2015 entre dépenses directes et coû
 ### CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -2085,8 +2081,6 @@ Les dépenses hors titre 2 constatées sur cette action résultent d'une erreur 
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60
 - Objectifs et indicateurs de performance — p. 63
@@ -3073,8 +3067,6 @@ DÉPENSES DE FONCTIONNEMENT
 ### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 84
@@ -4620,8 +4612,6 @@ L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M�
 ### HAUT CONSEIL DES FINANCES PUBLIQUES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 122

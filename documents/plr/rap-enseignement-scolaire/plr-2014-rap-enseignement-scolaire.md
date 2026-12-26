@@ -641,8 +641,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 26
 - Objectifs et indicateurs de performance — p. 30
@@ -2386,8 +2384,6 @@ Les dotations aux provisions concernent essentiellement les transferts aux autre
 #### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70
@@ -5137,8 +5133,6 @@ Les dotations aux provisions concernent essentiellement les transferts aux autre
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 136
 - Objectifs et indicateurs de performance — p. 140
@@ -7109,8 +7103,6 @@ Par ailleurs, en ce qui concerne le rattachement des charges à l’exercice 201
 #### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 186
@@ -12963,8 +12955,6 @@ Quant aux charges à payer, elles s’élèvent à 36 205 K€ dont 1 223 K€ s
 
 #### MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
 
-MINISTRE CONCERNÉE : NAJAT VALLAUD-BELKACEM, MINISTRE DE L’ÉDUCATION NATIONALE, DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 326
 - Objectifs et indicateurs de performance — p. 328
@@ -13420,8 +13410,6 @@ Le montant des crédits prévus en LFI 2014, sur le programme 408 « Internats d
 #### ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 #### MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
-
-MINISTRE CONCERNÉ : STÉPHANE LE FOLL, MINISTRE DE L’AGRICULTURE, DE L’AGROALIMENTAIRE ET DE LA FORÊT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 340

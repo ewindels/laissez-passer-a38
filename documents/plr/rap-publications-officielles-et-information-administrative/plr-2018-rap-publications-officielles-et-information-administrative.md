@@ -102,8 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Présentation budgétaire — p. 12
@@ -435,8 +433,6 @@ SECTION DES OPÉRATIONS EN CAPITAL
 ### PROGRAMME 623
 
 ### ÉDITION ET DIFFUSION
-
-ÉDITION ET DIFFUSION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1093,8 +1089,6 @@ Le tableau ci-après retrace l’ensemble des investissements réalisés en 2018
 ### PROGRAMME 624
 
 ### PILOTAGE ET RESSOURCES HUMAINES
-
-PILOTAGE ET RESSOURCES HUMAINES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40

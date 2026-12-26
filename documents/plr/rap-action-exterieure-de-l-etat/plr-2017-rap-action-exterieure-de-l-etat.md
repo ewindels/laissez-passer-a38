@@ -534,8 +534,6 @@ Les dotations pour provisions les plus significatives pour la mission concernent
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
 - Objectifs et indicateurs de performance — p. 25
@@ -3378,8 +3376,6 @@ Les dépenses indiquées ci-dessus relèvent d’activités pour lesquelles le t
 ### PROGRAMME 185
 
 ### DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
-DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90
@@ -6504,8 +6500,6 @@ L'exécution du plafond d'emplois est de 140 ETPT. Le plafond d'emplois est donc
 ### PROGRAMME 151
 
 ### FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
-FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 164

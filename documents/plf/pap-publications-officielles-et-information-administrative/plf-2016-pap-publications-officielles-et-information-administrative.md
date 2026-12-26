@@ -100,8 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
-PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Tableau d’équilibre — p. 10
@@ -480,8 +478,6 @@ La méthodologie n’a pas évolué entre le PLF 2015 et le PLF 2016.
 ### ÉDITION ET DIFFUSION
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -1100,8 +1096,6 @@ Le tableau présenté ci-dessous retrace l’ensemble des opérations d’invest
 ### PILOTAGE ET RESSOURCES HUMAINES
 
 ### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
-
-MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42

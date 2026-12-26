@@ -116,8 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 11
@@ -585,8 +583,6 @@ L'écart négatif de 75 M€ (1,15 %) entre les coûts et les dépenses est le r
 ### PROGRAMME 304
 
 ### INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
-INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 22
@@ -2275,8 +2271,6 @@ La sous-consommation s’explique par plusieurs vacances de poste.
 
 ### HANDICAP ET DÉPENDANCE
 
-HANDICAP ET DÉPENDANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
 - Objectifs et indicateurs de performance — p. 72
@@ -3317,8 +3311,6 @@ Sur l’action 13, 292 500 € en AE et 347 000 € en CP ont été consommés a
 
 ### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
 - Objectifs et indicateurs de performance — p. 106
@@ -4342,8 +4334,6 @@ Par ailleurs, les crédits déconcentrés ont financé des actions locales, pour
 ### PROGRAMME 124
 
 ### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 130

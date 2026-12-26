@@ -768,8 +768,6 @@ La Cour formule les recommandations suivantes :
 
 ##### Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Ministre des affaires sociales et de la santé — p. 40
 - Ministre de la défense — p. 41
@@ -1439,8 +1437,6 @@ Au terme de son contrôle, la Cour recommande :
 
 ##### Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 68
 - Réponse commune de la ministre de l’écologie, du développement durable et de l’énergie et du ministre délégué auprès de la ministre de l’écologie, du développement durable et de l’énergie, chargé des transports, de la mer et de la pêche — p. 69
@@ -1682,8 +1678,6 @@ La Cour rappelle donc sa recommandation de modifier les dispositions du code gé
 <!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Ministre de l’intérieur — p. 82
@@ -2080,8 +2074,6 @@ La Cour formule les recommandations suivantes :
 <!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 #### Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Ministre du travail, de l’emploi, de la formation professionnelle et du dialogue social et t du ministre délégué chargé de la formation professionnelle et de l’apprentissage — p. 104
@@ -2901,8 +2893,6 @@ Pour l’État :
 
 ##### Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 144
 - Ministre de l’égalité des territoires et du logement — p. 146
@@ -3707,8 +3697,6 @@ Recommandations nouvelles :
 
 ##### Sommaire des réponses
 
-Sommaire des réponses
-
 <!-- sommaire -->
 - Réponse commune du ministre de l’économie et des finances et du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget — p. 182
 - Gouverneur de la Banque de France — p. 186
@@ -4038,8 +4026,6 @@ La Cour et la chambre territoriale recommandent dès lors au syndicat de :
 <!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 #### Sommaire des réponses
-
-Sommaire des réponses
 
 <!-- sommaire -->
 - Ministre de l’intérieur — p. 202

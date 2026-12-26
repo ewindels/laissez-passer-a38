@@ -174,8 +174,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 15
@@ -576,8 +574,6 @@ N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montan
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
-CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 30
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 31
@@ -915,8 +911,6 @@ N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montan
 ## PROGRAMME 121
 
 ## CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
-
-CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : NICOLAS SARKOZY, MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR ET DE L’AMÉNAGEMENT DU TERRITOIRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 46

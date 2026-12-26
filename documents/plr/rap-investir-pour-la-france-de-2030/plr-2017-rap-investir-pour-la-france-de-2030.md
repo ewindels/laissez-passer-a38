@@ -297,8 +297,6 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 ### SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
 
-SOUTIEN DES PROGRÈS DE L'ENSEIGNEMENT ET DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 17
@@ -986,8 +984,6 @@ DÉPENSES D’INTERVENTION
 
 ### VALORISATION DE LA RECHERCHE
 
-VALORISATION DE LA RECHERCHE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34
 - Objectifs et indicateurs de performance — p. 36
@@ -1618,8 +1614,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### PROGRAMME 423
 
 ### ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
-
-ACCÉLÉRATION DE LA MODERNISATION DES ENTREPRISES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 50

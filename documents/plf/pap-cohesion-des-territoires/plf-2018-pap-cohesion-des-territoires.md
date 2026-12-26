@@ -121,8 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### COHÉSION DES TERRITOIRES
 
-COHÉSION DES TERRITOIRES
-
 <!-- sommaire -->
 - Présentation de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits — p. 13

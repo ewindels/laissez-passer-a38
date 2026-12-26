@@ -115,8 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉCONOMIE
 
-ÉCONOMIE
-
 <!-- sommaire -->
 - Bilan de la programmation pluriannuelle — p. 8
 - Récapitulation des crédits et des emplois — p. 12
@@ -607,8 +605,6 @@ Ce programme étant nouvellement introduit dans les travaux d’analyse des coû
 ### PROGRAMME 134
 
 ### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
-
-DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 24
@@ -4320,8 +4316,6 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### PLAN 'FRANCE TRÈS HAUT DÉBIT'
 
-PLAN 'FRANCE TRÈS HAUT DÉBIT'
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 110
 - Objectifs et indicateurs de performance — p. 112
@@ -4769,8 +4763,6 @@ Cette exécution représente le rétablissement de crédits opérés dans le cad
 ### PROGRAMME 220
 
 ### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
-
-STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 126
@@ -6151,8 +6143,6 @@ Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranc
 ### PROGRAMME 305
 
 ### STRATÉGIE ÉCONOMIQUE ET FISCALE
-
-STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 160

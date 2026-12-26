@@ -309,8 +309,6 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 ### FRANCE TÉLÉVISIONS
 
-FRANCE TÉLÉVISIONS
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
 - Objectifs et indicateurs de performance — p. 16
@@ -974,8 +972,6 @@ Au 31 décembre 2018, la trésorerie nette de France Télévisions S.A. est posi
 
 ### ARTE FRANCE
 
-ARTE FRANCE
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 36
 - Objectifs et indicateurs de performance — p. 37
@@ -1443,8 +1439,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 ### PROGRAMME 843
 
 ### RADIO FRANCE
-
-RADIO FRANCE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 56
@@ -2058,8 +2052,6 @@ Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui con
 ### PROGRAMME 844
 
 ### FRANCE MÉDIAS MONDE
-
-FRANCE MÉDIAS MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 76
@@ -2848,8 +2840,6 @@ En matière de charges de personnel (base comptes 64 après neutralisation des l
 
 ### INSTITUT NATIONAL DE L'AUDIOVISUEL
 
-INSTITUT NATIONAL DE L'AUDIOVISUEL
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
 - Objectifs et indicateurs de performance — p. 103
@@ -3429,8 +3419,6 @@ La part la plus importante des investissements est réalisée par la Directions 
 ### PROGRAMME 847
 
 ### TV5 MONDE
-
-TV5 MONDE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 122

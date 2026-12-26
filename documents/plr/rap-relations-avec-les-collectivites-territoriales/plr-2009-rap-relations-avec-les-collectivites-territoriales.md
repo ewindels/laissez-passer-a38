@@ -1102,8 +1102,6 @@ Au total, 0,3 M€ en AE et CP ont été ouverts et consommés en 2009.
 
 ### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
 
-CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : BRICE HORTEFEUX, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER ET DES COLLECTIVITÉS TERRITORIALES
-
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 52
 - Présentation des crédits et des dépenses fiscales — p. 53
