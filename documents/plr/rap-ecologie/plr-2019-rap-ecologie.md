@@ -13327,7 +13327,7 @@ Les activités de l’ASN et les profils de postes ne sont pas compatibles avec 
 <!-- tableau id=p343-t598 pages=343 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés | + | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | G 432 |
 | › Effectifs gérants | T=a+b+c+d 9 | T / G 2,08 % |

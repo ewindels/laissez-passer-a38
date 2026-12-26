@@ -178,7 +178,7 @@ Section des opérations courantes
 <!-- tableau id=p008-t373 pages=8 -->
 Section des opérations en capital
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
+| Numéro des lignes et désignation des recettes | + | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- |
 | 9800 | Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.500.000 202.958 5.702.958 5.500.000 |  | 10.865.000 | \+5.365.000 +13.000.000 -22.958 +18.342.042 +5.365.000 |
 | 9300 |  |  |  | 13.000.000 |  |
@@ -314,7 +314,7 @@ Récapitulation des crédits par section et programme
 <!-- tableau id=p014-t182 pages=14 -->
 Section des opérations courantes
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 631 | Activités régaliennes | 35.810.338 | 41.354.614 |  | 35.810.338 | 41.354.614 |  |
 | › 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 28.090.215 | 33.885.614 |  | 28.090.215 | 33.885.614 |  |
@@ -342,7 +342,7 @@ Section des opérations courantes
 <!-- tableau id=p015-t181 pages=15 -->
 Section des opérations en capital
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 631 | Activités régaliennes | 770.000 | 7.705.000 |  | 770.000 | 7.705.000 |  |
 | › 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 570.000 | 6.780.000 |  | 570.000 | 6.780.000 |  |
@@ -1173,7 +1173,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p038-t593 pages=38 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 2 | 2 | 0 | 245.010 |
 | Catégorie A |  |  | 16 | 16 | 0 | 1.331.236 |
@@ -2709,7 +2709,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p070-t523 pages=70 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 4 | 4 | 0 | 469.020 |
 | Catégorie A |  |  | 31 | 31 | 0 | 2.548.374 |

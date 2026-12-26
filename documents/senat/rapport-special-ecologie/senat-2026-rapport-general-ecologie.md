@@ -2762,7 +2762,7 @@ Quant à lui, le projet de loi de finances pour 2026 ne prévoit pas de revalori
 <!-- tableau id=p132-t134 pages=132 unite="(en milliers d’euros)" -->
 Les crédits du CAS par programme en 2026
 
-| Programme | Programme | Exécution 2024 | LFI 2025 | PLF 2026 |
+| Programme | + | Exécution 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- |
 | 793 « Électrification rurale » | AE | 350,3 | 362,3 | 362,3 |
 | › | CP | 350,6 | 362,3 | 362,3 |

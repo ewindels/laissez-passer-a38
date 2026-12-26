@@ -533,7 +533,7 @@ Le coût des mesures correspond aux montants des dépenses exposées par les org
 <!-- tableau id=p016-t565 pages=16 -->
 Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
-| Mesures d'exonérations et taux de couverture | Mesures d'exonérations et taux de couverture | 2015 | 2016 | 2017 | 2018 |
+| Mesures d'exonérations et taux de couverture | + | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 |  | Exonérations | 3,4 | 3,6 | 6,2 | 6,6 |
 |  | Remboursements de l’État prévu en LFI | 3,5 | 3,8 | 6,2 | 6,1 |

@@ -288,7 +288,7 @@ France.
 <!-- tableau id=p014-t254 pages=14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265 662 599 | 145 988 523 | 1 090 000 | 3 703 437 | 416 444 559 | 418 752 059 |
 | 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
@@ -312,7 +312,7 @@ France.
 <!-- tableau id=p014-t530 pages=14 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265 662 599 | 145 603 523 | 1 090 000 | 3 703 437 | 416 059 559 | 418 367 059 |
 | 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
@@ -341,7 +341,7 @@ France.
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 237 024 529 | 116 551 826 | 2 444 950 | 4 413 887 | 360 435 192 |
 | 02 | Action européenne | 12 053 166 | 11 308 545 | 106 769 | 49 390 461 | 72 858 941 |
@@ -357,7 +357,7 @@ France.
 <!-- tableau id=p015-t451 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 237 024 529 | 113 471 589 | 2 072 925 | 4 358 876 | 356 927 919 |
 | 02 | Action européenne | 12 053 166 | 11 304 696 | 113 446 | 49 020 951 | 72 492 259 |
@@ -378,7 +378,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p016-t378 pages=16 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 370 378 996 |
 | 02 | Action européenne | 72 183 224 |
@@ -399,7 +399,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p017-t335 pages=17 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 309 265 718 | 132 679 737 |  | 2 965 605 | 444 911 060 |
 | 02 | Action européenne | 8 101 511 | 9 158 588 |  | 53 315 001 | 70 575 100 |
@@ -550,7 +550,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 360 435 192 | 356 927 919 |
 | 02 | Action européenne | 72 858 941 | 72 492 259 |
@@ -772,7 +772,7 @@ Le coefficient de gestion devrait notamment permettre d’établir une base de c
 <!-- tableau id=p030-t252 pages=30 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265 662 599 | 150 781 960 | 418 752 059 | 265 662 599 | 150 396 960 | 418 367 059 |
 | 02 | Action européenne | 12 698 913 | 59 445 300 | 72 144 213 | 12 698 913 | 59 445 300 | 72 144 213 |
@@ -801,7 +801,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p031-t131 pages=31 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 237 024 529 | 123 410 663 | 360 435 192 | 237 024 529 | 119 903 390 | 356 927 919 |
 | 02 | Action européenne | 12 053 166 | 60 805 775 | 72 858 941 | 12 053 166 | 60 439 093 | 72 492 259 |
@@ -886,7 +886,7 @@ La consommation moyenne annuelle, soit 8.745 ETP, s'est élevée à 99,25% de la
 <!-- tableau id=p033-t549 pages=33 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 3 815 |  | 3 759 |
 | 02 | Action européenne | 148 |  | 142 |
@@ -1933,7 +1933,7 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- tableau id=p065-t254 pages=65 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 1 030 000 | 30 427 600 | 111 165 055 | 111 275 455 |
@@ -1955,7 +1955,7 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- tableau id=p065-t521 pages=65 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 0 | 30 427 600 | 110 135 055 | 110 245 455 |
@@ -1982,7 +1982,7 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- tableau id=p066-t255 pages=66 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 24 268 233 | 4 941 731 | 450 | 29 757 160 | 58 967 574 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 48 308 355 | 31 722 585 |  | 20 980 116 | 101 011 056 |
@@ -1996,7 +1996,7 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- tableau id=p066-t442 pages=66 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 24 268 233 | 4 696 088 |  | 29 750 633 | 58 714 954 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 48 308 355 | 31 683 141 |  | 19 523 539 | 99 515 035 |
@@ -2015,7 +2015,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p067-t378 pages=67 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Animation du réseau | 63 069 849 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 130 235 028 |
@@ -2034,7 +2034,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p068-t335 pages=68 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 41 333 113 | 1 760 406 |  | 1 244 889 | 44 338 408 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 36 242 671 | 29 439 766 | 1 715 530 | 35 350 194 | 102 748 161 |
@@ -2154,7 +2154,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p071-t236 pages=71 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Animation du réseau | 58 967 574 | 58 714 954 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 101 011 056 | 99 515 035 |
@@ -2610,7 +2610,7 @@ Le taux de réussite au baccalauréat atteint 93,9% soit un niveau supérieur à
 <!-- tableau id=p085-t252 pages=85 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16 274 041 | 3 672 000 | 19 946 041 | 16 274 041 | 3 672 000 | 19 946 041 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 58 166 600 | 111 275 455 | 52 998 455 | 57 136 600 | 110 245 455 |
@@ -2634,7 +2634,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p085-t619 pages=85 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 24 268 233 | 34 699 341 | 58 967 574 | 24 268 233 | 34 446 721 | 58 714 954 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 48 308 355 | 52 702 701 | 101 011 056 | 48 308 355 | 51 206 680 | 99 515 035 |
@@ -2717,7 +2717,7 @@ La consommation d'ETP de la catégorie G5 (recrutés locaux) est conforme au pla
 <!-- tableau id=p088-t335 pages=88 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 400 |  | 429 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 707 |  | 635 |
@@ -3494,7 +3494,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p113-t254 pages=113 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 144 948 470 | 15 269 374 | 20 430 626 | 180 648 470 | 180 813 470 |
 | 03 | Instruction des demandes de visa | 47 624 179 |  |  | 47 624 179 | 47 624 179 |
@@ -3515,7 +3515,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p113-t492 pages=113 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 144 948 470 | 15 269 374 | 20 430 626 | 180 648 470 | 180 813 470 |
 | 03 | Instruction des demandes de visa | 47 624 179 |  |  | 47 624 179 | 47 624 179 |
@@ -3541,7 +3541,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p114-t255 pages=114 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 138 618 828 | 32 040 757 | 4 153 928 | 10 376 242 | 185 189 755 |
 | 03 | Instruction des demandes de visa | 46 993 512 | 1 470 726 |  |  | 48 464 238 |
@@ -3554,7 +3554,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p114-t413 pages=114 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 138 618 828 | 31 028 553 | 3 851 037 | 10 091 646 | 183 590 064 |
 | 03 | Instruction des demandes de visa | 46 993 512 | 1 467 451 |  |  | 48 460 963 |
@@ -3572,7 +3572,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p115-t378 pages=115 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 181 423 605 |
 | 03 | Instruction des demandes de visa | 47 362 286 |
@@ -3590,7 +3590,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p116-t335 pages=116 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 104 081 089 | 10 507 348 | 82 616 | 22 735 540 | 137 406 593 |
 | 03 | Instruction des demandes de visa | 63 797 479 |  |  |  | 63 797 479 |
@@ -3734,7 +3734,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p120-t236 pages=120 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 185 189 755 | 183 590 064 |
 | 03 | Instruction des demandes de visa | 48 464 238 | 48 460 963 |
@@ -4101,7 +4101,7 @@ Concernant la CRR, les décisions prises sont en nette diminution, et expliquent
 <!-- tableau id=p131-t252 pages=131 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 144 948 470 | 35 700 000 | 180 813 470 | 144 948 470 | 35 700 000 | 180 813 470 |
 | 03 | Instruction des demandes de visa | 47 624 179 | 0 | 47 624 179 | 47 624 179 | 0 | 47 624 179 |
@@ -4124,7 +4124,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p131-t590 pages=131 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 138 618 828 | 46 570 927 | 185 189 755 | 138 618 828 | 44 971 236 | 183 590 064 |
 | 03 | Instruction des demandes de visa | 46 993 512 | 1 470 726 | 48 464 238 | 46 993 512 | 1 467 451 | 48 460 963 |
@@ -4216,7 +4216,7 @@ La consommation moyenne annuelle, soit 3.623 ETP, s'est élevée à 106,37% de l
 <!-- tableau id=p134-t287 pages=134 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 2 430 |  | 2 591 |
 | 03 | Instruction des demandes de visa | 899 |  | 951 |
@@ -4819,7 +4819,7 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- tableau id=p158-t259 pages=158 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus |  |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus |  |
 | --- | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 160 177 232 | 160 177 232 |  |
 | Totaux |  | 160 177 232 | 160 177 232 |  |
@@ -4834,7 +4834,7 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- tableau id=p158-t451 pages=158 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 160 177 232 | 160 177 232 |
 | Totaux |  | 160 177 232 | 160 177 232 |
@@ -4858,7 +4858,7 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- tableau id=p159-t255 pages=159 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 157 356 660 | 157 356 660 |
 | Totaux |  | 157 356 660 | 157 356 660 |
@@ -4869,7 +4869,7 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- tableau id=p159-t372 pages=159 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 157 356 660 | 157 356 660 |
 | Totaux |  | 157 356 660 | 157 356 660 |
@@ -4885,7 +4885,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p160-t378 pages=160 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 157 356 660 |
 | Total |  | 157 356 660 |
@@ -4901,7 +4901,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p161-t335 pages=161 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Total y.c. FDC et ADP |
 | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) |  |
 | Total |  |  |
@@ -4977,7 +4977,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p164-t236 pages=164 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur (nouveau) | 157 356 660 | 157 356 660 |
 | Totaux |  | 157 356 660 | 157 356 660 |
@@ -5138,7 +5138,7 @@ Les actions conduites en vue de la consolidation de l’audience se sont accompa
 <!-- tableau id=p169-t252 pages=169 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur |  | 160 177 232 | 160 177 232 |  | 160 177 232 | 160 177 232 |
 | Totaux |  |  | 160 177 232 | 160 177 232 |  | 160 177 232 | 160 177 232 |
@@ -5159,7 +5159,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p169-t541 pages=169 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur |  | 157 356 660 | 157 356 660 |  | 157 356 660 | 157 356 660 |
 | Totaux |  |  | 157 356 660 | 157 356 660 |  | 157 356 660 | 157 356 660 |

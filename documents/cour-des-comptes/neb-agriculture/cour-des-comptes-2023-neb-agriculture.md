@@ -1135,7 +1135,7 @@ L’exercice 2023 a été marqué par de nouvelles mesures de crise, avec en par
 <!-- tableau id=p038-t105 pages=38 -->
 Tableau n° 7 :  crédits de crise exécutés en 2022 et 2023 sur le programme 149
 
-| Type de crise | Type de crise | Enveloppes | CP exécutés › 2021 | CP exécutés › 2022 | CP exécutés › 2023 |
+| Type de crise | + | Enveloppes | CP exécutés › 2021 | CP exécutés › 2022 | CP exécutés › 2023 |
 | --- | --- | --- | --- | --- | --- |
 |  | Crises de la grippe aviaire | 1 514 | 52 | 378 | 643,2 |
 | › Crise 2020/2021 |  | 178 | 52 | 67 | 0,2 |

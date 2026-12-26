@@ -1975,7 +1975,7 @@ ANNEXES
 <!-- tableau id=p072-t122 pages=72 -->
 4- Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation | Gestion 2023 › Crédits disponibles | Gestion 2023 › Crédits consommés | Gestion 2023 › Taux de consommation |
+| M€ | + | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation | Gestion 2023 › Crédits disponibles | Gestion 2023 › Crédits consommés | Gestion 2023 › Taux de consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | AE | 2 010,19 | 1 918,48 | 95,4 % | 2 140,94 | 2 025,11 | 94,4 % |
 |  | CP | 1 975,06 | 1 912,28 | 96,8 % | 2 082,37 | 1 982 ,83 | 95,2 % |

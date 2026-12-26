@@ -373,7 +373,7 @@ Remis le 27 août 2008 au Président de la République, le Livre blanc sur la po
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2007 | 43 555 298 | 40 967 153 |  | 3 550 648 | 88 073 099 | 88 123 099 |
 | + |  | Consommation 2007 | 65 334 339 | 34 446 760 | 1 | 4 055 946 |  | 103 837 046 |
@@ -396,7 +396,7 @@ Remis le 27 août 2008 au Président de la République, le Livre blanc sur la po
 <!-- tableau id=p018-t511 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | Prévision LFI 2007 | 43 555 298 | 36 686 115 |  | 3 550 648 | 83 792 061 | 83 842 061 |
 | + |  | Consommation 2007 | 65 334 339 | 30 377 316 |  | 4 115 657 |  | 99 827 312 |
@@ -424,7 +424,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p019-t377 pages=19 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 80 367 583 |
 | 02 | Action européenne | 52 766 576 |
@@ -589,7 +589,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 77 390 643 | 78 595 156 | 119 574 088 | 80 367 583 | 130 711 031 |
 | 02 | Action européenne | 49 224 618 | 53 780 279 | 55 209 866 | 52 766 576 | 54 521 558 |
@@ -1409,7 +1409,7 @@ La consommation des crédits du titre 2 s’établit à 104,61 % des crédits ou
 <!-- tableau id=p052-t162 pages=52 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Coordination de l’action diplomatique | 916 | 930 |
@@ -1427,7 +1427,7 @@ Dans le PAP, les dotations en ETP sont réparties par actions. Les outils de ges
 <!-- tableau id=p052-t376 pages=52 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | + | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 16 072 |
 | Effectifs gérants | 377 | 2,35 |
@@ -2315,7 +2315,7 @@ Moyen Orient
 <!-- tableau id=p079-t376 pages=79 -->
 -Dépenses informatiques
 
-| Titre | Titre | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
+| Titre | + | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- | --- |
 | Consommables informatiques | T3 | 1 150 000 | 1 150 000 | 1 540 000 | 1 540 000 |
 <!-- /tableau -->
@@ -2323,7 +2323,7 @@ Moyen Orient
 <!-- tableau id=p079-t472 pages=79 -->
 Les dépenses de consommables informatiques affichent un dépassement de 390 000 € par rapport à la LFI 2008. -Dépense d’immobilier
 
-| Titre | Titre | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
+| Titre | + | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- | --- |
 | Entretien, maintenance à l’étranger | T3 | 4 040 000 | 4 040 000 | 16 480 537 | 15 790 000 |
 | Locations à l’étranger | T3 | 17 770 000 | 17 770 000 | 17 250 000 | 17 250 000 |
@@ -2770,7 +2770,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p095-t255 pages=95 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2007 | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
 | + |  | Consommation 2007 | 24 859 283 | 35 659 377 | 145 000 | -1 327 |  | 60 662 333 |
@@ -2789,7 +2789,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p095-t464 pages=95 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI 2007 | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
 | + |  | Consommation 2007 | 24 859 283 | 35 253 166 | 145 000 |  |  | 60 257 449 |
@@ -2813,7 +2813,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p096-t377 pages=96 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Animation du réseau | 105 761 862 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 74 239 555 |
@@ -2970,7 +2970,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p100-t236 pages=100 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 70 796 413 | 70 164 839 | 0 | 105 761 862 | 0 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 63 495 166 | 63 104 648 | 143 243 644 | 74 239 555 | 190 936 160 |
@@ -3375,7 +3375,7 @@ La consommation des crédits du titre 2 s’établit à 93,77 % des crédits ouv
 <!-- tableau id=p115-t188 pages=115 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Animation du réseau | 635 | 618 |
@@ -3391,7 +3391,7 @@ Dans le PAP, les dotations en ETP sont réparties par actions. Les outils de ges
 <!-- tableau id=p115-t377 pages=115 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | + | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 16 072 |
 | Effectifs gérants | 377 | 2,35 % |
@@ -4800,7 +4800,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 <!-- tableau id=p154-t254 pages=154 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2008 | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 192 902 671 |
 | + |  | Consommation 2008 | 148 619 428 | 17 762 460 | -1 463 303 | 88 427 130 | 253 345 715 |  |
@@ -4819,7 +4819,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 <!-- tableau id=p154-t479 pages=154 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2008 | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 192 902 671 |
 | + |  | Consommation 2008 | 148 619 428 | 17 719 874 | 612 874 | 88 303 379 | 255 255 555 |  |
@@ -4843,7 +4843,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 <!-- tableau id=p155-t255 pages=155 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
 | + |  | Consommation 2007 | 140 849 273 | 16 945 249 | 0 | 19 427 146 |  | 177 221 668 |
@@ -4862,7 +4862,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 <!-- tableau id=p155-t464 pages=155 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
 | + |  | Consommation 2007 | 140 849 273 | 16 344 869 | 0 | 19 233 615 |  | 176 427 757 |
@@ -4886,7 +4886,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p156-t377 pages=156 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 256 281 863 |
 | 02 | Accès des élèves français au réseau AEFE (nouveau) | 5 002 312 |
@@ -5010,7 +5010,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p160-t236 pages=160 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 253 345 715 | 255 255 555 | 367 966 514 | 256 281 863 | 399 496 619 |
 | 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  | 0 | 5 002 312 | 5 002 312 |
@@ -5226,7 +5226,7 @@ Le nombre de recours engagés contre les décisions de refus de visas continue d
 <!-- tableau id=p167-t221 pages=167 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 156 542 671 | 36 210 000 | 192 902 671 | 156 542 671 | 36 210 000 | 192 902 671 |
 | + |  | Consommation | 148 619 428 | 104 726 287 | 253 345 715 | 148 619 428 | 106 636 127 | 255 255 555 |
@@ -5296,7 +5296,7 @@ La consommation des crédits du titre 2 s’établit à 97,94 % des crédits ouv
 <!-- tableau id=p168-t599 pages=168 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 720 | 2 663 |
@@ -5314,7 +5314,7 @@ Dans le PAP, les dotations en ETP sont réparties par actions. Les outils de ges
 <!-- tableau id=p169-t137 pages=169 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | + | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 16 072 |
 | Effectifs gérants | 377 | 2,35 |

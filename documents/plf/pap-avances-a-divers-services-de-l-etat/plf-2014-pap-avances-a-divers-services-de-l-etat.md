@@ -374,7 +374,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t221 pages=20 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune |  | 7 200 000 000 | 7 200 000 000 |  | 7 200 000 000 | 7 200 000 000 |
 | Total |  |  | 7 200 000 000 | 7 200 000 000 |  | 7 200 000 000 | 7 200 000 000 |
@@ -705,7 +705,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics |  | 59 500 000 | 59 500 000 |  | 59 500 000 | 59 500 000 |
 | Total |  |  | 59 500 000 | 59 500 000 |  | 59 500 000 | 59 500 000 |
@@ -944,7 +944,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p040-t254 pages=40 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 267 680 093 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -956,7 +956,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p040-t387 pages=40 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 267 680 093 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -973,7 +973,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p041-t255 pages=41 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -985,7 +985,7 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- tableau id=p041-t387 pages=41 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 247 949 304 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1017,7 +1017,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p043-t221 pages=43 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « Contrôle et exploitation aériens » |  | 267 680 093 | 267 680 093 |  | 267 680 093 | 267 680 093 |
 | Total |  |  | 267 680 093 | 267 680 093 |  | 267 680 093 | 267 680 093 |
@@ -1208,7 +1208,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p051-t254 pages=51 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1220,7 +1220,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p051-t395 pages=51 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1237,7 +1237,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p052-t255 pages=52 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1249,7 +1249,7 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- tableau id=p052-t395 pages=52 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du | 15 000 000 |  |
 |  | Benfluorex |  |  |
@@ -1281,7 +1281,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p054-t221 pages=54 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | Total |  |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |

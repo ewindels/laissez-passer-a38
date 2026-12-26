@@ -2491,7 +2491,7 @@ Enfin, les autres dépenses de fonctionnement (201 M€), qui couvrent les dépe
 <!-- tableau id=p095-t150 pages=95 -->
 POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2023
 
-| Région | Région | Montant (en M€) | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble |
+| Région | + | Montant (en M€) | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisantes | Répartition par type de formation (en %) › Formations certifiantes | Répartition par type de formation (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse * Grand Est Hauts-de-France Île-de-France Normandie Nouvelle-Aquitaine Occitanie Pays de la Loire Provence-Alpes-Côte d'Azur |  | 84,7 | 45,5 | 6,6 | 47,9 | 100,0 |
 | + |  | 96,6 | 38,1 | 1,1 | 60,8 | 100,0 |

@@ -2265,7 +2265,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p066-t266 pages=66 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
+| Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | en | 37,5 | 38 | 38,5 | 39 | 39,5 | 40 | 40,25 | 40,5 |  | 41 | 41,25 | 41,25 | 41,5 | 41,5 | 41,5 |
 | › 40,75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4624,7 +4624,7 @@ l’État, la durée moyenne des services est de 35 ans et 4 mois pour les fonct
 <!-- tableau id=p125-t163 pages=125 -->
 Tableau 83 : Durée validée sur le flux de liquidations 2020
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État |
+| En années | + | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services effectifs |  | 35 ans et 4 | 24 ans et 1 | 27 ans et 4 | 30 ans et 7 | 28 ans et 6 mois | n.d. |
 | › |  | mois | mois | mois | mois |  |  |
@@ -7253,7 +7253,7 @@ Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRAC
 <!-- tableau id=p179-t134 pages=179 -->
 Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2020
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Droit direct | 20 | 114 | 412 | 1 543 | 5 283 | 29 167 | 150 459 | 280 513 | 343 106 | 215 151 | 150 898 | 87 786 | 46 355 | 17 090 | 1 327 897 |
 | › | Hommes | 4 | 45 | 159 | 432 | 1 135 | 11 648 | 58 450 | 114 132 | 141 839 | 87 357 | 59 608 | 35 447 | 15 716 | 4 717 | 530 689 |
@@ -8410,7 +8410,7 @@ Sources : DGFiP  -  Service des retraites de l'État, CNRACL et FSPOEIE. Les don
 <!-- tableau id=p202-t154 pages=202 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2020
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de dépaysement") |  | 42 640 | 54 896 | 11 950 | 43 677 | 23 062 |
 |  | bénéficiaires | 4 490 | 4 934 | 1 | 904 | 606 |

@@ -2849,7 +2849,7 @@ programme (407,7M€).
 <!-- tableau id=p093-t388 pages=93 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en millions d’euros) | Organisations internationales › (en millions d’euros) | Exécution 2022 (AE=CP) | LFI 2023 (AE = CP) | PLF 2024 (AE = CP) |
+| Organisations internationales › (en millions d’euros) | + | Exécution 2022 (AE=CP) | LFI 2023 (AE = CP) | PLF 2024 (AE = CP) |
 | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) |  | 0,030 | 0,060 | 0,060 |

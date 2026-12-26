@@ -526,7 +526,7 @@ Au total, la fongibilité asymétrique opérée sur le programme 143 s’élève
 <!-- tableau id=p025-t434 pages=25 -->
 Tableau n° 2 : Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | LFI | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d’engagement (AE) en M€ › Crédits › consommés (b) |
+| Programmes | + | LFI | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d’engagement (AE) en M€ › Crédits › consommés (b) |
 | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public |  | 23 654,49 | 23 657,21 | 23 587,83 |
 | n°141 | 2nd degré public |  | 34 086,64 | 34 107,21 | 33 976,76 |
@@ -544,7 +544,7 @@ Tableau n° 2 : Exécution budgétaire en AE/CP
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t166 pages=26 -->
-| Programmes | Programmes | LFI | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits › disponibles (a) | Crédits de paiement (CP) en M€ › Crédits › consommés (b) |
+| Programmes | + | LFI | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits › disponibles (a) | Crédits de paiement (CP) en M€ › Crédits › consommés (b) |
 | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public |  | 23 654,49 | 23 657,80 | 23 587,64 |
 | n°141 | 2nd degré public |  | 34 086,64 | 34 107,49 | 33 976,28 |
@@ -585,7 +585,7 @@ Source : Chorus
 <!-- tableau id=p028-t477 pages=28 -->
 Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2020 | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2020 | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | 1er degré public | 23 126,99 | 23 657,21 | 2,3% | 23 101,84 | 23 587,83 | 2,1% |
 | 141 | 2nd degré public | 33 567,02 | 34 107,21 | 1,6% | 33 451,61 | 33 976,76 | 1,6% |
@@ -611,7 +611,7 @@ Source : Chorus
 <!-- tableau id=p029-t497 pages=29 -->
 Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
 
-| Programmes | Programmes | Crédits de paiement (CP) en M€ | Crédits de paiement (CP) en M€ › Crédits disponibles › 2020 | Crédits de paiement (CP) en M€ › Crédits disponibles › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 | Crédits de paiement (CP) en M€ › Exécution › 2020 | Crédits de paiement (CP) en M€ › Exécution › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 |
+| Programmes | + | Crédits de paiement (CP) en M€ | Crédits de paiement (CP) en M€ › Crédits disponibles › 2020 | Crédits de paiement (CP) en M€ › Crédits disponibles › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 | Crédits de paiement (CP) en M€ › Exécution › 2020 | Crédits de paiement (CP) en M€ › Exécution › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | 1er degré public |  | 23 126,99 | 23 657,80 | 2,3% | 23 101,34 | 23 587,64 | 2,1% |
 | 141 | 2nd degré public |  | 33 567,02 | 34 107,49 | 1,6% | 33 452,16 | 33 976,28 | 1,6% |

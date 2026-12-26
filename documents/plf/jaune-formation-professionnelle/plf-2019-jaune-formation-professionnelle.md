@@ -4852,7 +4852,7 @@ La part des fonds publics dans le financement des actions des Greta est majorita
 <!-- tableau id=p153-t144 pages=153 -->
 Répartition du chiffre d'affaires (CA) par région académique et académie selon l'origine du financement en 2016, en milliers d'euros.
 
-| Académies et régions académiques | Académies et régions académiques | CA fonds publics | CA fonds privés | % fonds publics | Total CA | % CA total | CA hors › GIP › FCIP |
+| Académies et régions académiques | + | CA fonds publics | CA fonds privés | % fonds publics | Total CA | % CA total | CA hors › GIP › FCIP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Clermont-Ferrand |  | 10 315 | 5 747 | 64,2 | 16 062 | 454,7 | 15 990 |
 | Grenoble |  | 19 528 | 10 766 | 64,5 | 30 294 | 857,6 | 29 361 |

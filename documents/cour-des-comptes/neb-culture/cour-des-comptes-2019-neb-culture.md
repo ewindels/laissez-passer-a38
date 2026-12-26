@@ -2490,7 +2490,7 @@ Ce « rétro-transfert » s’est matérialisé par l’ouverture de crédits su
 <!-- tableau id=p124-t233 pages=124 -->
 Tableau transmis par le ministère de la Culture
 
-| Gestion 2019 | Gestion 2019 |  | T2 › AE | T2 | T2 › CP |  | Dont T2 hors CAS › AE=CP |  | Dont T2 CAS › AE=CP | Justification |  |
+| Gestion 2019 | + |  | T2 › AE | T2 | T2 › CP |  | Dont T2 hors CAS › AE=CP |  | Dont T2 CAS › AE=CP | Justification |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | LFI |  | 703 902 325 |  | 703 902 325 |  | 495 120 649 |  | 208 781 676 |  |  |
 |  | Total mouvement en gestion | 4 573 231 |  | 4 573 231 |  | 3 582 740 |  | 990 491 |  |  |  |

@@ -1433,7 +1433,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p041-t425 pages=41 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés Calcul de l'impôt Bénéficiaires 2018 : 1697.15 Entreprises - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1982 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater B | 80 | 89 | 90 |
 | Total |  | 80 | 89 | 90 |
@@ -6053,7 +6053,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p155-t425 pages=155 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 730225 | Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés Assiette et taux Bénéficiaires 2018 : 0.1 Entreprises et menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1976 - Dernière modification : 1976 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 298 sexdecies | 65 | 65 | 65 |
 | Total |  | 65 | 65 | 65 |

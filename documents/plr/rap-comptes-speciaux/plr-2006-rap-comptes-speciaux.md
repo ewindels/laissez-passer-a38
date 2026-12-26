@@ -551,7 +551,7 @@ soutenus
 <!-- tableau id=p026-t254 pages=26 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 116 750 000 | 116 750 000 | 116 750 000 |
 | 02 | Distribution et promotion |  | 40 828 000 | 40 828 000 | 40 828 000 |
@@ -573,7 +573,7 @@ soutenus
 <!-- tableau id=p026-t489 pages=26 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 116 750 000 | 116 750 000 | 116 750 000 |
 | 02 | Distribution et promotion |  | 40 828 000 | 40 828 000 | 40 828 000 |
@@ -600,7 +600,7 @@ soutenus
 <!-- tableau id=p027-t255 pages=27 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 124 500 000 | 124 500 000 |
 | 02 | Distribution et promotion |  | 43 500 000 | 43 500 000 |
@@ -614,7 +614,7 @@ soutenus
 <!-- tableau id=p027-t410 pages=27 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 124 500 000 | 124 500 000 |
 | 02 | Distribution et promotion |  | 43 500 000 | 43 500 000 |
@@ -691,7 +691,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p030-t331 pages=30 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 100106 | Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d’œuvres cinématographiques ou audiovisuelles | 20 | 20 | 20 |
 |  | Nombre de bénéficiaires 2005: 4.000 Ménages |  |  |  |
@@ -714,7 +714,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p031-t236 pages=31 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Production et création | 124 500 000 | 124 500 000 |
 | 02 | Distribution et promotion | 43 500 000 | 43 500 000 |
@@ -1156,7 +1156,7 @@ En ce qui concerne les deux autres indicateurs :
 <!-- tableau id=p043-t252 pages=43 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 116 750 000 | 116 750 000 |  | 116 750 000 | 116 750 000 |
 | 02 | Distribution et promotion |  | 40 828 000 | 40 828 000 |  | 40 828 000 | 40 828 000 |
@@ -1180,7 +1180,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p043-t578 pages=43 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création |  | 124 500 000 | 124 500 000 |  | 124 500 000 | 124 500 000 |
 | 02 | Distribution et promotion |  | 43 500 000 | 43 500 000 |  | 43 500 000 | 43 500 000 |
@@ -1538,7 +1538,7 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- tableau id=p054-t254 pages=54 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215 329 000 | 215 329 000 | 215 329 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 | 4 230 000 |
@@ -1560,7 +1560,7 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- tableau id=p054-t517 pages=54 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215 329 000 | 215 329 000 | 215 329 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 | 4 230 000 |
@@ -1583,7 +1583,7 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- tableau id=p055-t255 pages=55 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 205 800 000 | 205 800 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 |
@@ -1597,7 +1597,7 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- tableau id=p055-t434 pages=55 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 205 800 000 | 205 800 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 |
@@ -1664,7 +1664,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p058-t331 pages=58 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d’impôt pour dépenses de production d’œuvres audiovisuelles | - | Création PLF | 40 |
 |  | A partir des "Bleus" du PLF 2007, la dépense "Crédit d’impôt pour dépenses de production d’œuvres cinématographiques et d’œuvres audiovisuelles" (320121) a été scindée en deux, d’où la création de la dépense 320129 pour les seules œuvres audiovisuelles. Cette donnée mérite d’être affinée sur la base des données complémentaires qui seront communiquées par le CNC. Nombre d’entreprises bénéficiaires non déterminé |  | 2007 |  |
@@ -1675,7 +1675,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p058-t496 pages=58 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 100106 | Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d’œuvres cinématographiques ou audiovisuelles | 20 | 20 | 20 |
 |  | Nombre de bénéficiaires 2005: 4.000 Ménages |  |  |  |
@@ -1695,7 +1695,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p059-t236 pages=59 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | 205 800 000 | 205 800 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | 4 230 000 | 4 230 000 |
@@ -1863,7 +1863,7 @@ Concernant la part des dépenses techniques effectuées en France sur les dépen
 <!-- tableau id=p064-t252 pages=64 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215 329 000 | 215 329 000 |  | 215 329 000 | 215 329 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
@@ -1887,7 +1887,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p064-t595 pages=64 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 205 800 000 | 205 800 000 |  | 205 800 000 | 205 800 000 |
 | 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
@@ -2200,7 +2200,7 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- tableau id=p074-t254 pages=74 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 23 655 000 | 23 655 000 | 23 655 000 |
 | 02 | Fonction support | 95 000 |  | 95 000 | 95 000 |
@@ -2220,7 +2220,7 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- tableau id=p074-t476 pages=74 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 23 655 000 | 23 655 000 | 23 655 000 |
 | 02 | Fonction support | 95 000 |  | 95 000 | 95 000 |
@@ -2241,7 +2241,7 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- tableau id=p075-t255 pages=75 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 25 926 930 | 25 926 930 |
 | 02 | Fonction support | 25 066 |  | 25 066 |
@@ -2253,7 +2253,7 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- tableau id=p075-t393 pages=75 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 25 911 919 | 25 911 919 |
 | 02 | Fonction support | 25 066 |  | 25 066 |
@@ -2330,7 +2330,7 @@ ARRÊTÉS D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 <!-- tableau id=p078-t236 pages=78 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale | 25 926 930 | 25 911 919 |
 | 02 | Fonction support | 25 066 | 25 066 |
@@ -2380,7 +2380,7 @@ ACTION n° 02 : Fonction support
 <!-- tableau id=p080-t252 pages=80 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 23 655 000 | 23 655 000 |  | 23 655 000 | 23 655 000 |
 | 02 | Fonction support |  | 95 000 | 95 000 |  | 95 000 | 95 000 |
@@ -2402,7 +2402,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p080-t561 pages=80 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale |  | 25 926 930 | 25 926 930 |  | 25 911 919 | 25 911 919 |
 | 02 | Fonction support |  | 25 066 | 25 066 |  | 25 066 | 25 066 |
@@ -2716,7 +2716,7 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- tableau id=p094-t259 pages=94 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50 000 000 | 70 000 000 |  | 120 000 000 | 120 000 000 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
@@ -2732,7 +2732,7 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- tableau id=p094-t476 pages=94 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50 000 000 | 70 000 000 |  | 120 000 000 | 120 000 000 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
@@ -2753,7 +2753,7 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- tableau id=p095-t255 pages=95 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 72 366 386 | 56 506 919 | -32 785 | 128 840 520 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  |  |  |
@@ -2765,7 +2765,7 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- tableau id=p095-t393 pages=95 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50 312 632 | 29 475 308 |  | 79 787 940 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  |  |  |
@@ -2820,7 +2820,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p097-t236 pages=97 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Radars | 128 840 520 | 79 787 940 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  |
@@ -3201,7 +3201,7 @@ Le calcul porte sur l’acquisition, l’installation, l’exploitation et la ma
 <!-- tableau id=p104-t252 pages=104 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars |  | 120 000 000 | 120 000 000 |  | 120 000 000 | 120 000 000 |
 | 02 | Aide au financement du permis de conduire des jeunes |  | 11 000 000 | 11 000 000 |  | 11 000 000 | 11 000 000 |
@@ -3223,7 +3223,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p104-t561 pages=104 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars |  | 128 840 520 | 128 840 520 |  | 79 787 940 | 79 787 940 |
 | 02 | Aide au financement du permis de conduire des jeunes |  |  |  |  |  |  |
@@ -3427,7 +3427,7 @@ PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 <!-- tableau id=p112-t259 pages=112 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 › Dépenses d’investissement | Total y.c. FDC et ADP prévus |  |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 › Dépenses d’investissement | Total y.c. FDC et ADP prévus |  |
 | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire (nouveau) | 9 000 000 | 9 000 000 |  |
 | Totaux |  | 9 000 000 | 9 000 000 |  |
@@ -3442,7 +3442,7 @@ PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 <!-- tableau id=p112-t459 pages=112 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire (nouveau) | 9 000 000 | 9 000 000 |
 | Totaux |  | 9 000 000 | 9 000 000 |
@@ -3466,7 +3466,7 @@ PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 <!-- tableau id=p113-t255 pages=113 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire (nouveau) | 7 142 342 | 7 142 342 |
 | Totaux |  | 7 142 342 | 7 142 342 |
@@ -3477,7 +3477,7 @@ PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 <!-- tableau id=p113-t380 pages=113 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire (nouveau) | 4 196 433 | 4 196 433 |
 | Totaux |  | 4 196 433 | 4 196 433 |
@@ -3527,7 +3527,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p115-t236 pages=115 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire (nouveau) | 7 142 342 | 4 196 433 |
 | Totaux |  | 7 142 342 | 4 196 433 |
@@ -3564,7 +3564,7 @@ ACTION n° 01 : Fichier national du permis de conduire
 <!-- tableau id=p117-t252 pages=117 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 9 000 000 | 9 000 000 |  | 9 000 000 | 9 000 000 |
 | Totaux |  |  | 9 000 000 | 9 000 000 |  | 9 000 000 | 9 000 000 |
@@ -3585,7 +3585,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p117-t549 pages=117 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 7 142 342 | 7 142 342 |  | 4 196 433 | 4 196 433 |
 | Totaux |  |  | 7 142 342 | 7 142 342 |  | 4 196 433 | 4 196 433 |
@@ -3869,7 +3869,7 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- tableau id=p130-t254 pages=130 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 134 960 000 | 134 960 000 | 134 960 000 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 95 500 000 | 95 500 000 | 95 500 000 |
@@ -3891,7 +3891,7 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- tableau id=p130-t521 pages=130 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 110 400 000 | 110 400 000 | 110 400 000 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 76 400 000 | 76 400 000 | 76 400 000 |
@@ -3916,7 +3916,7 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- tableau id=p131-t255 pages=131 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 124 658 988 | 124 658 988 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 88 186 964 | 88 186 964 |
@@ -3930,7 +3930,7 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- tableau id=p131-t442 pages=131 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 99 595 102 | 99 595 102 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 73 504 523 | 73 504 523 |
@@ -3999,7 +3999,7 @@ ARRÊTÉS D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 <!-- tableau id=p134-t236 pages=134 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement agricole et rural | 124 658 988 | 99 595 102 |
 | 02 | Fonction support | 95 922 | 95 922 |
@@ -4139,7 +4139,7 @@ Les organismes ayant monté un partenariat labellisé UMT démontrent ainsi une 
 <!-- tableau id=p139-t252 pages=139 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 134 960 000 | 134 960 000 |  | 110 400 000 | 110 400 000 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 95 500 000 | 95 500 000 |  | 76 400 000 | 76 400 000 |
@@ -4163,7 +4163,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p139-t619 pages=139 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 124 658 988 | 124 658 988 |  | 99 595 102 | 99 595 102 |
 | › 01-01 | Développement agricole et rural, hors engagements de l’Agence de développement agricole et rural |  | 88 186 964 | 88 186 964 |  | 73 504 523 | 73 504 523 |
@@ -4600,7 +4600,7 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- tableau id=p157-t254 pages=157 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 139 000 000 |  | 139 000 000 | 139 000 000 |
 | 02 | Dépenses immobilières |  | 340 000 000 | 340 000 000 | 340 000 000 |
@@ -4620,7 +4620,7 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- tableau id=p157-t472 pages=157 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 139 000 000 |  | 139 000 000 | 139 000 000 |
 | 02 | Dépenses immobilières |  | 340 000 000 | 340 000 000 | 340 000 000 |
@@ -4645,7 +4645,7 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- tableau id=p158-t255 pages=158 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 68 376 856 | 136 997 | 68 513 853 |
 | 02 | Dépenses immobilières | 49 553 478 | 278 656 570 | 328 210 048 |
@@ -4657,7 +4657,7 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- tableau id=p158-t393 pages=158 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 68 376 856 |  | 68 376 856 |
 | 02 | Dépenses immobilières | 24 679 893 | 200 604 857 | 225 284 750 |
@@ -4734,7 +4734,7 @@ ARRÊTÉS D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 <!-- tableau id=p161-t236 pages=161 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 68 513 853 | 68 376 856 |
 | 02 | Dépenses immobilières | 328 210 048 | 225 284 750 |
@@ -4850,7 +4850,7 @@ Cette mobilisation locale s’est révélée connaître un franc succès. Elle a
 <!-- tableau id=p165-t252 pages=165 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État |  | 139 000 000 | 139 000 000 |  | 139 000 000 | 139 000 000 |
 | 02 | Dépenses immobilières |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
@@ -4872,7 +4872,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p165-t561 pages=165 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État |  | 68 513 853 | 68 513 853 |  | 68 376 856 | 68 376 856 |
 | 02 | Dépenses immobilières |  | 328 210 048 | 328 210 048 |  | 225 284 750 | 225 284 750 |
@@ -5277,7 +5277,7 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- tableau id=p182-t254 pages=182 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 1 900 000 000 | 1 900 000 000 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État | 11 950 000 000 | 11 950 000 000 |
@@ -5304,7 +5304,7 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- tableau id=p183-t254 pages=183 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 1 900 000 000 | 1 900 000 000 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État | 11 950 000 000 | 11 950 000 000 |
@@ -5333,7 +5333,7 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- tableau id=p184-t255 pages=184 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 867 333 824 | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 16 272 500 000 | 16 272 500 000 |
@@ -5349,7 +5349,7 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- tableau id=p184-t510 pages=184 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 867 333 824 | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 16 272 500 000 | 16 272 500 000 |
@@ -5421,7 +5421,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p187-t331 pages=187 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 150507 | Modalité particulière d’imposition des plus-values résultant d’échanges de titres réalisés dans le cadre des lois de privatisation du 6 août 1986 et du 19 juillet 1993 | nc | nc | nc |
 |  | Nombre de ménages bénéficiaires non déterminé |  |  |  |
@@ -5441,7 +5441,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p188-t236 pages=188 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 867 333 824 | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État | 16 272 500 000 | 16 272 500 000 |
@@ -5684,7 +5684,7 @@ Les évolutions de l’indicateur 3.2 résultent essentiellement des effets volu
 <!-- tableau id=p196-t252 pages=196 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 900 000 000 | 1 900 000 000 |  | 1 900 000 000 | 1 900 000 000 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 11 950 000 000 | 11 950 000 000 |  | 11 950 000 000 | 11 950 000 000 |
@@ -5712,7 +5712,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p197-t131 pages=197 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 867 333 824 | 867 333 824 |  | 867 333 824 | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 16 272 500 000 | 16 272 500 000 |  | 16 272 500 000 | 16 272 500 000 |
@@ -6301,7 +6301,7 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- tableau id=p219-t254 pages=219 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 29 616 200 000 | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8 323 000 000 | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
@@ -6322,7 +6322,7 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- tableau id=p219-t508 pages=219 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 29 616 200 000 | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8 323 000 000 | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
@@ -6348,7 +6348,7 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- tableau id=p220-t255 pages=220 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 31 767 345 040 | 415 438 | 2 386 986 090 | 34 154 746 568 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 008 450 465 | 71 722 | 141 150 001 | 9 149 672 188 |
@@ -6361,7 +6361,7 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- tableau id=p220-t429 pages=220 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 31 767 345 040 | 415 438 | 2 386 986 090 | 34 154 746 568 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 008 450 465 | 71 722 | 141 150 001 | 9 149 672 188 |
@@ -6431,7 +6431,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p223-t236 pages=223 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 34 154 746 568 | 34 154 746 568 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 149 672 188 | 9 149 672 188 |
@@ -6608,7 +6608,7 @@ Corrélativement à cette augmentation de la part des nouveaux retraités concer
 <!-- tableau id=p230-t252 pages=230 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 29 616 200 000 | 2 508 100 000 | 32 124 300 000 | 29 616 200 000 | 2 508 100 000 | 32 124 300 000 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8 323 000 000 | 50 000 000 | 8 373 000 000 | 8 323 000 000 | 50 000 000 | 8 373 000 000 |
@@ -6631,7 +6631,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p230-t606 pages=230 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 31 767 345 040 | 2 387 401 528 | 34 154 746 568 | 31 767 345 040 | 2 387 401 528 | 34 154 746 568 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 008 450 465 | 141 221 723 | 9 149 672 188 | 9 008 450 465 | 141 221 723 | 9 149 672 188 |
@@ -6939,7 +6939,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p242-t254 pages=242 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 508 300 000 |  |  | 1 508 300 000 | 1 508 300 000 |
 | 02 | Cessations anticipées d’activité | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
@@ -6962,7 +6962,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p242-t517 pages=242 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 508 300 000 |  |  | 1 508 300 000 | 1 508 300 000 |
 | 02 | Cessations anticipées d’activité | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
@@ -6990,7 +6990,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p243-t255 pages=243 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 638 173 116 |  | 1 638 173 116 |
 | 02 | Cessations anticipées d’activité |  |  |  |
@@ -7005,7 +7005,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p243-t438 pages=243 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 638 173 116 |  | 1 638 173 116 |
 | 02 | Cessations anticipées d’activité |  |  |  |
@@ -7077,7 +7077,7 @@ ARRÊTÉS D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 <!-- tableau id=p246-t236 pages=246 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 638 173 116 | 1 638 173 116 |
 | 02 | Cessations anticipées d’activité |  |  |
@@ -7256,7 +7256,7 @@ Commentaire technique : Cet indicateur n'avait pas pu être renseigné dans le c
 <!-- tableau id=p252-t252 pages=252 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 508 300 000 | 0 | 1 508 300 000 | 1 508 300 000 | 0 | 1 508 300 000 |
 | 02 | Cessations anticipées d’activité | 127 900 000 | 0 | 127 900 000 | 127 900 000 | 0 | 127 900 000 |
@@ -7281,7 +7281,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p252-t623 pages=252 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 638 173 116 | 0 | 1 638 173 116 | 1 638 173 116 | 0 | 1 638 173 116 |
 | 02 | Cessations anticipées d’activité |  |  |  |  |  |  |
@@ -7509,7 +7509,7 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 <!-- tableau id=p260-t254 pages=260 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 641 798 287 | 641 798 287 | 641 798 287 |
 | 02 | Réparation |  | 2 143 030 000 | 2 143 030 000 | 2 143 030 000 |
@@ -7537,7 +7537,7 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 <!-- tableau id=p261-t254 pages=261 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 641 798 287 | 641 798 287 | 641 798 287 |
 | 02 | Réparation |  | 2 143 030 000 | 2 143 030 000 | 2 143 030 000 |
@@ -7567,7 +7567,7 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 <!-- tableau id=p262-t255 pages=262 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 919 261 |  | 717 528 311 | 718 447 572 |
 | 02 | Réparation | 5 164 302 | 174 974 | 2 223 135 415 | 2 228 474 691 |
@@ -7584,7 +7584,7 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 <!-- tableau id=p262-t480 pages=262 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 919 261 |  | 717 528 311 | 718 447 572 |
 | 02 | Réparation | 5 164 302 | 174 974 | 2 223 135 415 | 2 228 474 691 |
@@ -7658,7 +7658,7 @@ ARRÊTÉS D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 <!-- tableau id=p265-t236 pages=265 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 718 447 572 | 718 447 572 |
 | 02 | Réparation | 2 228 474 691 | 2 228 474 691 |
@@ -7733,7 +7733,7 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- tableau id=p267-t252 pages=267 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 641 798 287 | 641 798 287 |  | 641 798 287 | 641 798 287 |
 | 02 | Réparation |  | 2 143 030 000 | 2 143 030 000 |  | 2 143 030 000 | 2 143 030 000 |
@@ -7763,7 +7763,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p268-t131 pages=268 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 919 261 | 717 528 311 | 718 447 572 | 919 261 | 717 528 311 | 718 447 572 |
 | 02 | Réparation | 5 164 302 | 2 223 310 389 | 2 228 474 691 | 5 164 302 | 2 223 310 389 | 2 228 474 691 |
@@ -8368,7 +8368,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p291-t236 pages=291 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Relations avec les banques centrales liées à la France par un accord international |  |  |
 | Totaux |  |  |  |
@@ -8438,7 +8438,7 @@ ACTION n° 01 : Relations avec les banques centrales liées à la France par un 
 <!-- tableau id=p294-t252 pages=294 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Relations avec les banques centrales liées à la France par un accord international |  | 0 | 0 |  | 0 | 0 |
 | Totaux |  |  | 0 | 0 |  | 0 | 0 |
@@ -8459,7 +8459,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p294-t557 pages=294 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Relations avec les banques centrales liées à la France par un accord international |  |  |  |  |  |  |
 | Totaux |  |  |  |  |  |  |  |
@@ -8804,7 +8804,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p308-t236 pages=308 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le secteur agricole (ACOFA) | 11 518 108 375 | 11 518 108 375 |
 | 02 | Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics | 555 212 408 | 555 212 408 |
@@ -8900,7 +8900,7 @@ Les décisions de rééchelonnement prises pour les avances consenties à l’OF
 <!-- tableau id=p313-t252 pages=313 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le secteur agricole (ACOFA) |  | 13 500 000 000 | 13 500 000 000 |  | 13 500 000 000 | 13 500 000 000 |
 | 02 | Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
@@ -8922,7 +8922,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p313-t594 pages=313 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le secteur agricole (ACOFA) |  | 11 518 108 375 | 11 518 108 375 |  | 11 518 108 375 | 11 518 108 375 |
 | 02 | Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics |  | 555 212 408 | 555 212 408 |  | 555 212 408 | 555 212 408 |
@@ -9237,7 +9237,7 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- tableau id=p326-t254 pages=326 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France | 208 490 000 | 208 490 000 |
@@ -9260,7 +9260,7 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- tableau id=p326-t508 pages=326 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France | 208 490 000 | 208 490 000 |
@@ -9288,7 +9288,7 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- tableau id=p327-t255 pages=327 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France | 208 490 000 | 208 490 000 |
@@ -9303,7 +9303,7 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- tableau id=p327-t429 pages=327 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France | 208 490 000 | 208 490 000 |
@@ -9355,7 +9355,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p329-t331 pages=329 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 730304 | Taux de 2,10 % applicable à la redevance pour droit d’usage des récepteurs de télévision | 280 | 235 | 290 |
 |  | Dans le cadre du PLF pour 2006, la dépense a été estimée sur la base des données |  |  |  |
@@ -9375,7 +9375,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p330-t236 pages=330 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France | 208 490 000 | 208 490 000 |
@@ -9858,7 +9858,7 @@ Part des charges de personnel dans les charges d'exploitation : en 2006, l’ind
 <!-- tableau id=p343-t252 pages=343 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 1 872 190 000 | 1 872 190 000 |  | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France |  | 208 490 000 | 208 490 000 |  | 208 490 000 | 208 490 000 |
@@ -9883,7 +9883,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p343-t591 pages=343 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 1 872 190 000 | 1 872 190 000 |  | 1 872 190 000 | 1 872 190 000 |
 | 02 | Arte France |  | 208 490 000 | 208 490 000 |  | 208 490 000 | 208 490 000 |
@@ -10959,7 +10959,7 @@ PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIR
 <!-- tableau id=p372-t254 pages=372 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -10989,7 +10989,7 @@ PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIR
 <!-- tableau id=p373-t254 pages=373 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -11021,7 +11021,7 @@ PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIR
 <!-- tableau id=p374-t255 pages=374 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 45 735 | 45 735 |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -11040,7 +11040,7 @@ PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIR
 <!-- tableau id=p374-t497 pages=374 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 45 735 | 45 735 |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -11096,7 +11096,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p376-t236 pages=376 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | 45 735 | 45 735 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
@@ -11150,7 +11150,7 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 <!-- tableau id=p378-t252 pages=378 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
@@ -11177,7 +11177,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p379-t131 pages=379 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales |  | 45 735 | 45 735 |  | 45 735 | 45 735 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |  |  |  |
@@ -11491,7 +11491,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p390-t236 pages=390 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 73 807 079 707 | 73 672 375 882 |
 | Totaux |  | 73 807 079 707 | 73 672 375 882 |
@@ -11573,7 +11573,7 @@ Commentaire : Sur un en-cours de trop-perçus s’élevant à 47,034 millions �
 <!-- tableau id=p394-t252 pages=394 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 75 050 000 000 | 75 050 000 000 |  | 75 050 000 000 | 75 050 000 000 |
 | Totaux |  |  | 75 050 000 000 | 75 050 000 000 |  | 75 050 000 000 | 75 050 000 000 |
@@ -11594,7 +11594,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p394-t573 pages=394 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 73 807 079 707 | 73 807 079 707 |  | 73 672 375 882 | 73 672 375 882 |
 | Totaux |  |  | 73 807 079 707 | 73 807 079 707 |  | 73 672 375 882 | 73 672 375 882 |
@@ -11982,7 +11982,7 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- tableau id=p407-t254 pages=407 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 300 000 000 | 300 000 000 |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -12002,7 +12002,7 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- tableau id=p407-t482 pages=407 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 150 000 000 | 150 000 000 |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -12027,7 +12027,7 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- tableau id=p408-t255 pages=408 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 539 808 110 | 539 808 110 |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -12039,7 +12039,7 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- tableau id=p408-t403 pages=408 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 65 467 237 | 65 467 237 |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -12088,7 +12088,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p410-t236 pages=410 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 539 808 110 | 65 467 237 |
 | Totaux |  | 539 808 110 | 65 467 237 |
@@ -12159,7 +12159,7 @@ Ce résultat doit s’apprécier dans une perspective de moyen terme, en tenant 
 <!-- tableau id=p413-t252 pages=413 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  | 300 000 000 | 300 000 000 |  | 150 000 000 | 150 000 000 |
 | Totaux |  |  | 300 000 000 | 300 000 000 |  | 150 000 000 | 150 000 000 |
@@ -12180,7 +12180,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p413-t565 pages=413 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  | 539 808 110 | 539 808 110 |  | 65 467 237 | 65 467 237 |
 | Totaux |  |  | 539 808 110 | 539 808 110 |  | 65 467 237 | 65 467 237 |
@@ -12443,7 +12443,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p422-t236 pages=422 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 89 301 561 | 89 301 561 |
 | Totaux |  | 89 301 561 | 89 301 561 |
@@ -12514,7 +12514,7 @@ Le niveau de cet indicateur démontre l’importance pour les pays en développe
 <!-- tableau id=p425-t252 pages=425 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France |  | 314 060 000 | 314 060 000 |  | 314 060 000 | 314 060 000 |
 | Totaux |  |  | 314 060 000 | 314 060 000 |  | 314 060 000 | 314 060 000 |
@@ -12535,7 +12535,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p425-t573 pages=425 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France |  | 89 301 561 | 89 301 561 |  | 89 301 561 | 89 301 561 |
 | Totaux |  |  | 89 301 561 | 89 301 561 |  | 89 301 561 | 89 301 561 |
@@ -12773,7 +12773,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p433-t236 pages=433 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 103 200 000 | 103 200 000 |
 | Totaux |  | 103 200 000 | 103 200 000 |
@@ -12833,7 +12833,7 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 <!-- tableau id=p436-t252 pages=436 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 474 600 000 | 474 600 000 |  | 103 200 000 | 103 200 000 |
 | Totaux |  |  | 474 600 000 | 474 600 000 |  | 103 200 000 | 103 200 000 |
@@ -12854,7 +12854,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p436-t573 pages=436 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 103 200 000 | 103 200 000 |  | 103 200 000 | 103 200 000 |
 | Totaux |  |  | 103 200 000 | 103 200 000 |  | 103 200 000 | 103 200 000 |
@@ -13240,7 +13240,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p451-t236 pages=451 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 26 109 | 26 109 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 122 236 | 109 597 |
@@ -13359,7 +13359,7 @@ Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils c
 <!-- tableau id=p455-t252 pages=455 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 150 000 | 150 000 |  | 150 000 | 150 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
@@ -13387,7 +13387,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p456-t131 pages=456 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 26 109 | 26 109 |  | 26 109 | 26 109 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat |  | 122 236 | 122 236 |  | 109 597 | 109 597 |

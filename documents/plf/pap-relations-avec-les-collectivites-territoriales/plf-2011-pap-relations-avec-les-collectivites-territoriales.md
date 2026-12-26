@@ -127,7 +127,7 @@ La mise en œuvre intégrale de la loi organique relative aux lois de finances (
 <!-- tableau id=p009-t137 pages=9 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | Concours financiers aux communes et groupements de communes | 815 109 747 | 775 776 490 | 815 109 747 | 780 398 935 | 815 109 747 | 786 990 938 |
 | 120 | Concours financiers aux départements | 491 707 164 | 491 707 164 | 491 712 353 | 491 712 353 | 491 717 553 | 491 717 553 |
@@ -195,7 +195,7 @@ Indicateur : Volumes financiers relatifs consacrés à la péréquation
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | Concours financiers aux communes et groupements de communes | 814 777 716 | 815 109 747 |  | 774 493 336 | 775 776 490 |  |
 | › 01 | Soutien aux projets des communes et groupements de communes | 685 051 757 | 685 051 757 |  | 644 767 377 | 645 718 500 |  |
@@ -294,7 +294,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p018-t254 pages=18 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 685 051 757 |  |
 | 02 | Dotation générale de décentralisation | 130 057 990 |  |
@@ -306,7 +306,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p018-t400 pages=18 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 645 718 500 |  |
 | 02 | Dotation générale de décentralisation | 130 057 990 |  |
@@ -323,7 +323,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p019-t255 pages=19 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 685 051 757 |  |
 | 02 | Dotation générale de décentralisation | 129 725 959 |  |
@@ -335,7 +335,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p019-t401 pages=19 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 644 767 377 |  |
 | 02 | Dotation générale de décentralisation | 129 725 959 |  |
@@ -371,7 +371,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730220 | Taux de 5,5 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale | 15 | 15 | 15 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -393,7 +393,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 685 051 757 | 645 718 500 |
 | 02 | Dotation générale de décentralisation | 130 057 990 | 130 057 990 |
@@ -517,7 +517,7 @@ Sources des données : Préfectures. Explications sur la construction de l’ind
 <!-- tableau id=p028-t221 pages=28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes |  | 685 051 757 | 685 051 757 |  | 645 718 500 | 645 718 500 |
 | 02 | Dotation générale de décentralisation |  | 130 057 990 | 130 057 990 |  | 130 057 990 | 130 057 990 |
@@ -732,7 +732,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p039-t254 pages=39 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 224 455 969 |  |
 | 02 | Dotation générale de décentralisation | 267 251 195 |  |
@@ -744,7 +744,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p039-t400 pages=39 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 224 455 969 |  |
 | 02 | Dotation générale de décentralisation | 267 251 195 |  |
@@ -761,7 +761,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p040-t255 pages=40 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 224 455 969 |  |
 | 02 | Dotation générale de décentralisation | 264 780 312 |  |
@@ -773,7 +773,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p040-t401 pages=40 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 222 242 831 |  |
 | 02 | Dotation générale de décentralisation | 264 780 312 |  |
@@ -805,7 +805,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p042-t236 pages=42 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 224 455 969 | 224 455 969 |
 | 02 | Dotation générale de décentralisation | 267 251 195 | 267 251 195 |
@@ -872,7 +872,7 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 <!-- tableau id=p045-t221 pages=45 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements |  | 224 455 969 | 224 455 969 |  | 224 455 969 | 224 455 969 |
 | 02 | Dotation générale de décentralisation |  | 267 251 195 | 267 251 195 |  | 267 251 195 | 267 251 195 |
@@ -1033,7 +1033,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p053-t254 pages=53 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 891 929 648 |  |
 | Total |  | 891 929 648 |  |
@@ -1044,7 +1044,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p053-t380 pages=53 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 891 929 648 |  |
 | Total |  | 891 929 648 |  |
@@ -1060,7 +1060,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p054-t255 pages=54 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 893 658 053 |  |
 | Total |  | 893 658 053 |  |
@@ -1071,7 +1071,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p054-t380 pages=54 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 893 658 053 |  |
 | Total |  | 893 658 053 |  |
@@ -1136,7 +1136,7 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 <!-- tableau id=p059-t221 pages=59 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation |  | 891 929 648 | 891 929 648 |  | 891 929 648 | 891 929 648 |
 | Total |  |  | 891 929 648 | 891 929 648 |  | 891 929 648 | 891 929 648 |
@@ -1304,7 +1304,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p067-t254 pages=67 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  |  | 32 024 000 | 32 024 000 |  |
 | 02 | Administration des relations avec les collectivités territoriales | 958 316 | 1 398 000 |  | 2 356 316 | 130 000 |
@@ -1318,7 +1318,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p067-t434 pages=67 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  |  | 25 024 000 | 25 024 000 |  |
 | 02 | Administration des relations avec les collectivités territoriales | 958 316 | 1 506 000 |  | 2 464 316 | 130 000 |
@@ -1337,7 +1337,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p068-t255 pages=68 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  |  | 154 072 400 | 154 072 400 |  |
 | 02 | Administration des relations avec les collectivités territoriales | 1 064 795 | 983 376 |  | 2 048 171 | 115 000 |
@@ -1351,7 +1351,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p068-t434 pages=68 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  |  | 145 472 400 | 145 472 400 |  |
 | 02 | Administration des relations avec les collectivités territoriales | 1 064 795 | 1 404 905 |  | 2 469 700 | 115 000 |
@@ -1391,7 +1391,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p070-t236 pages=70 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | 32 024 000 | 25 024 000 |
 | 02 | Administration des relations avec les collectivités territoriales | 2 356 316 | 2 464 316 |
@@ -1650,7 +1650,7 @@ Sources des données : mode de collecte des données de base : à partir du syst
 <!-- tableau id=p078-t221 pages=78 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  | 32 024 000 | 32 024 000 |  | 25 024 000 | 25 024 000 |
 | 02 | Administration des relations avec les collectivités territoriales |  | 2 356 316 | 2 356 316 |  | 2 464 316 | 2 464 316 |

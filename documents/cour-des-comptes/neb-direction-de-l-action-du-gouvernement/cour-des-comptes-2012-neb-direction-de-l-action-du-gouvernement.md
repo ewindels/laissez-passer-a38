@@ -216,7 +216,7 @@ Quant à l’écart entre les crédits disponibles et la consommation pour le pr
 <!-- tableau id=p010-t192 pages=10 -->
 Evolution des crédits consommés en 2012 par rapport à 2011
 
-| Exécution en M€ | Exécution en M€ | Exécution AE 2011 | Exécution CP 2011 | Exécution AE 2012 | Exécution CP 2012 | Evolution AE | Evolution CP |
+| Exécution en M€ | + | Exécution AE 2011 | Exécution CP 2011 | Exécution AE 2012 | Exécution CP 2012 | Evolution AE | Evolution CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission | Titre 2 | 277,74 | 277,74 | 292,27 | 292,27 | 5,23 % | 5,23 % |
 | › | Titre 3 | 1 034,59 | 694,93 | 825,79 | 702,18 | -20,18 % | 1,04 % |

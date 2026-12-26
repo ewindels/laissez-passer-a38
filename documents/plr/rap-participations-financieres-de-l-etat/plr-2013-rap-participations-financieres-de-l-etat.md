@@ -487,7 +487,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p022-t254 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
 | + |  | Consommation 2013 |  | 2 410 505 915 | 2 410 505 915 |  |
@@ -511,7 +511,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p022-t572 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
 | + |  | Consommation 2013 |  | 2 410 505 915 | 2 410 505 915 |  |
@@ -548,7 +548,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
 | + |  | Consommation 2012 |  | 3 480 680 245 |  | 3 480 680 245 |
@@ -567,7 +567,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p024-t507 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
 | + |  | Consommation 2012 |  | 3 480 680 245 |  | 3 480 680 245 |
@@ -1047,7 +1047,7 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- tableau id=p036-t254 pages=36 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 | 4 000 000 000 |
 | Total des AE prévues en LFI |  | 4 000 000 000 | 4 000 000 000 |
@@ -1062,7 +1062,7 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- tableau id=p036-t439 pages=36 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 | 4 000 000 000 |
 | Total des CP prévus en LFI |  | 4 000 000 000 | 4 000 000 000 |
@@ -1160,7 +1160,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État |  | 4 000 000 000 | 4 000 000 000 |  | 4 000 000 000 | 4 000 000 000 |
 | Total des crédits prévus en LFI |  |  | 4 000 000 000 | 4 000 000 000 |  | 4 000 000 000 | 4 000 000 000 |

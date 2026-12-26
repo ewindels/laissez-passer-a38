@@ -929,7 +929,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p033-t425 pages=33 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 120203 | Exonération des allocations, indemnités et prestations d'assistance et d'assurance Traitements, salaires, pensions et rentes viagères Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1939 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-9° et 81-9° quinquies | 15 | 15 | 15 |
 | Total |  | 15 | 15 | 15 |
@@ -940,7 +940,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 <!-- tableau id=p033-t609 pages=33-34 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d'impôt au titre des dons Calcul de l'impôt Bénéficiaires 2018 : 54662.11 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1948 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 | 1 518 | 1 500 | 1 500 |
 | 740105 | Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année (61 145 € pour 2017) Régimes particuliers Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1975 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 261-7-1° | 175 | 175 | 175 |
@@ -1678,7 +1678,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p059-t425 pages=59 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 120201 | Exonération de l'allocation logement et de l'aide personnalisée au logement Traitements, salaires, pensions et rentes viagères Bénéficiaires 2018 : 52630 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1971 - Dernière modification : 1988 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2° bis | 63 | 60 | 60 |
 | Total |  | 63 | 60 | 60 |
@@ -1689,7 +1689,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 <!-- tableau id=p059-t601 pages=59 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070203 | Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d'un projet conventionné au titre du programme ANRU Taxe d'habitation Bénéficiaires 2018 : 1210 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2020 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2021 - code général des impôts : 1414-V | 38 | 40 | 41 |
 | Total |  | 38 | 40 | 41 |
@@ -1703,7 +1703,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p060-t150 pages=60 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070203 | Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d'un projet conventionné au titre du programme ANRU Taxe d'habitation Bénéficiaires 2018 : 1210 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2020 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2021 - code général des impôts : 1414-V | 38 | 40 | 41 |
 | Total |  | 38 | 40 | 41 |
@@ -2934,7 +2934,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p092-t425 pages=92-98 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 730213 | Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans Assiette et taux Bénéficiaires 2018 : 3700 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1999 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-0 bis | 3 300 | 3 400 | 3 500 |
 | 210313 | Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2004 - Dernière modification : 2018 - Dernière incidence budgétaire : 2026 - Fin du fait générateur : 2021 - code général des impôts : 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis | 899 | 1 062 | 1 284 |
@@ -2995,7 +2995,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
 <!-- tableau id=p098-t342 pages=98 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070201 | Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2018 : 390 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414-II | 71 | 75 | 78 |
 | 050102 | Exonération en faveur des immeubles à caractère social Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 19000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1936 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1384, 1384 A à D | 16 | 18 | 18 |
@@ -3010,7 +3010,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p099-t165 pages=99 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d'impôt pour la transition énergétique Calcul de l'impôt Bénéficiaires 2018 : 14191 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1999 - Dernière modification : 2019 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - code général des impôts : 200 quater, 18 bis de l'annexe IV | 1 948 | 1 135 | 1 100 |
 | 110210 | Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2020, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises. Calcul de l'impôt Bénéficiaires 2018 : 235.91 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2017 - Dernière incidence budgétaire : 2027 - Fin du fait générateur : 2020 - code général des impôts : 199 undecies A | 94 | 70 | 72 |
@@ -3024,7 +3024,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 <!-- tableau id=p099-t559 pages=99 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070201 | Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2018 : 390 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414-II | 71 | 75 | 78 |
 | 050102 | Exonération en faveur des immeubles à caractère social Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 19000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1936 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1384, 1384 A à D | 16 | 18 | 18 |
@@ -4571,7 +4571,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p145-t425 pages=145-147 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Assiette et taux Bénéficiaires 2018 : 100 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 1967 - Dernière modification : 2011 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 297 | 200 | 210 | 215 |
 | 220104 | Exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises entre le 1er janvier 2011 et le 31 décembre 2020 Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2018 : 238 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2011 - Dernière modification : 2017 - Dernière incidence budgétaire : 2028 - Fin du fait générateur : 2020 - code général des impôts : 44 quindecies | 144 | 146 | 151 |
@@ -4602,7 +4602,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
 <!-- tableau id=p147-t638 pages=147-148 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 090104 | Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales Cotisation foncière des entreprises Bénéficiaires 2018 : 344.15 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1472 A ter | 7 | 7 | 7 |
 | 090113 | Exonération de CFE en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire Cotisation foncière des entreprises Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : 2030 - Fin du fait générateur : 2020 - code général des impôts : 1463 B | - | - | 1 |
@@ -4624,7 +4624,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p149-t179 pages=149 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 090104 | Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales Cotisation foncière des entreprises Bénéficiaires 2018 : 344.15 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1472 A ter | 7 | 7 | 7 |
 | 090113 | Exonération de CFE en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire Cotisation foncière des entreprises Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2020 - Dernière incidence budgétaire : 2030 - Fin du fait générateur : 2020 - code général des impôts : 1463 B | - | - | 1 |
@@ -6991,7 +6991,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p213-t425 pages=213 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 220102 | Exonération plafonnée à 50 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine de troisième génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur entre le 1er janvier 2006 et le 31 décembre 2020 Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2018 : 178 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2006 - Dernière modification : 2014 - Dernière incidence budgétaire : 2028 - Fin du fait générateur : 2020 - code général des impôts : 44 octies A | 175 | 176 | 183 |
 | 220101 | Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2018 : 33 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1996 - Dernière modification : 2007 - Dernière incidence budgétaire : 2020 - Fin du fait générateur : 2006 - code général des impôts : 44 octies | 28 | 25 | 15 |
@@ -7007,7 +7007,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- tableau id=p214-t150 pages=214-215 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 16000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2017 - Dernière incidence budgétaire : 2020 - Fin du fait générateur : 2020 - code général des impôts : 1388 bis | 67 | 68 | 68 |
 | 050110 | Exonération des immeubles situés dans un quartier prioritaire de la politique de la ville (QPV) et rattachés à un établissement implanté dans un QPV pouvant bénéficier de l'exonération de cotisation foncière des entreprises Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 96 Entreprises et menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2014 - Dernière modification : 2018 - Dernière incidence budgétaire : 2027 - Fin du fait générateur : 2022 - code général des impôts : Article 1383 C ter | 3 | 4 | 4 |
@@ -7032,7 +7032,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p215-t568 pages=215-217 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 050106 | Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 16000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2017 - Dernière incidence budgétaire : 2020 - Fin du fait générateur : 2020 - code général des impôts : 1388 bis | 67 | 68 | 68 |
 | 050110 | Exonération des immeubles situés dans un quartier prioritaire de la politique de la ville (QPV) et rattachés à un établissement implanté dans un QPV pouvant bénéficier de l'exonération de cotisation foncière des entreprises Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 96 Entreprises et menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2014 - Dernière modification : 2018 - Dernière incidence budgétaire : 2027 - Fin du fait générateur : 2022 - code général des impôts : Article 1383 C ter | 3 | 4 | 4 |

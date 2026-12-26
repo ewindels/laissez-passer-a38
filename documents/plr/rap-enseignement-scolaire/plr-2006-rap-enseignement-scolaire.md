@@ -395,7 +395,7 @@ REP.
 <!-- tableau id=p021-t254 pages=21 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3 862 752 776 | 1 916 997 | 6 834 750 | 3 871 504 523 | 3 871 504 523 |
 | 02 | Enseignement élémentaire | 7 337 675 772 | 20 563 737 | 19 126 042 | 7 377 365 551 | 7 377 365 551 |
@@ -420,7 +420,7 @@ REP.
 <!-- tableau id=p021-t542 pages=21 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3 862 752 776 | 1 916 997 | 6 834 750 | 3 871 504 523 | 3 871 504 523 |
 | 02 | Enseignement élémentaire | 7 337 675 772 | 20 563 737 | 19 126 042 | 7 377 365 551 | 7 377 365 551 |
@@ -450,7 +450,7 @@ REP.
 <!-- tableau id=p022-t255 pages=22 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 062 851 334 | 2 642 695 |  | 39 608 | 4 065 533 637 |
 | 02 | Enseignement élémentaire | 7 574 416 233 | 43 321 211 | 444 517 | 852 237 | 7 619 034 198 |
@@ -467,7 +467,7 @@ REP.
 <!-- tableau id=p022-t463 pages=22 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 062 851 334 | 2 436 731 |  | 62 210 | 4 065 350 275 |
 | 02 | Enseignement élémentaire | 7 574 416 233 | 18 238 245 | 846 572 | 25 229 414 | 7 618 730 464 |
@@ -489,7 +489,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p023-t378 pages=23 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 065 482 181 |
 | 02 | Enseignement élémentaire | 7 627 853 567 |
@@ -511,7 +511,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p024-t335 pages=24 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 2 219 362 570 | 3 828 139 | 30 973 124 | 2 254 163 833 |
 | 02 | Enseignement élémentaire | 4 068 552 080 | 20 876 146 | 881 784 | 4 090 310 010 |
@@ -612,7 +612,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 065 533 637 | 4 065 350 275 |
 | 02 | Enseignement élémentaire | 7 619 034 198 | 7 618 730 464 |
@@ -935,7 +935,7 @@ Le point de vue du contribuable et celui du citoyen se rejoignent dans cet objec
 <!-- tableau id=p037-t252 pages=37 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3 862 752 776 | 8 751 747 | 3 871 504 523 | 3 862 752 776 | 8 751 747 | 3 871 504 523 |
 | 02 | Enseignement élémentaire | 7 337 675 772 | 39 689 779 | 7 377 365 551 | 7 337 675 772 | 39 689 779 | 7 377 365 551 |
@@ -965,7 +965,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p038-t131 pages=38 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 062 851 334 | 2 682 303 | 4 065 533 637 | 4 062 851 334 | 2 498 941 | 4 065 350 275 |
 | 02 | Enseignement élémentaire | 7 574 416 233 | 44 617 965 | 7 619 034 198 | 7 574 416 233 | 44 314 231 | 7 618 730 464 |
@@ -1054,7 +1054,7 @@ Les entrées correspondent aux titularisations d’enseignants stagiaires à l�
 <!-- tableau id=p040-t234 pages=40 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 82 775 |  | 84 313 |
 | 02 | Enseignement élémentaire | 157 502 |  | 157 261 |
@@ -1173,7 +1173,7 @@ LFI) et 6% des instituteurs affectés dans des classes relevant de l’action 03
 <!-- tableau id=p044-t267 pages=44 -->
 2006 / CRÉDITS DE PAIEMENT HORS TITRE 2
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI | Consommation ajustée des imputations incorrectes |
+| Numéro et intitulé de l’action / sous-action | + | LFI | Consommation ajustée des imputations incorrectes |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 8 751 747 | 7 236 941 |
 | 02 | Enseignement élémentaire | 39 689 779 | 38 125 231 |
@@ -1809,7 +1809,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p065-t254 pages=65 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 862 085 785 | 1 870 815 | 4 936 078 | 9 868 892 678 | 9 868 892 678 |
 | 02 | Enseignement général et technologique en lycée | 5 952 861 097 | 1 192 389 | 1 457 113 | 5 955 510 599 | 5 955 510 599 |
@@ -1844,7 +1844,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p066-t254 pages=66 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 862 085 785 | 1 870 815 | 4 936 078 | 9 868 892 678 | 9 868 892 678 |
 | 02 | Enseignement général et technologique en lycée | 5 952 861 097 | 1 192 389 | 1 457 113 | 5 955 510 599 | 5 955 510 599 |
@@ -1881,7 +1881,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p067-t255 pages=67 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 733 065 672 | 7 285 809 | 308 007 | 34 312 230 | 9 774 971 718 |
 | 02 | Enseignement général et technologique en lycée | 7 439 631 254 | 4 905 160 | 313 979 | 18 608 345 | 7 463 458 738 |
@@ -1908,7 +1908,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p068-t254 pages=68 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 733 065 672 | 4 989 175 | 119 874 | 35 054 503 | 9 773 229 224 |
 | 02 | Enseignement général et technologique en lycée | 7 439 631 254 | 4 111 122 |  | 19 812 652 | 7 463 555 028 |
@@ -1937,7 +1937,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p069-t378 pages=69 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement en collège | 9 773 556 578 |
 | 02 | Enseignement général et technologique en lycée | 7 463 823 456 |
@@ -1966,7 +1966,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p070-t335 pages=70 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 6 709 460 750 | 2 488 584 | 4 272 896 | 6 716 222 230 |
 | 02 | Enseignement général et technologique en lycée | 4 060 102 465 | 1 551 343 | 1 335 168 | 4 062 988 976 |
@@ -2097,7 +2097,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p073-t331 pages=73 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 | 25 | 30 |
 |  | Nombre de bénéficiaires 2005: 1.200.000 Ménages |  |  |  |
@@ -2108,7 +2108,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p073-t455 pages=73 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération partielle du salaire des apprentis | 190 | 195 | 200 |
 |  | Nombre de ménages bénéficiaires non déterminé |  |  |  |
@@ -2128,7 +2128,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p074-t236 pages=74 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 774 971 718 | 9 773 229 224 |
 | 02 | Enseignement général et technologique en lycée | 7 463 458 738 | 7 463 555 028 |
@@ -2812,7 +2812,7 @@ L'évolution des valeurs du deuxième sous-indicateur pose question : alors que 
 <!-- tableau id=p093-t252 pages=93 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 862 085 785 | 6 806 893 | 9 868 892 678 | 9 862 085 785 | 6 806 893 | 9 868 892 678 |
 | 02 | Enseignement général et technologique en lycée | 5 952 861 097 | 2 649 502 | 5 955 510 599 | 5 952 861 097 | 2 649 502 | 5 955 510 599 |
@@ -2849,7 +2849,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p094-t131 pages=94 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9 733 065 672 | 41 906 046 | 9 774 971 718 | 9 733 065 672 | 40 163 552 | 9 773 229 224 |
 | 02 | Enseignement général et technologique en lycée | 7 439 631 254 | 23 827 484 | 7 463 458 738 | 7 439 631 254 | 23 923 774 | 7 463 555 028 |
@@ -2958,7 +2958,7 @@ En ce qui concerne les entrées des personnels ATOS, l’écart par rapport à l
 <!-- tableau id=p096-t517 pages=96 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 173 918 |  | 172 970 |
 | 02 | Enseignement général et technologique en lycée | 102 247 |  | 107 551 |
@@ -4163,7 +4163,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p132-t254 pages=132 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 917 680 582 | 21 827 046 | 1 063 885 591 | 2 003 393 219 | 2 003 393 219 |
 | 02 | Santé scolaire | 327 739 625 | 3 806 422 | 1 173 146 | 332 719 193 | 332 719 193 |
@@ -4186,7 +4186,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p132-t517 pages=132 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 917 680 582 | 21 827 046 | 1 063 885 591 | 2 003 393 219 | 2 003 393 219 |
 | 02 | Santé scolaire | 327 739 625 | 3 806 422 | 1 173 146 | 332 719 193 | 332 719 193 |
@@ -4214,7 +4214,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p133-t255 pages=133 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 941 642 745 | 169 229 850 |  | 959 272 291 | 2 070 144 886 |
 | 02 | Santé scolaire | 287 211 903 | 3 185 524 |  | 466 925 | 290 864 352 |
@@ -4229,7 +4229,7 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- tableau id=p133-t438 pages=133 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 941 642 745 | 22 375 609 |  | 1 102 192 231 | 2 066 210 585 |
 | 02 | Santé scolaire | 287 211 903 | 2 903 635 |  | 612 573 | 290 728 111 |
@@ -4249,7 +4249,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p134-t378 pages=134 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 069 620 858 |
 | 02 | Santé scolaire | 290 734 112 |
@@ -4269,7 +4269,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p135-t335 pages=135 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 586 280 008 | 28 428 164 | 948 516 610 | 1 563 224 782 |
 | 02 | Santé scolaire | 187 237 997 | 3 289 166 | 612 841 | 191 140 004 |
@@ -4379,7 +4379,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p138-t331 pages=138 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité | 220 | 390 (secondaire | 220 |
 |  | Au titre du PLF pour 2006, la dépense fiscale concernait les élèves des collèges, des lycées et les étudiants. A des fins de clarification , cette dépense a ensuite été scindée en deux: à compter du PLF pour 2007, la dépense concerne le seul enseignement secondaire ( la dépense 110242 créée dans le cadre du PLF pour | (secondaire) | et supérieur) | (secondaire) |
@@ -4392,7 +4392,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p138-t512 pages=138 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 410102 | Exonération des cantines | 20 | nc | 1 |
 |  | Nombre de bénéficiaires 2005: 20.000 Entreprises |  |  |  |
@@ -4412,7 +4412,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p139-t236 pages=139 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 070 144 886 | 2 066 210 585 |
 | 02 | Santé scolaire | 290 864 352 | 290 728 111 |
@@ -4642,7 +4642,7 @@ L'indisponibilité, pour des raisons calendaires, des valeurs de réalisation 20
 <!-- tableau id=p147-t252 pages=147 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 917 680 582 | 1 085 712 637 | 2 003 393 219 | 917 680 582 | 1 085 712 637 | 2 003 393 219 |
 | 02 | Santé scolaire | 327 739 625 | 4 979 568 | 332 719 193 | 327 739 625 | 4 979 568 | 332 719 193 |
@@ -4667,7 +4667,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p147-t607 pages=147 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 941 642 745 | 1 128 502 141 | 2 070 144 886 | 941 642 745 | 1 124 567 840 | 2 066 210 585 |
 | 02 | Santé scolaire | 287 211 903 | 3 652 449 | 290 864 352 | 287 211 903 | 3 516 208 | 290 728 111 |
@@ -4734,7 +4734,7 @@ Les entrées correspondent essentiellement aux titularisations à la rentrée 20
 <!-- tableau id=p149-t283 pages=149 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 24 232 |  | 23 648 |
 | 02 | Santé scolaire | 8 554 |  | 7 397 |
@@ -5503,7 +5503,7 @@ Informatique et Internet (B2i).
 <!-- tableau id=p176-t254 pages=176 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562 365 331 |  |  | 562 365 331 | 562 365 331 |
 | 02 | Enseignement élémentaire | 1 003 191 495 |  | 23 000 | 1 003 214 495 | 1 003 214 495 |
@@ -5536,7 +5536,7 @@ Informatique et Internet (B2i).
 <!-- tableau id=p177-t254 pages=177 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562 365 331 |  |  | 562 365 331 | 562 365 331 |
 | 02 | Enseignement élémentaire | 1 003 191 495 |  | 23 000 | 1 003 214 495 | 1 003 214 495 |
@@ -5571,7 +5571,7 @@ Informatique et Internet (B2i).
 <!-- tableau id=p178-t255 pages=178 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 370 770 794 |  |  | 370 770 794 |
 | 02 | Enseignement élémentaire | 1 063 979 211 |  |  | 1 063 979 211 |
@@ -5596,7 +5596,7 @@ Informatique et Internet (B2i).
 <!-- tableau id=p179-t254 pages=179 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 370 770 794 |  |  | 370 770 794 |
 | 02 | Enseignement élémentaire | 1 063 979 211 |  |  | 1 063 979 211 |
@@ -5623,7 +5623,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p180-t378 pages=180 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 371 009 617 |
 | 02 | Enseignement élémentaire | 1 064 525 852 |
@@ -5650,7 +5650,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p181-t335 pages=181 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 554 678 118 |  | 554 678 118 |
 | 02 | Enseignement élémentaire | 989 271 281 |  | 989 271 281 |
@@ -5765,7 +5765,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p184-t236 pages=184 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 370 770 794 | 370 770 794 |
 | 02 | Enseignement élémentaire | 1 063 979 211 | 1 063 979 211 |
@@ -6218,7 +6218,7 @@ Cet objectif représente un enjeu fort de la gestion du programme, auquel les us
 <!-- tableau id=p197-t252 pages=197 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 562 365 331 | 0 | 562 365 331 | 562 365 331 | 0 | 562 365 331 |
 | 02 | Enseignement élémentaire | 1 003 191 495 | 23 000 | 1 003 214 495 | 1 003 191 495 | 23 000 | 1 003 214 495 |
@@ -6253,7 +6253,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p198-t131 pages=198 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 370 770 794 | 0 | 370 770 794 | 370 770 794 | 0 | 370 770 794 |
 | 02 | Enseignement élémentaire | 1 063 979 211 | 0 | 1 063 979 211 | 1 063 979 211 | 0 | 1 063 979 211 |
@@ -6305,7 +6305,7 @@ Le dépassement constaté en matière d’ETPT consommés sur le plafond d’emp
 <!-- tableau id=p199-t272 pages=199 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 13 709 |  | 9 826 |
 | 02 | Enseignement élémentaire | 24 503 |  | 28 212 |
@@ -7072,7 +7072,7 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 <!-- tableau id=p225-t254 pages=225 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 337 136 891 |  |  | 40 000 812 | 377 137 703 | 377 137 703 |
 | 02 | Évaluation et contrôle | 48 489 244 | 4 463 413 |  |  | 52 952 657 | 53 212 657 |
@@ -7103,7 +7103,7 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 <!-- tableau id=p226-t254 pages=226 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 337 136 891 |  |  | 40 000 812 | 377 137 703 | 377 137 703 |
 | 02 | Évaluation et contrôle | 48 489 244 | 4 463 413 |  |  | 52 952 657 | 53 212 657 |
@@ -7136,7 +7136,7 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 <!-- tableau id=p227-t255 pages=227 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 376 603 075 | 2 991 978 |  | 34 212 165 |  | 413 807 218 |
 | 02 | Évaluation et contrôle | 82 863 839 | 5 555 740 | 373 563 | 15 110 |  | 88 808 252 |
@@ -7156,7 +7156,7 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 <!-- tableau id=p227-t523 pages=227 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 376 603 075 | 2 833 528 |  | 34 114 907 |  | 413 551 510 |
 | 02 | Évaluation et contrôle | 82 863 839 | 5 149 843 | 263 053 | 15 110 |  | 88 291 845 |
@@ -7181,7 +7181,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p228-t378 pages=228 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 415 307 512 |
 | 02 | Évaluation et contrôle | 88 042 446 |
@@ -7206,7 +7206,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p229-t335 pages=229 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 300 187 525 |  |  | 32 603 469 | 332 790 994 |
 | 02 | Évaluation et contrôle | 62 109 517 | 3 715 403 |  |  | 65 824 920 |
@@ -7412,7 +7412,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p235-t236 pages=235 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 413 807 218 | 413 551 510 |
 | 02 | Évaluation et contrôle | 88 808 252 | 88 291 845 |
@@ -8008,7 +8008,7 @@ Objectif indisponible en 2006 et abandonné dans le PAP 2007.
 <!-- tableau id=p251-t252 pages=251 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 337 136 891 | 40 000 812 | 377 137 703 | 337 136 891 | 40 000 812 | 377 137 703 |
 | 02 | Évaluation et contrôle | 48 489 244 | 4 463 413 | 53 212 657 | 48 489 244 | 4 463 413 | 53 212 657 |
@@ -8041,7 +8041,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p252-t131 pages=252 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 376 603 075 | 37 204 143 | 413 807 218 | 376 603 075 | 36 948 435 | 413 551 510 |
 | 02 | Évaluation et contrôle | 82 863 839 | 5 944 413 | 88 808 252 | 82 863 839 | 5 428 006 | 88 291 845 |
@@ -8145,7 +8145,7 @@ Entrées Prévu Réalisé Ecart
 <!-- tableau id=p254-t254 pages=254 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 6 391 |  | 7 726 |
 | 02 | Évaluation et contrôle | 541 |  | 1 313 |
@@ -9745,7 +9745,7 @@ MAP
 <!-- tableau id=p299-t254 pages=299 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 659 461 262 | 5 894 896 | 167 687 | 21 847 539 | 687 371 384 | 687 371 384 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 208 741 139 |  |  | 297 612 300 | 506 353 439 | 506 353 439 |
@@ -9769,7 +9769,7 @@ MAP
 <!-- tableau id=p299-t527 pages=299 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 659 461 262 | 5 894 896 | 434 187 | 21 847 539 | 687 637 884 | 687 637 884 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 208 741 139 |  |  | 297 612 300 | 506 353 439 | 506 353 439 |
@@ -9798,7 +9798,7 @@ MAP
 <!-- tableau id=p300-t255 pages=300 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 183 991 | 5 276 474 |  | 33 396 178 | 676 856 643 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 184 561 569 | 8 045 912 |  | 299 667 150 | 492 274 631 |
@@ -9814,7 +9814,7 @@ MAP
 <!-- tableau id=p300-t470 pages=300 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 183 991 | 4 917 441 |  | 33 525 724 | 676 627 156 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 184 561 569 | 64 370 |  | 308 082 075 | 492 708 014 |
@@ -9835,7 +9835,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p301-t378 pages=301 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 677 983 343 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 531 335 162 |
@@ -9855,7 +9855,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p302-t335 pages=302 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 466 207 185 | 6 350 980 | 631 343 | 16 388 983 | 489 578 491 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 204 625 631 |  |  | 285 660 467 | 490 286 098 |
@@ -9970,7 +9970,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
 <!-- tableau id=p305-t331 pages=305 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité | 220 | 390 (secondaire | 220 |
 |  | Au titre du PLF pour 2006, la dépense fiscale concernait les élèves des collèges, des lycées et les étudiants. A des fins de clarification , cette dépense a ensuite été scindée en deux: à compter du PLF pour 2007, la dépense concerne le seul enseignement secondaire ( la dépense 110242 créée dans le cadre du PLF pour | (secondaire) | et supérieur) | (secondaire) |
@@ -9990,7 +9990,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p306-t236 pages=306 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 676 856 643 | 676 627 156 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 492 274 631 | 492 708 014 |
@@ -10223,7 +10223,7 @@ L’indicateur prévu pour mesurer l’atteinte de l’objectif relatif à l’o
 <!-- tableau id=p314-t252 pages=314 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 659 461 262 | 27 910 122 | 687 371 384 | 659 461 262 | 28 176 622 | 687 637 884 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 208 741 139 | 297 612 300 | 506 353 439 | 208 741 139 | 297 612 300 | 506 353 439 |
@@ -10251,7 +10251,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p315-t131 pages=315 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 183 991 | 38 672 652 | 676 856 643 | 638 183 991 | 38 443 165 | 676 627 156 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 184 561 569 | 307 713 062 | 492 274 631 | 184 561 569 | 308 146 445 | 492 708 014 |
@@ -10326,7 +10326,7 @@ Le GVT positif en 2006 s’élève à 1,50% de la masse indiciaire.
 <!-- tableau id=p316-t491 pages=316 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 13 925 |  | 13 539 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 5 035 |  | 4 536 |

@@ -1105,7 +1105,7 @@ En revanche, le lien avec la richesse locale semble plus pertinent. Pour l’ét
 Indicateur n° 3-3 : Taux d’effort et reste à charge des familles selon le mode de garde, le revenu et la configuration familiale (cas types). Finalité : le taux d’effort et le reste à charge des familles reflètent le coût associé à la garde d’un enfant restant à la charge des parents une fois déduites les aides publiques. Ils décrivent le poids financier pour les familles de plusieurs modes de garde dans une optique de conciliation entre leurs vies professionnelle et familiale. Ces indicateurs permettent aussi de rendre compte de l’impact des modifications récentes de la législation. Résultats : les indicateurs de reste à charge et de taux d’effort pour une famille de deux enfants dont un seul enfant de moins de 3 ans est gardé sont décrits dans le tableau ci-dessous :
 
 <!-- tableau id=p068-t274 pages=68 -->
-| Garde effectuée en… | Garde effectuée en… | 2006 | 2007 | 2008 | 2009 | Objectif |
+| Garde effectuée en… | + | 2006 | 2007 | 2008 | 2009 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 895€ en 2009) |  |  |  |  |  |  |
 | › 1,5 SMIC | taux d'effort | 6,4 % | 6,4 % | 5,6 % | 5,5 % |  |

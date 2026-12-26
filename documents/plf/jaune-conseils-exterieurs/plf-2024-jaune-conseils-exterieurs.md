@@ -780,7 +780,7 @@ Le faible montant à mi-exercice 2023 s’explique par la typologie des accompag
 <!-- tableau id=p026-t337 pages=26 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 143 | Enseignement technique agricole | 1 240 € | 20 028 € |
 | › 149 | Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 412 387 € | / |
@@ -797,7 +797,7 @@ Le montant des engagements en 2022 a diminué de 59 % par rapport à 2021. La qu
 <!-- tableau id=p026-t523 pages=26 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 4 800 € | 20 760 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 74 285 € | / |
@@ -940,7 +940,7 @@ Le ministère des armées a maîtrisé ses dépenses en 2022 grâce aux disposit
 <!-- tableau id=p030-t549 pages=30 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 884 158 € | 62 300 € |
 | › 146 | Équipement des forces | 4 372 398 € | 3 614 344 € |
@@ -963,7 +963,7 @@ Le montant des engagements en 2022 a diminué de 32 % par rapport à 2021.
 <!-- tableau id=p031-t143 pages=31 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 580 429 € | 466 779 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 1 088 380 € | 71 178 € |
@@ -1089,7 +1089,7 @@ Le ministère de la Culture constate parallèlement que la mise en place d’un 
 <!-- tableau id=p033-t585 pages=33 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 131 | Créations | -77 382 € | 5 400 € |
 | › 175 | Patrimoines | 1 426 962 € | 618 673 € |
@@ -1109,7 +1109,7 @@ Le montant des engagements en 2022 a diminué de 21 % par rapport à 2021. 92 % 
 <!-- tableau id=p034-t143 pages=34 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 364 397 € | 188 150 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | / | 5 400 € |
@@ -1285,7 +1285,7 @@ Les effets du dispositif d’encadrement se sont renforcés sur le premier semes
 <!-- tableau id=p039-t162 pages=39 -->
 Détail des AE consommées par programme budgétaire
 
-| MEFSIN : programmes | MEFSIN : programmes | AE 2022 | AE S1 2023 |
+| MEFSIN : programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 110 | Aide économique et financière au développement | -6 000 € | / |
 | › 134 | Développement des entreprises et régulations | 1 565 140 € | 366 411 € |
@@ -1302,7 +1302,7 @@ Le montant des engagements en 2022 a diminué de 22 % par rapport à 2021.
 <!-- tableau id=p039-t378 pages=39 -->
 69 % des dépenses du ministère en 2022 sont concentrées sur le programme 305. Au 1 er semestre 2023, 59 % des dépenses concernent le programme 218.
 
-| MTFP : programmes | MTFP : programmes | AE 2022 | AE S1 2023 |
+| MTFP : programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 148 | Fonction publique | 849 840 € | 259 933 € |
 | › 352 | Innovation et transformation numériques | 1 758 455 € | 32 760 € |
@@ -1316,7 +1316,7 @@ Le montant des engagements en 2022 a diminué de 48 % par rapport à 2021.
 <!-- tableau id=p039-t532 pages=39 -->
 Détail des AE consommées par nature d’achat
 
-| MEFSIN : natures d’achat | MEFSIN : natures d’achat | AE 2022 | AE S1 2023 |
+| MEFSIN : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 614 073 € | 491 470 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 5 399 755 € | 759 172 € |
@@ -1335,7 +1335,7 @@ Détail des AE consommées par nature d’achat
 <!-- entete-page: 40 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p040-t132 pages=40 -->
-| MTFP : natures d’achat | MTFP : natures d’achat | AE 2022 | AE S1 2023 |
+| MTFP : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 449 357 € | 76 061 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | / | / |
@@ -1463,7 +1463,7 @@ Le MESR a connu une hausse de 15 % de ses engagements entre 2021 et 2022, expliq
 <!-- tableau id=p043-t143 pages=43 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes MENJ et MSJOP | Programmes MENJ et MSJOP | AE 2022 | AE S1 2023 |
+| Programmes MENJ et MSJOP | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du 1er degré | / | 7 816 € |
 | › 141 | Enseignement scolaire public du 2nd degré | 24 660 € | 3 360 € |
@@ -1475,7 +1475,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p043-t292 pages=43 -->
-| Programmes MESR | Programmes MESR | AE 2022 | AE S1 2023 |
+| Programmes MESR | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherches universitaires | 181 549 € | 72 157 € |
 | › 172 | Recherches scientifiques et technologiques pluridisciplinaires | 425 475 € | 63 510 € |
@@ -1487,7 +1487,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p043-t414 pages=43 -->
 Détail des AE consommées par nature d’achat
 
-| MENJ et MSJOP : natures d’achat | MENJ et MSJOP : natures d’achat | AE 2022 | AE S1 2023 |
+| MENJ et MSJOP : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 206 940 € | 559 316 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 244 550 € | 84 000 € |
@@ -1501,7 +1501,7 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- tableau id=p043-t603 pages=43 -->
-| MESR : natures d’achat | MESR : natures d’achat | AE 2022 | AE S1 2023 |
+| MESR : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 6 324 € | 115 077 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | / | / |
@@ -1606,7 +1606,7 @@ Consommation des crédits
 <!-- tableau id=p045-t650 pages=45 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 197 859 € | 63 249 € |
 | › 209 | Solidarité à l'égard des pays en développement | 39 260 € | / |
@@ -1621,7 +1621,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p046-t143 pages=46 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 2 250 € | / |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | / | / |
@@ -1756,7 +1756,7 @@ Pour le ministère de l’Intérieur, les principaux retraitements 2022 sont li�
 <!-- tableau id=p049-t143 pages=49 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 104 | Intégration et accès à la nationalité française | 247 941 € | 324 532 € |
 | › 123 | Conditions de vie outre-mer | 422 574 € | / |
@@ -1778,7 +1778,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p049-t415 pages=49 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 223 165 € | 169 359 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 303 936 € | 111 121 € |
@@ -1908,7 +1908,7 @@ De plus, dans le cadre du contrôle interne financier, la cartographie des risqu
 <!-- tableau id=p052-t369 pages=52 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 101 | Accès au droit et à la justice | 978 870 € | / |
 | › 107 | Administration pénitentiaire | 1 605 739 € | 838 942 € |
@@ -1923,7 +1923,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p052-t537 pages=52 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 65 353 € | 59 033 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 58 320 € | / |
@@ -2076,7 +2076,7 @@ Consommation des crédits
 <!-- tableau id=p056-t482 pages=56 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 2 314 656 € | 629 283 € |
 | › 137 | Égalité entre les femmes et les hommes | 27 448 € | 15 240 € |
@@ -2102,7 +2102,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p057-t143 pages=57 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 906 053 € | 461 548 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 453 240 € |  |
@@ -2239,7 +2239,7 @@ Le point d’attention sur la gestion 2022 porte sur la mission « Travail et em
 <!-- tableau id=p060-t566 pages=60 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes Travail, Plein Emploi et insertion | Programmes Travail, Plein Emploi et insertion | AE 2022 | AE S1 2023 |
+| Programmes Travail, Plein Emploi et insertion | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 102 | Accès et retour à l'emploi | 1 001 486 € | 246 328 € |
 | › 103 | Accompagnement des mutations économiques et développement de l'emploi | 8 197 899 € | 622 756 € |
@@ -2249,7 +2249,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p060-t682 pages=60 -->
-| Programmes Santé et Prévention | Programmes Santé et Prévention | AE 2022 | AE S1 2023 |
+| Programmes Santé et Prévention | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 124 | Conduite et soutien des politiques sanitaires et sociales | 10 413 561 € | 830 655 € |
 | › 204 | Prévention, sécurité sanitaire et offre de soins | 2 542 457 € | 4 320 € |
@@ -2265,7 +2265,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p061-t143 pages=61 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 266 192 € | 13 830 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 1 244 273 € | 138 607 € |
@@ -2401,7 +2401,7 @@ Les directions du ministère ont établi une programmation 2023 du recours aux p
 <!-- tableau id=p064-t334 pages=64 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE S1 2023 |
+| Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 109 | Aide à l'accès au logement | -371 782 € | / |
 | › 112 | Impulsion et coordination de la politique d'aménagement du territoire | 167 085 € | / |
@@ -2424,7 +2424,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p064-t632 pages=64 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE S1 2023 |
+| Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | CONSEIL COMMUNICATION | 708 456 € | 80 592 € |
 | › 40.01.01 | AUDIT COMPTABLE ET FINANCIER | 805 315 € | 153 497 € |

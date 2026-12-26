@@ -839,7 +839,7 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- tableau id=p021-t113 pages=21 -->
 PARTIE I : ENJEUX FINANCIERS
 
-| 42 situations professions ou statuts en termes de retraite 13 salariés du cadre statutaire de la SNCF | 42 situations professions ou statuts en termes de retraite 13 salariés du cadre statutaire de la SNCF | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de retraite additionnel |
+| 42 situations professions ou statuts en termes de retraite 13 salariés du cadre statutaire de la SNCF | + | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de retraite additionnel |
 | --- | --- | --- | --- | --- |
 | 14 | salariés de la branche IEG | CNIEG |  |  |
 | 15 | salariés du cadre statutaire de l’Opéra de Paris | CROPERA |  |  |
@@ -1037,7 +1037,7 @@ Le taux de cotisation salariale des fonctionnaires demeurera cependant inférieu
 <!-- tableau id=p029-t245 pages=29 -->
 Tableau 13 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
-| régimes de droit commun | régimes de droit commun | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| régimes de droit commun | + | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 10,55% | 10,55% | 10,55% | 10,65% | 10,65% | 10,90% | 11,05% | 11,15% | 11,20% | 11,20% | 11,31% | 11,31% |
 | fonctionnaires & ouvriers d’État |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2352,7 +2352,7 @@ Enfin, concernant les nouveaux retraités 2017, l’âge moyen de liquidation s�
 <!-- tableau id=p064-t132 pages=64 -->
 Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
-| I. Données juridiques | I. Données juridiques |  |
+| I. Données juridiques | + |  |
 | --- | --- | --- |
 | Textes de référence | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. |  |
 |  | - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. |  |
@@ -2476,7 +2476,7 @@ Tableau 34 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p068-t347 pages=68 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
+| Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée minimale annuités | en | 37,5 | 38 | 38,5 | 39 | 39,5 | 40 | 40,25 | 40,5 | 40,75 | 41 | 41,25 | 41,25 | 41,5 | 41,5 | 41,5 |
 | › | en | 150 | 152 | 154 | 156 | 158 | 160 | 161 | 162 | 163 | 164 | 165 | 165 | 166 | 166 | 166 |
@@ -2494,7 +2494,7 @@ Tableau 35 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p068-t590 pages=68 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
+| Année de naissance | + | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
 | minimale | en trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
@@ -2746,7 +2746,7 @@ De même, pour les catégories actives, leur limite d’âge connaît la même �
 La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA) a évolué selon un rythme spécifique dans la mesure où l’écart entre leur AOD et leur limite d’âge était de sept ans et non de cinq ans, comme les autres personnels relevant de la catégorie active. Le tableau ci-dessous rappelle ces paramètres.
 
 <!-- tableau id=p075-t420 pages=75 -->
-| Année de naissance | Année de naissance | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
+| Année de naissance | + | Ancien AOD | Année d’atteinte de l’ancien AOD | Année d’atteinte de l’ancien AOD | Relèvement de la limite d’âge | Relèvement de la limite d’âge | Nouvelle limite d’âge | Nouvelle limite d’âge |  | Année d’atteinte |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  | de la nouvelle limite d’âge |
 |  | avant le 01/07/1961 | 50 ans |  | avant le | \+0 mois |  | 57 ans |  | 2018 au plus tard |  |
@@ -8361,7 +8361,7 @@ Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRAC
 <!-- tableau id=p203-t160 pages=203 -->
 Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2017
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Droit direct | 31 | 119 | 543 | 2 558 | 8 181 | 42 943 | 175 083 | 331 265 | 285 956 | 187 030 | 128 468 | 83 586 | 44 700 | 14 746 | 1 305 209 |
 | › | Hommes | 14 | 59 | 177 | 455 | 1 450 | 17 179 | 71 323 | 135 671 | 120 929 | 75 320 | 54 358 | 33 543 | 15 301 | 4 633 | 530 412 |
@@ -8560,7 +8560,7 @@ n.c. : non communiqué
 <!-- tableau id=p206-t160 pages=206 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2017
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif total du régime bonifications pour services hors d'Europe ("de dépaysement") |  | 1 305 209 | 1 570 076 | 388 720 | 590 799 | 539 745 |
 |  | bénéficiaires | 174 919 | 188 617 | 839 | 50 743 | 27 541 |
@@ -9512,7 +9512,7 @@ Proportion des pensions de droit direct entrées en paiement portées au minimum
 <!-- tableau id=p226-t171 pages=226 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2017
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de dépaysement") |  | 46 104 | 59 518 | 11 491 | 40 796 | 25 470 |
 |  | bénéficiaires | 5 080 | 5 621 | 1 | 749 | 583 |

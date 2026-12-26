@@ -335,7 +335,7 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2010 | 3 120 600 000 | 3 120 600 000 |
 | + |  | Consommation 2010 | 3 032 187 000 | 3 032 187 000 |
@@ -352,7 +352,7 @@ Le résultat des indicateurs dans lesquels interviennent ces composants doit êt
 <!-- tableau id=p016-t441 pages=16 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2010 | 3 120 600 000 | 3 120 600 000 |
 | + |  | Consommation 2010 | 3 032 187 000 | 3 032 187 000 |
@@ -431,7 +431,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 207 515 586 | 3 207 515 586 | 3 207 515 586 |  |  |
 | 04 | Régime de retraite du personnel de la RATP | 531 500 000 | 531 500 000 | 531 500 000 |  |  |
@@ -668,7 +668,7 @@ La baisse de cet indicateur en 2011 est liée à une hausse du nombre d’indus 
 <!-- tableau id=p025-t490 pages=25 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action Titre et catégorie | Numéro et intitulé de l’action / sous-action Titre et catégorie | AE PLF 2011 | Écart PLF - LFI | AE LFI 2011 | FDC et ADP en AE |
+| Numéro et intitulé de l’action / sous-action Titre et catégorie | + | AE PLF 2011 | Écart PLF - LFI | AE LFI 2011 | FDC et ADP en AE |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 192 250 000 | -2 689 704 | 3 189 560 296 |  |
 |  | Titre 6. Dépenses d’intervention | 3 192 250 000 | -2 689 704 | 3 189 560 296 |  |
@@ -691,7 +691,7 @@ Autorisations d’engagement
 <!-- tableau id=p026-t131 pages=26 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action Titre et catégorie | Numéro et intitulé de l’action / sous-action Titre et catégorie | CP PLF 2011 | Écart PLF - LFI | CP LFI 2011 | FDC et ADP en CP |
+| Numéro et intitulé de l’action / sous-action Titre et catégorie | + | CP PLF 2011 | Écart PLF - LFI | CP LFI 2011 | FDC et ADP en CP |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Régime de retraite du personnel de la SNCF | 3 192 250 000 | -2 937 537 | 3 189 312 463 |  |
 |  | Titre 6. Dépenses d’intervention | 3 192 250 000 | -2 937 537 | 3 189 312 463 |  |
@@ -966,7 +966,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- tableau id=p035-t254 pages=35 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 |  |  | 11 188 672 | 806 811 319 | 817 999 991 |  |
@@ -983,7 +983,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- tableau id=p035-t456 pages=35 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 |  |  | 11 188 672 | 806 811 319 | 817 999 991 |  |
@@ -1005,7 +1005,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- tableau id=p036-t255 pages=36 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
@@ -1021,7 +1021,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 <!-- tableau id=p036-t418 pages=36 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
@@ -1042,7 +1042,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2012 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p037-t377 pages=37 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 817 999 991 |
 | Total |  | 817 999 991 |
@@ -1108,7 +1108,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p040-t236 pages=40 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 817 999 991 | 817 999 991 | 818 252 745 | 817 999 991 | 818 253 205 |
 | 03 | Action sanitaire et sociale des marins |  |  | 21 979 |  | 22 019 |
@@ -1213,7 +1213,7 @@ L’objectif visant à optimiser les coûts de gestion du service est entièreme
 <!-- tableau id=p044-t221 pages=44 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins |  | 789 328 279 | 789 328 279 |  | 789 328 279 | 789 328 279 |
 |  |  |  | 817 999 991 | 817 999 991 |  | 817 999 991 | 817 999 991 |
@@ -1678,7 +1678,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p060-t254 pages=60 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2011 |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
 | + |  | Consommation 2011 |  | 1 223 014 000 | 1 223 014 000 |  |
@@ -1709,7 +1709,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2011 |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
 | + |  | Consommation 2011 |  | 1 223 014 000 | 1 223 014 000 |  |
@@ -1742,7 +1742,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p062-t255 pages=62 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
 | + |  | Consommation 2010 | 1 017 900 000 | 1 017 900 000 |
@@ -1763,7 +1763,7 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- tableau id=p062-t501 pages=62 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
 | + |  | Consommation 2010 | 1 017 900 000 | 1 017 900 000 |
@@ -1859,7 +1859,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p065-t236 pages=65 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 223 014 000 | 1 223 014 000 | 1 223 014 000 |  |  |
 | 02 | Régime de retraite de la SEITA | 140 091 090 | 140 091 090 | 140 091 090 |  |  |
@@ -2021,7 +2021,7 @@ Pour le régime de retraite des Mines, les trop-versés correspondent le plus so
 <!-- tableau id=p070-t221 pages=70 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 209 000 000 | 1 209 000 000 |  | 1 209 000 000 | 1 209 000 000 |
 | + |  | Consommation |  | 1 223 014 000 | 1 223 014 000 |  | 1 223 014 000 | 1 223 014 000 |

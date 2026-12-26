@@ -523,7 +523,7 @@ Avertissement : Les deux tableaux ci-dessous présentent la restitution comptabl
 <!-- tableau id=p022-t295 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2009 | 959 650 895 | 75 164 968 | 10 000 000 | 2 000 | 1 044 817 863 | 1 054 217 863 |
 | + |  | Consommation 2009 | 914 163 405 | 56 825 647 | 7 099 888 |  |  | 978 088 940 |
@@ -546,7 +546,7 @@ Avertissement : Les deux tableaux ci-dessous présentent la restitution comptabl
 <!-- tableau id=p022-t551 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2009 | 959 650 895 | 75 164 968 | 10 000 000 | 2 000 | 1 044 817 863 | 1 054 217 863 |
 | + |  | Consommation 2009 | 914 163 405 | 57 691 682 | 7 184 340 |  |  | 979 039 427 |
@@ -574,7 +574,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p023-t377 pages=23 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 108 831 212 |
 | 02 | Sécurité et paix publiques | 2 220 679 258 |
@@ -848,7 +848,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t275 pages=29 -->
 Avertissement Le tableau ci-dessous présente l’exécution 2010 après reventilation.
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement Dépenses directes | Dépenses complètes | Coûts directs | Coûts complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement Dépenses directes | Dépenses complètes | Coûts directs | Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 175 330 273 | 1 173 815 231 | 1 462 086 963 | 1 108 831 212 | 1 412 234 418 |
 | 02 | Sécurité et paix publiques | 2 339 955 398 | 2 336 816 784 | 3 058 216 031 | 2 220 679 258 | 2 985 607 912 |
@@ -862,7 +862,7 @@ Avertissement Le tableau ci-dessous présente l’exécution 2010 après reventi
 <!-- tableau id=p029-t476 pages=29 -->
 Avertissement Le tableau ci-dessous présente la restitution comptable brute.
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 134 081 917 | 1 133 705 044 | 1 453 100 963 | 1 108 831 212 | 1 412 127 531 |
 | 02 | Sécurité et paix publiques | 2 257 240 508 | 2 256 731 596 | 3 067 394 775 | 2 220 679 258 | 2 985 607 912 |
@@ -1631,7 +1631,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p047-t732 pages=47-48 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 18 022 | 18 614 |
 | 02 | Sécurité et paix publiques | 51 494 | 51 475 |
@@ -1717,7 +1717,7 @@ Dans la catégorie « Autres », figurent notamment l’évolution des dépenses
 <!-- tableau id=p049-t468 pages=49 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  |  |  | 21 760 000 | 21 760 000 |
 |  | modification grille corps d’encadrement et d’application |  | 104 146 |  | 01 | 15 790 000 | 15 790 000 |
@@ -3179,7 +3179,7 @@ Consommations sur le titre 4 : 89204
 <!-- tableau id=p093-t255 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2009 | 2 951 834 618 |  |  |  |  | 2 951 834 618 | 2 951 834 618 |
 | + |  | Consommation 2009 | 2 854 143 667 |  |  |  |  |  | 2 854 143 667 |
@@ -3200,7 +3200,7 @@ Consommations sur le titre 4 : 89204
 <!-- tableau id=p093-t481 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2009 | 2 951 834 618 |  |  |  |  | 2 951 834 618 | 2 951 834 618 |
 | + |  | Consommation 2009 | 2 854 143 667 |  |  |  |  |  | 2 854 143 667 |
@@ -3226,7 +3226,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p094-t377 pages=94 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 946 332 381 |
 | 02 | Sécurité routière | 766 253 763 |
@@ -3485,7 +3485,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p100-t342 pages=100 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3506,7 +3506,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p101-t236 pages=101 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 906 216 013 | 2 906 216 013 | 4 177 464 850 | 2 946 332 381 | 4 248 509 993 |
 | 02 | Sécurité routière | 758 859 080 | 758 859 080 | 1 083 607 079 | 766 253 763 | 1 101 544 919 |
@@ -4268,7 +4268,7 @@ Dans la ligne « autres » figurent les emplois des groupements et des escadrons
 <!-- tableau id=p125-t235 pages=125 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 45 814 | 43 857 |
 | 02 | Sécurité routière | 12 046 | 11 660 |

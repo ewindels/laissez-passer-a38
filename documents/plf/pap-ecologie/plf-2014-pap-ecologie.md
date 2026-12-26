@@ -334,7 +334,7 @@ Indicateur 217-1.1 : Mettre en oeuvre la stratégie nationale 2014-2020 en faveu
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14-16 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 | Infrastructures et services de transports | 4 051 648 824 | 3 642 015 833 | 1 376 050 000 | 4 076 180 168 | 3 669 961 177 | 1 980 330 723 |
 | › 01 | Développement des infrastructures routières | 1 000 |  | 597 500 000 | 1 000 |  | 1 109 271 204 |
@@ -1224,7 +1224,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p039-t254 pages=39 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 597 500 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 886 232 825 | 2 886 232 825 | 395 000 000 |
@@ -1241,7 +1241,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p039-t511 pages=39 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 1 109 271 204 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 886 232 825 | 2 886 232 825 | 429 557 435 |
@@ -1263,7 +1263,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p040-t255 pages=40 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  | 1 000 | 1 000 | 427 500 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 225 131 962 | 3 225 131 962 | 321 000 000 |
@@ -1280,7 +1280,7 @@ Les cibles 2015 sont identiques à celles de 2013 et constituent un objectif amb
 <!-- tableau id=p040-t512 pages=40 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  | 1 000 | 1 000 | 730 752 818 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 225 131 962 | 3 225 131 962 | 419 924 187 |
@@ -1330,7 +1330,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p042-t342 pages=42-43 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 800403 | Remboursement d’une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers | 370 | 380 | 380 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -1393,7 +1393,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 <!-- tableau id=p043-t494 pages=43 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 120113 | Exonération partielle de la prise en charge par l’employeur des frais de transport entre le domicile et le lieu de travail | 100 | 100 | 100 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1415,7 +1415,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p044-t221 pages=44 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  |  |  |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  | 2 886 232 825 | 2 886 232 825 |  | 2 886 232 825 | 2 886 232 825 |
@@ -3700,7 +3700,7 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- tableau id=p104-t254 pages=104 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 14 974 368 | 8 843 960 | 2 300 000 | 26 118 328 | 2 600 000 |
 | 02 | Gens de mer et enseignement maritime | 19 059 719 | 3 296 000 | 7 845 000 | 30 200 719 | 85 000 |
@@ -3716,7 +3716,7 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- tableau id=p104-t450 pages=104 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 15 151 868 | 9 135 479 | 2 300 000 | 26 587 347 | 2 600 000 |
 | 02 | Gens de mer et enseignement maritime | 19 059 719 | 3 296 000 | 7 845 000 | 30 200 719 | 85 000 |
@@ -3737,7 +3737,7 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- tableau id=p105-t255 pages=105 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 14 460 737 | 9 446 280 | 2 298 561 | 26 205 578 | 2 200 000 |
 | 02 | Gens de mer et enseignement maritime | 18 242 417 | 334 912 | 8 120 933 | 26 698 262 | 85 000 |
@@ -3753,7 +3753,7 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- tableau id=p105-t451 pages=105 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 14 690 598 | 8 371 170 | 2 298 540 | 25 360 308 | 2 200 000 |
 | 02 | Gens de mer et enseignement maritime | 18 242 408 | 334 909 | 8 120 704 | 26 698 021 | 85 000 |
@@ -3803,7 +3803,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p107-t342 pages=107-108 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 720206 | Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer | 5 | 5 | 5 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -3852,7 +3852,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p108-t286 pages=108 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 300101 | Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d’entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions | 100 | 100 | 100 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -3874,7 +3874,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p109-t221 pages=109 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 26 118 328 | 26 118 328 |  | 26 587 347 | 26 587 347 |
 | 02 | Gens de mer et enseignement maritime |  | 30 200 719 | 30 200 719 |  | 30 200 719 | 30 200 719 |
@@ -5863,7 +5863,7 @@ On observe une progression régulière du nombre de publications, cette dernièr
 <!-- tableau id=p164-t254 pages=164 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 185 619 497 |  |
 | 02 | Recherche dans le domaine météorologique | 22 941 736 |  |
@@ -5875,7 +5875,7 @@ On observe une progression régulière du nombre de publications, cette dernièr
 <!-- tableau id=p164-t400 pages=164 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 185 619 497 |  |
 | 02 | Recherche dans le domaine météorologique | 22 941 736 |  |
@@ -5892,7 +5892,7 @@ On observe une progression régulière du nombre de publications, cette dernièr
 <!-- tableau id=p165-t255 pages=165 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 191 730 800 |  |
 | 02 | Recherche dans le domaine météorologique | 23 729 200 |  |
@@ -5904,7 +5904,7 @@ On observe une progression régulière du nombre de publications, cette dernièr
 <!-- tableau id=p165-t401 pages=165 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 191 730 800 |  |
 | 02 | Recherche dans le domaine météorologique | 23 729 200 |  |
@@ -5936,7 +5936,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p167-t221 pages=167 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques |  | 185 619 497 | 185 619 497 |  | 185 619 497 | 185 619 497 |
 | 02 | Recherche dans le domaine météorologique |  | 22 941 736 | 22 941 736 |  | 22 941 736 | 22 941 736 |
@@ -6785,7 +6785,7 @@ La cible a été définie à une valeur symbolique de 5 € par hectare et par a
 <!-- tableau id=p196-t254 pages=196 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité | 3 537 526 |  | 3 638 474 |  | 7 176 000 |  |
 | 02 | logistique, formation et contentieux | 6 562 625 |  |  |  | 6 562 625 |  |
@@ -6799,7 +6799,7 @@ La cible a été définie à une valeur symbolique de 5 € par hectare et par a
 <!-- tableau id=p196-t432 pages=196 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité | 2 613 057 |  | 3 562 943 |  | 6 176 000 |  |
 | 02 | logistique, formation et contentieux | 6 214 500 |  |  |  | 6 214 500 |  |
@@ -6818,7 +6818,7 @@ La cible a été définie à une valeur symbolique de 5 € par hectare et par a
 <!-- tableau id=p197-t255 pages=197 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité | 3 100 000 |  | 3 406 000 |  | 6 506 000 |  |
 | 02 | logistique, formation et contentieux | 3 640 000 |  |  |  | 3 640 000 |  |
@@ -6832,7 +6832,7 @@ La cible a été définie à une valeur symbolique de 5 € par hectare et par a
 <!-- tableau id=p197-t433 pages=197 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité | 3 100 000 |  | 3 406 000 |  | 6 506 000 |  |
 | 02 | logistique, formation et contentieux | 3 640 000 |  |  |  | 3 640 000 |  |
@@ -6881,7 +6881,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p199-t342 pages=199 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 520118 | Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral | 2 | 2 | 2 |
 |  | Droits d’enregistrement et de timbre |  |  |  |
@@ -6913,7 +6913,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p200-t137 pages=200 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 060107 | Exonération en faveur de certains terrains situés dans le coeur d’un parc national sis dans un département d’outre-mer | ε | ε | ε |
 | › | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -6947,7 +6947,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p201-t221 pages=201 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité |  | 7 176 000 | 7 176 000 |  | 6 176 000 | 6 176 000 |
 | 02 | logistique, formation et contentieux |  | 6 562 625 | 6 562 625 |  | 6 214 500 | 6 214 500 |
@@ -8988,7 +8988,7 @@ Le programme « Information géographique et cartographique » comprend les moye
 - passer d’un positionnement centré sur la production et la diffusion de données géographiques et forestières à un positionnement de fournisseur de services de référence, différenciés suivant les besoins et les usages. Le travail d'élaboration du COP se poursuivra tout au long de l'année 2013. La réflexion sur les missions est d'ores et déjà engagée pour aboutir sur la signature, avec l’État, d’un nouveau contrat d’objectifs et de performance.
 
 <!-- tableau id=p260-t695 pages=260 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
 | --- | --- | --- |
 |  | OBJECTIF 1 | Améliorer la qualité des données géographiques et cartographiques et des processus de production |
 | › INDICATEUR 1.1 |  | Age des données cartographiques |
@@ -9280,7 +9280,7 @@ Les principaux leviers d’action pour la réalisation de cet objectif consisten
 <!-- tableau id=p270-t254 pages=270 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 81 168 800 |  | 81 168 800 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 15 231 229 |  | 15 231 229 |  |
@@ -9293,7 +9293,7 @@ Les principaux leviers d’action pour la réalisation de cet objectif consisten
 <!-- tableau id=p270-t421 pages=270 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 81 168 800 |  | 81 168 800 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 15 231 229 |  | 15 231 229 |  |
@@ -9311,7 +9311,7 @@ Les principaux leviers d’action pour la réalisation de cet objectif consisten
 <!-- tableau id=p271-t255 pages=271 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 80 460 000 |  | 80 460 000 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 15 100 000 |  | 15 100 000 |  |
@@ -9324,7 +9324,7 @@ Les principaux leviers d’action pour la réalisation de cet objectif consisten
 <!-- tableau id=p271-t421 pages=271 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 80 460 000 |  | 80 460 000 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 15 100 000 |  | 15 100 000 |  |
@@ -9360,7 +9360,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p273-t221 pages=273 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique |  | 81 168 800 | 81 168 800 |  | 81 168 800 | 81 168 800 |
 | 02 | Recherche dans le domaine de l’information géographique |  | 15 231 229 | 15 231 229 |  | 15 231 229 | 15 231 229 |
@@ -10479,7 +10479,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p310-t342 pages=310 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 200213 | Amortissement exceptionnel des immeubles destinés à l’épuration des eaux industrielles ou à la lutte contre la pollution atmosphérique et des constructions destinées à la mise aux normes des installations de production agricole classées | 0 | - | - |
 | › | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -10498,7 +10498,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p310-t597 pages=310 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 050203 | Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques | 3 | 3 | 3 |
 |  | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -10523,7 +10523,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p311-t219 pages=311 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 130201 | Déduction des dépenses de réparations et d’amélioration | 820 | nc | nc |
 |  | Impôt sur le revenu |  |  |  |
@@ -10543,7 +10543,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p312-t221 pages=312 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 252 173 043 | 252 173 043 |  | 114 373 043 | 114 373 043 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 40 676 477 | 13 480 000 | 54 156 477 | 40 676 477 | 18 495 272 | 59 171 749 |
@@ -10633,7 +10633,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p314-t355 pages=314 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 363 |
 | Total |  | 363 |
@@ -12976,7 +12976,7 @@ La reforme du CIDD prévue par le PLF 2014 recentre les actions sur les rénovat
 <!-- tableau id=p380-t254 pages=380 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie | 5 362 500 | 497 500 | 5 860 000 |  |
 | 04 | Gestion économique et sociale de l’après-mines | 14 200 000 | 535 316 962 | 549 516 962 |  |
@@ -12990,7 +12990,7 @@ La reforme du CIDD prévue par le PLF 2014 recentre les actions sur les rénovat
 <!-- tableau id=p380-t426 pages=380 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie | 5 671 820 | 548 504 | 6 220 324 |  |
 | 04 | Gestion économique et sociale de l’après-mines | 14 200 000 | 540 216 962 | 554 416 962 |  |
@@ -13009,7 +13009,7 @@ La reforme du CIDD prévue par le PLF 2014 recentre les actions sur les rénovat
 <!-- tableau id=p381-t255 pages=381 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie | 4 212 500 | 1 338 500 | 5 551 000 |  |
 | 04 | Gestion économique et sociale de l’après-mines | 14 970 000 | 574 208 962 | 589 178 962 |  |
@@ -13023,7 +13023,7 @@ La reforme du CIDD prévue par le PLF 2014 recentre les actions sur les rénovat
 <!-- tableau id=p381-t426 pages=381 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie | 4 962 500 | 1 479 503 | 6 442 003 |  |
 | 04 | Gestion économique et sociale de l’après-mines | 14 970 000 | 579 188 772 | 594 158 772 |  |
@@ -13066,7 +13066,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p383-t342 pages=383-385 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 1 110 | 660 | 660 |
 |  | Impôt sur le revenu |  |  |  |
@@ -13170,7 +13170,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
 <!-- tableau id=p385-t352 pages=385 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 050204 | Dégrèvement égal au quart des dépenses à raison des travaux d’économie d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM | 77 | 100 | 170 |
 |  | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -13185,7 +13185,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p385-t533 pages=385 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 800103 | Taux réduit de taxe intérieure de consommation pour les carburants utilisés par les taxis | 22 | 22 | 22 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -13206,7 +13206,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p386-t221 pages=386 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie |  | 5 860 000 | 5 860 000 |  | 6 220 324 | 6 220 324 |
 | 04 | Gestion économique et sociale de l’après-mines |  | 549 516 962 | 549 516 962 |  | 554 416 962 | 554 416 962 |
@@ -14898,7 +14898,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p431-t254 pages=431-432 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 232 163 420 | 950 400 | 8 312 609 | 241 426 429 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 892 798 |  |  | 2 892 798 |  |
@@ -14939,7 +14939,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p433-t254 pages=433-434 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 232 163 420 | 950 400 | 8 312 609 | 241 426 429 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 892 798 |  |  | 2 892 798 |  |
@@ -14982,7 +14982,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p435-t255 pages=435-436 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 42 882 860 | 7 345 420 | 8 949 677 | 59 177 957 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 953 537 |  |  | 2 953 537 | 20 000 |
@@ -15023,7 +15023,7 @@ Au vu du résultat 2012 et compte tenu des contraintes budgétaires qui pèsent 
 <!-- tableau id=p437-t254 pages=437-438 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 42 882 860 | 7 345 420 | 8 949 677 | 59 177 957 | 1 000 000 |
 | 02 | Fonction juridique |  | 2 953 537 |  |  | 2 953 537 | 20 000 |
@@ -15100,7 +15100,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p440-t342 pages=440 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 520111 | Exonération des dons et legs consentis à des associations d’utilité publique de protection de l’environnement et de défense des animaux | ε | ε | ε |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -15115,7 +15115,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p440-t522 pages=440 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 140104 | Exonération des intérêts des livrets de développement durable | 165 | 225 | 225 |
 |  | Impôt sur le revenu |  |  |  |
@@ -15137,7 +15137,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p441-t221 pages=441-442 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 241 426 429 | 241 426 429 |  | 241 426 429 | 241 426 429 |
 | 02 | Fonction juridique |  | 2 892 798 | 2 892 798 |  | 2 892 798 | 2 892 798 |
@@ -15279,7 +15279,7 @@ Le programme 217 est présenté au périmètre de budgétisation y compris les e
 <!-- tableau id=p445-t669 pages=445-446 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 07 | Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables" (libellé modifié) | 7 800 |
 | 08 | Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | 11 175 |
@@ -17621,7 +17621,7 @@ L’action Transports de demain a vocation à s’inscrire dans le système glob
 <!-- tableau id=p511-t254 pages=511 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Démonstrateurs de la transition écologique et énergétique | 150 000 000 | 100 000 000 | 550 000 000 | 800 000 000 |  |
 |  | (nouveau) |  |  |  |  |  |
@@ -17634,7 +17634,7 @@ L’action Transports de demain a vocation à s’inscrire dans le système glob
 <!-- tableau id=p511-t407 pages=511 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Démonstrateurs de la transition écologique et énergétique | 150 000 000 | 100 000 000 | 550 000 000 | 800 000 000 |  |
 |  | (nouveau) |  |  |  |  |  |
@@ -17937,7 +17937,7 @@ Les investissements publics de soutien aux projets industriels d’avenir ont vo
 <!-- tableau id=p521-t254 pages=521 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Usine sobre : prêts verts (nouveau) |  | 70 000 000 |  | 70 000 000 |  |
 | 02 | Projets industriels d’avenir pour la transition énergétique (nouveau) | 225 000 000 | 125 000 000 | 50 000 000 | 400 000 000 |  |
@@ -17949,7 +17949,7 @@ Les investissements publics de soutien aux projets industriels d’avenir ont vo
 <!-- tableau id=p521-t399 pages=521 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Usine sobre : prêts verts (nouveau) |  | 70 000 000 |  | 70 000 000 |  |
 | 02 | Projets industriels d’avenir pour la transition énergétique (nouveau) | 225 000 000 | 125 000 000 | 50 000 000 | 400 000 000 |  |

@@ -3922,7 +3922,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p105-t361 pages=105 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Traitements, salaires, pensions et rentes viagères Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 98 | 105 | 105 |
 | 120144 | Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-23° bis | 8 | 16 | 8 |
@@ -8360,7 +8360,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p207-t225 pages=207 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d'incitation au départ des militaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2008 - Dernière modification : 2019 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2026 - code général des impôts : 81-30° | 2 | 2 | 2 |
 | 230605 | Exonération du bénéfice réalisé par les entreprises créées en zones de restructuration de la défense (ZRD) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2023 : 200 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2008 - Dernière modification : 2020 - Dernière incidence budgétaire : 2034 - Fin du fait générateur : 2027 - code général des impôts : 44 terdecies | 2 | 2 | 2 |
@@ -14221,7 +14221,7 @@ L’opération « Programme intégration CONTACT » (PIC) a pour enjeu l’inté
 <!-- tableau id=p342-t285 pages=342 -->
 II – Cible
 
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | CONTACT étape 1 | Postes portatifs | 2 000 | 2 000 |  |
 |  | Postes véhicule | 2 750 | 2 750 |  |
@@ -17201,7 +17201,7 @@ II – Cible
 <!-- entete-page: 402 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p402-t113 pages=402 -->
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 |  |

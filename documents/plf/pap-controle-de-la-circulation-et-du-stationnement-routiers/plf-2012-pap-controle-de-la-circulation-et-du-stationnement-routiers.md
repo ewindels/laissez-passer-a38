@@ -314,7 +314,7 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- tableau id=p015-t254 pages=15 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 99 201 050 | 9 200 000 | 108 401 050 |  |
 | 02 | Centre National de Traitement | 64 703 950 |  | 64 703 950 |  |
@@ -327,7 +327,7 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- tableau id=p015-t397 pages=15 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 99 201 050 | 9 200 000 | 108 401 050 |  |
 | 02 | Centre National de Traitement | 64 703 950 |  | 64 703 950 |  |
@@ -345,7 +345,7 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- tableau id=p016-t255 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 75 650 000 | 0 | 75 650 000 |  |
 | 02 | Centre National de Traitement | 52 770 000 | 22 580 000 | 75 350 000 |  |
@@ -358,7 +358,7 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- tableau id=p016-t397 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 75 650 000 | 0 | 75 650 000 |  |
 | 02 | Centre National de Traitement | 52 770 000 | 22 580 000 | 75 350 000 |  |
@@ -394,7 +394,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 108 401 050 | 108 401 050 |
 | 02 | Centre National de Traitement | 64 703 950 | 64 703 950 |
@@ -729,7 +729,7 @@ Source des données : DSCR.
 <!-- tableau id=p027-t221 pages=27 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle |  | 108 401 050 | 108 401 050 |  | 108 401 050 | 108 401 050 |
 | 02 | Centre National de Traitement |  | 64 703 950 | 64 703 950 |  | 64 703 950 | 64 703 950 |
@@ -1312,7 +1312,7 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- tableau id=p045-t254 pages=45 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1323,7 +1323,7 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- tableau id=p045-t380 pages=45 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1339,7 +1339,7 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- tableau id=p046-t255 pages=46 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1350,7 +1350,7 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- tableau id=p046-t380 pages=46 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1450,7 +1450,7 @@ L’indicateur reprend l’évolution du nombre de lettres référencées 46 (re
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
 | Total |  |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
@@ -1600,7 +1600,7 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- tableau id=p059-t254 pages=59 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 37 051 628 |  |
 | Total |  | 37 051 628 |  |
@@ -1611,7 +1611,7 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- tableau id=p059-t380 pages=59 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 37 051 628 |  |
 | Total |  | 37 051 628 |  |
@@ -1627,7 +1627,7 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- tableau id=p060-t255 pages=60 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 21 220 455 |  |
 | Total |  | 21 220 455 |  |
@@ -1638,7 +1638,7 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- tableau id=p060-t380 pages=60 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique | 21 220 455 |  |
 | Total |  | 21 220 455 |  |
@@ -1795,7 +1795,7 @@ Source des données : DGCL et ANTAI.
 <!-- tableau id=p066-t221 pages=66 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique |  | 37 051 628 | 37 051 628 |  | 37 051 628 | 37 051 628 |
 | Total |  |  | 37 051 628 | 37 051 628 |  | 37 051 628 | 37 051 628 |
@@ -2227,7 +2227,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières | 694 569 239 | 694 569 239 |
 | Total |  | 694 569 239 | 694 569 239 |
@@ -2279,7 +2279,7 @@ Par ailleurs, une fraction d’un montant de 160 M€ du produit des amendes « 
 <!-- tableau id=p083-t221 pages=83 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières |  | 694 569 239 | 694 569 239 |  | 694 569 239 | 694 569 239 |
 | Total |  |  | 694 569 239 | 694 569 239 |  | 694 569 239 | 694 569 239 |
@@ -2418,7 +2418,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p089-t254 pages=89 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 474 051 966 |  |
 | Total |  | 474 051 966 |  |
@@ -2429,7 +2429,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p089-t372 pages=89 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 474 051 966 |  |
 | Total |  | 474 051 966 |  |
@@ -2445,7 +2445,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p090-t255 pages=90 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 440 817 185 |  |
 | Total |  | 440 817 185 |  |
@@ -2456,7 +2456,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p090-t372 pages=90 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 440 817 185 |  |
 | Total |  | 440 817 185 |  |
@@ -2523,7 +2523,7 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 <!-- tableau id=p095-t221 pages=95 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État |  | 474 051 966 | 474 051 966 |  | 474 051 966 | 474 051 966 |
 | Total |  |  | 474 051 966 | 474 051 966 |  | 474 051 966 | 474 051 966 |

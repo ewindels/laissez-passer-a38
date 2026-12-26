@@ -318,7 +318,7 @@ Indicateur 115-2.1 : Audience réelle
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t244 pages=15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 | Presse | 421 477 426 | 385 813 692 |  | 419 922 560 | 390 313 692 |  |
 | › 01 | Abonnement de l’État à l’AFP | 115 428 200 | 117 505 908 |  | 115 428 200 | 117 505 908 |  |
@@ -444,7 +444,7 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- tableau id=p022-t254 pages=22 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 117 505 908 |  | 117 505 908 |  |
 | 02 | Aides à la presse |  | 268 307 784 | 268 307 784 |  |
@@ -456,7 +456,7 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- tableau id=p022-t384 pages=22 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 117 505 908 |  | 117 505 908 |  |
 | 02 | Aides à la presse |  | 272 807 784 | 272 807 784 |  |
@@ -473,7 +473,7 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- tableau id=p023-t255 pages=23 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 115 428 200 |  |  | 115 428 200 |  |
 | 02 | Aides à la presse |  |  | 306 049 226 | 306 049 226 |  |
@@ -485,7 +485,7 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- tableau id=p023-t385 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 115 428 200 |  |  | 115 428 200 |  |
 | 02 | Aides à la presse |  |  | 304 494 360 | 304 494 360 |  |
@@ -526,7 +526,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t342 pages=25 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 195 | 195 | 195 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -555,7 +555,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p026-t137 pages=26 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif | 1 | 1 | 1 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -575,7 +575,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 117 505 908 | 117 505 908 |
 | 02 | Aides à la presse | 268 307 784 | 272 807 784 |
@@ -822,7 +822,7 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- tableau id=p036-t221 pages=36 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP |  | 117 505 908 | 117 505 908 |  | 117 505 908 | 117 505 908 |
 | 02 | Aides à la presse |  | 268 307 784 | 268 307 784 |  | 272 807 784 | 272 807 784 |
@@ -1433,7 +1433,7 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- tableau id=p056-t254 pages=56 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 215 867 292 |  | 31 797 558 | 247 664 850 |  |
 | 02 | Industries culturelles |  |  | 11 681 000 | 11 681 000 |  |
@@ -1445,7 +1445,7 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- tableau id=p056-t384 pages=56 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 215 867 292 | 15 616 000 | 31 797 558 | 263 280 850 | 10 000 000 |
 | 02 | Industries culturelles |  |  | 11 681 000 | 11 681 000 |  |
@@ -1462,7 +1462,7 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- tableau id=p057-t255 pages=57 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 216 301 460 | 0 | 31 517 510 | 247 818 970 |  |
 | 02 | Industries culturelles | 9 793 073 | 0 | 41 211 000 | 51 004 073 |  |
@@ -1474,7 +1474,7 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- tableau id=p057-t385 pages=57 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 216 301 460 | 5 000 000 | 31 517 510 | 252 818 970 |  |
 | 02 | Industries culturelles | 9 793 073 | 0 | 41 211 000 | 51 004 073 |  |
@@ -1515,7 +1515,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p059-t236 pages=59 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Livre et lecture | 247 664 850 | 263 280 850 |
 | 02 | Industries culturelles | 11 681 000 | 11 681 000 |
@@ -1757,7 +1757,7 @@ FCM et Syndicat National de l’Edition Phonographique (SNEP)
 <!-- tableau id=p069-t221 pages=69 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture |  | 247 664 850 | 247 664 850 |  | 263 280 850 | 263 280 850 |
 | 02 | Industries culturelles |  | 11 681 000 | 11 681 000 |  | 11 681 000 | 11 681 000 |
@@ -2934,7 +2934,7 @@ même loi ;
 <!-- tableau id=p098-t254 pages=98 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 443 888 891 | 443 888 891 |  |
 | 02 | Passage à la télévision tout numérique |  | 0 | 0 |  |
@@ -2947,7 +2947,7 @@ même loi ;
 <!-- tableau id=p098-t413 pages=98 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 443 888 891 | 443 888 891 |  |
 | 02 | Passage à la télévision tout numérique |  | 0 | 0 |  |
@@ -2965,7 +2965,7 @@ même loi ;
 <!-- tableau id=p099-t255 pages=99 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 389 900 000 | 389 900 000 |  |
 | 02 | Passage à la télévision tout numérique |  | 105 055 918 | 105 055 918 |  |
@@ -2978,7 +2978,7 @@ même loi ;
 <!-- tableau id=p099-t413 pages=99 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 389 900 000 | 389 900 000 |  |
 | 02 | Passage à la télévision tout numérique |  | 105 014 999 | 105 014 999 |  |
@@ -3017,7 +3017,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p101-t342 pages=101 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 920202 | Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique | ε | ε | ε |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -3043,7 +3043,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p102-t236 pages=102 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 443 888 891 | 443 888 891 |
 | 02 | Passage à la télévision tout numérique | 0 | 0 |
@@ -3217,7 +3217,7 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 <!-- tableau id=p110-t221 pages=110 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 443 888 891 | 443 888 891 |  | 443 888 891 | 443 888 891 |
 | 02 | Passage à la télévision tout numérique |  | 0 | 0 |  | 0 | 0 |
@@ -3616,7 +3616,7 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- tableau id=p124-t254 pages=124 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 150 087 308 |  |
 | Total |  | 150 087 308 |  |
@@ -3627,7 +3627,7 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- tableau id=p124-t372 pages=124 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 150 087 308 |  |
 | Total |  | 150 087 308 |  |
@@ -3643,7 +3643,7 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- tableau id=p125-t255 pages=125 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 206 519 846 |  |
 | Total |  | 206 519 846 |  |
@@ -3654,7 +3654,7 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- tableau id=p125-t372 pages=125 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 206 504 467 |  |
 | Total |  | 206 504 467 |  |
@@ -4127,7 +4127,7 @@ Précisions méthodologiques
 <!-- tableau id=p141-t221 pages=141 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure |  | 150 087 308 | 150 087 308 |  | 150 087 308 | 150 087 308 |
 | Total |  |  | 150 087 308 | 150 087 308 |  | 150 087 308 | 150 087 308 |

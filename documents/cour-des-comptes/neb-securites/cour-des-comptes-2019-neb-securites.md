@@ -685,7 +685,7 @@ Or en 2019, l’augmentation du plafond d’emplois est limitée (+ 548), en rai
 <!-- tableau id=p036-t193 pages=36 -->
 Évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2017 | 2018 | 2019 |
+| En ETPT | + | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 100 192 | 100 768 | 100 491 |
 |  | P 176 | 149 079 | 150 708 | 151 532 |

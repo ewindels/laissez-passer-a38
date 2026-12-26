@@ -106,7 +106,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Sport | 196 436 710 | 186 847 194 | 7 287 919 | 209 718 746 | 207 726 000 | 10 763 633 |
 | › 01 | Promotion du sport pour le plus grand nombre | 41 461 981 | 22 279 681 | 1 000 000 | 41 729 481 | 22 279 681 | 1 000 000 |
@@ -237,7 +237,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 2 905 070 |  | 19 374 611 | 22 279 681 | 1 000 000 |
 | 02 | Développement du sport de haut niveau | 10 324 992 | 15 100 000 | 105 527 181 | 130 952 173 | 6 137 919 |
@@ -251,7 +251,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p014-t434 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 2 905 070 |  | 19 374 611 | 22 279 681 | 1 000 000 |
 | 02 | Développement du sport de haut niveau | 10 428 992 | 35 874 806 | 105 527 181 | 151 830 979 | 9 613 633 |
@@ -270,7 +270,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 1 264 453 |  | 40 197 528 | 41 461 981 | 1 650 000 |
 | 02 | Développement du sport de haut niveau | 1 440 895 | 42 070 397 | 77 653 681 | 121 164 973 | 3 277 454 |
@@ -284,7 +284,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p015-t434 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 1 264 453 |  | 40 465 028 | 41 729 481 | 1 650 000 |
 | 02 | Développement du sport de haut niveau | 1 440 895 | 54 045 823 | 78 692 791 | 134 179 509 | 4 259 151 |
@@ -303,7 +303,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 3 914 158 | 430 920 | 50 291 715 | 54 636 793 |
 | 02 | Développement du sport de haut niveau | 26 192 045 | 91 309 435 | 78 202 240 | 195 703 720 |
@@ -317,7 +317,7 @@ Les conclusions des États généraux du sport le 8 décembre 2002, qui avaient 
 <!-- tableau id=p016-t434 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 2 175 271 | 755 253 | 48 676 470 | 51 606 994 |
 | 02 | Développement du sport de haut niveau | 7 225 289 | 15 993 385 | 70 937 687 | 94 156 361 |
@@ -361,7 +361,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p018-t321 pages=18 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 160205 | Exonération, dans la limite de 14,5% d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs (Impôt sur le revenu) | _ | _ | 15 |
@@ -384,7 +384,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 22 279 681 | 22 279 681 |
 | 02 | Développement du sport de haut niveau | 130 952 173 | 151 830 979 |
@@ -823,7 +823,7 @@ Précisions méthodologiques : Les données figurant en réalisation 2006 sont i
 <!-- tableau id=p038-t221 pages=38 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre |  | 22 279 681 | 22 279 681 |  | 22 279 681 | 22 279 681 |
 | 02 | Développement du sport de haut niveau |  | 130 952 173 | 130 952 173 |  | 151 830 979 | 151 830 979 |
@@ -1733,7 +1733,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p066-t254 pages=66 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 848 284 | 17 442 192 | 18 290 476 |  |
 | 02 | Promotion des actions en faveur de la jeunesse | 6 405 261 | 51 253 000 | 57 658 261 |  |
@@ -1748,7 +1748,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p066-t454 pages=66 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 848 284 | 17 442 192 | 18 290 476 |  |
 | 02 | Promotion des actions en faveur de la jeunesse | 6 405 261 | 50 953 000 | 57 358 261 |  |
@@ -1768,7 +1768,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p067-t255 pages=67 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 858 000 | 15 751 992 | 16 609 992 |  |
 | 02 | Promotion des actions en faveur de la jeunesse | 5 069 161 | 52 214 506 | 57 283 667 |  |
@@ -1783,7 +1783,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p067-t454 pages=67 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 858 000 | 15 704 646 | 16 562 646 |  |
 | 02 | Promotion des actions en faveur de la jeunesse | 5 069 161 | 52 214 506 | 57 283 667 |  |
@@ -1803,7 +1803,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p068-t255 pages=68 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 732 579 |  | 12 877 901 | 13 610 480 |
 | 02 | Promotion des actions en faveur de la jeunesse | 4 971 761 |  | 52 203 310 | 57 175 071 |
@@ -1818,7 +1818,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 <!-- tableau id=p068-t454 pages=68 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 720 458 |  | 12 010 605 | 12 731 063 |
 | 02 | Promotion des actions en faveur de la jeunesse | 4 659 613 | 35 508 | 52 943 640 | 57 638 761 |
@@ -1861,7 +1861,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p070-t321 pages=70-71 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 110201 | Réduction d’impôt au titre des dons (Impôt sur le revenu) | 820 | 880 | 820 |
@@ -1932,7 +1932,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p072-t143 pages=72 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 920101 | Exonération de taxe sur les messages passés pour le compte d’oeuvres d’utilité publique à l’occasion de grandes campagnes nationales (Taxe sur la publicité télévisée) | nc | nc | nc |
@@ -1950,7 +1950,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 18 290 476 | 18 290 476 |
 | 02 | Promotion des actions en faveur de la jeunesse | 57 658 261 | 57 358 261 |
@@ -2327,7 +2327,7 @@ Les données figurant en réalisation 2006 sont issues d’une enquête menée c
 <!-- tableau id=p086-t221 pages=86 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative |  | 18 290 476 | 18 290 476 |  | 18 290 476 | 18 290 476 |
 | 02 | Promotion des actions en faveur de la jeunesse |  | 57 658 261 | 57 658 261 |  | 57 358 261 | 57 358 261 |
@@ -3045,7 +3045,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p109-t254 pages=109 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 193 810 055 |  |  | 193 810 055 |  |
 | 02 | Personnels du programme | 37 210 883 |  |  | 37 210 883 |  |
@@ -3062,7 +3062,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p109-t518 pages=109 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 193 810 055 |  |  | 193 810 055 |  |
 | 02 | Personnels du programme | 37 210 883 |  |  | 37 210 883 |  |
@@ -3084,7 +3084,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p110-t255 pages=110 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188 966 642 |  |  |  | 188 966 642 |  |
 | 02 | Personnels du programme | 37 657 932 |  |  |  | 37 657 932 |  |
@@ -3102,7 +3102,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p110-t531 pages=110 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188 966 642 |  |  |  | 188 966 642 |  |
 | 02 | Personnels du programme | 37 657 932 |  |  |  | 37 657 932 |  |
@@ -3125,7 +3125,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p111-t255 pages=111 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 179 922 079 |  |  |  | 179 922 079 |
 | 02 | Personnels du programme | 34 478 288 |  |  |  | 34 478 288 |
@@ -3142,7 +3142,7 @@ Le programme « conduite et pilotage de la politique du sport, de la jeunesse et
 <!-- tableau id=p111-t495 pages=111 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 179 922 079 |  |  |  | 179 922 079 |
 | 02 | Personnels du programme | 34 478 288 |  |  |  | 34 478 288 |
@@ -3191,7 +3191,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p113-t236 pages=113 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 193 810 055 | 193 810 055 |
 | 02 | Personnels du programme "Jeunesse et vie associative" | 37 210 883 | 37 210 883 |
@@ -3452,7 +3452,7 @@ Précisions méthodologiques : Les coûts complets d’occupation calculés pour
 <!-- tableau id=p122-t221 pages=122 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 193 810 055 | 0 | 193 810 055 | 193 810 055 | 0 | 193 810 055 |
 | 02 | Personnels du programme "Jeunesse et vie associative" | 37 210 883 | 0 | 37 210 883 | 37 210 883 | 0 | 37 210 883 |
@@ -3531,7 +3531,7 @@ Le GVT positif du ministère est estimé à 1,45 %, ce qui représente une progr
 <!-- tableau id=p125-t137 pages=125 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 3 411 |
 | 02 | Personnels du programme "Jeunesse et vie associative" | 589 |

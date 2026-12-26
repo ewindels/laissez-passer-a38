@@ -208,7 +208,7 @@ Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension milita
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 183 533 681 | 147 364 778 | 89 000 | 163 234 476 | 152 694 778 | 89 000 |
 | › 01 | Journée d’appel de préparation à la défense | 176 952 681 | 140 381 779 | 2 000 | 156 293 476 | 145 332 539 | 2 000 |
@@ -314,7 +314,7 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- tableau id=p017-t254 pages=17 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 119 676 401 | 20 625 685 | 34 693 | 45 000 | 140 381 779 | 2 000 |
 | 02 | Politique de mémoire |  | 2 176 000 | 3 366 999 | 1 440 000 | 6 982 999 | 87 000 |
@@ -326,7 +326,7 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- tableau id=p017-t392 pages=17 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 119 676 401 | 25 576 445 | 34 693 | 45 000 | 145 332 539 | 2 000 |
 | 02 | Politique de mémoire |  | 2 222 239 | 3 500 000 | 1 640 000 | 7 362 239 | 87 000 |
@@ -343,7 +343,7 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- tableau id=p018-t255 pages=18 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 126 354 684 | 49 862 997 | 690 000 | 45 000 | 176 952 681 | 202 000 |
 | 02 | Politique de mémoire |  | 1 476 000 | 3 500 000 | 1 605 000 | 6 581 000 | 85 964 |
@@ -355,7 +355,7 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- tableau id=p018-t393 pages=18 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 126 354 684 | 28 918 792 | 975 000 | 45 000 | 156 293 476 | 202 000 |
 | 02 | Politique de mémoire |  | 1 476 000 | 3 500 000 | 1 965 000 | 6 941 000 | 85 964 |
@@ -398,7 +398,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 140 381 779 | 145 332 539 |
 | 02 | Politique de mémoire | 6 982 999 | 7 362 239 |
@@ -513,7 +513,7 @@ Il s'agit du coût JAPD (coût DSN hors coût de recensement et coût d'archivag
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 119 676 401 | 20 705 378 | 140 381 779 | 119 676 401 | 25 656 138 | 145 332 539 |
 | 02 | Politique de mémoire |  | 6 982 999 | 6 982 999 |  | 7 362 239 | 7 362 239 |
@@ -646,7 +646,7 @@ Au niveau ministériel, le GVT positif est évalué à + 186,47 M€ et le GVT n
 <!-- tableau id=p029-t226 pages=29 -->
 OS OP OB Activité Crédits
 
-| RCS des réservistes | RCS des réservistes |  |
+| RCS des réservistes | + |  |
 | --- | --- | --- |
 | RCS métropole hors pensions | RCS métropole hors pensions des civils |  |
 | › RCS métropole hors pensions | RCS métropole hors pensions des militaires |  |
@@ -748,7 +748,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p030-t396 pages=30 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 2 386 |
 | Total |  | 2 386 |
@@ -822,7 +822,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p031-t493 pages=31 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  | 412 255 | 412 255 |
 | › | Mesures pour le personnel civil | 01 | 59 919 | 59 919 |
@@ -1613,7 +1613,7 @@ Cet objectif sera atteint avec la mise en œuvre de la décision du Conseil de m
 <!-- tableau id=p054-t254 pages=54 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 589 000 000 | 2 589 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 790 000 000 | 1 790 000 000 |  |
@@ -1645,7 +1645,7 @@ Cet objectif sera atteint avec la mise en œuvre de la décision du Conseil de m
 <!-- tableau id=p055-t254 pages=55 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 589 000 000 | 2 589 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 790 000 000 | 1 790 000 000 |  |
@@ -1679,7 +1679,7 @@ Cet objectif sera atteint avec la mise en œuvre de la décision du Conseil de m
 <!-- tableau id=p056-t255 pages=56 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  |  | 2 606 000 000 | 2 606 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 1 842 000 000 | 1 842 000 000 |  |
@@ -1710,7 +1710,7 @@ Cet objectif sera atteint avec la mise en œuvre de la décision du Conseil de m
 <!-- tableau id=p057-t254 pages=57 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  |  | 2 606 000 000 | 2 606 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 1 842 000 000 | 1 842 000 000 |  |
@@ -1774,7 +1774,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p059-t398 pages=59-60 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération de la retraite du combattant, des pensions militaires d’invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l’allocation de reconnaissance servie aux anciens membres des formations supplétives de l’armée française en | 200 | 200 | 200 |
 |  | Algérie (harkis) et à leurs veuves |  |  |  |
@@ -1828,7 +1828,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p061-t236 pages=61 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 589 000 000 | 2 589 000 000 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 213 730 319 | 213 730 319 |
@@ -2086,7 +2086,7 @@ Cet indicateur ne concerne que l'activité hôtelière et thérapeutique au prof
 <!-- tableau id=p071-t221 pages=71 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 589 000 000 | 2 589 000 000 |  | 2 589 000 000 | 2 589 000 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 1 790 000 000 | 1 790 000 000 |  | 1 790 000 000 | 1 790 000 000 |
@@ -2267,7 +2267,7 @@ Le périmètre des services déconcentrés du ministère de la défense, conform
 <!-- tableau id=p075-t199 pages=75 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 04 | Entretien des lieux de mémoire | 39 |
 | 05 | Soutien | 573 |
@@ -3979,7 +3979,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p118-t236 pages=118 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 52 482 146 | 52 782 146 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 44 717 854 | 44 717 854 |
@@ -4062,7 +4062,7 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 <!-- tableau id=p122-t221 pages=122 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 2 050 000 | 50 432 146 | 52 482 146 | 2 050 000 | 50 732 146 | 52 782 146 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 44 717 854 | 44 717 854 |  | 44 717 854 | 44 717 854 |
@@ -4165,7 +4165,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p124-t135 pages=124 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 37 |
 | Total |  | 37 |

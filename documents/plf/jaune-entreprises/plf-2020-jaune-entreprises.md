@@ -126,7 +126,7 @@ Les crédits explicitement et exclusivement destinés aux PME sont distingués d
 <!-- tableau id=p007-t217 pages=7 -->
 RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
 
-| En M€ | En M€ | Exécution 2018 | Exécution 2018 › CP | LFI 2019 | LFI 2019 › AE | LFI 2019 | LFI 2019 › CP | PLF 2020 | PLF 2020 › AE | PLF 2020 | PLF 2020 › CP |
+| En M€ | + | Exécution 2018 | Exécution 2018 › CP | LFI 2019 | LFI 2019 › AE | LFI 2019 | LFI 2019 › CP | PLF 2020 | PLF 2020 › AE | PLF 2020 | PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1. Actions destinées spécifiquement aux PME |  | 1 357,32 |  | 489,15 |  | 659,75 |  | 331,72 |  | 366,92 |
 | AGRICULTURE ET ALIMENTATION |  | 1,17 |  | 1,18 |  | 1,17 |  | 0,50 |  | 0,50 |  |
@@ -168,7 +168,7 @@ AE CP AE CP AE CP
 <!-- tableau id=p008-t202 pages=8 -->
 
 
-| AGRICULTURE, AGROALIMENTAIRE ET FORÊT | AGRICULTURE, AGROALIMENTAIRE ET FORÊT |  |  |  |  |  |  |  |  |  |  |  |  |
+| AGRICULTURE, AGROALIMENTAIRE ET FORÊT | + |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 149 - Economie et développement durable des entreprises agricoles, agroalimentaires et forestières | 31,70 |  | 25,16 |  | 27,95 |  | 23,35 |  | 26,35 |  | 21,35 |  |
 |  | 149 – 21 : Adaptation des filières à l’évolution des marchés (ancien 154 – 11) |  | 5,15 |  | 3,52 |  | 3,90 |  | 4,30 |  | 3,30 |  | 3,30 |
@@ -527,7 +527,7 @@ Obtention de nouveaux crédits en totalité ou à plus de 75%
 
 On notera toutefois que le crédit paraît d’autant plus facile à obtenir que la taille de l’entreprise croît :
 
-| % | % | 2017 | 2018 | T1 2019 |
+| % | + | 2017 | 2018 | T1 2019 |
 | --- | --- | --- | --- | --- |
 | TPE | Crédit de trésorerie | 67 | 69 | 72 |
 | › | Crédit d’investissement | 83 | 85 | 89 |

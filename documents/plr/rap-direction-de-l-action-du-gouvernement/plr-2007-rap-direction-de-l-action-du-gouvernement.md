@@ -371,7 +371,7 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2006 | 32 873 617 | 9 995 116 | 17 386 422 | 11 293 537 | 71 548 692 | 71 748 692 |
 | + |  | Consommation 2006 | 31 591 517 | 10 032 519 | 37 310 271 | 11 871 250 |  | 90 805 557 |
@@ -407,7 +407,7 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2006 | 32 873 617 | 9 995 116 | 21 262 422 | 11 293 537 | 75 424 692 | 75 624 692 |
 | + |  | Consommation 2006 | 31 591 517 | 8 011 785 | 22 148 310 | 11 887 500 |  | 73 639 112 |
@@ -445,7 +445,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p018-t377 pages=18 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 58 833 157 |
 | 02 | Coordination de la sécurité et de la défense | 95 785 706 |
@@ -615,7 +615,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 59 387 622 | 57 704 012 | 99 775 859 | 58 833 157 | 100 575 495 |
 | 02 | Coordination de la sécurité et de la défense | 101 573 415 | 104 437 254 | 104 437 254 | 95 785 706 | 95 785 706 |
@@ -1101,7 +1101,7 @@ L’écart constaté entre les mouvements réalisés et les mouvements prévus s
 <!-- tableau id=p037-t297 pages=37 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Coordination du travail gouvernemental | 546 | 552 |
@@ -2401,7 +2401,7 @@ En 2007, sur la base du volet social des accords du 25 janvier 2006, diverses di
 <!-- tableau id=p075-t255 pages=75 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2006 | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | + |  | Consommation 2006 | 66 845 265 |  | 2 178 207 |  | 69 023 472 |
@@ -2416,7 +2416,7 @@ En 2007, sur la base du volet social des accords du 25 janvier 2006, diverses di
 <!-- tableau id=p075-t418 pages=75 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2006 | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | + |  | Consommation 2006 | 65 857 369 |  | 2 178 207 |  | 68 035 576 |
@@ -2436,7 +2436,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p076-t377 pages=76 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 72 883 682 |
 | 02 | Action sociale interministérielle | 133 907 569 |
@@ -2586,7 +2586,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 73 118 246 | 72 305 568 | 75 519 701 | 72 883 682 | 75 998 606 |
 | 02 | Action sociale interministérielle | 125 497 387 | 107 039 492 | 108 711 886 | 133 907 569 | 135 528 342 |

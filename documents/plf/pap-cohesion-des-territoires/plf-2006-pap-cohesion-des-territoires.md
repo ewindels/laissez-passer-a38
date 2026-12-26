@@ -125,7 +125,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rénovation urbaine |  | Ministre de l’emploi, de la cohésion sociale et du logement | 305.000.000 |  | 233.000.000 |  |  |  |
 | Équité sociale et territoriale et soutien |  | Ministre de l’emploi, de la cohésion sociale et du logement | 585.560.980 |  | 610.760.980 |  |  |  |
@@ -144,7 +144,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
 | › 01 | Logements participant à la rénovation urbaine | 223.000.000 | 213.500.000 |  | 98.500.000 | 133.000.000 |  |
@@ -175,7 +175,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
 | › Titre 6. Dépenses d’intervention |  | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
@@ -222,7 +222,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation |  |  |
 |  | urbaine | 213.500.000 |  |
@@ -236,7 +236,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t382 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation |  |  |
 |  | urbaine | 133.000.000 |  |
@@ -864,7 +864,7 @@ L’échéancier des AE – CP relatif aux opérations antérieures (présenté 
 <!-- tableau id=p026-t241 pages=26 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  |  |  |  |  |
 | › Transferts ou dotations |  |  |  | 415.000.000 | 173.000.000 | 305.000.000 | 190.000.000 |
@@ -1006,7 +1006,7 @@ Aménagement des quartiers participants à la rénovation urbaine
 <!-- tableau id=p030-t106 pages=30 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Logements participant à la rénovation urbaine |  | 133.000.000 |  | \+5.233.760 | 138.233.760 |
 | Aménagement des quartiers participant à la rénovation urbaine |  | 100.000.000 |  | \+2.241.476 | 102.241.476 |
@@ -1103,7 +1103,7 @@ Le ministère des transports, de l’équipement, du tourisme et de la mer assur
 <!-- tableau id=p034-t244 pages=34 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 199.350.980 | 199.350.980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 352.050.000 | 352.050.000 |  |
@@ -1116,7 +1116,7 @@ Autorisations d’engagement
 <!-- tableau id=p034-t379 pages=34 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 219.240.980 | 219.240.980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 357.360.000 | 357.360.000 |  |
@@ -2086,7 +2086,7 @@ Le montant total des dépenses prévisionnelles liées au financement du volet �
 <!-- tableau id=p058-t108 pages=58 -->
 Tableau récapitulatif des crédits demandés en fonction de leur déterminant physique et des coûts unitaires associés
 
-| Type de prestation | Type de prestation | Volume |  | Unité | Prix |  |  | Prévisions › 2006 |
+| Type de prestation | + | Volume |  | Unité | Prix |  |  | Prévisions › 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sous action 1 : dépenses de fonctionnement courant (gestion centrale) |  |  |  |  |  |  |  |  |
 | Fournitures, mobilier et matériel |  |  | 110 | agent |  | 3.445 |  | 379.000 |
@@ -2276,7 +2276,7 @@ D’ÉQUIPEMENT
 <!-- tableau id=p063-t106 pages=63 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Prévention et développement social |  | 219.240.980 | \+15.685.656 | \+3.699.804 | 238.626.440 |
 | Revitalisation économique et emploi |  | 357.360.000 | \+5.679.984 | \+752.750 | 363.792.734 |
@@ -2418,7 +2418,7 @@ La répartition des crédits de fonctionnement (PLF 2006 : 1.463.714€) inscrit
 <!-- tableau id=p066-t244 pages=66 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
 | 02 | Accompagnement des publics en |  |  |
@@ -2431,7 +2431,7 @@ Autorisations d’engagement
 <!-- tableau id=p066-t374 pages=66 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
 | 02 | Accompagnement des publics en |  |  |
@@ -3070,7 +3070,7 @@ D’ÉQUIPEMENT
 <!-- tableau id=p082-t106 pages=82 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Aides personnelles |  | 5.107.000.000 |  | \+3.735.458 | 5.110.735.458 |
 | Accompagnement des publics en difficulté |  | 7.650.000 |  | \+33.455.376 | 41.105.376 |
@@ -3138,7 +3138,7 @@ Quant au programme « Conduite et pilotage des politiques d ‘équipement », i
 <!-- tableau id=p084-t244 pages=84 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration |  |  |  |  |  |
 |  | du parc |  | 5.700.000 | 990.500.000 | 996.200.000 |  |
@@ -3155,7 +3155,7 @@ Autorisations d’engagement
 <!-- tableau id=p084-t421 pages=84 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration |  |  |  |  |  |
 |  | du parc |  | 5.700.000 | 938.500.000 | 944.200.000 |  |
@@ -4496,7 +4496,7 @@ Des indications plus précises sont fournies dans le volet justification des cr�
 <!-- tableau id=p114-t241 pages=114 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 5.700.000 | 5.700.000 | 5.700.000 | 5.700.000 |
 | Transferts ou dotations |  |  |  | 462.000.000 | 395.000.000 | 480.000.000 | 385.000.000 |
@@ -4712,7 +4712,7 @@ Soutien
 <!-- tableau id=p119-t106 pages=119 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Construction locative et amélioration du parc |  | 944.200.000 | \+84.701.587 | \+26.202.307 | 1.055.103.894 |
 | Soutien à l’accession à la propriété |  | 107.000.000 | \+1.513.436 | \+458.350 | 108.971.786 |

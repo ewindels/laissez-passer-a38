@@ -268,7 +268,7 @@ La prise en compte des dimensions sociales et démocratiques dans le processus d
 <!-- tableau id=p015-t254 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 427 299 | 3 122 382 | 51 549 681 | 51 549 681 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 6 557 408 | 1 411 005 | 7 968 413 | 185 629 413 |
@@ -290,7 +290,7 @@ La prise en compte des dimensions sociales et démocratiques dans le processus d
 <!-- tableau id=p015-t529 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 399 295 | 3 076 845 | 51 476 140 | 51 476 140 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 6 495 957 | 1 383 339 | 7 879 296 | 185 540 296 |
@@ -317,7 +317,7 @@ La prise en compte des dimensions sociales et démocratiques dans le processus d
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 984 389 |  | 6 464 805 | 55 449 194 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 422 840 948 | 1 851 968 | 5 603 785 | 430 296 701 |
@@ -331,7 +331,7 @@ La prise en compte des dimensions sociales et démocratiques dans le processus d
 <!-- tableau id=p016-t450 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48 866 713 | 1 544 | 3 769 071 | 52 637 328 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 217 872 904 | 2 783 042 | 4 455 383 | 225 111 329 |
@@ -350,7 +350,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p017-t378 pages=17 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 52 587 612 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 119 681 084 |
@@ -369,7 +369,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p018-t335 pages=18 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 55 576 407 | 5 423 675 | 61 000 082 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 175 550 597 | 5 063 976 | 180 614 573 |
@@ -555,7 +555,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 55 449 194 | 52 637 328 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises | 430 296 701 | 225 111 329 |
@@ -795,7 +795,7 @@ Commentaires techniques : L’activité de greffe est en augmentation régulièr
 <!-- tableau id=p030-t252 pages=30 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte |  | 51 549 681 | 51 549 681 |  | 51 476 140 | 51 476 140 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises |  | 7 968 413 | 185 629 413 |  | 7 879 296 | 185 540 296 |
@@ -819,7 +819,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p030-t595 pages=30 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte |  | 55 449 194 | 55 449 194 |  | 52 637 328 | 52 637 328 |
 | 02 | Gestion des urgences, des situations exceptionnelles et des crises |  | 430 296 701 | 430 296 701 |  | 225 111 329 | 225 111 329 |
@@ -1989,7 +1989,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p067-t378 pages=67 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 39 961 717 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 191 378 635 |
@@ -2191,7 +2191,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p072-t331 pages=72 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 170305 | Rattachement à l’exercice en cours et aux six suivants des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent la valeur du troupeau | 0 | 0 | suppression |
 |  | Nombre de bénéficiaires non déterminé |  |  |  |
@@ -2211,7 +2211,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 18 579 260 | 17 585 073 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 170 684 266 | 174 504 327 |
@@ -2420,7 +2420,7 @@ L'objectif de fiabilité des inspections, activité au centre du programme 206 d
 <!-- tableau id=p080-t252 pages=80 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 17 417 197 | 19 937 197 |  | 17 417 197 | 19 937 197 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 89 964 449 | 123 034 449 |  | 99 258 020 | 132 328 020 |
@@ -2450,7 +2450,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p081-t131 pages=81 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 18 579 260 | 18 579 260 |  | 17 585 073 | 17 585 073 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 170 684 266 | 170 684 266 |  | 174 504 327 | 174 504 327 |
@@ -2511,7 +2511,7 @@ Le GVT positif en 2006 s’élève à 1,97%  de la masse indiciaire.
 <!-- tableau id=p082-t323 pages=82 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  |  |  |
 | 02 | Lutte contre les maladies animales et protection des animaux |  |  |  |

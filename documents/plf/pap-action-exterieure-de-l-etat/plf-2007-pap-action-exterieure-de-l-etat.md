@@ -109,7 +109,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 1 458 979 234 | 1 752 257 010 | 12 346 000 | 1 417 948 737 | 1 450 805 762 | 12 346 000 |
 | › 01 | Coordination de l’action diplomatique | 416 444 559 | 88 327 855 | 50 000 | 416 059 559 | 84 046 817 | 50 000 |
@@ -250,7 +250,7 @@ France.
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 43 555 298 | 41 208 606 |  | 3 563 951 | 88 327 855 | 50 000 |
 | 02 | Action européenne | 4 024 642 | 1 305 381 |  | 59 459 455 | 64 789 478 |  |
@@ -266,7 +266,7 @@ France.
 <!-- tableau id=p016-t456 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 43 555 298 | 36 927 568 |  | 3 563 951 | 84 046 817 | 50 000 |
 | 02 | Action européenne | 4 024 642 | 1 305 381 |  | 48 436 455 | 53 766 478 |  |
@@ -287,7 +287,7 @@ France.
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265 662 599 | 145 988 523 | 1 090 000 | 3 703 437 | 416 444 559 | 2 307 500 |
 | 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 |  |
@@ -303,7 +303,7 @@ France.
 <!-- tableau id=p017-t456 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 265 662 599 | 145 603 523 | 1 090 000 | 3 703 437 | 416 059 559 | 2 307 500 |
 | 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 |  |
@@ -351,7 +351,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 88 327 855 | 84 046 817 |
 | 02 | Action européenne | 64 789 478 | 53 766 478 |
@@ -1347,7 +1347,7 @@ Mutations 100 Précisions méthodologiques Source de données  MAE Mode de calcu
 <!-- tableau id=p046-t221 pages=46 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 43 555 298 | 44 772 557 | 88 327 855 | 43 555 298 | 40 491 519 | 84 046 817 |
 | 02 | Action européenne | 4 024 642 | 60 764 836 | 64 789 478 | 4 024 642 | 49 741 836 | 53 766 478 |
@@ -1440,7 +1440,7 @@ Une enveloppe pour les mesures catégorielles de 3,8 M€ a été prévue pour l
 <!-- tableau id=p048-t551 pages=48 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 894 |
 | 02 | Action européenne | 38 |
@@ -2688,7 +2688,7 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- tableau id=p082-t255 pages=82 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 19 371 663 | 2 762 000 |  | 22 133 663 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 50 933 797 | 26 711 708 | 30 967 800 | 108 613 305 | 110 000 |
@@ -2702,7 +2702,7 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- tableau id=p082-t447 pages=82 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 19 371 663 | 2 762 000 |  | 22 133 663 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 50 933 797 | 26 711 708 | 30 967 800 | 108 613 305 | 110 000 |
@@ -2721,7 +2721,7 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- tableau id=p083-t255 pages=83 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 1 030 000 | 30 427 600 | 111 165 055 | 110 400 |
@@ -2735,7 +2735,7 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- tableau id=p083-t447 pages=83 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 0 | 30 427 600 | 110 135 055 | 110 400 |
@@ -2784,7 +2784,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p085-t236 pages=85 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Animation du réseau | 22 133 663 | 22 133 663 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 108 613 305 | 108 613 305 |
@@ -3285,7 +3285,7 @@ Précisions méthodologiques : Sources des données : AEFE et DGCID. Formule de 
 <!-- tableau id=p100-t221 pages=100 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 19 371 663 | 2 762 000 | 22 133 663 | 19 371 663 | 2 762 000 | 22 133 663 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 50 933 797 | 57 679 508 | 108 613 305 | 50 933 797 | 57 679 508 | 108 613 305 |
@@ -3374,7 +3374,7 @@ Une enveloppe pour les mesures catégorielles de 0,1 M€ a été prévue pour l
 <!-- tableau id=p102-t530 pages=102 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Animation du réseau | 400 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 686 |
@@ -4207,7 +4207,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p130-t255 pages=130 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 138 666 394 | 13 857 152 |  | 22 052 848 | 174 576 394 | 180 000 |
 | 03 | Instruction des demandes de visa | 47 068 981 | 6 000 000 | 10 000 000 |  | 63 068 981 |  |
@@ -4220,7 +4220,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p130-t419 pages=130 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 138 666 394 | 13 857 152 |  | 22 052 848 | 174 576 394 | 180 000 |
 | 03 | Instruction des demandes de visa | 47 068 981 | 6 000 000 | 10 000 000 |  | 63 068 981 |  |
@@ -4238,7 +4238,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p131-t255 pages=131 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 144 948 470 | 15 269 374 | 20 430 626 | 180 648 470 | 165 000 |
 | 03 | Instruction des demandes de visa | 47 624 179 |  |  | 47 624 179 |  |
@@ -4251,7 +4251,7 @@ délai de traitement d’une demande de visa.
 <!-- tableau id=p131-t418 pages=131 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux français à l’étranger | 144 948 470 | 15 269 374 | 20 430 626 | 180 648 470 | 165 000 |
 | 03 | Instruction des demandes de visa | 47 624 179 |  |  | 47 624 179 |  |
@@ -4296,7 +4296,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p133-t236 pages=133 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 174 576 394 | 174 576 394 |
 | 03 | Instruction des demandes de visa | 63 068 981 | 63 068 981 |
@@ -4705,7 +4705,7 @@ Les dépenses de la CRR représentent 42,5% des dépenses de l’établissement 
 <!-- tableau id=p144-t221 pages=144 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 138 666 394 | 35 910 000 | 174 576 394 | 138 666 394 | 35 910 000 | 174 576 394 |
 | 03 | Instruction des demandes de visa | 47 068 981 | 16 000 000 | 63 068 981 | 47 068 981 | 16 000 000 | 63 068 981 |
@@ -4793,7 +4793,7 @@ Une enveloppe pour les mesures catégorielles de 0,9 M€ a été prévue pour l
 <!-- tableau id=p146-t509 pages=146 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 421 |
 | 03 | Instruction des demandes de visa | 900 |

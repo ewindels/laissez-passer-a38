@@ -1349,7 +1349,7 @@ Ainsi, durant les dernières décennies, la législation française a été amen
 <!-- tableau id=p046-t103 pages=46 -->
 Tableau 13 : Résultats de plusieurs études empiriques sur les modifications des taux de TVA en France
 
-| Effet Effet Effet Effet mécanique Hausse / mesuré sur mécanique mesuré sur Date Mesure sur Taux de transmission Baisse l'inflation sur les prix les prix du l'inflation totale du secteur secteur totale | Effet Effet Effet Effet mécanique Hausse / mesuré sur mécanique mesuré sur Date Mesure sur Taux de transmission Baisse l'inflation sur les prix les prix du l'inflation totale du secteur secteur totale | Source |
+| Effet Effet Effet Effet mécanique Hausse / mesuré sur mécanique mesuré sur Date Mesure sur Taux de transmission Baisse l'inflation sur les prix les prix du l'inflation totale du secteur secteur totale | + | Source |
 | --- | --- | --- |
 | Suppression du taux de TVA de 01/09/1987 ⇘ luxe sur les voitures (passage de 33,33% à 18,6%) | 57% | Carbonnier (2006) |
 | › Passage du taux normal de 01/08/1995 ⇗ 18,6% à 20,6% | De 53% à 86% selon le degré d'intensivité en capital des secteurs 1 pt 0,8 pt -- -- | Carbonnier (2008) Gautier et Lalliard (2013) |

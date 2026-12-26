@@ -2709,7 +2709,7 @@ Tableau n° 36 : mesures d’économies de l’ONDAM 2014
 <!-- tableau id=p116-t348 pages=116 -->
 En M€
 
-| Mesures d’économies | Mesures d’économies | LFSS 2014 | LFSS 2014 |
+| Mesures d’économies | + | LFSS 2014 | LFSS 2014 |
 | --- | --- | --- | --- |
 |  | Effet report de mesures 2013 (hors baisses de prix de produits de santé) | 90 |  |
 |  | Baisses de tarifs professionnels libéraux (radiologues, biologistes) | 130 |  |
@@ -3500,7 +3500,7 @@ Tableau n° 50 : tableau récapitulatif des mesures d’économies relatives
 <!-- tableau id=p141-t213 pages=141 -->
 En M€
 
-| Mesures d'économies | Mesures d'économies | LFSS 2015 | LFSS 2015 | LFSS 2014 |
+| Mesures d'économies | + | LFSS 2015 | LFSS 2015 | LFSS 2014 |
 | --- | --- | --- | --- | --- |
 |  | Pertinence et bon usage des soins | 1 155 |  |  |
 |  | Baisse des tarifs des professionnels libéraux | 150 |  |  |

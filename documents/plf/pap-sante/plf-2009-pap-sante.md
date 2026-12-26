@@ -176,7 +176,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 | Prévention et sécurité sanitaire (libellé modifié) (LFI 2008 retraitée) | 482 776 106 | 466 761 629 | 2 500 000 | 462 776 106 | 488 863 629 | 2 500 000 |
 | › 11 | Pilotage de la politique de santé publique (nouveau) | 98 132 045 | 101 216 000 |  | 98 132 045 | 99 158 000 |  |
@@ -314,7 +314,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t254 pages=20 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique (nouveau) | 70 357 000 | 30 859 000 | 101 216 000 |  |
 | 12 | Accès à la santé et éducation à la santé (nouveau) | 31 510 000 | 15 650 000 | 47 160 000 |  |
@@ -332,7 +332,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t529 pages=20 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique (nouveau) | 70 477 000 | 28 681 000 | 99 158 000 |  |
 | 12 | Accès à la santé et éducation à la santé (nouveau) | 31 510 000 | 15 400 000 | 46 910 000 |  |
@@ -419,7 +419,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120204 | Exonération des indemnités journalières de sécurité sociale servies au titre des maladies | 180 | 200 | 210 |
 |  | "longues et coûteuses" |  |  |  |
@@ -460,7 +460,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p024-t150 pages=24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 230304 | Amortissement exceptionnel pour dépenses de mise aux normes dans les hôtels, cafés et restaurants | ε | 15 | 15 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -479,7 +479,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique (nouveau) | 101 216 000 | 99 158 000 |
 | 12 | Accès à la santé et éducation à la santé (nouveau) | 47 160 000 | 46 910 000 |
@@ -1084,7 +1084,7 @@ Précisions méthodologiques : Le délai de traitement s’entend entre la date 
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique |  | 101 216 000 | 101 216 000 |  | 99 158 000 | 99 158 000 |
 | 12 | Accès à la santé et éducation à la santé |  | 47 160 000 | 47 160 000 |  | 46 910 000 | 46 910 000 |
@@ -3230,7 +3230,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p110-t254 pages=110 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 000 000 | 88 570 000 | 93 570 000 |  |
 | 03 | Modernisation du système de soins | 33 900 000 |  | 33 900 000 |  |
@@ -3242,7 +3242,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p110-t384 pages=110 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 000 000 | 88 570 000 | 93 570 000 |  |
 | 03 | Modernisation du système de soins | 33 900 000 |  | 33 900 000 |  |
@@ -3259,7 +3259,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p111-t255 pages=111 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 139 825 | 66 864 233 | 72 004 058 |  |
 | 03 | Modernisation du système de soins | 35 526 067 | 6 565 853 | 42 091 920 |  |
@@ -3271,7 +3271,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p111-t385 pages=111 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 138 851 | 66 851 578 | 71 990 429 |  |
 | 03 | Modernisation du système de soins | 35 519 343 | 4 751 206 | 40 270 549 |  |
@@ -3313,7 +3313,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p113-t342 pages=113 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730303 | Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d’utilisation et aux produits sanguins | 1 070 | 1 100 | 1 140 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -3346,7 +3346,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p114-t137 pages=114 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080202 | Dégrèvement en faveur des entreprises de transport sanitaire | 16 | 18 | 20 |
 |  | Taxe professionnelle |  |  |  |
@@ -3366,7 +3366,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p115-t236 pages=115 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 93 570 000 | 93 570 000 |
 | 03 | Modernisation du système de soins | 33 900 000 | 33 900 000 |
@@ -3571,7 +3571,7 @@ Précisions méthodologiques :  Il s’agira de mesurer via des enquêtes de pop
 <!-- tableau id=p123-t221 pages=123 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins |  | 93 570 000 | 93 570 000 |  | 93 570 000 | 93 570 000 |
 | 03 | Modernisation du système de soins |  | 33 900 000 | 33 900 000 |  | 33 900 000 | 33 900 000 |
@@ -4168,7 +4168,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p141-t254 pages=141 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 0 |  |
 | 02 | Aide médicale de l’Etat | 490 000 000 |  |
@@ -4181,7 +4181,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p141-t413 pages=141 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 0 |  |
 | 02 | Aide médicale de l’Etat | 490 000 000 |  |
@@ -4199,7 +4199,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p142-t255 pages=142 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 50 000 000 |  |
 | 02 | Aide médicale de l’Etat | 413 000 000 |  |
@@ -4212,7 +4212,7 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- tableau id=p142-t413 pages=142 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 50 000 000 |  |
 | 02 | Aide médicale de l’Etat | 413 000 000 |  |
@@ -4249,7 +4249,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p144-t342 pages=144-145 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 560104 | Exonération en faveur de certains contrats d’assurance maladie complémentaire | 1 800 | 1 900 | 2 000 |
 |  | Droits d’enregistrement et de timbre |  |  |  |
@@ -4369,7 +4369,7 @@ Sans cette exonération, il conviendrait de renforcer et d’élargir les aides 
 <!-- tableau id=p148-t236 pages=148 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire | 0 | 0 |
 | 02 | Aide médicale de l’Etat | 490 000 000 | 490 000 000 |
@@ -4697,7 +4697,7 @@ Précisions méthodologiques : suivi mensuel de l'évolution des délais de paie
 <!-- tableau id=p158-t221 pages=158 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire |  | 0 | 0 |  | 0 | 0 |
 | 02 | Aide médicale de l’Etat |  | 490 000 000 | 490 000 000 |  | 490 000 000 | 490 000 000 |

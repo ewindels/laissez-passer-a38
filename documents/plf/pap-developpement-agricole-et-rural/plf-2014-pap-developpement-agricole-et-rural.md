@@ -274,7 +274,7 @@ La valeur cible 2015 du nouvel indicateur ne peut pas être directement comparé
 <!-- tableau id=p017-t254 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert |  | 57 353 250 | 57 353 250 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -286,7 +286,7 @@ La valeur cible 2015 du nouvel indicateur ne peut pas être directement comparé
 <!-- tableau id=p017-t384 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert |  | 57 353 250 | 57 353 250 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -303,7 +303,7 @@ La valeur cible 2015 du nouvel indicateur ne peut pas être directement comparé
 <!-- tableau id=p018-t255 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert |  | 54 853 250 | 54 853 250 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -315,7 +315,7 @@ La valeur cible 2015 du nouvel indicateur ne peut pas être directement comparé
 <!-- tableau id=p018-t385 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert |  | 54 853 250 | 54 853 250 |  |
 | 02 | Fonction support | 100 000 |  | 100 000 |  |
@@ -349,7 +349,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t221 pages=20 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert |  | 57 353 250 | 57 353 250 |  | 57 353 250 | 57 353 250 |
 | 02 | Fonction support |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
@@ -602,7 +602,7 @@ Pour les programmes pluriannuels, la part des financements portant principalemen
 <!-- tableau id=p032-t254 pages=32 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation |  | 67 646 750 | 67 646 750 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -614,7 +614,7 @@ Pour les programmes pluriannuels, la part des financements portant principalemen
 <!-- tableau id=p032-t384 pages=32 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation |  | 67 646 750 | 67 646 750 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -631,7 +631,7 @@ Pour les programmes pluriannuels, la part des financements portant principalemen
 <!-- tableau id=p033-t255 pages=33 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation |  | 55 146 750 | 55 146 750 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -643,7 +643,7 @@ Pour les programmes pluriannuels, la part des financements portant principalemen
 <!-- tableau id=p033-t385 pages=33 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation |  | 55 146 750 | 55 146 750 |  |
 | 02 | Fonction support | 400 000 |  | 400 000 |  |
@@ -677,7 +677,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p035-t221 pages=35 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation |  | 67 646 750 | 67 646 750 |  | 67 646 750 | 67 646 750 |
 | 02 | Fonction support |  | 400 000 | 400 000 |  | 400 000 | 400 000 |

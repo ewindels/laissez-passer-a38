@@ -364,7 +364,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres (nouveau) | 455 700 000 | 428 190 815 | 428 190 815 |  |  |
 | Total |  | 455 700 000 | 428 190 815 | 428 190 815 |  |  |
@@ -564,7 +564,7 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 <!-- tableau id=p030-t254 pages=30 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -583,7 +583,7 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 <!-- tableau id=p030-t469 pages=30 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |
 | Consommation 2008 |  |  |  |
@@ -627,7 +627,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p032-t236 pages=32 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans (nouveau) | 27 300 000 | 11 182 054 | 11 182 054 |  |  |
 | Total |  | 27 300 000 | 11 182 054 | 11 182 054 |  |  |

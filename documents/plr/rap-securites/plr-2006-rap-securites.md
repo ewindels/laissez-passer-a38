@@ -301,7 +301,7 @@ Priorité de l'action gouvernementale, la sécurité de nos concitoyens est le f
 <!-- tableau id=p016-t254 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | 02 | Sécurité et paix publiques | 2 532 540 262 | 128 159 214 |  |  | 2 660 699 476 | 2 660 699 476 |
@@ -325,7 +325,7 @@ Priorité de l'action gouvernementale, la sécurité de nos concitoyens est le f
 <!-- tableau id=p016-t546 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 824 772 722 | 81 035 975 | 16 232 950 |  | 922 041 647 | 931 441 647 |
 | 02 | Sécurité et paix publiques | 2 532 540 262 | 128 159 214 |  |  | 2 660 699 476 | 2 660 699 476 |
@@ -354,7 +354,7 @@ Priorité de l'action gouvernementale, la sécurité de nos concitoyens est le f
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D'ENGAGEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 166 876 | 77 483 976 | 33 662 270 |  | 1 085 313 122 |
 | 02 | Sécurité et paix publiques | 2 346 860 249 | 116 801 331 | 13 768 594 |  | 2 477 430 174 |
@@ -370,7 +370,7 @@ Priorité de l'action gouvernementale, la sécurité de nos concitoyens est le f
 <!-- tableau id=p017-t467 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 166 876 | 71 028 368 | 31 235 186 |  | 1 076 430 430 |
 | 02 | Sécurité et paix publiques | 2 346 860 249 | 115 430 362 | 13 643 961 |  | 2 475 934 572 |
@@ -397,7 +397,7 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 <!-- tableau id=p018-t254 pages=18 -->
 2006 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 487 413 | 94 210 533 | 6 041 382 |  | 1 074 739 328 |
 | 02 | Sécurité et paix publiques | 2 348 646 804 | 114 026 661 | 49 630 963 |  | 2 512 304 428 |
@@ -413,7 +413,7 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 <!-- tableau id=p018-t466 pages=18 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 487 413 | 90 971 264 | 5 955 054 |  | 1 071 413 731 |
 | 02 | Sécurité et paix publiques | 2 348 646 804 | 106 703 784 | 3 731 509 |  | 2 459 082 097 |
@@ -434,7 +434,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p019-t378 pages=19 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 049 882 400 |
 | 02 | Sécurité et paix publiques | 2 478 068 745 |
@@ -455,7 +455,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p020-t335 pages=20 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 750 704 532 | 95 169 869 | 28 534 842 |  | 874 409 243 |
 | 02 | Sécurité et paix publiques | 1 667 826 730 | 144 638 112 | 37 391 146 |  | 1 849 855 988 |
@@ -674,7 +674,7 @@ Les services de la sécurité publique, les compagnies républicaines de sécuri
 Cet exercice de répartition des crédits des services entre les actions opérationnelles en fonction de la répartition constatée de l'activité des services est au cœur de l'élaboration du RAP 2006. Les données ci-dessous présentent la restitution comptable brute :
 
 <!-- tableau id=p025-t560 pages=25 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 074 739 328 | 1 071 413 731 |
 | 02 | Sécurité et paix publiques | 2 512 304 428 | 2 459 082 097 |
@@ -1205,7 +1205,7 @@ L'objectif est d'offrir aux services de police les meilleures conditions de form
 <!-- tableau id=p041-t252 pages=41 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 824 772 722 | 97 268 925 | 931 441 647 | 824 772 722 | 97 268 925 | 931 441 647 |
 | 02 | Sécurité et paix publiques | 2 532 540 262 | 128 159 214 | 2 660 699 476 | 2 532 540 262 | 128 159 214 | 2 660 699 476 |
@@ -1234,7 +1234,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p042-t144 pages=42 -->
 Autorisations d’engagement Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Autres titres | Total y.c. FDC et ADP | Titre 2 Dépenses de personnel | Autres titres | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Autres titres | Total y.c. FDC et ADP | Titre 2 Dépenses de personnel | Autres titres | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 166 876 | 111 146 246 | 1 085 313 122 | 974 166 876 | 102 263 554 | 1 076 430 430 |
 | 02 | Sécurité et paix publiques | 2 346 860 249 | 130 569 925 | 2 477 430 174 | 2 346 860 249 | 129 074 323 | 2 475 934 572 |
@@ -1314,7 +1314,7 @@ Les départs en retraite se sont effectués en moyenne fin juillet 2006
 <!-- tableau id=p044-t309 pages=44 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 17 236 |  | 19 689 |
 | 02 | Sécurité et paix publiques | 53 903 |  | 50 818 |
@@ -1997,7 +1997,7 @@ Le tableau ci-dessous présente la restitution comptable brute :
 <!-- tableau id=p064-t370 pages=64 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 974 487 413 | 100 251 915 | 1 074 739 328 | 974 487 413 | 96 926 318 | 1 071 413 731 |
 | 02 | Sécurité et paix publiques | 2 348 646 804 | 163 657 624 | 2 512 304 428 | 2 348 646 804 | 110 435 293 | 2 459 082 097 |
@@ -2513,7 +2513,7 @@ Force de police européenne)
 <!-- tableau id=p081-t254 pages=81 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 737 890 300 |  |  |  | 2 737 890 300 | 2 738 373 300 |
 | 02 | Sécurité routière | 689 167 214 |  |  |  | 689 167 214 | 689 167 214 |
@@ -2536,7 +2536,7 @@ Force de police européenne)
 <!-- tableau id=p081-t517 pages=81 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 737 890 300 |  |  |  | 2 737 890 300 | 2 738 373 300 |
 | 02 | Sécurité routière | 689 167 214 |  |  |  | 689 167 214 | 689 167 214 |
@@ -2564,7 +2564,7 @@ Force de police européenne)
 <!-- tableau id=p082-t255 pages=82 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 672 552 478 |  |  |  | 2 672 552 478 |
 | 02 | Sécurité routière | 720 106 766 |  |  |  | 720 106 766 |
@@ -2579,7 +2579,7 @@ Force de police européenne)
 <!-- tableau id=p082-t438 pages=82 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 672 552 478 |  |  |  | 2 672 552 478 |
 | 02 | Sécurité routière | 720 106 766 |  |  |  | 720 106 766 |
@@ -2599,7 +2599,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p083-t335 pages=83 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 1 539 813 313 | 277 626 521 | 3 501 242 | 1 820 941 076 |
 | 02 | Sécurité routière | 369 449 824 | 41 630 110 | 872 082 | 411 952 016 |
@@ -2746,7 +2746,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
 <!-- tableau id=p087-t331 pages=87 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120125 | Exonération du pécule d’incitation au départ anticipé versé au personnel militaire | 0 | 0 | suppression |
 |  | Nombre de bénéficiaires non déterminé |  |  |  |
@@ -2766,7 +2766,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 672 552 478 | 2 672 552 478 |
 | 02 | Sécurité routière | 720 106 766 | 720 106 766 |
@@ -3254,7 +3254,7 @@ Indicateur 11. 1: Contribuer à l'action civile et militaire de la France à l'�
 <!-- tableau id=p103-t252 pages=103 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 737 890 300 | 0 | 2 738 373 300 | 2 737 890 300 | 0 | 2 738 373 300 |
 | 02 | Sécurité routière | 689 167 214 | 0 | 689 167 214 | 689 167 214 | 0 | 689 167 214 |
@@ -3279,7 +3279,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p103-t607 pages=103 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 672 552 478 | 0 | 2 672 552 478 | 2 672 552 478 | 0 | 2 672 552 478 |
 | 02 | Sécurité routière | 720 106 766 | 0 | 720 106 766 | 720 106 766 | 0 | 720 106 766 |
@@ -3422,7 +3422,7 @@ Par rapport à ces prévisions, les entrées définitives civiles et militaires 
 <!-- tableau id=p107-t426 pages=107 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 46 012 |  | 44 901 |
 | 02 | Sécurité routière | 12 127 |  | 12 219 |

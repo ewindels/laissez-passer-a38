@@ -209,7 +209,7 @@ Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t244 pages=12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 | Prévention, sécurité sanitaire et offre de soins | 700 234 430 | 693 371 236 |  | 700 234 430 | 693 371 236 |  |
 | › 11 | Pilotage de la politique de santé publique | 85 015 893 | 85 899 740 |  | 85 000 893 | 85 899 740 |  |
@@ -834,7 +834,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p034-t254 pages=34 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 78 836 289 | 7 063 451 | 85 899 740 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 280 000 | 1 429 538 | 25 709 538 |  |
@@ -856,7 +856,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p035-t254 pages=35 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 78 836 289 | 7 063 451 | 85 899 740 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 170 000 | 1 539 538 | 25 709 538 |  |
@@ -880,7 +880,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p036-t255 pages=36 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 76 033 893 | 8 982 000 | 85 015 893 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 470 000 | 1 698 200 | 26 168 200 |  |
@@ -902,7 +902,7 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 <!-- tableau id=p037-t254 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique | 75 998 893 | 9 002 000 | 85 000 893 |  |
 | 12 | Accès à la santé et éducation à la santé | 24 420 000 | 1 918 200 | 26 338 200 |  |
@@ -949,7 +949,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p039-t342 pages=39-40 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 730303 | Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d’utilisation et aux produits sanguins | 1 495 | 1 495 | 2 430 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -1011,7 +1011,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 <!-- tableau id=p041-t221 pages=41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Pilotage de la politique de santé publique |  | 85 899 740 | 85 899 740 |  | 85 899 740 | 85 899 740 |
 | 12 | Accès à la santé et éducation à la santé |  | 25 709 538 | 25 709 538 |  | 25 709 538 | 25 709 538 |
@@ -3952,7 +3952,7 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- tableau id=p114-t254 pages=114 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Aide médicale de l’Etat | 605 000 000 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | 0 |  |
@@ -3964,7 +3964,7 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- tableau id=p114-t392 pages=114 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Aide médicale de l’Etat | 605 000 000 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | 0 |  |
@@ -3981,7 +3981,7 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- tableau id=p115-t255 pages=115 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire |  |  |
 | 02 | Aide médicale de l’Etat | 588 000 000 |  |
@@ -3994,7 +3994,7 @@ Les mesures initiées en 2012 et étendues en 2013 (dématérialisation des docu
 <!-- tableau id=p115-t413 pages=115 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Accès à la protection maladie complémentaire |  |  |
 | 02 | Aide médicale de l’Etat | 588 000 000 |  |
@@ -4031,7 +4031,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p117-t310 pages=117 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 120117 | Exonération totale puis à hauteur de 50 % des indemnités et prestations servies aux victimes d’accidents du travail et de maladies professionnelles | 350 | 350 | 355 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4068,7 +4068,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p118-t221 pages=118 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Aide médicale de l’Etat |  | 605 000 000 | 605 000 000 |  | 605 000 000 | 605 000 000 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante |  | 0 | 0 |  | 0 | 0 |

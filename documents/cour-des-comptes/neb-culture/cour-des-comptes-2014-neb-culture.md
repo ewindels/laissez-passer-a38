@@ -44,7 +44,7 @@ errata: []
 <!-- tableau id=p002-t338 pages=2 -->
 Programme 224 – Transmission des savoirs et démocratisation de la culture
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 2,58 Md€ 2,59 Md€ | 2,67 Md€ 2,62 Md€ | 2,50 Md€ 2,55 Md€ |
 <!-- /tableau -->

@@ -370,7 +370,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 70 000 | 70 000 |
@@ -509,7 +509,7 @@ Source des données : Ministère du budget : DGFiP.
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |  | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
@@ -856,7 +856,7 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | Total |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
@@ -1002,7 +1002,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p048-t255 pages=48 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles |  |
 | › 02 | Prêts pour le soutien à l’innovation de la filière automobile |  |
@@ -1014,7 +1014,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p048-t401 pages=48 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles |  |
 | › 02 | Prêts pour le soutien à l’innovation de la filière automobile |  |
@@ -1046,7 +1046,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p050-t236 pages=50 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 100 000 000 | 100 000 000 |
@@ -1118,7 +1118,7 @@ Source des données : DGCIS.
 <!-- tableau id=p054-t221 pages=54 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles |  | 0 | 0 |  | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |

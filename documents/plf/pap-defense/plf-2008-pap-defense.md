@@ -114,7 +114,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8-9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 1 696 468 464 | 1 686 645 347 | 15 382 000 | 1 661 437 814 | 1 654 546 754 | 15 382 000 |
 | › 01 | Analyse stratégique | 3 842 379 | 5 098 593 |  | 3 742 379 | 3 700 000 |  |
@@ -271,7 +271,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p015-t254 pages=15 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 5 098 593 |  |  | 5 098 593 |  |
 | 02 | Prospective des systèmes de forces | 14 034 030 | 20 244 000 |  | 4 249 500 | 38 527 530 |  |
@@ -293,7 +293,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p015-t527 pages=15 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 700 000 |  |  | 3 700 000 |  |
 | 02 | Prospective des systèmes de forces | 14 034 030 | 20 244 000 |  | 4 249 500 | 38 527 530 |  |
@@ -320,7 +320,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 842 379 |  |  | 3 842 379 |  |
 | 02 | Prospective des systèmes de forces | 16 115 094 | 16 143 999 |  | 4 249 500 | 36 508 593 |  |
@@ -342,7 +342,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p016-t527 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 3 742 379 |  |  | 3 742 379 |  |
 | 02 | Prospective des systèmes de forces | 16 115 094 | 19 534 999 |  | 4 249 500 | 39 899 593 |  |
@@ -369,7 +369,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 7 358 886 |  |  | 7 358 886 |
 | 02 | Prospective des systèmes de forces | 30 620 292 | 24 218 834 | 1 372 017 | 1 160 552 | 57 371 695 |
@@ -391,7 +391,7 @@ La défense doit s'adapter aux risques et menaces et, ainsi, relever l'ensemble 
 <!-- tableau id=p017-t527 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 2 897 681 |  |  | 2 897 681 |
 | 02 | Prospective des systèmes de forces | 30 620 292 | 17 732 133 | 308 622 | 1 160 552 | 49 821 599 |
@@ -447,7 +447,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 5 098 593 | 3 700 000 |
 | 02 | Prospective des systèmes de forces | 38 527 530 | 38 527 530 |
@@ -767,7 +767,7 @@ L'indicateur mesure les délais moyens de traitement des demandes d'agrément pr
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 5 098 593 | 5 098 593 |  | 3 700 000 | 3 700 000 |
 | 02 | Prospective des systèmes de forces | 14 034 030 | 24 493 500 | 38 527 530 | 14 034 030 | 24 493 500 | 38 527 530 |
@@ -950,7 +950,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p036-t219 pages=36 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Prospective des systèmes de forces | 240 |
 | 03 | Recherche et exploitation du renseignement intéressant la sécurité de la France | 5 744 |
@@ -1406,7 +1406,7 @@ Le financement de la part française du budget administratif de l’agence europ
 <!-- tableau id=p046-t174 pages=46 -->
 SYNTHESE LPM / HLPM
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | EPD |  | 19,00 |  |  | 19,00 |  | 19,00 |  |  | 19,00 |
 | S/Total LPM |  |  | 19,00 |  |  | 19,00 |  | 19,00 |  |  | 19,00 |
@@ -1827,7 +1827,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p056-t510 pages=56 -->
 SYNTHESE LPM / HLPM
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Développement |  |  |  | 1,60 | 1,60 |  |  |  | 1,60 | 1,60 |
 | › | INF |  | 45,12 |  |  | 45,12 |  | 45,12 |  |  | 45,12 |
@@ -2256,7 +2256,7 @@ Nota : le montant des crédits liés à l’activité, nécessaires au financeme
 <!-- tableau id=p067-t236 pages=67 -->
 SYNTHESE LPM / HLPM
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S/Total LPM |  |  |  |  |  | 0 |  |  |  |  | 0 |
 | HLPM | Homme |  | 2,34 |  |  | 2,34 |  | 2,34 |  |  | 2,34 |
@@ -2402,7 +2402,7 @@ Commentaire : Ces crédits correspondent à la part hors LPM de l'aide versée a
 <!-- tableau id=p070-t174 pages=70 -->
 SYNTHESE LPM / HLPM
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | INF |  | 5,00 |  |  | 5,00 |  | 5,00 |  |  | 5,00 |
 | S/Total LPM |  |  | 5,00 |  |  | 5,00 |  | 5,00 |  |  | 5,00 |
@@ -2759,7 +2759,7 @@ OPEX et MISSINT)
 <!-- tableau id=p083-t254 pages=83-84 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 652 734 899 | 99 876 106 | 51 150 000 | 103 336 492 | 907 097 497 |  |
 | › 01-10 | Définition du cadre d’emploi | 118 322 410 | 14 627 138 |  |  | 132 949 548 |  |
@@ -2828,7 +2828,7 @@ OPEX et MISSINT)
 <!-- tableau id=p085-t254 pages=85-86 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 652 734 899 | 99 874 212 | 106 613 948 | 103 476 198 | 962 699 257 |  |
 | › 01-10 | Définition du cadre d’emploi | 118 322 410 | 14 619 801 |  |  | 132 942 211 |  |
@@ -2899,7 +2899,7 @@ OPEX et MISSINT)
 <!-- tableau id=p087-t255 pages=87-88 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 020 717 | 85 080 696 | 48 820 000 | 113 512 595 | 935 434 008 |  |
 | › 01-10 | Définition du cadre d’emploi | 70 834 940 | 15 231 348 |  |  | 86 066 288 |  |
@@ -2968,7 +2968,7 @@ OPEX et MISSINT)
 <!-- tableau id=p089-t254 pages=89-90 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 020 717 | 81 270 136 | 47 930 000 | 113 512 595 | 930 733 448 |  |
 | › 01-10 | Définition du cadre d’emploi | 70 834 940 | 14 627 526 |  |  | 85 462 466 |  |
@@ -3039,7 +3039,7 @@ OPEX et MISSINT)
 <!-- tableau id=p091-t255 pages=91-92 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 547 163 383 | 64 578 213 | 18 941 366 | 115 854 274 | 746 537 236 |
 | › 01-10 | Définition du cadre d’emploi | 116 271 452 | 8 119 396 |  |  | 124 390 848 |
@@ -3108,7 +3108,7 @@ OPEX et MISSINT)
 <!-- tableau id=p093-t254 pages=93-94 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 547 163 383 | 69 017 644 | 24 792 815 | 116 041 733 | 757 015 575 |
 | › 01-10 | Définition du cadre d’emploi | 116 271 452 | 7 272 582 |  |  | 123 544 034 |
@@ -3230,7 +3230,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p097-t236 pages=97 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 907 097 497 | 962 699 257 |
 | 02 | Préparation des forces terrestres | 9 140 443 280 | 9 153 283 796 |
@@ -3891,7 +3891,7 @@ Cet indicateur de qualité de service mesure la disponibilité globale des syst�
 <!-- tableau id=p121-t221 pages=121-122 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 652 734 899 | 254 362 598 | 907 097 497 | 652 734 899 | 309 964 358 | 962 699 257 |
 | › 01-10 | Définition du cadre d’emploi | 118 322 410 | 14 627 138 | 132 949 548 | 118 322 410 | 14 619 801 | 132 942 211 |
@@ -4211,7 +4211,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p128-t214 pages=128-129 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 9 947 |
 | › 01-10 | Définition du cadre d’emploi | 959 |
@@ -5326,7 +5326,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- tableau id=p151-t174 pages=151 -->
 SYNTHESE LPM / HLPM ACTION 1
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | Prévision de crédits PLF 2008 (M€) › AE › Titre 2 | Prévision de crédits PLF 2008 (M€) › AE › Titre 3 | Prévision de crédits PLF 2008 (M€) › AE › Titre 5 | Prévision de crédits PLF 2008 (M€) › AE › Titre 6 | Prévision de crédits PLF 2008 (M€) › AE › Total | Prévision de crédits PLF 2008 (M€) › CP › Titre 2 | Prévision de crédits PLF 2008 (M€) › CP › Titre 3 | Prévision de crédits PLF 2008 (M€) › CP › Titre 5 | Prévision de crédits PLF 2008 (M€) › CP › Titre 6 | Prévision de crédits PLF 2008 (M€) › CP › Total |
+| Catégories de coûts / Attributs | + | Prévision de crédits PLF 2008 (M€) › AE › Titre 2 | Prévision de crédits PLF 2008 (M€) › AE › Titre 3 | Prévision de crédits PLF 2008 (M€) › AE › Titre 5 | Prévision de crédits PLF 2008 (M€) › AE › Titre 6 | Prévision de crédits PLF 2008 (M€) › AE › Total | Prévision de crédits PLF 2008 (M€) › CP › Titre 2 | Prévision de crédits PLF 2008 (M€) › CP › Titre 3 | Prévision de crédits PLF 2008 (M€) › CP › Titre 5 | Prévision de crédits PLF 2008 (M€) › CP › Titre 6 | Prévision de crédits PLF 2008 (M€) › CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Développement |  |  | 7,06 |  | 7,06 |  |  | 12,55 |  | 12,55 |
 | › | Fabrication |  | 0,80 | 43,09 |  | 43,89 |  | 0,80 | 89,22 |  | 90,02 |
@@ -8796,7 +8796,7 @@ Pour atteindre les objectifs stratégiques du programme, différents types d'ind
 <!-- tableau id=p242-t254 pages=242 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 46 555 090 | 13 236 206 |  | 265 000 | 60 056 296 |  |
 | 02 | Fonction de contrôle | 21 888 153 | 1 245 673 |  |  | 23 133 826 |  |
@@ -8818,7 +8818,7 @@ Pour atteindre les objectifs stratégiques du programme, différents types d'ind
 <!-- tableau id=p242-t527 pages=242 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 46 555 090 | 13 636 206 |  | 265 000 | 60 456 296 |  |
 | 02 | Fonction de contrôle | 21 888 153 | 1 245 673 |  |  | 23 133 826 |  |
@@ -8845,7 +8845,7 @@ Pour atteindre les objectifs stratégiques du programme, différents types d'ind
 <!-- tableau id=p243-t255 pages=243 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 38 281 932 | 13 692 683 |  | 265 000 | 52 239 615 |  |
 | 02 | Fonction de contrôle | 24 447 931 | 1 312 454 |  |  | 25 760 385 |  |
@@ -8867,7 +8867,7 @@ Pour atteindre les objectifs stratégiques du programme, différents types d'ind
 <!-- tableau id=p243-t527 pages=243 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 38 281 932 | 13 013 625 |  | 265 000 | 51 560 557 |  |
 | 02 | Fonction de contrôle | 24 447 931 | 1 312 181 |  |  | 25 760 112 |  |
@@ -8923,7 +8923,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p245-t236 pages=245 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 60 056 296 | 60 456 296 |
 | 02 | Fonction de contrôle | 23 133 826 | 23 133 826 |
@@ -9195,7 +9195,7 @@ Précisions méthodologiques : Cet indicateur a pour but de mettre en évidence 
 <!-- tableau id=p255-t221 pages=255 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 46 555 090 | 13 501 206 | 60 056 296 | 46 555 090 | 13 901 206 | 60 456 296 |
 | 02 | Fonction de contrôle | 21 888 153 | 1 245 673 | 23 133 826 | 21 888 153 | 1 245 673 | 23 133 826 |
@@ -9368,7 +9368,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p260-t289 pages=260 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 867 |
 | 02 | Fonction de contrôle | 216 |
@@ -9849,7 +9849,7 @@ Total 265 000 265 000
 <!-- tableau id=p271-t469 pages=271 -->
 SYNTHESE LPM / HLPM
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | EPD |  | 3,21 |  |  | 3,21 |  | 3,61 |  |  | 3,61 |
 | S/Total LPM |  |  | 3,21 |  |  | 3,21 |  | 3,61 |  |  | 3,61 |
@@ -9997,7 +9997,7 @@ L'effectif prévisionnel du contrôle général des armées représente 216 ETPT
 <!-- tableau id=p274-t444 pages=274 -->
 SYNTHESE LPM / HLPM ACTION 2
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HLPM | Homme |  | 0,66 |  |  | 0,66 |  | 0,66 |  |  | 0,66 |
 | › | Structure |  | 0,33 |  |  | 0,33 |  | 0,33 |  |  | 0,33 |
@@ -10290,7 +10290,7 @@ Les dépenses d'intervention (titre 6 LPM) correspondent aux subventions du fond
 <!-- tableau id=p281-t510 pages=281 -->
 SYNTHESE LPM / HLPM ACTION 3
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | DEV |  | 4,30 |  |  | 4,30 |  | 3,00 |  |  | 3 |
 | › | RST |  | 6,07 |  | 12,00 | 18,07 |  | 6,07 |  | 20,90 | 26,97 |
@@ -11422,7 +11422,7 @@ Les crédits d'investissement de cette action couvrent les besoins pour la ratio
 <!-- tableau id=p306-t174 pages=306 -->
 SYNTHESE LPM / HLPM ACTION 5
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | FAB |  |  | 98,55 |  |  |  |  | 105,91 |  |  |
 |  | INF |  |  | 16,14 |  |  |  |  | 14,31 |  |  |
@@ -12070,7 +12070,7 @@ Pour tenir compte du retour d’expérience de la première année d’applicati
 <!-- tableau id=p327-t254 pages=327-329 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) |  | 226 637 350 | 1 587 590 923 |  | 1 814 228 273 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG (nouveau) |  |  | 109 214 000 |  | 109 214 000 |  |
@@ -12153,7 +12153,7 @@ Pour tenir compte du retour d’expérience de la première année d’applicati
 <!-- tableau id=p330-t254 pages=330-332 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) |  | 354 000 100 | 2 539 350 335 |  | 2 893 350 435 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG (nouveau) |  |  | 346 814 535 |  | 346 814 535 |  |
@@ -12238,7 +12238,7 @@ Pour tenir compte du retour d’expérience de la première année d’applicati
 <!-- tableau id=p333-t255 pages=333-337 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées (ancien) |  |  |  |  |  |
 | › 01-11 | Dissuasion - ASMP/A (ancien) |  |  |  |  |  |
@@ -12406,7 +12406,7 @@ Pour tenir compte du retour d’expérience de la première année d’applicati
 <!-- tableau id=p338-t254 pages=338-342 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées (ancien) |  |  |  |  |  |
 | › 01-11 | Dissuasion - ASMP/A (ancien) |  |  |  |  |  |
@@ -12603,7 +12603,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p344-t236 pages=344 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 06 | Dissuasion (nouveau) | 1 814 228 273 | 2 893 350 435 |
 | 07 | Commandement et maîtrise de l’information (nouveau) | 671 590 486 | 1 323 629 743 |
@@ -13060,7 +13060,7 @@ Source des données : cet indicateur est constitué à partir des informations f
 <!-- tableau id=p360-t221 pages=360-362 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 1 814 228 273 | 1 814 228 273 |  | 2 893 350 435 | 2 893 350 435 |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG (nouveau) |  | 109 214 000 | 109 214 000 |  | 346 814 535 | 346 814 535 |
@@ -13345,7 +13345,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p367-t275 pages=367 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 11 | Préparation et conduite des opérations d’armement (nouveau) | 14 813 |
 | › 11-89 | Soutien DGA (nouveau) | 12 959 |
@@ -13549,7 +13549,7 @@ Fabrication (LPM)
 <!-- tableau id=p370-t444 pages=370 -->
 Prévisions de crédits PLF 2008 (M€)
 
-| Catégories de coûts / attributs | Catégories de coûts / attributs | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
+| Catégories de coûts / attributs | + | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | développement |  | 1 237,29 |  | 1 237,29 |  | 2 500,37 |  | 2 500,37 |
 |  | fabrication |  | 6 606,43 |  | 6 606,43 | 29,14 | 5 455,30 |  | 5 484,44 |
@@ -13738,7 +13738,7 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- tableau id=p374-t173 pages=374 -->
 Les échéanciers présentés comprennent l’intégralité des besoins de paiements associés au reste à payer CEA.
 
-| Dépenses 2008 | Dépenses 2008 | Engagements | 2008 |  |  |  |
+| Dépenses 2008 | + | Engagements | 2008 |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 6 |  |  | 1 889,62 |  |  |  |
 |  | Paiements associés | 2008 | 2009 | 2010 | Après 2010 | Total |
@@ -14932,7 +14932,7 @@ L’ensemble des SIOC de l'armée de terre sera à terme (NC2) développé sur l
 <!-- tableau id=p397-t258 pages=397 -->
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
-| Événements | Événements | Dates | Référence initiale |
+| Événements | + | Dates | Référence initiale |
 | --- | --- | --- | --- |
 | OE SIC terre | Niveau de capacité Initial | Juin 2007 | Juillet 2007 |
 | › | Livraison du STC V1 | Novembre 2008 | Février 2008 |
@@ -20264,7 +20264,7 @@ SYNTHESE  LPM / HLPM
 <!-- tableau id=p506-t307 pages=506 -->
 Prévisions de crédits PLF 2008 (M€)
 
-| Catégories de coûts / attributs | Catégories de coûts / attributs | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
+| Catégories de coûts / attributs | + | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | développement |  | 2,00 |  | 2,00 |  | 2,88 |  | 2,88 |
 |  | entretien programmé des matériels | 13,50 |  |  | 13,50 | 14,41 |  |  | 14,41 |

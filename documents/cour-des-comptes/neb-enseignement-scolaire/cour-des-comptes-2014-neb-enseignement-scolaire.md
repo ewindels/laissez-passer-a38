@@ -204,7 +204,7 @@ Au cours de la gestion 2014, les crédits consommés ont été légèrement sup�
 <!-- tableau id=p011-t362 pages=11 -->
 Tableau n°2 : Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
+| Programmes | + | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 260,35 | 19 383,69 | 19 383,04 |
 | n°141 | 2nd degré public | 30 470,24 | 30 511,30 | 30 510,64 |
@@ -217,7 +217,7 @@ Tableau n°2 : Exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p011-t484 pages=11 -->
-| Programmes | Programmes | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
+| Programmes | + | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 260,35 | 19 383,33 | 19 382,98 |
 | n°141 | 2nd degré public | 30 470,24 | 30 511,31 | 30 510,76 |
@@ -247,7 +247,7 @@ En 2014 et à périmètre constant (hors crédits du nouveau programme n° 408 �
 <!-- tableau id=p012-t360 pages=12 -->
 Tableau n°3 : Evolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) › LFI 2013 | Autorisations d'engagement (AE) › LFI 2014 | Autorisations d'engagement (AE) › Evolution | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Exécution 2014 | Autorisations d'engagement (AE) › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) › LFI 2013 | Autorisations d'engagement (AE) › LFI 2014 | Autorisations d'engagement (AE) › Evolution | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Exécution 2014 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 862,85 | 19 260,35 | 2,1% | 18 748,28 | 19 383,04 | 3,4% |
 | n°141 | 2nd degré public | 30 401,77 | 30 470,24 | 0,2% | 29 880,95 | 30 510,64 | 2,1% |
@@ -388,7 +388,7 @@ Au total,550,1 M€ en AE (474,1 M€ en CP) ont été mis en réserve dont 301 
 <!-- tableau id=p018-t191 pages=18 -->
 Tableau n°4 : Mise en réserve des crédits pour 2014
 
-| AE (en M€) › Programme | AE (en M€) › Programme | Titre 2 › Crédits | Titre 2 › Mise en réserve | Titre 2 › Levée de la réserve | Titre 2 › Annulation de crédits | Autres titres › Crédits | Autres titres › Mise en réserve | Autres titres › Levée de la réserve | Autres titres › Annulation de crédits |
+| AE (en M€) › Programme | + | Titre 2 › Crédits | Titre 2 › Mise en réserve | Titre 2 › Levée de la réserve | Titre 2 › Annulation de crédits | Autres titres › Crédits | Autres titres › Mise en réserve | Autres titres › Levée de la réserve | Autres titres › Annulation de crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 225,1 | -96,1 | 61,2 | -35,0 | 35,3 | -3,0 | 0,0 | -3,0 |
 | n°141 | 2nd degré public | 30 362,0 | -151,8 | 72,3 | -79,5 | 108,3 | -12,6 | 8,6 | -3,9 |

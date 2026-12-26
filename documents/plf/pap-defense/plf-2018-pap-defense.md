@@ -16495,7 +16495,7 @@ Rénovation Alphajet Cette opération consiste à harmoniser les moyens de forma
 <!-- tableau id=p416-t695 pages=416 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC- 21 | 17 | 17 |  |
 | › | Simulateurs « full mission » | 2 | 2 |  |

@@ -3975,7 +3975,7 @@ Source : DG Trésor, données 2022 en cours de validation par l’OCDE.
 <!-- tableau id=p132-t156 pages=132 -->
 Répartition de l’APD par zones d’intervention et type de financement
 
-| Pays Prioritaires CICID 2018 : APD en équivalent-don en millions d’euros | Pays Prioritaires CICID 2018 : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
+| Pays Prioritaires CICID 2018 : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Donsa | 693 | 758 | 831 | 986 |
 | › | Prêts au secteur public | 224 | 262 | 174 | 187 |
@@ -3989,7 +3989,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 <!-- /tableau -->
 
 <!-- tableau id=p132-t367 pages=132 -->
-| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | Afrique Subsaharienne : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
+| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 1 235 | 1 253 | 1 329 | 1 840 |
 | › | Prêts au secteur public | 533 | 755 | 522 | 642 |
@@ -4003,7 +4003,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 <!-- /tableau -->
 
 <!-- tableau id=p132-t563 pages=132 -->
-| Pays Méditerranéens : APD en équivalent-don en millions d’euros | Pays Méditerranéens : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
+| Pays Méditerranéens : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 563 | 609 | 667 | 745 |
 | › | Prêts au secteur public | 228 | 333 | 361 | 516 |
@@ -4063,7 +4063,7 @@ Source : SNPCs, DG Trésor et CAD2a (site de l’OCDE) ; les données 2022 son
 <!-- tableau id=p134-t157 pages=134 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA et autres PFR : APD en équivalent-don en millions d’euros | PMA et autres PFR : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
+| PMA et autres PFR : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Donsa | 783 | 873 | 1 065 | 1 266 |
 | › | Prêts au secteur public | 384 | 390 | 403 | 523 |

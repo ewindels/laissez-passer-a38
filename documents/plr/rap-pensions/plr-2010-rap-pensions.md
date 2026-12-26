@@ -680,7 +680,7 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2009 | 36 447 570 000 | 430 000 | 36 448 000 000 | 36 448 000 000 |
 | + |  | Consommation 2009 | 35 692 488 213 | 104 247 |  | 35 692 592 460 |
@@ -697,7 +697,7 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 <!-- tableau id=p026-t452 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2009 | 36 447 570 000 | 430 000 | 36 448 000 000 | 36 448 000 000 |
 | + |  | Consommation 2009 | 35 692 488 213 | 104 247 |  | 35 692 592 460 |
@@ -781,7 +781,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 37 120 357 496 | 37 120 357 496 | 37 120 357 496 |  |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 342 912 114 | 9 342 912 114 | 9 342 912 114 |  |  |
@@ -1406,7 +1406,7 @@ La performance du programme met en évidence une progression positive des indica
 <!-- tableau id=p047-t254 pages=47 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  | 1 736 261 332 |  |
@@ -1429,7 +1429,7 @@ La performance du programme met en évidence une progression positive des indica
 <!-- tableau id=p047-t530 pages=47 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  | 1 736 261 332 |  |
@@ -1457,7 +1457,7 @@ La performance du programme met en évidence une progression positive des indica
 <!-- tableau id=p048-t255 pages=48 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  |  | 1 721 968 413 |
@@ -1477,7 +1477,7 @@ La performance du programme met en évidence une progression positive des indica
 <!-- tableau id=p048-t493 pages=48 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  |  | 1 721 968 413 |
@@ -1564,7 +1564,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p051-t236 pages=51 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 736 261 332 | 1 736 261 332 | 1 736 261 332 |  |  |
 | 02 | Cessations anticipées d’activité |  |  |  |  |  |
@@ -1754,7 +1754,7 @@ Malgré une augmentation de plus de 3 % du montant recouvré, le taux de recouvr
 <!-- tableau id=p056-t221 pages=56 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 725 240 000 | 0 | 1 725 240 000 | 1 725 240 000 | 0 | 1 725 240 000 |
 | + |  | Consommation | 1 736 261 332 | 0 | 1 736 261 332 | 1 736 261 332 | 0 | 1 736 261 332 |
@@ -2050,7 +2050,7 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- tableau id=p066-t255 pages=66 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2009 |  |  | 749 793 878 | 749 793 878 | 749 793 878 |
 | + |  | Consommation 2009 |  | 301 | 778 481 918 |  | 778 482 219 |
@@ -2075,7 +2075,7 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- tableau id=p066-t539 pages=66 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2009 |  |  | 749 793 878 | 749 793 878 | 749 793 878 |
 | + |  | Consommation 2009 |  | 301 | 778 481 918 |  | 778 482 219 |
@@ -2169,7 +2169,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p069-t236 pages=69 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 799 238 660 | 799 238 660 | 799 238 660 |  |  |
 | 02 | Réparation | 1 766 641 879 | 1 766 641 879 | 1 766 641 879 |  |  |

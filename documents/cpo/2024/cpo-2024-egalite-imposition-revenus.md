@@ -723,7 +723,7 @@ L’éligibilité à ces taux est fonction du revenu fiscal de référence (RFR)
 <!-- tableau id=p035-t327 pages=35 -->
 Tableau n° 3 : Taux de CSG applicable, par type de revenu assujetti et niveau de RFR
 
-| Assiette | Assiette | Taux de CSG | Seuils de RFR (pour › 1 part fiscale) | Seuils de RFR (pour › 2 parts fiscales) |
+| Assiette | + | Taux de CSG | Seuils de RFR (pour › 1 part fiscale) | Seuils de RFR (pour › 2 parts fiscales) |
 | --- | --- | --- | --- | --- |
 | Salaires |  | 9,2% | - | - |
 | › | Taux plein | 6,2% | >15 989€ | >24 526€ |

@@ -275,7 +275,7 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- tableau id=p017-t254 pages=17 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -294,7 +294,7 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- tableau id=p017-t497 pages=17 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -318,7 +318,7 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- tableau id=p018-t255 pages=18 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -337,7 +337,7 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- tableau id=p018-t497 pages=18 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -376,7 +376,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | 6 000 000 | 6 000 000 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | 800 000 | 800 000 |
@@ -474,7 +474,7 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 million
 <!-- tableau id=p024-t221 pages=24 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
@@ -748,7 +748,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p036-t236 pages=36 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 80 516 000 000 | 80 516 000 000 |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | 5 272 000 000 | 5 272 000 000 |
@@ -951,7 +951,7 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 <!-- tableau id=p044-t221 pages=44 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 80 516 000 000 | 80 516 000 000 |  | 80 516 000 000 | 80 516 000 000 |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 272 000 000 | 5 272 000 000 |  | 5 272 000 000 | 5 272 000 000 |

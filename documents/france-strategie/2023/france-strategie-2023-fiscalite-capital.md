@@ -952,7 +952,7 @@ Concernant le niveau d’imposition des dividendes, il a été progressivement r
 <!-- tableau id=p045-t193 pages=45 -->
 Tableau 5 – Taux de prélèvement forfaitaire libératoire applicables
 
-| Période d’imposition | Période d’imposition | Revenus 2008 à 2010 | Revenus 2011 | À compter des revenus 2012 |
+| Période d’imposition | + | Revenus 2008 à 2010 | Revenus 2011 | À compter des revenus 2012 |
 | --- | --- | --- | --- | --- |
 | Dividendes | Taux du PFL | 18 % | 19 %* | 21 %** |
 | › et revenus assimilés | Prélèvements sociaux | 12,1 % puis 12,3 % pour les revenus 2010 | 13,5 % | 15,5 % |
@@ -1444,7 +1444,7 @@ Les foyers gagnants au PFU et à l’IFI ne se recoupent qu’en partie. Parmi l
 <!-- tableau id=p066-t191 pages=66 -->
 Tableau 10 – Caractéristiques des foyers à hauts revenus mobiliers en 2018
 
-| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 |  | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Foyers à hauts revenus financiers | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Ensemble des contribuables de 2018 |
+| Caractéristiques observées en 2018 | + |  | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Foyers à hauts revenus financiers | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | > 10 000 € |  | > 100 000 € |  |
 |  |  |  | en 2018 |  | en 2018 |  |
@@ -1494,7 +1494,7 @@ Tableau 11 – Caractéristiques des foyers contribuables à l’ISF en 2017,
 <!-- tableau id=p068-t141 pages=68 -->
 contribuables ou non à l’IFI en 2018
 
-| Caractéristiques observées en 2018 | Caractéristiques observées en 2018 | Total | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers assujettis à l’IFI en 2018 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers non assujettis à l’IFI en 2018 |  | Ensemble des contribuables de 2018 |
+| Caractéristiques observées en 2018 | + | Total | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers assujettis à l’IFI en 2018 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers non assujettis à l’IFI en 2018 |  | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de foyers fiscaux (% total des foyers) |  | 324 000 |  | 106 0000 |  | 218 000 |  | 38 000 000 |  |
 |  |  | 0,85 % |  | 0,28 % |  | 0,57 % |  | 100 % |  |

@@ -1561,7 +1561,7 @@ Source : Données MEAE, AEBE au 09-02-20222, présentation Cour
 <!-- tableau id=p076-t368 pages=76 -->
 4- Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Conso/crédits disponibles. |
+| M€ | + | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Conso/crédits disponibles. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1 835,6 | 1 778,6 | 96,9% | 1 885,57 | 1 800,63 | 95,5% |
 | › P 105 | CP | 1 821,6 | 1 764,9 | 98,0% | 1 866,81 | 1 809,46 | 96,9% |

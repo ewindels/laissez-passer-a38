@@ -872,7 +872,7 @@ Les dépenses d’investissement qui représentent habituellement une faible par
 <!-- tableau id=p043-t133 pages=43 -->
 Tableau n° 9 :  dépenses d’investissement de la mission 2023 - 2025
 
-| En M€* | En M€* | Exé.2023 | Exé.2024 | Prévisionnel 2025 (projet annuel de performance) | Exé.2025 | Taux d’exécution 2025 | Évolution exécution 2024 - 2025 |
+| En M€* | + | Exé.2023 | Exé.2024 | Prévisionnel 2025 (projet annuel de performance) | Exé.2025 | Taux d’exécution 2025 | Évolution exécution 2024 - 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 131,04 | 941,15 | 312,84 | 192,22 | 61,44 % | - 79,58 % |
 | P 216 | CP | 102,11 | 213,03 | 692,76 | 504,97 | 72,89 % | 137,04 % |

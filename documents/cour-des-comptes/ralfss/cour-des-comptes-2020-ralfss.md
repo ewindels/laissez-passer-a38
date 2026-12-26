@@ -984,7 +984,7 @@ Le tableau ci-après détaille les effets des mesures nouvelles en recettes ayan
 <!-- tableau id=p052-t206 pages=52 -->
 Tableau n° 4 : effet des mesures nouvelles sur les produits du régime général et du FSV (PLFSS 2021, en Md€)
 
-| Intitulé de la mesure | Intitulé de la mesure |  | RG | \+FSV |  |  | ACOSS |  |  | Unédic |  | Agirc- | Arrco |
+| Intitulé de la mesure | + |  | RG | \+FSV |  |  | ACOSS |  |  | Unédic |  | Agirc- | Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures antérieures ayant un effet en 2020* |  | 0,5 |  |  | 0,0 |  |  | 0,0 |  |  | 0,0 |  |
 |  | Mesures de la LFSS 2020 |  | 0,3 |  |  | 0,1 |  |  | 0,0 |  |  | 0,1 |  |
@@ -5446,7 +5446,7 @@ Les erreurs liées aux propres opérations des Caf et non corrigées au bout de 
 <!-- tableau id=p302-t210 pages=302 -->
 Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
 
-| Domaine | Domaine | Fréquence des erreurs (en % du nombre de prestations) | En Md€ | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › En % du montant des prestations | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs |
+| Domaine | + | Fréquence des erreurs (en % du nombre de prestations) | En Md€ | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › En % du montant des prestations | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Branche famille |  |  | 3,3 * |  |  |  |
 | › Erreurs liées aux données déclaratives prises en compte pour attribuer les prestations (non corrigées 24 mois après leur versement en 2018**) |  | - |  | 3,3 | 4,9 % | Essentiellement en faveur des bénéficiaires |  |

@@ -4068,7 +4068,7 @@ ANNEXES
 <!-- tableau id=p199-t208 pages=199 -->
 Annexe n° 8 : décaissements du plan de relance en 2020
 
-| Vecteur budgétaire | Vecteur budgétaire | Crédits consommés en 2020 (en euros) |
+| Vecteur budgétaire | + | Crédits consommés en 2020 (en euros) |
 | --- | --- | --- |
 |  | Missions du budget général | 2 103 927 091 |
 | Défense |  | 153 654 305 |

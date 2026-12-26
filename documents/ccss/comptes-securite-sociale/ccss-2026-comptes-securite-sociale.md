@@ -4720,7 +4720,7 @@ Au total et après une montée en charge progressive (cf. Tableau 1), le coût d
 <!-- tableau id=p131-t478 pages=131 -->
 Tableau 1 ● Dépense dans l’ONDAM au titre du Ségur de la santé entre 2020 et 2024
 
-| En milliards d'euros | En milliards d'euros | 2020 | 2021 | 2022 | 2023 | 2024 | en |
+| En milliards d'euros | + | 2020 | 2021 | 2022 | 2023 | 2024 | en |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pilier 1 | Revalorisation socle | 1,3 | 6,6 | 6,6 | 6,6 | 6,6 | bliques des dép |
 | › | Attractivité | 0,0 | 0,2 | 0,8 | 0,8 | 0,8 |  |
@@ -9113,7 +9113,7 @@ Encadré 1 ● Les soldes de trésorerie utilisés par l’ACOSS Plusieurs notio
 <!-- tableau id=p231-t085 pages=231 -->
 Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2017 (besoin de financement du seul régime général)
 
-| 2017 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (p) |
+| 2017 | + | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde net moyen de trésorerie | -19,1 Md€ | -18,2 Md€ | -18,9 Md€ | -42,5 Md€ | -31,9 Md€ | -23,8 Md€ | -2,2 Md€ | -1,4 Md€ | -17,3 Md€ | -36,3 Md€ |
 | › Point haut annuel net | -7,3 Md€ | -4,5 Md€ | -9,0 Md€ | -11,6 Md€ | -30 Md€ | -8,6 Md€ | \+12,3Md€ | \+14,2 Md€ | \+3,2 Md€ | -21 Md€ |
@@ -9455,7 +9455,7 @@ Source : DSS/FRR
 <!-- tableau id=p241-t443 pages=241 -->
 Tableau 2 ● Comptes définitifs 2022-2025 et prévisionnels 2026 (M€)
 
-| (en millions d’euros) | (en millions d’euros) | 2022 |  | 2023 |  | 2024 |  | 2025 |  | 2026 (p) |  | 2026 (p) |
+| (en millions d’euros) | + | 2022 |  | 2023 |  | 2024 |  | 2025 |  | 2026 (p) |  | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PRODUITS NETS |  | 2205 |  | 2630 |  | 2324 |  | 2339 |  | 2742 |  |
 |  | Abondements |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  |

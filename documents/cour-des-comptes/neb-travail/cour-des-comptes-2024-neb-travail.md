@@ -630,7 +630,7 @@ Selon la direction du budget, au total, 0,98 Md€ en AE et 0,67 Md€ en CP d�
 <!-- tableau id=p030-t129 pages=30 -->
 Tableau n° 5 :  mesures d’économies prises en gestion sur le champ du programme 103 en 2024.
 
-| P 103 › En M€ | P 103 › En M€ | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
+| P 103 › En M€ | + | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
 | --- | --- | --- | --- | --- | --- |
 | Actions en faveur de la formation | PIC | -169,2 | -224,8 | -156,1 | -483,4 |
 |  | Parcours VAE | -15,0 | -7,3 | -1,1 | -7,7 |
@@ -699,7 +699,7 @@ La sous-exécution correspond aux mesures d’économies prises à la suite des 
 <!-- tableau id=p032-t171 pages=32 -->
 Tableau n° 6 :  mesures d’économies prises en gestion sur le champ du programme 102 en 2024.
 
-| P 102 › En M€ | P 102 › En M€ | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
+| P 102 › En M€ | + | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
 | --- | --- | --- | --- | --- | --- |
 | FIE | CIE-Marchand | -16,9 | -5,7 | -22,6 | 0,9 |
 |  | IAE-ACI-AAP Class | -14,0 | -14,0 | 0,0 | 0,0 |

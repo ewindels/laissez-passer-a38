@@ -1240,7 +1240,7 @@ Ventilation en autorisations d’engagement du programme 386 « Forêt »
 <!-- tableau id=p057-t150 pages=57 unite="(en euros et en millions d’euros)" -->
 (PLF 2027)
 
-| Poste | Poste | AE › (en M€) |
+| Poste | + | AE › (en M€) |
 | --- | --- | --- |
 | Baisse de l’action 26 du programme 149 |  | 289,41 |
 | Part de la baisse de l’action 29 du programme 149 transférée vers le 386 |  | 91,30 |
@@ -2241,7 +2241,7 @@ La répartition des crédits inscrits entre les deux programmes du CAS resterait
 <!-- tableau id=p108-t134 pages=108 unite="(en milliers d’euros)" -->
 Les crédits du CAS par programme en 2027
 
-| Programme | Programme | Exécution 2024 | Exécution 2025 | LFI 2026 | PLF 2027 |
+| Programme | + | Exécution 2024 | Exécution 2025 | LFI 2026 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- |
 | 793 « Électrification rurale » | AE | 350,3 | 363,1 | 355,3 | 355,3 |
 | › | CP | 350,6 | 366,3 | 355,3 | 355,3 |

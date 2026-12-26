@@ -1018,7 +1018,7 @@ Enfin, les décès ont été au global légèrement plus nombreux que prévus, i
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2012 | 40 320 600 000 | 400 000 |  | 40 321 000 000 | 40 321 000 000 |
 | + |  | Consommation 2012 | 40 179 258 749 | 112 294 |  |  | 40 179 371 043 |
@@ -1035,7 +1035,7 @@ Enfin, les décès ont été au global légèrement plus nombreux que prévus, i
 <!-- tableau id=p034-t452 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2012 | 40 320 600 000 | 400 000 |  | 40 321 000 000 | 40 321 000 000 |
 | + |  | Consommation 2012 | 40 179 258 749 | 110 617 |  |  | 40 179 369 366 |
@@ -1698,7 +1698,7 @@ Le montant des prestations servies en 2013 s’élève à 1 834,1 M€, soit 0,6
 <!-- tableau id=p053-t255 pages=53 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2012 | 1 760 399 848 |  | 1 760 399 848 | 1 760 399 848 |
 | + |  | Consommation 2012 | 1 809 106 130 |  |  | 1 809 106 130 |
@@ -1717,7 +1717,7 @@ Le montant des prestations servies en 2013 s’élève à 1 834,1 M€, soit 0,6
 <!-- tableau id=p053-t470 pages=53 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2012 | 1 760 399 848 |  | 1 760 399 848 | 1 760 399 848 |
 | + |  | Consommation 2012 | 1 809 106 130 |  |  | 1 809 106 130 |
@@ -2201,7 +2201,7 @@ En 2013, les dépenses du programme ont été inférieures de 23,1 M€ à la LF
 <!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2012 |  |  | 803 263 500 | 803 263 500 | 803 263 500 |
 | + |  | Consommation 2012 |  |  | 818 609 282 |  | 818 609 282 |
@@ -2226,7 +2226,7 @@ En 2013, les dépenses du programme ont été inférieures de 23,1 M€ à la LF
 <!-- tableau id=p067-t539 pages=67 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2012 |  |  | 803 263 500 | 803 263 500 | 803 263 500 |
 | + |  | Consommation 2012 |  |  | 818 608 235 |  | 818 608 235 |

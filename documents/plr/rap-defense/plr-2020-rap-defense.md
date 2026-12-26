@@ -19834,7 +19834,7 @@ L’opération « Programme intégration CONTACT (PIC) » a pour enjeu l’int
 <!-- tableau id=p443-t436 pages=443 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2020 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2020 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 |  | Postes véhicule | 2400 | 2400 | 2400 | - |
 | CONTACT étape 1 |  |  |  |  |  |
@@ -23057,7 +23057,7 @@ L’opération MENTOR est segmentée en deux étapes :
 <!-- tableau id=p503-t510 pages=503 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2020 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2020 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 | 2 |  |

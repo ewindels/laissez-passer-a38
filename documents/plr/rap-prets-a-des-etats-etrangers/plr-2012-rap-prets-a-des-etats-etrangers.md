@@ -394,7 +394,7 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 <!-- tableau id=p018-t254 pages=18 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -412,7 +412,7 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 <!-- tableau id=p018-t453 pages=18 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -435,7 +435,7 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 <!-- tableau id=p019-t255 pages=19 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -450,7 +450,7 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 <!-- tableau id=p019-t416 pages=19 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -771,7 +771,7 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 <!-- tableau id=p031-t254 pages=31 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -789,7 +789,7 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 <!-- tableau id=p031-t461 pages=31 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -812,7 +812,7 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 <!-- tableau id=p032-t255 pages=32 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -827,7 +827,7 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 <!-- tableau id=p032-t424 pages=32 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1004,7 +1004,7 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 <!-- tableau id=p041-t254 pages=41 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1022,7 +1022,7 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 <!-- tableau id=p041-t453 pages=41 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1045,7 +1045,7 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 <!-- tableau id=p042-t255 pages=42 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1060,7 +1060,7 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 <!-- tableau id=p042-t416 pages=42 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1295,7 +1295,7 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 <!-- tableau id=p053-t254 pages=53 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro | 0 | 0 |
 | Total des AE prévues en LFI |  | 0 | 0 |
@@ -1310,7 +1310,7 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 <!-- tableau id=p053-t445 pages=53 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro | 3 894 000 000 | 3 894 000 000 |
 | Total des CP prévus en LFI |  | 3 894 000 000 | 3 894 000 000 |
@@ -1330,7 +1330,7 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 <!-- tableau id=p054-t255 pages=54 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1346,7 +1346,7 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 <!-- tableau id=p054-t408 pages=54 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1414,7 +1414,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p057-t221 pages=57 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro |  | 0 | 0 |  | 3 894 000 000 | 3 894 000 000 |
 | Total des crédits prévus en LFI |  |  | 0 | 0 |  | 3 894 000 000 | 3 894 000 000 |

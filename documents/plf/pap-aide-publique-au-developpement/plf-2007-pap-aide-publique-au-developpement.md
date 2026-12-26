@@ -101,7 +101,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 | Aide économique et financière au développement | 3 714 326 913 | 1 822 525 000 |  | 966 060 877 | 994 105 000 |  |
 | › 01 | Aide économique et financière multilatérale | 1 707 276 913 | 1 161 890 000 |  | 612 010 877 | 642 770 000 |  |
@@ -211,7 +211,7 @@ Le programme « Aide économique et financière au développement » mis en œuv
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 1 161 890 000 |  | 1 161 890 000 |  |
 | 02 | Aide économique et financière bilatérale | 43 005 000 | 484 100 000 |  | 527 105 000 |  |
@@ -224,7 +224,7 @@ Le programme « Aide économique et financière au développement » mis en œuv
 <!-- tableau id=p016-t434 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 641 222 755 | 1 547 245 | 642 770 000 |  |
 | 02 | Aide économique et financière bilatérale | 43 005 000 | 143 800 000 |  | 186 805 000 |  |
@@ -242,7 +242,7 @@ Le programme « Aide économique et financière au développement » mis en œuv
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 1 707 276 913 | 0 | 1 707 276 913 |  |
 | 02 | Aide économique et financière bilatérale | 30 850 000 | 1 740 000 000 |  | 1 770 850 000 |  |
@@ -255,7 +255,7 @@ Le programme « Aide économique et financière au développement » mis en œuv
 <!-- tableau id=p017-t433 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 606 478 377 | 5 532 500 | 612 010 877 |  |
 | 02 | Aide économique et financière bilatérale | 30 650 000 | 152 200 000 |  | 182 850 000 |  |
@@ -295,7 +295,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100113 | Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement | _ | _ | 5 |
 <!-- /tableau -->
@@ -312,7 +312,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | 1 161 890 000 | 642 770 000 |
 | 02 | Aide économique et financière bilatérale | 527 105 000 | 186 805 000 |
@@ -596,7 +596,7 @@ Les deux indicateurs du PAP 2006 concernant le FASEP-études ont été fusionné
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 1 161 890 000 | 1 161 890 000 |  | 642 770 000 | 642 770 000 |
 | 02 | Aide économique et financière bilatérale |  | 527 105 000 | 527 105 000 |  | 186 805 000 | 186 805 000 |
@@ -1266,7 +1266,7 @@ Solidarité prioritaire (ZSP) ;
 <!-- tableau id=p050-t255 pages=50 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 29 324 690 | 6 741 824 |  | 36 066 514 | 130 000 |
 | 02 | Affirmation de la dimension culturelle du développement | 78 863 772 | 35 855 000 | 69 168 351 | 183 887 123 | 170 000 |
@@ -1282,7 +1282,7 @@ Solidarité prioritaire (ZSP) ;
 <!-- tableau id=p050-t521 pages=50 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 29 324 690 | 6 741 824 |  | 36 066 514 | 130 000 |
 | 02 | Affirmation de la dimension culturelle du développement | 78 863 772 | 35 855 000 | 71 456 274 | 186 175 046 | 170 000 |
@@ -1303,7 +1303,7 @@ Solidarité prioritaire (ZSP) ;
 <!-- tableau id=p051-t255 pages=51 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 28 979 632 | 5 478 000 |  | 1 260 000 | 35 717 632 |  |
 | 02 | Affirmation de la dimension culturelle du développement | 60 720 030 | 33 258 000 | 2 000 000 | 81 863 400 | 177 841 430 | 165 600 |
@@ -1319,7 +1319,7 @@ Solidarité prioritaire (ZSP) ;
 <!-- tableau id=p051-t520 pages=51 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 28 979 632 | 5 478 000 |  | 1 260 000 | 35 717 632 |  |
 | 02 | Affirmation de la dimension culturelle du développement | 60 720 030 | 33 258 000 | 950 000 | 82 490 400 | 177 418 430 | 165 600 |
@@ -1369,7 +1369,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p053-t236 pages=53 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 36 066 514 | 36 066 514 |
 | 02 | Affirmation de la dimension culturelle du développement | 183 887 123 | 186 175 046 |
@@ -2044,7 +2044,7 @@ D’autre part, le ratio d'efficience deviendra pertinent lorsque les données r
 <!-- tableau id=p071-t221 pages=71 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 29 324 690 | 6 741 824 | 36 066 514 | 29 324 690 | 6 741 824 | 36 066 514 |
 | 02 | Affirmation de la dimension culturelle du développement | 78 863 772 | 105 023 351 | 183 887 123 | 78 863 772 | 107 311 274 | 186 175 046 |

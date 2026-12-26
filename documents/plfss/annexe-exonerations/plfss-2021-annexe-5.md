@@ -1293,7 +1293,7 @@ Sources : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQ
 <!-- tableau id=p040-t305 pages=40 -->
 Coût total des exemptions d’assiette*
 
-| En milliards d'euros n° de MESURES D'EXEMPTION D'ASSIETTE fiche I. Participation financière et actionnariat salarié | En milliards d'euros n° de MESURES D'EXEMPTION D'ASSIETTE fiche I. Participation financière et actionnariat salarié | Contributions › RDS pé › CSG/C FS C. s | 2019 › Assiette exemptée 22,21 | 2019 › Cotisations équivalentes › Brutes 2,22 | 2019 › Cotisations équivalentes › Nettes 1,24 | 2020 (p) › Assiette exemptée 23,54 | 2020 (p) › Cotisations équivalentes › Brutes 2,32 | 2020 (p) › Cotisations équivalentes › Nettes 1,29 | 2021 (p) › Assiette exemptée 21,65 | 2021 (p) › Cotisations équivalentes › Brutes 2,36 | 2021 (p) › Cotisations équivalentes › Nettes 1,29 |
+| En milliards d'euros n° de MESURES D'EXEMPTION D'ASSIETTE fiche I. Participation financière et actionnariat salarié | + | Contributions › RDS pé › CSG/C FS C. s | 2019 › Assiette exemptée 22,21 | 2019 › Cotisations équivalentes › Brutes 2,22 | 2019 › Cotisations équivalentes › Nettes 1,24 | 2020 (p) › Assiette exemptée 23,54 | 2020 (p) › Cotisations équivalentes › Brutes 2,32 | 2020 (p) › Cotisations équivalentes › Nettes 1,29 | 2021 (p) › Assiette exemptée 21,65 | 2021 (p) › Cotisations équivalentes › Brutes 2,36 | 2021 (p) › Cotisations équivalentes › Nettes 1,29 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 12105 Participation aux résultats de l'entreprise | x x x x x x x | 7,91 | 0,71 | 0,33 | 8,28 | 0,75 | 0,35 | 7,59 | 0,78 | 0,36 |
 |  | 12100 Intéressement |  | 10,29 | 1,17 | 0,66 | 10,76 | 1,22 | 0,69 | 9,87 | 1,26 | 0,70 |

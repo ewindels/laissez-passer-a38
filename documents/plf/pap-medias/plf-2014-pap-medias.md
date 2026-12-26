@@ -266,7 +266,7 @@ Indicateur 115-2.1 : Audience réelle
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 | Presse (LFI 2013 retraitée) | 265 401 634 | 258 076 014 |  | 265 401 634 | 258 076 014 |  |
 | 01 | Relations financières avec l’AFP | 119 621 014 | 123 001 014 |  | 119 621 014 | 123 001 014 |  |
@@ -697,7 +697,7 @@ S’agissant des aides directes, 96 % des aides devraient être attribuées en 2
 <!-- tableau id=p028-t254 pages=28 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Relations financières avec l’AFP | 123 001 014 |  | 123 001 014 |  |
 | 02 | Aides à la presse |  | 135 075 000 | 135 075 000 |  |
@@ -709,7 +709,7 @@ S’agissant des aides directes, 96 % des aides devraient être attribuées en 2
 <!-- tableau id=p028-t384 pages=28 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Relations financières avec l’AFP | 123 001 014 |  | 123 001 014 |  |
 | 02 | Aides à la presse |  | 135 075 000 | 135 075 000 |  |
@@ -726,7 +726,7 @@ S’agissant des aides directes, 96 % des aides devraient être attribuées en 2
 <!-- tableau id=p029-t255 pages=29 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Relations financières avec l’AFP | 119 621 014 | 0 | 119 621 014 |  |
 | 02 | Aides à la presse |  | 145 780 620 | 145 780 620 |  |
@@ -738,7 +738,7 @@ S’agissant des aides directes, 96 % des aides devraient être attribuées en 2
 <!-- tableau id=p029-t385 pages=29 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Relations financières avec l’AFP | 119 621 014 | 0 | 119 621 014 |  |
 | 02 | Aides à la presse |  | 145 780 620 | 145 780 620 |  |
@@ -778,7 +778,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p031-t342 pages=31 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 250 | 175 | 150 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -807,7 +807,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p032-t137 pages=32 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif | 1 | 1 | 1 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -827,7 +827,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Relations financières avec l’AFP |  | 123 001 014 | 123 001 014 |  | 123 001 014 | 123 001 014 |
 | 02 | Aides à la presse |  | 135 075 000 | 135 075 000 |  | 135 075 000 | 135 075 000 |
@@ -1571,7 +1571,7 @@ La valeur cible pour 2015 maintenue à un taux constant par rapport à 2013 refl
 <!-- tableau id=p057-t254 pages=57 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 195 753 141 | 63 962 000 | 30 788 608 | 14 998 651 | 305 502 400 |  |
 | 02 | Industries culturelles |  |  | 10 481 000 |  | 10 481 000 |  |
@@ -1583,7 +1583,7 @@ La valeur cible pour 2015 maintenue à un taux constant par rapport à 2013 refl
 <!-- tableau id=p057-t391 pages=57 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 195 753 141 | 10 168 100 | 30 788 608 | 14 998 651 | 251 708 500 |  |
 | 02 | Industries culturelles |  |  | 10 481 000 |  | 10 481 000 |  |
@@ -1600,7 +1600,7 @@ La valeur cible pour 2015 maintenue à un taux constant par rapport à 2013 refl
 <!-- tableau id=p058-t255 pages=58 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 210 258 292 | 6 811 900 | 30 636 478 | 247 706 670 |  |
 | 02 | Industries culturelles |  |  | 12 403 500 | 12 403 500 |  |
@@ -1612,7 +1612,7 @@ La valeur cible pour 2015 maintenue à un taux constant par rapport à 2013 refl
 <!-- tableau id=p058-t385 pages=58 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | 210 258 292 | 14 195 900 | 30 636 478 | 255 090 670 |  |
 | 02 | Industries culturelles |  |  | 12 403 500 | 12 403 500 |  |
@@ -1653,7 +1653,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p060-t221 pages=60 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture |  | 305 502 400 | 305 502 400 |  | 251 708 500 | 251 708 500 |
 | 02 | Industries culturelles |  | 10 481 000 | 10 481 000 |  | 10 481 000 | 10 481 000 |
@@ -2602,7 +2602,7 @@ La stagnation de la part moyenne des ressources propres au sein du chiffre d’a
 <!-- tableau id=p087-t254 pages=87 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 114 699 929 | 114 699 929 |  |
 | 03 | Soutien à l’expression radiophonique locale | 115 200 | 28 684 800 | 28 800 000 |  |
@@ -2614,7 +2614,7 @@ La stagnation de la part moyenne des ressources propres au sein du chiffre d’a
 <!-- tableau id=p087-t392 pages=87 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 114 699 929 | 114 699 929 |  |
 | 03 | Soutien à l’expression radiophonique locale | 115 200 | 28 684 800 | 28 800 000 |  |
@@ -2631,7 +2631,7 @@ La stagnation de la part moyenne des ressources propres au sein du chiffre d’a
 <!-- tableau id=p088-t255 pages=88 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 255 864 864 | 255 864 864 |  |
 | 03 | Soutien à l’expression radiophonique locale | 116 000 | 29 042 680 | 29 158 680 |  |
@@ -2643,7 +2643,7 @@ La stagnation de la part moyenne des ressources propres au sein du chiffre d’a
 <!-- tableau id=p088-t393 pages=88 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 255 864 864 | 255 864 864 |  |
 | 03 | Soutien à l’expression radiophonique locale | 116 000 | 29 042 680 | 29 158 680 |  |
@@ -2682,7 +2682,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p090-t342 pages=90 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
 | 920202 | Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique | ε | ε | ε |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -2708,7 +2708,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p091-t221 pages=91 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 114 699 929 | 114 699 929 |  | 114 699 929 | 114 699 929 |
 | 03 | Soutien à l’expression radiophonique locale |  | 28 800 000 | 28 800 000 |  | 28 800 000 | 28 800 000 |
@@ -3554,7 +3554,7 @@ Changement de méthode : Afin de mieux refléter la réalité et dans un souci d
 <!-- tableau id=p116-t254 pages=116 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur de la France (AEF) (libellé modifié) | 75 904 521 |  |
 | 02 | TV5 Monde (nouveau) | 76 233 306 |  |
@@ -3566,7 +3566,7 @@ Changement de méthode : Afin de mieux refléter la réalité et dans un souci d
 <!-- tableau id=p116-t392 pages=116 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur de la France (AEF) (libellé modifié) | 75 904 521 |  |
 | 02 | TV5 Monde (nouveau) | 76 233 306 |  |
@@ -3583,7 +3583,7 @@ Changement de méthode : Afin de mieux refléter la réalité et dans un souci d
 <!-- tableau id=p117-t255 pages=117 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 148 917 827 |  |
 | Total |  | 148 917 827 |  |
@@ -3594,7 +3594,7 @@ Changement de méthode : Afin de mieux refléter la réalité et dans un souci d
 <!-- tableau id=p117-t372 pages=117 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure | 148 917 827 |  |
 | Total |  | 148 917 827 |  |
@@ -3625,7 +3625,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Audiovisuel extérieur de la France (AEF) (libellé modifié) |  | 75 904 521 | 75 904 521 |  | 75 904 521 | 75 904 521 |
 | 02 | TV5 Monde |  | 76 233 306 | 76 233 306 |  | 76 233 306 | 76 233 306 |

@@ -1213,7 +1213,7 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- tableau id=p051-t188 pages=51 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
+| Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (en euros) |
 |  | Action extérieure de l'État |  | 2 716 558 139,16 |  |  | 112 915 311,15 |
@@ -1245,7 +1245,7 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t091 pages=52-54 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
+| Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | (en euros) |
 |  | Culture |  | 2 546 433 463,63 |  |  |  | 18 095 275,46 |
@@ -1334,7 +1334,7 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 55 -->
 
 <!-- tableau id=p055-t100 pages=55 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
 | --- | --- | --- | --- | --- |
 |  | Solidarité, insertion et égalité des chances | 12 811 797 779,56 |  | 13 950 375,37 |
 |  | - Lutte contre la pauvreté : revenu de |  |  |  |
@@ -1367,7 +1367,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- tableau id=p055-t531 pages=55 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État | 2 768 426 469,80 |  | 3 134 243,01 |
 | › | - Action de la France en Europe et dans le monde | 1 641 006 067,05 |  | 1 334 446,20 |
@@ -1384,7 +1384,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t091 pages=56-59 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agriculture, pêche, alimentation, forêt et affaires rurales |  |  | 3 838 809 643,91 |  | 1,49 |  | 3 180 826,50 |
 | - Économie et développement durable de l'agriculture, de la pêche et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 2 196 134 550,49 348 048 867,09 544 286 995,76 750 339 230,57 |  | 0,21 1,28 |  | 0,40 86 701,46 3 094 124,64 |  |
@@ -1555,7 +1555,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2012 sont
 4
 
 <!-- tableau id=p061-t479 pages=61 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) |
+| Désignation des budgets annexes | + | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens |  | 2 063 304 620,02 |  | 2 063 304 620,02 |  | 21 332 083,06 |  | 45 669 002,50 |
 | - Soutien aux prestations de l'aviation civile - Navigation aérienne - Transports aériens, surveillance et certification - Formation aéronautique augmentation du fonds de roulement |  | 1 375 400 292,90 510 830 313,42 60 737 908,64 95 004 022,00 21 332 083,06 |  |  |  | 21 332 083,06 |  | 11 102 267,56 25 942 063,58 4 864 285,36 3 760 386,00 |  |

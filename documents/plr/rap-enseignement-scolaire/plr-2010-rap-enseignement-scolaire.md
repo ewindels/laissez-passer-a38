@@ -633,7 +633,7 @@ Apprendre Réfléchir Lire Ensemble pour Réussir qui concerne les académies de
 <!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 Enseignement scolaire public du premier degré 27 -->
 
 <!-- tableau id=p027-t154 pages=27 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de |  |  |  |
 | › la scolarité primaire |  |  |  |  |  |
@@ -743,7 +743,7 @@ Apprendre Réfléchir Lire Ensemble pour Réussir qui concerne les académies de
 <!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 4 313 372 690 | 5 067 437 |  | 51 200 | 4 318 491 327 | 4 318 491 327 |
 | + |  | Consommation 2009 | 4 436 983 967 | 4 897 000 | 14 149 | 109 217 |  | 4 442 004 333 |
@@ -768,7 +768,7 @@ Apprendre Réfléchir Lire Ensemble pour Réussir qui concerne les académies de
 <!-- tableau id=p030-t534 pages=30 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 4 313 372 690 | 5 067 437 |  | 51 200 | 4 318 491 327 | 4 318 491 327 |
 | + |  | Consommation 2009 | 4 436 983 967 | 4 728 405 | 14 149 | 115 267 |  | 4 441 841 788 |
@@ -798,7 +798,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p031-t377 pages=31 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 607 145 525 |
 | 02 | Enseignement élémentaire | 8 873 938 321 |
@@ -919,7 +919,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p035-t236 pages=35 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 606 118 098 | 4 606 157 306 | 5 559 722 898 | 4 607 145 525 | 5 569 078 669 |
 | 02 | Enseignement élémentaire | 8 873 392 110 | 8 873 524 229 | 10 723 031 902 | 8 873 938 321 | 10 739 594 641 |
@@ -1505,7 +1505,7 @@ Les enseignants du premier degré affectés en services déconcentrés sont, in 
 <!-- tableau id=p050-t662 pages=50 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 84 906 | 84 049 |
 | 02 | Enseignement élémentaire | 162 942 | 163 358 |
@@ -2510,7 +2510,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p080-t255 pages=80 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2009 | 10 095 706 340 | 3 595 096 |  | 67 733 874 | 10 167 035 310 | 10 167 035 310 |
 | + |  | Consommation 2009 | 10 071 989 671 | 8 020 416 | 234 651 | 65 592 929 |  | 10 145 837 667 |
@@ -2550,7 +2550,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p081-t254 pages=81 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2009 | 10 095 706 340 | 3 595 096 |  | 67 733 874 | 10 167 035 310 | 10 167 035 310 |
 | + |  | Consommation 2009 | 10 071 989 671 | 5 938 711 | 520 927 | 65 658 930 |  | 10 144 108 239 |
@@ -2592,7 +2592,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p082-t377 pages=82 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement en collège | 10 305 877 050 |
 | 02 | Enseignement général et technologique en lycée | 7 791 932 879 |
@@ -2752,7 +2752,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p086-t342 pages=86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 | 30 | 30 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2766,7 +2766,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p086-t518 pages=86-87 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 255 | 350 | 265 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2799,7 +2799,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 297 987 930 | 10 298 179 825 | 12 992 798 923 | 10 305 877 050 | 13 024 889 205 |
 | 02 | Enseignement général et technologique en lycée | 7 785 099 160 | 7 785 173 076 | 9 767 050 868 | 7 791 932 879 | 9 791 482 380 |
@@ -3755,7 +3755,7 @@ Les enseignants du second degré, personnels de direction et non enseignants aff
 <!-- tableau id=p114-t387 pages=114 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 163 707 | 165 347 |
 | 02 | Enseignement général et technologique en lycée | 99 795 | 96 684 |
@@ -5069,7 +5069,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p148-t255 pages=148 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2009 | 954 614 113 | 27 971 672 |  | 1 392 780 281 | 2 375 366 066 | 2 375 366 066 |
 | + |  | Consommation 2009 | 839 744 764 | 40 576 555 |  | 1 381 559 195 |  | 2 261 880 514 |
@@ -5090,7 +5090,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p148-t488 pages=148 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2009 | 954 614 113 | 27 971 672 |  | 1 392 780 281 | 2 375 366 066 | 2 375 366 066 |
 | + |  | Consommation 2009 | 839 744 764 | 28 685 874 |  | 1 393 592 724 |  | 2 262 023 362 |
@@ -5116,7 +5116,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p149-t377 pages=149 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 266 583 411 |
 | 02 | Santé scolaire | 465 529 751 |
@@ -5273,7 +5273,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p153-t342 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 230 | 240 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5288,7 +5288,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p153-t510 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 860 | 830 | 870 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -5309,7 +5309,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p154-t236 pages=154 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 243 157 623 | 2 242 193 527 | 2 346 545 177 | 2 266 583 411 | 2 374 184 873 |
 | 02 | Santé scolaire | 463 686 811 | 463 720 798 | 481 313 559 | 465 529 751 | 483 923 461 |
@@ -5689,7 +5689,7 @@ Les personnels de ce programme affectés en services déconcentrés sont, in fin
 <!-- tableau id=p167-t493 pages=167 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 11 836 | 12 396 |
 | 02 | Santé scolaire | 9 088 | 8 558 |
@@ -6713,7 +6713,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p196-t255 pages=196 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 426 968 362 |  |  | 426 968 362 | 426 968 362 |
 | + |  | Consommation 2009 | 375 408 814 |  |  |  | 375 408 814 |
@@ -6751,7 +6751,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p197-t254 pages=197 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 426 968 362 |  |  | 426 968 362 | 426 968 362 |
 | + |  | Consommation 2009 | 375 408 814 |  |  |  | 375 408 814 |
@@ -6791,7 +6791,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p198-t377 pages=198 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 387 191 156 |
 | 02 | Enseignement élémentaire | 1 143 476 738 |
@@ -6912,7 +6912,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p202-t236 pages=202 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 387 085 948 | 387 085 948 | 441 991 404 | 387 191 156 | 441 918 183 |
 | 02 | Enseignement élémentaire | 1 140 860 566 | 1 140 852 459 | 1 304 175 710 | 1 143 476 738 | 1 306 343 721 |
@@ -7723,7 +7723,7 @@ Les enseignants affectés en services déconcentrés sont, in fine, affectés da
 <!-- tableau id=p223-t531 pages=223 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 11 022 | 9 435 |
 | 02 | Enseignement élémentaire | 27 777 | 28 157 |
@@ -8764,7 +8764,7 @@ Consommations sur le titre 4 : -52231
 <!-- tableau id=p255-t254 pages=255 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2010 | 354 491 843 | 626 628 |  | 59 067 100 |  | 414 185 571 | 414 185 571 |
 | + |  | Consommation 2010 | 380 567 814 | 792 435 |  | 74 016 953 |  | 455 377 202 |  |
@@ -8805,7 +8805,7 @@ Consommations sur le titre 4 : 1278
 <!-- tableau id=p256-t255 pages=256 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2009 | 349 226 065 | 984 218 |  | 58 980 400 | 409 190 683 | 409 190 683 |
 | + |  | Consommation 2009 | 360 998 797 | 1 195 969 | 84 254 | 118 887 765 |  | 481 166 785 |
@@ -8839,7 +8839,7 @@ Consommations sur le titre 4 : 1278
 <!-- tableau id=p257-t254 pages=257 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2009 | 349 226 065 | 984 218 |  | 58 980 400 | 409 190 683 | 409 190 683 |
 | + |  | Consommation 2009 | 360 998 797 | 680 420 | 0 | 101 170 625 |  | 462 849 842 |
@@ -8875,7 +8875,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p258-t377 pages=258 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 556 192 776 |
 | 02 | Évaluation et contrôle | 88 717 433 |
@@ -9112,7 +9112,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p264-t236 pages=264 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 440 582 831 | 455 377 202 | 26 909 735 | 556 192 776 | 26 909 735 |
 | 02 | Évaluation et contrôle | 78 897 072 | 88 955 409 | 0 | 88 717 433 | 0 |
@@ -9749,7 +9749,7 @@ Dans la rubrique "Autres" figurent les emplois de l'école supérieure de l'édu
 <!-- tableau id=p279-t535 pages=279 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 6 142 | 6 932 |
 | 02 | Évaluation et contrôle | 1 203 | 1 113 |
@@ -11964,7 +11964,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p335-t255 pages=335 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2009 | 594 292 056 | 1 730 000 | 38 988 000 | 635 010 056 | 635 010 056 |
 | + |  | Consommation 2009 | 593 366 826 | 11 192 595 | 37 466 713 |  | 642 026 134 |
@@ -11985,7 +11985,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p335-t493 pages=335 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2009 | 594 292 056 | 1 730 000 | 37 988 000 | 634 010 056 | 634 010 056 |
 | + |  | Consommation 2009 | 593 366 826 | 5 269 168 | 42 626 564 |  | 641 262 558 |
@@ -12011,7 +12011,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2011 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p336-t377 pages=336 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 735 044 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 546 289 927 |
@@ -12151,7 +12151,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p340-t342 pages=340 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 230 | 240 |
 |  | Impôt sur le revenu |  |  |  |
@@ -12173,7 +12173,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p341-t236 pages=341 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 639 683 849 | 639 775 560 | 598 469 911 | 638 735 044 | 597 077 019 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 531 591 648 | 545 722 753 | 559 596 290 | 546 289 927 | 559 820 143 |
@@ -12477,7 +12477,7 @@ Les agents rémunérés sur le programme 143 sont affectés dans des établissem
 <!-- tableau id=p350-t654 pages=350 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 10 293 | 10 119 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 4 797 | 4 778 |
@@ -13107,7 +13107,7 @@ En 2010, les crédits affectés aux bourses d'études et aides financières dive
 <!-- /tableau -->
 
 <!-- tableau id=p367-t456 pages=367 -->
-| BCS secondaire 143 03 40 | BCS secondaire 143 03 40 | Nombre de bénéficiaires | Nombre de parts* | Nombre moyen de parts par élève | Montant unitaire de la part | Montant moyen par boursier | Total en Euros | Observations |
+| BCS secondaire 143 03 40 | + | Nombre de bénéficiaires | Nombre de parts* | Nombre moyen de parts par élève | Montant unitaire de la part | Montant moyen par boursier | Total en Euros | Observations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bourse |  | 51 305 | 495 418 | 9,66 | 43,08 | 416 | 21 342 607 | * Les bourses sur critères sociaux sont attribuées en fonction des ressources et des charges des familles. Leur montant est exprimé en parts unitaires. |
 | Prime d'équipement |  | 19 442 |  |  | 341,71 |  | 6 643 526 | Attribuée aux élèves en classe de 4ème, CAPA, seconde professionnelle, 1ères bac techno et BTA. |
@@ -13138,7 +13138,7 @@ L’écart entre AE et CP (0,083 M€) est dû aux dossiers qui n’ont pas pu �
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 369 -->
 
 <!-- tableau id=p369-t113 pages=369 -->
-| FSL et handicap 143 03 41 | FSL et handicap 143 03 41 | Nombre de bénéficiaires | Nombre d' AVS | Coût moyen | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à des situations sociales difficiles |
+| FSL et handicap 143 03 41 | + | Nombre de bénéficiaires | Nombre d' AVS | Coût moyen | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à des situations sociales difficiles |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fonds social lycéen |  | 6 520 |  | 128,00 | 834 560,00 | que peuvent connaître les lycéens et leur famille pour assumer les dépenses de scolarité et de vie scolaire. |
 | Handicap | Matériel pédagogique | 80 |  | 790,00 | 63 200,00 | Nombre d'élèves recensés pour lesquels il y a eu une notification de la MDPH (aide technique). Le montant moyen est calculé à partir du coût moyen constaté à l'Education Nationale à prestation égale. |
@@ -13656,7 +13656,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p385-t254 pages=385 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Création, extension et revitalisation d’internats d’excellence (nouveau) | 520 860 | 38 875 014 | 259 505 273 | 298 901 147 |  |
 | 02 | Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) |  |  | 200 000 000 | 200 000 000 |  |
@@ -13672,7 +13672,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p385-t469 pages=385 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Création, extension et revitalisation d’internats d’excellence (nouveau) | 518 954 | 35 674 898 | 258 222 393 | 294 416 245 |  |
 | 02 | Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) |  |  | 200 000 000 | 200 000 000 |  |
@@ -13760,7 +13760,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p388-t236 pages=388 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Création, extension et revitalisation d’internats d’excellence (nouveau) | 298 901 147 | 294 416 245 | 294 416 245 |  |  |
 | 02 | Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) | 200 000 000 | 200 000 000 | 200 000 000 |  |  |
@@ -13935,7 +13935,7 @@ L’analyse de la performance de ce nouveau dispositif est prévue sur la base d
 <!-- tableau id=p394-t221 pages=394 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Création, extension et revitalisation d’internats d’excellence (nouveau) |  | 298 901 147 | 298 901 147 |  | 294 416 245 | 294 416 245 |
 | 02 | Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |

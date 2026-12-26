@@ -1913,7 +1913,7 @@ en loi de finances initiale pour la SCSP des opérateurs est en moyenne 5,9 % pl
 <!-- tableau id=p077-t272 pages=77 -->
 Tableau n° 22 : évolution des SCSP (en M€)
 
-| Opérateur | Opérateur | COP | LFI | Versées |
+| Opérateur | + | COP | LFI | Versées |
 | --- | --- | --- | --- | --- |
 |  | ISAE | 40,0 | 42,6 | 44,3 |
 |  | École polytechnique | 98,3 | 103,9 | 107,2 |

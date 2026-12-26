@@ -2558,7 +2558,7 @@ Tableau 32 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p082-t440 pages=82 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
+| Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | En | 37,5 | 38 | 38,5 | 39 | 39,5 | 40 | 40,25 | 40,5 | 40,75 | 41 | 41,25 | 41,25 | 41,5 | 41,5 | 41,5 |
 | Durée | annuités |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5006,7 +5006,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p157-t106 pages=157 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2022
 
-| Année | Année | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
+| Année | + | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2000 (en € |  | 1 116 € | 943 € | 1 012 € |  | 975 € | 1 171 € |  |
 | › 1 470 € |  |  |  |  |  |  |  |  |  |
@@ -5102,7 +5102,7 @@ Les différences de montant de pension entre les versants de la fonction publiqu
 <!-- tableau id=p159-t472 pages=159 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2022
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
+| En années | + | Fonctionnaires civils de l’État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Services |  | 25 ans et 2 mois |  | 27 ans et 3 |  | 30 ans et 4 |  | 28 ans et 4 | n.d. |  |
 | › 35 ans et 0 mois |  |  |  |  |  |  |  |  |  |  |  |
@@ -6691,7 +6691,7 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 <!-- tableau id=p209-t140 pages=209 -->
 l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2022
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Droit direct | 27 | 110 | 386 | 1 156 | 4 377 | 24 589 | 138 953 | 261 977 | 322 710 | 263 847 | 161 397 | 93 007 | 39 117 | 13 976 | 1 325 629 |
 | › | Hommes | 10 | 44 | 144 | 397 | 1 114 | 9 985 | 53 022 | 105 646 | 130 621 | 108 584 | 62 161 | 35 530 | 13 012 | 3 509 | 523 779 |
@@ -7992,7 +7992,7 @@ Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaqu
 <!-- tableau id=p239-t150 pages=239 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2022
 
-| Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne | Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne | Pensions civiles de la FPE hors La Poste et Orange 46 857 4 715 › 19,7 21 779 › 7,9 431 | Ensemble des pensions civiles de la FPE 56 721 5 005 › 20,0 25 242 › 7,9 551 | Pensions militaires de la FPE 13 504 1 › 17,4 437 › 6,5 10 706 | Pensions de la FPT (CNRACL) (1) 48 823 1 236 36,7 22 127 7,4 502 | Pensions de la FPH (CNRACL) (1) 26 441 641 › 36,2 17 254 › 7,7 136 |
+| Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne | + | Pensions civiles de la FPE hors La Poste et Orange 46 857 4 715 › 19,7 21 779 › 7,9 431 | Ensemble des pensions civiles de la FPE 56 721 5 005 › 20,0 25 242 › 7,9 551 | Pensions militaires de la FPE 13 504 1 › 17,4 437 › 6,5 10 706 | Pensions de la FPT (CNRACL) (1) 48 823 1 236 36,7 22 127 7,4 502 | Pensions de la FPH (CNRACL) (1) 26 441 641 › 36,2 17 254 › 7,7 136 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 3,7 | 3,7 | 13,3 | 3,5 | 3,1 |
 | › bonifications pour services aériens ou sous-marins (SASM) bonifications pour enseignement technique | bénéficiaires | 168 | 177 | 7 860 | 229 | 6 |

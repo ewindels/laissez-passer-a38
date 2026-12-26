@@ -194,7 +194,7 @@ La création d’un programme spécifique pour la présidence française du G20 
 <!-- tableau id=p010-t150 pages=10 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 1 801 415 033 | 1 814 420 116 | 1 813 816 704 | 1 815 849 164 | 1 813 599 231 | 1 817 199 231 |
 | 185 | Diplomatie culturelle et d’influence | 757 616 526 | 757 616 526 | 751 289 252 | 751 289 252 | 745 174 252 | 745 174 252 |
@@ -312,7 +312,7 @@ Indicateur 332-1.1 : Niveau de satisfaction des personnes participant aux réuni
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14-15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 1 732 259 877 | 1 801 415 033 | 3 220 000 | 1 702 066 858 | 1 814 420 116 | 3 220 000 |
 | › 01 | Coordination de l’action diplomatique | 92 038 145 | 81 932 327 | 100 000 | 90 615 845 | 81 932 328 | 100 000 |
@@ -469,7 +469,7 @@ D’une part, les moyens du programme 105 sont consacrés au fonctionnement du r
 <!-- tableau id=p022-t254 pages=22 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 615 580 | 19 794 077 |  | 2 522 670 | 81 932 327 | 100 000 |
 | 02 | Action européenne | 3 959 319 | 254 875 |  | 41 270 209 | 45 484 403 |  |
@@ -485,7 +485,7 @@ D’une part, les moyens du programme 105 sont consacrés au fonctionnement du r
 <!-- tableau id=p022-t450 pages=22 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 615 580 | 19 794 078 |  | 2 522 670 | 81 932 328 | 100 000 |
 | 02 | Action européenne | 3 959 319 | 254 875 |  | 45 420 209 | 49 634 403 |  |
@@ -506,7 +506,7 @@ D’une part, les moyens du programme 105 sont consacrés au fonctionnement du r
 <!-- tableau id=p023-t255 pages=23 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 896 099 | 29 390 355 |  | 2 751 691 | 92 038 145 | 150 000 |
 | 02 | Action européenne | 3 874 255 | 819 924 |  | 51 826 475 | 56 520 654 |  |
@@ -523,7 +523,7 @@ D’une part, les moyens du programme 105 sont consacrés au fonctionnement du r
 <!-- tableau id=p023-t463 pages=23 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 896 099 | 27 963 600 |  | 2 756 146 | 90 615 845 | 150 000 |
 | 02 | Action européenne | 3 874 255 | 821 259 |  | 43 294 599 | 47 990 113 |  |
@@ -572,7 +572,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 81 932 327 | 81 932 328 |
 | 02 | Action européenne | 45 484 403 | 49 634 403 |
@@ -1413,7 +1413,7 @@ Les projets Immobiliers : rénovation de la façade de l’ambassade au Royaume 
 <!-- tableau id=p050-t221 pages=50 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 615 580 | 22 316 747 | 81 932 327 | 59 615 580 | 22 316 748 | 81 932 328 |
 | 02 | Action européenne | 3 959 319 | 41 525 084 | 45 484 403 | 3 959 319 | 45 675 084 | 49 634 403 |
@@ -1645,7 +1645,7 @@ Remarque : les personnels relevant des catégories LOLF « CDD et volontaires in
 <!-- tableau id=p054-t631 pages=54 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 951 |
 | 02 | Action européenne | 29 |
@@ -3115,7 +3115,7 @@ La mise en place de l’EPIC Campus France (cf. volet opérateurs), qui reprendr
 <!-- tableau id=p093-t254 pages=93 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 47 881 056 | 1 501 026 | 49 382 082 | 920 000 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) |  | 39 521 277 | 39 800 294 | 79 321 571 |  |
@@ -3131,7 +3131,7 @@ La mise en place de l’EPIC Campus France (cf. volet opérateurs), qui reprendr
 <!-- tableau id=p093-t475 pages=93 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 47 881 056 | 1 501 026 | 49 382 082 | 920 000 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) |  | 39 521 277 | 39 800 294 | 79 321 571 |  |
@@ -3152,7 +3152,7 @@ La mise en place de l’EPIC Campus France (cf. volet opérateurs), qui reprendr
 <!-- tableau id=p094-t255 pages=94 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 44 354 091 | 1 580 027 | 45 934 118 | 1 302 000 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) |  | 25 467 678 | 60 635 108 | 86 102 786 |  |
@@ -3168,7 +3168,7 @@ La mise en place de l’EPIC Campus France (cf. volet opérateurs), qui reprendr
 <!-- tableau id=p094-t475 pages=94 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 44 354 091 | 1 580 027 | 45 934 118 | 1 302 000 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) |  | 25 467 678 | 61 435 614 | 86 903 292 |  |
@@ -3214,7 +3214,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p096-t236 pages=96 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Animation du réseau | 49 382 082 | 49 382 082 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) | 79 321 571 | 79 321 571 |
@@ -3814,7 +3814,7 @@ Les bourses et financements engagés pour la prise en charge des élèves ont é
 <!-- tableau id=p111-t221 pages=111 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 49 382 082 | 49 382 082 |  | 49 382 082 | 49 382 082 |
 | 02 | Coopération culturelle et promotion du français (libellé modifié) |  | 79 321 571 | 79 321 571 |  | 79 321 571 | 79 321 571 |
@@ -3934,7 +3934,7 @@ Les 760 ETPT de la rubrique « Autres » correspondent aux agents de la catégor
 <!-- tableau id=p113-t541 pages=113 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" (nouveau) | 1 182 |
 | Total |  | 1 182 |
@@ -5508,7 +5508,7 @@ Parallèlement, les postes consulaires restent en première ligne en matière de
 <!-- tableau id=p162-t254 pages=162 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 151 213 737 | 13 479 751 | 19 800 000 | 184 493 488 | 57 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 119 000 000 | 119 000 000 |  |
@@ -5521,7 +5521,7 @@ Parallèlement, les postes consulaires restent en première ligne en matière de
 <!-- tableau id=p162-t413 pages=162 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 151 213 737 | 13 479 751 | 19 800 000 | 184 493 488 | 57 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 119 000 000 | 119 000 000 |  |
@@ -5539,7 +5539,7 @@ Parallèlement, les postes consulaires restent en première ligne en matière de
 <!-- tableau id=p163-t255 pages=163 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 150 495 245 | 12 060 000 | 19 168 200 | 181 723 445 | 120 000 |
 | 02 | Accès des élèves français au réseau AEFE | 0 |  | 105 291 223 | 105 291 223 |  |
@@ -5552,7 +5552,7 @@ Parallèlement, les postes consulaires restent en première ligne en matière de
 <!-- tableau id=p163-t413 pages=163 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 150 495 245 | 12 060 000 | 19 168 200 | 181 723 445 | 120 000 |
 | 02 | Accès des élèves français au réseau AEFE | 0 |  | 105 489 006 | 105 489 006 |  |
@@ -5594,7 +5594,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p165-t236 pages=165 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 184 493 488 | 184 493 488 |
 | 02 | Accès des élèves français au réseau AEFE | 119 000 000 | 119 000 000 |
@@ -5791,7 +5791,7 @@ Précisions méthodologiques
 <!-- tableau id=p173-t221 pages=173 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 151 213 737 | 33 279 751 | 184 493 488 | 151 213 737 | 33 279 751 | 184 493 488 |
 | 02 | Accès des élèves français au réseau AEFE |  | 119 000 000 | 119 000 000 |  | 119 000 000 | 119 000 000 |
@@ -5900,7 +5900,7 @@ Remarque : les personnels relevant de la catégorie « CDD et volontaires intern
 <!-- tableau id=p175-t436 pages=175 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 556 |
 | 03 | Instruction des demandes de visa | 822 |
@@ -6142,7 +6142,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p181-t608 pages=181-182 -->
 SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANCAIS
 
-| Activité | Activité | Unité | Volume | Dotation 2011 › AE=CP Titre 3 |
+| Activité | + | Unité | Volume | Dotation 2011 › AE=CP Titre 3 |
 | --- | --- | --- | --- | --- |
 | Assemblée des Français de l’étranger |  |  |  | 3.410.000 |
 | Préparation des élections de 2012 |  |  |  | 598.000 |
@@ -6590,7 +6590,7 @@ Il revient notamment au secrétariat général de la présidence française du G
 <!-- tableau id=p197-t254 pages=197 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 | 20 000 000 |  |
 |  | (nouveau) |  |  |
@@ -6610,7 +6610,7 @@ Il revient notamment au secrétariat général de la présidence française du G
 <!-- tableau id=p197-t523 pages=197 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 | 17 000 000 |  |
 |  | (nouveau) |  |  |
@@ -6650,7 +6650,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p199-t236 pages=199 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 (nouveau) | 20 000 000 | 17 000 000 |
 | 02 | Organisation du sommet du G20 (nouveau) | 25 000 000 | 10 000 000 |
@@ -6792,7 +6792,7 @@ La mesure de la fréquentation des sites permet de refléter l’impact de la pr
 <!-- tableau id=p203-t221 pages=203 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Organisation du sommet du G8 |  | 20 000 000 | 20 000 000 |  | 17 000 000 | 17 000 000 |
 | 02 | Organisation du sommet du G20 |  | 25 000 000 | 25 000 000 |  | 10 000 000 | 10 000 000 |

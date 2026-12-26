@@ -180,7 +180,7 @@ La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la Nation et son armée | 113 431 921 | 52 476 000 | 53 000 | 117 431 921 | 41 750 000 | 53 000 |
 | › 01 | Journée défense et citoyenneté | 89 891 695 | 29 776 000 |  | 93 891 695 | 19 050 000 |  |
@@ -352,7 +352,7 @@ La prévision actualisée 2014 a été révisée à la baisse (-1€ par rapport
 <!-- tableau id=p018-t254 pages=18 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | 29 746 000 | 30 000 | 29 776 000 |  |
 | 02 | Politique de mémoire | 9 400 000 | 13 300 000 | 22 700 000 | 53 000 |
@@ -364,7 +364,7 @@ La prévision actualisée 2014 a été révisée à la baisse (-1€ par rapport
 <!-- tableau id=p018-t384 pages=18 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | 19 020 000 | 30 000 | 19 050 000 |  |
 | 02 | Politique de mémoire | 9 400 000 | 13 300 000 | 22 700 000 | 53 000 |
@@ -381,7 +381,7 @@ La prévision actualisée 2014 a été révisée à la baisse (-1€ par rapport
 <!-- tableau id=p019-t255 pages=19 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | 75 149 340 | 14 712 355 | 0 | 30 000 | 89 891 695 |  |
 | 02 | Politique de mémoire |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 106 000 |
@@ -393,7 +393,7 @@ La prévision actualisée 2014 a été révisée à la baisse (-1€ par rapport
 <!-- tableau id=p019-t385 pages=19 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | 75 149 340 | 18 712 355 | 0 | 30 000 | 93 891 695 |  |
 | 02 | Politique de mémoire |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 106 000 |
@@ -434,7 +434,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p021-t221 pages=21 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté |  | 29 776 000 | 29 776 000 |  | 19 050 000 | 19 050 000 |
 | 02 | Politique de mémoire |  | 22 700 000 | 22 700 000 |  | 22 700 000 | 22 700 000 |
@@ -1155,7 +1155,7 @@ La prévision actualisée 2014 du coût de la journée d’un pensionnaire de l�
 <!-- tableau id=p040-t254 pages=40 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 080 250 000 |  | 2 080 250 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 1 295 550 000 |  | 1 295 550 000 |  |
@@ -1184,7 +1184,7 @@ La prévision actualisée 2014 du coût de la journée d’un pensionnaire de l�
 <!-- tableau id=p041-t254 pages=41 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 080 250 000 |  | 2 080 250 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 1 295 550 000 |  | 1 295 550 000 |  |
@@ -1215,7 +1215,7 @@ La prévision actualisée 2014 du coût de la journée d’un pensionnaire de l�
 <!-- tableau id=p042-t255 pages=42 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 230 384 700 |  | 2 230 384 700 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 422 444 700 |  | 1 422 444 700 |  |
@@ -1245,7 +1245,7 @@ La prévision actualisée 2014 du coût de la journée d’un pensionnaire de l�
 <!-- tableau id=p043-t254 pages=43 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 230 384 700 |  | 2 230 384 700 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 422 444 700 |  | 1 422 444 700 |  |
@@ -1305,7 +1305,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p045-t398 pages=45-46 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant | 370 | 425 | 460 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1365,7 +1365,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p047-t221 pages=47 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 080 250 000 | 2 080 250 000 |  | 2 080 250 000 | 2 080 250 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 1 295 550 000 | 1 295 550 000 |  | 1 295 550 000 | 1 295 550 000 |
@@ -2697,7 +2697,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p086-t342 pages=86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération de la retraite du combattant, des pensions militaires d’invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l’allocation de reconnaissance servie aux anciens membres des formations supplétives de l’armée française en | 200 | 200 | 200 |
 |  | Algérie (harkis) et à leurs veuves |  |  |  |
@@ -2720,7 +2720,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p087-t221 pages=87 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 666 024 | 44 080 895 | 45 746 919 | 1 666 024 | 44 385 395 | 46 051 419 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 54 504 130 | 54 504 130 |  | 54 504 130 | 54 504 130 |
@@ -2862,7 +2862,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p089-t565 pages=89 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 24 |
 | Total |  | 24 |

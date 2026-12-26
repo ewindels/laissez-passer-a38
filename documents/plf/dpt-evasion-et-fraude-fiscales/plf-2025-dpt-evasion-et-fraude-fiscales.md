@@ -1449,7 +1449,7 @@ A - RÉSULTATS DU CONTRÔLE FISCAL
 <!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p070-t114 pages=70 -->
-| Impôts directs : | Impôts directs : |  |  |  |  |  |  |  |  |  |  |  |
+| Impôts directs : | + |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | – impôt sur les sociétés 1 |  | 4 | 4 256 | 3 343 | 3 425 | 3156 | 2 485 | 1274 | 2 210 | 2 521 | 2 223 | -11,8 % |
 | – impôt sur le revenu 1 |  | 5 | 518 | 493 | 492 | 502 | 437 | 239 | 450 | 503 | 506 | 0,6 % |

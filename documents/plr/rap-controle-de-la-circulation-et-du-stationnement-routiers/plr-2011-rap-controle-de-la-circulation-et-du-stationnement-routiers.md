@@ -247,7 +247,7 @@ Périmètre du CAS
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
 <!-- tableau id=p009-t226 pages=9 -->
-| Section / Programme | Section / Programme | Recettes | Crédits › Autorisations d’engagement Crédits de paiement | Solde |
+| Section / Programme | + | Recettes | Crédits › Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 |  | Section : Contrôle automatisé | 172 000 000 | 172 000 000 | 0 |
 |  | Radars |  | 156 000 000 |  |
@@ -268,7 +268,7 @@ Périmètre du CAS
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p009-t558 pages=9 -->
-| Section / Programme | Section / Programme | Recettes constatées | Crédits consommés › Autorisations d’engagement Crédits de paiement | Solde |
+| Section / Programme | + | Recettes constatées | Crédits consommés › Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 |  | Section : Contrôle automatisé | 198 000 000 | 240 816 074 | -42 816 074 |
 |  | Radars |  | 163 060 675 |  |
@@ -540,7 +540,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | Prévision LFI 2010 | 62 640 000 | 47 880 000 | 110 520 000 | 110 520 000 |
 | + |  | Consommation 2010 | 66 264 452 | 42 440 554 |  | 108 705 006 |
@@ -557,7 +557,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t441 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | Prévision LFI 2010 | 62 640 000 | 47 880 000 | 110 520 000 | 110 520 000 |
 | + |  | Consommation 2010 | 68 542 032 | 28 900 623 |  | 97 442 655 |
@@ -643,7 +643,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 86 479 989 | 132 015 706 | 132 015 706 |  |  |
 | 02 | Centre National de Traitement | 74 642 726 | 94 367 786 | 94 367 786 |  |  |
@@ -905,7 +905,7 @@ Cet amendement avait été imputé dans un premier temps intégralement sur l’
 - Action 03 : - 1,05 M€ soit une baisse de 21 % des crédits.
 
 <!-- tableau id=p028-t603 pages=28 -->
-| en M€ | en M€ | PLF 2011 | Amendement 30 M€ | LFI 2011 - (Présentation PAP) | Correction sur Amendement - 30 M€ | LFI 2011 |
+| en M€ | + | PLF 2011 | Amendement 30 M€ | LFI 2011 - (Présentation PAP) | Correction sur Amendement - 30 M€ | LFI 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 | AE | 105,65 | -30,00 | 75,65 | 10,05 | 85,70 |
 | › | CP | 105,65 | -30,00 | 75,65 | 10,05 | 85,70 |
@@ -941,7 +941,7 @@ En outre le programme a fait l’objet de deux ouvertures en loi de finances rec
 <!-- tableau id=p029-t367 pages=29 -->
 In fine, les crédits ouverts en 2011 sur le programme s’élèvent à 191,87 M€ en AE et 322,23 M€ en CP, répartis par action selon le tableau ci-dessous.
 
-| en M€ | en M€ | LFI 2011 | Reports | LFR | Crédits ouverts |
+| en M€ | + | LFI 2011 | Reports | LFR | Crédits ouverts |
 | --- | --- | --- | --- | --- | --- |
 | Action 1 | AE | 85,70 | 9,86 | 26,00 | 121,56 |
 | › | CP | 85,70 | 109,37 | 26,00 | 221,07 |
@@ -2007,7 +2007,7 @@ MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-ME
 <!-- tableau id=p050-t255 pages=50 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
@@ -2022,7 +2022,7 @@ MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-ME
 <!-- tableau id=p050-t395 pages=50 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
@@ -2089,7 +2089,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p053-t236 pages=53 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 15 379 200 | 12 393 234 | 12 393 234 |  |  |
 | Total |  | 15 379 200 | 12 393 234 | 12 393 234 |  |  |
@@ -2387,7 +2387,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p066-t236 pages=66 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique (nouveau) | 21 220 455 | 21 220 455 | 21 220 455 |  |  |
 | Total |  | 21 220 455 | 21 220 455 | 21 220 455 |  |  |
@@ -2690,7 +2690,7 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- tableau id=p075-t254 pages=75 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2708,7 +2708,7 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- tableau id=p075-t461 pages=75 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2776,7 +2776,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p078-t236 pages=78 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 60 000 000 | 59 632 996 | 59 632 996 |  |  |
 | Total |  | 60 000 000 | 59 632 996 | 59 632 996 |  |  |
@@ -3168,7 +3168,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p092-t236 pages=92 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État (nouveau) | 362 183 391 | 362 183 391 | 362 183 391 |  |  |
 | Total |  | 362 183 391 | 362 183 391 | 362 183 391 |  |  |

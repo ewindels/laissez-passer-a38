@@ -396,7 +396,7 @@ OBJECTIF DPT-2408 : Protéger les ressources naturelles
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p017-t215 pages=17-18 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 730206 | Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés Bénéficiaires 2021 : 8000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1995 - Dernière modification : 2012 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-a 3ème alinéa | 223 | 246 | 258 |
 | 800220 | Tarif réduit (remboursement) pour les carburants utilisés par les taxis Bénéficiaires 2021 : 27929 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1982 - Dernière modification : 2007 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des douanes : 265 sexies (abrogé) - CIBS L. 312-48 et L. 312-52 | 46 | 45 | 45 |

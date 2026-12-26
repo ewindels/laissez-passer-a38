@@ -160,7 +160,7 @@ Ce programme est doté de 290 M€ en autorisations d’engagement et de 598 M�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Autorisations d’engagement › FDC et ADP attendus en 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 | Crédits de paiement › FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 315 | Programme exceptionnel d’investissement public |  |  |  |  | 1 454 000 000 |  |
 | › 01 | Infrastructures et équipements civils |  |  |  |  | 484 000 000 |  |
@@ -289,7 +289,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p018-t254 pages=18-19 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils |  |  |  |  |  |
 | › 01-01 | Entretien routier |  |  |  |  |  |
@@ -336,7 +336,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p020-t254 pages=20-21 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils | 281 000 000 | 30 000 000 | 173 000 000 | 484 000 000 |  |
 | › 01-01 | Entretien routier | 50 000 000 | 30 000 000 |  | 80 000 000 |  |
@@ -385,7 +385,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p022-t255 pages=22-23 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Infrastructures et équipements civils |  |
 | › 01-01 | Entretien routier |  |
@@ -433,7 +433,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p024-t254 pages=24-25 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Infrastructures et équipements civils |  |
 | › 01-01 | Entretien routier |  |
@@ -505,7 +505,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils |  | 484 000 000 |
 | 02 | Enseignement supérieur et recherche |  | 126 000 000 |
@@ -984,7 +984,7 @@ Cet engagement concerne 17.183 communes sur 36.779, 90 départements sur 100 et 
 <!-- tableau id=p040-t221 pages=40-41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils |  |  |  |  | 484 000 000 | 484 000 000 |
 | › 01-01 | Entretien routier |  |  |  |  | 80 000 000 | 80 000 000 |
@@ -1300,7 +1300,7 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- tableau id=p052-t254 pages=52 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises |  |  |  |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |
@@ -1317,7 +1317,7 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- tableau id=p052-t503 pages=52 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises |  |  |  |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |
@@ -1339,7 +1339,7 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- tableau id=p053-t255 pages=53 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises |  |
 | › 02 | Avances versées sur les marchés publics de l’Etat |  |
@@ -1356,7 +1356,7 @@ Ce programme porte les moyens du plan de relance en faveur de l’activité éco
 <!-- tableau id=p053-t504 pages=53 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises |  |
 | › 02 | Avances versées sur les marchés publics de l’Etat |  |
@@ -1397,7 +1397,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 03 | Aide au remplacement des véhicules anciens | 240 000 000 | 240 000 000 |
 | 04 | Aide à l’embauche dans les très petites entreprises | 410 000 000 | 410 000 000 |
@@ -1708,7 +1708,7 @@ Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, le FSI
 <!-- tableau id=p065-t221 pages=65 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises |  |  |  |  |  |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |  |
@@ -2209,7 +2209,7 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- tableau id=p083-t254 pages=83 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale | 10 000 000 |  |
 | 02 | Accélération de la rénovation urbaine |  |  |
@@ -2226,7 +2226,7 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- tableau id=p083-t495 pages=83 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale | 101 000 000 |  |
 | 02 | Accélération de la rénovation urbaine | 150 000 000 |  |
@@ -2248,7 +2248,7 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- tableau id=p084-t255 pages=84 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  |
 | › 02 | Accélération de la rénovation urbaine |  |
@@ -2265,7 +2265,7 @@ Pour anticiper la généralisation du revenu de solidarité active (RSA), effect
 <!-- tableau id=p084-t496 pages=84 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Prévisions FDC et ADP 2009 |
 | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  |
 | › 02 | Accélération de la rénovation urbaine |  |
@@ -2307,7 +2307,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p086-t342 pages=86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110254 | Crédit d’impôt au titre des revenus de 2008 en faveur des contribuables imposables, avant imputation des réductions et crédits d’impôt, dont le revenu imposable par part n’excède pas certaines limites | - | 1 000 | 0 |
 | › | Impôt sur le revenu |  |  |  |
@@ -2329,7 +2329,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p087-t236 pages=87 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale | 10 000 000 | 101 000 000 |
 | 02 | Accélération de la rénovation urbaine |  | 150 000 000 |
@@ -2649,7 +2649,7 @@ Il s’agit du montant total des travaux effectués dans le cadre d’une conven
 <!-- tableau id=p095-t221 pages=95 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
 | 02 | Accélération de la rénovation urbaine |  |  |  |  | 150 000 000 | 150 000 000 |

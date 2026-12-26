@@ -401,7 +401,7 @@ P425 Financement structurel des écosystèmes d'innovation
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p018-t213 pages=18-21 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 710105 | Non applicabilité provisoire de la TVA en Guyane et à Mayotte Bénéficiaires 2024 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1948 - Dernière modification : 1948 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 294 | 165 | 165 | 185 |
 | 710107 | Exonération de TVA des ventes et importations de riz à La Réunion Bénéficiaires 2024 : 896000 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1954 - Dernière modification : 1954 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 295-1 2° | ε | ε | ε |

@@ -474,7 +474,7 @@ de l'effet de levier et concentration des fonds sur des projets structurants pou
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p019-t210 pages=19-21 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 710103 | Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit) Bénéficiaires 2022 : 76931 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1966 - Dernière modification : 2000 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 296 | 1 530 | 1 430 | 1 530 |
 | 110302 | Réduction, dans la limite d’un certain montant, pour les contribuables des départements d’outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane et à Mayotte) et de la retenue à la source sur les traitements, salaires, pensions et rentes viagères, servis à des personnes domiciliées fiscalement hors de France lorsque ces revenus proviennent de ces départements (8 % et 14,4 % au lieu de 12 % et 20 %) Bénéficiaires 2022 : 394144 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1960 - Dernière modification : 2018 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 197-I-3 et 182 A-III dernier alinéa | 391 | 391 | 391 |
@@ -6905,7 +6905,7 @@ Elle est renouvelable une seule fois consécutivement.
 <!-- tableau id=p221-t316 pages=221 -->
 Le tableau suivant présente les taux en vigueur pour l’indemnité d’éloignement - IE et ceux de l’ISG à Mayotte, Saint-Barthélemy et Saint-Martin :
 
-| Indemnité de sujétion géographique | Indemnité de sujétion géographique | Indemnité d’éloignement | Indemnité d’éloignement |
+| Indemnité de sujétion géographique | + | Indemnité d’éloignement | Indemnité d’éloignement |
 | --- | --- | --- | --- |
 | Territoires | Fractions (séjour de deux années renouvelable) | Territoires | Fractions (séjour de deux années renouvelable) |
 | › Guyane | Entre 5 et 10 mois | Nouvelle-Calédonie | 5 mois |

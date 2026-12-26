@@ -1454,7 +1454,7 @@ Consommation des crédits
 <!-- tableau id=p047-t371 pages=47 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 143 | Enseignement technique agricole | 1 240 € | 22 412 € |
 | › 149 | Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 412 387 € | 51 674 € |
@@ -1470,7 +1470,7 @@ Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 <!-- tableau id=p047-t546 pages=47 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 4 800 € | 20 760 € |
 | › 40.01.01 | Audit comptable et financier | 74 285 € | / |
@@ -1710,7 +1710,7 @@ Consommation des crédits
 <!-- tableau id=p054-t139 pages=54 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 884 158 € | 2 628 066 € |
 | › 146 | Equipement des forces | 4 372 398 € | 7 730 585 € |
@@ -1729,7 +1729,7 @@ Le montant des engagements en 2023 a augmenté de 26 % par rapport à 2022.
 <!-- tableau id=p054-t368 pages=54 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 580 429 € | 804 240 € |
 | › 40.01.01 | Audit comptable et financier | 1 088 380 € | 228 607 € |
@@ -1855,7 +1855,7 @@ Consommation des crédits
 <!-- tableau id=p057-t312 pages=57 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 131 | Créations | -77 382 € | 6 240 € |
 | › 175 | Patrimoines | 1 426 962 € | 1 209 274 € |
@@ -1873,7 +1873,7 @@ Le montant des engagements en 2023 a diminué de 14 % par rapport à 2022.
 <!-- tableau id=p057-t519 pages=57 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 364 397 € | 287 695 € |
 | › 40.01.01 | Audit comptable et financier | / | 8 220 € |
@@ -2095,7 +2095,7 @@ Consommation des crédits
 <!-- tableau id=p063-t230 pages=63 -->
 Détail des AE consommées par programme budgétaire
 
-| MEFSIN : programmes | MEFSIN : programmes | AE 2022 | AE 2023 |
+| MEFSIN : programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 110 | Aide économique et financière au développement | -6 000 € | / |
 | › 134 | Développement des entreprises et régulations | 1 565 140 € | 1 261 585 € |
@@ -2110,7 +2110,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p063-t423 pages=63 -->
 Le montant des engagements en 2023 a diminué de 61 % par rapport à 2022.
 
-| MTFP : programmes | MTFP : programmes | AE 2022 | AE 2023 |
+| MTFP : programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 148 | Fonction publique | 849 840 € | 423 144 € |
 | › 352 | Innovation et transformation numériques | 1 758 455 € | 261 891 € |
@@ -2124,7 +2124,7 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- tableau id=p063-t570 pages=63 -->
 Détail des AE consommées par nature d’achat
 
-| MEFSIN : natures d’achat | MEFSIN : natures d’achat | AE 2022 | AE 2023 |
+| MEFSIN : natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 614 073 € | 871 695 € |
 | › 40.01.01 | Audit comptable et financier | 5 399 755 € | 1 161 718 € |
@@ -2141,7 +2141,7 @@ Détail des AE consommées par nature d’achat
 <!-- entete-page: 64 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p064-t114 pages=64 -->
-| MTFP : natures d’achat | MTFP : natures d’achat | AE 2022 | AE 2023 |
+| MTFP : natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 449 357 € | 131 379 € |
 | › 40.01.01 | Audit comptable et financier | / | / |
@@ -2455,7 +2455,7 @@ Consommation des crédits
 <!-- tableau id=p071-t376 pages=71 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes MENJ | Programmes MENJ | AE 2022 | AE 2023 |
+| Programmes MENJ | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du 1er degré | / | 22 216 € |
 | › 141 | Enseignement scolaire public du 2nd degré | 24 660 € | 48 120 € |
@@ -2468,7 +2468,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p071-t549 pages=71 -->
 Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 
-| Programmes MSJOP | Programmes MSJOP | AE 2022 | AE 2023 |
+| Programmes MSJOP | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 219 | Sport | 521 008 € | 454 836 € |
 <!-- /tableau -->
@@ -2476,7 +2476,7 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- tableau id=p071-t627 pages=71 -->
 Le montant des engagements en 2023 a diminué de 13 % par rapport à 2022.
 
-| Programmes MESR | Programmes MESR | AE 2022 | AE 2023 |
+| Programmes MESR | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherches universitaires | 181 549 € | 80 940 € |
 | › 172 | Recherches scientifiques et technologiques pluridisciplinaires | 425 475 € | 87 705 € |
@@ -2921,7 +2921,7 @@ Consommation des crédits
 <!-- tableau id=p081-t353 pages=81 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 197 859 € | 167 643 € |
 | › 185 | Diplomatie culturelle et d'influence | / | 800 € |
@@ -2936,7 +2936,7 @@ Le montant des engagements en 2023 a augmenté de 271 % par rapport à 2022.
 <!-- tableau id=p081-t510 pages=81 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 2 250 € | 800 € |
 | › 40.01.01 | Audit comptable et financier | / | / |
@@ -3156,7 +3156,7 @@ Consommation des crédits
 <!-- tableau id=p086-t713 pages=86-87 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 104 | Intégration et accès à la nationalité française | 247 941 € | 380 558 € |
 | › 123 | Conditions de vie outre-mer | 422 574 € | 111 968 € |
@@ -3183,7 +3183,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p087-t336 pages=87 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 223 165 € | 726 062 € |
 | › 40.01.01 | Audit comptable et financier | 303 936 € | 285 096 € |
@@ -3398,7 +3398,7 @@ Consommation des crédits
 <!-- tableau id=p092-t364 pages=92 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 101 | Accès au droit et à la justice | 978 870 € | / |
 | › 107 | Administration pénitentiaire | 1 605 739 € | 1 531 536 € |
@@ -3415,7 +3415,7 @@ Le montant des engagements en 2023 a diminué de 49 % par rapport à 2022.
 <!-- tableau id=p092-t569 pages=92 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 65 353 € | 79 972 € |
 | › 40.01.01 | Audit comptable et financier | 58 320 € | 14 280 € |
@@ -3649,7 +3649,7 @@ Consommation des crédits
 <!-- tableau id=p097-t510 pages=97 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 2 314 656 € | 2 469 254 € |
 | › 137 | Egalité entre les femmes et les hommes | 27 448 € | 75 380 € |
@@ -3677,7 +3677,7 @@ Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 <!-- tableau id=p098-t142 pages=98 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 906 053 € | 745 708 € |
 | › 40.01.01 | Audit comptable et financier | 453 240 € | 6 405 € |
@@ -3906,7 +3906,7 @@ Consommation des crédits
 <!-- tableau id=p104-t397 pages=104 -->
 Détail des AE consommées par programme budgétaire
 
-| Programme Santé et Prévention | Programme Santé et Prévention | AE 2022 | AE 2023 |
+| Programme Santé et Prévention | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 204 | Prévention, sécurité sanitaire et offre de soins | 2 542 457 € | 65 185 € |
 <!-- /tableau -->
@@ -3914,7 +3914,7 @@ Détail des AE consommées par programme budgétaire
 <!-- tableau id=p104-t471 pages=104 -->
 Le montant des engagements en 2023 a diminué de 97 % par rapport à 2022.
 
-| Programmes Travail, Plein Emploi et insertion | Programmes Travail, Plein Emploi et insertion | AE 2022 | AE 2023 |
+| Programmes Travail, Plein Emploi et insertion | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 102 | Accès et retour à l'emploi | 1 001 486 € | 360 074 € |
 | › 103 | Accompagnement des mutations économiques et développement de l'emploi | 8 197 899 € | 723 167 € |
@@ -3926,7 +3926,7 @@ Le montant des engagements en 2023 a diminué de 97 % par rapport à 2022.
 <!-- tableau id=p104-t632 pages=104 -->
 Le montant des engagements en 2023 a diminué de 83 % par rapport à 2022.
 
-| Programmes Solidarités, Autonomie et Personnes Handicapées | Programmes Solidarités, Autonomie et Personnes Handicapées | AE 2022 | AE 2023 |
+| Programmes Solidarités, Autonomie et Personnes Handicapées | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 124 | Conduite et soutien des politiques sanitaires et sociales | 10 413 561 € | 3 414 134 € |
 | › 304 | Inclusion sociale et protection des personnes | 374 285 € | 522 043 € |
@@ -3943,7 +3943,7 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- tableau id=p105-t142 pages=105 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 266 192 € | 97 446 € |
 | › 40.01.01 | Audit comptable et financier | 1 244 273 € | 334 280 € |
@@ -4300,7 +4300,7 @@ Consommation des crédits
 <!-- tableau id=p113-t638 pages=113-114 -->
 Détail des AE consommées par programme budgétaire
 
-| Programmes | Programmes | AE 2022 | AE 2023 |
+| Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 109 | Aide à l'accès au logement | -371 782 € | / |
 | › 112 | Impulsion et coordination de la politique d'aménagement du territoire | 167 085 € | 89 305 € |
@@ -4328,7 +4328,7 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- tableau id=p114-t327 pages=114 -->
 Détail des AE consommées par nature d’achat
 
-| Natures d’achat | Natures d’achat | AE 2022 | AE 2023 |
+| Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
 | 38.02.04 | Conseil en communication | 708 456 € | 510 280 € |
 | › 40.01.01 | Audit comptable et financier | 805 315 € | 388 041 € |

@@ -253,7 +253,7 @@ Le programme « Liens entre la nation et son armée » regroupe les organismes c
 <!-- tableau id=p014-t254 pages=14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 133 477 014 | 46 027 230 | 609 000 | 10 000 | 180 123 244 | 180 123 244 |
 | 02 | Politique de mémoire | 2 579 031 | 2 361 949 | 1 177 000 | 2 404 960 | 8 522 940 | 8 572 940 |
@@ -275,7 +275,7 @@ Le programme « Liens entre la nation et son armée » regroupe les organismes c
 <!-- tableau id=p014-t509 pages=14 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 133 477 014 | 32 116 502 | 305 000 | 10 000 | 165 908 516 | 165 908 516 |
 | 02 | Politique de mémoire | 2 579 031 | 1 651 190 | 4 314 000 | 4 138 960 | 12 683 181 | 12 733 181 |
@@ -298,7 +298,7 @@ Le programme « Liens entre la nation et son armée » regroupe les organismes c
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 131 722 399 | 42 550 830 | 416 992 | 55 000 | 174 745 221 |
 | 02 | Politique de mémoire | 2 712 549 | 1 532 669 | 2 696 768 | 6 347 003 | 13 288 989 |
@@ -312,7 +312,7 @@ Le programme « Liens entre la nation et son armée » regroupe les organismes c
 <!-- tableau id=p015-t426 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 131 722 399 | 31 501 417 | 454 845 | 55 000 | 163 733 661 |
 | 02 | Politique de mémoire | 2 712 549 | 2 024 145 | 3 364 729 | 7 122 665 | 15 224 088 |
@@ -331,7 +331,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p016-t335 pages=16 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 85 216 968 | 32 556 226 | 1 238 636 |  | 119 011 830 |
 | 02 | Politique de mémoire | 10 485 631 | 2 287 296 | 6 473 487 | 3 852 936 | 23 099 350 |
@@ -477,7 +477,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 174 745 221 | 163 733 661 |
 | 02 | Politique de mémoire | 13 288 989 | 15 224 088 |
@@ -681,7 +681,7 @@ L’objectif recherché est l'optimisation de la vente des différents vecteurs 
 <!-- tableau id=p027-t252 pages=27 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 133 477 014 | 46 646 230 | 180 123 244 | 133 477 014 | 32 431 502 | 165 908 516 |
 | 02 | Politique de mémoire | 2 579 031 | 5 943 909 | 8 572 940 | 2 579 031 | 10 104 150 | 12 733 181 |
@@ -705,7 +705,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p027-t594 pages=27 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 131 722 399 | 43 022 822 | 174 745 221 | 131 722 399 | 32 011 262 | 163 733 661 |
 | 02 | Politique de mémoire | 2 712 549 | 10 576 440 | 13 288 989 | 2 712 549 | 12 511 539 | 15 224 088 |
@@ -836,7 +836,7 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 <!-- tableau id=p031-t150 pages=31 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 2 921 |  | 2 829 |
 | 02 | Politique de mémoire | 46 |  | 95 |
@@ -2063,7 +2063,7 @@ Le dispositif mis en œuvre en faveur du monde combattant concerne pour l'essent
 <!-- tableau id=p064-t254 pages=64 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 776 140 000 | 2 776 140 000 | 2 776 140 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 2 137 030 000 | 2 137 030 000 | 2 137 030 000 |
@@ -2102,7 +2102,7 @@ Le dispositif mis en œuvre en faveur du monde combattant concerne pour l'essent
 <!-- tableau id=p065-t254 pages=65 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 776 140 000 | 2 776 140 000 | 2 776 140 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 2 137 030 000 | 2 137 030 000 | 2 137 030 000 |
@@ -2143,7 +2143,7 @@ Le dispositif mis en œuvre en faveur du monde combattant concerne pour l'essent
 <!-- tableau id=p066-t255 pages=66 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 32 838 |  | 2 727 002 532 | 2 727 035 370 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 32 838 |  | 2 064 002 532 | 2 064 035 370 |
@@ -2174,7 +2174,7 @@ Le dispositif mis en œuvre en faveur du monde combattant concerne pour l'essent
 <!-- tableau id=p067-t254 pages=67 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  |  | 2 727 000 000 | 2 727 000 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 2 064 000 000 | 2 064 000 000 |
@@ -2207,7 +2207,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p068-t335 pages=68 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 13 128 129 | 2 649 112 | 304 287 | 2 769 370 563 | 2 785 452 091 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 13 675 224 | 2 193 112 | 219 672 | 295 031 489 | 311 119 497 |
@@ -2347,7 +2347,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p072-t331 pages=72 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 100101 | Déduction des versements effectués en vue de la retraite mutualiste du combattant | 100 | 110 | 80 |
 |  | Dans le cadre du PLF pour 2006, la dépense 2006 a été estimée sur la base des derniers versements qui étaient alors connus. Cette base a évidemment été rafraîchie pour le PLF pour 2007. Nombre de bénéficiaires 2005: 285.000 Ménages |  |  |  |
@@ -2375,7 +2375,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- tableau id=p073-t236 pages=73 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 727 035 370 | 2 727 000 000 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 263 482 632 | 256 989 305 |
@@ -2623,7 +2623,7 @@ Ces deux indicateurs ont été remplacés, à partir du PAP 2007, par un indicat
 <!-- tableau id=p081-t252 pages=81 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 776 140 000 | 2 776 140 000 |  | 2 776 140 000 | 2 776 140 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 2 137 030 000 | 2 137 030 000 |  | 2 137 030 000 | 2 137 030 000 |
@@ -2668,7 +2668,7 @@ CRÉDITS OUVERTS
 <!-- tableau id=p082-t283 pages=82 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 727 035 370 | 2 727 035 370 |  | 2 727 000 000 | 2 727 000 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 2 064 035 370 | 2 064 035 370 |  | 2 064 000 000 | 2 064 000 000 |
@@ -2784,7 +2784,7 @@ Par rapport à ces prévisions, les entrées civiles du programme 169 « Mémoir
 <!-- tableau id=p085-t163 pages=85 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  |
@@ -3006,7 +3006,7 @@ Les dépenses exécutées représentent les dotations versées au compte d'affec
 <!-- tableau id=p091-t407 pages=91 -->
 DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
-| Action 1 | Action 1 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
+| Action 1 | + | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SA 10 | Prévision LFI | 0 | 2 137,03 | 2 137,03 | 0 | 2 137,03 | 2 137,03 |
 | › | Consommation | 0 | 2 064,04 | 2 064,04 | 0 | 2 064,00 | 2 064,00 |
@@ -3108,7 +3108,7 @@ Les dépenses de 2006 sont en net recul par rapport à 2005, où elles s'élevai
 <!-- tableau id=p093-t637 pages=93 -->
 DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
-| Action 2 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
+| Action 2 | + | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SA 20 | Prévision LFI | 0 | 79,50 | 79,50 | 0 | 79,50 | 79,50 |
 | › | Consommation | 0 | 76,40 | 76,40 | 0 | 76,42 | 76,42 |
@@ -3347,7 +3347,7 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 <!-- tableau id=p099-t136 pages=99 -->
 DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
-| Action 3 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
+| Action 3 | + | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SA 30 | Prévision LFI | 0 | 13,20 | 13,20 | 0 | 13,20 | 13,20 |
 | › | Consommation | 0 | 8,10 | 8,10 | 0 | 8,94 | 8,94 |
@@ -4096,7 +4096,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p122-t236 pages=122 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 131 954 779 | 122 482 407 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 194 517 593 | 194 517 593 |
@@ -4142,7 +4142,7 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 <!-- tableau id=p124-t252 pages=124 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  | 80 730 000 | 80 730 000 |  | 80 730 000 | 80 730 000 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 126 270 000 | 126 270 000 |  | 126 270 000 | 126 270 000 |
@@ -4164,7 +4164,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p124-t602 pages=124 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  | 131 954 779 | 131 954 779 |  | 122 482 407 | 122 482 407 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 194 517 593 | 194 517 593 |  | 194 517 593 | 194 517 593 |
@@ -4252,7 +4252,7 @@ DÉPENSES D'INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TIT
 L'écart constaté entre LFI et exécution résulte de l'insuffisance des inscriptions budgétaires liée au nombre de dossiers en instance, non connu et sous estimé au moment de la prévision. Le décret d'avance du 1er août 2006 a comblé cette insuffisance en cours de gestion. Cette action recouvre deux prestations : l'indemnisation des orphelins de la déportation et l'indemnisation des victimes de spoliations, dotées respectivement de 36,53 M€ et 44,20 M€ en loi de finances initiale. La dépense exécutée correspond aux ordonnancements effectués par les services du Premier ministre, gestionnaires pour le compte du ministère de la défense des crédits du programme 158 en vertu de la convention de délégation de gestion du 22 décembre 2005. Elle a été effectuée principalement au bénéfice de l'Office national des anciens combattants et victimes de guerre (ONAC), établissement public qui a reçu la charge de procéder au versement des indemnités dues aux bénéficiaires. Deux opérations d'indemnisation de spoliations ont, par ailleurs, été directement réglées sans intervention de l'ONAC. Les dépenses, au 31 décembre 2006, se décomposent selon le tableau suivant (montants en euros) :
 
 <!-- tableau id=p127-t695 pages=127 -->
-| Dispositif - Organisme payeur | Dispositif - Organisme payeur | Spoliations | Orphelins de la déportation | Total |
+| Dispositif - Organisme payeur | + | Spoliations | Orphelins de la déportation | Total |
 | --- | --- | --- | --- | --- |
 |  | 1. Montants reçus | 70 090 027 | 43 920 542 | 114 010 569 |
 | ONAC |  |  |  |  |

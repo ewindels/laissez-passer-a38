@@ -1515,7 +1515,7 @@ LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES
 <!-- tableau id=p089-t255 pages=89 -->
 Tableau n° 2 :  contributions légalement obligatoires des entreprises affectées aux plans de développement des compétences58
 
-| En M€ | En M€ | 2015 | 2016 | 2017 | 2018 | 2019* | 2020 | 2021 | 2022 |
+| En M€ | + | 2015 | 2016 | 2017 | 2018 | 2019* | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Collecte Opca | 361 | 389 | 406 | 418 |  |  |  |  |
 | Entreprises de moins de | Dotation FPSPP** | 166 | 160 | 194 |  |  |  |  |  |

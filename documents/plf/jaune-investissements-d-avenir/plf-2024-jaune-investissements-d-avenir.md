@@ -3334,7 +3334,7 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 -Grenoble – « MIAI@Grenoble-Alpes » avec pour applications privilégiées la santé, l’environnement et l’énergie. - Nice – « 3IA Côte d’Azur » avec pour applications privilégiées la santé et le développement des territoires. - Paris – « PRAIRIE » avec pour applications privilégiées la santé, les transports et l’environnement. - Toulouse – « ANITI » avec pour applications privilégiées le transport, l’environnement et la santé. Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, avec une contribution de 88 M€ depuis les PPR.
 
 <!-- tableau id=p114-t405 pages=114 -->
-| Indicateur | Indicateur | Valeur mesurée au 31/12/2022 |
+| Indicateur | + | Valeur mesurée au 31/12/2022 |
 | --- | --- | --- |
 |  | Publications | 900 |
 |  | Bourses de doctorat | 132 |

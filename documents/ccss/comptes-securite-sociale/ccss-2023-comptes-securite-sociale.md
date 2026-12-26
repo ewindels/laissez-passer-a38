@@ -10915,7 +10915,7 @@ Source : DSS/FRR
 <!-- tableau id=p249-t425 pages=249 -->
 Tableau 2 ● Comptes définitifs 2019-2022 et prévisionnels 2023 (M€)
 
-| (en millions d’euros) | (en millions d’euros) | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 (p) | 2023 (p) |
+| (en millions d’euros) | + | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 (p) | 2023 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PRODUITS NETS |  | 3231 |  | 4189 |  | 2931 |  | 2205 |  | 2607 |
 |  | Abondements |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |

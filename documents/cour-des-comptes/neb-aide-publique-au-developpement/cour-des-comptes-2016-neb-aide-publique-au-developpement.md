@@ -819,7 +819,7 @@ Recommandation n° 1 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- tableau id=p050-t223 pages=50 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 346 › AE | Programme 346 › CP | Total Mission* › AE | Total Mission* › CP |
+| En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 346 › AE | Programme 346 › CP | Total Mission* › AE | Total Mission* › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 389,2 | 938,0 | 1 597, 1 | 1 572,4 |  |  | 1 986,2 | 2 510,4 |
 | LFR | Ouverture Annulations |  |  |  |  | 2 408,0 | 2 408,0 |  |  |
@@ -870,7 +870,7 @@ Recommandation n° 1 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- tableau id=p051-t343 pages=51 -->
 \3. Exécution par action et sous-action
 
-| Programme 110 (en M€) | Programme 110 (en M€) | AE | CP |
+| Programme 110 (en M€) | + | AE | CP |
 | --- | --- | --- | --- |
 | Action 1 | Aide économique et financière multilatérale | 74,2 | 632,0 |
 | Sous-action 1.1 | Groupe Banque mondiale | - | 346,1 |
@@ -895,7 +895,7 @@ Recommandation n° 1 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t177 pages=52 -->
-| Programme 209 (en M€) – HT2 | Programme 209 (en M€) – HT2 | AE | CP |
+| Programme 209 (en M€) – HT2 | + | AE | CP |
 | --- | --- | --- | --- |
 | Action 02-01 | Coopération gouvernance | 27,1 | 33,1 |
 | Action 02-02 | Coopération hors gouvernance | 493,3 | 458,8 |

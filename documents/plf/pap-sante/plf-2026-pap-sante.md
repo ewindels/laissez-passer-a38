@@ -855,7 +855,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p029-t151 pages=29 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 160302 | Déduction forfaitaire de 3 % déclarée par les médecins conventionnés Bénéfices non commerciaux Bénéficiaires 2024 : 42100 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1972 - Dernière modification : 1972 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - BOFIP : BOI-BNC-SECT-40 | 61 | 73 | 73 |
 | 160204 | Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines Bénéfices non commerciaux Bénéficiaires 2024 : 10000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2005 - Dernière modification : 2005 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 151 ter | 44 | 47 | 47 |
@@ -2234,7 +2234,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p075-t151 pages=75 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 120117 | Exonération totale pour les prestations et rentes viagères servies aux victimes d'accidents du travail et de maladies professionnelles et à hauteur de 50 % pour les indemnités temporaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2024 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1927 - Dernière modification : 2009 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-8° | 521 | 533 | 533 |
 | 120133 | Exonération des indemnités versées aux victimes de l'amiante Traitements, salaires, pensions et rentes viagères Bénéficiaires 2024 : 13256 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2004 - Dernière modification : 2004 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-33° bis | 8 | 9 | 9 |

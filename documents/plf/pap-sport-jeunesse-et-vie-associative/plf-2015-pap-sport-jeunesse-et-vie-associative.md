@@ -259,7 +259,7 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Sport | 230 323 157 | 216 442 805 | 19 525 000 | 236 724 722 | 228 273 428 | 21 205 000 |
 | › 01 | Promotion du sport pour le plus grand nombre | 14 412 656 | 7 807 739 | 19 500 000 | 14 412 656 | 7 807 739 | 19 500 000 |
@@ -1009,7 +1009,7 @@ Les prévisions de 2014 à 2017 correspondent à une hausse modérée de l’ind
 <!-- tableau id=p033-t254 pages=33 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 4 823 108 |  | 2 984 631 | 7 807 739 | 19 500 000 |
 | 02 | Développement du sport de haut niveau | 87 650 460 | 6 988 000 | 67 692 496 | 162 330 956 | 15 000 |
@@ -1023,7 +1023,7 @@ Les prévisions de 2014 à 2017 correspondent à une hausse modérée de l’ind
 <!-- tableau id=p033-t434 pages=33 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 4 823 108 |  | 2 984 631 | 7 807 739 | 19 500 000 |
 | 02 | Développement du sport de haut niveau | 87 904 460 | 18 564 623 | 67 692 496 | 174 161 579 | 1 695 000 |
@@ -1042,7 +1042,7 @@ Les prévisions de 2014 à 2017 correspondent à une hausse modérée de l’ind
 <!-- tableau id=p034-t255 pages=34 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 4 133 063 |  | 10 279 593 |  | 14 412 656 | 19 500 000 |
 | 02 | Développement du sport de haut niveau | 84 659 752 | 15 800 000 | 68 536 171 | 650 000 | 169 645 923 | 30 000 |
@@ -1056,7 +1056,7 @@ Les prévisions de 2014 à 2017 correspondent à une hausse modérée de l’ind
 <!-- tableau id=p034-t441 pages=34 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 4 133 063 |  | 10 279 593 |  | 14 412 656 | 19 500 000 |
 | 02 | Développement du sport de haut niveau | 85 088 752 | 21 772 565 | 68 536 171 | 650 000 | 176 047 488 | 1 405 000 |
@@ -1106,7 +1106,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p036-t342 pages=36 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 160205 | Exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs | 17 | 17 | 17 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1133,7 +1133,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p037-t221 pages=37 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre |  | 7 807 739 | 7 807 739 |  | 7 807 739 | 7 807 739 |
 | 02 | Développement du sport de haut niveau |  | 162 330 956 | 162 330 956 |  | 174 161 579 | 174 161 579 |
@@ -3172,7 +3172,7 @@ Pour atteindre cet objectif, les leviers d'action de cette politique publique co
 <!-- tableau id=p091-t254 pages=91 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 285 000 | 11 880 066 | 12 165 066 |  |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire | 4 221 828 | 64 510 538 | 68 732 366 |  |
@@ -3185,7 +3185,7 @@ Pour atteindre cet objectif, les leviers d'action de cette politique publique co
 <!-- tableau id=p091-t421 pages=91 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 285 000 | 11 880 066 | 12 165 066 |  |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire | 4 221 828 | 64 510 538 | 68 732 366 |  |
@@ -3203,7 +3203,7 @@ Pour atteindre cet objectif, les leviers d'action de cette politique publique co
 <!-- tableau id=p092-t255 pages=92 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 285 000 | 15 084 645 | 15 369 645 |  |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire | 4 261 800 | 67 615 245 | 71 877 045 |  |
@@ -3216,7 +3216,7 @@ Pour atteindre cet objectif, les leviers d'action de cette politique publique co
 <!-- tableau id=p092-t421 pages=92 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 285 000 | 15 084 645 | 15 369 645 |  |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire | 4 261 800 | 67 615 245 | 71 877 045 |  |
@@ -3257,7 +3257,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p094-t342 pages=94-95 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 1 240 | 1 335 | 1 435 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3346,7 +3346,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 <!-- tableau id=p096-t137 pages=96 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 920101 | Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d’oeuvres d’utilité publique à l’occasion de grandes campagnes nationales | nc | nc | nc |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -3366,7 +3366,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p097-t221 pages=97 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative |  | 12 165 066 | 12 165 066 |  | 12 165 066 | 12 165 066 |
 | 02 | Actions en faveur de la jeunesse et de l’éducation populaire |  | 68 732 366 | 68 732 366 |  | 68 732 366 | 68 732 366 |

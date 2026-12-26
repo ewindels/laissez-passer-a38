@@ -4924,7 +4924,7 @@ de du le
 <!-- tableau id=p196-t072 pages=196 -->
 19
 
-| Aides visant à | Aides visant à | professionnaliser les |  | associations |  |
+| Aides visant à | + | professionnaliser les |  | associations |  |
 | --- | --- | --- | --- | --- | --- |
 | Redistribution de fonds par l’association |  |  |  |  |  |
 | › | Aides visant à la fourniture d’une |  | prestation ou d’un service public |  | - marché public : si le « marché » est concurrentiel et que le financeur sait précisément ce dont il a besoin - appel à projet : si le « marché » est concurrentiel et que le financeur veut laisser des marges d’initiative - labellisation : si le « marché » n’est pas concurrentiel, que la prestation n’est pas standardisée - tarification à l’acte : si le « marché » n’est pas concurrentiel et que la prestation est standardisée. |

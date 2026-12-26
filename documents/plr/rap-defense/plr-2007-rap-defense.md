@@ -408,7 +408,7 @@ Afin d’améliorer le pilotage du programme et de renforcer certaines de ses or
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2007 |  | 3 842 379 |  |  |  | 3 842 379 | 3 842 379 |
 | + |  | Consommation 2007 |  | 3 497 599 |  |  |  | 3 497 599 |  |
@@ -449,7 +449,7 @@ Afin d’améliorer le pilotage du programme et de renforcer certaines de ses or
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2007 |  | 3 742 379 |  |  |  | 3 742 379 | 3 742 379 |
 | + |  | Consommation 2007 |  | 3 242 332 |  |  |  | 3 242 332 |  |
@@ -492,7 +492,7 @@ Afin d’améliorer le pilotage du programme et de renforcer certaines de ses or
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2006 | 0 | 5 784 102 |  |  | 5 784 102 | 5 784 102 |
 | + |  | Consommation 2006 |  | 7 358 886 |  |  |  | 7 358 886 |
@@ -530,7 +530,7 @@ Afin d’améliorer le pilotage du programme et de renforcer certaines de ses or
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI 2006 | 0 | 4 570 379 |  |  | 4 570 379 | 4 570 379 |
 | + |  | Consommation 2006 |  | 2 897 681 |  |  |  | 2 897 681 |
@@ -570,7 +570,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p022-t377 pages=22 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Analyse stratégique | 3 540 074 |
 | 02 | Prospective des systèmes de forces | 40 893 943 |
@@ -724,7 +724,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 497 599 | 3 242 332 | 12 175 018 | 3 540 074 | 12 060 975 |
 | 02 | Prospective des systèmes de forces | 44 447 007 | 40 842 595 | 45 719 110 | 40 893 943 | 45 567 125 |
@@ -930,7 +930,7 @@ Le contrôle des transferts des biens et des technologies est un enjeu essentiel
 <!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | Prévision LFI |  | 3 842 379 | 3 842 379 |  | 3 742 379 | 3 742 379 |
 | + |  | Consommation |  | 3 497 599 | 3 497 599 |  | 3 242 332 | 3 242 332 |
@@ -1280,7 +1280,7 @@ Au niveau ministériel, le taux de Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p042-t390 pages=42 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 02 | Prospective des systèmes de forces | 240 | 226 |
@@ -1479,7 +1479,7 @@ HLPM
 <!-- tableau id=p046-t469 pages=46 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 449,01 | 940,44 | 2 389,45 |
 | › | PLR (b) | 1 440,88 | 987,01 | 2 427,89 |
@@ -1646,7 +1646,7 @@ SYNTHESE LPM / HLPM - ACTION 1
 <!-- tableau id=p051-t161 pages=51 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,72 | 0 | 0,72 |
 | › | PLR (b) | 0,80 | 0 | 0,80 |
@@ -1889,7 +1889,7 @@ SYNTHESE LPM / HLPM  - ACTION 2 (HORS TITRE 2)
 <!-- tableau id=p056-t161 pages=56 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 32,70 | 19,00 | 51,70 |
 | › | PLR (b) | 36,53 | 18,50 | 55,03 |
@@ -2312,7 +2312,7 @@ SYNTHESE LPM / HLPM - ACTION 3 (HORS TITRE 2)
 <!-- tableau id=p064-t566 pages=64 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 125,82 | 109,63 | 235,45 |
 | › | PLR (b) | 55,23 | 127,59 | 182,82 |
@@ -2445,7 +2445,7 @@ SYNTHESE LPM / HLPM - ACTION 4 (HORS TITRE 2)
 <!-- tableau id=p067-t320 pages=67 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 289,58 | 806,81 | 2 096,39 |
 | › | PLR (b) | 1 348,24 | 835,92 | 2 184,16 |
@@ -3328,7 +3328,7 @@ SYNTHESE LPM / HLPM - ACTION 6 (HORS TITRE 2)
 <!-- tableau id=p085-t521 pages=85 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,18 | 5,00 | 5,18 |
 | › | PLR (b) | 0,07 | 5,00 | 5,07 |
@@ -3695,7 +3695,7 @@ OPEX et MISSINT)
 <!-- tableau id=p098-t254 pages=98-100 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2007 | 688 020 717 | 85 080 696 | 48 820 000 | 113 512 595 |  | 935 434 008 | 935 434 008 |
 | + |  | Consommation 2007 | 599 426 434 | 143 820 417 | 45 207 866 | 161 234 797 |  | 949 689 514 |  |
@@ -3819,7 +3819,7 @@ OPEX et MISSINT)
 <!-- tableau id=p101-t254 pages=101-103 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2007 | 688 020 717 | 81 270 136 | 47 930 000 | 113 512 595 |  | 930 733 448 | 930 733 448 |
 | + |  | Consommation 2007 | 599 426 434 | 139 093 008 | 24 255 977 | 161 095 956 |  | 923 871 375 |  |
@@ -3945,7 +3945,7 @@ OPEX et MISSINT)
 <!-- tableau id=p104-t255 pages=104-106 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2006 | 628 476 114 | 66 739 868 | 55 694 000 | 114 641 595 | 865 551 577 | 865 551 577 |
 | + |  | Consommation 2006 | 547 163 383 | 64 578 213 | 18 941 366 | 115 854 274 |  | 746 537 236 |
@@ -4066,7 +4066,7 @@ OPEX et MISSINT)
 <!-- tableau id=p107-t254 pages=107-109 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | Prévision LFI 2006 | 628 476 114 | 64 028 482 | 48 955 000 | 114 493 595 | 855 953 191 | 855 953 191 |
 | + |  | Consommation 2006 | 547 163 383 | 69 017 644 | 24 792 815 | 116 041 733 |  | 757 015 575 |
@@ -4189,7 +4189,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p110-t377 pages=110 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 987 838 964 |
 | 02 | Préparation des forces terrestres | 11 321 847 115 |
@@ -4393,7 +4393,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 <!-- tableau id=p115-t336 pages=115 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4423,7 +4423,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 949 689 514 | 923 871 375 | 967 428 360 | 987 838 964 | 1 035 940 071 |
 | 02 | Préparation des forces terrestres | 9 221 652 391 | 8 918 622 067 | 10 227 680 271 | 11 321 847 115 | 12 397 986 190 |
@@ -5016,7 +5016,7 @@ Le soutien obéit à des logiques métiers propres :
 <!-- tableau id=p135-t221 pages=135-137 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 020 717 | 247 413 291 | 935 434 008 | 688 020 717 | 242 712 731 | 930 733 448 |
 | + |  | 599 426 434 | 350 263 080 | 949 689 514 | 599 426 434 | 324 444 941 | 923 871 375 |
@@ -5561,7 +5561,7 @@ Au niveau ministériel, le taux de Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p146-t669 pages=146-147 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Planification des moyens et conduite des opérations | 10 174 | 7 958 |
@@ -5808,7 +5808,7 @@ HLPM
 <!-- tableau id=p152-t161 pages=152 -->
 BILAN FIN 2007 (les données d’exécution ont été arrêtées à la date du 10 mars 2008)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 6 973,41 | 4 032,06 | 11 005,47 |
 | › | PLR (b) | 6 356,65 | 3 806,43 | 10 163,08 |
@@ -6836,7 +6836,7 @@ Le montant total des engagements HLPM de l’action 1 s’élève en réalité �
 <!-- tableau id=p176-t603 pages=176 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 89,28 | 117,21 | 206,49 |
 | › | PLR (b) | 62,29 | 116,84 | 179,13 |
@@ -7283,7 +7283,7 @@ Le montant total des engagements de l’action 2 s’élève en réalité à 1 8
 <!-- tableau id=p186-t584 pages=186 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 656,99 | 1 084,82 | 2 741,81 |
 | › | PLR (b) | 1 484,16 | 1 025,31 | 2 509,47 |
@@ -7769,7 +7769,7 @@ Le montant total des engagements de l’action 3 s’élève en réalité à 1 7
 <!-- tableau id=p198-t161 pages=198 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 893,30 | 1 398,99 | 3 292,29 |
 | › | PLR (b) | 2 256,67 | 1 287,52 | 3 544,19 |
@@ -8177,7 +8177,7 @@ Les montants incluent la consommation liée aux surcoûts OPEX à hauteur de 21,
 <!-- tableau id=p209-t161 pages=209 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 3 200,66 | 1 374,76 | 4 575,42 |
 | › | PLR (b) | 2 474,50 | 1 307,22 | 3 781,71 |
@@ -9103,7 +9103,7 @@ Le montant des engagements de l’action 5 s’élève en réalité à 452,19 M�
 <!-- tableau id=p231-t546 pages=231 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 133,18 | 56,28 | 189,46 |
 | › | PLR (b) | 79,04 | 69,54 | 148,58 |
@@ -9980,7 +9980,7 @@ Le programme « Soutien de la politique de défense » regroupe les fonctions de
 <!-- tableau id=p254-t254 pages=254 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2007 | 38 281 932 | 13 692 682 |  | 265 000 |  | 52 239 614 | 52 239 614 |
 | + |  | Consommation 2007 | 55 558 058 | 10 090 344 | 54 506 | 5 638 535 |  | 71 341 443 |  |
@@ -10017,7 +10017,7 @@ Le programme « Soutien de la politique de défense » regroupe les fonctions de
 <!-- tableau id=p255-t254 pages=255 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2007 | 38 281 932 | 13 013 625 |  | 265 000 |  | 51 560 557 | 51 560 557 |
 | + |  | Consommation 2007 | 55 558 058 | 9 888 925 | 48 596 | 3 396 050 |  | 68 891 629 |  |
@@ -10056,7 +10056,7 @@ Le programme « Soutien de la politique de défense » regroupe les fonctions de
 <!-- tableau id=p256-t255 pages=256 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2006 | 144 380 785 | 12 234 645 |  | 265 000 | 156 880 430 | 176 280 430 |
 | + |  | Consommation 2006 | 160 849 261 | 4 847 817 | 1 491 854 | 2 777 000 |  | 169 965 932 |
@@ -10090,7 +10090,7 @@ Le programme « Soutien de la politique de défense » regroupe les fonctions de
 <!-- tableau id=p257-t254 pages=257 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI 2006 | 144 380 785 | 11 262 753 |  | 265 000 | 155 908 538 | 175 308 538 |
 | + |  | Consommation 2006 | 160 849 261 | 3 785 987 | 1 426 042 | 2 777 000 |  | 168 838 290 |
@@ -10126,7 +10126,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p258-t377 pages=258 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 70 673 299 |
 | 02 | Fonction de contrôle | 23 930 502 |
@@ -10323,7 +10323,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p263-t236 pages=263 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 71 341 443 | 68 891 629 | 68 891 629 | 70 673 299 | 70 673 299 |
 | 02 | Fonction de contrôle | 23 864 068 | 23 868 511 | 23 868 511 | 23 930 502 | 23 930 502 |
@@ -10577,7 +10577,7 @@ Le respect de cet objectif s'apprécie au moyen de deux indicateurs qui mesurent
 <!-- tableau id=p273-t221 pages=273 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | Prévision LFI | 38 281 932 | 13 957 682 | 52 239 614 | 38 281 932 | 13 278 625 | 51 560 557 |
 | + |  | Consommation | 55 558 058 | 15 783 385 | 71 341 443 | 55 558 058 | 13 333 571 | 68 891 629 |
@@ -10675,7 +10675,7 @@ HLPM
 <!-- tableau id=p275-t433 pages=275 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 572,87 | 1 314,79 | 2 887,66 |
 | › | PLR (b) | 1 206,60 | 1 028,45 | 2 235,05 |
@@ -10994,7 +10994,7 @@ Au niveau ministériel, le taux de Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p282-t285 pages=282 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Direction et pilotage | 897 | 717 |
@@ -11425,7 +11425,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) - ACTION 1
 <!-- tableau id=p293-t320 pages=293 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1,29 | 3,59 | 4,88 |
 | › | PLR (b) | 0,17 | 3,60 | 3,77 |
@@ -12073,7 +12073,7 @@ SYNTHESE LPM / HLPM (INCLUS TITRE 2 LPM)  - ACTION 3
 <!-- tableau id=p310-t592 pages=310 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 73,63 | 115,99 | 189,62 |
 | › | PLR (b) | 51.34 | 87,52 | 138,86 |
@@ -12524,7 +12524,7 @@ En AE, la dotation inscrite en LFI (7,40 M€) a été abondée ou grevée par :
 Pour les AE, les écarts existants entre les prévisions et les consommations pour l'année 2007: 0,66M€ (en € courants), proviennent du non-engagement du marché de programmation sûreté – sécurité – PPRI (îlot Saint-Germain).», compte tenu des décisions relatives à une implantation de l'administration centrale sur le site de Balard (15ème arrondissement) dans les prochaines années. Pour les CP, ces écarts sont dus : 1) pour le PSP : a) à des travaux engagés et non réalisés par le SMG (îlot Saint-Germain, Saint Thomas d'Aquin). b) à un décalage de la notification du marché du Centre de mise en œuvre des SIC (CMO SIC), prévue en juillet 2007 mais effective en décembre 2007 pour deux lots sur trois, c) à un décalage de la notification d'un avenant pour le marché de la tour centrale (étages 5 à 9) de l'îlot Saint-Germain (ISG), concernant le remplacement des tours aéro-réfrigérantes en toiture (0,4 M€), d) à un décalage dans l'élaboration du marché de programmation «sûreté – sécurité - PPRI » (îlot Saint-Germain). 2) pour le transfert de l'EMAT : aux travaux de l'Ecole militaire qui ont été suspendus dans l'attente des conclusions de l'étude de faisabilité du projet « Balard ». 4.2 – Utilisation des crédits (en M€ courants)
 
 <!-- tableau id=p322-t353 pages=322 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 21,27 | 4,80 | 26,07 |
 | › | PLR (b) | 20,59 | 7,37 | 27,96 |
@@ -12598,7 +12598,7 @@ En AE, la dotation inscrite en LFI (2,50 M€) a été abondée ou grevée par :
 - Les écarts entre la LFI et la consommation proviennent notamment du décalage en 2008 de l'opération de construction du bâtiment de simulation à Pau suite à une révision des besoins. 4.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p323-t684 pages=323 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) |  | 7,65 |  |
 | › | PLR (b) | 2,45 | 0,88 | 3,33 |
@@ -12663,7 +12663,7 @@ En AE, la dotation inscrite en LFI (0,00 M€) a été abondée ou grevée par :
 - 0,65 M€ de mouvements internes au programme. La ressource totale en CP pour cette catégorie de dépense s’est donc élevée à 3,38 M€. Un complément d'AE a été accordé en raison de l'évolution du coût de la construction, qui s'est traduit par des révisions de prix plus conséquentes que prévues lors de la production du dossier de clôture. Ces crédits concernaient trois opérations sur le site de Carpiagne : la construction d'un garage sous EHC, la construction du bâtiment STC et la réhabilitation du NTI 1/2. Les crédits de paiement associés à ces trois opérations à Carpiagne représentent respectivement : 0,16 M€ pour le garage sous EHC, 0,81 M€ pour le bâtiment de simulation et 1,72 M€ pour l'atelier NTI 1/2. 4.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p325-t369 pages=325 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 4,32 | 1,21 | 5,53 |
 | › | PLR (b) | 3,52 | 0,35 | 3,87 |
@@ -12729,7 +12729,7 @@ En AE, la dotation inscrite en LFI (14,00 M€) a été abondée ou grevée par 
 <!-- tableau id=p327-t139 pages=327 -->
 4.2 – Utilisation des crédits (en M€ courants)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 15,29 | 15,29 |
 | › | PLR (b) | 0,23 | 11,04 | 11,27 |
@@ -12809,7 +12809,7 @@ En AE, la dotation inscrite en LFI (22,37 M€) a été abondée ou grevée par 
 En CP, comme pour les engagements, la plus grande partie de l'écart constaté entre le PLF et les données issues des restitutions comptables provient de l'impact comptable de l'OVBA. de 14,41 M€ en CP. L'écart réel doit donc intégrer ce montant et s'élève en fait à + 3,49 M€ correspondants à 1,34 M€ d'intérêts moratoires versés et 2,15 M€ d'avances versées en décembre 2007. 4.2 – Utilisation des crédits (en M€ courants)
 
 <!-- tableau id=p329-t202 pages=329 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 40,38 | 16,57 | 56,95 |
 | › | PLR (b) | 44,12 | 5,56 | 49,68 |
@@ -12869,7 +12869,7 @@ En AE, la dotation inscrite en LFI (0 M€) a été abondée ou grevée par : + 
 - 0,11 M€ d’AE sans objet annulées. La ressource totale en AE pour cette catégorie de dépense s’est donc élevée à 6,34 M€. En CP, la dotation inscrite en LFI (3,60 M€) a été abondée par : + 1,72 M€ de mouvements internes au programme. La ressource totale en CP pour cette catégorie de dépense s’est donc élevée à 5,32 M€. Le programme a été clôturé en 2007. Les crédits demandés ont servi principalement à financer des surcoûts liés à des dépassements constatés à l’ouverture des dernières offres, à l’adaptation des bâtiments relative à l’évolution des matériels de simulation et aux révisions de prix. Une partie des voiries a en outre été remise en état suite à des dégradations imputables à la réalisation des travaux. 4.2 – Utilisation des crédits (en M€ courants)
 
 <!-- tableau id=p330-t504 pages=330 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 9,85 | 0,00 | 9,85 |
 | › | PLR (b) | 5,81 | 3,58 | 9,39 |
@@ -12928,7 +12928,7 @@ En CP, la dotation inscrite en LFI (0,04 M€) a été abondée par : + 0,01 M�
 - Le surcoût est lié à des révisions de prix annoncés par la maîtrise d'ouvrage CEA fin 2006. 4.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p331-t678 pages=331 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 1,51 | 1,51 |
 | › | PLR (b) | 1,27 | 0,40 | 1,67 |
@@ -13080,7 +13080,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) - ACTION 4
 <!-- tableau id=p336-t514 pages=336 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 351,18 | 1 080,06 | 2 431,24 |
 | › | PLR (b) | 1 075,41 | 910,04 | 1 985,44 |
@@ -13333,7 +13333,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) - ACTION 5
 <!-- tableau id=p343-t514 pages=343 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 146,77 | 114,53 | 261,30 |
 | › | PLR (b) | 79,54 | 99,26 | 178,80 |
@@ -13596,7 +13596,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) - ACTION 6
 <!-- tableau id=p349-t567 pages=349 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 0,62 | 0,62 |
 | › | PLR (b) | 0,00 | 0,62 | 0,62 |
@@ -13998,7 +13998,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 <!-- tableau id=p365-t254 pages=365-368 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | Prévision LFI 2007 |  | 1 012 819 040 | 1 142 430 040 |  |  | 2 155 249 080 | 2 156 266 080 |
 | + |  | Consommation 2007 |  | 165 886 490 | 1 653 828 321 |  |  | 1 819 714 811 |  |
@@ -14177,7 +14177,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 <!-- tableau id=p369-t254 pages=369-372 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | Prévision LFI 2007 |  | 345 200 000 | 1 500 780 000 |  |  | 1 845 980 000 | 1 846 997 000 |
 | + |  | Consommation 2007 |  | 384 216 444 | 1 493 596 675 |  |  | 1 877 813 119 |  |
@@ -14366,7 +14366,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 <!-- tableau id=p373-t255 pages=373-376 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | Prévision LFI 2006 | 0 | 392 007 606 | 1 866 404 629 |  | 2 258 412 235 | 2 259 412 235 |
 | + |  | Consommation 2006 |  | 133 049 556 | 2 759 683 614 |  |  | 2 892 733 170 |
@@ -14551,7 +14551,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 <!-- tableau id=p377-t254 pages=377-380 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | Prévision LFI 2006 | 0 | 470 596 132 | 1 424 130 629 |  | 1 894 726 761 | 1 895 726 761 |
 | + |  | Consommation 2006 |  | 258 891 635 | 1 259 070 567 |  |  | 1 517 962 202 |
@@ -14739,7 +14739,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2008 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), et le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p381-t377 pages=381 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 345 698 602 |
 | 02 | Équipement des forces terrestres | 673 264 527 |
@@ -14934,7 +14934,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p386-t236 pages=386 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | 1 819 714 811 | 1 877 813 119 | 2 148 536 729 | 345 698 602 | 594 446 256 |
 | 02 | Équipement des forces terrestres | 1 682 508 239 | 1 690 302 141 | 1 941 000 452 | 673 264 527 | 961 299 600 |
@@ -15232,7 +15232,7 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 <!-- tableau id=p394-t221 pages=394-397 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées | Prévision LFI |  | 2 155 249 080 | 2 156 266 080 |  | 1 845 980 000 | 1 846 997 000 |
 | + |  | Consommation |  | 1 819 714 811 | 1 819 714 811 |  | 1 877 813 119 | 1 877 813 119 |
@@ -15666,7 +15666,7 @@ Au niveau ministériel, le taux de Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p403-t326 pages=403 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 02 | Équipement des forces terrestres | 749 | 737 |
@@ -15862,7 +15862,7 @@ HLPM
 <!-- tableau id=p407-t161 pages=407 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 33 937,55 | 9 998,80 | 43 936,35 |
 | › | PLR (b) | 34 919,97 | 8 029,81 | 42 949,78 |
@@ -16006,7 +16006,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) – ACTION 1
 <!-- tableau id=p410-t312 pages=410 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 4 747,54 | 2 205,66 | 6 953,20 |
 | › | PLR (b) | 4 818,73 | 1 819,94 | 6 638,67 |
@@ -16109,7 +16109,7 @@ Maître d'œuvre industriel : MBDA France. IV – Calendrier – Dates clés –
 L’écart constaté entre les paiements prévus et les paiements réalisés est lié aux engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p412-t169 pages=412 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 428,75 | 318,22 | 746,97 |
 | › | PLR (b) | 477,89 | 288,74 | 766,63 |
@@ -16213,7 +16213,7 @@ Les engagements concernent principalement le marché de MCO M51,  le marché de 
 L'écart en paiement résulte principalement du report de charges fin 2006 dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l'État. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p414-t169 pages=414 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 2 599,18 | 856,20 | 3 455,38 |
 | › | PLR (b) | 2 560,71 | 843,29 | 3 404,00 |
@@ -16318,7 +16318,7 @@ Dans le domaine des transmissions nucléaires, des travaux RAMSES et MCO SYDEREC
 L’écart constaté entre les paiements prévus et les paiements réalisés est lié aux engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p416-t169 pages=416 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 500,13 | 241,88 | 742,01 |
 | › | PLR (b) | 385,38 | 177,97 | 563,35 |
@@ -16442,7 +16442,7 @@ Ont été réalisées :
 - les prestations d’emploi opérationnel pour la CSH. La baisse des engagements est due à la prise en compte de la participation de la Grèce qui minimise le coût de la fin du programme. Cette baisse a été partiellement compensée par l’engagement du renouvellement du maintien en condition opérationnelle de la composante sol utilisateur. L’écart entre les paiements prévus et réalisés est dû à la contribution de la Grèce et aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. Cette baisse a été partiellement compensée par l’engagement du renouvellement du maintien en condition opérationnelle de la composante sol-utilisateur. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p418-t414 pages=418 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 91,34 | 97,35 | 188,69 |
 | › | PLR (b) | 102,47 | 73,43 | 175,90 |
@@ -16545,7 +16545,7 @@ V – Aspects financiers
 Les dépenses 2007 avaient pour objet de financer la fin du déploiement du réseau SOCRATE, et notamment des évolutions fonctionnelles, ainsi qu’une année de maintien en condition opérationnelle (MCO). Les évolutions pouvant faire l’objet d’une commande ultérieure ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM) L’écart entre les prévisions de paiements du PLF et le réalisé est dû en partie à la baisse et au décalage des engagements dans le courant de l’année d’une part, et est lié aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat d’autre part. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p420-t322 pages=420 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 116,59 | 41,84 | 158,43 |
 | › | PLR (b) | 119,57 | 36,64 | 156,20 |
@@ -16680,7 +16680,7 @@ V – Aspects financiers
 Les acquisitions 2007 ont porté sur une partie des stations du segment sol, sur l’intégration de stations navales à bords des bâtiments de la Marine et sur le maintien en condition opérationnelle de l’ensemble du système : segment spatial, ancrages métropolitains et segment sol actuel. Les écarts en engagements sont liés au report du financement du dernier satellite et de certaines stations dont celles de très haut débit. L’écart en paiement résulte principalement du report de charge fin 2006 dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p422-t515 pages=422 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 458,96 | 288,14 | 747,10 |
 | › | PLR (b) | 541,04 | 165,35 | 706,39 |
@@ -16778,7 +16778,7 @@ IV – Calendrier – Dates clés – Échéancier commandes-livraisons
 La quasi-totalité des engagements (modernisation de la composante cryptologique du MIDS LVT et du JTRS, production du MIDS Terre, …) a été reportée en début 2008 afin de préserver des marges de manœuvre, dans l’attente des décisions à venir (Livre blanc et LPM). L’écart en CP est dû au report des engagements et aux appels de fonds pour l’année suivante. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p424-t587 pages=424 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 25,21 | 46,48 | 71,69 |
 | › | PLR (b) | 34,73 | 0,48 | 35,21 |
@@ -16901,7 +16901,7 @@ En ce qui concerne le segment sol d’observation, le segment Sar-Lupe (MoU avec
 L’écart entre les paiements prévus et réalisés est dû à la baisse des engagements mais surtout aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p427-t168 pages=427 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 372,70 | 167,61 | 540,31 |
 | › | PLR (b) | 412,60 | 147,28 | 559,88 |
@@ -17019,7 +17019,7 @@ V – Aspects financiers
 Dans le domaine de la protection, les engagements effectués ont concerné l’acquisition de matériels de protection individuelle et collective, de détection et de décontamination NRBC. En ce qui concerne DNG3D, la commande de données géographique TOPOBASE est intervenue en décembre 2007. Le marché DETECBIO V1 a été retardé par le recours déposé par un concurrent. L’écart en paiement sur DETECBIO provient des retards industriels. Sur DNG3D il est dû au report de l'acquisition du système KHEPER. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p429-t462 pages=429 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 154,68 | 147,94 | 302,62 |
 | › | PLR (b) | 184,35 | 86,75 | 271,10 |
@@ -17130,7 +17130,7 @@ SYNTHESE LPM / HLPM (HORS TITRE 2) - ACTION 2
 <!-- tableau id=p431-t312 pages=431 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 5 426,49 | 2 447,52 | 7 874,01 |
 | › | PLR (b) | 5 875,59 | 1 626,79 | 7 502,38 |
@@ -17226,7 +17226,7 @@ V – Aspects financiers
 Les engagements 2007 concernent la commande de 12 TTH, la logistique complémentaire et les essais ainsi que la participation française aux frais de fonctionnement de la NAHEMA. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p432-t727 pages=432 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 43,76 | 438,31 | 482,07 |
 | › | PLR (b) | 45,26 | 432,73 | 477,99 |
@@ -17327,7 +17327,7 @@ Les livraisons en 2007 sont inférieures aux prévisions (un appareil non livré
 Les engagements 2007 ont couvert les commandes d’intégration du Hellfire (HAD), d’équipements, d’essais et de soutien, la participation française au budget de fonctionnement de l’OCCAR division Tigre et la réduction de la cadence de livraison. Une commande supplémentaire de roquettes de 68 mm a été effectuée en 2007. Des commandes de rechanges et d’approvisionnements d’équipements ont été repoussées afin de pouvoir engager la commande de réduction de cadence qui contribuera à préserver des marges de manœuvre en paiements dans l’attente des décisions à venir (Livre blanc et LPM). L’écart entre les paiements prévus et réalisés est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p434-t564 pages=434 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 544,25 | 100,11 | 1 644,36 |
 | › | PLR (b) | 1 599,52 | 98,16 | 1 697,68 |
@@ -17439,7 +17439,7 @@ V – Aspects financiers
 L’acquisition des missiles Hellfire 2 a été réalisée fin 2007. En 2007, ont aussi été engagés le développement et la rénovation de deux COUGAR, ainsi que divers matériels d’environnement aérien (leurres, simulateurs,…) nécessaires au maintien de la capacité opérationnelle de la composante aéromobile. Le résultat de la négociation du marché de rénovation des COUGAR a conduit à un besoin en AE supérieur pour l’année 2007. D’autres commandes ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). L’écart entre les paiements prévus et réalisés est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p437-t329 pages=437 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 135,91 | 129,81 | 265,72 |
 | › | PLR (b) | 134,51 | 135,79 | 270,29 |
@@ -17546,7 +17546,7 @@ V – Aspects financiers
 (*) autres : DCL, munitions, simulateurs, évolutions. L'achat d'un stock de munitions, et donc les paiements associés, n'ont pas été réalisés. L'écart résiduel entre les paiements prévus et réalisés est également dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p439-t376 pages=439 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 239,03 | 62,57 | 301,60 |
 | › | PLR (b) | 368,47 | 63,99 | 432,46 |
@@ -17668,7 +17668,7 @@ AMX 10 RC : Le retard de livraisons 2006 a été résorbé en 2007. V – Aspect
 De nombreuses commandes (munitions GALIX, soutien post-production du Leclerc, ERC 90) ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). Pour le VBL, la consommation de CP supérieure à la LFI 2007 a été réalisée en partie avec des reports de CP de 2006. L'écart entre les paiements prévus et réalisés est dû à la baisse des engagements mais surtout aux mesures prises en gestion pour respecter les engagements du gouvernement en matière d'évolution des dépenses de l'Etat 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p441-t726 pages=441 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 345,67 | 147,66 | 493,33 |
 | › | PLR (b) | 393,24 | 74,44 | 467,67 |
@@ -17769,7 +17769,7 @@ La livraison des équipements a été retardée d’une année suite aux difficu
 Les engagements 2007 concernent les évolutions de définition (FELIN). La commande de 5045 équipements de série et la commande d'intégration des kits véhicules ont été reportées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). L'écart entre les paiements prévus et réalisés est également dû à la baisse des engagements et aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p443-t611 pages=443 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 142,45 | 190,64 | 333,09 |
 | › | PLR (b) | 168,62 | 19,34 | 187,96 |
@@ -17879,7 +17879,7 @@ V – Aspects financiers
 Des commandes de logistique et l'engagement de hausses économiques prévisionnelles ont été repoussés, afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). L'écart entre les paiements prévus et réalisés est dû à la baisse des engagements et aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p445-t468 pages=445 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 273,94 | 414,79 | 688,73 |
 | › | PLR (b) | 274,17 | 290,29 | 564,46 |
@@ -18006,7 +18006,7 @@ Le report des premières livraisons ERYX de 2007 à 2008 est consécutif à la n
 1350 munitions ERYX (actives et entraînement) ont été commandées en 2007. Pour la valorisation du VAB, les engagements supplémentaires correspondent à des hausses économiques. La commande de VHM a été repoussée afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p448-t281 pages=448 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 354,37 | 210,83 | 565,20 |
 | › | PLR (b) | 405,62 | 90,75 | 496,37 |
@@ -18108,7 +18108,7 @@ La troisième étape de production du SAMP/T, qui commande quatre systèmes et 2
 L’écart entre le niveau de paiements prévu au PLF 2007 et le niveau de paiement réalisé résulte d’une répartition différente des paiements entre les lignes budgétaires Air (sous-action 79), Terre (sous-action 29) et Marine (sous-action 57) du programme pour cette année, les écarts constatés sur chacune de ces sous-actions se compensant globalement au niveau du programme. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p450-t193 pages=450 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 684,01 | 95,24 | 779,25 |
 | › | PLR (b) | 622,33 | 41,85 | 664,18 |
@@ -18224,7 +18224,7 @@ V – Aspects financiers
 Pour MARTHA 2 dans SCCOA, la mise en place du MCO logiciel a été repoussée en 2008 suite à des ajustements de priorités. L’écart entre les paiements prévus et réalisés est dû au report du MCO en 2008, ainsi qu’aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p452-t414 pages=452 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 253,50 | 12,13 | 265,63 |
 | › | PLR (b) | 256,09 | 2,33 | 258,42 |
@@ -18322,7 +18322,7 @@ Les engagements postérieurs aux livraisons des matériels ont été limités au
 <!-- tableau id=p454-t131 pages=454 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 6,10 | 13,98 | 20,08 |
 | › | PLR (b) | 28,67 | 0,38 | 29.06 |
@@ -18571,7 +18571,7 @@ V – Aspects financiers
 L’ensemble des commandes prévues (programme SGEA VALO, MCO du système SAEC) a fait l’objet d’un report  du fait des retards industriels sur SGEA VALO et SAEC. L’écart entre les paiements prévus et réalisés est dû à la commande en urgence opérationnelle de brouilleurs de lutte contre les Engins Explosifs Improvisés non prévue au moment de la préparation du PLF 2007. Cette opération a fait l’objet de paiements importants dans l’année compte tenu des délais très courts de livraison (achats sur étagères). 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p458-t427 pages=458 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 52,62 | 38,01 | 90,63 |
 | › | PLR (b) | 128,60 | 0,00 | 128,60 |
@@ -18637,7 +18637,7 @@ En 2007, il n’y a pas eu de commandes ou de livraisons majeures dans cette sou
 Des commandes (notamment la tranche ferme de SCIPIO V1 STAB) ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p459-t562 pages=459 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 40,56 | 40,26 | 80,82 |
 | › | PLR (b) | 51,88 | 6,97 | 58,85 |
@@ -18744,7 +18744,7 @@ V – Aspects financiers
 Les commandes 2007 relatives à PR4G ont porté sur une tranche de production de 2000 postes, sur le maintien en condition opérationnelle ainsi que sur le développement de la troisième génération du centre de gestion des éléments de chiffrement. Une partie du MCO, dont le traitement d’obsolescence, a été reportée en 2008. L’écart entre les paiements prévus et réalisés est lié aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p461-t398 pages=461 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 95,76 | 82,04 | 177,80 |
 | › | PLR (b) | 110,89 | 62,31 | 173,20 |
@@ -18989,7 +18989,7 @@ V – Aspects financiers
 La commande de rénovation à mi-vie du système Horizon, celle de 35 DRAC et celle de Rapsodie ont été repoussées. Des difficultés techniques rencontrées par le maître d’œuvre ont conduit à reporter la livraison des 25 premiers systèmes DRAC. L’écart entre les paiements prévus et réalisés est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière d’évolution des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p466-t390 pages=466 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 48,52 | 74,73 | 123,25 |
 | › | PLR (b) | 63,03 | 4,54 | 67,57 |
@@ -19096,7 +19096,7 @@ La commande des PPT a été repoussée afin de préserver des marges de manœuvr
 <!-- tableau id=p468-t131 pages=468 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 36,11 | 14,81 | 50,92 |
 | › | PLR (b) | 27,95 | 0,00 | 27,95 |
@@ -19194,7 +19194,7 @@ V – Aspects financiers
 Les engagements du SPRAT ont été limités afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). Une commande de groupes électrogènes PC niv 3 et 4 a été effectuée en 2007. L'écart constaté entre les paiements prévus et les paiements réalisés est lié aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p469-t631 pages=469 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 227,70 | 46,78 | 274,48 |
 | › | PLR (b) | 227,15 | 57,23 | 284,39 |
@@ -19290,7 +19290,7 @@ V – Aspects financiers
 <!-- tableau id=p471-t565 pages=471 -->
 L’écart sur les paiements est dû à la réalisation de nombreux engagements en fin d’année entraînant un décalage des premiers paiements sur 2008. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 51,07 | 30,04 | 81,11 |
 | › | PLR (b) | 40,79 | 20,05 | 60,84 |
@@ -19498,7 +19498,7 @@ Titre 3 Titre 5 Titre 6 Titre 7 Total
 <!-- tableau id=p475-t597 pages=475 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 10 729,75 | 3 626,22 | 14 355,97 |
 | › | PLR (b) | 11 152,48 | 2 364,61 | 13 517,10 |
@@ -19653,7 +19653,7 @@ V – Aspects financiers
 Les engagements concernent l’affermissement de tranches conditionnelles du contrat du SNLE NG 4 et du marché d’approvisionnement à longs délais pour l’Adaptation au M51 du Vigilant. En AE, les écarts résultent de l’engagement du report d’AE de 2006 à 2007. L’augmentation des paiements à fin 2007 est principalement due au paiement du report de charges de fin 2006. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p478-t411 pages=478 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 972,90 | 420,20 | 1 393,10 |
 | › | PLR (b) | 976,37 | 405,53 | 1 381,90 |
@@ -19745,7 +19745,7 @@ Les engagements concernent les opérations industrielles de mise en œuvre des M
 En AE, les écarts résultent de l’engagement du report d’AE de 2006. Les paiements sont inférieurs aux prévisions en raison du décalage en fin d’année de la notification de contrats portant sur les infrastructures ainsi que du report en 2008 de la réception de certaines fournitures. Pour l’adaptation à l’ASMP du Rafale, l’écart entre le niveau de paiements prévu au PLF 2007 et le niveau de paiement réalisé résulte d’une répartition différente des paiements entre les lignes budgétaires Air et Marine du programme pour cette année. On observe ainsi de manière complémentaire un niveau de paiements supérieur à la prévision sur la sous-action n°65. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p480-t231 pages=480 -->
-| Engagements | Engagements | Reste à payer Fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer Fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 199,97 | 262,77 | 462,74 |
 | › | PLR (b) | 210,40 | 262,01 | 472,41 |
@@ -19896,7 +19896,7 @@ En ce qui concerne SPATIONAV, ont été commandés les équipements et systèmes
 <!-- tableau id=p483-t131 pages=483 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 35,58 | 21,57 | 57,15 |
 | › | PLR (b) | 41,87 | 6,89 | 48,77 |
@@ -19996,7 +19996,7 @@ V – Aspects financiers
 Les principaux contrats notifiés en 2007 correspondent à des approvisionnements longs délais (catapultes) aux Etats-Unis et à la continuation de l’étude de définition liée aux spécificités françaises. La commande du porte-avions a été reportée en 2008 dans l’attente des décisions à venir (Livre blanc). Les écarts entre les prévisions de paiements du PAP et celles du RAP sont liés au report sur 2008 de la décision de notification du contrat de réalisation du deuxième porte-avions et à une diminution du montant à payer au titre de l’accord (MoU) franco-britannique sur les travaux de définition en commun, compte tenu de l’avancement des travaux. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p484-t647 pages=484 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 149,97 | 710,90 | 860,87 |
 | › | PLR (b) | 86,79 | 52,26 | 139,05 |
@@ -20113,7 +20113,7 @@ La consommation en AE correspond à l’engagement de plusieurs marchés portant
 <!-- tableau id=p487-t131 pages=487 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 467,66 | 131,25 | 1 598,91 |
 | › | PLR (b) | 1 378,55 | 143,10 | 1 521,65 |
@@ -20212,7 +20212,7 @@ V – Aspects financiers
 <!-- tableau id=p488-t519 pages=488 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 8,14 | 0,24 | 8,38 |
 | › | PLR (b) | 9,93 | 0,00 | 9,93 |
@@ -20319,7 +20319,7 @@ Des difficultés rencontrées par l’industriel en phase de production retarden
 <!-- tableau id=p490-t351 pages=490 -->
 Le niveau de paiements inférieur à la prévision de LFI résulte des retards des livraisons des armes. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 30,02 | 1,63 | 31,65 |
 | › | PLR (b) | 30,63 | 1,84 | 32,48 |
@@ -20460,7 +20460,7 @@ V – Aspects financiers
 Les engagements réalisés en 2007 correspondent à la fourniture et à l’intégration de systèmes SLPRM (système local de préparation et de restitution de mission) destinés au porte-avions Charles de Gaulle et aux bases d’aéronautique navale ainsi qu’à l’acquisition de Jumelles de Vision Nocturne, de casques et d’entraîneurs d’hélicoptères. Les AE engagées en 2007 sur le SEM standard 5 proviennent de reports d’AE affectées en 2006. Elles couvrent la mise à hauteur standard 5 des systèmes sol du SEM et les hausses économiques pour des soldes de marchés. L’écart entre les paiements réalisés sur le SEM standard 5 et la LFI est lié à la livraison tardive dans l’année d’avions transformés, pour lesquels le solde des prestations sera payé en 2008. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p492-t726 pages=492 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 165,14 | 697,90 | 863,04 |
 | › | PLR (b) | 796,13 | 35,77 | 831,90 |
@@ -20561,7 +20561,7 @@ V – Aspects financiers
 Commentaires :      Voir § 4.1. Les engagements 2007 concernent des commandes de soutien logistique et de formation, la participation française au budget de fonctionnement de la NAHEMA  et des prestations d’essais. Des commandes de soutien ont été repoussées. L’écart en 2007 entre les paiements prévus et réalisés est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat et aux difficultés rencontrées qui ont conduit à un aménagement des paiements. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p494-t633 pages=494 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 913,70 | 43,03 | 956,73 |
 | › | PLR (b) | 983,90 | 20,47 | 1 004,37 |
@@ -20659,7 +20659,7 @@ V – Aspects financiers
 Des engagements prévus ont été repoussés afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). L’écart entre les paiements prévus et réalisés est dû d’une part à un décalage de la livraison d’un lot de torpilles et d’autre part aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p496-t454 pages=496 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 99,36 | 4,70 | 104,06 |
 | › | PLR (b) | 104,96 | 0,09 | 105,05 |
@@ -20762,7 +20762,7 @@ V – Aspects financiers
 <!-- tableau id=p498-t337 pages=498 -->
 Les engagements ont porté sur des hausses économiques et une étude destinée à augmenter la durée de vie du missile MICA. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 51,98 | 13,88 | 65,86 |
 | › | PLR (b) | 52,48 | 13,58 | 66,06 |
@@ -20858,7 +20858,7 @@ En 2007, une tranche relative à l’industrialisation et à la production du pr
 <!-- tableau id=p500-t131 pages=500 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 1 402,80 | 420.00 | 1822.80 |
 | › | PLR (b) | 1 084,29 | 883,35 | 1 967,64 |
@@ -20961,7 +20961,7 @@ Les principaux engagements 2007 correspondent à l’acquisition d’un stock in
 <!-- tableau id=p502-t131 pages=502 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 4 163,87 | 315,80 | 4 479,67 |
 | › | PLR (b) | 4 148,10 | 285,04 | 4 433,14 |
@@ -21080,7 +21080,7 @@ Ont été commandées en 2007, les prestations de mise en route du système PAAM
 <!-- tableau id=p504-t131 pages=504 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 153,20 | 6,10 | 159,30 |
 | › | PLR (b) | 173,97 | 33,55 | 207,52 |
@@ -21189,7 +21189,7 @@ Les principaux engagements 2007 correspondent à des hausses économiques sur le
 <!-- tableau id=p506-t131 pages=506 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 223,35 | 53,33 | 276,68 |
 | › | PLR (b) | 305,36 | 7,04 | 312,40 |
@@ -21292,7 +21292,7 @@ V – Aspects financiers
 Des prestations de soutien initial ont été commandées en 2007. Le lancement des études d’amélioration du système SAAM sur le porte-avions Charles de Gaulle a été repoussé afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). L’écart entre le niveau de paiements prévu au PLF 2007 et le niveau de paiement réalisé résulte d’une répartition différente des paiements entre les lignes budgétaires Air (sous-action 79), Terre (sous-action 29) et Marine (sous-action 57) du programme pour cette année, les écarts constatés sur chacune de ses sous-actions se compensant globalement au niveau du programme. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p507-t633 pages=507 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 10,93 | 26,20 | 37,13 |
 | › | PLR (b) | 26,67 | 10,91 | 37,58 |
@@ -21509,7 +21509,7 @@ Les principaux engagements réalisés en 2007 concernent des prestations pour l�
 <!-- tableau id=p512-t131 pages=512 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 309,61 | 202,24 | 511,85 |
 | › | PLR (b) | 350,25 | 146,44 | 496,69 |
@@ -21563,7 +21563,7 @@ La sous action regroupe les travaux relatifs à la charge utile et à la plate-f
 <!-- tableau id=p513-t131 pages=513 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 0,00 | 0,00 |
 | › | PLR (b) | 5,05 | 0,00 | 5,05 |
@@ -21663,7 +21663,7 @@ V – Aspects financiers
 <!-- tableau id=p514-t581 pages=514 -->
 Les engagements 2007 correspondent à des achats de matériel médical pour l’hôpital à bord du BPC. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 18,94 | 0,00 | 18,94 |
 | › | PLR (b) | 41,92 | 0,21 | 42,13 |
@@ -21794,7 +21794,7 @@ IV – Calendrier – Dates clés – Échéancier commandes-livraisons
 Les principaux engagements réalisés en 2007 concernent  le maintien des capacités opérationnelles du système d’information et de commandement du BPC, notamment en matière d’interopérabilité, l’étude du remplacement du système de combat des FAA, compte tenu de l’obsolescence de certaines de ses composantes, de premières évolutions de la charge utile du MINREM Dupuy de Lôme pour s’adapter aux évolutions de son contexte d’emploi  Cinq bâtiments RIFAN 1 ont été commandés. Un contrat d’intégration de la nacelle RECO NG au porte avions Charles de Gaulle a été engagé, en décembre 2007. La commande pour le soutien technique Hawkeye a été engagée en 2007. La commande de la suite du déploiement SIC 21 a été repoussée en 2008 du fait de difficultés industrielles. Telcomarsat et la conception RIFAN 2, ainsi que la commande du remplacement du banc de test NTI2 « RADCOM » pour AGE, ont également fait l’objet d’un report en 2008 afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). Des retraits d’engagement suite au solde du contrat (LOA) relatif à l’acquisition du 3ème AGE Hawkeye ont été réalisés. L’écart entre les paiements prévus et réalisés est dû à la notification en fin d’année du soutien technique Hawkeye, au lieu de la mi-2007, au décalage sur 2008 de la commande du banc NTI2 « RADCOM » ainsi qu'aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p517-t336 pages=517 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 313,68 | 145,84 | 459,52 |
 | › | PLR (b) | 301,73 | 37,36 | 339,09 |
@@ -21860,7 +21860,7 @@ Sans objet. 4.2 – Échéancier commandes-livraisons Sans objet. V – Aspects 
 Le principal engagement 2007 correspond à l’annuité 2007 du contrat de maintien en condition opérationnelle du système de combat SENIT 8 du porte-avions Charles de Gaulle. L’écart sur les engagements et les paiements résulte de compensation de créances entre l’Etat et DCNs. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p518-t541 pages=518 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 38,95 | 148,64 | 187,59 |
 | › | PLR (b) | 43,05 | 19,18 | 62,23 |
@@ -22042,7 +22042,7 @@ Titre 3 Titre 5 Titre 6 Titre 7 Total
 <!-- tableau id=p521-t707 pages=521 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 12 794,53 | 1 542,57 | 14 337,10 |
 | › | PLR (b) | 12 691,96 | 1 158,87 | 13 850,83 |
@@ -22254,7 +22254,7 @@ V – Aspects financiers
 <!-- tableau id=p525-t559 pages=525 -->
 Commentaires : Sans objet. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 159,15 | 0,00 | 159,15 |
 | › | PLR (b) | 159,96 | 0,03 | 159,99 |
@@ -22363,7 +22363,7 @@ Commande du soutien initial en 2009. V – Aspects financiers
 La commande du soutien initial n’a pas été engagée en 2007 en raison des discussions en cours avec les partenaires du programme. L’écart entre les paiements prévus et réalisés est dû aux mesures prises en gestion pour respecter les engagements du gouvernement en matière de maîtrise des dépenses de l’Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p527-t508 pages=527 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 5 816,88 | 110,00 | 5 926,88 |
 | › | PLR (b) | 5 808,60 | 3,59 | 5 812,19 |
@@ -22465,7 +22465,7 @@ Le marché de rénovation des C130 a été notifié le 22 janvier 2008. V – As
 Le marché de rénovation des C130, notifié début 2008, a nécessité des consommations d’AE fin 2007. L’écart entre les paiements prévus et réalisés est dû au report de commandes (marchés liés à l’A319 et à l’A310) dans l’optique de préserver des marges de manœuvre dans l’attente des décisions à venir (livre blanc et LPM). 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p529-t486 pages=529 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 2,15 | 48,03 | 50,18 |
 | › | PLR (b) | 3,69 | 47,60 | 51,29 |
@@ -22575,7 +22575,7 @@ Six avions commandés en 2004 font désormais l’objet d’une tranche conditio
 La consommation en AE correspond à l’engagement de plusieurs marchés portant principalement sur l’acquisition de rechanges, sur la commande de travaux de réduction du coût de possession des moteurs M88, et sur la commande de moteurs M88, ainsi que sur des travaux de traitement d’obsolescences de modules électroniques. Des commandes de rechanges et d’optionnels ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). L’écart entre la dotation de LFI en AE et le niveau d’engagement observé résulte de l’engagement de reports de crédits d’années antérieures. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p531-t724 pages=531 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 3 940,45 | 265,86 | 4 206,31 |
 | › | PLR (b) | 3 869,61 | 411,50 | 4 281,11 |
@@ -22670,7 +22670,7 @@ V – Aspects financiers
 <!-- tableau id=p533-t355 pages=533 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 84,41 | 0,00 | 84,41 |
 | › | PLR (b) | 85,80 | 0,47 | 86,27 |
@@ -22775,7 +22775,7 @@ Le niveau de paiements inférieur à la prévision de LFI résulte des retards d
 <!-- tableau id=p535-t131 pages=535 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 0,00 | 0,00 |
 | › | PLR (b) | 61,35 | 3,92 | 65,27 |
@@ -22865,7 +22865,7 @@ V – Aspects financiers
 <!-- tableau id=p536-t357 pages=536 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 64,51 | 4,57 | 69,08 |
 | › | PLR (b) | 7,07 | -0,59 | 6,48 |
@@ -22960,7 +22960,7 @@ V – Aspects financiers
 <!-- tableau id=p537-t664 pages=537 -->
 Limitation du besoin d’engagement aux hausses économiques de l’année. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 41,22 | 7,52 | 48,74 |
 | › | PLR (b) | 35,33 | 5,25 | 40,58 |
@@ -23161,7 +23161,7 @@ Voir § 1.2. V – Aspects financiers
 <!-- tableau id=p541-t409 pages=541 -->
 Les montants engagés en 2007 couvrent des hausses économiques. 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) PLR (b) Écart (b) – (a) | 10,54 | 2,00 | 12,54 |
 | › |  | 15,09 | 1,47 | 16,56 |
@@ -23265,7 +23265,7 @@ V – Aspects financiers
 La commande du marché COMSEC intégré sur le Mirage 2000 D et -5 a été repoussée afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p543-t296 pages=543 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 4,28 | 11,39 | 15,67 |
 | › | PLR (b) | 4,76 | 0,28 | 5,04 |
@@ -23385,7 +23385,7 @@ Maîtrise d'œuvre système : MOSS SAS. Consultation internationale pour les op�
 Une tranche de CLA 2000, une tranche de SRSA ainsi que les travaux d’infrastructure préliminaires à l’installation des systèmes à venir en 2008 ont été lancés en 2007. Des commandes liées à SRSA, à CLA 2000 et enfin à la MOSS ont été repoussées en 2008 afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre blanc et LPM). L’écart entre les paiements prévus et réalisés est dû au retard des livraisons de certains sous systèmes, à la baisse du niveau de commande et aux engagements du gouvernement en matière de maîtrise de l'évolution des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p545-t342 pages=545 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 391,20 | 114,19 | 505,39 |
 | › | PLR (b) | 453,22 | 50,38 | 503,60 |
@@ -23490,7 +23490,7 @@ Les engagements ont porté sur des hausses économiques et une étude destinée 
 <!-- tableau id=p547-t131 pages=547 -->
 5.2 – Utilisation des crédits (en M€ courant)
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 344,34 | 36,94 | 381,28 |
 | › | PLR (b) | 330,80 | 26,58 | 357,38 |
@@ -23587,7 +23587,7 @@ V – Aspects financiers
 La 3e étape de production du SAMP/T, qui commande 4 systèmes et  200 munitions, a été confirmée fin 2007. L’écart entre le niveau de paiements prévu au PLF 2007 et le niveau de paiement réalisé résulte d’une répartition différente des paiements entre les lignes budgétaires Air (sous-action 79), Terre (sous-action 29) et Marine (sous-action 57) du programme pour cette année, les écarts constatés sur chacune de ses sous-actions se compensant globalement au niveau du programme. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p548-t572 pages=548 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 602,65 | 344,53 | 947,18 |
 | › | PLR (b) | 595,31 | 256,29 | 851,60 |
@@ -23693,7 +23693,7 @@ V – Aspects financiers
 Le retrait d’engagements d’AE au solde du contrat (LOA) RSIP, établi lorsque le taux du dollar était supérieur au taux au moment du solde, explique principalement l’écart sur les AE. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p550-t444 pages=550 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 116,50 | 50,57 | 167,07 |
 | › | PLR (b) | 104,20 | 19,12 | 123,32 |
@@ -23802,7 +23802,7 @@ V – Aspects financiers
 Le maintien en condition opérationnelle du système ainsi que les adaptations et extensions nécessaires au fonctionnement de l’Armée de l’Air ont été engagés. L’engagement supplémentaire constaté est consécutif à des prises en compte de modifications de structures : déménagements de centres opérationnels. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p552-t328 pages=552 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 27,48 | 8,78 | 36,26 |
 | › | PLR (b) | 47,88 | 10,79 | 58,67 |
@@ -23884,7 +23884,7 @@ RDIP : Financement prévu sous forme CPE / Stratégie d’acquisition et organis
 Les principaux engagements ont porté sur l’achat de radios, de MCO, d’équipements de sécurité, d’extension des réseaux des bases, de passerelles et la préparation de RDIP. Certaines opérations (dont l’intégration de l’IFF-NG au Mirage 2000D et au Mirage 2000-5) ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). Des livraisons anticipées ont provoqué une accélération des paiements expliquant l’écart par rapport à la prévision. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p553-t686 pages=553 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 48,81 | 21,48 | 70,29 |
 | › | PLR (b) | 41,38 | 8,92 | 50,30 |
@@ -23984,7 +23984,7 @@ V – Aspects financiers
 La consommation en AE correspond à la commande de prestations complémentaires pour le système RECO NG. L’écart entre les paiements prévus et réalisés est dû à un retard industriel du SIDM. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p555-t624 pages=555 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 157,21 | 1,54 | 158,75 |
 | › | PLR (b) | 150,07 | 1,99 | 152,06 |
@@ -24135,7 +24135,7 @@ V – Aspects financiers
 La principale commande pour le M2000 Standard post R2 et pour le Mirage 2000-5 notifiée en 2007 est la tranche conditionnelle du marché d’intégration, de production et de soutien du MIDS au Mirage 2000. Différentes affaires (intégration du système de restitution de mission sur Mirage 2000D, chantiers SMA, mise à hauteur du simulateur 2000 et soutien technique de moteurs, rénovation des PUMA, MCO FENNEC MASA, rechanges GIRAFFE et de RECO NG dans le cadre de SAIM, matériels de préparation et restitution de mission ) ont été repoussées afin de préserver des marges de manœuvre dans l’attente des décisions à venir (Livre Blanc et LPM). L’écart entre les paiements prévus et réalisés est dû à la notification tardive en 2006 du marché d’intégration, de production et de soutien du MIDS au Mirage 2000 (au 3ème trimestre 2006) qui a entraîné le décalage des acomptes de fin 2007 à début 2008, et est lié aux engagements du gouvernement en matière d'évolution des dépenses de l'Etat. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p558-t639 pages=558 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 710,60 | 316,14 | 1 026,74 |
 | › | PLR (b) | 632,98 | 208,03 | 841,02 |
@@ -24297,7 +24297,7 @@ Titre 3 Titre 5 Titre 6 Titre 7 Total
 <!-- tableau id=p561-t707 pages=561 -->
 BILAN FIN 2007
 
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 239,24 | 176,83 | 416,07 |
 | › | PLR (b) | 381,20 | 1 059,59 | 1 440,79 |
@@ -24382,7 +24382,7 @@ Sans objet. 4.2 – Échéancier commandes-livraisons Sans objet. V – Aspects 
 Les principales commandes passées  en 2007 sont pour les « Investissements Cherbourg », l’ entreposage et la surveillance des éléments combustibles irradiés et certains déchets, le maintien en condition opérationnelle des installations liées à la propulsion nucléaire (équipements portuaires, réseaux énergie et système de transfert par marcheurs), des mises à hauteur de sécurité des INBS et l’installation du support terrestre, ainsi que des mises à hauteur de sécurité des infrastructures des zones des bassins et équipements portuaires à Cherbourg. En matière d’informatique générale, il a été procédé à la rénovation de serveurs, de la bureautique, de la messagerie, ainsi qu’à la rénovation des réseaux locaux de sites. Ont également été effectués la mise en place, un réseau confidentiel défense et l’achat de matériels de sécurité. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p563-t570 pages=563 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 40,42 | 37,80 | 78,22 |
 | › | PLR (b) | 172,76 | 56,02 | 228,78 |
@@ -24473,7 +24473,7 @@ Sans objet. 4.2 – Échéancier commandes-livraisons Sans objet. V – Aspects 
 Les principaux investissements techniques ont été la modernisation du Monge (acquisition radar NORA) et son entretien, l’installation du laboratoire chimique haute sécurité du CEB, le maintien des capacités techniques des radars de trajectographie et des moyens de télémesure du CELM, le maintien des capacités techniques et les mises aux normes réglementaires des moyens communs du CEPr ainsi que le maintien des capacités techniques des moyens informatique scientifique et technique du CTSN pour les plates-formes navales et de lutte air-surface. Ont également été réalisés l’entretien des sites de la DE et DET, ainsi que l’entretien programmé des matériels aériens du centre d’essais en vol. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p565-t560 pages=565 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 198,82 | 139,03 | 337,85 |
 | › | PLR (b) | 201,42 | 107,40 | 308,82 |
@@ -24717,7 +24717,7 @@ Sans objet. 4.2 – Échéancier commandes-livraisons Sans objet. V – Aspects 
 La consommation d’AE supérieure à la prévision est liée au changement de procédure en cours d’exécution 2007 dans le financement des prestations fournies par le CEA. 5.2 – Utilisation des crédits (en M€ courant)
 
 <!-- tableau id=p570-t519 pages=570 -->
-| Engagements | Engagements | Reste à payer fin 2006* | Engagement 2007 | Total |
+| Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
 | LPM | PLF (a) | 0,00 | 0,00 | 0,00 |
 | › | PLR (b) | 7,02 | 896,17 | 903,19 |

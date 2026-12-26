@@ -286,7 +286,7 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
 | + |  | Consommation 2007 |  | 96 021 134 | 96 021 134 |  |
@@ -306,7 +306,7 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- tableau id=p018-t492 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
 | + |  | Consommation 2007 |  | 94 537 456 | 94 537 456 |  |
@@ -331,7 +331,7 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- tableau id=p019-t255 pages=19 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 134 960 000 | 134 960 000 | 134 960 000 |
 |  | pluriannuel (libellé modifié) | 95 922 | 124 658 988 |  | 124 754 910 |
@@ -347,7 +347,7 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 <!-- tableau id=p019-t492 pages=19 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural |  | 110 400 000 | 110 400 000 | 110 400 000 |
 |  | pluriannuel (libellé modifié) | 95 922 | 99 595 102 |  | 99 691 024 |
@@ -425,7 +425,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel (libellé modifié) | 96 021 134 | 94 537 456 | 94 537 456 |  |  |
 | 02 | Fonction support | 208 440 | 197 406 | 197 406 |  |  |
@@ -522,7 +522,7 @@ L’indicateur 1.1 mesure le résultat de l’activité des organismes de consei
 <!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI |  | 87 750 000 | 87 750 000 |  | 87 750 000 | 87 750 000 |
 | + |  | Consommation |  | 96 021 134 | 96 021 134 |  | 94 537 456 | 94 537 456 |
@@ -835,7 +835,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p037-t236 pages=37 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat (nouveau) | 11 223 160 | 6 485 859 | 6 485 859 |  |  |
 | 02 | Fonction support (nouveau) | 124 203 | 124 203 | 124 203 |  |  |

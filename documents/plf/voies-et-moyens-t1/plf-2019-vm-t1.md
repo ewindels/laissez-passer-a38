@@ -5091,7 +5091,7 @@ L’article 46 de la LFI 2012 dispose que : « Est joint en annexe au projet de 
 <!-- tableau id=p140-t151 pages=140-142 -->
 DÉTAIL DES PLAFONNEMENTS POUR 2017
 
-| En milliers d'euros | En milliers d'euros |  | PLF 2019 - Exécution 2017 |
+| En milliers d'euros | + |  | PLF 2019 - Exécution 2017 |
 | --- | --- | --- | --- |
 | Taxe Affectataire |  |  | E px roéc du ut ii to 2n 0 1d 7u Plafond Reve 2rs 0e 1m 7ents |
 | › Taxe générale sur les activités polluantes (TGAP) ADEME - Agence de l'environnement et de la maîtrise de l'énergie |  | - 609 707 448 700 161 007 - 515 790 521 000 - |  |
@@ -5197,7 +5197,7 @@ DÉTAIL DES PLAFONNEMENTS POUR 2017
 <!-- tableau id=p143-t155 pages=143-145 -->
 DÉTAIL DES PLAFONNEMENTS POUR 2018 ET POUR 2019
 
-| En milliers d'euros | En milliers d'euros |  | PLF 2019 - Prévision 2018 | PLF 2019 - Prévision 2019 |
+| En milliers d'euros | + |  | PLF 2019 - Prévision 2018 | PLF 2019 - Prévision 2019 |
 | --- | --- | --- | --- | --- |
 | Taxe Affectataire |  |  | P pr ré ov di us ii to 2n 0 d 1u 8 Plafond R pe rév ve i 2r ss 0ie 1om 8nne en lt ss | P pr ré ov di us ii to 2n 0 d 1u 9 Plafond R pe rév ve i 2r ss 0ie 1om 9nne en lt ss |
 | Taxe générale sur les activités polluantes (TGAP) ADEME - Agence de l'environnement et de la maîtrise de l'énergie |  | - - 476 800 476 800 - 528 300 528 300 - |  |  |

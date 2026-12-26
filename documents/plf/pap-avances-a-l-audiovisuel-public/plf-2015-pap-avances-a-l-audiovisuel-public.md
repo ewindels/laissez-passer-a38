@@ -721,7 +721,7 @@ La prévision actualisée 2014 correspond à la révision des hypothèses budgé
 <!-- tableau id=p028-t254 pages=28 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 369 360 683 |  |
 | Total |  | 2 369 360 683 |  |
@@ -732,7 +732,7 @@ La prévision actualisée 2014 correspond à la révision des hypothèses budgé
 <!-- tableau id=p028-t379 pages=28 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 369 360 683 |  |
 | Total |  | 2 369 360 683 |  |
@@ -748,7 +748,7 @@ La prévision actualisée 2014 correspond à la révision des hypothèses budgé
 <!-- tableau id=p029-t255 pages=29 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 429 824 798 |  |
 | Total |  | 2 429 824 798 |  |
@@ -759,7 +759,7 @@ La prévision actualisée 2014 correspond à la révision des hypothèses budgé
 <!-- tableau id=p029-t379 pages=29 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 429 824 798 |  |
 | Total |  | 2 429 824 798 |  |
@@ -794,7 +794,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p031-t342 pages=31 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 950101 | Dégrèvement en faveur des personnes de condition modeste | 463 | 499 | 487 |
 |  | Contribution à l’audiovisuel public |  |  |  |
@@ -824,7 +824,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 2 369 360 683 | 2 369 360 683 |  | 2 369 360 683 | 2 369 360 683 |
 | Total |  |  | 2 369 360 683 | 2 369 360 683 |  | 2 369 360 683 | 2 369 360 683 |
@@ -1354,7 +1354,7 @@ Des efforts importants ont été entrepris ces dernières années pour limiter a
 <!-- tableau id=p048-t254 pages=48 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 267 249 469 |  |
 | Total |  | 267 249 469 |  |
@@ -1365,7 +1365,7 @@ Des efforts importants ont été entrepris ces dernières années pour limiter a
 <!-- tableau id=p048-t379 pages=48 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 267 249 469 |  |
 | Total |  | 267 249 469 |  |
@@ -1381,7 +1381,7 @@ Des efforts importants ont été entrepris ces dernières années pour limiter a
 <!-- tableau id=p049-t255 pages=49 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 265 940 903 |  |
 | Total |  | 265 940 903 |  |
@@ -1392,7 +1392,7 @@ Des efforts importants ont été entrepris ces dernières années pour limiter a
 <!-- tableau id=p049-t379 pages=49 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 265 940 903 |  |
 | Total |  | 265 940 903 |  |
@@ -1423,7 +1423,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p051-t221 pages=51 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | ARTE France |  | 267 249 469 | 267 249 469 |  | 267 249 469 | 267 249 469 |
 | Total |  |  | 267 249 469 | 267 249 469 |  | 267 249 469 | 267 249 469 |
@@ -1869,7 +1869,7 @@ Pour le COM 2010-2014, il avait été choisi d’abaisser la cible à terme (201
 <!-- tableau id=p066-t254 pages=66 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 614 392 236 |  |
 | Total |  | 614 392 236 |  |
@@ -1880,7 +1880,7 @@ Pour le COM 2010-2014, il avait été choisi d’abaisser la cible à terme (201
 <!-- tableau id=p066-t379 pages=66 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 614 392 236 |  |
 | Total |  | 614 392 236 |  |
@@ -1896,7 +1896,7 @@ Pour le COM 2010-2014, il avait été choisi d’abaisser la cible à terme (201
 <!-- tableau id=p067-t255 pages=67 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 614 524 966 |  |
 | Total |  | 614 524 966 |  |
@@ -1907,7 +1907,7 @@ Pour le COM 2010-2014, il avait été choisi d’abaisser la cible à terme (201
 <!-- tableau id=p067-t379 pages=67 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 614 524 966 |  |
 | Total |  | 614 524 966 |  |
@@ -1942,7 +1942,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p069-t342 pages=69 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 185 | 195 | 200 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -1964,7 +1964,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p070-t221 pages=70 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France |  | 614 392 236 | 614 392 236 |  | 614 392 236 | 614 392 236 |
 | Total |  |  | 614 392 236 | 614 392 236 |  | 614 392 236 | 614 392 236 |
@@ -2617,7 +2617,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p088-t221 pages=88 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Médias Monde (libellé modifié) |  | 247 082 000 | 247 082 000 |  | 247 082 000 | 247 082 000 |
 | Total |  |  | 247 082 000 | 247 082 000 |  | 247 082 000 | 247 082 000 |
@@ -3060,7 +3060,7 @@ Compte tenu des discussions en cours relatives au contrat d’objectifs et de mo
 <!-- tableau id=p100-t254 pages=100 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 90 869 000 |  |
 | Total |  | 90 869 000 |  |
@@ -3071,7 +3071,7 @@ Compte tenu des discussions en cours relatives au contrat d’objectifs et de mo
 <!-- tableau id=p100-t379 pages=100 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 90 869 000 |  |
 | Total |  | 90 869 000 |  |
@@ -3087,7 +3087,7 @@ Compte tenu des discussions en cours relatives au contrat d’objectifs et de mo
 <!-- tableau id=p101-t255 pages=101 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 70 950 976 |  |
 | Total |  | 70 950 976 |  |
@@ -3098,7 +3098,7 @@ Compte tenu des discussions en cours relatives au contrat d’objectifs et de mo
 <!-- tableau id=p101-t379 pages=101 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 70 950 976 |  |
 | Total |  | 70 950 976 |  |
@@ -3133,7 +3133,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p103-t342 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 185 | 195 | 200 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -3155,7 +3155,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p104-t221 pages=104 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel |  | 90 869 000 | 90 869 000 |  | 90 869 000 | 90 869 000 |
 | Total |  |  | 90 869 000 | 90 869 000 |  | 90 869 000 | 90 869 000 |
@@ -3672,7 +3672,7 @@ Sources des données : TV5 Monde.
 <!-- tableau id=p118-t612 pages=118 -->
 Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents :
 
-| _2010 | _2010 | 2011 | 2012 | 2013 | Prévision 2014 | Prévision 2015 |  |
+| _2010 | + | 2011 | 2012 | 2013 | Prévision 2014 | Prévision 2015 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | Permanents | 241,5 | 245,9 | 247,9 | 247,0 | augmentation | augmentation |
 |  | Non permanents | 132,7 | 145,2 | 156,9 | 149,1 | diminution | diminution |
@@ -3730,7 +3730,7 @@ La cible 2017 ne peut être communiquée à ce stade. Cette prévision dépendra
 <!-- tableau id=p120-t254 pages=120 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | TV5 Monde (nouveau) | 77 834 205 |  |
 | Total |  | 77 834 205 |  |
@@ -3741,7 +3741,7 @@ La cible 2017 ne peut être communiquée à ce stade. Cette prévision dépendra
 <!-- tableau id=p120-t379 pages=120 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | TV5 Monde (nouveau) | 77 834 205 |  |
 | Total |  | 77 834 205 |  |
@@ -3772,7 +3772,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p122-t221 pages=122 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | TV5 Monde |  | 77 834 205 | 77 834 205 |  | 77 834 205 | 77 834 205 |
 | Total |  |  | 77 834 205 | 77 834 205 |  | 77 834 205 | 77 834 205 |

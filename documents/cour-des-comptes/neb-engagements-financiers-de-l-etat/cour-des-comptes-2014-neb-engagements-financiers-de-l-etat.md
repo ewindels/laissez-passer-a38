@@ -48,7 +48,7 @@ errata: []
 <!-- tableau id=p002-t444 pages=2 -->
 Programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 47,60 Md€ 50,86 Md€ | 44,08 Md€ 47,34 Md€ | 43,83 Md€ 47,10 Md€ |
 | › Plafond d’emplois en ETPT | ETPT exécutés | Opérateurs : Opérateurs : plafond ETP exécutés d’emplois |  |
@@ -190,7 +190,7 @@ La charge de la dette ainsi que les appels en garantie de l’Etat constituent d
 <!-- tableau id=p008-t325 pages=8 -->
 Exécution de la mission Engagements financiers de l’Etat
 
-| M€ | M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | Mission |
+| M€ | + | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | AE | 46 654,0 | 208,4 | 568,9 | 171 | 0 | 47 602,3 |
 | › | CP | 46 654,0 | 208,4 | 569,1 | 171 | 3 261,7 | 50 864,1 |
@@ -288,7 +288,7 @@ Les mises en réserve réglementaire opérées au titre de l’exercice 2014 sur
 <!-- tableau id=p011-t315 pages=11 -->
 Mise en réserve réglementaire - mission Engagements financiers de l’Etat
 
-| M€ | M€ | PGM 145 | PGM 168 | Ensemble |
+| M€ | + | PGM 145 | PGM 168 | Ensemble |
 | --- | --- | --- | --- | --- |
 | LFI + Arrêté du 27.03.2014 | AE | 569,3 | 171 | 740,3 |
 | › | CP | 569,3 | 171 | 740,3 |
@@ -411,7 +411,7 @@ Le programme 114 – Appels en garantie de l’Etat comprend cinq actions. Quatr
 <!-- tableau id=p016-t191 pages=16 -->
 Exécution du programme 114 – Appels en garantie de l’Etat, par actions
 
-| € | € | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution Exécution 2013 2014 | Exécution Exécution 2013 2014 |
+| € | + | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution Exécution 2013 2014 | Exécution Exécution 2013 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01. agriculture et environnement | AE | 0 | 0 | 0 | 0 | 0 |
 | › | CP | 0 | 0 | 0 | 0 | 0 |

@@ -276,7 +276,7 @@ Indicateur 129-7.1 : Taux de déficit de transposition des directives européenn
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 607 583 256 | 505 773 859 | 10 695 000 | 591 109 719 | 510 960 457 | 10 695 000 |
 | › 01 | Coordination du travail gouvernemental | 83 577 996 | 88 191 524 |  | 83 577 996 | 90 431 524 |  |
@@ -957,7 +957,7 @@ Source des données : Les données sont fournies par le secteur juridique du SGA
 <!-- tableau id=p031-t254 pages=31 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 55 180 561 | 25 039 950 |  | 7 971 013 |  | 88 191 524 |  |
 | 02 | Coordination de la sécurité et de la défense | 43 288 638 | 98 182 621 | 103 475 648 | 895 500 |  | 245 842 407 |  |
@@ -976,7 +976,7 @@ Source des données : Les données sont fournies par le secteur juridique du SGA
 <!-- tableau id=p031-t511 pages=31 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 55 180 561 | 27 279 950 |  | 7 971 013 |  | 90 431 524 |  |
 | 02 | Coordination de la sécurité et de la défense | 43 288 638 | 105 845 306 | 100 763 739 | 895 500 |  | 250 793 183 |  |
@@ -1000,7 +1000,7 @@ Source des données : Les données sont fournies par le secteur juridique du SGA
 <!-- tableau id=p032-t255 pages=32 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 55 577 973 | 18 408 062 | 310 000 | 9 281 961 | 83 577 996 |  |
 | 02 | Coordination de la sécurité et de la défense | 36 343 977 | 108 740 644 | 100 760 000 | 625 000 | 246 469 621 |  |
@@ -1019,7 +1019,7 @@ Source des données : Les données sont fournies par le secteur juridique du SGA
 <!-- tableau id=p032-t505 pages=32 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 55 577 973 | 18 408 062 | 310 000 | 9 281 961 | 83 577 996 |  |
 | 02 | Coordination de la sécurité et de la défense | 36 343 977 | 106 520 644 | 88 580 000 | 625 000 | 232 069 621 |  |
@@ -1078,7 +1078,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p034-t342 pages=34 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120104 | Exonération du traitement attaché à la légion d’honneur et à la médaille militaire | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -1100,7 +1100,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p035-t221 pages=35 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 55 180 561 | 33 010 963 | 88 191 524 | 55 180 561 | 35 250 963 | 90 431 524 |
 | 02 | Coordination de la sécurité et de la défense | 43 288 638 | 202 553 769 | 245 842 407 | 43 288 638 | 207 504 545 | 250 793 183 |
@@ -1213,7 +1213,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p037-t343 pages=37 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 650 |
 | 02 | Coordination de la sécurité et de la défense | 531 |
@@ -4347,7 +4347,7 @@ Défenseur des droits Sources des données : Les données sont fournies par la d
 <!-- tableau id=p114-t254 pages=114 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 11 720 525 | 3 843 702 | 6 000 | 15 570 227 |  |
 | 03 | Conseil supérieur de l’audiovisuel | 21 198 543 | 10 861 762 |  | 32 060 305 | 50 000 |
@@ -4363,7 +4363,7 @@ Défenseur des droits Sources des données : Les données sont fournies par la d
 <!-- tableau id=p114-t450 pages=114 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 11 720 525 | 5 823 218 | 6 000 | 17 549 743 |  |
 | 03 | Conseil supérieur de l’audiovisuel | 21 198 543 | 15 861 762 |  | 37 060 305 | 50 000 |
@@ -4384,7 +4384,7 @@ Défenseur des droits Sources des données : Les données sont fournies par la d
 <!-- tableau id=p115-t255 pages=115 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 11 322 063 | 3 666 670 |  | 51 000 | 15 039 733 |  |
 | 03 | Conseil supérieur de l’audiovisuel | 21 280 381 | 11 679 314 |  |  | 32 959 695 |  |
@@ -4400,7 +4400,7 @@ Défenseur des droits Sources des données : Les données sont fournies par la d
 <!-- tableau id=p115-t451 pages=115 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 11 322 063 | 5 874 218 |  | 51 000 | 17 247 281 |  |
 | 03 | Conseil supérieur de l’audiovisuel | 21 280 381 | 16 879 314 |  |  | 38 159 695 |  |
@@ -4446,7 +4446,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p117-t221 pages=117 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 11 720 525 | 3 849 702 | 15 570 227 | 11 720 525 | 5 829 218 | 17 549 743 |
 | 03 | Conseil supérieur de l’audiovisuel | 21 198 543 | 10 861 762 | 32 060 305 | 21 198 543 | 15 861 762 | 37 060 305 |
@@ -4554,7 +4554,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p119-t135 pages=119 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Commission nationale de l’informatique et des libertés | 175 |
 | 03 | Conseil supérieur de l’audiovisuel | 290 |
@@ -5739,7 +5739,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p152-t221 pages=152 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles |  | 95 592 972 | 95 592 972 |  | 95 592 972 | 95 592 972 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées |  | 415 079 678 | 415 079 678 |  | 355 010 191 | 355 010 191 |
@@ -5876,7 +5876,7 @@ Ventilation des crédits par catégorie de dépenses - Plafond 2013
 <!-- tableau id=p155-t295 pages=155 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 03 | Emplois déconcentrés des services du Premier ministre (nouveau) | 837 |
 | Total |  | 837 |

@@ -513,7 +513,7 @@ Ceux-ci ont cependant été très inférieurs à ce qui était anticipé (63 M�
 <!-- tableau id=p024-t438 pages=24 -->
 Tableau n° 7 :  Exécution de l’action n°4 du programme 114
 
-| AE-CP / exécution M€ au 31.12 | AE-CP / exécution M€ au 31.12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
+| AE-CP / exécution M€ au 31.12 | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04.01 | Assurance-crédit | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04.02 | Assurance-prospection | 95,1 | 106,1 | 111,2 | 79,4 | 0 | 18,2 |
@@ -1260,7 +1260,7 @@ Source : DGT
 <!-- tableau id=p053-t216 pages=53 -->
 Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
-| Indicateur | Indicateur | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Prévision 2019 |
+| Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,83 | 2,71 | 3,04 | 3,43 | 2,87 | 2,76 |  |
@@ -1343,7 +1343,7 @@ n.s.* : l’indicateur n’est pas significatif lorsque le nombre de journées o
 <!-- tableau id=p056-t233 pages=56 -->
 Annexe n° 6 :  Indicateurs de performance du programme 145 « Épargne »
 
-| Indicateur | Indicateur | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Cible 2019 |
+| Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Cible 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne |  |  |  |  |  |  |  |  |  |
 |  | Montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du LDD (M€) | 1 635 | 1 730 | 1523 | 1189 | 914 | 951 | 881 | 969 |

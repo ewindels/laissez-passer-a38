@@ -8766,7 +8766,7 @@ Le décret n° 2025-1158 portant transfert de crédits du 3 décembre 2025 a tra
 <!-- tableau id=p239-t231 pages=239 -->
 La décomposition des ouvertures et des annulations, fonds de concours inclus, entre les actions est la suivante :
 
-| AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Action 05 | Action 06 | Total des actions |
+| AE | + | Action 01 | Action 02 | Action 03 | Action 04 | Action 05 | Action 06 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 18 889 |  |  |  | 18 889 |
 |  | report de fonds de concours |  |  | 5 470 |  |  |  | 5 470 |
@@ -8983,7 +8983,7 @@ Les dépenses de l’action « aide juridictionnelle » concernent : 1 – Les a
 4 – L’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats. La décomposition des crédits d’intervention consommés en 2025 par types de bénéficiaires est la suivante :
 
 <!-- tableau id=p246-t360 pages=246 -->
-| En euros | En euros | AE | CP |
+| En euros | + | AE | CP |
 | --- | --- | --- | --- |
 | Avocats | Aide juridictionnelle au sens strict § 1.2.1 Gardes à vue, retenues, auditions libres § 1.2.2 Médiation et composition pénales, « défèrements » § 1.2.3 Assistance aux détenus § 1.2.4 Abondement de la trésorerie des CARPA § 1.3 | 660 936 900 | 660 936 900 |
 | Autres auxiliaires intervenant à l’aide juridictionnelle § 2 |  | 20 276 078 | 20 388 870 |

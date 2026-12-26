@@ -728,7 +728,7 @@ a) Evolution des indicateurs de performance du programme 114 – Appels en garan
 Bien que le programme 114 – Appels en garantie de l’Etat soit accompagné d’un nombre important d’indicateurs de performance (sept au total), ceux-ci ne couvrent en pratique que le champ d’application de l’action n°04 (développement international de l’économie française). Entre 2008 et 2012, ces indicateurs ont évolué comme suit.
 
 <!-- tableau id=p032-t368 pages=32 -->
-| Indicateur | Indicateur | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Cible 2012 | Réalisé 2012 | Cible 2013 |
+| Indicateur | + | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Cible 2012 | Réalisé 2012 | Cible 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,93 | 2,92 | 2,81 | 2,83 | 2-4,5 | 2,80 | 2-4,5 |
 | › | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (flux) | 2,67 | 2,48 | 2,72 | 2,87 | 2-4,5 | 2,41 | 2-4,5 |
@@ -1252,7 +1252,7 @@ Le programme 145 – Epargne est accompagné d’un large éventail d’indicate
 <!-- tableau id=p052-t391 pages=52-53 -->
 Entre 2008 et 2012, ces indicateurs ont évolué comme suit.
 
-| Indicateur | Indicateur | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Cible 2012 | Prévision mi 2012 | Réalisé 2012 | Cible 2013 |
+| Indicateur | + | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Cible 2012 | Prévision mi 2012 | Réalisé 2012 | Cible 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1 | Pourcentage des ressources centralisées au fonds d’épargne et employées au financement du logement social et de la politique de la ville (%) | 53,2 | 56,4 | 65,3 | 65,4 | 67,3 | 62,2 | 58,7 | 63,2 |
 |  | Part de l’encours des prêts sur fonds d’épargne consacrée au financement du programme du logement social et de la politique de la ville (%) | n/a | n/a | 89,8 | 88,8 | >= 90 | >=90 | 87,3 | >= 90 |

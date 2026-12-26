@@ -194,7 +194,7 @@ Indicateur 307-2.2 : Délais moyens de délivrance des titres
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 307 | Administration territoriale | 1 700 484 263 | 1 727 912 075 | 73 140 905 | 1 712 627 215 | 1 726 252 093 | 73 140 905 |
 | › 01 | Coordination de la sécurité des personnes et des biens | 169 237 492 | 174 211 214 |  | 169 237 492 | 174 211 214 |  |
@@ -625,7 +625,7 @@ Avec les démarches de qualité, les préfectures sont entrées dans une démarc
 <!-- tableau id=p025-t254 pages=25 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 174 211 214 |  |  | 174 211 214 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 625 396 054 | 11 657 732 |  | 637 053 786 | 46 000 000 |
@@ -640,7 +640,7 @@ Avec les démarches de qualité, les préfectures sont entrées dans une démarc
 <!-- tableau id=p025-t462 pages=25 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 174 211 214 |  |  | 174 211 214 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 625 396 054 | 11 657 732 |  | 637 053 786 | 46 000 000 |
@@ -660,7 +660,7 @@ Avec les démarches de qualité, les préfectures sont entrées dans une démarc
 <!-- tableau id=p026-t255 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 169 237 492 |  |  | 169 237 492 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 619 021 807 | 11 657 732 |  | 630 679 539 | 49 888 000 |
@@ -675,7 +675,7 @@ Avec les démarches de qualité, les préfectures sont entrées dans une démarc
 <!-- tableau id=p026-t462 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 169 237 492 |  |  | 169 237 492 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 619 021 807 | 11 657 732 |  | 630 679 539 | 49 888 000 |
@@ -720,7 +720,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p028-t221 pages=28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 174 211 214 | 0 | 174 211 214 | 174 211 214 | 0 | 174 211 214 |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 625 396 054 | 11 657 732 | 637 053 786 | 625 396 054 | 11 657 732 | 637 053 786 |
@@ -827,7 +827,7 @@ A l’exception de 74 emplois de centrale rattachés au programme en 2013 en rai
 <!-- tableau id=p030-t604 pages=30 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 2 950 |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres | 11 990 |
@@ -1828,7 +1828,7 @@ L’année 2012 a vu l’enregistrement d’un grand nombre de nouvelles formati
 <!-- tableau id=p059-t254 pages=59 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 68 637 967 | 68 637 967 |  |
 | 02 | Organisation des élections | 25 538 000 | 163 588 000 |  | 20 630 000 | 209 756 000 |  |
@@ -1843,7 +1843,7 @@ L’année 2012 a vu l’enregistrement d’un grand nombre de nouvelles formati
 <!-- tableau id=p059-t438 pages=59 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 68 637 967 | 68 637 967 |  |
 | 02 | Organisation des élections | 25 538 000 | 163 073 788 |  | 20 630 000 | 209 241 788 |  |
@@ -1863,7 +1863,7 @@ L’année 2012 a vu l’enregistrement d’un grand nombre de nouvelles formati
 <!-- tableau id=p060-t255 pages=60 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 76 264 408 | 76 264 408 |  |
 | 02 | Organisation des élections | 1 010 000 | 57 822 800 | 3 153 000 | 565 000 | 62 550 800 |  |
@@ -1878,7 +1878,7 @@ L’année 2012 a vu l’enregistrement d’un grand nombre de nouvelles formati
 <!-- tableau id=p060-t438 pages=60 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 76 264 408 | 76 264 408 |  |
 | 02 | Organisation des élections | 1 010 000 | 54 863 000 | 3 153 000 | 565 000 | 59 591 000 |  |
@@ -1923,7 +1923,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p062-t221 pages=62 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  | 68 637 967 | 68 637 967 |  | 68 637 967 | 68 637 967 |
 | 02 | Organisation des élections | 25 538 000 | 184 218 000 | 209 756 000 | 25 538 000 | 183 703 788 | 209 241 788 |
@@ -2022,7 +2022,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- tableau id=p064-t565 pages=64 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 03 | Commission nationale des comptes de campagne et des financements politiques | 43 |
 | Total |  | 43 |
@@ -2937,7 +2937,7 @@ En 2013, l’échéance des marchés relatifs aux radars de circulation a permis
 <!-- tableau id=p088-t254 pages=88 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major et services centraux | 350 566 992 | 31 783 831 |  | 382 350 823 | 833 715 |
 | 03 | Système d’information et de communication |  | 40 761 085 | 9 667 140 | 50 428 225 | 2 945 000 |
@@ -2953,7 +2953,7 @@ En 2013, l’échéance des marchés relatifs aux radars de circulation a permis
 <!-- tableau id=p088-t442 pages=88 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major et services centraux | 350 566 992 | 32 177 714 |  | 382 744 706 | 833 715 |
 | 03 | Système d’information et de communication |  | 40 761 085 | 9 447 140 | 50 208 225 | 2 945 000 |
@@ -2974,7 +2974,7 @@ En 2013, l’échéance des marchés relatifs aux radars de circulation a permis
 <!-- tableau id=p089-t255 pages=89 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major et services centraux | 348 988 459 | 32 177 362 |  | 381 165 821 | 2 623 715 |
 | 03 | Système d’information et de communication | 0 | 42 073 085 | 9 235 140 | 51 308 225 | 2 945 000 |
@@ -2990,7 +2990,7 @@ En 2013, l’échéance des marchés relatifs aux radars de circulation a permis
 <!-- tableau id=p089-t443 pages=89 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major et services centraux | 348 988 459 | 32 571 245 |  | 381 559 704 | 2 623 715 |
 | 03 | Système d’information et de communication | 0 | 42 073 085 | 9 235 140 | 51 308 225 | 2 945 000 |
@@ -3036,7 +3036,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p091-t221 pages=91 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major et services centraux | 350 566 992 | 31 783 831 | 382 350 823 | 350 566 992 | 32 177 714 | 382 744 706 |
 | 03 | Système d’information et de communication |  | 50 428 225 | 50 428 225 |  | 50 208 225 | 50 208 225 |
@@ -3301,7 +3301,7 @@ Le plafond d’emplois des services d’administration centrale s’élève à 3
 <!-- tableau id=p095-t431 pages=95 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État-major et services centraux | 5 216 |
 | 08 | Immigration, asile et intégration | 546 |

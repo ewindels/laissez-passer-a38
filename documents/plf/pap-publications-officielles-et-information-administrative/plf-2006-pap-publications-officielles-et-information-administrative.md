@@ -174,7 +174,7 @@ Section des opérations courantes
 <!-- tableau id=p008-t373 pages=8 -->
 Section des opérations en capital
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
+| Numéro des lignes et désignation des recettes | + | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- |
 |  | Reprise du résultat d’exploitation Amortissements Diminution de stocks constatée en fin de gestion Produit brut des emprunts Autres recettes en capital Prélèvement sur le fonds de roulement | 5.736.965 5.736.965 5.736.965 |  | 11.605.760 | \+5.868.795 644.598 +6.513.393 5.868.795 |
 | 9800 |  |  |  |  |  |
@@ -253,7 +253,7 @@ TABLEAU DES RECETTES
 <!-- tableau id=p010-t097 pages=10 -->
 Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 
-| Recettes 2005 | Recettes 2005 | 1 LFI année 2004 | 2 Réel année 2004 | 3 Ratio › 2 sur 1 | 4 LFI année 2005 | 5 Projection année 2005 | 6 Ratio › 5 sur 2 | 7 Évolution des recettes › 2005 sur 2004 | 8 Ratio › 5 sur 4 |
+| Recettes 2005 | + | 1 LFI année 2004 | 2 Réel année 2004 | 3 Ratio › 2 sur 1 | 4 LFI année 2005 | 5 Projection année 2005 | 6 Ratio › 5 sur 2 | 7 Évolution des recettes › 2005 sur 2004 | 8 Ratio › 5 sur 4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7013 | ANNONCES | 142 320 000 | 166 179 749 | 117% | 132 002 186 | 150 170 450 | 90,37% | -15 721 219 | 114% |
 | 7013100 | ASSOCIATIONS | 3 200 000 | 3 371 735 | 105% | 3 535 300 | 3 188 184 | 94,56% | -183 551 | 90% |
@@ -977,7 +977,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p034-t466 pages=34 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 3 | 3 | 0 |  |
 | Catégorie A |  |  | 141 | 140 | -1 |  |

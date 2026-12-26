@@ -354,7 +354,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p018-t254 pages=18 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 039 141 200 |  |
 | Totaux |  | 2 039 141 200 |  |
@@ -365,7 +365,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p018-t379 pages=18 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 039 141 200 |  |
 | Totaux |  | 2 039 141 200 |  |
@@ -381,7 +381,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t255 pages=19 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 985 845 000 |  |
 | Totaux |  | 1 985 845 000 |  |
@@ -392,7 +392,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p019-t379 pages=19 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | France Télévisions | 1 985 845 000 |  |
 | Totaux |  | 1 985 845 000 |  |
@@ -427,7 +427,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 950101 | Dégrèvement en faveur des personnes de condition modeste | 471 | 475 | 488 |
 |  | Redevance audiovisuelle |  |  |  |
@@ -757,7 +757,7 @@ Précisions méthodologiques : en cohérence avec l’indicateur 3-2, les ressou
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions |  | 2 039 141 200 | 2 039 141 200 |  | 2 039 141 200 | 2 039 141 200 |
 | Totaux |  |  | 2 039 141 200 | 2 039 141 200 |  | 2 039 141 200 | 2 039 141 200 |
@@ -991,7 +991,7 @@ Trois objectifs ont été retenus pour analyser la performance du programme « A
 <!-- tableau id=p040-t254 pages=40 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 232 348 970 |  |
 | Totaux |  | 232 348 970 |  |
@@ -1002,7 +1002,7 @@ Trois objectifs ont été retenus pour analyser la performance du programme « A
 <!-- tableau id=p040-t379 pages=40 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | ARTE France | 232 348 970 |  |
 | Totaux |  | 232 348 970 |  |
@@ -1018,7 +1018,7 @@ Trois objectifs ont été retenus pour analyser la performance du programme « A
 <!-- tableau id=p041-t255 pages=41 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | ARTE-France | 223 333 540 |  |
 | Totaux |  | 223 333 540 |  |
@@ -1029,7 +1029,7 @@ Trois objectifs ont été retenus pour analyser la performance du programme « A
 <!-- tableau id=p041-t379 pages=41 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | ARTE-France | 223 333 540 |  |
 | Totaux |  | 223 333 540 |  |
@@ -1263,7 +1263,7 @@ Précisions méthodologiques : somme du budget permanent et du budget renfort et
 <!-- tableau id=p050-t221 pages=50 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | ARTE France |  | 232 348 970 | 232 348 970 |  | 232 348 970 | 232 348 970 |
 | Totaux |  |  | 232 348 970 | 232 348 970 |  | 232 348 970 | 232 348 970 |
@@ -1507,7 +1507,7 @@ Enfin, le COM qui lie Radio France et l’Etat arrivant à échéance à la fin 
 <!-- tableau id=p059-t254 pages=59 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 559 694 843 |  |
 | Totaux |  | 559 694 843 |  |
@@ -1518,7 +1518,7 @@ Enfin, le COM qui lie Radio France et l’Etat arrivant à échéance à la fin 
 <!-- tableau id=p059-t379 pages=59 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 559 694 843 |  |
 | Totaux |  | 559 694 843 |  |
@@ -1534,7 +1534,7 @@ Enfin, le COM qui lie Radio France et l’Etat arrivant à échéance à la fin 
 <!-- tableau id=p060-t255 pages=60 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 539 455 560 |  |
 | Totaux |  | 539 455 560 |  |
@@ -1545,7 +1545,7 @@ Enfin, le COM qui lie Radio France et l’Etat arrivant à échéance à la fin 
 <!-- tableau id=p060-t379 pages=60 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Radio France | 539 455 560 |  |
 | Totaux |  | 539 455 560 |  |
@@ -1580,7 +1580,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p062-t342 pages=62 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 250 | 260 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -1831,7 +1831,7 @@ Précisions méthodologiques : les ressources propres, constituées des ressourc
 <!-- tableau id=p071-t221 pages=71 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France |  | 559 694 843 | 559 694 843 |  | 559 694 843 | 559 694 843 |
 | Totaux |  |  | 559 694 843 | 559 694 843 |  | 559 694 843 | 559 694 843 |
@@ -2047,7 +2047,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p079-t254 pages=79 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la | 65 288 200 |  |
 |  | France (libellé modifié) |  |  |
@@ -2059,7 +2059,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p079-t395 pages=79 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la | 65 288 200 |  |
 |  | France (libellé modifié) |  |  |
@@ -2076,7 +2076,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p080-t255 pages=80 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Radio France Internationale | 58 717 000 |  |
 | Totaux |  | 58 717 000 |  |
@@ -2087,7 +2087,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p080-t379 pages=80 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Radio France Internationale | 58 717 000 |  |
 | Totaux |  | 58 717 000 |  |
@@ -2118,7 +2118,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p082-t236 pages=82 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la France (libellé modifié) | 65 288 200 | 65 288 200 |
 | Totaux |  | 65 288 200 | 65 288 200 |
@@ -2224,7 +2224,7 @@ Le nouveau plan stratégique de la chaîne sera soumis à la conférence des min
 <!-- tableau id=p087-t221 pages=87 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la France (libellé modifié) |  | 65 288 200 | 65 288 200 |  | 65 288 200 | 65 288 200 |
 | Totaux |  |  | 65 288 200 | 65 288 200 |  | 65 288 200 | 65 288 200 |
@@ -2448,7 +2448,7 @@ Enfin, le COM qui lie l’INA et l’Etat arrivant à échéance à la fin de l�
 <!-- tableau id=p096-t254 pages=96 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 86 172 400 |  |
 | Totaux |  | 86 172 400 |  |
@@ -2459,7 +2459,7 @@ Enfin, le COM qui lie l’INA et l’Etat arrivant à échéance à la fin de l�
 <!-- tableau id=p096-t379 pages=96 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 86 172 400 |  |
 | Totaux |  | 86 172 400 |  |
@@ -2475,7 +2475,7 @@ Enfin, le COM qui lie l’INA et l’Etat arrivant à échéance à la fin de l�
 <!-- tableau id=p097-t255 pages=97 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 83 313 600 |  |
 | Totaux |  | 83 313 600 |  |
@@ -2486,7 +2486,7 @@ Enfin, le COM qui lie l’INA et l’Etat arrivant à échéance à la fin de l�
 <!-- tableau id=p097-t379 pages=97 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 83 313 600 |  |
 | Totaux |  | 83 313 600 |  |
@@ -2521,7 +2521,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p099-t342 pages=99 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 240 | 250 | 260 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -2740,7 +2740,7 @@ Précisions méthodologiques : recettes commerciales rapportées aux recettes to
 <!-- tableau id=p106-t221 pages=106 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel |  | 86 172 400 | 86 172 400 |  | 86 172 400 | 86 172 400 |
 | Totaux |  |  | 86 172 400 | 86 172 400 |  | 86 172 400 | 86 172 400 |
@@ -3055,7 +3055,7 @@ Précisions méthodologiques : L’information de la population est recueillie g
 <!-- tableau id=p120-t221 pages=120 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Passage à la télévision tout numérique |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | Totaux |  |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |

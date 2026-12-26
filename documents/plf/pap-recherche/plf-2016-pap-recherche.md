@@ -13726,7 +13726,7 @@ L’indicateur est obtenu en divisant le coût en euros par étudiant de l’ann
 La cible est fixée de façon à assurer une décroissance maîtrisée des coûts de formation qui permette de maintenir la qualité de la formation en adéquation avec les besoins des milieux économiques. L’effet de la prise en compte du GENES sur les indicateurs 4.1 n’est pas mesurable, le GENES n’ayant pas de comptabilité analytique. En revanche, l’effet de la sortie de Supélec est tout à fait mesurable. Le tableau ci-dessous, avec les données retraitées pour l’année 2014, permet l’analyse de l’évolution de l’indicateur 4.1 depuis 2014 sur le périmètre des écoles hors Supélec.
 
 <!-- tableau id=p387-t530 pages=387 -->
-| Indicateur | Indicateur | résultat 2014 (hors Supélec) |
+| Indicateur | + | résultat 2014 (hors Supélec) |
 | --- | --- | --- |
 | 4.1 | Coût unitaire de formation par étudiant | 93,00 |
 <!-- /tableau -->

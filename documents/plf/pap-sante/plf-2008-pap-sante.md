@@ -105,7 +105,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 | Santé publique et prévention | 288 510 008 | 290 272 040 |  | 288 510 008 | 290 272 040 |  |
 | › 01 | Pilotage de la politique de santé publique | 31 363 485 | 30 941 738 |  | 31 363 485 | 30 941 738 |  |
@@ -214,7 +214,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 5 405 800 | 25 535 938 | 30 941 738 |  |
 | 02 | Déterminants de santé | 13 786 010 | 20 975 614 | 34 761 624 |  |
@@ -228,7 +228,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p014-t426 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 5 405 800 | 25 535 938 | 30 941 738 |  |
 | 02 | Déterminants de santé | 13 786 010 | 20 975 614 | 34 761 624 |  |
@@ -247,7 +247,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 7 119 000 | 24 244 485 | 31 363 485 |  |
 | 02 | Déterminants de santé | 10 422 000 | 21 029 314 | 31 451 314 |  |
@@ -261,7 +261,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p015-t426 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 7 119 000 | 24 244 485 | 31 363 485 |  |
 | 02 | Déterminants de santé | 10 422 000 | 21 029 314 | 31 451 314 |  |
@@ -280,7 +280,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 13 258 672 |  | 33 787 799 | 47 046 471 |
 | 02 | Déterminants de santé | 8 277 273 |  | 7 233 318 | 15 510 591 |
@@ -294,7 +294,7 @@ La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a pré
 <!-- tableau id=p016-t426 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 12 802 593 |  | 29 536 731 | 42 339 324 |
 | 02 | Déterminants de santé | 8 018 838 | 5 641 | 7 836 867 | 15 861 346 |
@@ -337,7 +337,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p018-t321 pages=18 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 120204 | Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses" (Impôt sur le revenu) | 250 | 210 | 210 |
@@ -368,7 +368,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p019-t143 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 230304 | Amortissement exceptionnel pour dépenses de mise aux normes dans les hôtels, cafés et restaurants | _ | ε | 15 |
@@ -387,7 +387,7 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique | 30 941 738 | 30 941 738 |
 | 02 | Déterminants de santé | 34 761 624 | 34 761 624 |
@@ -906,7 +906,7 @@ L’indicateur proposé vise à renseigner l’efficacité du programme en terme
 <!-- tableau id=p039-t221 pages=39 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé publique |  | 30 941 738 | 30 941 738 |  | 30 941 738 | 30 941 738 |
 | 02 | Déterminants de santé |  | 34 761 624 | 34 761 624 |  | 34 761 624 | 34 761 624 |
@@ -1962,7 +1962,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p072-t254 pages=72 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 200 000 | 67 638 463 | 72 838 463 |  |
 | 03 | Modernisation du système de soins | 35 941 997 | 6 551 671 | 42 493 668 |  |
@@ -1974,7 +1974,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p072-t384 pages=72 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 5 200 000 | 67 638 463 | 72 838 463 |  |
 | 03 | Modernisation du système de soins | 35 941 997 | 4 716 671 | 40 658 668 |  |
@@ -1991,7 +1991,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p073-t255 pages=73 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 3 370 144 | 63 210 826 | 66 580 970 |  |
 | 02 | Accessibilité de l’offre de soins |  | 1 640 616 | 1 640 616 |  |
@@ -2004,7 +2004,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p073-t397 pages=73 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 3 370 144 | 63 210 826 | 66 580 970 |  |
 | 02 | Accessibilité de l’offre de soins |  | 1 640 616 | 1 640 616 |  |
@@ -2022,7 +2022,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p074-t255 pages=74 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 3 641 171 |  | 62 276 600 | 65 917 771 |
 | 02 | Accessibilité de l’offre de soins | 75 000 |  | 1 602 932 | 1 677 932 |
@@ -2035,7 +2035,7 @@ Le présent programme a pour objet le pilotage stratégique de l’offre de soin
 <!-- tableau id=p074-t397 pages=74 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 3 191 094 |  | 62 185 800 | 65 376 894 |
 | 02 | Accessibilité de l’offre de soins |  |  | 1 677 932 | 1 677 932 |
@@ -2076,7 +2076,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p076-t321 pages=76 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 160204 | Exonération d’impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines (Impôt sur le revenu) | 2 | 2 | 2 |
@@ -2109,7 +2109,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p077-t143 pages=77 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | 080202 | Dégrèvement en faveur des entreprises de transport sanitaire (Taxe professionnelle) | 23 | 18 | 19 |
@@ -2127,7 +2127,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p078-t236 pages=78 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 72 838 463 | 72 838 463 |
 | 03 | Modernisation du système de soins | 42 493 668 | 40 658 668 |
@@ -2324,7 +2324,7 @@ Précisions méthodologiques :  Il s’agira de mesurer via des enquêtes de pop
 <!-- tableau id=p086-t221 pages=86 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins |  | 72 838 463 | 72 838 463 |  | 72 838 463 | 72 838 463 |
 | 03 | Modernisation du système de soins |  | 42 493 668 | 42 493 668 |  | 40 658 668 | 40 658 668 |
@@ -2851,7 +2851,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p105-t254 pages=105 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 7 671 900 | 16 909 815 | 24 581 715 | 2 000 000 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 500 000 | 500 000 |  |
@@ -2864,7 +2864,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p105-t437 pages=105 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 7 671 900 | 16 909 815 | 24 581 715 | 2 000 000 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 500 000 | 500 000 |  |
@@ -2882,7 +2882,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p106-t255 pages=106 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12 851 432 | 18 866 247 | 31 717 679 | 1 500 000 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 3 048 568 | 3 048 568 |  |
@@ -2895,7 +2895,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p106-t437 pages=106 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12 851 432 | 18 866 247 | 31 717 679 | 1 500 000 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 3 048 568 | 3 048 568 |  |
@@ -2913,7 +2913,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p107-t255 pages=107 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 16 337 630 | 742 392 | 29 167 891 | 46 247 913 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | 99 016 |  | 4 746 883 | 4 845 899 |
@@ -2926,7 +2926,7 @@ En matière de prise en charge sanitaire et sociale, les mesures prises se sont 
 <!-- tableau id=p107-t437 pages=107 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 15 065 993 | 661 722 | 30 244 236 | 45 971 951 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  |  | 4 185 059 | 4 185 059 |
@@ -2970,7 +2970,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p109-t236 pages=109 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 24 581 715 | 24 581 715 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | 500 000 | 500 000 |
@@ -3181,7 +3181,7 @@ Précisions méthodologiques : zones prioritaires pour la période : Etats de la
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des volets préventif, sanitaire et répressif |  | 24 581 715 | 24 581 715 |  | 24 581 715 | 24 581 715 |
 | 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 500 000 | 500 000 |  | 500 000 | 500 000 |

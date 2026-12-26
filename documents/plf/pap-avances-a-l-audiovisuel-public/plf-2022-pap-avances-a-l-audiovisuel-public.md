@@ -1233,7 +1233,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p037-t425 pages=37 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 950101 | Dégrèvement en faveur des personnes de condition modeste Contribution à l'audiovisuel public Bénéficiaires 2020 : 4508000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2004 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1605 bis-2° | 611 | 624 | nc |
 | 950102 | Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis" Contribution à l'audiovisuel public Bénéficiaires 2020 : 66000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2004 - Dernière modification : 2012 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1605 bis-3° | 10 | 7 | nc |

@@ -102,7 +102,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rénovation urbaine |  | Ministre de l’emploi, de la cohésion sociale et du logement | 400 000 000 |  | 386 000 000 |  |  |  |
 | Équité sociale et territoriale et soutien |  | Ministre de l’emploi, de la cohésion sociale et du logement | 755 983 000 |  | 794 983 000 |  |  |  |
@@ -118,7 +118,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 305 044 500 | 400 000 000 |  | 233 044 500 | 386 000 000 |  |
 | › 01 | Logements participant à la rénovation urbaine (ancien) | 213 500 000 |  |  | 133 000 000 |  |  |
@@ -247,7 +247,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine (nouveau) | 400 000 000 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) |  |  |
@@ -259,7 +259,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p016-t406 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine (nouveau) | 356 000 000 |  |
 | 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) | 30 000 000 |  |
@@ -276,7 +276,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation urbaine | 213 500 000 |  |
 | 02 | Aménagement des quartiers participant à la rénovation urbaine | 91 544 500 |  |
@@ -288,7 +288,7 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- tableau id=p017-t406 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation urbaine | 133 000 000 |  |
 | 02 | Aménagement des quartiers participant à la rénovation urbaine | 100 044 500 |  |
@@ -322,7 +322,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 730216 | Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine | _ | 100 | 300 |
 <!-- /tableau -->
@@ -339,7 +339,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine (nouveau) | 400 000 000 | 356 000 000 |
 | 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) |  | 30 000 000 |
@@ -598,7 +598,7 @@ Précisions méthodologiques : Sources des données : délégation interministé
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine |  | 400 000 000 | 400 000 000 |  | 356 000 000 | 356 000 000 |
 | 04 | Grands projets de ville - opérations de renouvellement urbain |  |  |  |  | 30 000 000 | 30 000 000 |
@@ -1016,7 +1016,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p046-t255 pages=46 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 353 345 000 | 353 345 000 |  |
 | 02 | Revitalisation économique et emploi |  |  | 359 130 000 | 359 130 000 |  |
@@ -1029,7 +1029,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p046-t419 pages=46 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 383 745 000 | 383 745 000 |  |
 | 02 | Revitalisation économique et emploi |  |  | 366 730 000 | 366 730 000 |  |
@@ -1047,7 +1047,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p047-t255 pages=47 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 361 775 980 | 361 775 980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 372 050 000 | 372 050 000 |  |
@@ -1060,7 +1060,7 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- tableau id=p047-t418 pages=47 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 381 665 980 | 381 665 980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 377 360 000 | 377 360 000 |  |
@@ -1104,7 +1104,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p049-t254 pages=49 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 220101 | Exonération plafonnée à 61 000 euros de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine | 170 | 170 | 170 |
 | 320127 | Déduction des versements effectués dans le cadre de souscriptions en numéraire au capital des petites et moyennes entreprises situées dans les ZFU | _ | ε | 5 |
@@ -1116,7 +1116,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p049-t427 pages=49 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 050103 | Exonération en faveur des immeubles situés dans les ZFU créées en 1996 | 6 | 5 | 5 |
 | 050104 | Exonération en faveur des immeubles situées dans les ZFU créées en 2003 | 4 | 6 | 6 |
@@ -1136,7 +1136,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p050-t236 pages=50 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et développement social | 353 345 000 | 383 745 000 |
 | 02 | Revitalisation économique et emploi | 359 130 000 | 366 730 000 |
@@ -1504,7 +1504,7 @@ Précisions méthodologiques : Source de données : délégation interministéri
 <!-- tableau id=p063-t221 pages=63 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  | 353 345 000 | 353 345 000 |  | 383 745 000 | 383 745 000 |
 | 02 | Revitalisation économique et emploi |  | 359 130 000 | 359 130 000 |  | 366 730 000 | 366 730 000 |
@@ -2097,7 +2097,7 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 <!-- tableau id=p085-t255 pages=85 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 911 000 000 |  |
 | 02 | Accompagnement des publics en difficulté | 7 990 000 |  |
@@ -2109,7 +2109,7 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 <!-- tableau id=p085-t398 pages=85 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 911 000 000 |  |
 | 02 | Accompagnement des publics en difficulté | 7 990 000 |  |
@@ -2126,7 +2126,7 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 <!-- tableau id=p086-t255 pages=86 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 107 000 000 |  |
 | 02 | Accompagnement des publics en difficulté | 7 676 000 |  |
@@ -2138,7 +2138,7 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 <!-- tableau id=p086-t398 pages=86 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5 107 000 000 |  |
 | 02 | Accompagnement des publics en difficulté | 7 676 000 |  |
@@ -2171,7 +2171,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p088-t254 pages=88 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110234 | Crédit d’impôt prime d’assurance contre les impayés de loyers | _ | 3 | 5 |
 | 120201 | Exonération de l’allocation logement et de l’aide personnalisée au logement | 30 | 30 | 30 |
@@ -2191,7 +2191,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p089-t236 pages=89 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 4 911 000 000 | 4 911 000 000 |
 | 02 | Accompagnement des publics en difficulté | 7 990 000 | 7 990 000 |
@@ -2394,7 +2394,7 @@ Précisions méthodologiques : Sources des données : agence nationale pour l’
 <!-- tableau id=p098-t221 pages=98 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles |  | 4 911 000 000 | 4 911 000 000 |  | 4 911 000 000 | 4 911 000 000 |
 | 02 | Accompagnement des publics en difficulté |  | 7 990 000 | 7 990 000 |  | 7 990 000 | 7 990 000 |
@@ -2732,7 +2732,7 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 <!-- tableau id=p111-t255 pages=111 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 860 000 | 1 026 800 000 | 1 032 660 000 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 700 000 | 3 000 000 | 7 700 000 |  |
@@ -2747,7 +2747,7 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 <!-- tableau id=p111-t452 pages=111 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 860 000 | 849 500 000 | 855 360 000 |  |
 | 02 | Soutien à l’accession à la propriété |  | 4 700 000 | 10 000 000 | 14 700 000 |  |
@@ -2767,7 +2767,7 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 <!-- tableau id=p112-t255 pages=112 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 700 000 | 991 000 000 | 996 700 000 |  |
 | 02 | Soutien à l’accession à la propriété |  |  | 14 743 395 | 14 743 395 |  |
@@ -2782,7 +2782,7 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 <!-- tableau id=p112-t451 pages=112 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 5 700 000 | 939 000 000 | 944 700 000 |  |
 | 02 | Soutien à l’accession à la propriété |  |  | 84 743 395 | 84 743 395 |  |
@@ -2828,7 +2828,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p114-t254 pages=114-115 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 400 | 900 | 1000 |
 | 110236 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes | _ | 30 | 30 |
@@ -2886,7 +2886,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p115-t714 pages=115 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 050102 | Exonération en faveur des immeubles à caractère social | 6 | 5 | 4 |
 | 070201 | Dégrèvement d’office gestionnaire de foyers et OSBL agréés pour les logements loués à des personnes défavorisées | 11 | 12 | 12 |
@@ -2900,7 +2900,7 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- tableau id=p116-t144 pages=116 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110210 | Réduction d’impôt au titre des investissements locatifs et de la réhabilitation de logements situés dans les D.O.M., à Saint-Pierre-et-Miquelon, à Mayotte, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises | 170 | 170 | 170 |
 <!-- /tableau -->
@@ -2915,7 +2915,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p117-t236 pages=117 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc | 1 032 660 000 | 855 360 000 |
 | 02 | Soutien à l’accession à la propriété | 7 700 000 | 14 700 000 |
@@ -3305,7 +3305,7 @@ Précisions méthodologiques : Unité de mesure : consommation d’énergie en T
 <!-- tableau id=p133-t221 pages=133 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  | 1 032 660 000 | 1 032 660 000 |  | 855 360 000 | 855 360 000 |
 | 02 | Soutien à l’accession à la propriété |  | 7 700 000 | 7 700 000 |  | 14 700 000 | 14 700 000 |
@@ -3382,7 +3382,7 @@ A été prévue au programme une enveloppe pour les mesures catégorielles compr
 <!-- tableau id=p135-t295 pages=135 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Construction locative et amélioration du parc |  |
 | 02 | Soutien à l’accession à la propriété |  |

@@ -179,7 +179,7 @@ L’évolution des crédits du PITE sur la période 2013-2015 répond aux object
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 112 | Impulsion et coordination de la politique d’aménagement du territoire | 282 821 299 | 263 310 000 | 250 000 | 300 473 383 | 280 745 583 | 250 000 |
 | › 01 | Attractivité économique et compétitivité des territoires | 112 740 000 | 104 300 000 |  | 127 040 000 | 114 700 000 |  |
@@ -513,7 +513,7 @@ L’indicateur proposé permet de mesurer, à partir des outils centraux du site
 <!-- tableau id=p023-t254 pages=23 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires |  | 7 100 000 | 97 200 000 | 104 300 000 |  |
 | 02 | Développement solidaire et équilibré des territoires |  |  | 133 500 000 | 133 500 000 |  |
@@ -526,7 +526,7 @@ L’indicateur proposé permet de mesurer, à partir des outils centraux du site
 <!-- tableau id=p023-t413 pages=23 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires |  | 7 100 000 | 107 600 000 | 114 700 000 |  |
 | 02 | Développement solidaire et équilibré des territoires |  |  | 140 535 583 | 140 535 583 |  |
@@ -544,7 +544,7 @@ L’indicateur proposé permet de mesurer, à partir des outils centraux du site
 <!-- tableau id=p024-t255 pages=24 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires |  | 7 400 000 | 105 340 000 | 112 740 000 |  |
 | 02 | Développement solidaire et équilibré des territoires | 0 |  | 144 113 426 | 144 113 426 |  |
@@ -557,7 +557,7 @@ L’indicateur proposé permet de mesurer, à partir des outils centraux du site
 <!-- tableau id=p024-t413 pages=24 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires |  | 7 400 000 | 119 640 000 | 127 040 000 |  |
 | 02 | Développement solidaire et équilibré des territoires | 0 |  | 147 465 510 | 147 465 510 |  |
@@ -606,7 +606,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p026-t342 pages=26-28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse | 200 | 225 | 230 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -723,7 +723,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
 <!-- tableau id=p029-t137 pages=29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 090104 | Réduction de 25 % des bases imposées en Corse au profit des communes et des | 5 | 5 | 6 |
 |  | EPCI.Suppression des parts départementales et régionales |  |  |  |
@@ -766,7 +766,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p030-t137 pages=30 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 420106 | Exonération de l’imposition forfaitaire annuelle des sociétés exonérées d’impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse | 1 | 1 | 1 |
 | › | Imposition forfaitaire annuelle |  |  |  |
@@ -787,7 +787,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires |  | 104 300 000 | 104 300 000 |  | 114 700 000 | 114 700 000 |
 | 02 | Développement solidaire et équilibré des territoires |  | 133 500 000 | 133 500 000 |  | 140 535 583 | 140 535 583 |
@@ -877,7 +877,7 @@ L’ensemble des effectifs de la DATAR sont positionnés en administration centr
 <!-- tableau id=p033-t135 pages=33 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 04 | Instruments de pilotage et d’étude | 134 |
 | Total |  | 134 |
@@ -1795,7 +1795,7 @@ Sources des données : Directions de l’alimentation, de l’agriculture et de 
 <!-- tableau id=p059-t254 pages=59 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | 1 485 000 | 15 000 | 9 901 636 | 11 401 636 |  |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 22 232 561 | 22 232 561 | 30 000 000 |
@@ -1809,7 +1809,7 @@ Sources des données : Directions de l’alimentation, de l’agriculture et de 
 <!-- tableau id=p059-t442 pages=59 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | 1 485 000 | 15 000 | 8 438 957 | 9 938 957 |  |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 23 234 915 | 23 234 915 | 25 000 000 |
@@ -1828,7 +1828,7 @@ Sources des données : Directions de l’alimentation, de l’agriculture et de 
 <!-- tableau id=p060-t255 pages=60 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | 1 479 963 | 20 000 | 9 201 673 | 10 701 636 |  |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 28 581 302 | 28 581 302 | 30 000 000 |
@@ -1842,7 +1842,7 @@ Sources des données : Directions de l’alimentation, de l’agriculture et de 
 <!-- tableau id=p060-t442 pages=60 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | 1 479 957 | 20 000 | 7 739 000 | 9 238 957 |  |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse |  |  | 18 775 539 | 18 775 539 | 40 000 000 |
@@ -1885,7 +1885,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p062-t221 pages=62 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne |  | 11 401 636 | 11 401 636 |  | 9 938 957 | 9 938 957 |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse |  | 22 232 561 | 22 232 561 |  | 23 234 915 | 23 234 915 |

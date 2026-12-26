@@ -955,7 +955,7 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | Prévision LFI 2011 | 99 284 372 | 138 497 204 | 138 039 887 |  | 375 821 463 | 376 921 463 |
 | + |  | Consommation 2011 | 83 400 207 | 143 828 796 | 150 609 154 |  |  | 377 838 157 |
@@ -983,7 +983,7 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | Prévision LFI 2011 | 87 784 372 | 117 307 906 | 174 746 988 |  | 379 839 266 | 388 102 138 |
 | + |  | Consommation 2011 | 88 948 318 | 96 642 519 | 128 437 095 |  |  | 314 027 932 |
@@ -1013,7 +1013,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p036-t377 pages=36 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Patrimoine monumental | 178 090 586 |
 | 02 | Architecture | 27 121 911 |
@@ -1223,7 +1223,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p041-t342 pages=41-43 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques dont la gestion ne procure pas de revenus | 35 | 35 | 35 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2522,7 +2522,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- tableau id=p075-t605 pages=75 -->
 Le montant des crédits consommés s'élève à 5,57 M€ en AE=CP, répartis comme suit :
 
-| Bénéficiaires / Projet | Bénéficiaires / Projet | LFI › AE=CP | Exécution › AE=CP |
+| Bénéficiaires / Projet | + | LFI › AE=CP | Exécution › AE=CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Direction générale des patrimoines (service du patrimoine) | 0,31 | 0,05 |
 | Musées | Réunion des musées nationaux | 2,11 | 1,98 |
@@ -4983,7 +4983,7 @@ L'indicateur relatif à l'intensité de la diffusion des spectacles mesure le no
 <!-- tableau id=p142-t254 pages=142 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2012 | 288 588 245 | 5 300 000 | 371 344 756 |  | 665 233 001 | 665 233 001 |
 | + |  | Consommation 2012 | 273 923 624 | 3 810 092 | 370 069 238 | 12 278 043 | 660 080 997 |  |
@@ -5001,7 +5001,7 @@ L'indicateur relatif à l'intensité de la diffusion des spectacles mesure le no
 <!-- tableau id=p142-t474 pages=142 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2012 | 289 718 245 | 11 500 000 | 417 674 756 |  | 718 893 001 | 718 893 001 |
 | + |  | Consommation 2012 | 275 837 470 | 1 705 784 | 420 857 255 | 12 278 043 | 710 678 552 |  |
@@ -5024,7 +5024,7 @@ L'indicateur relatif à l'intensité de la diffusion des spectacles mesure le no
 <!-- tableau id=p143-t255 pages=143 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2011 | 295 128 327 | 21 900 000 | 365 001 674 | 682 030 001 | 682 030 001 |
 | + |  | Consommation 2011 | 302 588 849 | 19 520 811 | 478 074 014 |  | 800 183 674 |
@@ -5039,7 +5039,7 @@ L'indicateur relatif à l'intensité de la diffusion des spectacles mesure le no
 <!-- tableau id=p143-t429 pages=143 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2011 | 293 128 327 | 7 800 000 | 363 001 674 | 663 930 001 | 663 930 001 |
 | + |  | Consommation 2011 | 301 039 390 | 7 424 194 | 394 203 923 |  | 702 667 507 |
@@ -5059,7 +5059,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p144-t377 pages=144 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 679 400 068 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 61 475 072 |
@@ -5212,7 +5212,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p148-t342 pages=148-149 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730301 | Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles | 60 | 60 | 90 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -5273,7 +5273,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p149-t435 pages=149-150 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 57 | 60 | 59 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -7998,7 +7998,7 @@ L'optimisation de l'immeuble Pyramides nécessitera des travaux structurants plu
 <!-- tableau id=p226-t255 pages=226 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2011 |  | 142 975 303 | 33 698 846 | 70 682 373 |  | 247 356 522 | 259 196 522 |
 | + |  | Consommation 2011 | 591 | 145 525 819 | 38 185 868 | 80 152 585 |  |  | 263 864 863 |
@@ -8021,7 +8021,7 @@ L'optimisation de l'immeuble Pyramides nécessitera des travaux structurants plu
 <!-- tableau id=p226-t514 pages=226 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2011 |  | 142 975 303 | 12 345 607 | 69 551 119 |  | 224 872 029 | 230 572 029 |
 | + |  | Consommation 2011 | 591 | 145 202 700 | 4 224 896 | 71 696 723 |  |  | 221 124 910 |
@@ -8049,7 +8049,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p227-t377 pages=227 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 184 727 880 |
 | 02 | Soutien à l’éducation artistique et culturelle | 29 007 528 |
@@ -8244,7 +8244,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p232-t342 pages=232 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 57 | 60 | 59 |
 | › | Impôt sur les sociétés |  |  |  |
@@ -8387,7 +8387,7 @@ Fonds de concours et attribution de produit Pour l’année 2012, 8 728 616 € 
 Dégel des crédits mis en réserve 4,63 M€ en AE et 5,70 M€ en CP ont été dégelés le 30 novembre 2012. Les 5,7 M€ de dégel de réserve de précaution ont été utilisé d’une part pour réabonder les subventions pour charges de service public des opérateurs de l’enseignement supérieur culture (2,9 M€). Le solde de 2,8 M€ a permis d’honorer les engagements de l’État en matière de Bourses sur critères sociaux et le paiement des loyers budgétaires. Mouvements de fongibilité (T2 vers T3) Un mouvement de fongibilité des crédits de titre 2 vers le titre 3 a été effectué fin 2012, d’un montant de 1,6 M€ en AE=CP, destiné à rembourser une partie de la dette du ministère de la culture et de la communication concernant l’inventaire des monuments historiques. Titre 2 et hors titre 2, les écarts par rapport à la consommation par action, incluant les mouvements de fongibilité se résume comme suit :
 
 <!-- tableau id=p237-t333 pages=237 -->
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | AE › Prévision › LFI, FDC et ADP | AE › Consommation › 2012 › LFI, FDC et ADP | AE › Ecart par rapport à la prévision | CP › Prévision LFI › LFI, FDC et ADP | CP › Consommation › 2012 › LFI, FDC et ADP | CP › Ecart par rapport à la prévision |
+| Numéro et intitulé de l’action › / sous-action | + | AE › Prévision › LFI, FDC et ADP | AE › Consommation › 2012 › LFI, FDC et ADP | AE › Ecart par rapport à la prévision | CP › Prévision LFI › LFI, FDC et ADP | CP › Consommation › 2012 › LFI, FDC et ADP | CP › Ecart par rapport à la prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | AE | AE | AE | CP | CP | CP |
 | › 1 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 210 803 621 € | 214 111 636 € | 3 308 015 € | 228 869 871 € | 223 077 425 € | - 5 792 446 € |
@@ -8527,7 +8527,7 @@ Les effectifs répartis dans le tableau ci-dessus n'incluent pas les emplois tra
 <!-- tableau id=p241-t135 pages=241 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 07 | Fonctions de soutien du ministère | 10 995 | 10 773 |
 | Total |  | 10 995 | 10 773 |

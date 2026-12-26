@@ -2309,7 +2309,7 @@ Outre la mise en œuvre de ces financements, il convient de souligner les évolu
 - Les premières estimations chiffrées du budget 2023 de la Cour pénale internationale (CPI) sont en forte hausse par rapport à 2022. La Cour explique cette augmentation significative par i) l’accroissement de ses enquêtes en Ukraine liées à l’agression russe, ii) le recrutement et le déploiement d’un nombre conséquent d’enquêteurs sur le terrain pour son activité juridictionnelle, ainsi que la mise sur pied d’un nouveau système de traitement et conservation des éléments de preuves recueillis. En conséquence, compte tenu de la quote-part de la France au budget de la CPI, la contribution obligatoire devrait être en augmentation de 2,3 M€ par rapport à 2022.
 
 <!-- tableau id=p063-t506 pages=63-64 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE = CP |
 | --- | --- | --- |
 | AIEA-EUR | Agence internationale de l’énergie atomique | 14 884 150 |
 | AIEA FCT | Agence internationale de l’énergie atomique - Fonds de coopération technique en euros | 3 945 752 |

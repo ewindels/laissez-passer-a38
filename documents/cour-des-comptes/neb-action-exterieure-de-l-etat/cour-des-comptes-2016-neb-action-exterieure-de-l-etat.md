@@ -960,7 +960,7 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- tableau id=p055-t211 pages=55 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 970,76 | 1 961,96 | 721,4 | 721,4 | 370,58 | 370,58 | 7,76 | 139,29 | 3 070,49 | 3 193,23 |
 | LFR | Ouverture Annulations |  |  | 0,004 | 0,004 |  |  |  |  |  |  |
@@ -1015,7 +1015,7 @@ Source : MAEDI, Chorus présentation Cour.
 <!-- tableau id=p056-t348 pages=56-57 -->
 \3. Exécution par action et sous-action en hors titre 2
 
-| (HT2) M€ | (HT2) M€ | Exécution 2015 › AE | Exécution 2015 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Evolution › AE | Evolution › CP |
+| (HT2) M€ | + | Exécution 2015 › AE | Exécution 2015 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 105 |  | 1 223,62 | 1 233,98 | 1 439,86 | 1 436,85 | 17,7 % | 16,4 % |
 | Action 1 | Coordination de l’action diplomatique | 20,54 | 20,61 | 25,25 | 22,13 | 22,9 % | 7,4 % |
@@ -1052,7 +1052,7 @@ Source : MAEDI.
 <!-- tableau id=p057-t367 pages=57 -->
 \4. Taux d’exécution des crédits disponibles en hors titre 2
 
-| HT2 / M€ | HT2 / M€ | Gestion 2015 › Crédits disponibles | Gestion 2015 › Crédits consommés | Gestion 2015 › Conso./crédits disp. | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. |
+| HT2 / M€ | + | Gestion 2015 › Crédits disponibles | Gestion 2015 › Crédits consommés | Gestion 2015 › Conso./crédits disp. | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1437,18 | 1223,62 | 85,14 % | 1 462,28 | 1 439,86 | 98,47 % |
 | P.105 |  |  |  |  |  |  |  |

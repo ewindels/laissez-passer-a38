@@ -353,7 +353,7 @@ Indicateur 206-1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t244 pages=15-16 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 154 | Économie et développement durable de l’agriculture, de la pêche et des territoires | 1 974 272 374 | 1 955 797 076 | 7 000 000 | 2 030 789 756 | 1 986 537 162 | 7 000 000 |
 | › 11 | Adaptation des filières à l’évolution des marchés | 482 792 100 | 475 849 250 |  | 458 392 100 | 471 565 143 |  |
@@ -616,7 +616,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t342 pages=25-28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 800201 | Taux réduit de taxe intérieure de consommation applicable au fioul domestique utilisé comme carburant diesel | 1 000 | 1 000 | 1 000 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -762,7 +762,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 <!-- tableau id=p028-t577 pages=28-29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 060201 | Pertes de récoltes ou de bétail | 8 | 75 | 22 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -820,7 +820,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 475 849 250 | 471 565 143 |
 | 12 | Gestion des crises et des aléas de la production | 37 000 000 | 37 590 366 |
@@ -1341,7 +1341,7 @@ D’une part, certaines corrections peuvent être liées au jugement porté par 
 <!-- tableau id=p047-t221 pages=47 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés |  | 475 849 250 | 475 849 250 |  | 471 565 143 | 471 565 143 |
 | 12 | Gestion des crises et des aléas de la production |  | 37 000 000 | 37 000 000 |  | 37 590 366 | 37 590 366 |
@@ -3655,7 +3655,7 @@ Enfin, la gestion des risques s’inscrit également dans les priorités du prog
 <!-- tableau id=p107-t254 pages=107 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Gestion des forêts publiques et protection de la forêt (nouveau) | 185 785 400 | 9 744 378 | 16 952 040 | 212 481 818 |  |
 | 12 | Développement économique de la filière et gestion durable (nouveau) | 17 826 601 |  | 123 466 277 | 141 292 878 |  |
@@ -3667,7 +3667,7 @@ Enfin, la gestion des risques s’inscrit également dans les priorités du prog
 <!-- tableau id=p107-t400 pages=107 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Gestion des forêts publiques et protection de la forêt (nouveau) | 185 785 400 | 12 352 224 | 20 758 482 | 218 896 106 |  |
 | 12 | Développement économique de la filière et gestion durable (nouveau) | 17 835 251 |  | 125 802 635 | 143 637 886 |  |
@@ -3684,7 +3684,7 @@ Enfin, la gestion des risques s’inscrit également dans les priorités du prog
 <!-- tableau id=p108-t255 pages=108 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 021 949 |  | 17 240 976 | 30 262 925 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 167 700 000 | 1 000 000 |  | 168 700 000 |  |
@@ -3698,7 +3698,7 @@ Enfin, la gestion des risques s’inscrit également dans les priorités du prog
 <!-- tableau id=p108-t442 pages=108 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 021 949 |  | 21 244 386 | 34 266 335 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 167 700 000 | 1 000 000 |  | 168 700 000 |  |
@@ -3743,7 +3743,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p110-t342 pages=110-111 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 400108 | Exonération partielle des bois et forêts et des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA | 50 | 45 | 25 |
 |  | Impôt de solidarité sur la fortune |  |  |  |
@@ -3809,7 +3809,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 <!-- tableau id=p111-t526 pages=111 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 060103 | Exonération en faveur des terrains plantés en bois | 7 | 7 | nc |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -3833,7 +3833,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p112-t236 pages=112 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Gestion des forêts publiques et protection de la forêt (nouveau) | 212 481 818 | 218 896 106 |
 | 12 | Développement économique de la filière et gestion durable (nouveau) | 141 292 878 | 143 637 886 |
@@ -3990,7 +3990,7 @@ Mode de calcul : nombre de départs de feux qui ont été éteints avant de dép
 <!-- tableau id=p120-t221 pages=120 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Gestion des forêts publiques et protection de la forêt |  | 212 481 818 | 212 481 818 |  | 218 896 106 | 218 896 106 |
 | 12 | Développement économique de la filière et gestion durable |  | 141 292 878 | 141 292 878 |  | 143 637 886 | 143 637 886 |
@@ -4953,7 +4953,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p150-t342 pages=150 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 180307 | Provision pour dépenses de mise en conformité en matière de sécurité alimentaire et pour mise aux normes dans les hôtels, cafés et restaurants | ε | - | - |
 | › | Impôt sur le revenu |  |  |  |
@@ -4974,7 +4974,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p151-t236 pages=151 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 20 159 352 | 20 159 352 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 106 429 494 | 106 062 694 |
@@ -5394,7 +5394,7 @@ Dénominateur : Quantité consommée moyenne journalière pour un adulte (gramme
 <!-- tableau id=p169-t221 pages=169 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 20 159 352 | 20 159 352 |  | 20 159 352 | 20 159 352 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 106 429 494 | 106 429 494 |  | 106 062 694 | 106 062 694 |
@@ -5507,7 +5507,7 @@ Le plafond d'emplois du programme 206, soit 4 676 ETPT, est réparti uniquement 
 <!-- tableau id=p171-t488 pages=171 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 4 676 |
 | Total |  | 4 676 |
@@ -6711,7 +6711,7 @@ Il s'agit notamment de développer les classes du goût, en faisant intervenir l
 <!-- tableau id=p200-t139 pages=200 -->
 Les crédits d'intervention du PNA dédiés à chacun de ces axes se répartissent de la manière suivante :
 
-| Axes d'action du PNA | Axes d'action du PNA | AE | CP |
+| Axes d'action du PNA | + | AE | CP |
 | --- | --- | --- | --- |
 |  | Mieux manger en situation précaire | 560 712 | 831 151 |
 |  | Prendre de bonnes habitudes alimentaires dans le cadre scolaire et périscolaire | 131 905 | 161 370 |
@@ -7245,7 +7245,7 @@ La mise en œuvre de la loi de modernisation agricole et de la pêche (LMAP) con
 <!-- tableau id=p216-t254 pages=216 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 176 440 150 | 55 038 716 | 300 000 | 150 000 | 231 928 866 | 524 800 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 13 750 000 | 4 087 500 | 100 000 |  | 17 937 500 | 1 650 000 |
@@ -7259,7 +7259,7 @@ La mise en œuvre de la loi de modernisation agricole et de la pêche (LMAP) con
 <!-- tableau id=p216-t474 pages=216 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 176 440 150 | 42 419 120 | 300 000 | 150 000 | 219 309 270 | 524 800 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 13 750 000 | 4 287 500 | 554 454 |  | 18 591 954 | 1 650 000 |
@@ -7278,7 +7278,7 @@ La mise en œuvre de la loi de modernisation agricole et de la pêche (LMAP) con
 <!-- tableau id=p217-t255 pages=217 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 172 648 204 | 33 890 085 | 300 000 | 150 000 | 206 988 289 |  |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 19 550 000 | 5 026 000 | 200 000 |  | 24 776 000 |  |
@@ -7292,7 +7292,7 @@ La mise en œuvre de la loi de modernisation agricole et de la pêche (LMAP) con
 <!-- tableau id=p217-t482 pages=217 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 172 648 204 | 41 268 443 | 300 000 | 150 000 | 214 366 647 |  |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 19 550 000 | 5 576 000 | 200 000 |  | 25 326 000 |  |
@@ -7340,7 +7340,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p219-t236 pages=219 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 231 928 866 | 219 309 270 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 17 937 500 | 18 591 954 |
@@ -7725,7 +7725,7 @@ Sources des données : les données sont issues du suivi d'activité des service
 <!-- tableau id=p231-t221 pages=231 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 176 440 150 | 55 488 716 | 231 928 866 | 176 440 150 | 42 869 120 | 219 309 270 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 13 750 000 | 4 187 500 | 17 937 500 | 13 750 000 | 4 841 954 | 18 591 954 |
@@ -7863,7 +7863,7 @@ La répartition entre niveau régional et départemental sera effectuée après 
 <!-- tableau id=p233-t735 pages=233-234 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 2 057 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 126 |

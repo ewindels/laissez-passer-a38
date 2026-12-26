@@ -188,7 +188,7 @@ Aperçu général de l'exécution 2011 (AE) en M€
 <!-- tableau id=p012-t640 pages=12 -->
 Aperçu général de l'exécution 2011 (CP) en M€
 
-| Programmes | Programmes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
+| Programmes | + | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n° 119 | concours financiers aux communes et groupements de | 775,92 | 778,01 | 742,93 |
 <!-- /tableau -->

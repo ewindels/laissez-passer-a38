@@ -19146,7 +19146,7 @@ Du fait des évolutions de la feuille de route CONTACT, le lancement de l’incr
 <!-- tableau id=p464-t154 pages=464 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2025 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2025 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | CONTACT étape 1 | Postes portatifs | 2000 | 2 000 | 2000 |  |
 | › CONTACT étape 2 | Postes véhicule | 2 750 | 2 750 | 2750 |  |
@@ -22438,7 +22438,7 @@ Pour les autres opérations :
 L’opération ATEF vise à répondre au besoin de l’armée de l’Air et de l’Espace et de la Marine nationale pour le renouvellement des moyens de formation (avions et simulateurs) de l’École d’aviation de transport située sur la base aérienne d’Avord. Elle doit permettre le remplacement des avions Xingu, utilisés pour la spécialisation transport des pilotes et dont le retrait de service est prévu à l’horizon 2029-2030, ainsi que les travaux d’infrastructure directement nécessaires à la formation des stagiaires. II – CIBLE
 
 <!-- tableau id=p537-t570 pages=537 -->
-| Matériels | Matériels | Initiale | PAP 2025 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2025 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 | 2 |  |

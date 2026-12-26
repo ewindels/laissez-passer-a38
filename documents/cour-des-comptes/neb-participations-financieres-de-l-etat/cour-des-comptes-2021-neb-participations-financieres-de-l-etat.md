@@ -886,7 +886,7 @@ Par ailleurs, les dépenses engagées relèvent en fait principalement de progra
 <!-- tableau id=p051-t363 pages=51 -->
 Tableau n° 4 : Engagements et décaissements du FII
 
-| Programmes | Programmes |  | Engagement › 2021 |  | Décaissement › 2021 |  | Engagements › 2018-2021 |  | Décaissements › 2018-2021 |
+| Programmes | + |  | Engagement › 2021 |  | Décaissement › 2021 |  | Engagements › 2018-2021 |  | Décaissements › 2018-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Grands défis |  | 0 |  | 0 |  | 77,4 |  | 36,1 |
 | Nano 2022 |  |  | 25 |  | 25 |  | 100 |  | 100 |

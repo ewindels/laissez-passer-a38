@@ -132,7 +132,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Justice judiciaire |  | Garde des sceaux, ministre de la justice | 2.671.509.329 |  | 2.476.269.329 |  | 29.475 |  |
 | Administration pénitentiaire |  | Garde des sceaux, ministre de la justice | 2.823.146.261 |  | 2.134.836.260 |  | 31.020 |  |
@@ -152,7 +152,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2.169.266.360 | 2.671.509.329 | 510.000 | 2.157.665.360 | 2.476.269.329 | 510.000 |
 | › 01 | Traitement et jugement des contentieux civils | 601.575.793 | 706.972.545 | 120.000 | 601.575.793 | 706.972.545 | 120.000 |
@@ -199,7 +199,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2.169.266.360 | 2.671.509.329 | 510.000 | 2.157.665.360 | 2.476.269.329 | 510.000 |
 |  | Titre 2. Dépenses de personnel | 1.381.147.832 | 1.664.483.717 |  | 1.381.147.832 | 1.664.483.717 |  |
@@ -262,7 +262,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des |  |  |  |  |  |  |
 |  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
@@ -282,7 +282,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t456 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des |  |  |  |  |  |  |
 |  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
@@ -1181,7 +1181,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p028-t516 pages=28 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  |  | 7.507 | 7.600 | \+93 | 764.548.148 |
 | Personnels d’encadrement |  |  | 1.986 | 1.992 | \+6 | 116.400.282 |
@@ -1785,7 +1785,7 @@ Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 
 <!-- tableau id=p044-t241 pages=44 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 45.521.946 | 45.521.946 | 46.972.763 | 46.972.763 |
 | Transferts ou dotations |  |  |  | 154.962.000 | 5.582.000 | 582.000 | 582.000 |
@@ -2027,7 +2027,7 @@ Formation (ENM, ENG)
 <!-- tableau id=p049-t129 pages=49 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Traitement et jugement des contentieux civils |  | 706.972.545 | \+327.594.301 | \+48.096.338 | 1.082.663.184 |
 | Conduite de la politique pénale et jugement des affaires pénales |  | 978.416.462 | \+402.436.398 | \+54.478.027 | 1.435.330.887 |
@@ -2124,7 +2124,7 @@ La part de ces crédits est évaluée à hauteur de 1.033.011 euros. La réparti
 <!-- tableau id=p052-t244 pages=52 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
 |  | placées sous main de justice | 956.510.436 | 606.088.031 | 356.977.475 | 6.000.000 | 1.925.575.942 |  |
@@ -2141,7 +2141,7 @@ Autorisations d’engagement
 <!-- tableau id=p052-t430 pages=52 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
 |  | placées sous main de justice | 956.510.436 | 44.986.455 | 231.467.475 | 5.200.000 | 1.238.164.366 |  |
@@ -3810,7 +3810,7 @@ Il s’agit de dépenses de matériel et de mobilier immobilisé.
 <!-- tableau id=p084-t241 pages=84 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 26.754.891 | 26.754.891 | 26.754.891 | 26.754.891 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -3988,7 +3988,7 @@ Formation (ENAP)
 <!-- tableau id=p088-t129 pages=88 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice |  | 1.238.164.366 | \+108.461.325 | \+70.146.769 | 1.416.772.460 |
 | Accueil des personnes en détention |  | 508.658.439 | \+19.512.420 | \+12.619.550 | 540.790.409 |
@@ -4139,7 +4139,7 @@ Les crédits correspondants ont été répartis avec la même clé que les dépe
 <!-- tableau id=p092-t244 pages=92 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
 |  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
@@ -4156,7 +4156,7 @@ Autorisations d’engagement
 <!-- tableau id=p092-t424 pages=92 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
 |  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
@@ -5704,7 +5704,7 @@ Formation (CNFE)
 <!-- tableau id=p127-t130 pages=127 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des mesures judiciaires : mineurs délinquants |  | 335.828.005 | \+80.324.421 | \+15.173.721 | 431.326.147 |
 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs |  | 259.502.282 | \+62.081.345 | \+11.730.040 | 333.313.667 |
@@ -5801,7 +5801,7 @@ Le montant de l’action soutien du programme PJJ est réparti au prorata des d�
 <!-- tableau id=p130-t244 pages=130 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
 | 02 | Développement de l’accès au droit et |  |  |  |  |  |
@@ -5815,7 +5815,7 @@ Autorisations d’engagement
 <!-- tableau id=p130-t387 pages=130 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
 | 02 | Développement de l’accès au droit et |  |  |  |  |  |
@@ -6808,7 +6808,7 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 <!-- tableau id=p155-t241 pages=155 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 3.973.355 | 3.973.355 | 3.975.000 | 3.975.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -6864,7 +6864,7 @@ JUSTICE JUDICIAIRE
 <!-- tableau id=p156-t535 pages=156 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle |  | 322.686.370 |  | \+1.595.906 | 324.282.276 |
 | Développement de l’accès au droit et du réseau judiciaire de proximité |  | 12.364.340 |  | \+487.001 | 12.851.341 |
@@ -6945,7 +6945,7 @@ Les crédits relatifs au programme 213 « Conduite et pilotage de la politique d
 <!-- tableau id=p160-t244 pages=160 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
 |  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
@@ -6967,7 +6967,7 @@ Autorisations d’engagement
 <!-- tableau id=p160-t477 pages=160 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
 |  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
@@ -7646,7 +7646,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p174-t536 pages=174 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  |  | 196 | 194 | -2 | 22.611.306 |
 | Personnels d’encadrement |  |  | 554 | 575 | \+21 | 43.579.882 |
@@ -8610,7 +8610,7 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 <!-- tableau id=p194-t241 pages=194 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 26.050.992 | 26.050.992 | 32.961.345 | 32.961.345 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -8996,7 +8996,7 @@ Ordre de la Libération
 <!-- tableau id=p202-t129 pages=202 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | État major : ministres, cabinets, bureau du cabinet, communication |  | 11.650.622 | \+7.895.204 | -19.545.826 | 0 |
 | Activité normative |  | 20.709.001 | \+16.898.158 | -37.607.159 | 0 |

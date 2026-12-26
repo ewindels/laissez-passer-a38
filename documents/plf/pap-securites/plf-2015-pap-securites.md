@@ -353,7 +353,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t244 pages=15 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | Police nationale | 9 592 170 606 | 9 662 872 049 | 25 295 000 | 9 646 442 248 | 9 696 892 335 | 25 295 000 |
 | › 01 | Ordre public et protection de la souveraineté | 1 139 287 101 | 1 145 223 427 |  | 1 139 287 101 | 1 145 223 427 |  |
@@ -975,7 +975,7 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- tableau id=p033-t254 pages=33 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 145 223 427 |  |  |  | 1 145 223 427 |  |
 | 02 | Sécurité et paix publiques | 3 091 869 032 |  |  |  | 3 091 869 032 |  |
@@ -991,7 +991,7 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- tableau id=p033-t467 pages=33 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 145 223 427 |  |  |  | 1 145 223 427 |  |
 | 02 | Sécurité et paix publiques | 3 091 869 032 |  |  |  | 3 091 869 032 |  |
@@ -1012,7 +1012,7 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- tableau id=p034-t255 pages=34 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 139 287 101 |  |  |  | 1 139 287 101 |  |
 | 02 | Sécurité et paix publiques | 3 078 707 468 |  |  |  | 3 078 707 468 |  |
@@ -1028,7 +1028,7 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- tableau id=p034-t467 pages=34 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 139 287 101 |  |  |  | 1 139 287 101 |  |
 | 02 | Sécurité et paix publiques | 3 078 707 468 |  |  |  | 3 078 707 468 |  |
@@ -1080,7 +1080,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p036-t342 pages=36 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 520122 | Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission | ε | ε | ε |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -1102,7 +1102,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p037-t221 pages=37 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 145 223 427 | 0 | 1 145 223 427 | 1 145 223 427 | 0 | 1 145 223 427 |
 | 02 | Sécurité et paix publiques | 3 091 869 032 | 0 | 3 091 869 032 | 3 091 869 032 | 0 | 3 091 869 032 |
@@ -1269,7 +1269,7 @@ La catégorie « services régionaux » regroupe les services interrégionaux et
 <!-- tableau id=p041-t186 pages=41 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 19 075 |
 | 02 | Sécurité et paix publiques | 51 484 |
@@ -2519,7 +2519,7 @@ Le programme comprend dix budgets opérationnels de programme (BOP), 3 BOP natio
 - la cinquième action « Exercice des missions militaires » englobe les missions militaires accomplies par la gendarmerie, tant sur le territoire national qu’en opérations extérieures (OPEX). Six objectifs et vingt indicateurs mesurent la réalisation du programme et visent à évaluer objectivement la délinquance, renforcer l’activité des services et conforter les capacités d’intervention de la gendarmerie dans les situations dégradées. Par ailleurs, le programme « Gendarmerie nationale » concourt à treize politiques interministérielles et contribue, à ce titre, à autant de documents de politique transversale (DPT).
 
 <!-- tableau id=p078-t440 pages=78 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
 | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Evaluer objectivement la prévention de la délinquance |  |
 | › INDICATEUR 1.1 |  | Evolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie |  |
@@ -3253,7 +3253,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- tableau id=p096-t254 pages=96 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 191 535 501 |  |  |  | 3 191 535 501 |  |
 | 02 | Sécurité routière | 767 433 128 |  |  |  | 767 433 128 |  |
@@ -3268,7 +3268,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- tableau id=p096-t438 pages=96 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 191 535 501 |  |  |  | 3 191 535 501 |  |
 | 02 | Sécurité routière | 767 433 128 |  |  |  | 767 433 128 |  |
@@ -3288,7 +3288,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- tableau id=p097-t255 pages=97 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 349 792 690 |  |  |  | 3 349 792 690 |  |
 | 02 | Sécurité routière | 810 924 377 |  |  |  | 810 924 377 |  |
@@ -3303,7 +3303,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- tableau id=p097-t438 pages=97 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 349 792 690 |  |  |  | 3 349 792 690 |  |
 | 02 | Sécurité routière | 810 924 377 |  |  |  | 810 924 377 |  |
@@ -3352,7 +3352,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p099-t342 pages=99 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 37 | 39 | 41 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3380,7 +3380,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p100-t221 pages=100 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 3 191 535 501 | 0 | 3 191 535 501 | 3 191 535 501 | 0 | 3 191 535 501 |
 | 02 | Sécurité routière | 767 433 128 | 0 | 767 433 128 | 767 433 128 | 0 | 767 433 128 |
@@ -3544,7 +3544,7 @@ Dans la ligne « Autres » figurent notamment les emplois :
 <!-- tableau id=p103-t495 pages=103 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 44 903 |
 | 02 | Sécurité routière | 11 116 |
@@ -4583,7 +4583,7 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- tableau id=p130-t254 pages=130 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 1 944 000 |  | 1 360 000 | 3 304 000 |  |
 | 02 | Démarches interministérielles et communication | 15 470 000 |  | 4 498 000 | 19 968 000 | 100 000 |
@@ -4596,7 +4596,7 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- tableau id=p130-t421 pages=130 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 1 944 000 |  | 1 360 000 | 3 304 000 |  |
 | 02 | Démarches interministérielles et communication | 15 470 000 |  | 4 498 000 | 19 968 000 | 100 000 |
@@ -4614,7 +4614,7 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- tableau id=p131-t255 pages=131 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 2 903 713 |  | 1 210 000 | 4 113 713 |  |
 | 02 | Démarches interministérielles et communication | 15 232 000 |  | 4 668 000 | 19 900 000 |  |
@@ -4627,7 +4627,7 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- tableau id=p131-t421 pages=131 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 2 903 713 |  | 1 210 000 | 4 113 713 |  |
 | 02 | Démarches interministérielles et communication | 15 232 000 |  | 4 668 000 | 19 900 000 |  |
@@ -4670,7 +4670,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p133-t221 pages=133 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme |  | 3 304 000 | 3 304 000 |  | 3 304 000 | 3 304 000 |
 | 02 | Démarches interministérielles et communication |  | 19 968 000 | 19 968 000 |  | 19 968 000 | 19 968 000 |
@@ -5522,7 +5522,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p158-t254 pages=158 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 784 505 | 16 220 142 | 1 434 350 | 3 098 139 |  | 28 537 136 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 56 788 061 | 26 562 848 |  |  | 238 213 649 | 250 000 |
@@ -5536,7 +5536,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p158-t443 pages=158 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 784 505 | 15 670 897 | 7 134 350 | 3 098 139 |  | 33 687 891 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 85 873 503 | 17 498 502 |  |  | 258 234 745 | 250 000 |
@@ -5555,7 +5555,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p159-t255 pages=159 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 482 971 | 11 850 638 | 820 000 | 3 377 251 |  | 23 530 860 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 817 942 | 262 745 802 | 15 931 967 |  |  | 427 495 711 | 213 500 |
@@ -5569,7 +5569,7 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- tableau id=p159-t444 pages=159 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 482 971 | 11 850 638 | 7 932 256 | 3 377 251 |  | 30 643 116 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 817 942 | 95 745 802 | 15 267 764 |  |  | 259 831 508 | 213 500 |
@@ -5621,7 +5621,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p161-t342 pages=161 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires | 52 | 52 | 52 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5648,7 +5648,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p162-t221 pages=162 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 784 505 | 20 752 631 | 28 537 136 | 7 784 505 | 25 903 386 | 33 687 891 |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 83 350 909 | 238 213 649 | 154 862 740 | 103 372 005 | 258 234 745 |
@@ -5773,7 +5773,7 @@ Sont comptabilisés dans la rubrique « Autres » les personnels des services d�
 <!-- tableau id=p165-t405 pages=165 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 126 |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 2 223 |

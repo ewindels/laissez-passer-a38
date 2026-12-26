@@ -230,7 +230,7 @@ La politique publique de recherche française vise également à promouvoir le r
 <!-- tableau id=p012-t396 pages=12 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire | 12 477 756 441 | 12 270 039 804 | 12 628 480 131 | 12 444 872 103 | 12 830 817 636 | 12 616 608 258 |
 | 231 | Vie étudiante | 2 081 485 502 | 2 083 895 502 | 2 155 881 523 | 2 153 301 523 | 2 168 148 330 | 2 168 818 330 |
@@ -333,7 +333,7 @@ Cet indicateur porte sur les programmes 150, 172, 187 et 190 qui regroupent la t
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p016-t257 pages=16-19 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire | 12 500 480 623 | 12 477 756 441 | 61 490 000 | 12 145 373 506 | 12 270 039 804 | 71 490 000 |
 | › 01 | Formation initiale et continue du baccalauréat à la licence | 2 751 639 246 | 2 700 179 268 |  | 2 751 639 246 | 2 700 179 268 |  |
@@ -595,7 +595,7 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- tableau id=p028-t254 pages=28 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 289 792 768 | 2 410 386 500 |  |  |  | 2 700 179 268 |  |
 | 02 | Formation initiale et continue de niveau master | 373 566 073 | 1 955 411 035 |  |  |  | 2 328 977 108 |  |
@@ -623,7 +623,7 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- tableau id=p029-t254 pages=29 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 289 792 768 | 2 410 386 500 |  |  |  | 2 700 179 268 |  |
 | 02 | Formation initiale et continue de niveau master | 373 566 073 | 1 955 411 035 |  |  |  | 2 328 977 108 |  |
@@ -653,7 +653,7 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- tableau id=p030-t255 pages=30 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 745 194 484 | 2 006 444 762 |  |  |  | 2 751 639 246 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 671 777 977 | 1 520 657 468 |  |  |  | 2 192 435 445 | 540 000 |
@@ -681,7 +681,7 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- tableau id=p031-t254 pages=31 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 745 194 484 | 2 006 444 762 |  |  |  | 2 751 639 246 | 860 000 |
 | 02 | Formation initiale et continue de niveau master | 671 777 977 | 1 520 657 468 |  |  |  | 2 192 435 445 | 540 000 |
@@ -743,7 +743,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p033-t342 pages=33 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 989 | 1 000 | 1 000 |
 |  | Impôt sur le revenu |  |  |  |
@@ -780,7 +780,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p034-t236 pages=34 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 2 700 179 268 | 2 700 179 268 |
 | 02 | Formation initiale et continue de niveau master | 2 328 977 108 | 2 328 977 108 |
@@ -2065,7 +2065,7 @@ Les collaborations scientifiques efficaces donnent généralement lieu à des pu
 <!-- tableau id=p072-t221 pages=72 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 289 792 768 | 2 410 386 500 | 2 700 179 268 | 289 792 768 | 2 410 386 500 | 2 700 179 268 |
 | 02 | Formation initiale et continue de niveau master | 373 566 073 | 1 955 411 035 | 2 328 977 108 | 373 566 073 | 1 955 411 035 | 2 328 977 108 |
@@ -2250,7 +2250,7 @@ Les effectifs de la rubrique « autres » correspondent :
 <!-- tableau id=p076-t739 pages=76-77 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Formation initiale et continue du baccalauréat à la licence | 3 999 |
 | 02 | Formation initiale et continue de niveau master | 5 399 |
@@ -8221,7 +8221,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p203-t254 pages=203 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 17 485 145 |  | 1 643 678 079 | 1 661 163 224 | 4 000 000 |
 | 02 | Aides indirectes | 248 211 869 | 14 200 000 | 5 963 756 | 268 375 625 | 5 000 000 |
@@ -8235,7 +8235,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p203-t434 pages=203 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 17 485 145 |  | 1 643 678 079 | 1 661 163 224 | 4 000 000 |
 | 02 | Aides indirectes | 248 211 869 | 16 610 000 | 5 963 756 | 270 785 625 | 2 500 000 |
@@ -8254,7 +8254,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p204-t255 pages=204 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 17 485 145 |  | 1 551 012 203 | 1 568 497 348 | 4 000 000 |
 | 02 | Aides indirectes | 248 211 869 | 28 000 000 | 5 838 756 | 282 050 625 | 2 000 000 |
@@ -8268,7 +8268,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p204-t434 pages=204 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes | 17 485 145 |  | 1 551 012 203 | 1 568 497 348 | 4 000 000 |
 | 02 | Aides indirectes | 248 211 869 | 27 000 000 | 5 838 756 | 281 050 625 | 2 000 000 |
@@ -8315,7 +8315,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p206-t342 pages=206 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 190 | 200 | 200 |
 |  | Impôt sur le revenu |  |  |  |
@@ -8346,7 +8346,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p207-t137 pages=207 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 860 | 870 | 900 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -8376,7 +8376,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p208-t236 pages=208 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aides directes | 1 661 163 224 | 1 661 163 224 |
 | 02 | Aides indirectes | 268 375 625 | 270 785 625 |
@@ -8642,7 +8642,7 @@ L’augmentation de la dotation de fonctionnement des services universitaires de
 <!-- tableau id=p219-t221 pages=219 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 1 661 163 224 | 1 661 163 224 |  | 1 661 163 224 | 1 661 163 224 |
 | 02 | Aides indirectes |  | 268 375 625 | 268 375 625 |  | 270 785 625 | 270 785 625 |
@@ -9562,7 +9562,7 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- tableau id=p250-t254 pages=250 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 31 889 000 | 152 835 416 | 184 724 416 |  |
 | 02 | Agence nationale de la recherche | 20 000 000 | 751 853 491 | 771 853 491 |  |
@@ -9587,7 +9587,7 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- tableau id=p251-t254 pages=251 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 31 889 000 | 152 835 416 | 184 724 416 |  |
 | 02 | Agence nationale de la recherche | 20 000 000 | 751 853 491 | 771 853 491 |  |
@@ -9614,7 +9614,7 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- tableau id=p252-t255 pages=252 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 77 682 144 | 172 670 163 | 250 352 307 |  |
 | 02 | Agence nationale de la recherche | 839 852 491 | 1 000 | 839 853 491 |  |
@@ -9639,7 +9639,7 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- tableau id=p253-t254 pages=253 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 48 682 144 | 172 670 163 | 221 352 307 |  |
 | 02 | Agence nationale de la recherche | 839 852 492 | 1 000 | 839 853 492 |  |
@@ -9690,7 +9690,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p255-t371 pages=255 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 200302 | Crédit d’impôt en faveur de la recherche | 6 200 | 4 500 | 2 100 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -9714,7 +9714,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p256-t137 pages=256 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 080204 | Dégrèvement afférent aux immobilisations affectées à la recherche | 51 | - | - |
 |  | Taxe professionnelle |  |  |  |
@@ -9728,7 +9728,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p256-t302 pages=256 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement | 2 | 2 | 3 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -9747,7 +9747,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p257-t236 pages=257 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Pilotage et animation | 184 724 416 | 184 724 416 |
 | 02 | Agence nationale de la recherche | 771 853 491 | 771 853 491 |
@@ -10305,7 +10305,7 @@ Mode de calcul : nombre de chercheurs étrangers recrutés dans l’année / nom
 <!-- tableau id=p279-t221 pages=279 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et animation |  | 184 724 416 | 184 724 416 |  | 184 724 416 | 184 724 416 |
 | 02 | Agence nationale de la recherche |  | 771 853 491 | 771 853 491 |  | 771 853 491 | 771 853 491 |
@@ -11054,7 +11054,7 @@ DÉPENSES DE FONCTIONNEMENT
 Il est prévu, dans le cadre des subventions pour charges de service public aux opérateurs du programme, un montant de 272,130 M€ en autorisations d’engagement et crédits de paiement (186,923 M€ pour le CNRS ; 70,417 M€ pour le CEA ; 14,000 M€ pour l’IPEV ; 0,290 M€ pour l’INRIA ; 0,500 M€ pour l’INSERM) au PLF 2011. Deux évolutions importantes sont à noter concernant les très grandes infrastructures de recherche de l’action 13 du présent programme; tout d’abord le périmètre de l’action 13 a été étendu afin d’englober plusieurs TGIR qui étaient auparavant ventilées dans d’autres actions du programme. Cette modification, qui concerne 20 opérations, participe de l’amélioration du suivi des TGIR, impulsée notamment par la rédaction de la feuille de route TGIR en 2008. Par ailleurs, conformément aux conclusions de la révision générale des politiques publiques, la tarification des services rendus aux usagers des TGIR va être progressivement développée. Elle permet de dégager une économie de 6M€ en 2011. Le détail par organisme des très grandes infrastructures de recherche du programme 172 est explicité dans le tableau ci-dessous :
 
 <!-- tableau id=p301-t291 pages=301-302 -->
-| Description succincte des opérations relevant du périmètre ministériel | Description succincte des opérations relevant du périmètre ministériel | PLF 2011 (AE=CP) |
+| Description succincte des opérations relevant du périmètre ministériel | + | PLF 2011 (AE=CP) |
 | --- | --- | --- |
 | Concordia | Base scientifique polaire franco-italienne | 5 000 000 € |
 | › Marion Dufresne | Rénovation des apparaux scientifiques | 9 000 000 € |
@@ -13264,7 +13264,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p369-t236 pages=369 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 271 989 993 | 271 989 993 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 272 865 874 | 272 865 874 |
@@ -13576,7 +13576,7 @@ Mode de calcul : nombre de publications produites par les opérateurs en collabo
 <!-- tableau id=p382-t221 pages=382 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité |  | 271 989 993 | 271 989 993 |  | 271 989 993 | 271 989 993 |
 | 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés |  | 272 865 874 | 272 865 874 |  | 272 865 874 | 272 865 874 |
@@ -13843,7 +13843,7 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- tableau id=p389-t139 pages=389 -->
 Le détail des grandes infrastructures de recherche pour l’IRD et l’IFREMER est indiqué dans le tableau ci-dessous :
 
-| Description succincte des opérations relevant du périmètre ministériel | Description succincte des opérations relevant du périmètre ministériel | PLF 2010 (AE=CP) |
+| Description succincte des opérations relevant du périmètre ministériel | + | PLF 2010 (AE=CP) |
 | --- | --- | --- |
 | Flotte | Navire et engins | 5 000 000 € |
 | Total IRD |  | 5 000 000 € |
@@ -14994,7 +14994,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p426-t254 pages=426 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 73 353 004 | 101 588 550 | 174 941 554 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 167 129 832 | 102 722 029 | 269 851 861 |  |
@@ -15011,7 +15011,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p426-t519 pages=426 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 73 353 004 | 101 588 550 | 174 941 554 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 167 129 832 | 102 722 029 | 269 851 861 |  |
@@ -15033,7 +15033,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p427-t255 pages=427 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 67 163 818 | 65 077 500 | 132 241 318 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 102 789 842 | 112 340 000 | 215 129 842 |  |
@@ -15050,7 +15050,7 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- tableau id=p427-t520 pages=427 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 67 163 818 | 65 077 500 | 132 241 318 |  |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 102 789 842 | 112 340 000 | 215 129 842 |  |
@@ -15089,7 +15089,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p429-t236 pages=429 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science | 174 941 554 | 174 941 554 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre | 269 851 861 | 269 851 861 |
@@ -15380,7 +15380,7 @@ Sources des données : CNES La base des données est le plan à moyen terme (PMT
 <!-- tableau id=p439-t221 pages=439 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la technologie spatiale au service de la science |  | 174 941 554 | 174 941 554 |  | 174 941 554 | 174 941 554 |
 | 02 | Développement de la technologie spatiale au service de l’observation de la terre |  | 269 851 861 | 269 851 861 |  | 269 851 861 | 269 851 861 |
@@ -16255,7 +16255,7 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- tableau id=p465-t254 pages=465-466 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 662 582 694 | 1 499 961 |  | 664 082 655 |  |
 | › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) (libellé modifié) | 509 886 551 |  |  | 509 886 551 |  |
@@ -16301,7 +16301,7 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- tableau id=p467-t254 pages=467-468 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 662 582 694 | 1 499 961 |  | 664 082 655 |  |
 | › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) (libellé modifié) | 509 886 551 |  |  | 509 886 551 |  |
@@ -16349,7 +16349,7 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- tableau id=p469-t255 pages=469-470 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 664 344 743 | 1 489 155 |  | 665 833 898 |  |
 | › 10-01 | Commissariat à l’énergie atomique (CEA) | 491 675 925 |  |  | 491 675 925 |  |
@@ -16394,7 +16394,7 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- tableau id=p471-t254 pages=471-472 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 665 397 670 | 1 491 516 |  | 666 889 186 |  |
 | › 10-01 | Commissariat à l’énergie atomique (CEA) | 492 455 188 |  |  | 492 455 188 |  |
@@ -16468,7 +16468,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p474-t342 pages=474 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 230404 | Provision pour reconstitution des gisements d’hydrocarbures | 11 | 0 | nc |
 | › | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -16490,7 +16490,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p475-t236 pages=475 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie | 664 082 655 | 664 082 655 |
 | 11 | Recherche dans le domaine des risques | 221 694 399 | 221 694 399 |
@@ -16939,7 +16939,7 @@ Cet indicateur représente la performance du remboursement des avances récupér
 <!-- tableau id=p493-t221 pages=493-494 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10 | Recherche dans le domaine de l’énergie |  | 664 082 655 | 664 082 655 |  | 664 082 655 | 664 082 655 |
 | › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) (libellé modifié) |  | 509 886 551 | 509 886 551 |  | 509 886 551 | 509 886 551 |
@@ -18309,7 +18309,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p545-t342 pages=545-546 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 320139 | Taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets | 760 | 800 | 800 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -18385,7 +18385,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 <!-- tableau id=p547-t236 pages=547 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 304 438 988 | 305 438 988 |
 | 02 | Soutien et diffusion de l’innovation technologique | 419 300 000 | 419 300 000 |
@@ -18761,7 +18761,7 @@ A titre informatif, à ce jour les écoles relevant du GENES étant des services
 <!-- tableau id=p562-t221 pages=562 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 99 752 400 | 204 686 588 | 304 438 988 | 99 752 400 | 205 686 588 | 305 438 988 |
 | 02 | Soutien et diffusion de l’innovation technologique |  | 419 300 000 | 419 300 000 |  | 419 300 000 | 419 300 000 |
@@ -18883,7 +18883,7 @@ Les personnels « Autres » correspondent aux Ecoles des Mines.
 <!-- tableau id=p564-t400 pages=564 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Organismes de formation supérieure et de recherche | 1 334 |
 | Total |  | 1 334 |
@@ -20164,7 +20164,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p604-t236 pages=604 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 12 107 428 | 12 107 428 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | 3 937 375 | 3 937 375 |
@@ -20323,7 +20323,7 @@ Montant annuel des travaux contractualisés par le CEA, le CNES avec des PME-PMI
 <!-- tableau id=p611-t221 pages=611 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant |  | 12 107 428 | 12 107 428 |  | 12 107 428 | 12 107 428 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication |  | 3 937 375 | 3 937 375 |  | 3 937 375 | 3 937 375 |
@@ -21042,7 +21042,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p632-t254 pages=632 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 4 490 556 | 384 652 | 4 462 841 | 9 338 049 | 245 000 |
 | 03 | Culture scientifique et technique (libellé modifié) | 112 494 985 |  |  | 112 494 985 |  |
@@ -21054,7 +21054,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p632-t400 pages=632 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 4 490 556 | 384 652 | 4 462 841 | 9 338 049 | 245 000 |
 | 03 | Culture scientifique et technique (libellé modifié) | 112 194 985 |  |  | 112 194 985 |  |
@@ -21071,7 +21071,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p633-t255 pages=633 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 4 409 141 | 485 067 | 4 457 826 | 9 352 034 | 134 000 |
 | 02 | Recherche en faveur de la création (ancien) | 0 |  | 0 | 0 |  |
@@ -21085,7 +21085,7 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- tableau id=p633-t442 pages=633 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 4 409 141 | 485 067 | 4 457 826 | 9 352 034 | 134 000 |
 | 02 | Recherche en faveur de la création (ancien) | 0 |  | 0 | 0 |  |
@@ -21128,7 +21128,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p635-t236 pages=635 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) | 9 338 049 | 9 338 049 |
 | 03 | Culture scientifique et technique (libellé modifié) | 112 494 985 | 112 194 985 |
@@ -21265,7 +21265,7 @@ Le périmètre des ressources prises en compte recouvre les ressources non comme
 <!-- tableau id=p643-t221 pages=643 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche culturelle (libellé modifié) |  | 9 338 049 | 9 338 049 |  | 9 338 049 | 9 338 049 |
 | 03 | Culture scientifique et technique (libellé modifié) |  | 112 494 985 | 112 494 985 |  | 112 194 985 | 112 194 985 |
@@ -21906,7 +21906,7 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- tableau id=p666-t254 pages=666 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 174 876 775 | 44 407 723 | 39 638 506 | 258 923 004 |  |
 | 02 | Recherche, développement et transfert de technologie | 3 644 497 | 24 983 873 | 10 069 898 | 38 698 268 |  |
@@ -21918,7 +21918,7 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- tableau id=p666-t392 pages=666 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 174 876 775 | 46 929 723 | 39 638 506 | 261 445 004 |  |
 | 02 | Recherche, développement et transfert de technologie | 3 644 497 | 24 983 873 | 10 069 898 | 38 698 268 |  |
@@ -21935,7 +21935,7 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- tableau id=p667-t255 pages=667 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 167 165 737 | 51 214 556 | 38 356 820 | 256 737 113 |  |
 | 02 | Recherche, développement et transfert de technologie | 3 768 453 | 27 304 984 | 11 593 952 | 42 667 389 |  |
@@ -21947,7 +21947,7 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- tableau id=p667-t393 pages=667 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 167 165 737 | 54 654 557 | 38 356 820 | 260 177 114 |  |
 | 02 | Recherche, développement et transfert de technologie | 3 768 453 | 27 304 984 | 11 778 108 | 42 851 545 |  |
@@ -21991,7 +21991,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p669-t342 pages=669 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers | nc | nc | nc |
 | › | Impôt sur les sociétés |  |  |  |
@@ -22006,7 +22006,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p669-t514 pages=669 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110242 | Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur | 190 | 200 | 200 |
 |  | Impôt sur le revenu |  |  |  |
@@ -22029,7 +22029,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p670-t236 pages=670 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 258 923 004 | 261 445 004 |
 | 02 | Recherche, développement et transfert de technologie | 38 698 268 | 38 698 268 |
@@ -22204,7 +22204,7 @@ Explications sur la construction de l’indicateur : les publications sont compt
 <!-- tableau id=p677-t221 pages=677 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 174 876 775 | 84 046 229 | 258 923 004 | 174 876 775 | 86 568 229 | 261 445 004 |
 | 02 | Recherche, développement et transfert de technologie | 3 644 497 | 35 053 771 | 38 698 268 | 3 644 497 | 35 053 771 | 38 698 268 |
@@ -22292,7 +22292,7 @@ Le plafond d'emplois du programme 142, soit 2 676 ETPT, est réparti uniquement 
 <!-- tableau id=p679-t361 pages=679 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Enseignement supérieur | 2 628 |
 | 02 | Recherche, développement et transfert de technologie | 48 |

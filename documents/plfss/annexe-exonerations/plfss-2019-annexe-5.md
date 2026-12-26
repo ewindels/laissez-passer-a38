@@ -288,7 +288,7 @@ Les tableaux ci-après retracent l’évolution attendue entre 2017 et 2019 pour
 <!-- pied-page: PLFSS 2019 - Annexe 5 • 11 -->
 
 <!-- tableau id=p011-t054 pages=11 -->
-| (1) Coût total des exonérations compensées | (1) Coût total des exonérations compensées | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution |  |  |
+| (1) Coût total des exonérations compensées | + | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Code | ALLEGEMENTS GENERAUX | 30 089 | 31 623 | 5% | 56 890 | 80% |
 | 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG (y compris mesures PLFSS 2018 et 2019) | 22 890 | 23 696 | 3,5% | 26 826 | 13,2% |
@@ -375,7 +375,7 @@ Les tableaux ci-après retracent l’évolution attendue entre 2017 et 2019 pour
 <!-- tableau id=p012-t197 pages=12 -->
 (3) Coût total des exemptions d’assiette
 
-| MESURES | MESURES | 2017 | 2018 | % | 2019 | % |
+| MESURES | + | 2017 | 2018 | % | 2019 | % |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | MESURES D'EXEMPTION D'ASSIETTE | 7 896 | 7 996 | 1% | 7 593 | -5% |
 | PARTICIPATION FINANCIERE ET ACTIONNARIAT SALARIE |  | 1 121 | 1 120 | 0% | 1 292 | 15% |
@@ -1285,7 +1285,7 @@ En revanche, les prévisions pour 2018 (8,0 Md€) font apparaître une stabilit
 <!-- tableau id=p038-t576 pages=38 -->
 Coût total des exemptions d’assiette
 
-| En milliards d'euros | En milliards d'euros | M i à esures soumses contribution | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes |
+| En milliards d'euros | + | M i à esures soumses contribution | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes | 2017 2018 2019 › Assiette exemptée | 2017 2018 2019 › Cotisations équivalentes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n° de MESURES D'EXEMPTION D'ASSIETTE fiche I. Participation financière et actionnariat salarié |  |  | 18,78 | 1,12 | 20,13 | 1,12 | 20,84 | 1,29 |
 | 12105 | Participation aux résultats de l'entreprise | CSG / CRDS / FS | 7,26 | 0,42 | 7,52 | 0,38 | 7,78 | 0,34 |
@@ -1530,7 +1530,7 @@ La classification des dispositifs privilégie une présentation par politique pu
 <!-- tableau id=p046-t104 pages=46 -->
 IV - Tableaux annexés
 
-| Coût des exonérations – branche maladie (A) | Coût des exonérations – branche maladie (A) | 2017 2018 2019 | 2017 2018 2019 | 2017 2018 2019 |
+| Coût des exonérations – branche maladie (A) | + | 2017 2018 2019 | 2017 2018 2019 | 2017 2018 2019 |
 | --- | --- | --- | --- | --- |
 | Code | ALLEGEMENTS GENERAUX | 10 651 | 11 260 | 29 078 |
 | 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG (y compris mesures PLFSS 2018 et 2019) | 10 530 | 10 900 | 6 537 |
@@ -2631,7 +2631,7 @@ Les cotisations et contributions dues par l’employeur ou l’apprenti sont cal
 <!-- tableau id=p076-t489 pages=76 -->
 Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
 
-| Avant 18 ans | Avant 18 ans | De 18 à 20 ans | 21 ans et plus |
+| Avant 18 ans | + | De 18 à 20 ans | 21 ans et plus |
 | --- | --- | --- | --- |
 | 1ère année d’apprentissage |  |  |  |
 | › Rémunération | 25 % du SMIC | 41 % du SMIC | 53 % du SMIC |
@@ -3509,7 +3509,7 @@ Quelle que soit la forme de l’exonération, le montant de l’exonération est
 <!-- tableau id=p103-t405 pages=103 -->
 Tableau de synthèse des exonérations « LODEOM »
 
-| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
+| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | + | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
 | --- | --- | --- | --- |
 |  | Seuil d’exonération totale | 1,4 Smic | 1,3 Smic |
 | › Exonération de droit commun | Seuil à partir duquel l’exonération devient dégressive | 1,4 Smic | 1,3 Smic |

@@ -324,7 +324,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p019-t254 pages=19 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 30 000 000 |  |
 | Total |  | 30 000 000 |  |
@@ -335,7 +335,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p019-t380 pages=19 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 30 000 000 |  |
 | Total |  | 30 000 000 |  |
@@ -351,7 +351,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p020-t255 pages=20 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 60 000 000 |  |
 | Total |  | 60 000 000 |  |
@@ -362,7 +362,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p020-t380 pages=20 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 60 000 000 |  |
 | Total |  | 60 000 000 |  |
@@ -435,7 +435,7 @@ Les finalités de cette action recoupent intégralement l’objet du programme 7
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
 | Total |  |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
@@ -621,7 +621,7 @@ La mise en place de conventions d’utilisation, assorties d’engagements de pe
 <!-- tableau id=p033-t254 pages=33 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 140 000 000 |  |
 | Total |  | 140 000 000 |  |
@@ -632,7 +632,7 @@ La mise en place de conventions d’utilisation, assorties d’engagements de pe
 <!-- tableau id=p033-t372 pages=33 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 140 000 000 |  |
 | Total |  | 140 000 000 |  |
@@ -648,7 +648,7 @@ La mise en place de conventions d’utilisation, assorties d’engagements de pe
 <!-- tableau id=p034-t255 pages=34 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 1 340 000 000 |  |
 | Total |  | 1 340 000 000 |  |
@@ -659,7 +659,7 @@ La mise en place de conventions d’utilisation, assorties d’engagements de pe
 <!-- tableau id=p034-t372 pages=34 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières | 1 340 000 000 |  |
 | Total |  | 1 340 000 000 |  |
@@ -812,7 +812,7 @@ Mode de calcul : moyenne des rapports prix de vente (sur cessions de plus de 2 M
 <!-- tableau id=p041-t221 pages=41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses immobilières |  | 140 000 000 | 140 000 000 |  | 140 000 000 | 140 000 000 |
 | Total |  |  | 140 000 000 | 140 000 000 |  | 140 000 000 | 140 000 000 |
@@ -930,7 +930,7 @@ Ses objectifs stratégiques et leurs modalités de mise en place sont identiques
 <!-- tableau id=p047-t254 pages=47 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières (nouveau) | 730 000 000 |  |
 | Total |  | 730 000 000 |  |
@@ -941,7 +941,7 @@ Ses objectifs stratégiques et leurs modalités de mise en place sont identiques
 <!-- tableau id=p047-t372 pages=47 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Dépenses immobilières (nouveau) | 730 000 000 |  |
 | Total |  | 730 000 000 |  |
@@ -1012,7 +1012,7 @@ Ce programme est un programme à caractère technique. Il est créé suite à la
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses immobilières |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
 | Total |  |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |

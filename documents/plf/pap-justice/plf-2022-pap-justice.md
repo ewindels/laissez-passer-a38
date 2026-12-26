@@ -2164,7 +2164,7 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 <!-- tableau id=p061-t584 pages=61-62 -->
 La prévision de fonds de concours (FDC) et attribution de produits (ADP) s'établit comme suit :
 
-| Intitulé et type de fonds | Intitulé et type de fonds | Titre | Objet | Montants AE=CP |
+| Intitulé et type de fonds | + | Titre | Objet | Montants AE=CP |
 | --- | --- | --- | --- | --- |
 | Transition numérique de l’État et modernisation de l’action publique (1-2-00588) | FDC | 2 | Financement dans le cadre du programme d'investissement d'avenir (PIA) porté par le Cour de cassation | 0 |
 | Opérations d’investissement des services judiciaires (1-2-00398) | FDC | 5 | Participations d'organismes publics ou privés à des opérations d'investissement immobilier des services judiciaires | 1 000 000 |
@@ -6250,7 +6250,7 @@ Un CEF nécessite donc une dépense budgétaire annuelle d’environ 1,4 M€ e
 <!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p172-t114 pages=172 -->
-| Prévisions de charges rattachées à 2022 | Prévisions de charges rattachées à 2022 | CEF › Estimé 2022* | Part en % |
+| Prévisions de charges rattachées à 2022 | + | CEF › Estimé 2022* | Part en % |
 | --- | --- | --- | --- |
 |  | Fluides | 230 406 | 0,8% |
 |  | Nettoyages et gardiennage | 214 924 | 0,8% |
@@ -6331,7 +6331,7 @@ Une UEHC coûtera en moyenne 1,1 M€ en T2 et 0,2 M€ en HT2, soit 1,3 M€
 <!-- /tableau -->
 
 <!-- tableau id=p173-t452 pages=173 -->
-| Prévisions de charges rattachées à 2022 | Prévisions de charges rattachées à 2022 | UEHC › Estimé 2022* | Part en % |
+| Prévisions de charges rattachées à 2022 | + | UEHC › Estimé 2022* | Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 76 968 589 | 86% |
 | › HT2 | dépenses éducatives | 4 694 100 | 5,2% |
@@ -7863,7 +7863,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p213-t425 pages=213 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'État et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2011 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 14 | 15 | 16 |
 | 110308 | Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Calcul de l'impôt Bénéficiaires 2020 : 12 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1691 ter | ε | nc | nc |
@@ -7880,7 +7880,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- tableau id=p214-t150 pages=214 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2020 : 2 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | ε | ε | ε |
 | Total |  |  |  |  |
@@ -7891,7 +7891,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p214-t343 pages=214 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2020 : 2 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | ε | ε | ε |
 | Total |  |  |  |  |

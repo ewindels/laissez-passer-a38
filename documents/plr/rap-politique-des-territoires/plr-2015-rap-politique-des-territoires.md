@@ -2693,7 +2693,7 @@ L'action 02  " Eau et agriculture en Bretagne " a consommé en CP au titre de l'
 Le montant de consommation réelle s’élève à 57,3 M€ en AE et 43,9 M€ CP, avant imputation des REJB pour 40,2 M€ en AE et imputation du rétablissement de crédits pour 3,8 M€ en AE = CP sur l'action 02 "eau et agriculture en Bretagne". La répartition des dépenses réelles, corrigée des erreurs d’imputation et précisée dans la justification au premier euro de chaque action, est présentée pour information ci-après.
 
 <!-- tableau id=p083-t689 pages=83 -->
-| Dépenses réelles sans déduction des REJB et RDC | Dépenses réelles sans déduction des REJB et RDC | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
+| Dépenses réelles sans déduction des REJB et RDC | + | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | 02 | Eau et agriculture en Bretagne |  | 4 240 941 |  | 3 288 726 |
 | 04 | Programme exceptionnel d’investissements en faveur de la Corse | Crédits LFI | 14 111 016 | Crédits LFI | 17 529 977 |

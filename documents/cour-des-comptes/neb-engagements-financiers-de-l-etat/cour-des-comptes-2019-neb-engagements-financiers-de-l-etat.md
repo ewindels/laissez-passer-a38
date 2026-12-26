@@ -485,7 +485,7 @@ Ceux-ci ont cependant été très inférieurs à ce qui était prévu en LFI (69
 <!-- tableau id=p023-t364 pages=23 -->
 Exécution de l’action 04 du programme 114
 
-| AE-CP / exécution M€ au 31.12 | AE-CP / exécution M€ au 31.12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
+| AE-CP / exécution M€ au 31.12 | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04.01 | Assurance-crédit | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04.02 | Assurance-prospection | 95,1 | 106,1 | 111,2 | 79,4 | 0 | 18,2 | 26,5 |
@@ -1116,7 +1116,7 @@ Source : DGT
 <!-- tableau id=p052-t216 pages=52 -->
 Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
-| Indicateur | Indicateur | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Prévision ou cible 2020 |
+| Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Prévision ou cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,83 | 2,71 | 3,04 | 3,43 | 2,87 | 2,76 | 2,74 | 2,9 |
@@ -1147,7 +1147,7 @@ Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie
 <!-- tableau id=p053-t232 pages=53 -->
 Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
 
-| Indicateur | Indicateur | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Cible 2020 |
+| Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n° 1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne |  |  |  |  |  |  |  |  |  |  |
 | › | Montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du LDD (M€) | 1 635 | 1 730 | 1523 | 1189 | 914 | 951 | 881 | 709 | 969 |

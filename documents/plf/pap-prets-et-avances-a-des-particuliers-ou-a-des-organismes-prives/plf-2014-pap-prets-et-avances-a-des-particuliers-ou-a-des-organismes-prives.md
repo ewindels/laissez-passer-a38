@@ -379,7 +379,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t221 pages=19 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | Total |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
@@ -630,7 +630,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | Total |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
@@ -912,7 +912,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p039-t221 pages=39 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile |  | 0 | 0 |  | 0 | 0 |
 | 03 | Fonds de soutien à la filière automobile |  | 0 | 0 |  | 0 | 0 |
@@ -1163,7 +1163,7 @@ La part des aides bénéficiant à des PME dépend dans une large mesure de la t
 <!-- tableau id=p048-t254 pages=48 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts verts (nouveau) | 340 000 000 |  |
 | 02 | Prêts à l’industrialisation (nouveau) | 270 000 000 |  |
@@ -1178,7 +1178,7 @@ La part des aides bénéficiant à des PME dépend dans une large mesure de la t
 <!-- tableau id=p048-t453 pages=48 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts verts (nouveau) | 340 000 000 |  |
 | 02 | Prêts à l’industrialisation (nouveau) | 270 000 000 |  |

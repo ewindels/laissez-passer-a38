@@ -1711,7 +1711,7 @@ M€, avec la commande par les régions Bourgogne Franche-Comté, Auvergne Rhôn
 <!-- tableau id=p061-t715 pages=61 -->
 Occitanie de 12 rames bi-mode qui seront fournies par Alstom.
 
-| Dispositif | Dispositif | Enveloppe (en M€) |  | Engagement au 30/06/2026 (en › M€) | Taux d'engagement |
+| Dispositif | + | Enveloppe (en M€) |  | Engagement au 30/06/2026 (en › M€) | Taux d'engagement |
 | --- | --- | --- | --- | --- | --- |
 | PEPR |  | 83 |  | 71 | 83% |
 |  | Prématuration - | 40 | 13,2 |  | 33% |

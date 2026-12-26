@@ -2891,7 +2891,7 @@ A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets cultu
 <!-- tableau id=p126-t132 pages=126 -->
 Détail des subventions dans le domaine culturel
 
-| Associations › (en millions d'euros) | Associations › (en millions d'euros) | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) |
+| Associations › (en millions d'euros) | + | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) |
 | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |
 | › EVEIL - Atelier "Identité et diversité culturelle en Europe" |  | 0,005 | 0,005 |

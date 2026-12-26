@@ -7405,7 +7405,7 @@ Néanmoins, le statut non coté de ces recettes ne signifie pas que l’impact e
 <!-- tableau id=p225-t098 pages=225 -->
 Tableau de cotation des taxes affectées (en M€)
 
-| Libellés | Libellés | Plafond 2024 | Plafond 2025 |  | Atténuation | climat |  | Adaptation | climat |  | Eau |  | Déchets |  | Pollutions |  | Biodiversité | Cotation globale |
+| Libellés | + | Plafond 2024 | Plafond 2025 |  | Atténuation | climat |  | Adaptation | climat |  | Eau |  | Déchets |  | Pollutions |  | Biodiversité | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Taxes affectées | 20 578 | 20 659 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Droit sur les produits bénéficiant d'une appellation d'origine, d'une indication géographique protégée ou d'un label rouge |  | 8 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Neutre |
@@ -7501,7 +7501,7 @@ Tableau de cotation des taxes affectées (en M€)
 <!-- tableau id=p228-t461 pages=228-229 -->
 Tableau de cotation des recettes fiscales nettes52 (en M€)
 
-| Désignation des recettes | Désignation des recettes | Exécution 2024 | Exécution 2025 | Atténuation | climat | Adaptation | climat | Eau | Déchets | Pollutions | Biodiversité | Cotation globale |
+| Désignation des recettes | + | Exécution 2024 | Exécution 2025 | Atténuation | climat | Adaptation | climat | Eau | Déchets | Pollutions | Biodiversité | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Recettes fiscales nettes | 325 679 | 356 398 |  |  |  |  |  |  |  |  |  |
 |  | Impôt sur le revenu net | 87 987 | 94 944 |  |  |  |  |  |  |  |  | Neutre |
@@ -7721,7 +7721,7 @@ Tableau de cotation des recettes fiscales nettes52 (en M€)
 <!-- tableau id=p234-t500 pages=234 -->
 Tableau de cotation des recettes non fiscales (RFN) (en M€)
 
-| Désignation des recettes | Désignation des recettes | Exécution 2024 | Exécution 2025 |  |  | Atténuation | climat |  | Adaptation | climat |  |  | Eau |  | Déchets |  |  | Pollutions |  |  | Biodiversité | Cotation globale |
+| Désignation des recettes | + | Exécution 2024 | Exécution 2025 |  |  | Atténuation | climat |  | Adaptation | climat |  |  | Eau |  | Déchets |  |  | Pollutions |  |  | Biodiversité | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Recettes non fiscales | 23 212 | 23 992 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Dividendes et recettes assimilées | 4 784 | 6 482 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

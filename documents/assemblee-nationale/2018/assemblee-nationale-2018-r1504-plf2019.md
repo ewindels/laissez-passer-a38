@@ -8314,7 +8314,7 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION
 <!-- tableau id=p303-t394 pages=303 unite="(en millions d’euros)" -->
 PRÉVUS DANS LA LOI DE FINANCES POUR 2018
 
-| Périmètre 2018 des variables d’ajustement | Périmètre 2018 des variables d’ajustement | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
+| Périmètre 2018 des variables d’ajustement | + | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations de compensation | DUCSTP | 51 | 0 | – 51 | – 100 % |
 | › | Dot 2 départements | 437 | 436 | – 1 | – 0,3 % |
@@ -8387,7 +8387,7 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION
 <!-- tableau id=p305-t369 pages=305 unite="(en millions d’euros)" -->
 PRÉVUS DANS LE PLF POUR 2019
 
-| Périmètre 2019 des variables d’ajustement | Périmètre 2019 des variables d’ajustement | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
+| Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations de compensation | Dot 2 départements | 436,0 | 421,0 | – 15 | – 3,4 % |
 | › | Dot 2 régions | 93,7 | 78,7 | – 15 | – 16,0 % |
@@ -8416,7 +8416,7 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2018
 <!-- tableau id=p306-t300 pages=306 unite="(en millions d’euros)" -->
 À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
 
-| Périmètre 2018 des variables d’ajustement | Périmètre 2018 des variables d’ajustement | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
+| Périmètre 2018 des variables d’ajustement | + | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations de compensation | DUCSTP | 50 | 0 | – 50 | – 100 % |
 | › | Dot 2 départements | 437 | 436 | – 1 | – 0,3 % |
@@ -8440,7 +8440,7 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 <!-- tableau id=p307-t106 pages=307 unite="(en millions d’euros)" -->
 À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
 
-| Périmètre 2019 des variables d’ajustement | Périmètre 2019 des variables d’ajustement | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
+| Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations de compensation | Dot 2 départements | 436,0 | 421,0 | – 15 | – 3,4 % |
 | › | Dot 2 régions | 93,7 | 78,7 | – 15 | – 16,0 % |
@@ -8486,7 +8486,7 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 <!-- tableau id=p308-t377 pages=308 unite="(en millions d’euros)" -->
 À L’ISSUE DU VOTE DU SÉNAT
 
-| Périmètre 2019 des variables d’ajustement | Périmètre 2019 des variables d’ajustement | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
+| Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations de compensation | Dot 2 départements | 436,0 | 421,0 | – 15 | – 3,4 % |
 | › | Dot 2 régions | 93,7 | 78,7 | – 15 | – 16,0 % |

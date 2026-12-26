@@ -1044,7 +1044,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p034-t425 pages=34-35 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d'accueil du jeune enfant Traitements, salaires, pensions et rentes viagères Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1926 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2°, 81-14° et 81-14° bis | 1 902 | 1 916 | 1 916 |
 | 110203 | Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans Calcul de l'impôt Bénéficiaires 2018 : 17538.32 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1988 - Dernière modification : 2004 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 quater B | 1 184 | 1 200 | 1 200 |
@@ -1066,7 +1066,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 <!-- tableau id=p035-t552 pages=35-36 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois) Calcul de l'impôt Bénéficiaires 2018 : 40940.75 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 sexdecies-1 à 4 | 4 725 | 4 945 | 5 175 |
 | 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail Exonérations Bénéficiaires 2018 : 45.8 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1991 - Dernière modification : 2018 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 261-7-1° ter | 550 | 490 | 480 |
@@ -2317,7 +2317,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p072-t425 pages=72-74 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 120401 | Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites Traitements, salaires, pensions et rentes viagères Bénéficiaires 2018 : 144977.79 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1977 - Dernière modification : 1998 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 158-5-a | 4 376 | 4 383 | 4 515 |
 | 110104 | Demi-part supplémentaire pour les contribuables invalides Calcul de l'impôt Bénéficiaires 2018 : 13812.68 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1945 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 195-1-c,d,d bis, 195-3 à 5 | 433 | 450 | 450 |
@@ -2345,7 +2345,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 <!-- tableau id=p074-t350 pages=74 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070101 | Exonération en faveur des personnes âgées, handicapées ou de condition modeste Taxe d'habitation Bénéficiaires 2018 : 42130 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1967 - Dernière modification : 2019 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2021 - code général des impôts : 1414-I, 1414-I bis, 1414 B | 1 729 | 1 838 | 1 799 |
 | 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 3790.21 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1391 B, 1391 B bis | 38 | 39 | 40 |
@@ -2359,7 +2359,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p074-t712 pages=74-75 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d'accueil du jeune enfant Traitements, salaires, pensions et rentes viagères Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1926 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-2°, 81-14° et 81-14° bis | 1 902 | 1 916 | 1 916 |
 | 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail Exonérations Bénéficiaires 2018 : 45.8 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1991 - Dernière modification : 2018 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 261-7-1° ter | 550 | 490 | 480 |
@@ -2378,7 +2378,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
 <!-- tableau id=p075-t726 pages=75-76 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070101 | Exonération en faveur des personnes âgées, handicapées ou de condition modeste Taxe d'habitation Bénéficiaires 2018 : 42130 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1967 - Dernière modification : 2019 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2021 - code général des impôts : 1414-I, 1414-I bis, 1414 B | 1 729 | 1 838 | 1 799 |
 | 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans Taxe foncière sur les propriétés bâties Bénéficiaires 2018 : 3790.21 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1391 B, 1391 B bis | 38 | 39 | 40 |
@@ -3251,7 +3251,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p103-t425 pages=103 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois) Calcul de l'impôt Bénéficiaires 2018 : 40940.75 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2006 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 sexdecies-1 à 4 | 4 725 | 4 945 | 5 175 |
 | 110203 | Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans Calcul de l'impôt Bénéficiaires 2018 : 17538.32 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1988 - Dernière modification : 2004 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 quater B | 1 184 | 1 200 | 1 200 |

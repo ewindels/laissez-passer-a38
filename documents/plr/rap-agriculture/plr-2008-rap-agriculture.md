@@ -356,7 +356,7 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | Prévision LFI 2008 | 394 481 | 600 000 | 68 097 078 | 69 091 559 | 69 091 559 |
 | + |  | Consommation 2008 | 1 142 656 | 352 388 | 65 760 770 | 67 255 814 |  |
@@ -387,7 +387,7 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | Prévision LFI 2008 | 394 481 | 600 000 | 78 201 598 | 79 196 079 | 79 196 079 |
 | + |  | Consommation 2008 | 870 555 | 342 271 | 79 540 067 | 80 752 893 |  |
@@ -420,7 +420,7 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | Prévision LFI 2007 |  | 1 528 066 | 5 986 894 | 75 402 781 |  | 82 917 741 | 82 917 741 |
 | + |  | Consommation 2007 |  | 849 725 | 164 549 | 147 338 263 |  |  | 148 352 537 |
@@ -448,7 +448,7 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | Prévision LFI 2007 |  | 1 527 919 | 1 555 799 | 83 320 391 |  | 86 404 109 | 86 404 109 |
 | + |  | Consommation 2007 |  | 609 903 | 340 233 | 83 053 697 |  |  | 84 003 833 |
@@ -478,7 +478,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p022-t377 pages=22 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 63 028 242 |
 | 02 | Politique du cheval | 56 365 542 |
@@ -635,7 +635,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p027-t342 pages=27-29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (20)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 170103 | Déduction spécifique à l’investissement | 140 | 140 | 140 |
 |  | Impôt sur le revenu |  |  |  |
@@ -753,7 +753,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (20)
 <!-- tableau id=p030-t137 pages=30 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 060101 | Exonération des parts départementales et régionales en faveur des terres agricoles | 315 | 319 | 266 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -802,7 +802,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p031-t236 pages=31 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux territoires et aux acteurs ruraux | 67 255 814 | 80 752 893 | 266 995 434 | 63 028 242 | 245 714 185 |
 | 02 | Politique du cheval | 57 544 063 | 56 908 392 | 60 022 415 | 56 365 542 | 58 733 466 |
@@ -2649,7 +2649,7 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 Dans le secteur agricole, la présidence française de l’Union européenne, au 2ème semestre 2008, a été particulièrement active et s’est conclue par un accord entre les 27 Etats-Membres sur le bilan de santé de la PAC. Le compromis final aura permis de sauvegarder des instruments de régulation des productions dans les secteurs des céréales et des produits laitiers, de doter la PAC d’une « boite à outils » qui permettra notamment à la France de rééquilibrer les soutiens en faveur des systèmes herbagers et des secteurs en difficulté, de développer des systèmes de prévention des risques contre les aléas climatiques et sanitaires, enfin de renforcer à travers une modulation accrue les financements du 2ème pilier octroyés aux mesures relatives aux nouveaux défis (énergie, biodiversité, eau…). L’année 2008 a également été marquée par une forte progression des coûts de production (supérieure à 10 %) dans un contexte de prix de vente à la production moins favorable que celui des deux années précédentes. Cet écart entre les évolutions de prix des produits et des charges explique la baisse du revenu en 2008 (-15% en moyenne par actif pour l’ensemble de la branche et -14 % pour les exploitations professionnelles). La hausse des prix du pétrole avant le retournement de tendance observé à l’automne a pesé sur l’ensemble des exploitations françaises. Les exploitations d’élevage ont souffert de l’augmentation du prix des aliments composés (+ 15 %) liée aux tensions sur le marché des céréales en 2007. Quant aux exploitations de grandes cultures, elles ont, de leur côté, enregistré une baisse significative de revenu liée au repli des cours des céréales. C’est pour répondre à cette situation très préoccupante pour la pérennité de segments importants de l’agriculture qu’un plan d’urgence doté de 250 millions d’euros a été annoncé en fin d’année 2008. Ce plan vise à permettre aux entreprises agricoles en difficulté, notamment dans le secteur de l’élevage, de passer le cap de 2009, dans l’attente de la mise en application du bilan de santé de la PAC adopté à la fin de l’année 2008 . Il convient enfin de souligner que 2008 aura été marquée par l’annonce et la préparation de la mise en œuvre des décisions prises dans le cadre de la Révision générale des politiques publiques (RGPP). S’agissant du périmètre du programme 227, ces décisions concernent tout particulièrement, au 1er avril 2009, la fusion de l’ensemble des offices agricoles –à l’exception de l’Odeadom- pour constituer l’établissement national des produits agricoles et de la mer (France Agrimer) mais aussi la création de l'Agence de services et de paiement (ASP) par le rapprochement de l’Agence unique de paiement (AUP), organisme payeur des aides du 1er pilier de la PAC, et du Cnasea, organisme payeur des aides du 2ème pilier. L’administration centrale du Ministère de l’agriculture et de la pêche a été resserrée, avec en particulier la création au 1er juillet 2008 de la Direction générale des politiques agricole, agroalimentaire et des territoires (DGPAAT), issue de la fusion de la Direction générale de la forêt et des affaires rurales (DGFAR) et de la Direction générale des politiques économique, européenne et internationale (DGPEI). Ce regroupement des deux directions s’est traduit, sur le plan budgétaire, par la fusion des programmes 154 et 227 en un seul programme (154) dont l’intitulé est «Economie et développement durable de l’agriculture, de la pêche et des territoires». La RGPP s’est par ailleurs accompagnée d’une réorganisation des services déconcentrés du MAP, avec un renforcement de l’échelon régional en matière d’orientation des politiques. L’explication de l’exécution budgétaire 2008 par action du  programme 227 figure dans la note de synthèse de la JPE.
 
 <!-- tableau id=p087-t619 pages=87 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
 | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Développer et promouvoir la production agricole sous signes officiels de qualité |  |
 | › INDICATEUR 1.1 |  | Part des superficies cultivées en agriculture biologique | dans la superficie agricole utilisée |
@@ -2739,7 +2739,7 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 <!-- tableau id=p090-t255 pages=90 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2007 | 16 422 486 | 417 504 414 | 433 926 900 | 433 926 900 |
 | + |  | Consommation 2007 | 17 677 459 | 399 229 965 |  | 416 907 424 |
@@ -2758,7 +2758,7 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 <!-- tableau id=p090-t470 pages=90 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | Prévision LFI 2007 | 16 425 141 | 438 576 176 | 455 001 317 | 455 001 317 |
 | + |  | Consommation 2007 | 17 691 611 | 384 943 912 |  | 402 635 523 |
@@ -2782,7 +2782,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p091-t377 pages=91 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 479 112 502 |
 | 02 | Gestion des aléas de production | 222 785 987 |
@@ -2885,7 +2885,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p094-t342 pages=94-96 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 800201 | Taux réduit de TIPP applicable au fioul domestique utilisé comme carburant diesel | 1 100 | 1 470 | 1 000 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -2966,7 +2966,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- tableau id=p096-t342 pages=96 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 060202 | Association foncière pastorale | nc | nc | nc |
 | › | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -3047,7 +3047,7 @@ En termes de soutien aux filières agricoles, des travaux récents de l’INRA o
 <!-- tableau id=p100-t236 pages=100 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Adaptation des filières à l’évolution des marchés | 449 344 752 | 456 309 740 | 519 458 226 | 479 112 502 | 535 972 514 |
 | 02 | Gestion des aléas de production | 63 903 573 | 77 263 499 | 89 921 307 | 222 785 987 | 234 771 476 |
@@ -4341,7 +4341,7 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 <!-- tableau id=p143-t255 pages=143 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | Prévision LFI 2007 | 12 376 349 |  | 24 818 961 | 37 195 310 | 37 195 310 |
 | + |  | Consommation 2007 | 13 556 332 | -24 545 | 23 000 046 |  | 36 531 833 |
@@ -4360,7 +4360,7 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 <!-- tableau id=p143-t464 pages=143 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | Prévision LFI 2007 | 12 458 377 |  | 21 774 396 | 34 232 773 | 34 232 773 |
 | + |  | Consommation 2007 | 13 039 666 |  | 22 901 437 |  | 35 941 103 |
@@ -4384,7 +4384,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p144-t377 pages=144 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 30 992 518 |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | 183 640 242 |
@@ -4517,7 +4517,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p148-t342 pages=148-149 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 400108 | Exonération partielle des bois et forêts et des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA | 45 | 35 | 45 |
 |  | Impôt de solidarité sur la fortune |  |  |  |
@@ -4575,7 +4575,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p149-t460 pages=149 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 060103 | Exonération en faveur des terrains plantés en bois | 7 | 7 | 8 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -4598,7 +4598,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p150-t236 pages=150 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 33 661 111 | 31 420 322 | 44 448 295 | 30 992 518 | 43 456 935 |
 | 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | 169 825 299 | 180 369 868 | 184 119 664 | 183 640 242 | 185 172 469 |
@@ -5837,7 +5837,7 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 - Un nouveau service de la statistique et de la prospective a été créé au sein du Secrétariat général. L’association des métiers de la statistique avec ceux de l’évaluation et de la prospective doit permettre au Ministère de l’agriculture et de la pêche de développer tous les outils dont il a besoin pour élaborer, adapter et prévoir les mesures de politique qu’il met en œuvre ou envisage de mettre en œuvre dans ses grands domaines d’intervention. 3 – Afin d’accompagner les mouvements et transformations liés à l’ensemble de ces réformes, il a été prévu un nouveau projet de localisation des agents de l’administration centrale qui seront regroupés sur deux sites. Ce projet, qui consiste donc dans la création d’un second pôle, devrait aboutir en 2013. Il devrait permettre une diminution significative du coût du poste de travail pour l’administration centrale. Par ailleurs, la modernisation de la gestion des ressources humaines est devenue un enjeu déterminant du programme et plus largement de l’Etat. Ainsi, l’année 2008 a permis de tracer les pistes pour des évolutions à conduire en profondeur, qui vont se poursuivre et s’accélérer en 2009. Pour s’y préparer, le Service des ressources humaines (SRH) s’est réorganisé, en intégrant en son sein l’observatoire des missions et des métiers et en créant la mission du pilotage de l’emploi et de la gestion prévisionnelle, afin d'optimiser la prise en compte de la gestion prévisionnelle des emplois des effectifs et des compétences (GPEEC) dans ses pratiques. Le SRH s’est par ailleurs investi dans la modernisation de ses outils. Aussi l'année 2008 a vu le démarrage opérationnel du projet Agorha de modernisation du système d’information des ressources humaines, dont les premiers modules devraient être livrés au printemps 2009. Le SRH a enfin participé activement aux travaux de refonte du système de paie de l’Etat, conduits par l’Opérateur national de paie (ONP).
 
 <!-- tableau id=p189-t436 pages=189 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Développer une politique informatique optimisant |  |  | les relations du ministère de |
 | › l’agriculture et de la pêche avec les usagers |  |  |  |  |  |
@@ -5866,7 +5866,7 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 <!-- tableau id=p190-t254 pages=190 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2008 | 162 158 942 | 41 670 358 | 310 000 | 150 000 | 204 289 300 | 204 387 800 |
 | + |  | Consommation 2008 | 163 906 106 | 43 132 293 | 1 513 863 | 365 871 | 208 918 133 |  |
@@ -5891,7 +5891,7 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 <!-- tableau id=p191-t254 pages=191 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2008 | 162 158 942 | 39 040 623 | 310 000 | 150 000 | 201 659 565 | 201 758 065 |
 | + |  | Consommation 2008 | 163 906 106 | 40 439 768 | 1 435 055 | 343 679 | 206 124 608 |  |
@@ -5918,7 +5918,7 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 <!-- tableau id=p192-t255 pages=192 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2007 | 174 065 519 | 59 309 425 |  |  | 233 374 944 | 233 633 944 |
 | + |  | Consommation 2007 | 161 461 008 | 49 856 246 | 1 207 865 | 251 163 |  | 212 776 282 |
@@ -5937,7 +5937,7 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 <!-- tableau id=p192-t516 pages=192 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2007 | 174 065 519 | 40 177 541 |  |  | 214 243 060 | 214 502 060 |
 | + |  | Consommation 2007 | 161 461 008 | 40 684 274 | 1 263 288 | 228 092 |  | 203 636 662 |
@@ -5961,7 +5961,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p193-t377 pages=193 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 205 340 576 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 19 654 006 |
@@ -6176,7 +6176,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p198-t236 pages=198 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 208 918 133 | 206 124 608 | 48 047 076 | 205 340 576 | 47 050 595 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 20 773 868 | 20 025 321 | 62 674 363 | 19 654 006 | 61 396 735 |
@@ -6480,7 +6480,7 @@ La catégorie « Autres » correspond aux agents mis à disposition d’autres m
 <!-- tableau id=p207-t563 pages=207 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision | Réalisation |
+| Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | ETPT |  |  |  |
 | 01 | Moyens de l’administration centrale | 2 214 | 2 135 |

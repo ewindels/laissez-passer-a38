@@ -105,7 +105,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 269 401 551 | 256 433 777 | 761 764 | 264 655 571 | 258 631 765 | 761 764 |
 | › 01 | Journée d’appel de préparation à la défense | 164 579 055 | 156 289 306 | 221 800 | 157 749 055 | 156 012 294 | 221 800 |
@@ -224,7 +224,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 127 107 281 | 27 997 025 | 1 140 000 | 45 000 |  | 156 289 306 | 221 800 |
 | 02 | Politique de mémoire |  | 1 551 190 | 2 260 000 | 5 939 160 |  | 9 750 350 | 85 964 |
@@ -240,7 +240,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p014-t475 pages=14 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 127 107 281 | 28 680 013 | 180 000 | 45 000 |  | 156 012 294 | 221 800 |
 | 02 | Politique de mémoire |  | 1 551 190 | 2 104 354 | 5 339 206 |  | 8 994 750 | 85 964 |
@@ -261,7 +261,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p015-t255 pages=15 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 126 336 153 | 37 994 502 | 203 400 | 45 000 |  | 164 579 055 | 452 000 |
 | 02 | Politique de mémoire |  | 1 551 190 | 1 179 700 | 2 031 730 |  | 4 762 620 | 50 000 |
@@ -275,7 +275,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p015-t429 pages=15 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 126 336 153 | 31 164 502 | 203 400 | 45 000 |  | 157 749 055 | 452 000 |
 | 02 | Politique de mémoire |  | 1 551 190 | 1 179 720 | 2 275 810 |  | 5 006 720 | 50 000 |
@@ -294,7 +294,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p016-t255 pages=16 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 131 722 399 | 42 550 830 | 416 992 | 55 000 | 174 745 221 |
 | 02 | Politique de mémoire | 2 712 549 | 1 532 669 | 2 696 768 | 6 347 003 | 13 288 989 |
@@ -308,7 +308,7 @@ Le programme « Liens entre la nation et son armée » regroupe les politiques c
 <!-- tableau id=p016-t426 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 131 722 399 | 31 501 417 | 454 845 | 55 000 | 163 733 661 |
 | 02 | Politique de mémoire | 2 712 549 | 2 024 145 | 3 364 729 | 7 122 665 | 15 224 088 |
@@ -357,7 +357,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 156 289 306 | 156 012 294 |
 | 02 | Politique de mémoire | 9 750 350 | 8 994 750 |
@@ -543,7 +543,7 @@ Dans le PAP 2007, la cible pour l'année 2008 était de 47 % elle est dorénavan
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 127 107 281 | 29 182 025 | 156 289 306 | 127 107 281 | 28 905 013 | 156 012 294 |
 | 02 | Politique de mémoire |  | 9 750 350 | 9 750 350 |  | 8 994 750 | 8 994 750 |
@@ -719,7 +719,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p030-t342 pages=30 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 2 750 |
 | 03 | Promotion et valorisation du patrimoine culturel | 471 |
@@ -1282,7 +1282,7 @@ Volume Unité d’œuvre Coût unitaire
 <!-- tableau id=p043-t143 pages=43 -->
 COÛTS SYNTHÉTIQUES
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (en M€) › Titre 3 | AE (en M€) › Titre 5 | AE (en M€) › Titre 6 | AE (en M€) › Total | CP(en M€) › Titre 3 | CP(en M€) › Titre 5 | CP(en M€) › Titre 6 | CP(en M€) › Total |
+| Catégories de coûts / Attributs | + | AE (en M€) › Titre 3 | AE (en M€) › Titre 5 | AE (en M€) › Titre 6 | AE (en M€) › Total | CP(en M€) › Titre 3 | CP(en M€) › Titre 5 | CP(en M€) › Titre 6 | CP(en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Fabrication |  | 1,14 |  | 1,14 |  | 0,18 |  | 0,18 |
 | S/Total LPM |  |  | 1,14 |  | 1,14 |  | 0,18 |  | 0,18 |
@@ -1490,7 +1490,7 @@ Un contrat de projets avec la région Lorraine sera conclu à hauteur de 1,5 M�
 Ces crédits sont destinés à financer la construction d'un centre d'interprétariat à Verdun, visant à donner aux visiteurs la lisibilité et les outils pour la compréhension de la Grande Guerre et des lieux qu'elle a marqués de son empreinte. Ce projet s'inscrit dans le cadre de la perspective du centième anniversaire de la bataille de Verdun en 2016. Le financement de ce projet s'élèvera en 2008 à 1 500 000 € en AE et 440 000 € en CP en complément de 460 046 € destinés aux contrats de plan État-régions en cours d’achèvement. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p048-t414 pages=48 -->
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Infrastructure |  | 2,26 | 1,50 | 3,76 |  | 2,10 | 0,90 | 3,00 |
 | S/Total LPM |  |  | 2,26 | 1,50 | 3,76 |  | 2,10 | 0,90 | 3,00 |
@@ -1844,7 +1844,7 @@ DOTATIONS EN FONDS PROPRES (CATÉGORIE 72)
 <!-- tableau id=p057-t143 pages=57 -->
 COÛTS SYNTHÉTIQUES
 
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 3 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 3 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Infrastructure | 2,79 |  | 3,20 | 5,99 | 2,70 |  | 7,58 | 10,28 |
 | S/Total LPM |  | 2,79 |  | 3,20 | 5,99 | 2,70 |  | 7,58 | 10,28 |
@@ -2097,7 +2097,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 Les trois principales mesures concernent en AE et CP des travaux de climatisation (137 020 €), de sécurisation des accès de locaux (20 000 €). 86 830 € en AE et 140 000 € en CP sont destinés au renouvellement des équipements de travail dédiés au soutien informatique. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p062-t474 pages=62 -->
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Fabrication | 1,06 |  |  | 1,06 | 1,20 |  |  | 1,20 |
 | › | Infrastructure | 0,15 |  |  | 0,15 | 0,15 |  |  | 0,15 |
@@ -2363,7 +2363,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p072-t254 pages=72 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 741 000 000 | 2 741 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 966 000 000 | 1 966 000 000 |  |
@@ -2394,7 +2394,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p073-t254 pages=73 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 741 000 000 | 2 741 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 1 966 000 000 | 1 966 000 000 |  |
@@ -2427,7 +2427,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p074-t255 pages=74 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 814 000 000 | 2 814 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 2 044 000 000 | 2 044 000 000 |  |
@@ -2458,7 +2458,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p075-t254 pages=75 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2 814 000 000 | 2 814 000 000 |  |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  | 2 044 000 000 | 2 044 000 000 |  |
@@ -2491,7 +2491,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p076-t255 pages=76 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 32 838 |  | 2 727 002 532 | 2 727 035 370 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 32 838 |  | 2 064 002 532 | 2 064 035 370 |
@@ -2522,7 +2522,7 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- tableau id=p077-t254 pages=77 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  |  | 2 727 000 000 | 2 727 000 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 2 064 000 000 | 2 064 000 000 |
@@ -2584,7 +2584,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p079-t321 pages=79 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 100101 | Déduction des versements effectués en vue de la retraite mutualiste du combattant (Impôt sur le revenu) | 80 | 60 | 70 |
@@ -2618,7 +2618,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 741 000 000 | 2 741 000 000 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 261 412 309 | 261 412 309 |
@@ -2918,7 +2918,7 @@ La cible fixée prend en compte l'évolution des rémunérations et charges soci
 <!-- tableau id=p091-t221 pages=91 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  | 2 741 000 000 | 2 741 000 000 |  | 2 741 000 000 | 2 741 000 000 |
 | › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  | 1 966 000 000 | 1 966 000 000 |  | 1 966 000 000 | 1 966 000 000 |
@@ -3068,7 +3068,7 @@ Au niveau ministériel, le taux du Glissement, Vieillesse, Technicité (GVT) pos
 <!-- tableau id=p094-t629 pages=94 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 04 | Entretien des lieux de mémoire | 273 |
 | 05 | Soutien | 977 |
@@ -3907,7 +3907,7 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 La subvention d'investissement est destinée à financer les travaux de sécurité de l'Institution nationale des Invalides. La dotation 2008 permettra la poursuite des travaux. Le montant prévisionnel de l'enveloppe financière nécessaire à la réalisation de ces travaux de sécurité incendie est estimé à 13 M€ TTC. Une étude menée par la direction centrale du service d’infrastructure de la défense a pour objectif d’affiner la prévision. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p111-t428 pages=111 -->
-| Catégories de coûts / Attributs | Catégories de coûts / Attributs | AE (M€) › Titre 3 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 6 | CP (M€) › Total |
+| Catégories de coûts / Attributs | + | AE (M€) › Titre 3 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | Infrastructure | 2,60 |  | 2,60 | 2,13 |  | 2,13 |
 | S/Total LPM |  | 2,60 |  | 2,60 | 2,13 |  | 2,13 |
@@ -4613,7 +4613,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p133-t236 pages=133 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 94 191 532 | 98 909 532 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 49 300 468 | 49 300 468 |
@@ -4713,7 +4713,7 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 <!-- tableau id=p138-t221 pages=138 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 2 590 000 | 91 601 532 | 94 191 532 | 2 590 000 | 96 319 532 | 98 909 532 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 49 300 468 | 49 300 468 |  | 49 300 468 | 49 300 468 |
@@ -4782,7 +4782,7 @@ Données calculées sur les comportements observés les années précédentes. E
 <!-- tableau id=p139-t591 pages=139 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 41 |
 | Total |  | 41 |

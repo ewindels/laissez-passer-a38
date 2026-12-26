@@ -1136,7 +1136,7 @@ Le montant de la contribution française au profit de l’Union européenne, con
 <!-- tableau id=p048-t292 pages=48 -->
 La contribution de la France au budget de l’UE de 2006 à 2018
 
-| en M€ | en M€ | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
+| en M€ | + | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) | 17 995 | 18 697 | 18 400 | 18 900 | 19 500 | 20 087 | 21 200 |

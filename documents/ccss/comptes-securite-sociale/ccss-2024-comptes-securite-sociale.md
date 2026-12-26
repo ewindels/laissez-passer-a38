@@ -5672,7 +5672,7 @@ Pour certains dispositifs, la frontière entre exonération et exemption est plu
 <!-- tableau id=p129-t071 pages=129 -->
 Tableau 1 : Caractéristiques des principaux dispositifs d’exemptions d’assiette.
 
-| Législation 2024 | Législation 2024 | CSG et CRDS | Forfait Social ou Contribution Spécifique | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 |
+| Législation 2024 | + | CSG et CRDS | Forfait Social ou Contribution Spécifique | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 | Montant moyen Salaire mensuel par ETP de médian du l’assiette du Exemption / plafond bénéficiaire dispositif Données 2023 Données 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Participation financière et actionnariat salarial | Participation aux résultats de l'entreprise | oui | à 20 % pour les entreprises de plus de 50 salariés (0 % en deçà) | 3 000 € | 2 500 € | Exemption d’assiette sans plafond mais plafond de versement de 75% du PASS |
 | › | Intéressement | oui | à 20 % pour les entreprises de plus de 250 salariés (0 % en deçà) | 3 200 € | 2 300 € | Exemption d’assiette sans plafond mais plafond de versement de 75% du PASS |
@@ -6021,7 +6021,7 @@ Encadré 2 ● Méthodologie d’évaluation de la sous-déclaration Les dépens
 <!-- tableau id=p135-t314 pages=135 -->
 Tableau 1 ● Évaluation de la sous-déclaration des AT et MP par la commission en 2024
 
-| Indicateur | Indicateur | Cas sous-déclarés | Coût moyen annuel, en € | Coût de la sous-déclaration, en M€ | Hausse borne basse |
+| Indicateur | + | Cas sous-déclarés | Coût moyen annuel, en € | Coût de la sous-déclaration, en M€ | Hausse borne basse |
 | --- | --- | --- | --- | --- | --- |
 | Canal carpien Principales Tendinopathie de l'épaule et épaule affections enraidie périarticulaires Tendinite du coude Tendinite de la main et des doigts Affections du rachis lombaire Surdité Dermatoses allergiques et irritatives Asthme BPCO Asbestoses et plaques pleurales Cancers professionnels SPLT |  | 11600 à 32300 | 3 750 | 43 à 121 | 30 |
 |  | Tendinopathie de l'épaule et épaule enraidie | 29700 à 57400 | 10 930 | 325 à 627 | 170 |
@@ -10459,7 +10459,7 @@ En 2023, les taux d’intérêt ont poursuivi leur remontée sous l’effet d’
 <!-- tableau id=p228-t085 pages=228 -->
 Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2015 (besoin de financement du seul régime général)
 
-| 2015 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (p) |
+| 2015 | + | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde net moyen de trésorerie | -26,4 Md€ | -19,9 Md€ | -19,1 Md€ | -18,2 Md€ | -18,9 Md€ | -42,5 Md€ | -31,9 Md€ | -23,8 Md€ | -2,2 Md€ | -2,9 Md€ |
 | › Point haut annuel net | -16,2 Md€ | -11,5 Md€ | -7,3 Md€ | -4,5 Md€ | -9,0 Md€ | -11,6 Md€ | -30 Md€ | -8,6 Md€ | \+12,3Md€ | \+14,2Md€ |
@@ -10842,7 +10842,7 @@ Source : DSS/FRR
 <!-- tableau id=p238-t448 pages=238 -->
 Tableau 2 ● Comptes définitifs 2020-2023 et prévisionnels 2024 (M€)
 
-| (en millions d’euros) | (en millions d’euros) | 2020 | 2021 | 2022 | 2023 | 2023 | 2024 (p) |
+| (en millions d’euros) | + | 2020 | 2021 | 2022 | 2023 | 2023 | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PRODUITS NETS | 4 189 | 2 931 | 2 205 |  | 2 607 | 1 868 |
 |  | Abondements | 0 | 0 | 0 |  | 0 | 0 |

@@ -2965,7 +2965,7 @@ Le COM 2025-2027 est en cours de finalisation afin de refléter les conclusions 
 <!-- tableau id=p112-t275 pages=112 -->
 Les tableaux ci-après présentent (i) les ressources propres et les ressources de marché de l’AFD depuis 2020 et (ii) les ressources (budgétaires et hors budget) apportées par l’État.
 
-| Ressources (en M€) | Ressources (en M€) | 2020 | 2021 | 2022 | 2023 | 2024 | Prévisions › 2025 |
+| Ressources (en M€) | + | 2020 | 2021 | 2022 | 2023 | 2024 | Prévisions › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emprunts nets sur les marchés au titre des activités pour compte propre de l’AFD |  | 5 163 | 2 324 | 5 144 | 3 687 | 2 347 | 2 214 |
 |  | Émission sénior | 9 912 | 7 475 | 9 517 | 8 029 | 7 966 | 8 000 |
@@ -3650,7 +3650,7 @@ Note : Les indications PFR, PRITI, PRITS et PRE apparaissent après certains nom
 <!-- tableau id=p130-t154 pages=130 -->
 Répartition de l’APD par zones d’intervention et type de financement
 
-| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | Afrique Subsaharienne : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023 | 2024* |
+| Afrique Subsaharienne : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 1 253 | 1 329 | 1 840 | 1 743 | 1 670 |
 | › | Prêts au secteur public | 755 | 522 | 642 | 579 | 624 |
@@ -3664,7 +3664,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 <!-- /tableau -->
 
 <!-- tableau id=p130-t348 pages=130 -->
-| Pays Méditerranéens : APD en équivalent-don en millions d’euros | Pays Méditerranéens : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023 | 2024* |
+| Pays Méditerranéens : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 609 | 667 | 745 | 779 | 746 |
 | › | Prêts au secteur public | 333 | 361 | 516 | 416 | 398 |
@@ -3680,7 +3680,7 @@ Répartition de l’APD par zones d’intervention et type de financement
 Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Turquie ; pays d’Afrique du nord et du proche et moyen orient à partir de 2018 : Algérie, Cisjordanie et bande de Gaza, Égypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Yémen, Irak.
 
 <!-- tableau id=p130-t583 pages=130 -->
-| Pays fragiles : APD en équivalent-don en millions d’euros | Pays fragiles : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023 | 2024* |
+| Pays fragiles : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 1 131 | 1 347 | 1 923 | 1 871 | 1 857 |
 | › | Prêts au secteur public | 413 | 471 | 591 | 509 | 745 |
@@ -3746,7 +3746,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- p. 132 -->
 
 <!-- tableau id=p132-t114 pages=132 -->
-| PRITS : APD en équivalent-don en millions d’euros | PRITS : APD en équivalent-don en millions d’euros | 2020 | 2021 | 2022 | 2023 | 2024* |
+| PRITS : APD en équivalent-don en millions d’euros | + | 2020 | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aide bilatérale | Dons | 708 | 632 | 681 | 633 | 583 |
 | › | Prêts au secteur public | 590 | 456 | 582 | 322 | 224 |

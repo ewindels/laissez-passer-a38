@@ -250,7 +250,7 @@ Outre la modification de maquette de la mission « Écologie, développement et 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p016-t242 pages=16-18 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 203 | Infrastructures et services de transports (libellé modifié) (LFI 2008 retraitée) | 3 298 256 092 | 4 542 943 365 | 1 973 065 000 | 3 274 607 388 | 4 395 108 365 | 2 170 065 000 |
 | › 01 | Développement des infrastructures routières | 1 000 000 | 0 | 965 000 000 | 1 000 000 | 0 | 1 200 000 000 |
@@ -462,7 +462,7 @@ La politique nationale des transports s'inscrit plus que jamais dans une perspec
 <!-- tableau id=p027-t254 pages=27 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 0 |  | 0 | 965 000 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 1 200 000 000 |  | 2 441 153 085 | 3 641 153 085 | 677 000 000 |
@@ -480,7 +480,7 @@ La politique nationale des transports s'inscrit plus que jamais dans une perspec
 <!-- tableau id=p027-t519 pages=27 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 0 |  | 0 | 1 200 000 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 1 200 000 000 |  | 2 441 153 085 | 3 641 153 085 | 680 000 000 |
@@ -503,7 +503,7 @@ La politique nationale des transports s'inscrit plus que jamais dans une perspec
 <!-- tableau id=p028-t255 pages=28 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 1 000 000 |  | 1 000 000 | 1 435 000 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 503 635 303 | 2 503 635 303 | 396 820 000 |
@@ -520,7 +520,7 @@ La politique nationale des transports s'inscrit plus que jamais dans une perspec
 <!-- tableau id=p028-t512 pages=28 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 1 000 000 |  | 1 000 000 | 1 593 100 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 2 503 635 303 | 2 503 635 303 | 408 452 299 |
@@ -571,7 +571,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p030-t342 pages=30 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 800403 | Remboursement d’une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers | 217 | 220 | 230 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -608,7 +608,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p031-t150 pages=31 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux | 272 | 299 | 321 |
 |  | Taxe professionnelle |  |  |  |
@@ -623,7 +623,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p031-t315 pages=31 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120113 | Exonération partielle de la prise en charge par l’employeur des frais de transport entre le domicile et le lieu de travail | 60 | 60 | 60 |
 |  | Impôt sur le revenu |  |  |  |
@@ -643,7 +643,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p032-t236 pages=32 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 0 | 0 |
 | 10 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 3 641 153 085 | 3 641 153 085 |
@@ -1246,7 +1246,7 @@ Analyses et commentaires : 2006 : les prévisions faites pour l’année 2006 on
 <!-- tableau id=p060-t221 pages=60 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  | 0 | 0 |  | 0 | 0 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  | 3 641 153 085 | 3 641 153 085 |  | 3 641 153 085 | 3 641 153 085 |
@@ -2610,7 +2610,7 @@ Une démarche de réforme en profondeur du permis de conduire s’est engagée e
 <!-- tableau id=p102-t254 pages=102 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 5 570 000 |  | 1 500 000 | 7 070 000 |  |
 | 02 | Démarches interministérielles et communication | 24 970 000 |  | 4 560 000 | 29 530 000 |  |
@@ -2623,7 +2623,7 @@ Une démarche de réforme en profondeur du permis de conduire s’est engagée e
 <!-- tableau id=p102-t421 pages=102 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 5 570 000 |  | 1 500 000 | 7 070 000 |  |
 | 02 | Démarches interministérielles et communication | 24 970 000 |  | 4 560 000 | 29 530 000 |  |
@@ -2641,7 +2641,7 @@ Une démarche de réforme en profondeur du permis de conduire s’est engagée e
 <!-- tableau id=p103-t255 pages=103 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 5 565 921 |  | 1 500 000 | 7 065 921 |  |
 | 02 | Démarches interministérielles et communication | 25 124 628 |  | 3 900 000 | 29 024 628 |  |
@@ -2654,7 +2654,7 @@ Une démarche de réforme en profondeur du permis de conduire s’est engagée e
 <!-- tableau id=p103-t421 pages=103 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 5 565 921 |  | 1 500 000 | 7 065 921 |  |
 | 02 | Démarches interministérielles et communication | 25 124 628 |  | 3 900 000 | 29 024 628 |  |
@@ -2695,7 +2695,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p105-t236 pages=105 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 7 070 000 | 7 070 000 |
 | 02 | Démarches interministérielles et communication | 29 530 000 | 29 530 000 |
@@ -2963,7 +2963,7 @@ Précisions méthodologiques : Le calcul a été effectué sur l'ensemble des co
 <!-- tableau id=p115-t221 pages=115 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme |  | 7 070 000 | 7 070 000 |  | 7 070 000 | 7 070 000 |
 | 02 | Démarches interministérielles et communication |  | 29 530 000 | 29 530 000 |  | 29 530 000 | 29 530 000 |
@@ -3463,7 +3463,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p130-t254 pages=130 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 11 543 346 | 11 781 000 | 2 300 000 | 25 624 346 | 2 000 000 |
 | 02 | Gens de mer et enseignement maritime | 787 000 | 553 857 | 10 839 143 | 12 180 000 |  |
@@ -3478,7 +3478,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p130-t430 pages=130 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 13 660 346 | 12 014 000 | 2 300 000 | 27 974 346 | 2 000 000 |
 | 02 | Gens de mer et enseignement maritime | 487 000 | 553 857 | 10 839 143 | 11 880 000 |  |
@@ -3498,7 +3498,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p131-t255 pages=131 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 9 332 327 | 14 725 358 | 2 173 000 | 26 230 685 | 2 465 519 |
 | 02 | Gens de mer et enseignement maritime | 585 563 | 79 629 | 9 777 091 | 10 442 283 |  |
@@ -3513,7 +3513,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p131-t430 pages=131 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 10 332 327 | 16 275 338 | 2 173 000 | 28 780 665 | 2 922 869 |
 | 02 | Gens de mer et enseignement maritime | 585 563 | 79 629 | 9 777 091 | 10 442 283 |  |
@@ -3561,7 +3561,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p133-t342 pages=133 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires | 40 | 200 | nc |
 |  | Impôt sur les sociétés |  |  |  |
@@ -3575,7 +3575,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p133-t514 pages=133 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080203 | Dégrèvement en faveur des entreprises d’armement au commerce | 33 | 35 | 37 |
 |  | Taxe professionnelle |  |  |  |
@@ -3597,7 +3597,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p134-t236 pages=134 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 25 624 346 | 27 974 346 |
 | 02 | Gens de mer et enseignement maritime | 12 180 000 | 11 880 000 |
@@ -4018,7 +4018,7 @@ Précisions méthodologiques Source des données : Les données sont collectées
 <!-- tableau id=p150-t221 pages=150 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 25 624 346 | 25 624 346 |  | 27 974 346 | 27 974 346 |
 | 02 | Gens de mer et enseignement maritime |  | 12 180 000 | 12 180 000 |  | 11 880 000 | 11 880 000 |
@@ -4836,7 +4836,7 @@ Avec la prise de conscience de la réalité du changement climatique et de ses c
 <!-- tableau id=p176-t254 pages=176 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 164 060 000 |  |
 | 02 | Recherche dans le domaine météorologique | 20 240 000 |  |
@@ -4848,7 +4848,7 @@ Avec la prise de conscience de la réalité du changement climatique et de ses c
 <!-- tableau id=p176-t400 pages=176 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 164 060 000 |  |
 | 02 | Recherche dans le domaine météorologique | 20 240 000 |  |
@@ -4865,7 +4865,7 @@ Avec la prise de conscience de la réalité du changement climatique et de ses c
 <!-- tableau id=p177-t255 pages=177 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 155 190 296 |  |
 | 02 | Recherche dans le domaine météorologique | 19 145 236 |  |
@@ -4877,7 +4877,7 @@ Avec la prise de conscience de la réalité du changement climatique et de ses c
 <!-- tableau id=p177-t401 pages=177 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 155 190 296 |  |
 | 02 | Recherche dans le domaine météorologique | 19 145 236 |  |
@@ -4909,7 +4909,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p179-t236 pages=179 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 164 060 000 | 164 060 000 |
 | 02 | Recherche dans le domaine météorologique | 20 240 000 | 20 240 000 |
@@ -5249,7 +5249,7 @@ Précisions méthodologiques : Le nombre de contrats correspond au nombre de con
 <!-- tableau id=p190-t221 pages=190 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques |  | 164 060 000 | 164 060 000 |  | 164 060 000 | 164 060 000 |
 | 02 | Recherche dans le domaine météorologique |  | 20 240 000 | 20 240 000 |  | 20 240 000 | 20 240 000 |
@@ -5668,7 +5668,7 @@ La France possède, du fait notamment de sa présence outre-mer et de ses territ
 <!-- tableau id=p208-t254 pages=208 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 27 004 000 | 4 000 000 | 48 980 000 |  | 79 984 000 | 200 000 |
 | 02 | Appui technique |  |  |  |  |  |  |
@@ -5681,7 +5681,7 @@ La France possède, du fait notamment de sa présence outre-mer et de ses territ
 <!-- tableau id=p208-t420 pages=208 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 27 004 000 | 5 330 000 | 42 780 000 | 2 570 000 | 77 684 000 | 5 320 000 |
 | 02 | Appui technique |  |  |  |  |  |  |
@@ -5699,7 +5699,7 @@ La France possède, du fait notamment de sa présence outre-mer et de ses territ
 <!-- tableau id=p209-t255 pages=209 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 28 075 126 |  | 40 528 035 |  | 68 603 161 | 10 250 000 |
 | 02 | Appui technique |  |  |  |  |  |  |
@@ -5712,7 +5712,7 @@ La France possède, du fait notamment de sa présence outre-mer et de ses territ
 <!-- tableau id=p209-t412 pages=209 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 27 582 519 | 3 467 956 | 34 535 470 | 3 517 216 | 69 103 161 | 16 450 000 |
 | 02 | Appui technique |  |  |  |  |  |  |
@@ -5762,7 +5762,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p211-t342 pages=211 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 530202 | Exonération des acquisitions d’actions de sociétés d’économie mixte par les collectivités locales | 1 | 1 | 3 |
 | › | Droits d’enregistrement et de timbre |  |  |  |
@@ -5801,7 +5801,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p212-t162 pages=212 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 060106 | Exonération en faveur des parcelles NATURA 2000 | ε | 1 | 1 |
 | › | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -5835,7 +5835,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p213-t236 pages=213 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 79 984 000 | 77 684 000 |
 | 07 | Gestion des milieux et biodiversité (nouveau) | 261 137 237 | 255 652 815 |
@@ -6289,7 +6289,7 @@ Précisions méthodologiques : L’indicateur intègre les données relatives au
 <!-- tableau id=p231-t221 pages=231 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) |  | 79 984 000 | 79 984 000 |  | 77 684 000 | 77 684 000 |
 | 02 | Appui technique |  |  |  |  |  |  |
@@ -8062,7 +8062,7 @@ La préoccupation croissante des pouvoirs publics relative à la protection de l
 <!-- tableau id=p282-t254 pages=282 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 62 180 000 | 25 000 | 62 205 000 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 13 015 000 |  | 13 015 000 |  |
@@ -8074,7 +8074,7 @@ La préoccupation croissante des pouvoirs publics relative à la protection de l
 <!-- tableau id=p282-t400 pages=282 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 62 648 500 | 25 000 | 62 673 500 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 13 015 000 |  | 13 015 000 |  |
@@ -8091,7 +8091,7 @@ La préoccupation croissante des pouvoirs publics relative à la protection de l
 <!-- tableau id=p283-t255 pages=283 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 55 395 103 | 55 000 | 55 450 103 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 13 015 209 |  | 13 015 209 |  |
@@ -8103,7 +8103,7 @@ La préoccupation croissante des pouvoirs publics relative à la protection de l
 <!-- tableau id=p283-t401 pages=283 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 55 395 103 | 55 000 | 55 450 103 |  |
 | 02 | Recherche dans le domaine de l’information géographique | 13 015 209 |  | 13 015 209 |  |
@@ -8139,7 +8139,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p285-t236 pages=285 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 62 205 000 | 62 673 500 |
 | 02 | Recherche dans le domaine de l’information géographique | 13 015 000 | 13 015 000 |
@@ -8746,7 +8746,7 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- tableau id=p307-t254 pages=307 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 76 934 611 | 900 000 | 40 470 000 | 118 304 611 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -8761,7 +8761,7 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- tableau id=p307-t466 pages=307 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 71 634 611 | 900 000 | 8 470 000 | 81 004 611 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -8781,7 +8781,7 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- tableau id=p308-t255 pages=308 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 66 105 000 | 590 000 | 16 335 000 | 83 030 000 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -8796,7 +8796,7 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- tableau id=p308-t466 pages=308 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 68 185 000 | 1 290 000 | 8 165 000 | 77 640 000 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -8849,7 +8849,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p310-t318 pages=310-311 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 200213 | Amortissement exceptionnel des immeubles destinés à l’épuration des eaux industrielles ou à la lutte contre la pollution atmosphérique et des constructions destinées à la mise aux normes des installations de production agricole classées | 30 | 30 | 30 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -8908,7 +8908,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p311-t452 pages=311 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 050203 | Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques | nc | nc | nc |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -8923,7 +8923,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p311-t616 pages=311 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 130201 | Déduction des dépenses de grosses réparations et d’amélioration | 800 | 800 | 800 |
 |  | Impôt sur le revenu |  |  |  |
@@ -8947,7 +8947,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p313-t236 pages=313 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | 118 304 611 | 81 004 611 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 48 407 970 | 48 407 970 |
@@ -9406,7 +9406,7 @@ Mode de calcul : (Σ mois constatés – Σ mois prévus) / nb de chantiers conc
 <!-- tableau id=p330-t221 pages=330 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) |  | 118 304 611 | 118 304 611 |  | 81 004 611 | 81 004 611 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 36 332 970 | 12 075 000 | 48 407 970 | 36 332 970 | 12 075 000 | 48 407 970 |
@@ -9494,7 +9494,7 @@ Les personnels de l’ASN connaissent une évolution de leur rémunération lié
 <!-- tableau id=p332-t331 pages=332 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 339 |
 | Total |  | 339 |
@@ -10947,7 +10947,7 @@ Le dispositif d’accompagnement de ces fermetures de mines est organisé selon 
 <!-- tableau id=p372-t254 pages=372 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | 13 600 000 | 3 490 000 | 17 090 000 |  |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 11 917 466 | 784 482 534 | 796 400 000 |  |
@@ -10960,7 +10960,7 @@ Le dispositif d’accompagnement de ces fermetures de mines est organisé selon 
 <!-- tableau id=p372-t421 pages=372 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | 14 150 000 | 9 590 000 | 23 740 000 |  |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 11 917 466 | 787 982 534 | 799 900 000 |  |
@@ -10978,7 +10978,7 @@ Le dispositif d’accompagnement de ces fermetures de mines est organisé selon 
 <!-- tableau id=p373-t255 pages=373 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | 36 001 512 | 16 654 274 | 52 655 786 |  |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 11 565 000 | 796 765 294 | 808 330 294 |  |
@@ -10991,7 +10991,7 @@ Le dispositif d’accompagnement de ces fermetures de mines est organisé selon 
 <!-- tableau id=p373-t421 pages=373 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | 36 663 685 | 11 927 073 | 48 590 758 |  |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 11 565 000 | 798 765 294 | 810 330 294 |  |
@@ -11033,7 +11033,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p375-t342 pages=375-376 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 1 873 | 2 050 | 1 500 |
 |  | Impôt sur le revenu |  |  |  |
@@ -11097,7 +11097,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 <!-- tableau id=p376-t462 pages=376 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 800103 | Taux réduit de taxe intérieure de consommation pour les carburants utilisés par les taxis | 90 | 14 | 27 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -11163,7 +11163,7 @@ Si le recours à la dépense budgétaire permet de limiter et contrôler le coû
 <!-- tableau id=p379-t236 pages=379 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | 17 090 000 | 23 740 000 |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 796 400 000 | 799 900 000 |
@@ -11600,7 +11600,7 @@ Source des données : Système d’information de l’agence nationale pour la g
 <!-- tableau id=p392-t221 pages=392 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) |  | 17 090 000 | 17 090 000 |  | 23 740 000 | 23 740 000 |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) |  | 796 400 000 | 796 400 000 |  | 799 900 000 | 799 900 000 |
@@ -11893,7 +11893,7 @@ DÉPENSES D’INTERVENTION
 Transferts aux ménages (61) : AE = CP = 767 365 534 € Prestations servies par l’Agence nationale pour la garantie des droits des mineurs (ANGDM) : 711 865 534€ (AE=CP) Le tableau ci-dessous fournit, pour chaque prestation versée, le nombre de bénéficiaires et son coût. La notion de coût moyen annuel par bénéficiaire pour chaque prestation doit être appréciée au regard de la très grande multiplicité des situations personnelles des bénéficiaires.
 
 <!-- tableau id=p400-t650 pages=400-401 -->
-| Prestations 2009 | Prestations 2009 | Nombre de bénéficiaires (moyenne annuelle) | Montants (en €) |
+| Prestations 2009 | + | Nombre de bénéficiaires (moyenne annuelle) | Montants (en €) |
 | --- | --- | --- | --- |
 | Prestations servies aux anciens mineurs de CDF |  |  | 661 260 292 |
 | › Dont : | Prestations de logement (nature) | 39 455 | 173 587 168 |
@@ -12817,7 +12817,7 @@ La création d’un ministère en charge de l'écologie, de l’énergie, du dé
 <!-- tableau id=p428-t254 pages=428-429 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 68 059 399 | 2 925 059 | 4 425 000 | 75 409 458 | 994 000 |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -12865,7 +12865,7 @@ La création d’un ministère en charge de l'écologie, de l’énergie, du dé
 <!-- tableau id=p430-t254 pages=430-431 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 67 136 790 | 3 605 183 | 4 425 000 | 75 166 973 | 994 000 |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -12915,7 +12915,7 @@ La création d’un ministère en charge de l'écologie, de l’énergie, du dé
 <!-- tableau id=p432-t255 pages=432-433 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 19 716 355 | 1 000 000 | 4 941 778 | 25 658 133 | 50 993 000 |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -12962,7 +12962,7 @@ La création d’un ministère en charge de l'écologie, de l’énergie, du dé
 <!-- tableau id=p434-t254 pages=434-435 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 19 463 870 | 810 000 | 5 141 778 | 25 415 648 | 50 993 000 |
 |  | (libellé modifié) |  |  |  |  |  |  |
@@ -13045,7 +13045,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p437-t342 pages=437-438 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730218 | Application du taux réduit de la TVA à la fourniture par réseaux d’énergie d’origine renouvelable | 15 | 15 | 20 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -13093,7 +13093,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p438-t286 pages=438 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 050204 | Dégrèvement égal au quart des dépenses à raison des travaux d’économie d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM | nc | nc | nc |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -13108,7 +13108,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p438-t450 pages=438 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 140104 | Exonération des intérêts des CODEVI puis des livrets de développement durable | 80 | 130 | 150 |
 |  | Impôt sur le revenu |  |  |  |
@@ -13130,7 +13130,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p439-t236 pages=439 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable (libellé modifié) | 75 409 458 | 75 166 973 |
 | 02 | Fonction juridique | 6 023 419 | 6 023 419 |
@@ -13728,7 +13728,7 @@ Précisions méthodologiques: cet indicateur permet de mesurer les évolutions d
 <!-- tableau id=p461-t221 pages=461-462 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable (libellé modifié) |  | 75 409 458 | 75 409 458 |  | 75 166 973 | 75 166 973 |
 | 02 | Fonction juridique |  | 6 023 419 | 6 023 419 |  | 6 023 419 | 6 023 419 |
@@ -13870,7 +13870,7 @@ La loi du 11 juillet 2001 portant loi statutaire de Mayotte et la loi pour l’o
 <!-- tableau id=p465-t347 pages=465 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 07 | Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire" (libellé modifié) | 12 025 |
 | 08 | Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" (libellé modifié) | 23 121 |

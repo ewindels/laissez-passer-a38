@@ -2272,7 +2272,7 @@ D’après les comptes financiers 2021, les cinq opérateurs de la mission ont p
 <!-- tableau id=p081-t432 pages=81 -->
 Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateurs
 
-| Prévision exécution 2022 | Prévision exécution 2022 | ANCT (BR2) | CGLLS (BR2) | Anah (BR2) | Fnap (BR1) | Ancols (BI) | TOTAL |
+| Prévision exécution 2022 | + | ANCT (BR2) | CGLLS (BR2) | Anah (BR2) | Fnap (BR1) | Ancols (BI) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ressources (En M€) |  | 131,3 | 436,9 | 2 627,8 | 696,8 | 17,8 | 3 910,6 |
 | › Financement budgétaire |  | 118,8 | 0,0 | 2 137,6 | 0,9 | 0,0 | 2 257,0 |
@@ -2419,7 +2419,7 @@ Tableau n° 24 : budget de la CGLLS
 <!-- /tableau -->
 
 <!-- tableau id=p085-t351 pages=85 -->
-| Dépenses (En M€) | Dépenses (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
+| Dépenses (En M€) | + | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Personnel (dont CAS | AE | 2,12 | 2,69 | 2,69 | 2,69 |
 | Pension) | CP | 2,12 | 2,69 | 2,69 | 2,69 |
@@ -2615,7 +2615,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 <!-- /tableau -->
 
 <!-- tableau id=p091-t256 pages=91 -->
-| Dépenses (En M€) | Dépenses (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
+| Dépenses (En M€) | + | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- | --- |
 |  | AE | 28,02 | 31,00 | 31,83 | 31,83 |
 | › Personnel (dont CAS Pension) | CP | 28,02 | 31,00 | 31,83 | 31,83 |
@@ -2808,7 +2808,7 @@ Tableau n° 28 :  budget de l’Anah
 <!-- /tableau -->
 
 <!-- tableau id=p096-t561 pages=96 -->
-| Dépenses (En M€) | Dépenses (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
+| Dépenses (En M€) | + | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- | --- |
 |  | AE | 12,35 | 16,20 | 16,20 | 16,20 |
 | › Personnel (dont CAS Pension) | CP | 12,35 | 16,20 | 16,20 | 16,20 |

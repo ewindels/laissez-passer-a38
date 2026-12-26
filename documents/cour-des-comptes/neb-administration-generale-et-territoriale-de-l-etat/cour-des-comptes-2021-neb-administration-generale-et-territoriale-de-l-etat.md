@@ -1379,7 +1379,7 @@ Tableau n° 14 : Résultats 2021 des indicateurs PAP/RAP du programme 354
 <!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t164 pages=74 -->
-| Indicateur PAP 2020 | Indicateur PAP 2020 |  | Cible |  | Résultats |  | Résultats |
+| Indicateur PAP 2020 | + |  | Cible |  | Résultats |  | Résultats |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 202153 |  | 202054 |  | 202155 |
 | › | Taux de dossiers de fraude documentaire détectés par les CERT et les préfectures | 6,5‰ |  | 7,63‰ |  | 9,86‰ |  |

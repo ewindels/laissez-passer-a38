@@ -1084,7 +1084,7 @@ Le programme 134 « Développement des entreprises et régulation » de la missi
 <!-- tableau id=p044-t686 pages=44 -->
 Dotations du budget de l’État aux fonds de garantie de Bpifrance
 
-| Dotation budgétaire des fonds de garantie (M€) | Dotation budgétaire des fonds de garantie (M€) |  | 2020 | 2020 | 2021 | 2022 | 2022 | 2023 | 2024 | 2024 |
+| Dotation budgétaire des fonds de garantie (M€) | + |  | 2020 | 2020 | 2021 | 2022 | 2022 | 2023 | 2024 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P134 |  | AE |  | 108 | - |  | - | - |  | - |
 | › |  | CP | 108 |  | - | - |  | - | - |  |
@@ -1151,7 +1151,7 @@ Le financement de l’activité d’assurance-export, hors rémunération de Bpi
 <!-- tableau id=p047-t242 pages=47 -->
 Dotations budgétaires prévues dans le PLF pour 2026 pour couvrir les déficits des instruments d’assurance-export
 
-| Type d’instrument d’assurance-export | Type d’instrument d’assurance-export | Dotations budgétaires en AE=CP prévues pour 2026 (en M€) |
+| Type d’instrument d’assurance-export | + | Dotations budgétaires en AE=CP prévues pour 2026 (en M€) |
 | --- | --- | --- |
 |  | Assurance prospection | 61.6 |
 | Garantie des cautions et préfinancements |  | 6 |
@@ -1233,7 +1233,7 @@ Pour illustrer un reversement effectué auprès d’un opérateur associé, sur 
 Du point de vue de la comptabilité budgétaire côté Etat, la chronique historique de la consommation d’AE et de CP sur les P422 – Valorisation de la recherche, P423 – Accélération de la modernisation des entreprises, P424 – Financement des investissements stratégiques et P425 – Financement des écosystèmes de l’innovation est la suivante. Les écarts par rapport au tableau ci-dessus s’expliquent par une méthode de comptabilisation des redéploiements différente du traitement comptable adopté par Bpifrance.
 
 <!-- tableau id=p050-t566 pages=50 -->
-| Consommation de crédits budgétaires (M€) | Consommation de crédits budgétaires (M€) |  |  | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
+| Consommation de crédits budgétaires (M€) | + |  |  | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P422 – Valorisation de la recherche |  | AE |  | 0 |  | 0 |  | 0 |  | 0 |
 | + |  |  | CP | 20 |  |  | 200 | 0 |  | 0 |  |
@@ -1356,7 +1356,7 @@ Certains programmes sont réalisés sur demande de l’Etat et pour son compte. 
 Sources : Loi de finances initiale 2024, Comptabilité Bpifrance et conventions signées La chronique historique de la consommation d’AE et de CP sur ces programmes au titre de ces activités est la suivante :
 
 <!-- tableau id=p056-t163 pages=56 -->
-| Consommation de crédits budgétaires (M€) | Consommation de crédits budgétaires (M€) |  |  | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
+| Consommation de crédits budgétaires (M€) | + |  |  | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P192 – Recherche et enseignement supérieur |  | AE |  | 0 |  | 0,4 |  | 0 |  | 0 |
 |  |  |  | CP | 0 |  |  | 33,6 | 0 |  | 0 |  |

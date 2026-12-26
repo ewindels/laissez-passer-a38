@@ -2855,7 +2855,7 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 <!-- tableau id=p096-t126 pages=96 -->
 \1. Ressources de marché et ressources propres de l’AFD depuis 2012 (en M€)
 
-| Ressources | Ressources | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Prévisions 2019 |
+| Ressources | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Prévisions 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emprunts nets sur les marchés au titre des activités pour compte propre de l'AFD |  | 1 772 | 2 892 | 3 004 | 3 364 | 2 327 | 2 408 | 3 279 | 3 116 | 4 431 |
 | › | Emission sénior | 3 450 | 4 978 | 4 837 | 4 787 | 5 128 | 4 892 | 6 233 | 6 463 | 7 500 |
@@ -3456,7 +3456,7 @@ Liste des Pays Prioritaires (Décision du CICID du 8 février 2018), entrée en 
 <!-- tableau id=p112-t604 pages=112 -->
 Répartition de l’APD par zones d’intervention et type de financement
 
-| Pays Prioritaires : APD nette en millions d'euros | Pays Prioritaires : APD nette en millions d'euros | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
+| Pays Prioritaires : APD nette en millions d'euros | + | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total | 558 | 553 | 509 | 565 | 638 | 638 |
 |  | Dons hors annulation de dette Dont subvention | 228 | 194 | 168 | 200 | 279 | 279 |
@@ -3519,7 +3519,7 @@ Source: Site OCDE/ CAD 2a et DG Trésor ; les données 2018 sont en cours de va
 <!-- tableau id=p113-t685 pages=113-114 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA : APD nette en millions d'euros | PMA : APD nette en millions d'euros | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
+| PMA : APD nette en millions d'euros | + | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total Dons hors annulation | 696 | 650 | 646 | 662 | 721 | 721 |
 |  | de dette (a) Dont subvention (b) | 273 | 237 | 212 | 232 | 305 | 305 |
@@ -3554,7 +3554,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 <!-- entete-page: 114 Politique française en faveur du développement DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p114-t471 pages=114 -->
-| PRITS: APD nette en millions d'euros | PRITS: APD nette en millions d'euros | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
+| PRITS: APD nette en millions d'euros | + | 2014 | 2015 | 2016 | 2017 | 2018* | 2018** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total Dons hors annulation de | 691 | 639 | 729 | 802 | 634 | 634 |
 |  | dette (a) Dont subvention (b) | 42 | 37 | 44 | 34 | 42 | 42 |

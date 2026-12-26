@@ -596,7 +596,7 @@ Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE I : LA RETRAITE DES AGENTS PUBLICS 18 -->
 
 <!-- tableau id=p018-t097 pages=18 -->
-| 42 situations professions ou statuts en termes de retraite personnels navigants professionnels de l’aéronautique civile 22 | 42 situations professions ou statuts en termes de retraite personnels navigants professionnels de l’aéronautique civile 22 | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » Régime général - Régime de la CPRNAC Cnav | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » Régime général - Régime de la CPRNAC Cnav | régime de retraite additionnel |
+| 42 situations professions ou statuts en termes de retraite personnels navigants professionnels de l’aéronautique civile 22 | + | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » Régime général - Régime de la CPRNAC Cnav | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » Régime général - Régime de la CPRNAC Cnav | régime de retraite additionnel |
 | --- | --- | --- | --- | --- |
 | 23 | non-salariés agricoles (chefs d’exploitations agricoles et conjoints collaborateurs) | Régime de la MSA-exploitants | Régime de la RCO |  |
 | 24 | travailleurs indépendants (hors professions libérales et agricoles) | Régime de | Régime de la RCI |  |
@@ -5061,7 +5061,7 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p185-t172 pages=185 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2024
 
-| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État109 |
+| Année | + | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État109 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  |  | 1 092 € | 913 € |  | 977 € |  | 942 € | 1 069 € |  |
 | 1 438 € |  |  |  |  |  |  |  |  |  |  |
@@ -6060,7 +6060,7 @@ Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidatio
 <!-- tableau id=p215-t578 pages=215 -->
 versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
+| Versant/ Catégorie statutaire | + | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 46 932 | 2 428 | 67,3% | 65,6% |
 | › | Catégorie A | 26 242 | 2 932 | 66,8% | 65,5% |
@@ -6638,7 +6638,7 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 <!-- tableau id=p234-t150 pages=234 -->
 du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2024
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Droit direct | 29 | 106 | 379 | 1 004 | 3 599 | 20 187 | 120 140 | 253 501 | 292 014 | 301 984 | 179 334 | 108 685 | 44 492 | 14 491 | 1 339 945 |
 | › | Hommes | 9 | 39 | 127 | 356 | 1 095 | 9 276 | 45 289 | 99 824 | 117 755 | 122 978 | 69 213 | 40 536 | 14 936 | 3 661 | 525 094 |
@@ -7856,7 +7856,7 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 militaires de l'État et de la CNRACL entrées en paiement en 2024
 
 <!-- tableau id=p262-t143 pages=262 -->
-| Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne bonifications pour services aériens ou sous-marins bénéficiaires (SASM) durée moyenne bénéficiaires bonifications pour enseignement technique durée moyenne bénéficiaires bonifications du cinquième militaire durée moyenne | Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne bonifications pour services aériens ou sous-marins bénéficiaires (SASM) durée moyenne bénéficiaires bonifications pour enseignement technique durée moyenne bénéficiaires bonifications du cinquième militaire durée moyenne | Pensions civiles de la FPE hors La Poste et Orange 38 791 3 933 › 19,6 17 513 › 7,9 355 › 3,3 175 | Ensemble des pensions civiles de la FPE 46 932 4 126 › 19,8 20 507 › 7,8 441 › 3,3 178 | Pensions militaires de la FPE 11 817 0 › 0,0 345 › 6,4 9 381 › 12,6 6 765 | Pensions de la FPT (CNRACL) (1) 42 981 1 268 37,1 19 582 7,4 389 › 3,3 199 | Pensions de la FPH (CNRACL) (1) 19 767 505 › 36,2 12 582 › 7,6 108 › 3,7 2 |
+| Pour les pensions de droits directs Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de bénéficiaires dépaysement") durée moyenne bénéficiaires bonifications pour enfant durée moyenne bénéficiaires bonifications pour bénéfices de campagne durée moyenne bonifications pour services aériens ou sous-marins bénéficiaires (SASM) durée moyenne bénéficiaires bonifications pour enseignement technique durée moyenne bénéficiaires bonifications du cinquième militaire durée moyenne | + | Pensions civiles de la FPE hors La Poste et Orange 38 791 3 933 › 19,6 17 513 › 7,9 355 › 3,3 175 | Ensemble des pensions civiles de la FPE 46 932 4 126 › 19,8 20 507 › 7,8 441 › 3,3 178 | Pensions militaires de la FPE 11 817 0 › 0,0 345 › 6,4 9 381 › 12,6 6 765 | Pensions de la FPT (CNRACL) (1) 42 981 1 268 37,1 19 582 7,4 389 › 3,3 199 | Pensions de la FPH (CNRACL) (1) 19 767 505 › 36,2 12 582 › 7,6 108 › 3,7 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 14,4 181 | 14,2 181 | 11,3 1 | 9,5 | 2,6 |
 |  |  | 17,4 | 17,4 | 12 |  |  |

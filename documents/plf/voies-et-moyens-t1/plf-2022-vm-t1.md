@@ -5469,7 +5469,7 @@ Chaque total partiel et le total général d'un produit cumulent le produit des 
 <!-- tableau id=p157-t265 pages=157-161 -->
 (recettes nettes en milliers d'euros)
 
-| Loi fixant le plafonnement Taxe et bénéficiaire | Loi fixant le plafonnement Taxe et bénéficiaire | Produit | 2021 Plafond | Reverse-ment | Produit | 2022 Plafond | Reverse-ment |
+| Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2021 Plafond | Reverse-ment | Produit | 2022 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2012 |  | 2 332 089 | 1 882 217 | 498 222 | 2 280 846 | 1 874 411 | 477 085 |
 | 14 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale | 92 ANSP - Agence nationale de santé publique | 5 000 | 5 000 |  | 5 000 | 5 000 |  |

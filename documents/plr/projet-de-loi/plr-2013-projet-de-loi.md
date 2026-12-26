@@ -1471,7 +1471,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- tableau id=p057-t224 pages=57-60 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagementnon consomméesetnon reportées |
+| Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagementnon consomméesetnon reportées |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (en euros) |
 | Action extérieure de l'État |  |  | 2 989 714 090,47 |  |  | 38 874 395,74 |
@@ -1583,7 +1583,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 61 -->
 
 <!-- tableau id=p061-t106 pages=61 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
 | --- | --- | --- | --- | --- |
 |  | Solidarité, insertion et égalité des chances | 13 356 253 210,64 |  | 29 789 749,71 |
 |  | - Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales | 397 194 155,06 |  | 2 953 000,94 |
@@ -1609,7 +1609,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- tableau id=p061-t489 pages=61 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État | 2 987 383 093,24 |  | 27 559 668,79 |
 | › | - Action de la France en Europe et dans le monde | 1 921 729 798,96 |  | 22 916 519,53 |
@@ -1623,7 +1623,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t106 pages=62-65 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Agriculture, alimentation, forêt et affaires rurales | 3 315 246 055,52 |  |  |  | 2 282 461,33 |  |
 | - Économie et développement durable de l'agriculture et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 1 782 347 865,34 295 886 854,41 504 694 217,22 732 317 118,55 |  |  |  | 0,96 1,46 1 298 543,00 983 915,91 |  |
@@ -1865,7 +1865,7 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- entete-page: 70 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p070-t106 pages=70-71 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
+| Désignation des comptes spéciaux | + | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement › (en euros) | Ajustements de la loi de règlement › (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- |
 |  | Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat | 705 321 255,47 |  |  | 364 808 477,53 |
 | › | - Désendettement de l'État |  |  |  |  |

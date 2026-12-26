@@ -4880,7 +4880,7 @@ Le programme 340 n'a pas été impacté par la réserve de précaution. Par aill
 <!-- tableau id=p129-t354 pages=129 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | + | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 1 |  |  | 2 |  |  | 3 |  |  | 4 | 5 |  | 5 - (3 + 4) |  |
 | Catégorie A + |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |

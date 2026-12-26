@@ -1183,7 +1183,7 @@ Enfin, le budget du Fnal est sensible aux éléments suivants :
 <!-- tableau id=p057-t378 pages=57 -->
 2020-2023
 
-| En M€ | En M€ |  | 2021 (Exécution) | 2022 | 2023 |
+| En M€ | + |  | 2021 (Exécution) | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Prévisions sur les prestations | APL | 6892 |  | 6925 | 7116 |
 | › | ALS | 5166 |  | 5121 | 5183 |
@@ -2555,7 +2555,7 @@ La CGLLS est un acteur central du financement du logement social, tant par ses m
 <!-- tableau id=p122-t269 pages=122 -->
 Tableau n° 28 : Budget de la CGLLS
 
-| Ressources (En M€) | Ressources (En M€) | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
+| Ressources (En M€) | + | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Recettes globalisées |  | 456,34 | 462,02 | 458,47 | 435,27 |
 | Subvention pour charges de service public |  |  |  |  |  |
@@ -2729,7 +2729,7 @@ De plus, le schéma d’emplois accordé, au PLF 2022, au programme 112 est rele
 <!-- tableau id=p129-t371 pages=129 -->
 Tableau n° 31 : Budget de l’ANCT
 
-| Ressources (En M€) | Ressources (En M€) | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 | Budget initial 2022 |
+| Ressources (En M€) | + | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 | Budget initial 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recettes globalisées |  | 74,64 | 58,62 | 76,93 | 0,00 | 74,04 |
 | Subvention pour charges de service public |  | 51,69 | 50,35 | 59,60 |  | 58,71 |

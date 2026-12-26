@@ -372,7 +372,7 @@ Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP),
 <!-- tableau id=p015-t489 pages=15-16 -->
 Tableau emploi-ressources du PIV
 
-| AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
+| AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | + | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AXE I - AMELIORATION DE LA PERFORMANCE | 50 000 |  | 500 |  | - |  | 500 |  | 1 000 |  |
 |  | ENERGETIQUE DES LOGEMENTS |  |  |  |  |  |  |  |  |  |  |
@@ -505,7 +505,7 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 Pour le premier exercice d’exécution, les ressources s’élèvent à 2 805 M€, en diminution de 371 M€ par rapport à 2017. Celles-ci sont composées de 1 661 M€ de contribution nette des entreprises (+73 M€), de 1 290 M€ de retours sur prêts (-299 M€), les annuités d’emprunt (145 M€) étant déduites.
 
 <!-- tableau id=p018-t534 pages=18 -->
-| Ressources PEEC (données provisoires) chiffres exprimés en M€ | Ressources PEEC (données provisoires) chiffres exprimés en M€ | 2016 réél | 2017 réel | 2018 réel | Écart 2018/2017 › Valeur | Écart 2018/2017 › % |
+| Ressources PEEC (données provisoires) chiffres exprimés en M€ | + | 2016 réél | 2017 réel | 2018 réel | Écart 2018/2017 › Valeur | Écart 2018/2017 › % |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Contribution nette des entreprises | 1548 | 1587 | 1661 | 73 | 4,60 % |
 | › Encaissement collecte en subvention |  | 1396 | 1420,2 | 1460 | 40 | 2,80 % |
@@ -533,7 +533,7 @@ S’agissant des emplois, le total des emplois s’élève à 2 648,5 M€, un m
 - Les aides en faveur des personnes morales s’élèvent à 1 267,2 M€ et affichent un taux de réalisation de 88 % de l’objectif fixé par la convention quinquennale. Le logement social constitue 63 % de ces emplois avec 799 M€ d’aides. Le logement intermédiaire représente 10 % des emplois avec 120,8 M€. Les dotations en fonds propres d’Action Logement Services au profit de l’Organisme national de vente (ONV) se sont élevés à 333 M€, conformément à l’objectif de la convention quinquennale. Les fonds affectés pour la bonification des prêts de haut de bilan (PHB2.0), engagés dans le cadre de la convention de bonification signée avec la Caisse des Dépôts et l’État font l’objet d’un décaissement plus progressif que prévu initialement. Les engagements du plan Action cœur de ville, visant à lutter contre la fracture territoriale en promouvant la revitalisation des centres des villes moyennes, se sont élevés à 14 M€, en deçà de l’objectif de 126 M€ dont les crédits non engagés ont été reportés sur 2019.
 
 <!-- tableau id=p019-t294 pages=19 -->
-| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Objectif | 2018 › Réalisé | Atteinte de l’objectif | Écart 2017 (%) |
+| Emploi PEEC Personnes Morales (M€) | + | 2018 › Objectif | 2018 › Réalisé | Atteinte de l’objectif | Écart 2017 (%) |
 | --- | --- | --- | --- | --- | --- |
 |  | Locatif Social (LS) | 795,0 | 799,0 | 101% | -38% |
 | Production LS |  | 725,0 | 732,1 | 101% | -33% |

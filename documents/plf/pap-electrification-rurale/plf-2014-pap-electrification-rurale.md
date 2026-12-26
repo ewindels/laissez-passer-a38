@@ -324,7 +324,7 @@ Cet indicateur affiche une diminution progressive et constante depuis plusieurs 
 <!-- tableau id=p017-t254 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  |
@@ -342,7 +342,7 @@ Cet indicateur affiche une diminution progressive et constante depuis plusieurs 
 <!-- tableau id=p017-t484 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  |
@@ -365,7 +365,7 @@ Cet indicateur affiche une diminution progressive et constante depuis plusieurs 
 <!-- tableau id=p018-t255 pages=18 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  |
@@ -381,7 +381,7 @@ Cet indicateur affiche une diminution progressive et constante depuis plusieurs 
 <!-- tableau id=p018-t451 pages=18 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  |
@@ -419,7 +419,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p020-t221 pages=20 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 | Renforcement des réseaux |  | 184 000 000 | 184 000 000 |  | 184 000 000 | 184 000 000 |
 | 04 | Extension des réseaux |  | 46 700 000 | 46 700 000 |  | 46 700 000 | 46 700 000 |
@@ -738,7 +738,7 @@ OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLE
 Le présent programme est la traduction financière du soutien apporté par le compte d’affectation spéciale intitulé « Financement des aides aux collectivités territoriales pour l’électrification rurale » (CAS FACÉ) à des actions ponctuelles sur le réseau de distribution d’électricité, menées au titre du huitième alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales. L’objectif premier de ce programme est le financement d’unités de production décentralisées d’électricité, notamment dans les départements et régions d’Outre-mer (DROM). Il convient aussi en l’espèce de favoriser la production d’électricité via les énergies renouvelables, en évitant des extensions trop coûteuses du réseau de distribution. Par ailleurs, ce programme permet également d’encourager diverses autres actions, dont le bien-fondé fait l’objet d’un examen au cas par cas : installation de production d’électricité à partir d’énergies renouvelables au bénéfice de sites isolés hors DROM, actions de maîtrise de l’énergie permettant de différer, voire d’éviter une solution classique d’extension ou de renforcement des réseaux, travaux faisant suite à des intempéries exceptionnelles. Le montant des aides du programme est arrêté annuellement par le ministre chargé de l’énergie, dans le respect des crédits ouverts en loi de finances, après avis du conseil à l’électrification rurale composé, notamment de représentants des autorités organisatrices de la distribution d’électricité, de représentants des distributeurs (essentiellement ERDF), et des représentants des ministres concernés (ministres chargés de l’énergie, du budget, des collectivités locales, de l’aménagement du territoire et le Ministre ordonnateur disposant des crédits de ce programme). Les aides sont attribuées au cas par cas par décision du ministre chargé de l’énergie, conformément aux dispositions du décret n° 2013-46 du 14 janvier 2013 relatif aux aides pour l’électrification rurale et à son arrêté d’application du 27 mars 2013.
 
 <!-- tableau id=p028-t572 pages=28 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
 | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Contribuer à l’alimentation des sites isolés en Outre-Mer dans les zones non desservies par les réseaux d’électricité |  |
 | › INDICATEUR 1.1 |  | Coût moyen de l’alimentation électrique des villages d’Outre-Mer situés en zones non desservies par les réseaux |  |
@@ -807,7 +807,7 @@ Les aides à l’électrification rurale contribuent à l’accession  d’un no
 <!-- tableau id=p030-t254 pages=30 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés | 2 000 000 |  |
 | 03 | Installations de proximité en zone non interconnectée | 4 000 000 |  |
@@ -824,7 +824,7 @@ Les aides à l’électrification rurale contribuent à l’accession  d’un no
 <!-- tableau id=p030-t470 pages=30 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés | 2 000 000 |  |
 | 03 | Installations de proximité en zone non interconnectée | 4 000 000 |  |
@@ -846,7 +846,7 @@ Les aides à l’électrification rurale contribuent à l’accession  d’un no
 <!-- tableau id=p031-t255 pages=31 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés | 4 920 000 |  |
 | 03 | Installations de proximité en zone non interconnectée |  |  |
@@ -861,7 +861,7 @@ Les aides à l’électrification rurale contribuent à l’accession  d’un no
 <!-- tableau id=p031-t454 pages=31 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
 | 02 | Sites isolés | 4 920 000 |  |
 | 03 | Installations de proximité en zone non interconnectée |  |  |
@@ -896,7 +896,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Sites isolés |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
 | 03 | Installations de proximité en zone non interconnectée |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |

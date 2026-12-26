@@ -373,7 +373,7 @@ Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP),
 <!-- tableau id=p011-t258 pages=11 -->
 Tableau emploi-ressources du PIV
 
-| AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
+| AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | + | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AXE I - AMELIORATION DE LA PERFORMANCE | 50 000 |  | 500 |  | - |  | 500 |  | 1 000 |  |
 |  | ENERGETIQUE DES LOGEMENTS |  |  |  |  |  |  |  |  |  |  |
@@ -505,7 +505,7 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 Pour l’année 2019, les ressources s’élèvent à 2 871 M€, en augmentation de 51 M€ par rapport à 2018. Celles-ci sont composées de 1 706 M€ de contribution nette des entreprises (+46 M€) et de 1 238 M€ de retours sur prêts (-67 M€), les annuités d’emprunt (73 M€) étant déduites.
 
 <!-- tableau id=p013-t420 pages=13 -->
-| Ressources PEEC – chiffres exprimés en M€ | Ressources PEEC – chiffres exprimés en M€ | 2018 | 2018 | 2019 | 2019 | 2019 | Écart 2019/2018 › Valeur | Écart 2019/2018 › % |
+| Ressources PEEC – chiffres exprimés en M€ | + | 2018 | 2018 | 2019 | 2019 | 2019 | Écart 2019/2018 › Valeur | Écart 2019/2018 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution nette des entreprises |  | 1661 |  | 1706 |  |  | \+46 | 2,8 % |
 | › Encaissement collecte en subvention |  | 1460 |  | 1489 |  |  | \+29 | 2,0 % |
@@ -525,7 +525,7 @@ S’agissant des emplois, le total des emplois s’élève à 2,11 Md€ en 2019
 - En 2019, les aides en faveur des personnes morales s’élèvent à 1 012 M€ et affichent un taux de réalisation de 76,5 % de l’objectif fixé par la convention quinquennale. Le logement social bénéficie de 73 % de ces emplois avec 740 M€ de financements, et le logement intermédiaire 12 % avec 121 M€ de financements.
 
 <!-- tableau id=p013-t600 pages=13 -->
-| Emploi PEEC Personnes Morales (M€) | Emploi PEEC Personnes Morales (M€) | 2018 › Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
+| Emploi PEEC Personnes Morales (M€) | + | 2018 › Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Locatif Social (LS) |  | 799,0 | 720,0 | 740,3 | 103 % | -7 % |
 | Production LS |  | 732,1 | 650,0 | 672,8 | 104 % | -8 % |
@@ -555,7 +555,7 @@ Source : Action Logement (bilan 2019) et données déclarées à l’ANCOLS
 - En 2019, les aides en faveur des personnes physiques s’élèvent à 560,5 M€ et atteignent 77 % de l’objectif de la convention quinquennale. Le recul des dispositifs de prêts Accession et Travaux (- 23 % par rapport à 2018) conduit le groupe à envisager leur réforme.
 
 <!-- tableau id=p014-t145 pages=14 -->
-| Emploi PEEC Personnes Physiques (M€) | Emploi PEEC Personnes Physiques (M€) | 2018 › Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
+| Emploi PEEC Personnes Physiques (M€) | + | 2018 › Réalisé | 2019 › Objectif | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Écart 2019/2018 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accession – Travaux |  | 388,5 |  | 470,0 | 300,5 | 64 % | -23 % |
 | Prêts accession |  | 327,1 |  | 390,0 | 236,9 | 61 % | -28 % |
@@ -582,7 +582,7 @@ Source Action Logement (bilan 2019) – valeurs en engagements
 - En 2019, les financements de politiques nationales s’élèvent à 535 M€ et atteignent 71% de l’objectif. Le faible taux d’engagement des prêts ANRU résulte du retard opérationnel d’un nombre important de projets, malgré l’avancement de la contractualisation.
 
 <!-- tableau id=p014-t440 pages=14 -->
-| Politiques nationales (M€) | Politiques nationales (M€) | 2018 Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Ecart 2019/2018 (%) |
+| Politiques nationales (M€) | + | 2018 Réalisé | 2019 › Objectif | 2019 › Réalisé | Atteinte de l’objectif | Ecart 2019/2018 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANRU |  | 461 | 692 | 476 | 69 % | 3 % |
 | dont subventions PNRU et NPNRU |  | 460 | 460 | 475 | 103 % | 3 % |
@@ -601,7 +601,7 @@ Dans l’attente de la publication du rapport annuel statistique et financier 20
 Afin de financer le plan d’investissement volontaire, le groupe Action Logement prévoit notamment de recourir à de la dette de marché à hauteur de 6,2 milliards d’euros. Après la conduite des travaux de notation du groupe durant l’année 2019, la première émission obligataire, réalisée le 23 octobre 2019, a permis de lever 1 milliard d’euros d’obligations durables. D’une maturité de 15 ans, ces titres offrent un rendement de 0,589 %, soit 38 points de base au-dessus de l’OAT.
 
 <!-- tableau id=p014-t690 pages=14 -->
-| Plan d’investissement volontaire (PIV) | Plan d’investissement volontaire (PIV) | 2019 (en M€) |
+| Plan d’investissement volontaire (PIV) | + | 2019 (en M€) |
 | --- | --- | --- |
 |  | EMNT | 1000 |
 |  | Frais d’émission EMNT | -15 |

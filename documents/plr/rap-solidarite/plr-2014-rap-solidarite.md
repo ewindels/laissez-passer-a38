@@ -6525,7 +6525,7 @@ Ont été obtenus :
 <!-- tableau id=p198-t585 pages=198 -->
 Les fonds de concours reçus au titre de l’année 2014 sont listés dans le tableau suivant :
 
-| Nature des mouvements | Nature des mouvements | AE | CP |
+| Nature des mouvements | + | AE | CP |
 | --- | --- | --- | --- |
 | 1-1-00926 | Contribution de la Commission européenne au financement d'actions en matière sociale ou de santé | 256 990 | 256 990 |
 | 1-2-00074 | Participation des parents au fonctionnement des crèches, du jardin d'enfants et du centre de loisirs | 186 421 | 186 421 |

@@ -238,7 +238,7 @@ Indicateur 301-1.1 : Nombre de conclusions d’accords de gestion concertée des
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t244 pages=12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 | Aide économique et financière au développement | 2 491 991 481 | 627 695 709 |  | 1 170 108 561 | 1 191 903 953 |  |
 | › 01 | Aide économique et financière multilatérale | 1 640 073 672 | 170 204 693 |  | 704 135 277 | 721 656 795 |  |
@@ -332,7 +332,7 @@ Le programme « Aide économique et financière au développement », mis en œu
 Quatre indicateurs ont été associés aux trois objectifs du programme. Ces indicateurs mesurent l’effet de levier des crédits budgétaires sur la capacité d’intervention de l’AFD pour les prêts concessionnels, la capacité de l’État à orienter l’action de l’AFD et des institutions multilatérales en direction des priorités géographiques qu’il a définies ou encore la capacité de la France à se coordonner avec les autres bailleurs et à mener à bien des projets de développement. Aucun indicateur relatif aux annulations de dette n’a été retenu, dans la mesure où le programme 852 « Prêts à des États étrangers pour consolidation de dettes envers la France » en comporte déjà un. En revanche, le programme comporte un indicateur mesurant la performance globale de l’activité de l’AFD, même si le financement de cette institution relève également d’autres programmes (essentiellement les programmes 853 « Prêts à l’AFD en vue de favoriser le développement économique et social dans des États étrangers » géré par le ministère chargé de l’économie, et 209 « Solidarité à l’égard des pays en développement » géré par le ministère des affaires étrangères et européennes). Les indicateurs suivis et présentés dans ce programme mesurent les résultats d'actions conduites dans un contexte international et doivent donc être appréciés en conséquence. D’une part, la France ne peut, à elle seule, maîtriser totalement leur évolution, en particulier lorsqu’ils mesurent la performance d'une institution multilatérale dont la France n'est que l'un des actionnaires. D’autre part, l’impact socio-économique de la politique française d’APD est difficile à évaluer dans la mesure où un ensemble très large de paramètres influe sur le rythme de développement des pays qui bénéficient de l’aide française (troubles politiques, variation du cours de matières premières, évolution des investissements étrangers, impact de la crise économique, etc.). Ces indicateurs contribuent néanmoins aux efforts renouvelés pour évaluer l’efficacité de l’effort public consenti en faveur du développement des pays pauvres. Leur existence permet d’enrichir le dialogue avec les institutions françaises actives dans le domaine du développement ainsi qu’avec les banques et fonds multilatéraux de développement, en rendant possible une évaluation de la contribution de leur action à la réalisation des objectifs nationaux d’APD. Ces outils d’évaluation demeurent bien sûr perfectibles : ainsi, suite aux décisions du CICID du 5 juin 2009, un groupe de travail a été mis en place et finalise l’élaboration d’indicateurs de ciblage et de performance permettant de mieux rendre compte au Parlement et à l’opinion publique de l’efficacité de l’action de la France en faveur du développement.
 
 <!-- tableau id=p017-t509 pages=17 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Faire valoir les priorités stratégiques françaises | au sein des banques et fonds |  |
 | › multilatéraux |  |  |  |  |
@@ -389,7 +389,7 @@ Quatre indicateurs ont été associés aux trois objectifs du programme. Ces ind
 <!-- tableau id=p019-t255 pages=19 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 1 640 073 672 | 1 640 073 672 |  |
 | 02 | Aide économique et financière bilatérale | 9 152 776 | 460 439 717 | 469 592 493 |  |
@@ -402,7 +402,7 @@ Quatre indicateurs ont été associés aux trois objectifs du programme. Ces ind
 <!-- tableau id=p019-t421 pages=19 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 704 135 277 | 704 135 277 |  |
 | 02 | Aide économique et financière bilatérale | 9 447 123 | 343 177 217 | 352 624 340 |  |
@@ -444,7 +444,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 140308 | Prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d’un mécanisme d’épargne solidaire | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -466,7 +466,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | 170 204 693 | 721 656 795 |
 | 02 | Aide économique et financière bilatérale | 351 221 020 | 371 734 338 |
@@ -711,7 +711,7 @@ Source de données : DG Trésor/AFD-Banque mondiale. S’agissant des deux premi
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale |  | 170 204 693 | 170 204 693 |  | 721 656 795 | 721 656 795 |
 | 02 | Aide économique et financière bilatérale |  | 351 221 020 | 351 221 020 |  | 371 734 338 | 371 734 338 |
@@ -1488,7 +1488,7 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- tableau id=p056-t254 pages=56 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Coopération bilatérale |  | 37 204 308 | 613 248 614 | 650 452 922 |  |
 | 05 | Coopération multilatérale |  |  | 420 272 514 | 420 272 514 |  |
@@ -1502,7 +1502,7 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- tableau id=p056-t434 pages=56 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Coopération bilatérale |  | 36 304 308 | 615 025 695 | 651 330 003 |  |
 | 05 | Coopération multilatérale |  | 5 300 000 | 436 939 180 | 442 239 180 |  |
@@ -1521,7 +1521,7 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- tableau id=p057-t255 pages=57 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Coopération bilatérale |  | 37 027 629 | 577 923 660 | 614 951 289 |  |
 | 05 | Coopération multilatérale |  |  | 412 831 814 | 412 831 814 |  |
@@ -1535,7 +1535,7 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- tableau id=p057-t434 pages=57 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Coopération bilatérale |  | 33 727 629 | 640 215 791 | 673 943 420 |  |
 | 05 | Coopération multilatérale |  | 5 212 000 | 429 498 480 | 434 710 480 |  |
@@ -1579,7 +1579,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p059-t236 pages=59 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Coopération bilatérale | 650 452 922 | 651 330 003 |
 | 05 | Coopération multilatérale | 420 272 514 | 442 239 180 |
@@ -1992,7 +1992,7 @@ En 2011, une diminution du nombre d’hôpitaux et de structures sanitaires des 
 <!-- tableau id=p072-t221 pages=72 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Coopération bilatérale |  | 650 452 922 | 650 452 922 |  | 651 330 003 | 651 330 003 |
 | 05 | Coopération multilatérale |  | 420 272 514 | 420 272 514 |  | 442 239 180 | 442 239 180 |
@@ -2214,7 +2214,7 @@ Remarque : les 1 776 ETPT de la catégorie G3 « CDD et volontaires internationa
 <!-- tableau id=p076-t359 pages=76 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 08 | Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement" | 2 380 |
 | Total |  | 2 380 |
@@ -3534,7 +3534,7 @@ La France y promeut une politique volontariste. Elle est notamment associée aux
 <!-- tableau id=p112-t254 pages=112 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire |  |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 2 500 000 |  |
@@ -3547,7 +3547,7 @@ La France y promeut une politique volontariste. Elle est notamment associée aux
 <!-- tableau id=p112-t421 pages=112 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire |  |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 2 500 000 |  |
@@ -3565,7 +3565,7 @@ La France y promeut une politique volontariste. Elle est notamment associée aux
 <!-- tableau id=p113-t255 pages=113 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire |  |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 2 500 000 |  |
@@ -3578,7 +3578,7 @@ La France y promeut une politique volontariste. Elle est notamment associée aux
 <!-- tableau id=p113-t421 pages=113 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire | 2 000 000 |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 2 500 000 |  |
@@ -3616,7 +3616,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p115-t342 pages=115 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 110253 | Réduction d’impôt au titre des sommes épargnées entre le 1er janvier 2009 et le 31 décembre | ε | ε | - |
 |  | 2011 sur un compte épargne codéveloppement pour être investies dans certains pays en développement |  |  |  |
@@ -3639,7 +3639,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 2 500 000 | 2 500 000 |
 | 03 | Autres actions bilatérales de développement solidaire | 25 500 000 | 25 500 000 |
@@ -3859,7 +3859,7 @@ Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 %
 <!-- tableau id=p123-t221 pages=123 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire |  |  |  |  |  |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |

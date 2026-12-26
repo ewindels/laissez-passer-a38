@@ -752,7 +752,7 @@ Le plafond d’emplois exécuté, représentant 247 629 ETPT, est inférieur de 
 <!-- tableau id=p040-t339 pages=40 -->
 Tableau n° 11 :  évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 |
+| En ETPT | + | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 100 192 | 100 768 | 100 491 | 100 271 | 100 428 |
 |  | P 176 | 149 079 | 150 708 | 151 532 | 147 483 | 147 398 |

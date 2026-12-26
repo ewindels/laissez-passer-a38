@@ -309,7 +309,7 @@ Indicateur 151-1.1 : Délais de traitement des documents administratifs et des d
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t244 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 1 856 783 164 | 1 844 641 138 | 4 110 693 | 1 865 969 164 | 1 852 041 138 | 4 110 693 |
 | › 01 | Coordination de l’action diplomatique | 88 331 161 | 87 956 112 | 900 000 | 88 331 161 | 87 956 112 | 900 000 |
@@ -1229,7 +1229,7 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- tableau id=p045-t254 pages=45 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 62 770 946 | 22 870 166 |  | 2 315 000 | 87 956 112 | 900 000 |
 | 02 | Action européenne | 9 963 008 | 35 000 |  | 39 598 275 | 49 596 283 |  |
@@ -1245,7 +1245,7 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- tableau id=p045-t450 pages=45 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 62 770 946 | 22 870 166 |  | 2 315 000 | 87 956 112 | 900 000 |
 | 02 | Action européenne | 9 963 008 | 35 000 |  | 39 598 275 | 49 596 283 |  |
@@ -1266,7 +1266,7 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- tableau id=p046-t255 pages=46 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 61 044 798 | 24 971 363 |  | 2 315 000 | 88 331 161 | 950 000 |
 | 02 | Action européenne | 9 609 087 | 35 000 |  | 38 865 461 | 48 509 548 |  |
@@ -1282,7 +1282,7 @@ La redéfinition des besoins et la reconfiguration des marchés, le pilotage mut
 <!-- tableau id=p046-t451 pages=46 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 61 044 798 | 24 971 363 |  | 2 315 000 | 88 331 161 | 950 000 |
 | 02 | Action européenne | 9 609 087 | 35 000 |  | 40 705 461 | 50 349 548 |  |
@@ -1329,7 +1329,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p048-t221 pages=48 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 62 770 946 | 25 185 166 | 87 956 112 | 62 770 946 | 25 185 166 | 87 956 112 |
 | 02 | Action européenne | 9 963 008 | 39 633 275 | 49 596 283 | 9 963 008 | 39 633 275 | 49 596 283 |
@@ -1583,7 +1583,7 @@ Remarque : les personnels relevant des catégories LOLF G3 « CDD et volontaires
 <!-- tableau id=p053-t380 pages=53 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 856 |
 | 02 | Action européenne | 106 |
@@ -3539,7 +3539,7 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- tableau id=p103-t254 pages=103 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 42 838 905 | 1 354 697 | 44 193 602 |  |
 | 02 | Coopération culturelle et promotion du français |  | 40 809 871 | 32 840 434 | 73 650 305 |  |
@@ -3555,7 +3555,7 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- tableau id=p103-t467 pages=103 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 42 838 905 | 1 354 697 | 44 193 602 |  |
 | 02 | Coopération culturelle et promotion du français |  | 40 809 871 | 32 840 434 | 73 650 305 |  |
@@ -3576,7 +3576,7 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- tableau id=p104-t255 pages=104 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 0 | 46 156 343 | 1 413 158 | 47 569 501 |  |
 | 02 | Coopération culturelle et promotion du français |  | 43 714 309 | 35 136 591 | 78 850 900 |  |
@@ -3592,7 +3592,7 @@ La prévision 2014-2015 tient compte notamment de la baisse des dépenses de fon
 <!-- tableau id=p104-t467 pages=104 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 0 | 46 156 343 | 1 413 158 | 47 569 501 |  |
 | 02 | Coopération culturelle et promotion du français |  | 43 714 309 | 35 136 591 | 78 850 900 |  |
@@ -3636,7 +3636,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p106-t221 pages=106 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau |  | 44 193 602 | 44 193 602 |  | 44 193 602 | 44 193 602 |
 | 02 | Coopération culturelle et promotion du français |  | 73 650 305 | 73 650 305 |  | 73 650 305 | 73 650 305 |
@@ -3980,7 +3980,7 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 <!-- tableau id=p115-t367 pages=115 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence" | 911 |
 | Total |  | 911 |
@@ -5659,7 +5659,7 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- tableau id=p163-t254 pages=163 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 172 949 200 | 18 035 000 | 19 812 000 | 210 796 200 | 39 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 118 800 000 | 118 800 000 |  |
@@ -5672,7 +5672,7 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- tableau id=p163-t413 pages=163 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 172 949 200 | 18 035 000 | 19 812 000 | 210 796 200 | 39 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 118 800 000 | 118 800 000 |  |
@@ -5690,7 +5690,7 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- tableau id=p164-t255 pages=164 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 167 115 109 | 14 361 800 | 20 039 430 | 201 516 339 | 33 900 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 110 300 000 | 110 300 000 |  |
@@ -5703,7 +5703,7 @@ L’indicateur 1.3 est à manier avec une extrême prudence car il ne tient comp
 <!-- tableau id=p164-t413 pages=164 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 167 115 109 | 14 361 800 | 20 039 430 | 201 516 339 | 33 900 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 110 300 000 | 110 300 000 |  |
@@ -5745,7 +5745,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p166-t221 pages=166 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 172 949 200 | 37 847 000 | 210 796 200 | 172 949 200 | 37 847 000 | 210 796 200 |
 | 02 | Accès des élèves français au réseau AEFE |  | 118 800 000 | 118 800 000 |  | 118 800 000 | 118 800 000 |
@@ -5841,7 +5841,7 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 <!-- tableau id=p168-t135 pages=168 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 528 |
 | 03 | Instruction des demandes de visa | 822 |
@@ -6091,7 +6091,7 @@ Les dépenses de l’action 1 « Offre d’un service public de qualité aux Fra
 <!-- tableau id=p175-t135 pages=175 -->
 SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANCAIS
 
-| Activité | Activité | Unité | Volume | Dotation 2014 › AE=CP |
+| Activité | + | Unité | Volume | Dotation 2014 › AE=CP |
 | --- | --- | --- | --- | --- |
 | Assemblée des Français de l’étranger |  |  |  | 3 380 000 |
 | Préparation et organisation des élections AFE |  |  |  | 4 000 000 |

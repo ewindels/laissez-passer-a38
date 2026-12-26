@@ -305,7 +305,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p015-t255 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
 | + |  | Consommation 2007 | 102 875 000 | 102 875 000 |
@@ -320,7 +320,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p015-t418 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
 | + |  | Consommation 2007 | 102 658 968 | 102 658 968 |
@@ -398,7 +398,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p018-t236 pages=18 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports terrestres | 109 249 262 | 109 311 332 | 109 311 332 |  |  |
 | 02 | Régimes de retraite des transports terrestres | 3 472 686 687 | 3 472 686 687 | 3 472 686 687 |  |  |
@@ -761,7 +761,7 @@ Enfin, en ce qui concerne les crédits destinés aux garanties de pensions pour 
 L’Établissement national des invalides de la marine (ENIM) gère le régime spécial de sécurité sociale des marins. Le budget de l’ENIM, d’environ 1,6 milliard d’euros, est constitué de dépenses obligatoires à plus de 95 %. La structure de ces dépenses et leur caractère obligatoire ne permettent pas à l’ENIM d’en contrôler directement ou indirectement l’évolution. Aussi, la politique mise en œuvre en 2008 par l’ENIM a été guidée par la double préoccupation d’assurer la meilleure qualité de service à l’usager tout en maîtrisant les coûts liés à la gestion des prestations du régime. Dans ce cadre, l’adaptation des outils et procédures a été poursuivie. Un effort financier substantiel a pu être fourni pour les opérations de mise en œuvre du schéma directeur des systèmes informatiques, alors que les dépenses de personnel diminuaient de 2,5%, par la politique de réduction des effectifs (non remplacement d’un départ à la retraite sur deux). On notera que toutes les cibles fixées pour 2008 dans les domaines de la stabilisation des coûts de gestion et d’optimisation du taux de recouvrement des cotisations ont été atteintes. Dans le domaine de la réduction des délais moyens de traitement des dossiers, la cible 2008 de délai d’attribution des aides aux marins et à leurs familles en réponse aux situations d’urgence a été atteinte. En ce qui concerne le pourcentage de pensions payées aux marins dans le délai d’un mois suivant l’échéance, l’indicateur est resté au niveau de 2007 ;  par contre, dans le délai de deux mois, la cible a été atteinte. L’adossement informatique à la CNAM pour les prestations en nature de la branche maladie a entraîné une surcharge ponctuelle des centres de production de l’ENIM et la constitution d’un stock de feuilles de soins papier de telle sorte que les délais de traitement de celles-ci se sont allongés. Cependant, les moyens lourds mis en œuvre montrent une nette amélioration dans les derniers mois de l’année qui laisse à penser que l’indicateur devrait se redresser en 2009.
 
 <!-- tableau id=p032-t570 pages=32 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Réduire le délai moyen de traitement d’un dossier |  |  |
 | › INDICATEUR 1.1 dans le délai de deux mois |  | Pourcentage de pensions payées aux marins : dans | le | délai d’un mois suivant l’échéance ; |
@@ -788,7 +788,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 <!-- tableau id=p033-t254 pages=33 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 711 300 000 |  | 711 300 000 | 711 300 000 |
 |  |  | -225 288 000 | 981 488 000 | 756 200 000 |  |
@@ -806,7 +806,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 <!-- tableau id=p033-t479 pages=33 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 711 300 000 |  | 711 300 000 | 711 300 000 |
 |  |  | 0 | 756 200 000 | 756 200 000 |  |
@@ -829,7 +829,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 <!-- tableau id=p034-t255 pages=34 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
 |  |  | 652 670 000 | 652 670 000 |
@@ -844,7 +844,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 <!-- tableau id=p034-t441 pages=34 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
 |  |  | 652 670 000 | 652 670 000 |
@@ -864,7 +864,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2009 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p035-t377 pages=35 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 756 200 000 |
 | Total |  | 756 200 000 |
@@ -938,7 +938,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p038-t236 pages=38 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 756 200 000 | 756 200 000 | 764 277 817 | 756 200 000 | 764 430 755 |
 | 02 | Prévoyance des marins |  |  |  |  |  |
@@ -1123,7 +1123,7 @@ Le résultat de l’indicateur « dépenses de gestion pour un euro de dépenses
 <!-- tableau id=p045-t221 pages=45 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins |  | 711 300 000 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 |  |  |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
@@ -1510,7 +1510,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 | 800 000 000 |  |
@@ -1539,7 +1539,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2008 |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | + |  | Consommation 2008 |  | 800 000 000 | 800 000 000 |  |
@@ -1570,7 +1570,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p060-t255 pages=60 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
 | + |  | Consommation 2007 | 845 000 000 | 845 000 000 |
@@ -1591,7 +1591,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p060-t501 pages=60 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
 | + |  | Consommation 2007 | 845 000 000 | 845 000 000 |
@@ -1674,7 +1674,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p063-t236 pages=63 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 800 000 000 | 800 000 000 | 800 000 000 |  |  |
 | 02 | Régime de retraite de la SEITA | 119 000 000 | 119 000 000 | 119 000 000 |  |  |

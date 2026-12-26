@@ -1131,7 +1131,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p035-t254 pages=35 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 41 634 600 000 | 400 000 | 41 635 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 019 900 000 | 100 000 | 10 020 000 000 |  |
@@ -1144,7 +1144,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p035-t429 pages=35 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 41 634 600 000 | 400 000 | 41 635 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 019 900 000 | 100 000 | 10 020 000 000 |  |
@@ -1162,7 +1162,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p036-t255 pages=36 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 40 320 600 000 | 400 000 | 40 321 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 889 900 000 | 100 000 | 9 890 000 000 |  |
@@ -1175,7 +1175,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p036-t429 pages=36 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 40 320 600 000 | 400 000 | 40 321 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 889 900 000 | 100 000 | 9 890 000 000 |  |
@@ -1210,7 +1210,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p038-t221 pages=38 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 41 634 600 000 | 400 000 | 41 635 000 000 | 41 634 600 000 | 400 000 | 41 635 000 000 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 019 900 000 | 100 000 | 10 020 000 000 | 10 019 900 000 | 100 000 | 10 020 000 000 |
@@ -1728,7 +1728,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- tableau id=p051-t254 pages=51 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 844 868 022 |  | 1 844 868 022 |  |
 | 03 | Autres dépenses spécifiques | 1 253 126 |  | 1 253 126 |  |
@@ -1742,7 +1742,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- tableau id=p051-t426 pages=51 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 844 868 022 |  | 1 844 868 022 |  |
 | 03 | Autres dépenses spécifiques | 1 253 126 |  | 1 253 126 |  |
@@ -1761,7 +1761,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- tableau id=p052-t255 pages=52 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 760 399 848 |  | 1 760 399 848 |  |
 | 03 | Autres dépenses spécifiques | 1 010 000 |  | 1 010 000 |  |
@@ -1775,7 +1775,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- tableau id=p052-t426 pages=52 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 760 399 848 |  | 1 760 399 848 |  |
 | 03 | Autres dépenses spécifiques | 1 010 000 |  | 1 010 000 |  |
@@ -1811,7 +1811,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p054-t221 pages=54 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 844 868 022 | 0 | 1 844 868 022 | 1 844 868 022 | 0 | 1 844 868 022 |
 | 03 | Autres dépenses spécifiques | 1 253 126 | 0 | 1 253 126 | 1 253 126 | 0 | 1 253 126 |
@@ -2106,7 +2106,7 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 <!-- tableau id=p061-t254 pages=61 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 839 763 500 | 839 763 500 |  |
 | 02 | Réparation |  | 1 504 000 000 | 1 504 000 000 |  |
@@ -2123,7 +2123,7 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 <!-- tableau id=p061-t479 pages=61 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 839 763 500 | 839 763 500 |  |
 | 02 | Réparation |  | 1 504 000 000 | 1 504 000 000 |  |
@@ -2145,7 +2145,7 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 <!-- tableau id=p062-t255 pages=62 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 803 263 500 | 803 263 500 |  |
 | 02 | Réparation |  | 1 607 970 000 | 1 607 970 000 |  |
@@ -2162,7 +2162,7 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 <!-- tableau id=p062-t480 pages=62 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 803 263 500 | 803 263 500 |  |
 | 02 | Réparation |  | 1 607 970 000 | 1 607 970 000 |  |
@@ -2201,7 +2201,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p064-t221 pages=64 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 839 763 500 | 839 763 500 |  | 839 763 500 | 839 763 500 |
 | 02 | Réparation |  | 1 504 000 000 | 1 504 000 000 |  | 1 504 000 000 | 1 504 000 000 |

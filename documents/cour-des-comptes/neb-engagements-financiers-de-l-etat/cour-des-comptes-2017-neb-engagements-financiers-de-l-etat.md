@@ -1352,7 +1352,7 @@ Annexe n° 4 : Programme 117 – Indicateurs de performance
 <!-- tableau id=p056-t233 pages=56 -->
 114
 
-| Indicateur | Indicateur | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | 2017 (PLF 2017) | 2017 réalisé |
+| Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | 2017 (PLF 2017) | 2017 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,83 | 2,71 | 3,04 | 3,43 | 3,4 | 2,87 |
@@ -1393,7 +1393,7 @@ montant (préfinancements) 8,9 18,21 13,43 14,15 13 14,15
 ##### performance
 
 <!-- tableau id=p058-t250 pages=58 -->
-| Indicateur | Indicateur | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Cible 2018 |
+| Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Cible 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne |  |  |  |  |  |  |  |  |
 | 1.1 | Montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du LDD (M€) | 1 635 | 1 730 | 1523 | 1189 | 941 | 1205 | 1390 |

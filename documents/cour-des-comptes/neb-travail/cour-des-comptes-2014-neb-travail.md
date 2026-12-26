@@ -49,7 +49,7 @@ errata: []
 <!-- tableau id=p002-t423 pages=2 -->
 Programme 412 – Formations et mutations économiques
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 12,27 Md€ 11,26 Md€ | 11,85 Md€ 11,01 Md€ | 11,65 Md€ 10,67 Md€ |
 <!-- /tableau -->

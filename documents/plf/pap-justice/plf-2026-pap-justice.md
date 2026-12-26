@@ -5450,7 +5450,7 @@ Le coût budgétaire du placement par type de structure du secteur public est en
 Un centre éducatif fermé type est composé de 26,5 ETP, dont 1 directeur, 2 responsables d’unité éducative (RUE), 1 adjoint administratif (AA), 16 éducateurs, 1 psychologue, 4 adjoints techniques et 1,5 personnels de santé, affectés à chacun des 19 CEF du secteur public. En 2026, pour l’ensemble des CEF publics, les dépenses de titre 2 s’élèvent à 36 M€ (soit 88 % du coût budgétaire total, correspondant à 504 ETPT) et les dépenses du hors titre 2 sont estimées à 4,9 M€ (12 % du coût budgétaire total, dont 1,2 M€ au titre des dépenses éducatives). Un CEF type nécessite une dépense budgétaire moyenne annuelle d’environ 1,9 M€ en T2 et de 0,3 M€ en HT2, soit au total 2,2 M€.
 
 <!-- tableau id=p147-t303 pages=147 -->
-| Prévisions de charges rattachées à 2026 | Prévisions de charges rattachées à 2026 | CEF › Montant | CEF › Part % |
+| Prévisions de charges rattachées à 2026 | + | CEF › Montant | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 35 999 735 | 88,01 % |
 |  | dépenses éducatives | 1 176 353 | 2,88 % |
@@ -5479,7 +5479,7 @@ Les dépenses hors titre 2 s’élèvent à 0,4 M€, dont 0,1 M€ au titre des
 <!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t107 pages=148 -->
-| Prévisions de charges rattachées à 2026 | Prévisions de charges rattachées à 2026 | CER › montant | CER › Part % |
+| Prévisions de charges rattachées à 2026 | + | CER › montant | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 631 984 | 90,28 % |
 | › HT2 | dépenses éducatives | 56 540 | 1,41 % |
@@ -5503,7 +5503,7 @@ Une unité éducative d’hébergement collectif est composée de 20 ETP, dont 1
 Pour 2026, l’estimation des dépenses de titre 2 est de 113 M€, soit 83 % du coût budgétaire. Les dépenses du hors titre 2 s’élèvent à 19,3 M€, dont 5,8 M€ au titre des dépenses éducatives. Une UEHC coûte en moyenne annuellement 1,4 M€ en T2 et 0,3 M€ en HT2, soit 1,7 M€ au total.
 
 <!-- tableau id=p148-t416 pages=148-149 -->
-| Prévisions de charges rattachées à 2026 | Prévisions de charges rattachées à 2026 | UEHC › montant | UEHC › Part % |
+| Prévisions de charges rattachées à 2026 | + | UEHC › montant | UEHC › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 93 863 102 |  | 82.96 % |
 | › HT2 | dépenses éducatives |  | 5.12 % |
@@ -6802,7 +6802,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p185-t401 pages=185 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 520127 | Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches Mutations à titre gratuit Bénéficiaires 2024 : (nombre non déterminé) Ménages - Création : 2015 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 796 bis | nc | nc | nc |
 | 110308 | Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Calcul de l'impôt Bénéficiaires 2024 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1691 ter | ε | 0 | nc |

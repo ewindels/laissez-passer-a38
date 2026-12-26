@@ -2325,7 +2325,7 @@ L’arrêté de report du 28 mars 2017a permis le report de 65,6 M€ en AE et 5
 Le tableau suivant présente les rattachements qui étaient prévus dans le PAP 2017, les crédits de fonds de concours et attributions de produits rattachés au programme en 2017 et la consommation constatée sur les crédits de fonds de concours et attributions de produits rattachés au programme en 2017 :
 
 <!-- tableau id=p068-t286 pages=68 -->
-| Nom du FDC ou de l'ADP | Nom du FDC ou de l'ADP | Titre | Objet | Montant › AE = CP › PAP 2017 | Montant › AE = CP › Rattachements 2017 | Montant › AE = CP › Consommation 2017 |
+| Nom du FDC ou de l'ADP | + | Titre | Objet | Montant › AE = CP › PAP 2017 | Montant › AE = CP › Rattachements 2017 | Montant › AE = CP › Consommation 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Participation aux dépenses des ribunaux de commerce | FDC | 3 | Subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou parapublics au titre des « participations diverses aux dépenses de réception, de formation et de fonctionnement courant des tribunaux de commerce » | 300 000 | 260 828 | 227 828 |
 | Opérations d’investissement des ervices judiciaires | FDC | 5 | Participations de tiers à des opérations immobilières | 3 660 000 | 13 545 744 | 13 545 744 |
@@ -5439,7 +5439,7 @@ L’annuité 2016 voit la montée en charge progressive des établissements de B
 Les établissements du NPI ont atteint leur rythme normal de consommation en 2017 (mis à part la maison d’arrêt de Paris-La Santé qui montera en charge à partir de 2018) : les loyers du titre 3 ont été exécutés à hauteur de 9 M€ en AE et 34,9 M€ en CP et à hauteur de 6,9 M€ en CP uniquement sur le titre 5.
 
 <!-- tableau id=p146-t368 pages=146 -->
-| En million d’euros | En million d’euros | PAP 2016 et années antérieures | 2017 | 2018 et années postérieures | Total (AE hors dédit = CP) |
+| En million d’euros | + | PAP 2016 et années antérieures | 2017 | 2018 et années postérieures | Total (AE hors dédit = CP) |
 | --- | --- | --- | --- | --- | --- |
 | Lot n°1 (13 200) | AE hors dédit | 550 | 28 | 642 | 1 220 |
 |  | CP | 291 | 40 | 889 | 1 220 |
@@ -8470,7 +8470,7 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 <!-- tableau id=p222-t163 pages=222 -->
 5 – la subvention versée à l'UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats.
 
-| Montants en euros | Montants en euros | AE | CP |
+| Montants en euros | + | AE | CP |
 | --- | --- | --- | --- |
 | Aide juridictionnelle stricto sensu | Rétribution des avocats | 255 316 000 | 255 316 000 |
 |  | Rétribution des autres auxiliaires de justice | 21 066 798 | 20 803 269 |

@@ -178,7 +178,7 @@ Enfin, la Cour recommande que les dépenses afférentes aux exonérations des in
 <!-- tableau id=p010-t254 pages=10 -->
 A/ Présentation budgétaire des programmes de la mission Anciens combattants, mémoire et liens avec la nation en 2016 (LFI 2016) en M€ :
 
-| Intitulé du programme | Intitulé du programme | AE | CP | % |
+| Intitulé du programme | + | AE | CP | % |
 | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 37,718 | 37,918 | 1% |
 | 169 | Reconnaissance et réparation en faveur du monde combattant | 2 473,991 | 2 473,991 | 95% |

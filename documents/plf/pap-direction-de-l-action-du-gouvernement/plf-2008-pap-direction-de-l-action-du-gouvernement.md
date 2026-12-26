@@ -95,7 +95,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 417 821 850 | 431 495 893 | 830 000 | 392 399 939 | 408 235 893 | 830 000 |
 | › 01 | Coordination du travail gouvernemental | 52 410 264 | 49 985 000 |  | 52 410 264 | 49 985 000 |  |
@@ -235,7 +235,7 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- tableau id=p014-t254 pages=14 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 185 000 | 8 990 000 |  | 9 810 000 | 49 985 000 |  |
 | 02 | Coordination de la sécurité et de la défense | 26 164 306 | 73 858 754 | 56 540 000 |  | 156 563 060 |  |
@@ -261,7 +261,7 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- tableau id=p015-t254 pages=15 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 185 000 | 8 990 000 |  | 9 810 000 | 49 985 000 |  |
 | 02 | Coordination de la sécurité et de la défense | 26 164 306 | 73 178 754 | 34 220 000 |  | 133 563 060 |  |
@@ -289,7 +289,7 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 390 000 | 8 970 933 |  | 11 049 331 | 52 410 264 |  |
 | 02 | Coordination de la sécurité et de la défense | 25 870 000 | 63 813 809 | 52 893 741 | 1 804 121 | 144 381 671 |  |
@@ -315,7 +315,7 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- tableau id=p017-t254 pages=17 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 390 000 | 8 970 933 |  | 11 049 331 | 52 410 264 |  |
 | 02 | Coordination de la sécurité et de la défense | 25 870 000 | 63 813 809 | 27 893 741 | 1 804 121 | 119 381 671 |  |
@@ -372,7 +372,7 @@ Avertissement
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p019-t321 pages=19 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
+| Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
 | › 120104 | Exonération du traitement attaché à la légion d’honneur et à la médaille militaire (Impôt sur le revenu) | ε | ε | ε |
@@ -391,7 +391,7 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 49 985 000 | 49 985 000 |
 | 02 | Coordination de la sécurité et de la défense | 156 563 060 | 133 563 060 |
@@ -948,7 +948,7 @@ Précisions méthodologiques : le nombre de réclamations en cours de traitement
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 185 000 | 18 800 000 | 49 985 000 | 31 185 000 | 18 800 000 | 49 985 000 |
 | 02 | Coordination de la sécurité et de la défense | 26 164 306 | 130 398 754 | 156 563 060 | 26 164 306 | 107 398 754 | 133 563 060 |
@@ -1030,7 +1030,7 @@ Date moyenne d’entrée : - Titulaires : juin - Contractuels : juin En 2008, le
 <!-- tableau id=p042-t338 pages=42 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 540 |
 | 02 | Coordination de la sécurité et de la défense | 364 |
@@ -2759,7 +2759,7 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 <!-- tableau id=p088-t254 pages=88 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Activités obligatoires et traditionnelles de la Présidence | 89 000 000 |  |
 |  | (nouveau) |  |  |
@@ -2773,7 +2773,7 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 <!-- tableau id=p088-t437 pages=88 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
 | 01 | Activités obligatoires et traditionnelles de la Présidence | 56 070 000 |  |
 |  | (nouveau) |  |  |
@@ -2838,7 +2838,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p091-t236 pages=91 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Activités obligatoires et traditionnelles de la Présidence (nouveau) | 89 000 000 | 56 070 000 |
 | 02 | Manifestations correspondant à l’initiative propre de la Présidence française (nouveau) | 82 000 000 | 51 960 000 |
@@ -2931,7 +2931,7 @@ Sources des données : des questionnaires anonymes seront systématiquement remi
 <!-- tableau id=p095-t221 pages=95 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Activités obligatoires et traditionnelles de la Présidence |  | 89 000 000 | 89 000 000 |  | 56 070 000 | 56 070 000 |
 | 02 | Manifestations correspondant à l’initiative propre de la Présidence française |  | 82 000 000 | 82 000 000 |  | 51 960 000 | 51 960 000 |

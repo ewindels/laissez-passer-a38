@@ -197,7 +197,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p014-t242 pages=14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 | Patrimoines | 1 258 862 180 | 1 054 582 057 | 49 007 800 | 1 127 786 180 | 1 129 530 931 | 35 372 131 |
 | › 01 | Patrimoine monumental et archéologique | 374 564 669 | 285 420 103 | 1 755 000 | 333 476 978 | 332 679 524 | 21 509 331 |
@@ -332,7 +332,7 @@ Le champ du patrimoine comprend les monuments historiques, les espaces protégé
 <!-- tableau id=p020-t254 pages=20 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 23 473 899 | 66 664 739 | 87 063 000 | 108 218 465 | 285 420 103 | 1 755 000 |
 | 02 | Architecture | 2 645 883 | 16 669 488 | 100 000 | 5 080 000 | 24 495 371 | 500 000 |
@@ -350,7 +350,7 @@ Le champ du patrimoine comprend les monuments historiques, les espaces protégé
 <!-- tableau id=p020-t484 pages=20 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 23 473 899 | 81 197 157 | 83 949 700 | 144 058 768 | 332 679 524 | 21 509 331 |
 | 02 | Architecture | 2 645 883 | 16 669 488 | 600 000 | 5 030 000 | 24 945 371 | 500 000 |
@@ -373,7 +373,7 @@ Le champ du patrimoine comprend les monuments historiques, les espaces protégé
 <!-- tableau id=p021-t255 pages=21 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 21 569 800 | 131 192 368 | 49 998 000 | 171 804 501 | 374 564 669 | 9 801 000 |
 | 02 | Architecture | 2 055 284 | 17 324 087 | 100 000 | 5 680 000 | 25 159 371 | 350 000 |
@@ -391,7 +391,7 @@ Le champ du patrimoine comprend les monuments historiques, les espaces protégé
 <!-- tableau id=p021-t484 pages=21 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 21 569 800 | 139 492 368 | 44 550 009 | 127 864 801 | 333 476 978 | 15 851 000 |
 | 02 | Architecture | 2 055 284 | 17 324 087 | 600 000 | 5 630 000 | 25 609 371 | 350 000 |
@@ -448,7 +448,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23-24 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 130207 | Déduction des dépenses spécifiques exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager, et imputation sur le revenu global sans limitation de montant du déficit foncier résultant de l’ensemble des charges, à l’exclusion des intérêts d’emprunt : Dispositif MALRAUX | 45 | 45 | 45 |
 |  | Impôt sur le revenu |  |  |  |
@@ -538,7 +538,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 285 420 103 | 332 679 524 |
 | 02 | Architecture | 24 495 371 | 24 945 371 |
@@ -1038,7 +1038,7 @@ N2 = total des ressources des établissements ; N3 = valorisation des personnels
 <!-- tableau id=p046-t221 pages=46 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 23 473 899 | 261 946 204 | 285 420 103 | 23 473 899 | 309 205 625 | 332 679 524 |
 | 02 | Architecture | 2 645 883 | 21 849 488 | 24 495 371 | 2 645 883 | 22 299 488 | 24 945 371 |
@@ -1128,7 +1128,7 @@ Hypothèses de sorties : 37 sorties sont prévues pour la filière administrativ
 <!-- tableau id=p048-t538 pages=48 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 428 |
 | 02 | Architecture | 36 |
@@ -2437,7 +2437,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p077-t568 pages=77 -->
 Les dépenses de fonctionnement s’élèvent à 4 837 489 € en AE=CP et comprennent des subventions pour charge de service public (crédits centraux) et se répartissent de la façon suivante :
 
-| Bénéficiaire/projet (en M€) | Bénéficiaire/projet (en M€) | PLF 2009 › AE | PLF 2009 › CP |
+| Bénéficiaire/projet (en M€) | + | PLF 2009 › AE | PLF 2009 › CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,51 | 0,51 |
 | Architecture | Cité de l’architecture et du patrimoine (CAPA) | 0,25 | 0,25 |
@@ -2490,7 +2490,7 @@ Service des Bibliothèques des Archives et de la Documentation Générale ayant 
 - le fonds du Patrimoine, géré par la direction des musées de France, dont les ressources bénéficient à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives, livre et cinéma). Le Fonds du Patrimoine est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de « trésor national » (biens culturels ayant fait l’objet d’un refus de certificat de libre circulation) ;
 
 <!-- tableau id=p078-t615 pages=78 -->
-| Bénéficiaire/projet (en M€) | Bénéficiaire/projet (en M€) | PLF 2009 › AE | PLF 2009 › CP |
+| Bénéficiaire/projet (en M€) | + | PLF 2009 › AE | PLF 2009 › CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Direction de l’architecture et du patrimoine | 0,35 | 0,35 |
 | Musées | Réunion des musée nationaux (pour les compte des musées nationaux SCN) | 2,33 | 2,33 |
@@ -3495,7 +3495,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p111-t342 pages=111-112 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730301 | Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles | 50 | 50 | 50 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -3556,7 +3556,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p112-t328 pages=112 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 50 | 50 | 50 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -3596,7 +3596,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p113-t236 pages=113 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 786 768 063 | 648 864 570 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 89 646 039 | 84 425 045 |
@@ -3983,7 +3983,7 @@ Précisions méthodologiques : Le soutien de la DLL en faveur de l’export a re
 <!-- tableau id=p131-t221 pages=131 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 8 756 280 | 778 011 783 | 786 768 063 | 8 756 280 | 640 108 290 | 648 864 570 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 30 763 270 | 58 882 769 | 89 646 039 | 30 763 270 | 53 661 775 | 84 425 045 |
@@ -4088,7 +4088,7 @@ Le GVT positif est estimé à 1,68% (le taux moyen du ministère a été utilis�
 <!-- tableau id=p133-t580 pages=133 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 128 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 616 |
@@ -5627,7 +5627,7 @@ Les quartiers prioritaires seront au cœur du plan d’éducation artistique et 
 <!-- tableau id=p187-t254 pages=187 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 110 775 403 | 135 839 911 | 8 002 000 | 72 040 519 | 326 657 833 | 3 624 000 |
 | 02 | Soutien à l’éducation artistique et culturelle | 556 636 | 500 000 |  | 31 765 253 | 32 821 889 |  |
@@ -5643,7 +5643,7 @@ Les quartiers prioritaires seront au cœur du plan d’éducation artistique et 
 <!-- tableau id=p187-t475 pages=187 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 110 775 403 | 135 839 911 | 16 339 726 | 66 737 411 | 329 692 451 | 3 624 000 |
 | 02 | Soutien à l’éducation artistique et culturelle | 556 636 | 500 000 |  | 31 765 253 | 32 821 889 |  |
@@ -5664,7 +5664,7 @@ Les quartiers prioritaires seront au cœur du plan d’éducation artistique et 
 <!-- tableau id=p188-t255 pages=188 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 110 569 809 | 133 837 712 | 8 027 807 | 71 718 441 | 324 153 769 | 1 000 000 |
 | 02 | Soutien à l’éducation artistique et culturelle | 597 868 | 526 316 |  | 30 966 000 | 32 090 184 |  |
@@ -5680,7 +5680,7 @@ Les quartiers prioritaires seront au cœur du plan d’éducation artistique et 
 <!-- tableau id=p188-t475 pages=188 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 110 569 809 | 134 027 712 | 15 276 807 | 69 033 441 | 328 907 769 | 1 000 000 |
 | 02 | Soutien à l’éducation artistique et culturelle | 597 868 | 526 316 |  | 30 966 000 | 32 090 184 |  |
@@ -5734,7 +5734,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p190-t318 pages=190 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 50 | 50 | 50 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -5773,7 +5773,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p191-t236 pages=191 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 326 657 833 | 329 692 451 |
 | 02 | Soutien à l’éducation artistique et culturelle | 32 821 889 | 32 821 889 |
@@ -6086,7 +6086,7 @@ Précisions méthodologiques : Le périmètre de cet indicateur a été modifié
 <!-- tableau id=p209-t221 pages=209 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 110 775 403 | 215 882 430 | 326 657 833 | 110 775 403 | 218 917 048 | 329 692 451 |
 | 02 | Soutien à l’éducation artistique et culturelle | 556 636 | 32 265 253 | 32 821 889 | 556 636 | 32 265 253 | 32 821 889 |
@@ -6198,7 +6198,7 @@ Le GVT positif est estimé à 1,68% (le taux moyen du ministère a été utilis�
 <!-- tableau id=p212-t137 pages=212 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 2 033 |
 | 02 | Soutien à l’éducation artistique et culturelle | 10 |

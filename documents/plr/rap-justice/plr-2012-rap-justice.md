@@ -1334,7 +1334,7 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | Prévision LFI 2011 | 851 445 382 | 79 761 499 |  |  | 931 206 881 | 931 206 881 |
 | + |  | Consommation 2011 | 830 022 046 | 39 703 877 | 7 325 | 615 |  | 869 733 863 |
@@ -1361,7 +1361,7 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 <!-- tableau id=p038-t534 pages=38 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | Prévision LFI 2011 | 851 445 382 | 60 000 000 |  |  | 911 445 382 | 911 445 382 |
 | + |  | Consommation 2011 | 830 022 046 | 63 371 086 | 7 325 | 615 |  | 893 401 072 |
@@ -1393,7 +1393,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p039-t377 pages=39 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 910 242 097 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 953 900 529 |
@@ -2094,7 +2094,7 @@ Les effectifs de l’administration centrale sont en très légère baisse par r
 <!-- tableau id=p056-t135 pages=56 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 12 342 | 11 865 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 10 276 | 10 020 |
@@ -4546,7 +4546,7 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 <!-- tableau id=p120-t255 pages=120 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 872 843 261 | 9 756 739 |  | 2 250 738 568 | 2 251 638 568 |
 | + |  | Consommation 2011 | 1 337 817 479 | 169 003 194 | 340 524 143 | 2 266 552 |  |  | 1 849 611 368 |
@@ -4563,7 +4563,7 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 <!-- tableau id=p120-t449 pages=120 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 262 082 511 | 16 156 739 |  | 1 646 377 818 | 1 647 277 818 |
 | + |  | Consommation 2011 | 1 337 817 479 | 95 579 591 | 199 178 696 | 2 511 285 |  |  | 1 635 087 051 |
@@ -4585,7 +4585,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p121-t377 pages=121 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 745 900 955 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 864 195 547 |
@@ -4987,7 +4987,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p131-t327 pages=131 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 25 627 | 25 763 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 6 636 | 5 606 |
@@ -6756,7 +6756,7 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 <!-- tableau id=p171-t255 pages=171 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2011 | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
 | + |  | Consommation 2011 | 322 469 190 | 221 984 244 | 9 217 111 | 772 075 |  | 554 442 642 |
@@ -6777,7 +6777,7 @@ Consommations sur le titre 4 : 22
 <!-- tableau id=p171-t486 pages=171 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI 2011 | 323 807 693 | 224 168 049 | 11 975 017 | 1 600 000 | 561 550 759 | 561 550 759 |
 | + |  | Consommation 2011 | 322 469 190 | 221 807 676 | 8 729 827 | 762 462 |  | 553 769 177 |
@@ -6803,7 +6803,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p172-t377 pages=172 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 534 235 899 |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 0 |
@@ -7269,7 +7269,7 @@ Répartition du plafond d’emplois (données PJJ) :
 <!-- tableau id=p182-t364 pages=182 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | 6 640 | 6 474 |
 | 03 | Soutien | 1 305 | 1 307 |
@@ -7717,7 +7717,7 @@ Ces dépenses correspondent aux études liées à l’immobilier. Elles n’éta
 Les crédits justifiés sous cette rubrique concernent des dépenses uniquement réalisées sur le titre 3. Cette activité donne lieu à une tarification annuelle calculée sur l’ensemble des charges (dépenses d’exploitation courante, de personnel et liées à la structure) et est financée sous la forme de prix forfaitaire par mesure ou par journée. Il est à noter qu’environ 80 % des charges de ces établissements et services sont des dépenses de personnel ce qui rend relativement rigide leur évolution puisqu’elles relèvent de conventions collectives agréées par l’État et qui sont opposables au tarificateur. Les  tableaux ci-dessous présentent pour chaque type d’activité la charge rattachée à l’exercice (cf. colonne « coût »). Cette présentation permet d’appréhender le coût de l’activité et de la charge opérationnelle des établissements et services pour chaque année considérée. Cette approche neutralise l’effet des reports de charges qui sont comprises dans les dépenses mandatées (consommation de l’année considérée) et intègre la prévision des reports de charge pour l’année N+1. Cette estimation est établie sur la base des factures de l’année N reçues par les directions interrégionales et qui n’ont pas encore fait l’objet d’un paiement. Les tableaux suivants présentent pour chaque dispositif financé le volume d’activité rattaché à l’exercice considéré et leur coût unitaire.
 
 <!-- tableau id=p192-t591 pages=192 -->
-| Estimation des charges rattachées à l’exercice 2011 (source PAP 2013) Unité | Estimation des charges rattachées à l’exercice 2011 (source PAP 2013) Unité | Volume | Prix | Coût |
+| Estimation des charges rattachées à l’exercice 2011 (source PAP 2013) Unité | + | Volume | Prix | Coût |
 | --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | journée | 106 614 | 598 | 63 754 402 |
 | Centres Éducatifs Renforcés +CPI | journée | 99 454 | 494 | 49 108 716 |
@@ -8650,7 +8650,7 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 <!-- tableau id=p218-t255 pages=218 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI 2011 |  | 369 000 000 | 369 000 000 | 369 000 000 |
 | + |  | Consommation 2011 | 2 543 926 | 341 997 268 |  | 344 541 194 |
@@ -8669,7 +8669,7 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 <!-- tableau id=p218-t464 pages=218 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI 2011 |  | 312 300 000 | 312 300 000 | 312 300 000 |
 | + |  | Consommation 2011 | 2 540 219 | 341 911 913 |  | 344 452 132 |
@@ -8693,7 +8693,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p219-t377 pages=219 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Aide juridictionnelle | 364 025 903 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 5 214 653 |
@@ -8798,7 +8798,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p222-t342 pages=222 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avoués dont le chiffre d’affaires, revalorisé chaque | 12 | 12 | 12 |
 |  | année, n’excède pas 37 400 € |  |  |  |
@@ -9848,7 +9848,7 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 <!-- tableau id=p255-t231 pages=255 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | Prévision LFI 2011 | 7 753 945 | 1 008 747 |  | 600 000 | 9 362 692 | 9 362 692 |
 | + |  | Consommation 2011 | 8 204 959 | 951 479 |  | 685 440 |  | 9 841 878 |
@@ -9871,7 +9871,7 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 <!-- tableau id=p255-t487 pages=255 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | Prévision LFI 2011 | 7 753 945 | 1 008 637 |  | 600 000 | 9 362 582 | 9 362 582 |
 | + |  | Consommation 2011 | 8 204 959 | 932 440 |  | 685 440 |  | 9 822 839 |
@@ -9899,7 +9899,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2013 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p256-t377 pages=256 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | État major | 9 032 125 |
 | 02 | Activité normative | 22 338 762 |
@@ -10233,7 +10233,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p263-t518 pages=263 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | État major | 131 | 119 |
 | 02 | Activité normative | 303 | 289 |
@@ -12006,7 +12006,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p312-t625 pages=312 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | LFI 2012 ETPT | Réalisation ETPT |
+| Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
 | 01 | Conseil supérieur de la magistrature (nouveau) | 22 | 18 |
 | Total Transferts de gestion |  | 22 | 18 |

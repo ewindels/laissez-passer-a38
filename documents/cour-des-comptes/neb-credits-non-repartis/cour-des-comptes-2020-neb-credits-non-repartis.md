@@ -152,7 +152,7 @@ Différentes dans leur objet comme dans leur finalité, les deux dotations const
 <!-- tableau id=p010-t348 pages=10 -->
 Tableau n° 1 :  exécution 2019 et programmation 2020 de la mission Crédits non répartis
 
-| En M€ | En M€ | PLF 2019 | LFI 2019 | Exéc. 2019 | PLF 2020 | LFI 2020 |
+| En M€ | + | PLF 2019 | LFI 2019 | Exéc. 2019 | PLF 2020 | LFI 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 79 | 52,75 | 26,03 | 26 | 16 |
 | Prog. 551 |  |  |  |  |  |  |

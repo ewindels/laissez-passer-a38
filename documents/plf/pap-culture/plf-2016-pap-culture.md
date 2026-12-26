@@ -2304,7 +2304,7 @@ Les crédits d’investissement sont exclusivement des crédits centraux et comp
 - le fonds du patrimoine qui bénéficie à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives). Il est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de trésor national et les œuvres dites d’intérêt patrimonial majeur, notamment lorsque ces dernières sont destinées à intégrer les collections des musées des collectivités territoriales.
 
 <!-- tableau id=p070-t412 pages=70 -->
-| Bénéficiaires/projet (en M€) | Bénéficiaires/projet (en M€) | AE=CP |
+| Bénéficiaires/projet (en M€) | + | AE=CP |
 | --- | --- | --- |
 | Patrimoine monumental | Direction générale des patrimoines (service du patrimoine) | 0,16 |
 | Musées | Réunion des musées nationaux (pour le compte des musées nationaux SCN) | 1,21 |
@@ -2346,7 +2346,7 @@ DEPENSES D’OPERATIONS FINANCIERES
 <!-- tableau id=p071-t265 pages=71 -->
 Les dotations en fonds propres des établissements publics au titre de l'enrichissement des collections s'élèvent à 2,47 M€ en AE=CP et se répartissent de la façon suivante :
 
-| Bénéficiaires/projet (en M€) | Bénéficiaires/projet (en M€) | AE=CP |
+| Bénéficiaires/projet (en M€) | + | AE=CP |
 | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,20 |
 | Architecture | Cité de l'architecture et de patrimoine (CAPA) | 0,13 |

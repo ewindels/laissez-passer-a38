@@ -9956,7 +9956,7 @@ Mission : Action extérieure de l'État Responsable du programme : Frédéric MO
 <!-- /tableau -->
 
 <!-- tableau id=p366-t292 pages=366 -->
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Exécutés 2023 › Autorisations d’engagement | Exécutés 2023 › Crédits de paiement | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
+| Numéro et intitulé du programme ou de l’action | + | Exécutés 2023 › Autorisations d’engagement | Exécutés 2023 › Crédits de paiement | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P105 | Action de la France en Europe et dans le monde | 624 732 € | 624 732 € | 676 912 € | 676 912 € | 646 912 € | 646 912 € |
 | › 1 | Coordination de l’action diplomatique | 620332 € | 620 332 € | 673 112 € | 673 112 € | 643 112 € | 643 112 € |

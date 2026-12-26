@@ -866,7 +866,7 @@ en passant de 60,2 M€ en 2022 à 40,9 M€ en 2023. Enfin, le fonds de rouleme
 <!-- tableau id=p041-t212 pages=41 -->
 Tableau n° 11 :  ONAC-VG – Évolution, de 2021 à 2023, des principaux agrégats financiers (en M€)
 
-| Compte de résultat | Compte de résultat | 2021 | 2022 | 2023 |
+| Compte de résultat | + | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
 | Produits | Produits | 123,5 | 207,7 | 198,6 |
 | Charges | Charges | 120,3 | 183,1 | 213,9 |

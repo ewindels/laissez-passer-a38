@@ -122,7 +122,7 @@ L’impôt au barème progresse relativement plus pour les 6e et 7e dixièmes (+
 <!-- tableau id=p004-t339 pages=4 -->
 Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2025
 
-| Répartition des foyers selon les déciles de revenu par part | Répartition des foyers selon les déciles de revenu par part |  | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) |  | Impôt au barème › Évolution (en %) | Impôt hors barème (+ CEHR) › Moyenne (en €) | Impôt hors barème (+ CEHR) › Évolution (en %) | CDHR › Moyenne (en €) |
+| Répartition des foyers selon les déciles de revenu par part | + |  | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) |  | Impôt au barème › Évolution (en %) | Impôt hors barème (+ CEHR) › Moyenne (en €) | Impôt hors barème (+ CEHR) › Évolution (en %) | CDHR › Moyenne (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1er dixième |  | 202 | n.s. (*) |  | 15 | n.s. (*) | 3 | -13,4 |  |
 |  | 2e dixième |  | 4 963 | n.s. (*) |  | 22 | n.s. (*) | 7 | 5,6 |  |

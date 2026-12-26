@@ -157,7 +157,7 @@ La programmation pluriannuelle de la mission « Publications officielles et info
 <!-- tableau id=p010-t186 pages=10 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 193 980 830 | 203 195 823 | \+9 214 993 |
 | 7100 | Variation des stocks (production stockée) | 0 |  | 0 |
@@ -176,7 +176,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p010-t400 pages=10 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Dotations aux amortissements | 0 |  | 0 |
 | 9300 | Diminution de stocks constatée en fin de gestion | 0 |  | 0 |
@@ -446,7 +446,7 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- tableau id=p021-t254 pages=21 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 57 934 922 | 700 000 | 58 634 922 |  |
 | 02 | Diffusion des données | 49 364 631 | 3 340 000 | 52 704 631 |  |
@@ -467,7 +467,7 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- tableau id=p021-t494 pages=21 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 702 754 | 1 550 000 | 60 252 754 |  |
 | 02 | Diffusion des données | 48 419 715 | 5 605 000 | 54 024 715 |  |
@@ -493,7 +493,7 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- tableau id=p022-t255 pages=22 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 764 904 | 74 182 | 54 839 086 |
 | 02 | Diffusion des données | 45 816 825 | 3 984 584 | 49 801 409 |
@@ -506,7 +506,7 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- tableau id=p022-t408 pages=22 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 52 563 214 | 1 141 306 | 53 704 520 |
 | 02 | Diffusion des données | 41 603 372 | 1 567 749 | 43 171 121 |
@@ -524,7 +524,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2010 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p023-t377 pages=23 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Intégration et édition des données | 52 351 518 |
 | 02 | Diffusion des données | 46 814 818 |
@@ -542,7 +542,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p024-t255 pages=24 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 55 908 616 | 858 527 | 56 767 143 |
 | 02 | Diffusion des données | 45 110 071 | 3 226 274 | 48 336 345 |
@@ -555,7 +555,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p024-t408 pages=24 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 55 193 247 | 3 110 866 | 58 304 113 |
 | 02 | Diffusion des données | 43 530 317 | 3 311 789 | 46 842 106 |
@@ -634,7 +634,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 839 086 | 53 704 520 | 53 704 520 | 52 351 518 | 52 351 518 |
 | 02 | Diffusion des données | 49 801 409 | 43 171 121 | 43 171 121 | 46 814 818 | 46 814 818 |
@@ -980,7 +980,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p035-t323 pages=35 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 158 | 109 |
 | 02 | Diffusion des données | 253 | 227 |
@@ -1276,7 +1276,7 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- tableau id=p046-t254 pages=46 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 961 290 |  | 30 961 290 |  |
 | 02 | Renseignement administratif | 9 211 000 |  | 9 211 000 |  |
@@ -1297,7 +1297,7 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- tableau id=p046-t486 pages=46 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 161 290 |  | 30 161 290 |  |
 | 02 | Renseignement administratif | 9 211 000 |  | 9 211 000 |  |
@@ -1323,7 +1323,7 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- tableau id=p047-t255 pages=47 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 22 333 151 |  | 22 333 151 |
 | 02 | Renseignement administratif | 6 210 064 |  | 6 210 064 |
@@ -1336,7 +1336,7 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- tableau id=p047-t400 pages=47 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 21 863 951 |  | 21 863 951 |
 | 02 | Renseignement administratif | 7 500 804 |  | 7 500 804 |
@@ -1354,7 +1354,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2010 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), ainsi que le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions…). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que, dans une moindre mesure, les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p048-t377 pages=48 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 21 863 951 |
 | 02 | Renseignement administratif | 7 500 804 |
@@ -1372,7 +1372,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p049-t255 pages=49 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 22 410 851 |  | 22 410 851 |
 | 02 | Renseignement administratif | 7 567 596 |  | 7 567 596 |
@@ -1385,7 +1385,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p049-t400 pages=49 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 22 834 909 |  | 22 834 909 |
 | 02 | Renseignement administratif | 6 617 340 |  | 6 617 340 |
@@ -1464,7 +1464,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p052-t236 pages=52 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 22 333 151 | 21 863 951 | 25 360 158 | 21 863 951 | 25 360 158 |
 | 02 | Renseignement administratif | 6 210 064 | 7 500 804 | 8 666 206 | 7 500 804 | 8 666 206 |
@@ -1687,7 +1687,7 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 <!-- tableau id=p059-t323 pages=59 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 275 | 247 |
 | 02 | Renseignement administratif | 49 | 30 |

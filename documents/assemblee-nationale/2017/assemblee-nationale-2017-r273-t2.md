@@ -2253,7 +2253,7 @@ Sont également dégrevés d’office les gestionnaires de foyers de jeunes trav
 <!-- tableau id=p090-t242 pages=90 unite="(en millions d’euros)" -->
 ÉVOLUTION DU PRODUIT DE TAXE D’HABITATION
 
-| Année | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) | Évolution 2012-2016 |
+| Année | + | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) | Évolution 2012-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produit | Communes | 13 424 | 13 846 | 13 922 | 14 714 | 15 113 | – | \+ 12,6 % |
 |  | EPCI | 6 025 | 6 361 | 6 589 | 6 961 | 6 749 | – | \+ 12 % |
@@ -2317,7 +2317,7 @@ Source : DGCL.
 <!-- tableau id=p092-t326 pages=92 -->
 ÉVOLUTION DES BASES NETTES COMMUNALES DE TAXE D’HABITATION
 
-| Bases nettes (en millions d’euros) | Bases nettes (en millions d’euros) | 2012 | 2013 | 2014 | 2015 | 2016 |
+| Bases nettes (en millions d’euros) | + | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 81 916 | 84 783 | 85 846 | 89 625 | 91 839 |
 | › Évolution N/N − 1 (en %) | totale forfaitaire | 3,9 | 3,5 | 1,2 | 4,4 | 2,5 |
@@ -2962,7 +2962,7 @@ SEUILS DE REVENUS CONDITIONNANT LES MÉCANISMES D’EXONÉRATION ET D’ALLÉGEM
 <!-- tableau id=p119-t276 pages=119 -->
 PLUS DE SOIXANTE-CINQ ANS
 
-| Seuils › Seuils de RFR | Seuils › Seuils de RFR | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Situation actuelle › TH acquittée | Situation actuelle › Taux de CSG | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › Taux de CSG | Situation après réforme en 2020 › Taux de CSG |
+| Seuils › Seuils de RFR | + | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Situation actuelle › TH acquittée | Situation actuelle › Taux de CSG | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › Taux de CSG | Situation après réforme en 2020 › Taux de CSG |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RFR ≤ 10 708 euros |  | Pension ≤ 1 209 euros |  | 0 | 0 % |  | 0 |  | 0 % |
 |  | 10 708 euros < RFR ≤ |  | 1 209 euros < Pension ≤ | TH plafonnée | 0 % | 0 |  | 0 % |  |
@@ -14468,7 +14468,7 @@ Globalement, ce taux est calculé de telle sorte que le montant total à verser 
 <!-- tableau id=p586-t277 pages=586 unite="(en euros)" -->
 MINORATION DES VARIABLES D’AJUSTEMENT PROPOSÉE PAR LE PRÉSENT ARTICLE
 
-| Catégories de variables | Catégories de variables | LFI 2017 | PLF 2018 | Variation | Variation |
+| Catégories de variables | + | LFI 2017 | PLF 2018 | Variation | Variation |
 | --- | --- | --- | --- | --- | --- |
 | Sous-total allocations compensatrices minorées (figées au taux de 2017) |  | 56 818 045 | 55 159 883 | – 1 658 162 | – 2,9 % |
 | Sous-total allocations compensatrices non minorées |  | 1 996 666 485 | 1 963 411 717 | – 33 254 768 | – 1,7 % |
@@ -16643,7 +16643,7 @@ Aucune création ou suppression de compte spécial n’est prévu par le présen
 <!-- tableau id=p667-t452 pages=667 unite="(en millions d’euros)" -->
 SOLDE DES BUDGETS ANNEXES
 
-| Budgets | Budgets | 2017 (LFI) | 2018 (PLF) |
+| Budgets | + | 2017 (LFI) | 2018 (PLF) |
 | --- | --- | --- | --- |
 | Contrôle et exploitation aériens | Ressources | 2 135 | 2 127 |
 | › | Charges | 2 135 | 2 127 |
@@ -16659,7 +16659,7 @@ Source : présent projet de loi de finances.
 <!-- tableau id=p667-t578 pages=667-668 unite="(en millions d’euros)" -->
 SOLDE DES COMPTES SPÉCIAUX
 
-| Comptes | Comptes | 2017 (LFI) | 2018 (PLF) |
+| Comptes | + | 2017 (LFI) | 2018 (PLF) |
 | --- | --- | --- | --- |
 | Comptes d’affectation spéciale | Recettes | 76 804,3 | 78 027,9 |
 | › | Crédits de paiement | 76 142,7 | 75 581,4 |
@@ -18690,7 +18690,7 @@ Source : réponses au questionnaire budgétaire du présent projet de loi de fin
 <!-- tableau id=p731-t098 pages=731 unite="(en millions d’euros)" -->
 LES RESSOURCES PUBLIQUES NETTES DE L’AUDIOVISUEL PUBLIC PAR BÉNÉFICIAIRE
 
-| Opérateurs | Opérateurs | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Opérateurs | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Télévisions | CAP | 2 253,4 | 2 382,3 | 2 320,6 | 2 370,7 | 2 383,3 | 2 431,3 |
 | › | TOCE | – | – | – | 139,1 | 164,4 | 85,5 |

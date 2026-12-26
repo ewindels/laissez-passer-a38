@@ -115,7 +115,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p008-t227 pages=8-9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 108 | Administration territoriale | 1 605 356 089 | 1 771 550 484 | 21 640 631 | 1 568 117 625 | 1 657 078 484 | 21 640 631 |
 | › 01 | Coordination de la sécurité des personnes et des biens | 199 513 898 | 204 840 427 |  | 198 557 553 | 204 840 427 |  |
@@ -276,7 +276,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t254 pages=16 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 197 988 919 | 6 851 508 |  | 204 840 427 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 522 179 461 | 226 358 489 | 4 600 000 | 753 137 950 | 288 000 |
@@ -292,7 +292,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t486 pages=16 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 197 988 919 | 6 851 508 |  | 204 840 427 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 522 179 461 | 109 993 489 | 7 200 000 | 639 372 950 | 288 000 |
@@ -313,7 +313,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t255 pages=17 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 191 447 107 | 7 716 791 | 350 000 | 199 513 898 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 508 828 322 | 82 292 433 | 13 129 895 | 604 250 650 | 257 000 |
@@ -329,7 +329,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t487 pages=17 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 191 447 107 | 6 810 446 | 300 000 | 198 557 553 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 508 828 322 | 69 644 650 | 11 079 895 | 589 552 867 | 257 000 |
@@ -376,7 +376,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 204 840 427 | 204 840 427 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 753 137 950 | 639 372 950 |
@@ -813,7 +813,7 @@ Précisions méthodologiques Source de données : Préfectures / SDAT Le résult
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 197 988 919 | 6 851 508 | 204 840 427 | 197 988 919 | 6 851 508 | 204 840 427 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 522 179 461 | 230 958 489 | 753 137 950 | 522 179 461 | 117 193 489 | 639 372 950 |
@@ -992,7 +992,7 @@ Le GVT positif (ou effet de carrière) est estimé à 1,26 % en 2008, ce qui rep
 <!-- tableau id=p035-t498 pages=35 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 4 378 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 11 540 |
@@ -1653,7 +1653,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p057-t254 pages=57 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 164 038 | 570 901 |  | 13 734 939 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 36 984 677 | 2 514 496 |  | 39 499 173 |  |
@@ -1671,7 +1671,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p057-t494 pages=57 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 164 038 | 570 901 |  | 13 734 939 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 36 984 677 | 2 514 496 |  | 39 499 173 |  |
@@ -1694,7 +1694,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p058-t255 pages=58 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 14 034 890 | 643 001 |  | 14 677 891 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 35 258 608 | 3 758 493 |  | 39 017 101 |  |
@@ -1710,7 +1710,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p058-t487 pages=58 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 14 034 890 | 567 480 |  | 14 602 370 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 35 258 608 | 3 181 276 |  | 38 439 884 |  |
@@ -1755,7 +1755,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p060-t236 pages=60 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 734 939 | 13 734 939 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | 39 499 173 | 39 499 173 |
@@ -1916,7 +1916,7 @@ Le programme 307 « Administration territoriale : expérimentations Chorus » ne
 <!-- tableau id=p066-t221 pages=66 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 13 164 038 | 570 901 | 13 734 939 | 13 164 038 | 570 901 | 13 734 939 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 36 984 677 | 2 514 496 | 39 499 173 | 36 984 677 | 2 514 496 | 39 499 173 |
@@ -1981,7 +1981,7 @@ Le GVT positif (ou effet de carrière) est estimé en 2008 à 1,26%. Le GVT nég
 <!-- tableau id=p067-t362 pages=67 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 307 |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | 862 |
@@ -2383,7 +2383,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p079-t254 pages=79 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 26 200 000 | 177 350 000 |  | 19 500 000 | 223 050 000 |  |
@@ -2398,7 +2398,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p079-t438 pages=79 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 26 200 000 | 177 350 000 |  | 19 500 000 | 223 050 000 |  |
@@ -2418,7 +2418,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p080-t255 pages=80 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 |  |
 | 02 | Organisation des élections | 45 440 000 | 332 256 385 |  | 24 229 918 | 401 926 303 |  |
@@ -2433,7 +2433,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p080-t438 pages=80 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 283 613 | 73 283 613 |  |
 | 02 | Organisation des élections | 45 440 000 | 172 806 385 |  | 24 229 918 | 242 476 303 |  |
@@ -2453,7 +2453,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p081-t255 pages=81 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 210 919 | 73 210 919 |
 | 02 | Organisation des élections | 336 822 | 10 340 383 |  | 1 423 880 | 12 101 085 |
@@ -2468,7 +2468,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p081-t438 pages=81 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73 210 919 | 73 210 919 |
 | 02 | Organisation des élections | 336 822 | 4 085 341 | 99 261 | 1 460 570 | 5 981 994 |
@@ -2514,7 +2514,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p083-t236 pages=83 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Financement des partis | 80 264 408 | 80 264 408 |
 | 02 | Organisation des élections | 223 050 000 | 223 050 000 |
@@ -2690,7 +2690,7 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 <!-- tableau id=p091-t221 pages=91 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  | 80 264 408 | 80 264 408 |  | 80 264 408 | 80 264 408 |
 | 02 | Organisation des élections | 26 200 000 | 196 850 000 | 223 050 000 | 26 200 000 | 196 850 000 | 223 050 000 |
@@ -2744,7 +2744,7 @@ L’évolution de carrière des ministres du culte en Alsace et Moselle est spé
 <!-- tableau id=p092-t434 pages=92 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 03 | Commission nationale des comptes de campagne et des financements politiques | 41 |
 | 04 | Cultes | 1 393 |
@@ -3210,7 +3210,7 @@ Les orientations du programme Conduite et Pilotage des Politiques de l’Intéri
 <!-- tableau id=p108-t254 pages=108 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 250 000 |
 | 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 |  |  | 17 051 461 |  |
@@ -3226,7 +3226,7 @@ Les orientations du programme Conduite et Pilotage des Politiques de l’Intéri
 <!-- tableau id=p108-t459 pages=108 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 250 000 |
 | 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 |  |  | 17 051 461 |  |
@@ -3247,7 +3247,7 @@ Les orientations du programme Conduite et Pilotage des Politiques de l’Intéri
 <!-- tableau id=p109-t255 pages=109 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 265 390 |
 | 02 | Expertise, audit, prévision, études | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 134 000 |
@@ -3264,7 +3264,7 @@ Les orientations du programme Conduite et Pilotage des Politiques de l’Intéri
 <!-- tableau id=p109-t472 pages=109 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 265 390 |
 | 02 | Expertise, audit, prévision, études | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 134 000 |
@@ -3317,7 +3317,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p111-t236 pages=111 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | État-major | 31 727 015 | 31 727 015 |
 | 02 | Expertise, audit, prévision, études | 17 051 461 | 17 051 461 |
@@ -3552,7 +3552,7 @@ Précisions méthodologiques : L’indicateur est fondé sur le coût réel des 
 <!-- tableau id=p119-t221 pages=119 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 19 807 756 | 11 919 259 | 31 727 015 | 19 807 756 | 11 919 259 | 31 727 015 |
 | 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 | 17 051 461 | 9 879 954 | 7 171 507 | 17 051 461 |
@@ -3807,7 +3807,7 @@ Le GVT positif (ou effet de carrière) du programme « Conduite et pilotage des 
 <!-- tableau id=p122-t350 pages=122 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | État-major | 311 |
 | 02 | Expertise, audit, prévision, études | 113 |

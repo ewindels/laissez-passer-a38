@@ -222,7 +222,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t254 pages=15 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État (nouveau) | 0 |  |
 | Totaux |  | 0 |  |
@@ -233,7 +233,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t372 pages=15 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État (nouveau) | 0 |  |
 | Totaux |  | 0 |  |
@@ -317,7 +317,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p021-t254 pages=21 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien (nouveau) | 199 000 000 | 289 000 000 | 488 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 112 000 000 | 112 000 000 |  |
@@ -330,7 +330,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p021-t408 pages=21 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien (nouveau) | 107 000 000 | 358 000 000 | 465 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 135 000 000 | 135 000 000 |  |
@@ -365,7 +365,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien (nouveau) | 488 000 000 | 465 000 000 |
 | 02 | Interception et traitement des émissions électromagnétiques (nouveau) | 112 000 000 | 135 000 000 |
@@ -388,7 +388,7 @@ Action n°02 (18,67%)
 <!-- tableau id=p024-t221 pages=24 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien |  | 488 000 000 | 488 000 000 |  | 465 000 000 | 465 000 000 |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 112 000 000 | 112 000 000 |  | 135 000 000 | 135 000 000 |

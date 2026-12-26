@@ -394,7 +394,7 @@ Les révisions en cours d’année des prévisions de remboursements et dégrèv
 <!-- tableau id=p016-t151 pages=16 -->
 Tableau n° 5 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
 
-| Action | Action | LFI 2023 | LFG 2023 | Exécution › 2023 |
+| Action | + | LFI 2023 | LFG 2023 | Exécution › 2023 |
 | --- | --- | --- | --- | --- |
 |  | CET | 2,0 | 1,9 | 1,9 |
 | › | TF | 1,9 | 1,9 | 2,1 |

@@ -692,7 +692,7 @@ Aussi, la baisse globale observée de 2024 à 2025 à hauteur de -37 M€ (Pour 
 <!-- tableau id=p027-t107 pages=27 -->
 TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 12es programmes d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (BI AG+LB+SN + BR1 AP+RM+RMC) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (BI AG+LB+SN + BR1 AP+RM+RMC) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 28,93 M€ | 33,60 M€ | 31,55 M€ | 31,68 M€ | 31,93 M€ | 32,08 M€ | 189,78 M€ |
 | › 42 | Immobilisations | 15,93 M€ | 29,14 M€ | 22,74 M€ | 20,72 M€ | 19,35 M€ | 19,20 M€ | 127,08 M€ |
@@ -1020,7 +1020,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p038-t104 pages=38 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 4,70 M€ | 5,93 M€ | 6,12 M€ | 6,20 M€ | 6,30 M€ | 6,40 M€ | 35,65 M€ |
 | › 42 | Immobilisations | 1,93 M€ | 7,19 M€ | 5,12 M€ | 4,50 M€ | 4,00 M€ | 4,00 M€ | 26,74 M€ |
@@ -1297,7 +1297,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p047-t104 pages=47 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 2,68 M€ | 3,51 M€ | 3,51 M€ | 2,35 M€ | 2,35 M€ | 2,35 M€ | 2,35 M€ | 15,60 M€ |
 | › 42 | Immobilisations | 2,27 M€ | 2,53 M€ | 2,77 M€ | 1,52 M€ | 1,52 M€ | 1,52 M€ | 1,52 M€ | 11,10 M€ |
@@ -1577,7 +1577,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p057-t104 pages=57 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 4,20 M€ | 4,50 M€ | 4,60 M€ | 4,60 M€ | 4,70 M€ | 4,70 M€ | 27,30 M€ |
 | › 42 | Immobilisations | 2,27 M€ | 3,80 M€ | 3,40 M€ | 3,30 M€ | 3,10 M€ | 3,10 M€ | 18,97 M€ |
@@ -1852,7 +1852,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p066-t104 pages=66 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 3,05 M€ | 3,05 M€ | 3,05 M€ | 3,05 M€ | 3,05 M€ | 3,05 M€ | 3,05 M€ | 18,30 M€ |
 | › 42 | Immobilisations | 1,43 M€ | 3,10 M€ | 3,10 M€ | 2,90 M€ | 2,25 M€ | 2,25 M€ | 2,20 M€ | 14,13 M€ |
@@ -2189,7 +2189,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p076-t104 pages=76 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI 2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI 2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 6,00 M€ | 7,42 M€ | 7,62 M€ | 6,80 M€ | 6,80 M€ | 6,80 M€ | 6,80 M€ | 40,81 M€ |
 | › 42 | Immobilisations | 3,05 M€ | 4,65 M€ | 4,65 M€ | 4,06 M€ | 3,91 M€ | 3,75 M€ | 3,64 M€ | 23,06 M€ |
@@ -2479,7 +2479,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 <!-- tableau id=p086-t104 pages=86 -->
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
+| DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 8,30 M€ | 8,99 M€ | 8,63 M€ | 8,68 M€ | 8,73 M€ | 8,78 M€ | 52,11 M€ |
 | › 42 | Immobilisations | 4,97 M€ | 7,63 M€ | 5,74 M€ | 5,24 M€ | 4,74 M€ | 4,74 M€ | 33,06 M€ |
@@ -2608,7 +2608,7 @@ Les domaines d’intervention sont définis selon une nomenclature par ligne pro
 <!-- p. 90 -->
 
 <!-- tableau id=p090-t071 pages=90 -->
-| Domaines / Lignes Programme | Domaines / Lignes Programme | Contenu (items principaux) |
+| Domaines / Lignes Programme | + | Contenu (items principaux) |
 | --- | --- | --- |
 | Domaine 0 : Dépenses propres des agences de l'eau relatives à leur fonctionnement, au personnel et à leurs investissements. |  |  |
 | › 40 : Dépenses courantes et autres dépenses (41,42,43) | 41 : Dépenses de fonctionnement, hors amortissements, hors personnel | Dépenses de fonctionnement strictement propres au fonctionnement courant de l'agence Hors charges de régularisation et charges financières |

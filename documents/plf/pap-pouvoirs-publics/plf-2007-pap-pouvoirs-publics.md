@@ -76,7 +76,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET ACTION
 
 <!-- tableau id=p008-t170 pages=8 -->
-| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé de la dotation et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 501 | Présidence de la République | 32 465 683 | 31 783 605 |  | 32 465 683 | 31 783 605 |  |
 | › 01 | Présidence de la République | 32 465 683 | 31 783 605 |  | 32 465 683 | 31 783 605 |  |
@@ -668,7 +668,7 @@ e) Service Administratif et financier : 6 personnes dont :
 2 hôtesses – catégorie B – détachées des Postes et télécommunications 6 femmes de ménage à temps partiel E – Conseillers et Rapporteurs : 12 personnes rémunérées à titre secondaire 2 conseillers techniques, 10 rapporteurs-adjoints (5 Conseillers référendaires et 5 Maîtres des requêtes) EFFECTIFS PAR CATEGORIES
 
 <!-- tableau id=p040-t489 pages=40 -->
-| Personnels | Personnels | Année 2002 | Année 2003 | Année 2004 | Année 2005 | Année 2006 |  | Projection › Année 2007 |
+| Personnels | + | Année 2002 | Année 2003 | Année 2004 | Année 2005 | Année 2006 |  | Projection › Année 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  | 16 | 16 | 16 | 18 | 18 |  | 18 |
 | Catégorie B |  | 19 | 20 | 20 | 19 | 18 | 17 en mars |  |

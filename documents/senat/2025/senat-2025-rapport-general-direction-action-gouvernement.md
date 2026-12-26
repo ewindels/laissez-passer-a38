@@ -138,7 +138,7 @@ Cette baisse de 3,1 % en volume répond à l’effort de redressement des financ
 <!-- tableau id=p006-t272 pages=6 unite="(en millions d’euros, en euros courants)" -->
 « Direction de l’action du Gouvernement »
 
-| Programmes et actions | Programmes et actions | LFI 2024 | LFI 2024 › AE | LFI 2024 | LFI 2024 › CP | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › AE | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › CP | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › AE | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › CP |
+| Programmes et actions | + | LFI 2024 | LFI 2024 › AE | LFI 2024 | LFI 2024 › CP | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › AE | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › CP | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › AE | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 129 – Coordination du travail gouvernemental |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Action 01 : Coordination du travail gouvernemental |  | 118,35 |  | 118,35 |  | 114,22 |  | 114,22 |  | - 3,5 % |  | - 3,5 % |

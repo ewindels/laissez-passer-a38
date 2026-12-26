@@ -18809,7 +18809,7 @@ Rénovation Alphajet Cette opération consiste à harmoniser les moyens de forma
 <!-- tableau id=p428-t153 pages=428 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2018 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2018 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 | 17 |  |
 | › | Simulateurs « Full Mission » | 2 | 2 | 2 |  |
@@ -21148,7 +21148,7 @@ Au titre des autres opérations, la sous-action comprend également l’acquisit
 <!-- tableau id=p475-t552 pages=475 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | PAP 2018 | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | PAP 2018 | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- | --- |
 | SECOIA |  | 1 | 1 | 1 |  |
 | AVSIMAR (phase actuelle) |  | 4 | 4 | 4 |  |
@@ -21226,7 +21226,7 @@ Le décalage de la date de livraison du dernier missile MIDE est dû à la comma
 <!-- tableau id=p477-t307 pages=477 -->
 4.2 - Échéancier commandes-livraisons
 
-| Opérations | Opérations | C/L | PLF/PLR | Avant 2017 | 2017 | 2018 | Après 2018 | Cible totale |
+| Opérations | + | C/L | PLF/PLR | Avant 2017 | 2017 | 2018 | Après 2018 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECOIA |  | Commande | PLF | 1 |  |  |  | 1 |
 | › |  |  | PLR | 1 |  |  |  | 1 |

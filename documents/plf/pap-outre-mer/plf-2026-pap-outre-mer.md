@@ -625,7 +625,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p024-t401 pages=24 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 710105 | Non applicabilité provisoire de la TVA en Guyane et à Mayotte Régimes ultramarins Bénéficiaires 2024 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1948 - Dernière modification : 1948 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 294 | 165 | 165 | 185 |
 | 210322 | Abattement applicable aux bénéfices des entreprises provenant d'exploitations situées dans les départements d'outre-mer Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2024 : 9200 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2009 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 44 quaterdecies | 124 | 115 | 130 |
@@ -2006,7 +2006,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p064-t401 pages=64-66 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (19)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 800401 | Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Produits énergétiques autres que les gaz naturels et les charbons Bénéficiaires 2024 : (nombre non déterminé) Entreprises et ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2001 - Dernière modification : 2001 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 312-10 et L. 312-38 | 1 466 | 1 466 | 1 466 |
 | 710103 | Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit) Régimes ultramarins Bénéficiaires 2024 : 90911 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1966 - Dernière modification : 2000 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 296 | 1 180 | 1 160 | 1 300 |
@@ -2038,7 +2038,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (19)
 <!-- tableau id=p066-t470 pages=66-67 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 090108 | Abattement sur la base nette imposable des établissements situés dans les départements d'outre-mer Cotisation foncière des entreprises Bénéficiaires 2024 : 9937 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1466 F | 21 | 22 | 22 |
 | 050109 | Abattement sur la base d'imposition des établissements situés dans les départements d'outre-mer Taxe foncière sur les propriétés bâties Bénéficiaires 2024 : 4890 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1388 quinquies | 13 | 13 | 13 |
@@ -2056,7 +2056,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
 <!-- tableau id=p067-t255 pages=67 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 090108 | Abattement sur la base nette imposable des établissements situés dans les départements d'outre-mer Cotisation foncière des entreprises Bénéficiaires 2024 : 9937 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1466 F | 21 | 22 | 22 |
 | 050109 | Abattement sur la base d'imposition des établissements situés dans les départements d'outre-mer Taxe foncière sur les propriétés bâties Bénéficiaires 2024 : 4890 Locaux - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1388 quinquies | 13 | 13 | 13 |

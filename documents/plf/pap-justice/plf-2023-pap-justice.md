@@ -2243,7 +2243,7 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 <!-- tableau id=p062-t408 pages=62 -->
 La prévision de fonds de concours (FDC) et attribution de produits (ADP) s’établit comme suit :
 
-| Nom et code du fonds | Nom et code du fonds | Titre | Objet | Montants AE=CP |
+| Nom et code du fonds | + | Titre | Objet | Montants AE=CP |
 | --- | --- | --- | --- | --- |
 | Opérations d’investissement des services judiciaires (1-2-00398) | FDC | 5 | Participations d’organismes publics ou privés à des opérations d’investissement immobilier des services judiciaires | 1 500 000 |
 | Opérations de lutte contre la délinquance (1-2-00361) | FDC | 3 | Participation de l’Agence pour la gestion et le recouvrement des avoirs saisis et confisqués (AGRASC) au financement d’opérations de lutte contre la délinquance et le criminalité. Fonds destiné notamment à des opérations d’amélioration des lieux de stockage de scellés ou encore au renforcement de l’efficacité des magistrats dans la lutte contre la délinquance (acquisition de matériel informatique, cabine d’interprétariat…) | 1 500 000 |
@@ -6482,7 +6482,7 @@ Les dépenses du hors titre 2 sont estimées à 5,3 M€ (14 % du coût budgé
 <!-- tableau id=p174-t352 pages=174 -->
 Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9 M€ en T2 et de 0,3 M€ en HT2, soit au total 2,2 M€.
 
-| 2022 | 2022 | CEF › montant* | CEF › Part % |
+| 2022 | + | CEF › montant* | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 25 035 848 | 87,9 % |
 | › HT2 | dépenses éducatives | 1 192 432 | 4,2 % |
@@ -6500,7 +6500,7 @@ Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9
 <!-- /tableau -->
 
 <!-- tableau id=p174-t570 pages=174 -->
-| Prévisions de charges rattachées à 2023 | Prévisions de charges rattachées à 2023 | CEF › Montant* | CEF › Part % |
+| Prévisions de charges rattachées à 2023 | + | CEF › Montant* | CEF › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 33 741 901 | 86,4 % |
 |  | dépenses éducatives | 1 251 542 | 3,2 % |
@@ -6531,7 +6531,7 @@ Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 0,1 M€ au titre de
 <!-- tableau id=p175-t208 pages=175 -->
 Un CER coûte donc en moyenne annuelle de 0,8 M€ en T2 et 0,2 M€ en HT2, soit 1 M€.
 
-| 2022 | 2022 | CER › montant* | CER › Part % |
+| 2022 | + | CER › montant* | CER › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 2 618 112 | 86,6 % |
 |  | dépenses éducatives | 153 803 | 5,1 % |
@@ -6573,7 +6573,7 @@ Une UEHC coûtera en moyenne annuellement 1,6 M€ en T2 et 0,3 M€ en HT2, s
 <!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p176-t132 pages=176 -->
-| 2022 | 2022 | UEHC › montant* | UEHC › Part % |
+| 2022 | + | UEHC › montant* | UEHC › Part % |
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 76 968 589 | 85,9 % |
 |  | dépenses éducatives | 4 694 100 | 5,2 % |
@@ -8146,7 +8146,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p213-t425 pages=213 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2021 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2011 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 13 | 14 | 14 |
 | 950103 | Dégrèvement en cas de décès du fait d'actes de terrorisme Contribution à l'audiovisuel public Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2022 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2021 - code général des impôts : 1691 ter | ε | - | - |
@@ -8163,7 +8163,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- tableau id=p214-t150 pages=214 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | 0 | ε | - |
 | Total |  |  |  |  |
@@ -8174,7 +8174,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p214-t335 pages=214 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2021 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2019 - Dernière incidence budgétaire : 2022 - Fin du fait générateur : 2022 - code général des impôts : 1691 ter | 0 | ε | - |
 | Total |  |  |  |  |

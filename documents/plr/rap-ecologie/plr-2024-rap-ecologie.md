@@ -2169,7 +2169,7 @@ La répartition par sous-action des prévisions et des encaissements de fonds de
 Comme précédemment indiqué, les principaux écarts en AE proviennent de la décision de l’État d’augmenter le fonds de concours versé par la SNCF (+613 M€), de la réduction des titres lié à la décentralisation de routes nationales (-180 M€) et de la suspension du 7e appel à projets du fonds des mobilités actives (-137,5 M€).
 
 <!-- tableau id=p060-t698 pages=60-61 -->
-| Sous-action | Sous-action | Prévision › AFITF | Prévision › Autres | Prévision › Total | Encaissements › AFITF | Encaissements › Autres | Encaissements › Total | Écarts › AFITF | Écarts › Autres | Écarts › Total |
+| Sous-action | + | Prévision › AFITF | Prévision › Autres | Prévision › Total | Encaissements › AFITF | Encaissements › Autres | Encaissements › Total | Écarts › AFITF | Écarts › Autres | Écarts › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Routes - Développement | 610,2 | 300,0 | 910,2 | 538,3 | 228,1 | 766,4 | -71,9 | -71,9 | -143,8 |
 | 04-01 | Régénération routière | 701,8 | 15,0 | 716,8 | 742,8 | 20,9 | 763,7 | \+41,0 | \+5,9 | \+46,9 |

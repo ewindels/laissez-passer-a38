@@ -641,7 +641,7 @@ Source : Cour des comptes
 <!-- tableau id=p031-t206 pages=31 -->
 303
 
-| Action | Action | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
+| Action | + | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | C vii sr ac sulation des étrangers et politique des | 520 000 | 520 000 |  |  | -520 000 | -520 000 | -100% | -100% |
 | 02 | Garantie de l'exercice du droit d'asile | 1 258 514 668 | 1 113 058 920 | 1 429 909 324 | 1 287 980 174 | 171 394 656 | 174 921 254 | 14% | 16% |
@@ -719,7 +719,7 @@ Le programme 104 est, pour l’exercice 2019, sous-exécuté à hauteur de 55 M�
 <!-- tableau id=p033-t534 pages=33 -->
 104
 
-| Action | Action | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
+| Action | + | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d'accueil des étrangers primo-arrivants et de formation | 252 005 207 | 252 005 207 | 206 279 413 | 206 279 414 | -45 725 794 | -45 725 793 | -18% | -18% |
 | 12 | Actions d'intégration des étrangers en situation régulière | 49 132 981 | 49 132 981 | 43 977 568 | 43 372 047 | -5 155 413 | -5 760 934 | -10% | -12% |

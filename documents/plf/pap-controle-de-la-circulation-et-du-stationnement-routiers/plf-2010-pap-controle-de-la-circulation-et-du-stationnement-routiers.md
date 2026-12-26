@@ -245,7 +245,7 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- tableau id=p016-t254 pages=16 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 62 640 000 | 47 880 000 | 110 520 000 |  |
 | 02 | Centre National de Traitement | 50 070 000 | 29 210 000 | 79 280 000 |  |
@@ -258,7 +258,7 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- tableau id=p016-t397 pages=16 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 62 640 000 | 47 880 000 | 110 520 000 |  |
 | 02 | Centre National de Traitement | 50 070 000 | 29 210 000 | 79 280 000 |  |
@@ -276,7 +276,7 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- tableau id=p017-t255 pages=17 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 49 500 000 | 55 400 000 | 104 900 000 |  |
 | 02 | Centre National de Traitement | 52 300 000 | 37 500 000 | 89 800 000 |  |
@@ -289,7 +289,7 @@ C’est donc dans le cadre de la lutte contre l’insécurité routière qu’il
 <!-- tableau id=p017-t397 pages=17 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 49 500 000 | 55 400 000 | 104 900 000 |  |
 | 02 | Centre National de Traitement | 52 300 000 | 37 500 000 | 89 800 000 |  |
@@ -325,7 +325,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 110 520 000 | 110 520 000 |
 | 02 | Centre National de Traitement | 79 280 000 | 79 280 000 |
@@ -598,7 +598,7 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fi
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle |  | 110 520 000 | 110 520 000 |  | 110 520 000 | 110 520 000 |
 | 02 | Centre National de Traitement |  | 79 280 000 | 79 280 000 |  | 79 280 000 | 79 280 000 |
@@ -1034,7 +1034,7 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- tableau id=p041-t254 pages=41 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 050 000 |  |
 | Total |  | 16 050 000 |  |
@@ -1045,7 +1045,7 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- tableau id=p041-t380 pages=41 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 050 000 |  |
 | Total |  | 16 050 000 |  |
@@ -1061,7 +1061,7 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- tableau id=p042-t255 pages=42 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 10 350 000 |  |
 | Total |  | 10 350 000 |  |
@@ -1072,7 +1072,7 @@ Par ailleurs, elle sera conçue pour simplifier les démarches des administrés 
 <!-- tableau id=p042-t380 pages=42 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 10 350 000 |  |
 | Total |  | 10 350 000 |  |
@@ -1192,7 +1192,7 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 <!-- tableau id=p048-t221 pages=48 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 16 050 000 | 16 050 000 |  | 16 050 000 | 16 050 000 |
 | Total |  |  | 16 050 000 | 16 050 000 |  | 16 050 000 | 16 050 000 |

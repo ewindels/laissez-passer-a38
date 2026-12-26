@@ -1262,7 +1262,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p036-t151 pages=36-37 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (13)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 580102 | Suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit Prélèvement de 20% sur l'assurance vie Bénéficiaires 2023 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2005 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 795, 990 I-I, 795-0 A, 796-0 bis, 796-0 ter | 105 | 105 | 105 |
 | 730228 | Taux de 5,5 % applicable aux livraisons d'œuvres d'art ou d'objets de collection ou d'antiquité, sauf lorsqu’elles sont soumises au régime particulier de la marge bénéficiaire Assiette et taux Bénéficiaires 2023 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2019 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 278-0 bis - I | 56 | 57 | 77 |
@@ -2231,7 +2231,7 @@ Les crédits centraux et comprennent :
 <!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t153 pages=64 -->
-| Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux | Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux | AE=CP |
+| Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux | + | AE=CP |
 | --- | --- | --- |
 | Patrimoine monumental | Direction générale des patrimoines (service du patrimoine) | 0,1 |
 | Musées | Réunion des musées nationaux (pour le compte des musées nationaux SCN) | 1,2 |
@@ -2245,7 +2245,7 @@ Les crédits centraux et comprennent :
 <!-- tableau id=p064-t334 pages=64 -->
 Les subventions pour charges d’investissement des établissements publics au titre de l’enrichissement des collections s’élèvent à 3,3 M€ en AE=CP et se répartissent de la façon suivante :
 
-| Récapitulatif des dépenses d’opérations financières (en M€) - Opérateurs | Récapitulatif des dépenses d’opérations financières (en M€) - Opérateurs | AE=CP |
+| Récapitulatif des dépenses d’opérations financières (en M€) - Opérateurs | + | AE=CP |
 | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,2 |
 | Architecture | Cité de l’architecture et de patrimoine (CAPA) | 0,1 |
@@ -4408,7 +4408,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p126-t574 pages=126-127 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 730231 | Taux de 5,5 % applicable aux droits d’entrée dans les théâtres, les cirques, les concerts, les spectacles de variété, les salles de cinéma, les parcs zoologiques et les compétitions de jeux vidéos Assiette et taux Bénéficiaires 2023 : 10700 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2020 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 278-0 bis - F, G et L | 315 | 320 | 335 |
 | 730230 | Taux de 10 % applicable aux droits d’admission aux expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu’aux loteries foraines Assiette et taux Bénéficiaires 2023 : 7600 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2020 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-b bis, b ter et b nonies | 205 | 205 | 215 |
@@ -4436,7 +4436,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 <!-- tableau id=p128-t151 pages=128 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles Modalités particulières d'imposition Bénéficiaires 2023 : 348 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2004 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 220 sexies, 220 F, 223 O-1-g | 170 | 224 | 221 |
 | 320121 | Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques Modalités particulières d'imposition Bénéficiaires 2023 : 161 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2003 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 220 sexies, 220 F | 109 | 152 | 168 |

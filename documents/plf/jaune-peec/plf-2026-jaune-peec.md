@@ -210,7 +210,7 @@ Les ressources d’Action Logement sont constituées de la collecte de la PEEC a
 <!-- tableau id=p010-t498 pages=10-11 -->
 Le total cumulé des ressources sur la période 2018-2022 s’établit à 14,5 Md€.
 
-| Ressources PEEC (en M€)7 | Ressources PEEC (en M€)7 | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
+| Ressources PEEC (en M€)7 | + | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contribution nette des entreprises | 1 698 | 1 742 | 1 572 | 1 483 | 1 537 | 8 031 |
 |  | Encaissement collecte en subvention | 1 489 | 1 519 | 1 340 | 1 300 | 1 353 | 7 001 |
@@ -391,7 +391,7 @@ Aides aux personnes physiques :
 - 300 M€ pour l’accompagnement des salariés en difficulté.
 
 <!-- tableau id=p015-t528 pages=15-16 -->
-| Montants en M€ | Montants en M€ | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
+| Montants en M€ | + | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ANRU (Subventions) | 324 | 400 | 400 | 530 | 546 |  |
 |  | ANRU (Prêts) | 350 | 450 | 280 | 260 | 260 | 3 800 |

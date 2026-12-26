@@ -2153,7 +2153,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 <!-- tableau id=p101-t201 pages=101 -->
 En Md€
 
-| ONDAM | ONDAM | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
+| ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre) |  | 152,57 | 157,62 | 162,40 | 166,96 |
 |  | Taux | 4,5 % | 4,3 % | 4,2 % | 3,9 % |
@@ -2370,7 +2370,7 @@ Le sous-objectif de dépenses de soins de ville a été arrêté à un montant d
 <!-- tableau id=p108-t212 pages=108 -->
 En Md€
 
-| ONDAM | ONDAM | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
+| ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre) |  | 71,02 | 73,22 | 75,21 | 77,28 |
 | Évolution tendancielle | Taux | 5,2 % | 5,0 % | 4,7 % | 4,3 % |
@@ -2481,7 +2481,7 @@ L’enveloppe des dépenses hospitalières a été arrêtée à un montant globa
 <!-- tableau id=p112-t212 pages=112 -->
 En Md€
 
-| ONDAM | ONDAM | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
+| ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre) |  | 67,56 | 69,30 | 70,92 | 72,74 |
 | Évolution tendancielle | Taux | 3,5 % | 3,2 % | 3,3 % | 3,3 % |
@@ -2608,7 +2608,7 @@ Les mesures d’économies retenues lors de la construction de l’ONDAM sur le 
 <!-- tableau id=p116-t212 pages=116 -->
 En Md€
 
-| Établissements et services médico-sociaux | Établissements et services médico-sociaux | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
+| Établissements et services médico-sociaux | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Base (après opérations sur périmètre) |  | 13,06 | 14,11 | 15,23 | 15,84 |
 | Évolution tendancielle | Taux | 6,3 % | 5,8 % | 5,8 % | 3,8 % |

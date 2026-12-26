@@ -1901,7 +1901,7 @@ ANNEXES
 <!-- tableau id=p099-t177 pages=99-100 -->
 Annexe n° 2 : liste des amendes forfaitaires délictuelles déployées, en cours d’expérimentation, en cours de cadrage ou développement et non encore mises en œuvre (février 2026)
 
-| Infraction | Infraction | Amende minorée | Amende forfaitaire | Amende majorée | Peine maximale (en procédure classique) |
+| Infraction | + | Amende minorée | Amende forfaitaire | Amende majorée | Peine maximale (en procédure classique) |
 | --- | --- | --- | --- | --- | --- |
 |  | Conduite sans permis Article L. 221-2 du code de la route | 640€ | 800€ | 1 600€ | 1 an et 15 000€ |
 | › | Conduite avec un permis ne correspondant pas à la catégorie du véhicule Article L. 221-2 du code de la route | 640€ | 800€ | 1 600€ | 1 an et 15 000€ |
@@ -1947,7 +1947,7 @@ ANNEXES
 101
 
 <!-- tableau id=p101-t114 pages=101 -->
-| Infraction | Infraction | Amende minorée | Amende forfaitaire | Amende majorée | Peine maximale (en procédure classique) |
+| Infraction | + | Amende minorée | Amende forfaitaire | Amende majorée | Peine maximale (en procédure classique) |
 | --- | --- | --- | --- | --- | --- |
 |  | Modification ou dégradation de voie, d'installation de production ou distribution d'énergie, d'ouvrage ou de matériel servant à l'exploitation - transport public ferroviaire ou guide Article L. 2242-4 1° du code des transports | 250€ | 300€ | 600€ | 6 mois et 3 750€ |
 | › | Jeter ou déposer un matériau ou un objet quelconque sur les lignes de transport ou de distribution d'énergie ou dans les parties de la voie ferrée ou de ses dépendances qui ne sont pas affectées à la circulation publique Article L. 2242-4 2° du code des transports | 250€ | 300€ | 600€ | 6 mois et 3 750€ |
@@ -1965,7 +1965,7 @@ ANNEXES
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 <!-- tableau id=p102-t114 pages=102 -->
-| Infraction | Infraction | Amende minorée | Amende forfaitaire | Amende majorée |
+| Infraction | + | Amende minorée | Amende forfaitaire | Amende majorée |
 | --- | --- | --- | --- | --- |
 |  | Vente d'alcool dans les foires | 150 € | 200 € | 450 € |
 | › | Vente au déballage sans déclaration préalable | 150 € | 200 € | 450 € |

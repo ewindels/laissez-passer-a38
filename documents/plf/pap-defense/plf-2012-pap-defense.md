@@ -269,7 +269,7 @@ Indicateur 146-2.2 : Evolution annuelle moyenne des devis à terminaison des op�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t244 pages=13-14 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Autorisations d’engagement › FDC et ADP attendus en 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 | Crédits de paiement › FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 1 840 908 887 | 1 913 339 621 | 432 210 | 1 791 538 672 | 1 799 448 234 | 432 210 |
 | › 01 | Analyse stratégique | 4 528 686 | 5 353 792 |  | 4 525 351 | 4 920 536 |  |
@@ -439,7 +439,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p021-t254 pages=21 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5 083 792 |  | 270 000 | 5 353 792 |  |
 | 02 | Prospective des systèmes de forces | 9 338 797 | 20 626 105 |  | 4 200 000 | 34 164 902 |  |
@@ -459,7 +459,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p021-t502 pages=21 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4 650 536 |  | 270 000 | 4 920 536 |  |
 | 02 | Prospective des systèmes de forces | 9 338 797 | 20 615 048 |  | 4 200 000 | 34 153 845 |  |
@@ -484,7 +484,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p022-t255 pages=22 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 4 328 686 |  | 200 000 | 4 528 686 |  |
 | 02 | Prospective des systèmes de forces | 9 103 835 | 20 299 977 |  | 4 200 000 | 33 603 812 |  |
@@ -504,7 +504,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p022-t502 pages=22 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique |  | 4 325 351 |  | 200 000 | 4 525 351 |  |
 | 02 | Prospective des systèmes de forces | 9 103 835 | 20 298 132 |  | 4 200 000 | 33 601 967 |  |
@@ -557,7 +557,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 5 353 792 | 4 920 536 |
 | 02 | Prospective des systèmes de forces | 34 164 902 | 34 153 845 |
@@ -986,7 +986,7 @@ Service responsable de la synthèse des données : EMA/RI.
 <!-- tableau id=p040-t221 pages=40 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5 353 792 | 5 353 792 | 0 | 4 920 536 | 4 920 536 |
 | 02 | Prospective des systèmes de forces | 9 338 797 | 24 826 105 | 34 164 902 | 9 338 797 | 24 815 048 | 34 153 845 |
@@ -1271,7 +1271,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p046-t571 pages=46 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Prospective des systèmes de forces | 153 |
 | 03 | Recherche et exploitation du renseignement intéressant la sécurité de la France | 6 087 |
@@ -3497,7 +3497,7 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- tableau id=p106-t254 pages=106-107 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 073 667 809 | 304 387 578 | 165 976 422 | 160 200 000 | 1 704 231 809 |  |
 | › 01-10 | Emploi des forces | 461 868 548 | 233 401 000 | 34 833 000 | 160 200 000 | 890 302 548 |  |
@@ -3567,7 +3567,7 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- tableau id=p108-t254 pages=108-109 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 073 667 809 | 124 387 578 | 165 976 422 | 160 200 000 | 1 524 231 809 |  |
 | › 01-10 | Emploi des forces | 461 868 548 | 63 401 000 | 34 833 000 | 160 200 000 | 720 302 548 |  |
@@ -3639,7 +3639,7 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- tableau id=p110-t255 pages=110-111 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 120 620 311 | 144 943 366 | 130 075 948 | 153 220 000 | 1 548 859 625 | 840 000 |
 | › 01-10 | Emploi des forces | 467 680 855 | 62 008 366 | 21 130 948 | 153 220 000 | 704 040 169 | 750 000 |
@@ -3714,7 +3714,7 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- tableau id=p112-t254 pages=112-113 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 120 620 311 | 133 642 169 | 124 384 940 | 153 220 000 | 1 531 867 420 | 840 000 |
 | › 01-10 | Emploi des forces | 467 680 855 | 61 992 169 | 18 393 940 | 153 220 000 | 701 286 964 | 750 000 |
@@ -3824,7 +3824,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p115-t342 pages=115 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3846,7 +3846,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 704 231 809 | 1 524 231 809 |
 | 02 | Préparation des forces terrestres | 7 569 401 791 | 7 582 354 913 |
@@ -4747,7 +4747,7 @@ Source des données : les données proviennent de l’état-major des armées.
 <!-- tableau id=p142-t221 pages=142-143 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 073 667 809 | 630 564 000 | 1 704 231 809 | 1 073 667 809 | 450 564 000 | 1 524 231 809 |
 | › 01-10 | Emploi des forces | 461 868 548 | 428 434 000 | 890 302 548 | 461 868 548 | 258 434 000 | 720 302 548 |
@@ -5163,7 +5163,7 @@ Ce tableau correspond au seul PMEA T2. Les périmètres d'administration central
 <!-- tableau id=p152-t462 pages=152-153 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 14 175 |
 | › 01-10 | Emploi des forces | 3 915 |
@@ -9367,7 +9367,7 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 212 Soutien de la politique de la défense 255 -->
 
 <!-- tableau id=p255-t167 pages=255 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et |  |  |
 | › les délais. |  |  |  |  |
@@ -9404,7 +9404,7 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- tableau id=p256-t254 pages=256 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 042 130 | 14 953 888 |  |  |  | 66 996 018 |  |
 | 02 | Fonction de contrôle | 26 511 222 | 1 228 254 |  |  |  | 27 739 476 |  |
@@ -9440,7 +9440,7 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- tableau id=p257-t254 pages=257 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 042 130 | 14 953 888 |  |  |  | 66 996 018 |  |
 | 02 | Fonction de contrôle | 26 511 222 | 898 254 |  |  |  | 27 409 476 |  |
@@ -9478,7 +9478,7 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- tableau id=p258-t255 pages=258 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 53 906 080 | 12 780 832 |  |  |  | 66 686 912 |  |
 | 02 | Fonction de contrôle | 27 783 780 | 1 206 304 |  |  |  | 28 990 084 |  |
@@ -9514,7 +9514,7 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- tableau id=p259-t254 pages=259 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 53 906 080 | 12 780 832 |  |  |  | 66 686 912 |  |
 | 02 | Fonction de contrôle | 27 783 780 | 1 206 304 |  |  |  | 28 990 084 |  |
@@ -9587,7 +9587,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p261-t342 pages=261 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d’incitation à une seconde carrière qui fait suite à un service au sein du ministère de la défense | 7 | 10 | 11 |
 |  | Impôt sur le revenu |  |  |  |
@@ -9615,7 +9615,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p262-t137 pages=262 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
 | 090201 | Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense | - | 1 | 1 |
 | › | Cotisation foncière des entreprises |  |  |  |
@@ -9635,7 +9635,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p263-t236 pages=263 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 66 996 018 | 66 996 018 |
 | 02 | Fonction de contrôle | 27 739 476 | 27 409 476 |
@@ -10149,7 +10149,7 @@ Commentaires techniques : Indicateur introduit au PLF 2011, complété au PLF 20
 <!-- tableau id=p282-t221 pages=282 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 52 042 130 | 14 953 888 | 66 996 018 | 52 042 130 | 14 953 888 | 66 996 018 |
 | 02 | Fonction de contrôle | 26 511 222 | 1 228 254 | 27 739 476 | 26 511 222 | 898 254 | 27 409 476 |
@@ -10495,7 +10495,7 @@ Dès lors, la détermination d’un PMEA sur ces deux périmètres ne peut être
 <!-- tableau id=p290-t135 pages=290 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Direction et pilotage | 720 |
 | 02 | Fonction de contrôle | 198 |
@@ -15282,7 +15282,7 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- tableau id=p409-t254 pages=409-411 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 427 033 297 | 2 695 638 940 |  | 3 122 672 237 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  | 2 138 762 | 13 215 252 |  | 15 354 014 |  |
@@ -15368,7 +15368,7 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- tableau id=p412-t254 pages=412-414 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 379 742 835 | 2 286 836 186 |  | 2 666 579 021 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  | 2 933 043 | 25 139 696 |  | 28 072 739 |  |
@@ -15456,7 +15456,7 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- tableau id=p415-t255 pages=415-417 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 1 069 807 571 | 1 534 083 414 |  | 2 603 890 985 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 12 294 877 |  | 12 294 877 |  |
@@ -15546,7 +15546,7 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- tableau id=p418-t254 pages=418-420 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 571 387 779 | 2 118 326 886 |  | 2 689 714 665 |  |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  |  | 35 746 472 |  | 35 746 472 |  |
@@ -15663,7 +15663,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p422-t236 pages=422 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 06 | Dissuasion | 3 122 672 237 | 2 666 579 021 |
 | 07 | Commandement et maîtrise de l’information | 1 481 262 546 | 434 406 522 |
@@ -16189,7 +16189,7 @@ Explications sur la construction de l'indicateur : l’indicateur permet d'ident
 <!-- tableau id=p436-t221 pages=436-438 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 3 122 672 237 | 3 122 672 237 |  | 2 666 579 021 | 2 666 579 021 |
 | › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG |  | 15 354 014 | 15 354 014 |  | 28 072 739 | 28 072 739 |
@@ -16579,7 +16579,7 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- tableau id=p446-t245 pages=446 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 11 | Préparation et conduite des opérations d’armement | 12 046 |
 | › 11-89 | Soutien DGA et subvention au FSPOEIE | 10 552 |
@@ -21523,7 +21523,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- tableau id=p557-t588 pages=557 -->
 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
-| Niveau Libellé | Niveau Libellé | AEANE fin 2011 | AEANE fin 2011 | Affectations AE 2012 | Affectations AE 2012 | Total | Engagements 2012 | Engagements 2012 | Engagements 2012 | Engagements 2012 |
+| Niveau Libellé | + | AEANE fin 2011 | AEANE fin 2011 | Affectations AE 2012 | Affectations AE 2012 | Total | Engagements 2012 | Engagements 2012 | Engagements 2012 | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | EXOCET |  | 8,10 |  | 13,00 | 21,10 |  | 13,00 |  |  |
 | Total 8,10 5.3 – Tableau des engagements et des paiements (en M€) Engagements Niveau Opérations |  |  |  |  | 13,00 | 21,10 13,00 Paiements |  |  |  |  |

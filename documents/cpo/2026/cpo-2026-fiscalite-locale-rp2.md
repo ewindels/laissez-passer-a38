@@ -1679,7 +1679,7 @@ D’après la documentation budgétaire issue du projet annuel de performances a
 <!-- tableau id=p072-t448 pages=72 -->
 Tableau 19 – Evolution de l’indice de Gini mesurant l’effet de la péréquation verticale et horizontale sur la réduction des écarts de richesse pour les départements
 
-| Niveau Indicateur | Niveau Indicateur | 2023 réalisé | 2024 réalisé | 2025 prévision | 2026 cible |
+| Niveau Indicateur | + | 2023 réalisé | 2024 réalisé | 2025 prévision | 2026 cible |
 | --- | --- | --- | --- | --- | --- |
 | Départements | ↓ Gini après péréquation verticale | –20,9 % | –20,5 % | –21,9 % | –21,9 % |
 | › Départements | ↓ Gini vert.+ horiz. | –43,6 % | –41,7 % | –39,3 % | –40 % |

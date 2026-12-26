@@ -2001,7 +2001,7 @@ CONTRIBUTIONS EUROPEENNES total 41 063 61
 Les contributions à des organisations internationales à vocation européenne représenteront 41,1 M€ en 2018. Ces crédits connaissent une légère augmentation par rapport à la LFI 2017 (+1,9 %), du fait de plusieurs accords partiels en hausse au sein du budget du Conseil de l’Europe. Ils seront répartis comme suit :
 
 <!-- tableau id=p058-t312 pages=58 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE = CP |
 | --- | --- | --- |
 | CE | Conseil de l'Europe | 36 563 611 |
 | AFETI | Expertise France (Agence Française d’Expertise Technique Internationale) | 1 200 000 |
@@ -2050,7 +2050,7 @@ Le montant des versements à opérer au titre des contributions internationales 
 78,7 % en valeur de ces contributions (y compris les OMP) sont appelées en devises et donc tributaires de l’évolution de six taux de change. 92,9 % de ces contributions en devises sont libellées en dollars américains (USD), soit 553,6 M€ et 73,1 % de l’action 4. Les taux de change retenus pour l’élaboration du PLF 2018 sont les suivants :
 
 <!-- tableau id=p059-t703 pages=59 -->
-| Taux de change retenus pour l’élaboration du PLF 2018 | Taux de change retenus pour l’élaboration du PLF 2018 | €/1 DEV | DEV/1€ |
+| Taux de change retenus pour l’élaboration du PLF 2018 | + | €/1 DEV | DEV/1€ |
 | --- | --- | --- | --- |
 | Couronnes danoises | DKK | 0,14 | 7,41 |
 | Dollars américains | USD | 0,90 | 1,11 |

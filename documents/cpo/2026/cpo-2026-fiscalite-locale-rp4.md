@@ -2074,7 +2074,7 @@ Cette architecture distingue clairement le versement mobilité des impôts direc
 <!-- tableau id=p088-t096 pages=88 -->
 Tableau n° 6 : Plafonds du versement mobilité par catégorie d'AOM (en vigueur au 1ᵉʳ janvier 2026)
 
-| Catégorie d'AOM | Catégorie d'AOM | Taux plafond de base | Taux plafond de base | Majoration TCSP | Majoration TCSP | Cumul maximum | Cumul maximum |
+| Catégorie d'AOM | + | Taux plafond de base | Taux plafond de base | Majoration TCSP | Majoration TCSP | Cumul maximum | Cumul maximum |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOM < 10 000 hab. avec commune touristique |  |  | 0,55 % | non applicable |  |  | 0,55 % |
 | › | AOM 10 000 – 50 000 hab. |  | 0,55 % |  | non applicable |  | 0,75 % |

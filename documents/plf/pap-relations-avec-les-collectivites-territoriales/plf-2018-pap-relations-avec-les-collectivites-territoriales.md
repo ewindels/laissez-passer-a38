@@ -629,7 +629,7 @@ En 2017 et 2018, le fonds exceptionnel de soutien aux régions (action n° 3, cf
 <!-- tableau id=p025-t214 pages=25 -->
 La couverture des engagements antérieurs et nouveaux en 2018 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
 
-| en € | en € | Montants des engagements | Couverture des engagements › CP 2018 | Couverture des engagements › CP 2019 | Couverture des engagements › CP 2020 | Couverture des engagements › CP au-delà de 2020 |
+| en € | + | Montants des engagements | Couverture des engagements › CP 2018 | Couverture des engagements › CP 2019 | Couverture des engagements › CP 2020 | Couverture des engagements › CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Engagements non couverts par des paiements au 31/12/2017 | DETR | 1 990 987 155 | 655 046 156 | 395 659 154 | 175 363 058 | 764 918 787 |
 | › | DPV | 318 643 753 | 80 174 547 | 49 087 007 | 27 998 108 | 161 384 091 |

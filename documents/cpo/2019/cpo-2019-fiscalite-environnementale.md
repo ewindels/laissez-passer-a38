@@ -3481,7 +3481,7 @@ Le tableau ci-dessous donne la chronique des surcoûts de facture énergétique 
 <!-- tableau id=p139-t218 pages=139 -->
 Tableau n° 13 :  Surcoûts de court terme de la facture énergétique annuelle moyenne des ménages selon deux hypothèses d’augmentation de la fiscalité carbone
 
-| En écart par rapport à 2019 | En écart par rapport à 2019 | 2020 › En €2019 | 2020 › en % | 2021 › En €2019 | 2021 › en % | 2022 › En €2019 | 2022 › en % | 2023 › En €2019 | 2023 › en % |
+| En écart par rapport à 2019 | + | 2020 › En €2019 | 2020 › en % | 2021 › En €2019 | 2021 › en % | 2022 › En €2019 | 2022 › en % | 2023 › En €2019 | 2023 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Facture énergétique moyenne | 3030 | \+0,4% | 3043 | \+0,9% | 3055 | \+1,3% | 3066 | \+1,6% |
 | › Trajectoire cible 100€2030 | - dont effet fiscalité carbone sur énergies domestiques | \+6 | \+0,4% | \+12 | \+0,8% | \+17 | \+1,1% | \+22 | \+1,5% |
@@ -3648,7 +3648,7 @@ En retenant l’hypothèse de prix HT stables des carburants et des autres déte
 <!-- tableau id=p143-t254 pages=143 -->
 Tableau n° 16 :  Impact sur les prix à la pompe des carburants de deux hypothèses de hausse de la fiscalité carbone
 
-| Gazole › En € courants | Gazole › En € courants | 2023 › par litre | 2023 › pour un plein de 40 litres | 2030 › par litre | 2030 › pour un plein de 40 litres |
+| Gazole › En € courants | + | 2023 › par litre | 2023 › pour un plein de 40 litres | 2030 › par litre | 2030 › pour un plein de 40 litres |
 | --- | --- | --- | --- | --- | --- |
 | Trajectoire cible | Surcoût fiscalité énergétique | \+0,07 € | \+2,67 € | \+0,15 € | \+5,87 € |
 | › 100€2030 | Surcoût TVA | \+0,01 € | \+0,43 € | \+0,03 € | \+1,17 € |
@@ -3659,7 +3659,7 @@ Tableau n° 16 :  Impact sur les prix à la pompe des carburants de deux hypoth�
 <!-- /tableau -->
 
 <!-- tableau id=p143-t422 pages=143 -->
-| Essence SP95 E5 › En € courants | Essence SP95 E5 › En € courants | 2023 › par litre | 2023 › pour un plein de 40 litres | 2030 › par litre | 2030 › pour un plein de 40 litres |
+| Essence SP95 E5 › En € courants | + | 2023 › par litre | 2023 › pour un plein de 40 litres | 2030 › par litre | 2030 › pour un plein de 40 litres |
 | --- | --- | --- | --- | --- | --- |
 | Trajectoire cible | Surcoût fiscalité énergétique | \+0,05 € | \+1,84 € | \+0,13 € | \+5,07 € |
 | › 100€2030 | Surcoût TVA | \+0,01 € | \+0,37 € | \+0,03 € | \+1,01 € |

@@ -1747,7 +1747,7 @@ Des projets liés à l’hydrogène ont également été soutenus dans le cadre 
 <!-- entete-page: PLF 2026 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 57 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
-| Dispositif | Dispositif | Enveloppe (en M€) |  | Engagement au 30/06/2025 (en › M€) | Taux d'engagement |
+| Dispositif | + | Enveloppe (en M€) |  | Engagement au 30/06/2025 (en › M€) | Taux d'engagement |
 | --- | --- | --- | --- | --- | --- |
 | PEPR |  | 83 | 71 |  | 85% |
 |  | Prématuration - | 40 | 13 |  | 33% |

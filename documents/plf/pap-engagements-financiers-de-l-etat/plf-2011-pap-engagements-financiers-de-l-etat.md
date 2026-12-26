@@ -118,7 +118,7 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- tableau id=p008-t632 pages=8 -->
 ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
+| Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 45 382 000 000 | 45 382 000 000 | 50 510 000 000 | 50 510 000 000 | 55 190 000 000 | 55 190 000 000 |
 | 114 | Appels en garantie de l’État (crédits évaluatifs) | 227 300 000 | 227 300 000 | 209 400 000 | 209 400 000 | 244 800 000 | 244 800 000 |
@@ -171,7 +171,7 @@ Indicateur 145-1.1 : Pourcentage des ressources du fonds d’épargne employé a
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p010-t244 pages=10 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Autorisations d’engagement › FDC et ADP attendus en 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 | Crédits de paiement › FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 42 450 000 000 | 45 382 000 000 |  | 42 450 000 000 | 45 382 000 000 |  |
 | › 01 | Dette négociable | 42 324 000 000 | 44 718 000 000 |  | 42 324 000 000 | 44 718 000 000 |  |
@@ -304,7 +304,7 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- tableau id=p016-t254 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 44 718 000 000 |  |
 | 02 | Dette non négociable | 3 000 000 |  |
@@ -317,7 +317,7 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- tableau id=p016-t397 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 44 718 000 000 |  |
 | 02 | Dette non négociable | 3 000 000 |  |
@@ -335,7 +335,7 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- tableau id=p017-t255 pages=17 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 42 324 000 000 |  |
 | 02 | Dette non négociable | 3 000 000 |  |
@@ -348,7 +348,7 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- tableau id=p017-t397 pages=17 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 42 324 000 000 |  |
 | 02 | Dette non négociable | 3 000 000 |  |
@@ -382,7 +382,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 44 718 000 000 | 44 718 000 000 |
 | 02 | Dette non négociable | 3 000 000 | 3 000 000 |
@@ -801,7 +801,7 @@ Notation externe du contrôle interne : Cette évaluation de l’adéquation du 
 <!-- tableau id=p042-t221 pages=42 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dette négociable |  | 44 718 000 000 | 44 718 000 000 |  | 44 718 000 000 | 44 718 000 000 |
 | 02 | Dette non négociable |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
@@ -1495,7 +1495,7 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- tableau id=p057-t254 pages=57 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 100 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 28 800 000 |  |
@@ -1516,7 +1516,7 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- tableau id=p057-t529 pages=57 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 100 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 28 800 000 |  |
@@ -1542,7 +1542,7 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- tableau id=p058-t255 pages=58 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 100 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 26 200 000 |  |
@@ -1563,7 +1563,7 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- tableau id=p058-t530 pages=58 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 100 000 |  |
 | 02 | Soutien au domaine social, logement, santé | 26 200 000 |  |
@@ -1604,7 +1604,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p060-t236 pages=60 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | 28 800 000 | 28 800 000 |
@@ -1899,7 +1899,7 @@ Rapport entre la somme des chiffres d’affaires déclarés au cours de la péri
 <!-- tableau id=p073-t221 pages=73 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé |  | 28 800 000 | 28 800 000 |  | 28 800 000 | 28 800 000 |
@@ -2347,7 +2347,7 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- tableau id=p088-t254 pages=88 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 866 244 | 1 115 669 749 | 1 116 535 993 |  |
 | 02 | Instruments de financement du logement | 2 077 790 | 2 900 000 | 4 977 790 |  |
@@ -2359,7 +2359,7 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- tableau id=p088-t392 pages=88 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 866 244 | 1 115 669 749 | 1 116 535 993 |  |
 | 02 | Instruments de financement du logement | 2 077 790 | 2 900 000 | 4 977 790 |  |
@@ -2376,7 +2376,7 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- tableau id=p089-t255 pages=89 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 750 000 | 1 249 250 000 | 1 250 000 000 |  |
 | 02 | Instruments de financement du logement | 1 700 000 | 2 700 000 | 4 400 000 |  |
@@ -2388,7 +2388,7 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- tableau id=p089-t393 pages=89 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement | 750 000 | 1 249 250 000 | 1 250 000 000 |  |
 | 02 | Instruments de financement du logement | 1 700 000 | 2 700 000 | 4 400 000 |  |
@@ -2426,7 +2426,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p091-t342 pages=91-94 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120108 | Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale | 1 400 | 1 400 | 1 400 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2587,7 +2587,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (26)
 <!-- tableau id=p094-t458 pages=94 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
 | 120508 | Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire (PERP) au titre de la primo-accession à la propriété de la résidence principale lors de la retraite | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -2609,7 +2609,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p095-t236 pages=95 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1 116 535 993 | 1 116 535 993 |
 | 02 | Instruments de financement du logement | 4 977 790 | 4 977 790 |
@@ -2886,7 +2886,7 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 <!-- tableau id=p105-t221 pages=105 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Épargne logement |  | 1 116 535 993 | 1 116 535 993 |  | 1 116 535 993 | 1 116 535 993 |
 | 02 | Instruments de financement du logement |  | 4 977 790 | 4 977 790 |  | 4 977 790 | 4 977 790 |
@@ -3326,7 +3326,7 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- tableau id=p119-t254 pages=119 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 196 000 000 |  |
 | Total |  | 196 000 000 |  |
@@ -3337,7 +3337,7 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- tableau id=p119-t380 pages=119 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 196 000 000 |  |
 | Total |  | 196 000 000 |  |
@@ -3353,7 +3353,7 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- tableau id=p120-t255 pages=120 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 204 014 291 |  |
 | Total |  | 204 014 291 |  |
@@ -3364,7 +3364,7 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- tableau id=p120-t380 pages=120 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères | 204 337 636 |  |
 | Total |  | 204 337 636 |  |
@@ -3434,7 +3434,7 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 <!-- tableau id=p125-t221 pages=125 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations de rentes viagères |  | 196 000 000 | 196 000 000 |  | 196 000 000 | 196 000 000 |
 | Total |  |  | 196 000 000 | 196 000 000 |  | 196 000 000 | 196 000 000 |

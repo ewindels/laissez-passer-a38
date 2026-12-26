@@ -438,7 +438,7 @@ Depuis 2011, l’exécution du programme s’est établie comme suit (les donné
 <!-- tableau id=p019-t206 pages=19 -->
 Tableau n° 6 : Exécution du programme 114 sur la période 2010-2015 (ventilé par action)
 
-| M€ | M€ | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
+| M€ | + | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01. Agriculture et environnement | AE | 0 | 0 | 0 | 0 | 0 | 0 |
 |  | CP | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1176,7 +1176,7 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT
 <!-- tableau id=p053-t239 pages=53 -->
 Tableau n° 12 :   Évolution des encours des procédures publiques gérées par la Coface
 
-| encours M€ au 31.12 | encours M€ au 31.12 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
+| encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Encours d’assurance-crédit | 59 459 | 64 200 | 63 917 | 61 245 | 65 329 |  |
 |  |  |  |  |  |  |  | 75 047 |
@@ -1339,7 +1339,7 @@ Annexe n° 4 :  Programme 114 - évolution des encours des principales garanties
 <!-- tableau id=p059-t211 pages=59 -->
 Tableau n° 17 : Évolution relative à l’action n°4
 
-| encours M€ au 31.12 | encours M€ au 31.12 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
+| encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Encours d’assurance-crédit | 59 459 | 64 200 | 63 917 | 61 245 | 65 329 |  |
 |  |  |  |  |  |  |  | 75 047 |
@@ -1363,7 +1363,7 @@ Source : Direction générale du Trésor
 <!-- tableau id=p060-t216 pages=60-61 -->
 Annexe n° 5 :  Programme 114 - Indicateurs de performance
 
-| Indicateur | Indicateur | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Cible 2016 |
+| Indicateur | + | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Cible 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,81 | 2,83 | 2,80 | 2,83 | 2,71 | 3,04 | 2 - 4,5 |

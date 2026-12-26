@@ -3331,7 +3331,7 @@ B. Employeurs éligibles au CICE ;
 - dégressive pour les rémunérations égales ou supérieures à 2,5 Smic, et qui devient nulle à 3,5 Smic. Quelle que soit la forme de l’exonération, le montant de l’exonération est calculé chaque mois civil, pour chaque salarié, en fonction du nombre d’heures de travail rémunérées au cours du mois.
 
 <!-- tableau id=p100-t344 pages=100 -->
-| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
+| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | + | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2016, pour les employeurs pouvant bénéficier du CICE |
 | --- | --- | --- | --- |
 | Exonération de droit commun | Seuil d’exonération totale Seuil à partir duquel l’exonération devient dégressive Seuil à partir duquel l'exonération devient nulle | 1,4 Smic 1,4 Smic 3 Smic | 1,3 Smic 1,3 Smic 2 Smic |
 | › Employeurs de moins de 11 salariés | Seuil d’exonération totale et niveau de la franchise d’exonération Seuil à partir duquel l’exonération devient dégressive Seuil à partir duquel l'exonération devient nulle | 1,4 Smic 2 Smic 3 Smic | 1,4 Smic 1,6 Smic 2,3 Smic |

@@ -113,7 +113,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
+| Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Régimes sociaux et de retraite des transports terrestres |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 3.001.040.000 |  | 3.001.040.000 |  |
 | › Régimes de retraite et de sécurité sociale des marins |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 684.180.000 |  | 684.180.000 |  |
@@ -131,7 +131,7 @@ Récapitulation des crédits par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports |  |  |  |  |  |  |
 |  |  | 2.679.640.300 | 3.001.040.000 |  | 2.679.640.300 | 3.001.040.000 |  |
@@ -163,7 +163,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports |  |  |  |  |  |  |
 | › |  | 2.679.640.300 | 3.001.040.000 |  | 2.679.640.300 | 3.001.040.000 |  |
@@ -204,7 +204,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports |  |  |
 |  | terrestres | 93.880.285 |  |
@@ -218,7 +218,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t382 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports |  |  |
 |  | terrestres | 93.880.285 |  |
@@ -750,7 +750,7 @@ La dotation se décompose de la façon suivante :
 <!-- tableau id=p024-t244 pages=24 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 675.180.000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -763,7 +763,7 @@ Autorisations d’engagement
 <!-- tableau id=p024-t379 pages=24 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 675.180.000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -1287,7 +1287,7 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p037-t241 pages=37 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 822.000.000 | 822.000.000 | 684.180.000 | 684.180.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -1399,7 +1399,7 @@ Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif)
 <!-- tableau id=p039-t500 pages=39 -->
 Financements de l’État
 
-| En millions d’€ › Action du programme | En millions d’€ › Action du programme | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiemen | t |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| En millions d’€ › Action du programme | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiemen | t |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme Régime de retraite et de sécurité sociale des marins |  |  |  | 822 |  |  |  | 684 684 |  |  |
 | Action 1 : Pension de retraite des marins |  |  |  | 630 |  |  |  | 675 675 |  |  |
@@ -1515,7 +1515,7 @@ Action sanitaire et sociale des marins
 <!-- tableau id=p041-t573 pages=41 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Pensions de retraite des marins |  | 675.180.000 | 0 | \+9.140.518 | 684.320.518 |
 | Prévoyance des marins |  | 0 | 0 |  | 0 |
@@ -1600,7 +1600,7 @@ Totaux 806.240.000
 <!-- tableau id=p044-t454 pages=44 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
 |  | mines | 680.000.000 |  |
@@ -1645,7 +1645,7 @@ Totaux 699.331.551
 <!-- tableau id=p045-t384 pages=45 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
 |  | mines | 576.000.000 |  |

@@ -1991,7 +1991,7 @@ En 2019, la durée obtenue en contrepartie d’une activité ayant donné lieu �
 <!-- tableau id=p096-t575 pages=96 -->
 Tableau 2 ● Durée d’assurance validée en fonction de l’âge de départ en retraite (avec majoration de d d’assurance)
 
-| Trimestres | Trimestres | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019(p) | 2020(p) |
+| Trimestres | + | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019(p) | 2020(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hommes | Avant l'âge légal | 171 | 171 | 171 | 170 | 173 | 173 | 163 | 169 | 172 | 166 | 169 | 172 | 172 | 172 | 171 | 174 |
 | › | Entre l'âge légal et l'âge du taux plein | 157 | 159 | 159 | 158 | 159 | 160 | 158 | 160 | 160 | 162 | 160 | 155 | 159 | 159 | 155 | 159 |

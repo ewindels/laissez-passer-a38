@@ -2563,7 +2563,7 @@ Cette sous-action regroupe les subventions de fonctionnement versées aux associ
 <!-- tableau id=p073-t600 pages=73 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau Description | Niveau Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommat ion (3) | CP › Écart Consommation / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau Description | + | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommat ion (3) | CP › Écart Consommation / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions aux associations | 537 476 | 0 | 391 126 | -146 350 | 537 476 | 0 | 391 326 | -146 150 | Nombre d’associa tions bénéficiai res | 143 | 2 737 |
 |  | Total | 537 476 | 0 | 391 126 | -146 350 | 537 476 | 0 | 391 326 | -146 150 |  |  |  |
@@ -2601,7 +2601,7 @@ Cette sous-action comprend d’une part, les frais de pèlerinages des familles 
 <!-- tableau id=p074-t397 pages=74 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau Description | Niveau Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consom mation / Prévision s (4) = (3) - (1) -(2) | Unité d'œuvre | Volume | Ratio (en CP) |
+| Niveau Description | + | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consom mation / Prévision s (4) = (3) - (1) -(2) | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Indemnités, pécules et frais de voyages sur les tombes | 110 000 | 0 | 110 000 | - | 110 000 | 0 | 110 000 | - | Opérateur de l’État | 1 | 110 000 |
 |  | – dont allocations diverses | 3 000 | 0 | 3 000 | - | 3 000 | 0 | 3 000 | - | Opérateur de l’État | 1 | 3 000 |
@@ -2685,7 +2685,7 @@ Cette sous-action finance la subvention pour charge de service public allouée �
 <!-- tableau id=p076-t591 pages=76 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau Description | Niveau Description | AE › LFI (1) | AE › Prévi sion FDC/ ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévi sion FDC/ ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consomm ation / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau Description | + | AE › LFI (1) | AE › Prévi sion FDC/ ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévi sion FDC/ ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consomm ation / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Subventions de fonctionnement | 12 089 143 | 0 | 12 089 143 | - | 12 089 143 | 0 | 12 089 143 | - | Opérateur de l’État | 1 | 12 089 143 |
 | Activité | Subventions d’investissement | 0 | 0 | - | - | 0 | 0 | - | - | Opérateur de l’État | 1 |  |
@@ -2791,7 +2791,7 @@ L’action 7 comprend deux dispositifs principaux en faveur des rapatriés :
 <!-- tableau id=p079-t152 pages=79 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau Description | Niveau Description | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engageme nts hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consomma tion (3) | CP › Écart Consomma tion / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau Description | + | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Engageme nts hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) – (1) – (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consomma tion (3) | CP › Écart Consomma tion / Prévisions (4) = (3) – (1) – (2) | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Réparation rapatriés | 1 960 000 | 0 | 1 960 000 | - | 1 960 000 | 0 | 1 960 000 | - |  |  |  |
 | OB | Reconnaissance rapatriés | 17 200 000 | 0 | 15 000 000 | -2 200 000 | 17 200 000 | 0 | 15 000 000 | -2 200 000 | Nombre de rentes | 5727 | 2 619 |

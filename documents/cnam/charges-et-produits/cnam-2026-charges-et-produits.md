@@ -6478,7 +6478,7 @@ Ces travaux ont ainsi mis en évidence l’ampleur des risques de fraudes et les
 <!-- tableau id=p213-t086 pages=213 -->
 Tableau 26 : Résultats du premier cycle d’évaluation de la fraude portant sur 2018-2019
 
-| Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % › Montant | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % | Fourchette haute › Montant | Fourchette haute › % |
+| Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | + | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % › Montant | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % | Fourchette haute › Montant | Fourchette haute › % |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 166 M€ |  | 234 M€ | 6,8% |
 |  |  | 286 M€ |  | 393 M€ | 6,9 % |

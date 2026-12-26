@@ -4090,7 +4090,7 @@ L’amélioration du service rendu et de sa perception par les usagers constitue
 ###### Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
 <!-- tableau id=p100-t199 pages=100 -->
-| Les délais de traitement | Les délais de traitement | 2013 | 2014 | 2015 | 2016 |
+| Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) | 6,5 | 6,6 | 6,7 | 6,5 |
 |  | de 90% des feuilles de soins électroniques |  |  |  |  |

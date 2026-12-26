@@ -2117,7 +2117,7 @@ Tableau - SLS : total des revenus annuels à partir duquel il s’applique (prov
 <!-- tableau id=p097-t431 pages=97 -->
 Tableau - Total des revenus annuels à partir duquel le SLS est dû (Paris et communes limitrophes)
 
-| Personnes logées | Personnes logées | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLAI | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLUS | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLS |
+| Personnes logées | + | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLAI | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLUS | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLS |
 | --- | --- | --- | --- | --- |
 | 1 | 1 personne seule | 17 194 € | 31 252 € | 40 628 € |
 | 2 | 2 personnes | 28 026 € | 46 710 € | 60 723 € |

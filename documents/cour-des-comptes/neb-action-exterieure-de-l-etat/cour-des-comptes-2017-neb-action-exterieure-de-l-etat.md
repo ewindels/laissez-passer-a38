@@ -1162,7 +1162,7 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 <!-- tableau id=p067-t211 pages=67 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 899,4 | 1 903,0 | 715,4 | 715,4 | 387,3 | 387,3 | 3 002,1 | 3 005,7 |
 | LFR | Ouverture | 0,013 | 0,013 |  |  |  |  |  |  |
@@ -1215,7 +1215,7 @@ Source : MEAE, Chorus présentation Cour.
 <!-- tableau id=p068-t331 pages=68 -->
 \3. Exécution par action et sous-action en hors titre 2
 
-| (HT2) M€ | (HT2) M€ | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Evolution › AE | Evolution › CP |
+| (HT2) M€ | + | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 105 |  | 1 287,23 | 1 244,0 | 1 147,72 | 1 147,04 | -10,8% | -7,8% |
 | Action 1 | Coord. de l’action diplo. | 25,25 | 22,13 | 19,4 | 21,68 | -23,0% | -2,0% |
@@ -1248,7 +1248,7 @@ Source : MEAE.
 <!-- tableau id=p069-t199 pages=69 -->
 \4. Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. | Gestion 2017 › Crédits disponibles | Gestion 2017 › Crédits consommés | Gestion 2017 › Conso./crédits disp. |
+| M€ | + | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. | Gestion 2017 › Crédits disponibles | Gestion 2017 › Crédits consommés | Gestion 2017 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1 462,28 | 1 439,86 | 98,47 % | 1 811,55 | 1 789,63 | 98,79% |
 | P.105 |  |  |  |  |  |  |  |

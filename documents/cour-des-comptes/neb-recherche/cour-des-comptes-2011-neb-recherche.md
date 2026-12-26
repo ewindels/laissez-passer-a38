@@ -272,7 +272,7 @@ La mission est structurée dans une logique de responsables de programmes : deux
 <!-- tableau id=p015-t271 pages=15 -->
 Architecture de la MIRES
 
-| Programmes | Programmes | Responsable de programme | Dépenses nettes 2011 en M€ | Part dans la mission |
+| Programmes | + | Responsable de programme | Dépenses nettes 2011 en M€ | Part dans la mission |
 | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire | DGESIP7/MESR | 12 366 | 49% |
 | 231 | Vie étudiante | DGESIP/MESR | 2 177 | 9% |

@@ -175,7 +175,7 @@ Le tableau suivant présente l’évolution des crédits prévue par le présent
 <!-- tableau id=p011-t082 pages=11 -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (PLF 2009)
 
-| Mission/Programme | Mission/Programme |  |  | 2009 | 2009 | 2010 | 2010 | Évolution 2010/2009 en % | 2011 | 2011 | Évolution 2011/2010 en % | Évolution 2011/2010 en % |
+| Mission/Programme | + |  |  | 2009 | 2009 | 2010 | 2010 | Évolution 2010/2009 en % | 2011 | 2011 | Évolution 2011/2010 en % | Évolution 2011/2010 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherche et enseignement supérieur |  | AE |  | 24 561 449 875 |  | 25 448 929 926 |  | 3,61 | 26 267 184 638 |  | 3,22 |  |
 | › |  | CP |  | 24 155 324 451 |  | 249 63 567 727 |  | 3,35 | 25 866 770 124 |  | 3,62 |  |

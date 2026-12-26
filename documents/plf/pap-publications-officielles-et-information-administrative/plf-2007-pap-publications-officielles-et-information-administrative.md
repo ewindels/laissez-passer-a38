@@ -148,7 +148,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p008-t388 pages=8 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2006 | 2007 | Différence entre 2006 et 2007 |
+| Numéro des lignes et désignation des recettes | + | 2006 | 2007 | Différence entre 2006 et 2007 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation 9800 Dotations aux amortissements |  | 11 605 760 | 18 238 296 | \+6 632 536 |
 | 9300 | Diminution de stocks constatée en fin de gestion |  |  |  |
@@ -297,7 +297,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p013-t187 pages=13 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Accès au droit, publications officielles | 11 490 358 | 7 420 000 |  | 12 250 358 | 14 145 000 |  |
 | 621 | et annonces légales |  |  |  |  |  |  |
@@ -402,7 +402,7 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 <!-- tableau id=p019-t255 pages=19 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 269 277 | 350 000 | 58 619 277 |  |
 | 02 | Diffusion des données | 46 457 065 | 5 820 000 | 52 277 065 |  |
@@ -415,7 +415,7 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 <!-- tableau id=p019-t435 pages=19 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 269 277 | 4 559 000 | 62 828 277 |  |
 | 02 | Diffusion des données | 46 457 065 | 5 196 000 | 51 653 065 |  |
@@ -606,7 +606,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 619 277 | 62 828 277 |
 | 02 | Diffusion des données | 52 277 065 | 51 653 065 |
@@ -832,7 +832,7 @@ Précisions méthodologiques :
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 10 140 367 | 48 478 910 | 58 619 277 | 10 140 367 | 52 687 910 | 62 828 277 |
 | 02 | Diffusion des données | 16 161 634 | 36 115 431 | 52 277 065 | 16 161 634 | 35 491 431 | 51 653 065 |
@@ -928,7 +928,7 @@ Les dépenses de personnel en 2007 par action se répartissent de la façon suiv
 <!-- tableau id=p034-t346 pages=34 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Intégration et édition des données | 163 |
 | 02 | Diffusion des données | 257 |
@@ -1247,7 +1247,7 @@ La Documentation française confirmera sa position d’éditeur et diffuseur pub
 <!-- tableau id=p043-t255 pages=43 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 31 039 200 | 1 200 000 | 32 239 200 |  |
 | 02 | Renseignement administratif (nouveau) | 12 241 000 |  | 12 241 000 |  |
@@ -1260,7 +1260,7 @@ La Documentation française confirmera sa position d’éditeur et diffuseur pub
 <!-- tableau id=p043-t443 pages=43 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 31 039 200 | 1 200 000 | 32 239 200 |  |
 | 02 | Renseignement administratif (nouveau) | 12 241 000 |  | 12 241 000 |  |
@@ -1416,7 +1416,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p048-t236 pages=48 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 32 239 200 | 32 239 200 |
 | 02 | Renseignement administratif (nouveau) | 12 241 000 | 12 241 000 |
@@ -1607,7 +1607,7 @@ L’indicateur relatif au résultat annuel d’exploitation du compte de commerc
 <!-- tableau id=p056-t221 pages=56 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 14 939 200 | 17 300 00 | 0 32 239 200 | 14 939 200 | 17 300 000 | 32 239 200 |
 | 02 | Renseignement administratif | 2 491 000 | 9 750 00 | 0 12 241 000 | 2 491 000 | 9 750 000 | 12 241 000 |
@@ -1683,7 +1683,7 @@ Les dépenses de personnel en 2007 par action se répartissent de la façon suiv
 <!-- tableau id=p058-t137 pages=58 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Edition, diffusion, documentation (nouveau) | 286 |
 | 02 | Renseignement administratif (nouveau) | 49 |

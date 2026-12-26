@@ -163,7 +163,7 @@ Le rattachement ministériel de la mission a évolué de manière significative 
 <!-- tableau id=p011-t234 pages=11 -->
 1°) Tableaux synthétiques de l’exécution des crédits de la mission en AE et en CP
 
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 219 | Sport | 205 073 565 | 234 912 278 | 222 551 070 |
 | 163 | Jeunesse et vie associative | 213 515 072 | 215 614 971 | 214 406 556 |
@@ -173,7 +173,7 @@ Le rattachement ministériel de la mission a évolué de manière significative 
 <!-- /tableau -->
 
 <!-- tableau id=p011-t415 pages=11 -->
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en € › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 219 | Sport | 216 565 118 | 239 655 783 | 234 897 759 |
 | 163 | Jeunesse et vie associative | 213 499 268 | 215 336 167 | 213 371 215 |
@@ -595,7 +595,7 @@ jeunesse et de la vie associative, soit ces dispositifs sont correctement rattac
 <!-- tableau id=p031-t258 pages=31 -->
 Les dépenses fiscales les plus significatives sur impôts d’État figurent dans le tableau ci-dessous :
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage actualisé pour 2010 (En millions d’euros) |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage actualisé pour 2010 (En millions d’euros) |
 | --- | --- | --- |
 | 110201 | Réduction d’impôt sur le revenu (IR) au titre des dons | 1 000 |
 | 210309 | Réduction d’impôt sur le revenu (IR) et impôt sur les sociétés (IS) au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général | 410 |
@@ -941,7 +941,7 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Tableau 2 - programmation et exécut
 <!-- tableau id=p046-t186 pages=46 -->
 Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de concours) - Autorisations d'engagement en €
 
-| AE en € | AE en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
+| AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 0 46 053 568 20 583 400 129 275 839 0 | 0 28 857 733 18 824 813 135 709 023 0 | 0 55 841 535 14 729 344 175 302 801 0 | 0 57 753 763 22 928 986 158 807 667 0 | 51 670 487 90 608 085 80 268 895 | 0 5 616 919 12,2% 70 024 685 340,2% -49 006 944 -37,9% 0 |
 | › 163 | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 0 9 292 433 0 116 141 494 0 | 0 9 180 600 0 117 306 912 0 | 0 7 704 893 0 136 162 229 0 | 0 30 373 833 0 145 259 505 0 | 0 76 485 195 0 137 921 157 0 | 0 67 192 762 723,1% 0 21 779 663 18,8% 0 |
@@ -954,7 +954,7 @@ Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de conco
 <!-- tableau id=p047-t174 pages=47 -->
 46 COUR DES COMPTES Tableau 4 – Exécution des crédits de 2007 à 2011 en CP  (y compris fonds de concours).
 
-| CP en € | CP en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
+| CP en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 0 34 885 262 40 812 111 127 681 262 0 | 0 46 741 239 18 662 535 135 311 134 0 | 0 49 282 820 22 066 138 175 319 358 0 | 0 59 906 076 24 902 758 158 739 727 0 | 0 68 393 615 26 210 451 140 293 693 0 | 0 33 508 353 96,1% -14 601 660 -35,8% 12 612 431 9,9% 0 |
 | › 163 | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 0 8 897 693 0 117 357 414 0 | 0 8 947 849 0 119 029 145 0 | 0 7 470 977 106 638 137 341 845 0 | 0 30 688 311 14 096 145 565 214 0 | 75 088 809 0 138 282 406 | 0 66 191 116 743,9% 0 20 924 992 17,8% 0 |

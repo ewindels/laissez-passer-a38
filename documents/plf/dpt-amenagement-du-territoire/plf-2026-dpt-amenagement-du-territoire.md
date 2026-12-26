@@ -388,7 +388,7 @@ OBJECTIF DPT-2748 : Promouvoir la planification , la connaissance et le dévelop
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p019-t213 pages=19-21 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) Bénéficiaires 2024 : 12069 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2003 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 199 terdecies-0 A VI | 17 | 9 | - |
 | 730214 | Taux de 10% pour les services d'aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du code du travail Bénéficiaires 2024 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1999 - Dernière modification : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-i | 78 | 84 | 94 |

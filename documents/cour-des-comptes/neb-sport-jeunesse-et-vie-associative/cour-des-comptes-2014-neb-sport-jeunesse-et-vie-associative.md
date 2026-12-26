@@ -43,7 +43,7 @@ ____________________________________________
 <!-- tableau id=p002-t389 pages=2 -->
 Programme 411 – Projets innovants en faveur de la jeunesse
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 0,54 Md€ 0,55 Md€ | 0,45 Md€ 0,46 Md€ | 0,45 Md€ 0,45 Md€ |
 <!-- /tableau -->

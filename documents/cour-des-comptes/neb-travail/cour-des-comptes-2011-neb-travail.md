@@ -200,7 +200,7 @@ Partagée quelques années entre deux ministres, la gouvernance du programme a p
 <!-- tableau id=p014-t299 pages=14 -->
 Aperçu général de l'exécution 2011
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | 102 | Accès et retour à l'emploi | 6 864,03 | 7 155,35 | 6 746,71 |
 | 103 | Accompagnement des mutations économiques | 4 493,14 | 4 807,79 | 4 584,55 |
@@ -212,7 +212,7 @@ Aperçu général de l'exécution 2011
 <!-- /tableau -->
 
 <!-- tableau id=p014-t501 pages=14 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes |
+| Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | (b) |
 | 10 2 | Accès et retour à l'emploi | 6 199,15 | 6 477,44 | 6 321,47 |

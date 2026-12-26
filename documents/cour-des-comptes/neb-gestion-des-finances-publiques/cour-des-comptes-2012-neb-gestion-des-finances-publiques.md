@@ -538,7 +538,7 @@ Deux abondements de crédits sont intervenus en décret d’avance sur le titre 
 <!-- tableau id=p021-t488 pages=21-22 -->
 Exécution 2012 du titre 2
 
-| CP en M€ | CP en M€ | Prog 156 | Prog 221 | Prog 218 | Prog 302 | Total mission |
+| CP en M€ | + | Prog 156 | Prog 221 | Prog 218 | Prog 302 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI2012 | CAS Pensions | 2 120,8 | 14,9 | 108,2 | 321,9 | 2 565,8 |
 | › | Hors CAS | 4 945,3 | 82,0 | 320,8 | 785,4 | 6 133,5 |

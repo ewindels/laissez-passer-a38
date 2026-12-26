@@ -257,7 +257,7 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- tableau id=p017-t254 pages=17 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes | 30 000 000 | 30 000 000 |
 | Total des AE prévues en LFI |  | 30 000 000 | 30 000 000 |
@@ -272,7 +272,7 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- tableau id=p017-t439 pages=17 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes | 30 000 000 | 30 000 000 |
 | Total des CP prévus en LFI |  | 30 000 000 | 30 000 000 |
@@ -358,7 +358,7 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- tableau id=p021-t254 pages=21 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 0 | 0 |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 0 | 0 |
@@ -374,7 +374,7 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- tableau id=p021-t468 pages=21 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) | 0 | 0 |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 0 | 0 |

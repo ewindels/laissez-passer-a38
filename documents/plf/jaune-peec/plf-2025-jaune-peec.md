@@ -201,7 +201,7 @@ La convention quinquennale du 16 janvier 2018 entre l’État et Action Logement
 <!-- tableau id=p008-t657 pages=8-9 -->
 a. Ressources 2018-2022
 
-| Ressources PEEC (en M€)5 | Ressources PEEC (en M€)5 | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
+| Ressources PEEC (en M€)5 | + | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contribution nette des entreprises | 1 698 | 1 742 | 1 572 | 1 483 | 1 537 | 8 031 |
 |  | Encaissement collecte en subvention | 1 489 | 1 519 | 1 340 | 1 300 | 1 353 | 7 001 |
@@ -316,7 +316,7 @@ Source : Action Logement (bilan d’exécution 2018-2022). Données exprimées e
 <!-- tableau id=p011-t534 pages=11 -->
 Le tableau suivant présente les engagements résiduels issus du PIV (2019-2022) ayant été constatés en 2023
 
-| Montants en M€ | Montants en M€ | Réalisé 2023 |
+| Montants en M€ | + | Réalisé 2023 |
 | --- | --- | --- |
 |  | AFL | 200 |
 | › PIV Personnes morales | DROM | 66 |
@@ -392,7 +392,7 @@ Aides aux personnes physiques :
 <!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
-| Montants en M€ | Montants en M€ | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
+| Montants en M€ | + | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ANRU Subventions | 324 | 400 | 400 | 530 | 546 |  |
 |  | ANRU prêts | 350 | 450 | 280 | 260 | 260 | 3 800 |
@@ -469,7 +469,7 @@ En 2023, Action Logement a également émis 2,2Md€ d’émissions obligataires
 Le niveau d’emplois de l’exercice 2023 est en baisse par rapport à 2022, passant de 6,3Md€ à 3,4Md€ en 2023. Cette baisse des engagements s’explique par l’arrêt du PIV fin 2022, qui avait abondé de 9Md€ les emplois de la PEEC entre 2020 et 2022. Le niveau d’engagement de 2023 est cohérent avec les objectifs de la convention quinquennale 2023-2027, atteignant 106% des enveloppes prévues dans le cadre de la CQ.
 
 <!-- tableau id=p016-t254 pages=16 -->
-| Montants en M€ | Montants en M€ | 2023 | Objectif (CQ) | Atteinte |
+| Montants en M€ | + | 2023 | Objectif (CQ) | Atteinte |
 | --- | --- | --- | --- | --- |
 |  | ANRU Subventions | 324 | 324 | 100% |
 |  | ANRU prêts | 350 | 350 | 100% |

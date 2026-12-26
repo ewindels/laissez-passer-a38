@@ -3270,7 +3270,7 @@ ___
 <!-- entete-page: — — 135 -->
 
 <!-- tableau id=p135-t082 pages=135 -->
-| Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
+| Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
 | --- | --- | --- | --- | --- |
 | ___ |  | ___ | ___ | ___ |
 |  |  | 2° Les cinq derniers alinéas sont remplacés par des II à IX ainsi rédigés : |  |  |

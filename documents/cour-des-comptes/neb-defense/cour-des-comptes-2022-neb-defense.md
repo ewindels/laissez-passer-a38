@@ -942,7 +942,7 @@ Comme chaque année, les autorisations d’engagement affectées et non engagée
 <!-- tableau id=p042-t212 pages=42 -->
 Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
 
-| Programmes d’armement | Programmes d’armement | AE affectées et non engagées au 31/12/2021 › (en M€) |
+| Programmes d’armement | + | AE affectées et non engagées au 31/12/2021 › (en M€) |
 | --- | --- | --- |
 |  | SNLE 3G | 1 096 |
 |  | HIL | 1 034 |
@@ -1519,7 +1519,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 <!-- tableau id=p065-t119 pages=65 -->
 Tableau n° 15 :  effort de défense90 et répercussion sur les crédits du PIB
 
-| Répercussion sur les crédits et l’effort de défense | Répercussion sur les crédits et l’effort de défense | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| Répercussion sur les crédits et l’effort de défense | + | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Crédits LPM (structure courante) - Md€ | 35,9 | 37,5 | 39,2 | 40,9 | 43,9 | 46,9 | 50,0 |
 | › Effort de défense - | Marches annuelles - Md€ |  | 1,6 | 1,7 | 1,7 | 3,0 | 3,0 | 3,0 |

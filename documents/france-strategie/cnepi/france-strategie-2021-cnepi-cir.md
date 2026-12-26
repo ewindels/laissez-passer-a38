@@ -1654,7 +1654,7 @@ Sur la période 2000-2016, le poids des groupes étrangers dans la R & D des ent
 <!-- tableau id=p067-t476 pages=67 -->
 Tableau 4 – Évolution de la structure de la DIRDE réalisée en France
 
-| Année | Année | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+| Année | + | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | DIRDE (Mds €) | 18,0 | 17,9 | 19,8 | 19,2 | 19,6 | 21,3 | 22,6 | 24,0 | 24,8 | 26,1 | 27,2 | 29,1 | 29,7 | 30,5 | 31,4 | 32,2 |
 | I d f | ndépen-antes (%) | 9,5 | 8,2 | 12,9 | 11,4 | 10,5 | 11,0 | 8,7 | 9,3 | 8,1 | 8,6 | 8,1 | 6,7 | 7,0 | 6,8 | 6,1 | 6,6 |
@@ -1855,7 +1855,7 @@ Tableau 6 – Destination de la DERD vers les entreprises situées à l’étran
 <!-- tableau id=p075-t296 pages=75 -->
 en 2016 (milliards d’euros)
 
-| DERD | DERD |  | Groupes français | % | Groupes étrangers | % | Groupes européens | dont % | Groupes États-Unis + Canada | % | Ensemble | % |
+| DERD | + |  | Groupes français | % | Groupes étrangers | % | Groupes européens | dont % | Groupes États-Unis + Canada | % | Ensemble | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vers l’UE |  | Hors groupe | 0,570 | 16 | 0,136 | 27 | 0,113 | 31 | 0,020 | 16 | 0,706 | 17 |
 | › |  | Intra Groupe | 1,877 | 52 | 0,172 | 34 | 0,146 | 40 | 0,026 | 20 | 2,049 | 50 |

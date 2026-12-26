@@ -236,7 +236,7 @@ Sur le programme - Gendarmerie nationale, les CP consommés ont dépassé de 2,2
 <!-- tableau id=p010-t259 pages=10 -->
 Evolution des dépenses exécutées en 20124
 
-| En M€ | En M€ | Programme 176 › AE | Programme 176 › CP | Programme 152 › AE | Programme 152 › CP | Mission › AE | Mission › CP |
+| En M€ | + | Programme 176 › AE | Programme 176 › CP | Programme 152 › AE | Programme 152 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Titre 2 | 8 076,7 | 8 076,7 | 6 435,6 | 6 435,6 | 14 512,3 | 14 512,3 |
 |  | Hors titre 2 | 1 044,1 | 1 009,5 | 1 306,1 | 1 285,0 | 2 350,2 | 2 294,5 |
@@ -396,7 +396,7 @@ En fin d’exercice, il ne restait quasiment plus aucun crédit de titre 2 en r�
 <!-- tableau id=p016-t185 pages=16 -->
 Emploi des crédits de la réserve de précaution en 2012
 
-| En € | En € | Réserve en fin d’année › Titre 2 | Réserve en fin d’année › Hors titre 2 | Emplois | Emplois › Titre 2 | Emplois › Hors titre 2 |
+| En € | + | Réserve en fin d’année › Titre 2 | Réserve en fin d’année › Hors titre 2 | Emplois | Emplois › Titre 2 | Emplois › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Police nationale | AE | 65 348 | 7 008 906 |  | 99,84% | 89,77% |
 | › | CP | 65 348 | 14 108 906 |  | 99,84% | 78,16% |
@@ -811,7 +811,7 @@ Pour expliquer ses difficultés de prévision des coûts moyens des emplois, la 
 <!-- tableau id=p030-t404 pages=30 -->
 Dépenses sur les titres 3 et 5
 
-| En Md€ | En Md€ | Mission › AE | Mission › CP |
+| En Md€ | + | Mission › AE | Mission › CP |
 | --- | --- | --- | --- |
 | 2011 | Titre 3 | 2 115,93 | 1 888,57 |
 | › | Titre 5 | 214,42 | 385,48 |
@@ -941,7 +941,7 @@ Consommation des crédits prévus par la LOPPSI pour la modernisation
 <!-- tableau id=p034-t506 pages=34 -->
 des forces de sécurité au titre du programme 176
 
-| en M€ | en M€ | LFI 2012 › AE | LFI 2012 › CP | Total 2012 › AE | Total 2012 › CP |
+| en M€ | + | LFI 2012 › AE | LFI 2012 › CP | Total 2012 › AE | Total 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
 | Modernisation technologique |  | 52,99 | 36,78 | 17,46 | 26,23 |
 | › dont | Modernisation des centres d'information et de commandement, radiolocalisation des véhicules |  |  | 0,13 | 0,91 |
@@ -973,7 +973,7 @@ Consommation des crédits prévus par la LOPPSI pour la modernisation
 des forces de sécurité au titre du programme 152
 
 <!-- tableau id=p035-t544 pages=35 -->
-| en M€ | en M€ | LFI 2012 › AE | LFI 2012 › CP | AE | TOTAL 2012 | TOTAL 2012 › CP |
+| en M€ | + | LFI 2012 › AE | LFI 2012 › CP | AE | TOTAL 2012 | TOTAL 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Saut technologique et sécurité des militaires |  | 3,10 | 15,12 |  | 3,10 | 9,67 |
 | dont | Dispositifs de lecture automatisée des plaques d'immatriculation, moyens radio, solutions d'analyse des téléphones cellulaires, moyens de stockage de données numériques | 0,00 | 7,60 |  | 0,00 | 4,22 |

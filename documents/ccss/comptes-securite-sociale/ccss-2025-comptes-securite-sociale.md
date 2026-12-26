@@ -10005,7 +10005,7 @@ Encadré 1 ● Les soldes de trésorerie utilisés par l’ACOSS Plusieurs notio
 <!-- tableau id=p221-t085 pages=221 -->
 Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2016 (besoin de financement du seul régime général)
 
-| 2016 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
+| 2016 | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde net moyen de trésorerie | -19,9 Md€ | -19,1 Md€ | -18,2 Md€ | -18,9 Md€ | -42,5 Md€ | -31,9 Md€ | -23,8 Md€ | -2,2 Md€ | -1,4 Md€ | -18,3 Md€ |
 | › Point haut annuel net | -11,5 Md€ | -7,3 Md€ | -4,5 Md€ | -9,0 Md€ | -11,6 Md€ | -30 Md€ | -8,6 Md€ | \+12,3Md€ | \+14,2 Md€ | \+2,9 Md€ |

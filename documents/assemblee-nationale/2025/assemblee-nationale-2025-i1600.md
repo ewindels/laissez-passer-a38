@@ -393,7 +393,7 @@ En ce qui concerne plus spécifiquement les écoles rurales, les études de la D
 <!-- tableau id=p021-t087 pages=21 -->
 ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE SELON LES ZONES GÉOGRAPHIQUES
 
-| Enseignement public | Enseignement public | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Enseignement public | + | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau préélémentaire | Éducation prioritaire | 23,1 | 22,9 | 22,8 | 22,4 | 21,3 | 19,9 | 19,3 | 18,7 |
 | › | Public rural hors éducation prioritaire | 23,4 | 23,1 | 23,0 | 22,8 | 22,1 | 22,0 | 21,8 | 21,7 |

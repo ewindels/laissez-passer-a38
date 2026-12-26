@@ -320,7 +320,7 @@ Chaque rubrique est divisée en enveloppes thématiques détaillant les grands d
 <!-- tableau id=p013-t137 pages=13 -->
 Comparaison de l’accord du Conseil européen du 21 juillet 2020 au CFP 2014-2020 en crédits d’engagement
 
-| En M€courants | En M€courants | CFP 2014-2020 (UE27) | CFP 2021-2027 | Ecart (%) |
+| En M€courants | + | CFP 2014-2020 (UE27) | CFP 2021-2027 | Ecart (%) |
 | --- | --- | --- | --- | --- |
 | 1. Marché unique, innovation et digital |  | 114 511 | 149 512 | 31% |
 |  | 1. Recherche et innovation | 69 576 93 140 34% 31 301 32 978 5% 4 989 6 604 32% 11 286 15 152 34% - 2 642 1 639 |  |  |
@@ -939,7 +939,7 @@ Part de la contribution française dans les recettes fiscales nettes
 <!-- tableau id=p035-t501 pages=35 -->
 8,5% 7,7% 7,5% 7,3% 7,6% 8,4% 7,9%
 
-| en M€ | en M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (LFI) | 2021 (PLF) |
+| en M€ | + | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (LFI) | 2021 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  |  |  |  |  |  |  |  |
 | › | Ancien périmètre (… - 2009) | 22 768 | 21 878 | 20 466 | 21 662 | 23 128 | 23 304 | 28 456 |

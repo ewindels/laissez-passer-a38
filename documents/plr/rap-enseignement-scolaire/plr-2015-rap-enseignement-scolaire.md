@@ -12777,7 +12777,7 @@ En application des dispositions de la loi n°2005-102 du 11 février 2005 pour l
 Le ministère en charge de l’agriculture constate, pour l’année 2015, une augmentation de 15,5 % du nombre de projets personnalisés de scolarisation (PPS) pour les élèves en situation de handicap scolarisés dans les établissements d’enseignement agricole, par rapport à l’année précédente. Il faut noter que la mise en œuvre de ces plans est décidée, non par les établissements ni les services du ministère mais par les maisons départementales pour les personnes handicapées (MDPH). C’est ainsi que les crédits consommés sur cette ligne ont financé des mesures en faveur des élèves handicapés à hauteur de 5,02 M€.
 
 <!-- tableau id=p333-t425 pages=333 -->
-| 143-03-02 Fonds social lycéen | 143-03-02 Fonds social lycéen | Nombre de bénéficiaires | AVS (en ETPt) | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à des situations sociales difficiles que |
+| 143-03-02 Fonds social lycéen | + | Nombre de bénéficiaires | AVS (en ETPt) | Total en euros | Observations › Le fonds social lycéen est destiné à faire face à des situations sociales difficiles que |
 | --- | --- | --- | --- | --- | --- |
 | FSL |  | 1 485 |  | 245 767 | peuvent connaître les lycéens et leur famille pour assumer les dépenses de scolarité et de vie scolaire. |
 | Handicap | Matériel pédagogique | 154 |  | 11 523 | Le matériel pédagogique est destiné aux élèves recensés pour lesquels il y a eu une notification de la MDPH (aide technique). |

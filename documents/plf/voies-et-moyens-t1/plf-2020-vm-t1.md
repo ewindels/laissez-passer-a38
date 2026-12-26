@@ -4547,7 +4547,7 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- tableau id=p130-t245 pages=130-134 -->
 (recettes nettes en milliers d'euros)
 
-| Loi fixant le plafonnement Taxe et bénéficiaire | Loi fixant le plafonnement Taxe et bénéficiaire | Produit | 2019 Plafond | Reverse-ment | Produit | 2020 Plafond | Reverse-ment |
+| Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2019 Plafond | Reverse-ment | Produit | 2020 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2012 |  | 2 520 753 | 2 006 248 | 550 912 | 2 277 075 | 1 890 448 | 429 934 |
 | 14 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale | 9 INPES - Institut national de prévention et d'éducation pour la santé | 5 000 | 5 000 |  | 5 000 | 5 000 |  |

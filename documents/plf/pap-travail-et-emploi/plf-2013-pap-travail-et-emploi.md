@@ -267,7 +267,7 @@ Indicateur 111-4.1 : Part des entreprises et des salariés concernés par une n�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p012-t244 pages=12 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 | Accès et retour à l’emploi | 5 421 987 408 | 7 810 670 627 | 45 824 650 | 5 373 475 753 | 5 703 586 880 | 45 824 650 |
 | › 01 | Amélioration de l’efficacité du service public de l’emploi | 2 469 147 418 | 2 589 300 000 |  | 2 474 147 418 | 2 598 300 000 |  |
@@ -938,7 +938,7 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDE / DGEFP p
 <!-- tableau id=p029-t254 pages=29 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 468 574 359 | 1 120 725 641 | 2 589 300 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 1 574 359 | 1 066 725 641 | 1 068 300 000 |  |
@@ -954,7 +954,7 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDE / DGEFP p
 <!-- tableau id=p029-t499 pages=29 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 468 574 359 | 1 129 725 641 | 2 598 300 000 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 1 574 359 | 1 066 725 641 | 1 068 300 000 |  |
@@ -975,7 +975,7 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDE / DGEFP p
 <!-- tableau id=p030-t255 pages=30 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 361 570 000 | 1 107 577 418 | 2 469 147 418 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 1 570 000 | 1 050 163 132 | 1 051 733 132 |  |
@@ -991,7 +991,7 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDE / DGEFP p
 <!-- tableau id=p030-t499 pages=30 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 1 361 570 000 | 1 112 577 418 | 2 474 147 418 |  |
 | › 01-01 | Indemnisation des demandeurs d’emploi | 1 570 000 | 1 050 163 132 | 1 051 733 132 |  |
@@ -1039,7 +1039,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p032-t398 pages=32-33 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110227 | Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité | 3 105 | 2 860 | 2 460 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1095,7 +1095,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p034-t221 pages=34 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi |  | 2 589 300 000 | 2 589 300 000 |  | 2 598 300 000 | 2 598 300 000 |
 | › 01-01 | Indemnisation des demandeurs d’emploi |  | 1 068 300 000 | 1 068 300 000 |  | 1 068 300 000 | 1 068 300 000 |
@@ -2913,7 +2913,7 @@ Source des données : Les données sont issues du système d’information ASP �
 <!-- tableau id=p086-t254 pages=86 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 13 084 000 | 319 331 791 | 332 415 791 | 9 595 521 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines | 12 594 000 | 30 000 000 | 42 594 000 |  |
@@ -2935,7 +2935,7 @@ Source des données : Les données sont issues du système d’information ASP �
 <!-- tableau id=p087-t254 pages=87 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 13 084 000 | 355 158 761 | 368 242 761 | 9 595 521 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines | 12 594 000 | 65 000 000 | 77 594 000 |  |
@@ -2959,7 +2959,7 @@ Source des données : Les données sont issues du système d’information ASP �
 <!-- tableau id=p088-t255 pages=88 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 541 000 | 324 903 411 | 325 444 411 | 11 140 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 57 501 000 | 57 501 000 |  |
@@ -2981,7 +2981,7 @@ Source des données : Les données sont issues du système d’information ASP �
 <!-- tableau id=p089-t254 pages=89 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 541 000 | 384 403 411 | 384 944 411 | 11 140 000 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 117 001 000 | 117 001 000 |  |
@@ -3032,7 +3032,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p091-t342 pages=91-93 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (17)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois | 1 900 | 2 000 | 2 100 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3151,7 +3151,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (17)
 <!-- tableau id=p094-t221 pages=94 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi |  | 332 415 791 | 332 415 791 |  | 368 242 761 | 368 242 761 |
 | › 01-01 | Anticipation des mutations et gestion active des ressources humaines |  | 42 594 000 | 42 594 000 |  | 77 594 000 | 77 594 000 |
@@ -4319,7 +4319,7 @@ Le programme a pour objectif l’amélioration des conditions d’emploi et de t
 Les questions de conditions de travail et de santé au travail seront, elles aussi, au cœur des priorités pour l’année 2013, dans le cadre du déploiement du deuxième Plan de santé au travail (2010-2014), mais aussi avec la poursuite de la politique de prévention de la pénibilité. L’année 2013 sera ainsi marquée par le déploiement du Fonds national de soutien relatif à la pénibilité, cofinancé entre l’Etat et la branche des accidents du travail et des maladies professionnelles, avec 5 M€ de participation de  l’Etat, comme en 2012. En 2013, la mise en œuvre de la réforme de la médecine du travail constituera un autre volet des actions en faveur de la santé au travail avec notamment les nouvelles règles en matière d’agrément et de contractualisation avec les services de santé au travail. Enfin, la lutte contre le travail illégal, qui s’inscrit dans le cadre plus général de la lutte contre la fraude, demeurera une priorité pour 2013. Elle nécessite une intervention forte des services de contrôle, coordonnés au sein d’une nouvelle organisation territoriale avec de multiples échanges avec les partenaires sociaux.
 
 <!-- tableau id=p125-t302 pages=125 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |
 | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | Orienter l’activité de contrôle des services d’inspection du travail sur des priorités de la politique du travail |  |  |
 | › INDICATEUR 1.1 |  | Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail |  |  |
@@ -4588,7 +4588,7 @@ Cet indicateur mesure le nombre de PV pour travail illégal rapporté au nombre 
 <!-- tableau id=p132-t254 pages=132 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 030 000 | 6 560 000 | 26 590 000 |  |
 | 02 | Qualité et effectivité du droit | 36 689 000 | 8 340 000 | 45 029 000 |  |
@@ -4603,7 +4603,7 @@ Cet indicateur mesure le nombre de PV pour travail illégal rapporté au nombre 
 <!-- tableau id=p132-t438 pages=132 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 030 000 | 7 208 265 | 27 238 265 |  |
 | 02 | Qualité et effectivité du droit | 10 680 000 | 8 470 000 | 19 150 000 |  |
@@ -4623,7 +4623,7 @@ Cet indicateur mesure le nombre de PV pour travail illégal rapporté au nombre 
 <!-- tableau id=p133-t255 pages=133 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 500 000 | 7 963 000 | 28 463 000 |  |
 | 02 | Qualité et effectivité du droit | 4 000 000 | 9 131 500 | 13 131 500 |  |
@@ -4638,7 +4638,7 @@ Cet indicateur mesure le nombre de PV pour travail illégal rapporté au nombre 
 <!-- tableau id=p133-t438 pages=133 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20 500 000 | 6 633 000 | 27 133 000 |  |
 | 02 | Qualité et effectivité du droit | 1 000 000 | 9 331 500 | 10 331 500 |  |
@@ -4682,7 +4682,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p135-t342 pages=135-136 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5% (7% à compter du 1er janvier 2012) pour les recettes provenant de la fourniture des | 840 | 780 | 790 |
 |  | repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA |  |  |  |
@@ -4747,7 +4747,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 <!-- tableau id=p137-t221 pages=137 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail |  | 26 590 000 | 26 590 000 |  | 27 238 265 | 27 238 265 |
 | 02 | Qualité et effectivité du droit |  | 45 029 000 | 45 029 000 |  | 19 150 000 | 19 150 000 |
@@ -5538,7 +5538,7 @@ Source des données : DARES
 <!-- tableau id=p161-t254 pages=161 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 102 457 198 |  |  |  | 102 457 198 |  |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » | 92 435 551 |  |  |  | 92 435 551 |  |
@@ -5556,7 +5556,7 @@ Source des données : DARES
 <!-- tableau id=p161-t523 pages=161 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 102 457 198 |  |  |  | 102 457 198 |  |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » | 92 435 551 |  |  |  | 92 435 551 |  |
@@ -5579,7 +5579,7 @@ Source des données : DARES
 <!-- tableau id=p162-t255 pages=162 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi » | 87 109 126 |  |  |  | 87 109 126 |  |
 | 03 | Gestion des effectifs des services déconcentrés du programme « accompagnement des mutations économiques et développement de l’emploi » | 82 122 961 |  |  |  | 82 122 961 |  |
@@ -5596,7 +5596,7 @@ Source des données : DARES
 <!-- tableau id=p162-t523 pages=162 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi » | 87 109 126 |  |  |  | 87 109 126 |  |
 | 03 | Gestion des effectifs des services déconcentrés du programme « accompagnement des mutations économiques et développement de l’emploi » | 82 122 961 |  |  |  | 82 122 961 |  |
@@ -5645,7 +5645,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p164-t221 pages=164 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 102 457 198 | 0 | 102 457 198 | 102 457 198 | 0 | 102 457 198 |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 92 435 551 | 0 | 92 435 551 | 92 435 551 | 0 | 92 435 551 |
@@ -5792,7 +5792,7 @@ Précisions méthodologiques : LFI 2012 : la catégorie « Autres » correspond 
 <!-- tableau id=p167-t427 pages=167 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | 1 667 |
 | 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | 1 452 |

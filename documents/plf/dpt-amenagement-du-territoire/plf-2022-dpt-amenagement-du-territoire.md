@@ -3524,7 +3524,7 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p109-t235 pages=109-111 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 730214 | Taux de 10% pour les services d'aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du code du travail Bénéficiaires 2020 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 1999 - Dernière modification : 2013 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-i | 125 | 129 | 131 |
 | 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) Bénéficiaires 2020 : 10747 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2003 - Dernière modification : 2021 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 terdecies-0 A VI | 12 | 12 | 12 |

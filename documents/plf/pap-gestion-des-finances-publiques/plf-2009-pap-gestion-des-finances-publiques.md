@@ -225,7 +225,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p015-t242 pages=15-16 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | Gestion fiscale et financière de l’État et du secteur public local (LFI 2008 retraitée) | 8 473 865 176 | 8 320 312 191 | 7 810 500 | 8 295 520 176 | 8 334 432 191 | 7 810 500 |
 | › 01 | Fiscalité des grandes entreprises | 56 664 748 | 59 250 347 |  | 56 664 748 | 59 260 347 |  |
@@ -472,7 +472,7 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- tableau id=p025-t254 pages=25 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 49 090 347 | 10 160 000 |  |  | 59 250 347 |  |
 | 02 | Fiscalité des PME | 1 661 576 612 | 58 590 000 |  |  | 1 720 166 612 | 1 434 000 |
@@ -493,7 +493,7 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- tableau id=p025-t529 pages=25 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 49 090 347 | 10 170 000 |  |  | 59 260 347 |  |
 | 02 | Fiscalité des PME | 1 661 576 612 | 59 440 000 |  |  | 1 721 016 612 | 1 434 000 |
@@ -519,7 +519,7 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- tableau id=p026-t255 pages=26 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47 480 515 | 9 184 233 |  |  | 56 664 748 |  |
 | 02 | Fiscalité des PME | 1 616 401 528 | 55 727 887 |  |  | 1 672 129 415 | 1 960 000 |
@@ -540,7 +540,7 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- tableau id=p026-t530 pages=26 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47 480 515 | 9 184 233 |  |  | 56 664 748 |  |
 | 02 | Fiscalité des PME | 1 616 401 528 | 55 727 887 |  |  | 1 672 129 415 | 1 960 000 |
@@ -596,7 +596,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p028-t342 pages=28 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | 30 | 30 | 30 |
 |  | Impôt sur le revenu |  |  |  |
@@ -626,7 +626,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p029-t137 pages=29 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 420105 | Exonération de l’imposition forfaitaire annuelle des associations qui participent à l’animation de la vie sociale locale, des centres de gestion et associations agréés et des groupements d’employeurs | nc | nc | nc |
 | › | Imposition forfaitaire annuelle |  |  |  |
@@ -646,7 +646,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 59 250 347 | 59 260 347 |
 | 02 | Fiscalité des PME | 1 720 166 612 | 1 721 016 612 |
@@ -1472,7 +1472,7 @@ Précisions méthodologiques : L’indicateur inclut :
 <!-- tableau id=p060-t221 pages=60 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 49 090 347 | 10 160 000 | 59 250 347 | 49 090 347 | 10 170 000 | 59 260 347 |
 | 02 | Fiscalité des PME | 1 661 576 612 | 58 590 000 | 1 720 166 612 | 1 661 576 612 | 59 440 000 | 1 721 016 612 |
@@ -1605,7 +1605,7 @@ Un GVT négatif de – 34,97 M€ est prévu au titre de l’économie naturelle
 <!-- tableau id=p062-t693 pages=62-63 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 793 |
 | 02 | Fiscalité des PME | 29 035 |
@@ -2836,7 +2836,7 @@ Le ministère du budget, des comptes publics et de la fonction publique s’est 
 <!-- tableau id=p095-t254 pages=95 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises (nouveau) |  |  |  |  |
 | 02 | Fiscalité des PME (nouveau) | 500 000 |  | 500 000 |  |
@@ -2854,7 +2854,7 @@ Le ministère du budget, des comptes publics et de la fonction publique s’est 
 <!-- tableau id=p095-t500 pages=95 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises (nouveau) |  |  |  |  |
 | 02 | Fiscalité des PME (nouveau) | 500 000 |  | 500 000 |  |
@@ -2877,7 +2877,7 @@ Le ministère du budget, des comptes publics et de la fonction publique s’est 
 <!-- tableau id=p096-t255 pages=96 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |
 | 02 | Fiscalité des PME | 500 000 |  | 500 000 |  |
@@ -2895,7 +2895,7 @@ Le ministère du budget, des comptes publics et de la fonction publique s’est 
 <!-- tableau id=p096-t484 pages=96 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |
 | 02 | Fiscalité des PME | 500 000 |  | 500 000 |  |
@@ -2935,7 +2935,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p098-t236 pages=98 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Fiscalité des PME (nouveau) | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale (nouveau) | 2 400 000 | 2 400 000 |
@@ -3095,7 +3095,7 @@ Les possibilités d’affectation directe des dépenses en cause sur une seule a
 <!-- tableau id=p104-t221 pages=104 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |  |  |
 | 02 | Fiscalité des PME |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
@@ -3476,7 +3476,7 @@ La finalité du programme est d’aider l’exécutif à concevoir une politique
 <!-- tableau id=p116-t254 pages=116 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 35 605 936 | 3 050 000 |  |  | 38 655 936 |  |
 | 04 | Modernisation de l’Etat | 12 627 316 | 49 930 000 | 4 500 000 | 200 000 | 67 257 316 |  |
@@ -3493,7 +3493,7 @@ La finalité du programme est d’aider l’exécutif à concevoir une politique
 <!-- tableau id=p116-t491 pages=116 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 35 605 936 | 3 050 000 |  |  | 38 655 936 |  |
 | 04 | Modernisation de l’Etat | 12 627 316 | 45 461 500 | 3 000 000 | 200 000 | 61 288 816 |  |
@@ -3515,7 +3515,7 @@ La finalité du programme est d’aider l’exécutif à concevoir une politique
 <!-- tableau id=p117-t255 pages=117 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 33 166 315 | 1 934 399 |  |  | 35 100 714 |  |
 | 04 | Modernisation de l’Etat | 14 380 682 | 48 131 094 | 2 268 321 | 99 270 | 64 879 367 | 100 000 |
@@ -3531,7 +3531,7 @@ La finalité du programme est d’aider l’exécutif à concevoir une politique
 <!-- tableau id=p117-t483 pages=117 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 33 166 315 | 2 123 357 |  |  | 35 289 672 |  |
 | 04 | Modernisation de l’Etat | 14 380 682 | 45 691 306 | 5 203 087 | 98 824 | 65 373 899 | 100 000 |
@@ -3578,7 +3578,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p119-t236 pages=119 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 38 655 936 | 38 655 936 |
 | 04 | Modernisation de l’Etat | 67 257 316 | 61 288 816 |
@@ -3932,7 +3932,7 @@ Les durées retenues excluent celles liées aux délais de réponse ou d’atten
 <!-- tableau id=p136-t221 pages=136 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 35 605 936 | 3 050 000 | 38 655 936 | 35 605 936 | 3 050 000 | 38 655 936 |
 | 04 | Modernisation de l’Etat | 12 627 316 | 54 630 000 | 67 257 316 | 12 627 316 | 48 661 500 | 61 288 816 |
@@ -4045,7 +4045,7 @@ Un GVT négatif de 0,22 M€ est prévu au titre de l’économie naturelle due 
 <!-- tableau id=p138-t608 pages=138 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 439 |
 | 04 | Modernisation de l’Etat | 143 |
@@ -4834,7 +4834,7 @@ Le deuxième objectif du programme – améliorer la qualité des prestations de
 <!-- tableau id=p165-t254 pages=165 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 151 758 821 | 174 529 812 | 8 221 000 |  | 650 000 | 335 159 633 | 0 |
 | 02 | Expertise, audit, évaluation et contrôle | 57 935 712 | 165 044 |  |  |  | 58 100 756 |  |
@@ -4849,7 +4849,7 @@ Le deuxième objectif du programme – améliorer la qualité des prestations de
 <!-- tableau id=p165-t463 pages=165 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 151 758 821 | 174 529 812 | 5 720 000 |  | 650 000 | 332 658 633 | 0 |
 | 02 | Expertise, audit, évaluation et contrôle | 57 935 712 | 165 044 |  |  |  | 58 100 756 |  |
@@ -4869,7 +4869,7 @@ Le deuxième objectif du programme – améliorer la qualité des prestations de
 <!-- tableau id=p166-t255 pages=166 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 160 095 690 | 176 528 782 | 6 800 000 |  | 650 000 | 344 074 472 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 54 950 720 |  |  | 35 000 |  | 54 985 720 |  |
@@ -4884,7 +4884,7 @@ Le deuxième objectif du programme – améliorer la qualité des prestations de
 <!-- tableau id=p166-t463 pages=166 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 160 095 690 | 160 914 631 | 2 270 000 |  | 650 000 | 323 930 321 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 54 950 720 |  |  | 35 000 |  | 54 985 720 |  |
@@ -4934,7 +4934,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p168-t236 pages=168 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 335 159 633 | 332 658 633 |
 | 02 | Expertise, audit, évaluation et contrôle | 58 100 756 | 58 100 756 |
@@ -5294,7 +5294,7 @@ Précisions méthodologiques : Cet indicateur est calculé par la mise en rappor
 <!-- tableau id=p186-t221 pages=186 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 151 758 821 | 183 400 812 | 335 159 633 | 151 758 821 | 180 899 812 | 332 658 633 |
 | 02 | Expertise, audit, évaluation et contrôle | 57 935 712 | 165 044 | 58 100 756 | 57 935 712 | 165 044 | 58 100 756 |
@@ -5373,7 +5373,7 @@ Le plafond d’emplois du programme s’élève pour 2009 à 5 370 ETPT, dont :
 <!-- tableau id=p187-t698 pages=187 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 2 235 |
 | 02 | Expertise, audit, évaluation et contrôle | 424 |
@@ -6430,7 +6430,7 @@ Pour garantir la protection des citoyens et des consommateurs, en assurant le ni
 <!-- tableau id=p218-t254 pages=218 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 253 708 174 | 21 522 583 | 3 400 000 | 672 000 | 279 302 757 | 1 200 000 |
 | 02 | Lutte contre la grande fraude douanière | 131 573 950 | 14 111 474 | 2 000 000 |  | 147 685 424 | 40 000 |
@@ -6446,7 +6446,7 @@ Pour garantir la protection des citoyens et des consommateurs, en assurant le ni
 <!-- tableau id=p218-t499 pages=218 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 253 708 174 | 21 522 583 | 3 400 000 | 672 000 | 279 302 757 | 1 200 000 |
 | 02 | Lutte contre la grande fraude douanière | 131 573 950 | 14 111 474 | 1 000 000 |  | 146 685 424 | 40 000 |
@@ -6467,7 +6467,7 @@ Pour garantir la protection des citoyens et des consommateurs, en assurant le ni
 <!-- tableau id=p219-t255 pages=219 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 248 165 268 | 20 405 527 | 3 557 398 | 433 003 | 272 561 196 | 2 400 000 |
 | 02 | Lutte contre la grande fraude douanière | 128 217 870 | 13 630 669 | 308 027 |  | 142 156 566 | 40 000 |
@@ -6483,7 +6483,7 @@ Pour garantir la protection des citoyens et des consommateurs, en assurant le ni
 <!-- tableau id=p219-t499 pages=219 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 248 165 268 | 22 016 749 | 16 909 258 | 433 092 | 287 524 367 | 2 400 000 |
 | 02 | Lutte contre la grande fraude douanière | 128 217 870 | 14 309 638 | 308 090 |  | 142 835 598 | 40 000 |
@@ -6532,7 +6532,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p221-t236 pages=221 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 279 302 757 | 279 302 757 |
 | 02 | Lutte contre la grande fraude douanière | 147 685 424 | 146 685 424 |
@@ -6900,7 +6900,7 @@ Précisions méthodologiques : La mesure du taux de satisfaction de l’accueil 
 <!-- tableau id=p235-t221 pages=235 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 253 708 174 | 25 594 583 | 279 302 757 | 253 708 174 | 25 594 583 | 279 302 757 |
 | 02 | Lutte contre la grande fraude douanière | 131 573 950 | 16 111 474 | 147 685 424 | 131 573 950 | 15 111 474 | 146 685 424 |
@@ -7010,7 +7010,7 @@ Un glissement vieillesse technicité (GVT) négatif de - 6,92 M€ est prévu au
 <!-- tableau id=p237-t666 pages=237 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises | 4 865 |
 | 02 | Lutte contre la grande fraude douanière | 2 026 |
@@ -7812,7 +7812,7 @@ Certains des aspects de cette réforme ont des implications ou des préalables e
 <!-- tableau id=p260-t254 pages=260 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 500 000 | 80 470 000 |  | 2 395 000 | 83 365 000 |  |
 | 02 | Action sociale interministérielle |  | 355 820 942 | 15 507 000 | 1 990 000 | 373 317 942 | 1 100 000 |
@@ -7824,7 +7824,7 @@ Certains des aspects de cette réforme ont des implications ou des préalables e
 <!-- tableau id=p260-t384 pages=260 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 500 000 | 80 470 000 |  | 2 395 000 | 83 365 000 |  |
 | 02 | Action sociale interministérielle |  | 120 735 000 | 16 660 000 | 1 990 000 | 139 385 000 | 1 100 000 |
@@ -7841,7 +7841,7 @@ Certains des aspects de cette réforme ont des implications ou des préalables e
 <!-- tableau id=p261-t255 pages=261 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 800 000 | 75 704 433 |  | 2 424 724 | 78 929 157 |  |
 | 02 | Action sociale interministérielle |  | 125 170 843 | 19 672 108 | 0 | 144 842 951 | 1 500 000 |
@@ -7853,7 +7853,7 @@ Certains des aspects de cette réforme ont des implications ou des préalables e
 <!-- tableau id=p261-t385 pages=261 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 800 000 | 75 704 433 |  | 2 424 724 | 78 929 157 |  |
 | 02 | Action sociale interministérielle |  | 125 170 843 | 17 672 108 | 0 | 142 842 951 | 1 500 000 |
@@ -7895,7 +7895,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p263-t236 pages=263 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 83 365 000 | 83 365 000 |
 | 02 | Action sociale interministérielle | 373 317 942 | 139 385 000 |
@@ -8137,7 +8137,7 @@ Précisions méthodologiques : Le pourcentage est obtenu en effectuant le rappor
 <!-- tableau id=p273-t221 pages=273 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 500 000 | 82 865 000 | 83 365 000 | 500 000 | 82 865 000 | 83 365 000 |
 | 02 | Action sociale interministérielle |  | 373 317 942 | 373 317 942 |  | 139 385 000 | 139 385 000 |
@@ -8843,7 +8843,7 @@ Ce nouveau programme n° 309 a pour finalité de regrouper sur un programme uniq
 <!-- tableau id=p297-t254 pages=297 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Entretien immobilier (nouveau) | 76 985 437 |  |
 | Totaux |  | 76 985 437 |  |
@@ -8854,7 +8854,7 @@ Ce nouveau programme n° 309 a pour finalité de regrouper sur un programme uniq
 <!-- tableau id=p297-t372 pages=297 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Entretien immobilier (nouveau) | 76 985 437 |  |
 | Totaux |  | 76 985 437 |  |
@@ -8996,7 +8996,7 @@ Précisions méthodologiques : Le recensement des audits sera effectué par la c
 <!-- tableau id=p305-t221 pages=305 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Entretien immobilier |  | 76 985 437 | 76 985 437 |  | 76 985 437 | 76 985 437 |
 | Totaux |  |  | 76 985 437 | 76 985 437 |  | 76 985 437 | 76 985 437 |

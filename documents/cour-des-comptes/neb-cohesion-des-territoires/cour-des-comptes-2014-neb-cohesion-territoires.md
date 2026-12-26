@@ -49,7 +49,7 @@ errata: []
 <!-- tableau id=p002-t436 pages=2 -->
 Programme 337 - Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 8,3 Md€ 8,1 Md€ | 7,9 Md€ 7,8 Md€ | 7,5 Md€ 7,6 Md€ |
 <!-- /tableau -->

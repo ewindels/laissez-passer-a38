@@ -328,7 +328,7 @@ Pour le programme 104, l’écart le plus important entre la prévision et l’e
 <!-- tableau id=p019-t424 pages=19 -->
 Tableau n° 1 : Comparaison LFI/exécution 2021 hors fonds de concours, reports et annulations (en M€)
 
-| Action | Action | Titre | Sous Unité de budgétisation | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP | écart exéc/LFI 2021 en % › CP |
+| Action | + | Titre | Sous Unité de budgétisation | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP | écart exéc/LFI 2021 en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers /politique. des visas | 3 | Fonct. courant sous-dir. visas et stations de travail dans postes diplomatique /consul. | 0,52 | 0,52 | 0,46 | 0,42 |  | -11,5% |  | -19,2% |
 | Total Action 01 |  |  |  | 0,52 | 0,52 | 0,46 | 0,42 |  | -11,5% |  | -19,2% |
@@ -345,7 +345,7 @@ Tableau n° 1 : Comparaison LFI/exécution 2021 hors fonds de concours, reports 
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t176 pages=20 -->
-| Action | Action | Titre | Sous Unité de budgétisation |  | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP | écart exéc/LFI 2021 en % › CP |
+| Action | + | Titre | Sous Unité de budgétisation |  | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP | écart exéc/LFI 2021 en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | FAMI - Asile crédits nationaux |  |  |  | 0,07 | 0,07 |  |  |  |  |
 | Total Action 02 |  |  |  |  | 1 182,41 | 1 276,85 | 1 113,21 | 1 229,44 |  | -5,9% |  | -3,7% |

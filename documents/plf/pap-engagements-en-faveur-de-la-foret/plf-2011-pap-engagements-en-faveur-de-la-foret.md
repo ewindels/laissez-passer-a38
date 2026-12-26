@@ -246,7 +246,7 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- tableau id=p015-t254 pages=15 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes | 30 000 000 |  |
 |  | (nouveau) |  |  |
@@ -258,7 +258,7 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- tableau id=p015-t388 pages=15 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes | 30 000 000 |  |
 |  | (nouveau) |  |  |
@@ -290,7 +290,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p017-t236 pages=17 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes (nouveau) | 30 000 000 | 30 000 000 |
 | Total |  | 30 000 000 | 30 000 000 |
@@ -337,7 +337,7 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 <!-- tableau id=p019-t221 pages=19 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Projets bilatéraux du ministère des affaires étrangères et européennes |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
 | Total |  |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
@@ -475,7 +475,7 @@ Pour ce qui concerne plus spécifiquement le programme 782, un montant de 75 M�
 <!-- tableau id=p027-t254 pages=27 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) (nouveau) | 15 000 000 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 60 000 000 |  |
@@ -488,7 +488,7 @@ Pour ce qui concerne plus spécifiquement le programme 782, un montant de 75 M�
 <!-- tableau id=p027-t416 pages=27 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) (nouveau) | 15 000 000 |  |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) | 60 000 000 |  |
@@ -521,7 +521,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) (nouveau) | 15 000 000 | 15 000 000 |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) (nouveau) | 60 000 000 | 60 000 000 |
@@ -586,7 +586,7 @@ Les projets financés par cette action concerneront plus spécifiquement la lutt
 <!-- tableau id=p032-t221 pages=32 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Actions menées par le Fonds français pour l’environnement mondial (FFEM) |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | 02 | Actions menées par le Fonds pour l’environnement mondial (FEM) |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |

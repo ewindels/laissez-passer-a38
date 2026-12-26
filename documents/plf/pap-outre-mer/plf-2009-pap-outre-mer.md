@@ -167,7 +167,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 | Emploi outre-mer | 990 826 539 | 1 191 603 938 | 10 750 000 | 997 786 539 | 1 191 603 938 | 10 750 000 |
 | › 01 | Soutien aux entreprises (libellé modifié) | 856 727 353 | 1 038 300 000 |  | 856 804 638 | 1 038 300 000 |  |
@@ -268,7 +268,7 @@ INDICATEUR 1.2 Ecart entre le taux de croissance de l’emploi salarié dans les
 <!-- tableau id=p017-t254 pages=17 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises (libellé modifié) |  |  |  | 1 038 300 000 | 1 038 300 000 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 87 403 938 | 27 473 789 | 6 100 000 | 32 326 211 | 153 303 938 | 10 750 000 |
@@ -280,7 +280,7 @@ INDICATEUR 1.2 Ecart entre le taux de croissance de l’emploi salarié dans les
 <!-- tableau id=p017-t400 pages=17 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises (libellé modifié) |  |  |  | 1 038 300 000 | 1 038 300 000 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 87 403 938 | 27 473 789 | 6 100 000 | 32 326 211 | 153 303 938 | 10 750 000 |
@@ -297,7 +297,7 @@ INDICATEUR 1.2 Ecart entre le taux de croissance de l’emploi salarié dans les
 <!-- tableau id=p018-t255 pages=18 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail |  |  |  | 856 727 353 | 856 727 353 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 83 572 000 | 27 375 540 | 4 940 758 | 18 210 888 | 134 099 186 | 9 450 000 |
@@ -309,7 +309,7 @@ INDICATEUR 1.2 Ecart entre le taux de croissance de l’emploi salarié dans les
 <!-- tableau id=p018-t393 pages=18 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail |  |  |  | 856 804 638 | 856 804 638 |  |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 83 572 000 | 27 378 009 | 7 905 927 | 22 125 965 | 140 981 901 | 9 450 000 |
@@ -358,7 +358,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p020-t342 pages=20-21 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 710104 | Régime particulier des départements d’outre-mer. Déductibilité de la taxe afférente à certains produits exonérés | 200 | 225 | 225 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -411,7 +411,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises (libellé modifié) | 1 038 300 000 | 1 038 300 000 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 153 303 938 | 153 303 938 |
@@ -547,7 +547,7 @@ Source des données : Source interne : tableau de suivi des corps du Service mil
 <!-- tableau id=p030-t221 pages=30 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux entreprises (libellé modifié) |  | 1 038 300 000 | 1 038 300 000 |  | 1 038 300 000 | 1 038 300 000 |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 87 403 938 | 65 900 000 | 153 303 938 | 87 403 938 | 65 900 000 | 153 303 938 |
@@ -610,7 +610,7 @@ Le GVT positif (ou effet de carrière) des personnels militaires d’encadrement
 <!-- tableau id=p031-t624 pages=31 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 02 | Aide à l’insertion et à la qualification professionnelle | 3 715 |
 | Total |  | 3 715 |
@@ -1083,7 +1083,7 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- tableau id=p047-t254 pages=47 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 258 000 000 | 258 000 000 |  |
 | 02 | Aménagement du territoire | 100 000 | 179 990 330 | 180 090 330 | 3 961 225 |
@@ -1100,7 +1100,7 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- tableau id=p047-t471 pages=47 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 209 000 000 | 209 000 000 |  |
 | 02 | Aménagement du territoire | 100 000 | 147 394 493 | 147 494 493 | 3 961 225 |
@@ -1122,7 +1122,7 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- tableau id=p048-t255 pages=48 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 236 000 000 | 236 000 000 |  |
 | 02 | Aménagement du territoire | 100 000 | 133 900 000 | 134 000 000 | 150 000 |
@@ -1139,7 +1139,7 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- tableau id=p048-t472 pages=48 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 200 000 000 | 200 000 000 |  |
 | 02 | Aménagement du territoire | 100 000 | 109 900 000 | 110 000 000 | 150 000 |
@@ -1187,7 +1187,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p050-t342 pages=50-51 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion; fixation des taux à | 1 100 | 1 150 | 1 180 |
 |  | : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit |  |  |  |
@@ -1255,7 +1255,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 <!-- tableau id=p051-t470 pages=51 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 050107 | Abattement en faveur des immeubles anti-sismiques DOM | 0 | 0 | 0 |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -1277,7 +1277,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p052-t236 pages=52 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Logement | 258 000 000 | 209 000 000 |
 | 02 | Aménagement du territoire | 180 090 330 | 147 494 493 |
@@ -1768,7 +1768,7 @@ Avertissement : La construction de l’indicateur dans le présent PAP ayant cha
 <!-- tableau id=p068-t221 pages=68 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement |  | 258 000 000 | 258 000 000 |  | 209 000 000 | 209 000 000 |
 | 02 | Aménagement du territoire |  | 180 090 330 | 180 090 330 |  | 147 494 493 | 147 494 493 |

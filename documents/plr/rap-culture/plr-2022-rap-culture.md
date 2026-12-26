@@ -20462,7 +20462,7 @@ Le plafond d’emplois de 9 434 ETPT fixé en LFI 2022 n’a pas fait l’obje
 <!-- tableau id=p462-t140 pages=462 -->
 Ventilation détaillée de la répartition du plafond d’emplois par service :
 
-| Service | Service | LFI 2022 | Réalisation 2022 | Écart à la LFI |
+| Service | + | LFI 2022 | Réalisation 2022 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
 | Administration centrale |  | 1 499,1 | 1 495,5 | -4,4 |
 |  | Services régionaux - Directions régionales des affaires | 2 388,0 |  |  |

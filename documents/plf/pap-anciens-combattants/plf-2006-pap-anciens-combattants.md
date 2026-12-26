@@ -137,7 +137,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 261.592.220 | 294.589.586 | 306.000 | 259.100.220 | 279.020.586 | 306.000 |
 | › 01 | Journée d’appel de préparation à la défense | 153.143.062 | 180.313.244 | 0 | 153.443.062 | 166.098.516 | 0 |
@@ -167,7 +167,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
+| Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 261.592.220 | 294.589.586 | 306.000 | 259.100.220 | 279.020.586 | 306.000 |
 |  | Titre 2. Dépenses de personnel | 185.223.403 | 191.100.602 |  | 185.223.403 | 191.100.602 |  |
@@ -216,7 +216,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la |  |  |  |  |  |  |
 |  | défense | 133.477.014 | 46.227.230 | 609.000 |  | 180.313.244 | 0 |
@@ -232,7 +232,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t408 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la |  |  |  |  |  |  |
 |  | défense | 133.477.014 | 32.316.502 | 305.000 |  | 166.098.516 | 0 |
@@ -660,7 +660,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p020-t470 pages=20 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
+| Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  |  | 250 | 251 |  | \+1 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  |  | 287 | 289 |  | \+2 |  |
@@ -732,7 +732,7 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 23
 <!-- tableau id=p022-t378 pages=22 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers d' euros) |
+| Mesures générales | + | Montant › (en milliers d' euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 2 024 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er juillet 2005 |  | 97 |
@@ -1236,7 +1236,7 @@ Coûts synthétiques
 <!-- tableau id=p033-t241 pages=33 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 26.687.130 | 22.895.130 | 31.067.142 | 30.524.142 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -1326,7 +1326,7 @@ Communication
 <!-- tableau id=p035-t136 pages=35 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense |  | 166.098.516 | 0 | \+13.812.223 | 179.910.739 |
 | Politique de mémoire |  | 12.372.335 | 0 | \+115.288 | 12.487.623 |
@@ -1379,7 +1379,7 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 <!-- tableau id=p038-t244 pages=38 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère |  |  | 2.782.140.000 | 2.782.140.000 |  |
 | › 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 2.143.030.000 | 2.143.030.000 |  |
@@ -1446,7 +1446,7 @@ Crédits de paiement
 <!-- tableau id=p040-t174 pages=40 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 17.468.506 | 1.808.924 | 187.091 | 2.821.000.000 | 2.840.464.521 |  |
 | 02 | Gestion des droits liés aux pensions |  |  |  |  |  |  |
@@ -1462,7 +1462,7 @@ Autorisations d’engagement
 <!-- tableau id=p040-t343 pages=40 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 17.468.506 | 1.808.924 | 187.091 | 2.821.000.000 | 2.840.464.521 |  |
 | 02 | Gestion des droits liés aux pensions |  |  |  |  |  |  |
@@ -2121,7 +2121,7 @@ Pour ce programme, qui ne comporte pas de militaires, les flux d'entrées civils
 <!-- tableau id=p057-t154 pages=57 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers €) |
+| Mesures générales | + | Montant › (en milliers €) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 922 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er juillet 2005 |  | 51 |
@@ -2646,7 +2646,7 @@ Coûts synthétiques
 <!-- tableau id=p068-t241 pages=68 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 45.025.427 | 45.437.427 | 45.444.467 | 45.943.467 |
 | Transferts ou dotations |  |  |  | 305.262.900 | 305.262.900 |  |  |
@@ -2799,7 +2799,7 @@ Performance : Dans le cadre de la stratégie de performance du programme, l'INI 
 <!-- tableau id=p071-t583 pages=71 -->
 Financements de l’État
 
-| Action intéressée / nature de la dépense | Action intéressée / nature de la dépense | Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | Exécution 2004 › Crédits de paiement | Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement | Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
+| Action intéressée / nature de la dépense | + | Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | Exécution 2004 › Crédits de paiement | Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement | Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 03 : |  |  |  |  |  |  |  |  |  |  |  |
 | › Subventions pour charges de service public (1) |  | 10 022 000 |  | 8 497 000 |  | 8 525 427 8 233 427 |  |  | 9 874 467 9 767 467 |  |  |
@@ -2919,7 +2919,7 @@ DÉFENSE
 <!-- tableau id=p074-t106 pages=74 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère |  | 2.782.140.000 | \+21.822.798 | \+6.797.212 | 2.810.760.010 |
 | Gestion des droits liés aux pensions militaires d’invalidité |  | 272.740.000 | \+26.299.269 | \+1.638.043 | 300.677.312 |
@@ -3008,7 +3008,7 @@ Totaux 207.000.000
 <!-- tableau id=p076-t425 pages=76 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
 |  | l’Occupation | 80.730.000 |  |
@@ -3028,7 +3028,7 @@ Crédits de paiement
 <!-- tableau id=p077-t185 pages=77 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
 |  | l’Occupation | 86.595.737 |  |
@@ -3042,7 +3042,7 @@ Autorisations d’engagement
 <!-- tableau id=p077-t355 pages=77 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
 |  | l’Occupation | 86.595.737 |  |
@@ -3269,7 +3269,7 @@ COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- tableau id=p084-t146 pages=84 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
+| Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  | 80.730.000 | 0 | \+2.674.782 | 83.404.782 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 126.270.000 | 0 | \+432.000 | 126.702.000 |

@@ -9383,7 +9383,7 @@ Pour les aides en faveur des employeurs d’apprentis relevant de l’État, la 
 <!-- pied-page: 119 -->
 
 <!-- tableau id=p281-t074 pages=281 -->
-| Dispositif | Dispositif | Valorisation financière 2018 en M€ | Valorisation financière 2018 en M€ | Dernière donnée disponible sur les bénéficiaires | Dernière donnée disponible sur les bénéficiaires |
+| Dispositif | + | Valorisation financière 2018 en M€ | Valorisation financière 2018 en M€ | Dernière donnée disponible sur les bénéficiaires | Dernière donnée disponible sur les bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
 |  | Compensation des exonérations | 1 275 |  | 306 036 entreprises en 2015 pour 447 897 contrats d’apprentissage |  |
 | de cotisations sociales patronales et salariales |  |  |  |  |  |

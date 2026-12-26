@@ -657,7 +657,7 @@ Dans le cadre du plan d’urgence, le soutien à la trésorerie des entreprises 
 <!-- tableau id=p039-t138 pages=39 -->
 Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
 
-| En M€ | En M€ | Accords | Engagements (décaissements) |
+| En M€ | + | Accords | Engagements (décaissements) |
 | --- | --- | --- | --- |
 | Aide à l’innovation | Prêt Innovation RDI | 86 | 70 |
 |  | Prêts Atout – part Innovation | 41 | 41 |

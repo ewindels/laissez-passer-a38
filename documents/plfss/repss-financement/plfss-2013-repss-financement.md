@@ -2263,7 +2263,7 @@ Objectif 1 – Garantir la viabilité financière des régimes de base
 Finalité : le principe de neutralité en trésorerie des relations financières entre l’Etat et la sécurité sociale est posé par l’article L. 139-2 du code de la sécurité sociale. De façon générale, il y a neutralité financière quand les dépenses (ou pertes de cotisations) opérées par les régimes agricoles (exploitants et salariés) pour le compte d’un partenaire et leur remboursement par ce même partenaire ont lieu le même jour pour le même montant. L’indicateur permet d’évaluer l’écart à cette neutralité financière stricte des flux échangés avec un partenaire, en termes d’impact sur le profil de trésorerie et sur le résultat financier de la MSA. Il permet également d’apprécier l’évolution du comportement de paiement des contreparties générant cet écart, exprimé en jours d’écart. Résultats : le tableau suivant retrace, pour le régime des exploitants agricoles et pour le régime des salariés agricoles, les écarts à la neutralité financière des principaux partenaires de ces régimes (Etat et FSV) :
 
 <!-- tableau id=p100-t262 pages=100 -->
-| Partenaires | Partenaires | 2010 › Jours d'écart | 2010 › Coût MSA capitalisé (en Million d'euros) | 2010 › Impact Profil (en Million d'euros) | 2011 › Jours d'écart | 2011 › Coût MSA capitalisé depuis 2010 | 2011 › Impact Profil (en Million d'euros) |
+| Partenaires | + | 2010 › Jours d'écart | 2010 › Coût MSA capitalisé (en Million d'euros) | 2010 › Impact Profil (en Million d'euros) | 2011 › Jours d'écart | 2011 › Coût MSA capitalisé depuis 2010 | 2011 › Impact Profil (en Million d'euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETAT |  | -8,86 | 0,28 | -32,95 | 12,60 | -0,51 | 48,75 |
 | - dont RSA SALARIES |  | -71,41 | 0,06 | -8,15 | 33,18 | -0,01 | 3,49 |
@@ -2319,7 +2319,7 @@ La loi organique n°2010-1380 du 13 novembre 2010 relative à la gestion de la d
 1er sous-indicateur : Montant de la dette reprise par la CADES et montant restant à amortir Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats :
 
 <!-- tableau id=p102-t465 pages=102 -->
-| Année | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (p) | Objectif |
+| Année | + | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Md€ en | 107,6 | 117,6 | 134,6 | 134,6 | 202,4 | 209,0 |  |
 | Montant de la dette transférée à la CADES | en pts de | 5,7 | 6 | 7,1 | 6,9 | 10,1 | 10,1 |  |
@@ -2391,7 +2391,7 @@ Objectif 1 – Garantir la viabilité financière des régimes de base
 Finalité : les ressources propres de la CADES lui permettent d’une part de payer les intérêts dus sur la dette reprise et, d’autre part, d’amortir progressivement le principal. Cet indicateur a pour objet d’apprécier l’effectivité de l’amortissement de la dette sociale, en rapprochant les montants amortis au cours d’un exercice et le montant des intérêts versés par la CADES au cours de ce même exercice. Résultats : les montants de la dette amortie par la CADES et des intérêts versés sont présentés dans le tableau suivant :
 
 <!-- tableau id=p104-t207 pages=104 -->
-| Année | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (p) | Objectif |
+| Année | + | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources affectées | en Md€ | 5,7 | 6,0 | 8,1 | 8,2 | 15,5 | 16,1 | Augmentation du ratio dette amortie / ressources |
 | Intérêts versés par la CADES | en Md€ | 3,1 | 3,1 | 2,8 | 3,0 | 3,8 | 4,0 |  |

@@ -323,7 +323,7 @@ Par ailleurs, le programme 123 connaît une mesure de périmètre de 3,72 M€ a
 <!-- tableau id=p015-t577 pages=15 -->
 évolution des crédits de la mission outre-mer selon les mesures de périmètre
 
-| A périmètre courant | A périmètre courant | LFI 2022 | AE (en M€) › LFI 2022 | AE (en M€) › PLF 2023 | Evolution |  | LFI 2022 | CP (en M€) | CP (en M€) › PLF 2023 | Evolution |  |
+| A périmètre courant | + | LFI 2022 | AE (en M€) › LFI 2022 | AE (en M€) › PLF 2023 | Evolution |  | LFI 2022 | CP (en M€) | CP (en M€) › PLF 2023 | Evolution |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P123 | conditions de vie |  | 846,55 | 907,48 |  | 7,20% |  | 694,63 | 737,99 |  | 6,24% |
 | P138 | emploi OM |  | 1 788,67 | 1 758,11 |  | -1,71% |  | 1 777,74 | 1 751,50 |  | -1,48% |

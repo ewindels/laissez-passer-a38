@@ -1723,7 +1723,7 @@ Source : remontées des régimes
 <!-- tableau id=p061-t125 pages=61 -->
 HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
 
-| Dispositifs, en M€ en droits constatés | Dispositifs, en M€ en droits constatés | 2023 › Total ASSO | 2023 › Total ROBSS | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco |
+| Dispositifs, en M€ en droits constatés | + | 2023 › Total ASSO | 2023 › Total ROBSS | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco | 2023 › M AT V F A FNAL Unédic Agirc-Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Codes | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 73 735 | 61 777 | 33 908 | 35 | 13 251 | 14 210 | 373 | 397 | 5 006 | 6 555 |
 | › 01100 01101 01103 01102 01104 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 38 842 | 26 884 | 8 859 35 13 251 4 366 373 397 5 006 6 555 |  |  |  |  |  |  |  |

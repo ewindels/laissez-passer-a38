@@ -228,7 +228,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t254 pages=15 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -239,7 +239,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t372 pages=15 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -255,7 +255,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t255 pages=16 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -266,7 +266,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t372 pages=16 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -328,7 +328,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p021-t254 pages=21 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 322 968 002 | 469 221 393 | 792 189 395 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 207 169 | 228 603 436 | 274 810 605 |  |
@@ -340,7 +340,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p021-t400 pages=21 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 322 968 002 | 469 221 393 | 792 189 395 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 207 169 | 228 603 436 | 274 810 605 |  |
@@ -357,7 +357,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p022-t255 pages=22 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 299 092 482 | 327 305 614 | 626 398 096 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 910 533 | 226 691 371 | 273 601 904 |  |
@@ -369,7 +369,7 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- tableau id=p022-t401 pages=22 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 299 092 482 | 327 305 614 | 626 398 096 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 46 910 533 | 226 691 371 | 273 601 904 |  |
@@ -403,7 +403,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p024-t221 pages=24 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien |  | 792 189 395 | 792 189 395 |  | 792 189 395 | 792 189 395 |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 274 810 605 | 274 810 605 |  | 274 810 605 | 274 810 605 |
@@ -682,7 +682,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t254 pages=31 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale (nouveau) | 42 800 000 | 7 200 000 | 50 000 000 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 30 000 000 |  | 30 000 000 |  |
@@ -696,7 +696,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t461 pages=31 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale (nouveau) | 42 800 000 | 7 200 000 | 50 000 000 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 30 000 000 |  | 30 000 000 |  |
@@ -738,7 +738,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p033-t221 pages=33 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |

@@ -300,7 +300,7 @@ En 2024, les programmes de la mission Outre-mer ne connaissent pas d’évolutio
 <!-- tableau id=p013-t504 pages=13 -->
 Tableau n° 2 :  évolution des crédits de la mission outre-mer
 
-| A périmètre constant | A périmètre constant | AE (en M€) › LFI 2023 | AE (en M€) › PLF 2024 | Evolution | CP (en M€) › LFI 2023 | CP (en M€) › PLF 2024 | Evolution |
+| A périmètre constant | + | AE (en M€) › LFI 2023 | AE (en M€) › PLF 2024 | Evolution | CP (en M€) › LFI 2023 | CP (en M€) › PLF 2024 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P123 | conditions de vie | 953,48 | 1 022,97 | 7,29% | 783,99 | 789,42 | 0,69% |
 | P138 | emploi OM | 1 765,16 | 1 881,45 | 6,59% | 1 758,54 | 1 868,19 | 6,24% |

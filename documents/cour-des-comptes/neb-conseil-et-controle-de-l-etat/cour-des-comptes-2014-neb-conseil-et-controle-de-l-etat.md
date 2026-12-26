@@ -358,7 +358,7 @@ Pour le programme 164, l’exécution a été inférieure aux plafonds arrêtés
 <!-- tableau id=p019-t261 pages=19 -->
 Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
 
-| en ETPT | en ETPT | 2012 | 2013 | 2014 |
+| en ETPT | + | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Programme 165 | Schéma d'emploi | 42 | 41 | 42 |
 | › | Plafond d'emploi (ETPT) | 3 655 | 3 713 | 3 738 |
@@ -481,7 +481,7 @@ Il s’agit d’une dépense discrétionnaire, à hauteur de 0,04 M€ en 2014, 
 <!-- tableau id=p025-t212 pages=25 -->
 Tableau n° 8 : Evolution des dépenses d’immobilisation
 
-| en M€ | en M€ | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
+| en M€ | + | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 165 | Immobilisations corporelles | 5,44 | 8,9 | 3,58 | 6,42 | 15,35 | 7,65 | 6,79 | 5,09 |
 | › | Immobilisations incorporelles | 1,04 | 1,22 | 0,29 | 0,29 | 0,32 | 1,17 | 2,79 | 1,1 |

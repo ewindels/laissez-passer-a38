@@ -45,7 +45,7 @@ Programme 333 - Moyens mutualisés des administrations déconcentrées
 <!-- tableau id=p002-t416 pages=2 -->
 Programme 401 - Transition numérique de l’Etat et modernisation de l’action publique
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 1,39 Md€ 1,35 Md€ | 1,30 Md€ 1,26 Md€ | 1,16 Md€ 1,23 Md€ |
 <!-- /tableau -->
@@ -380,7 +380,7 @@ Pour le programme 333, les crédits hors titre 2 ont fait l’objet d’ajusteme
 <!-- tableau id=p019-t352 pages=19 -->
 Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
 
-| en ETPT | en ETPT | 2012 | 2013 | 2014 |
+| en ETPT | + | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Programme 129 | Schéma d'emploi | 72 | 109 | 118,1 |
 | › | Plafond d'emploi (ETPT) | 2 829 | 2 185 | 2 228 |

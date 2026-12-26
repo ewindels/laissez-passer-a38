@@ -482,7 +482,7 @@ Les budgets annexes et les comptes spéciaux enregistrent un excédent de 1 681 
 <!-- tableau id=p025-t278 pages=25 -->
 Tableau n° 3 : solde des comptes spéciaux (en M€)
 
-| en M€ | en M€ | Recettes | LFI 2015 › Recettes | LFI 2015 › Dépenses | LFI 2015 › Dépenses | LFI 2015 › Solde | LFI 2015 › Solde | Recettes | Exécution 2015 › Recettes | Exécution 2015 › Dépenses | Exécution 2015 › Dépenses | Exécution 2015 › Solde | Exécution 2015 › Solde |
+| en M€ | + | Recettes | LFI 2015 › Recettes | LFI 2015 › Dépenses | LFI 2015 › Dépenses | LFI 2015 › Solde | LFI 2015 › Solde | Recettes | Exécution 2015 › Recettes | Exécution 2015 › Dépenses | Exécution 2015 › Dépenses | Exécution 2015 › Solde | Exécution 2015 › Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides à l'acquisition de véhicules propres |  | 242 |  | 242 |  | 0 |  | 302 |  | 226 |  | 76 |  |
 | Financement des aides aux collectivités pour l'électrification rurale |  | 377 |  | 377 |  | 0 |  | 375 |  | 404 |  | -29 |  |
@@ -4972,7 +4972,7 @@ ANNEXES 217
 <!-- tableau id=p217-t223 pages=217 -->
 Annexe n° 2 : les objectifs de la LPFP 2014-2019 pour l’État et les APUC
 
-| Année | Année | 2015 | 2016 | 2017 | Source |
+| Année | + | 2015 | 2016 | 2017 | Source |
 | --- | --- | --- | --- | --- | --- |
 | APUC | Solde effectif (% du PIB) | -3,6 | -3,3 | -2,7 | Art. 3 |
 | › | Solde structurel (% du PIB) | -2,7 | -2,5 | -2,1 | Rapport |

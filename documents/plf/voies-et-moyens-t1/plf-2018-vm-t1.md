@@ -4448,7 +4448,7 @@ DÉTAIL DES PLAFONNEMENTS POUR 2016, POUR 2017 ET POUR 2018
 <!-- entete-page: PLF 2018 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 137 -->
 
 <!-- tableau id=p137-t142 pages=137 -->
-| En milliers d'euros | En milliers d'euros | PLF 2018 - Prévision 2017 | PLF 2018 - Prévision 2018 |
+| En milliers d'euros | + | PLF 2018 - Prévision 2017 | PLF 2018 - Prévision 2018 |
 | --- | --- | --- | --- |
 | Taxe Affectataire |  | Prévision Reversements du produit Plafond prévisionnels 2017 2017 | Prévision Reversements du produit Plafond prévisionnels 2018 2018 |
 | F enra trc et pio rn is eA sN dF eR r d ée se la a ut xa x de e sa d Sd ti ati to ion nn se ll Re a à d il o'im (Tp Ao -s IFiti Eo Rn f Sor tf aa ti it oa nir se Rd ae ds i o) ANFr - Agence nationale des fréquences 8 329 2 850 5 479 8 571 2 850 5 721 |  |  |  |
@@ -4498,7 +4498,7 @@ DÉTAIL DES PLAFONNEMENTS POUR 2016, POUR 2017 ET POUR 2018
 <!-- entete-page: PLF 2018 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 139 -->
 
 <!-- tableau id=p139-t142 pages=139 -->
-| En milliers d'euros › Taxe Affectataire | En milliers d'euros › Taxe Affectataire |  | PLF 2018 - Prévision 2017 › P prr oév di us ii to 2n 0 d 1u 7 Plafond R pe rv ée v 2r iss 0ie 1om 7nne en lt ss |  | PLF 2018 - Prévision 2018 › Prévision Reversements du produit Plafond prévisionnels 2018 2018 |
+| En milliers d'euros › Taxe Affectataire | + |  | PLF 2018 - Prévision 2017 › P prr oév di us ii to 2n 0 d 1u 7 Plafond R pe rv ée v 2r iss 0ie 1om 7nne en lt ss |  | PLF 2018 - Prévision 2018 › Prévision Reversements du produit Plafond prévisionnels 2018 2018 |
 | --- | --- | --- | --- | --- | --- |
 | D dero vi ot ld e timbre pour la délivrance du permis de conduire en cas de perte ou ANTS - Agence nationale des titres sécurisés 15 000 7 000 8 000 15 000 7 000 8 000 |  |  |  |  |  |
 | C déo cn etr mib bu rt eio 2n 0 v 0is 3ée au II de l'article 8 de l'ordonnance n° 2003-1213 du 18 F auo n réd ps ed r' ta os irs eu dra en sc me éfo tr iem rsation (FAF) des chefs d'entreprise inscrits 60 700 54 000 6 700 |  |  |  |  |  |

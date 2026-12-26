@@ -213,7 +213,7 @@ MISSION CULTURE 11
 <!-- tableau id=p011-t220 pages=11 -->
 Tableau n° 1 : Effort financier de l’État en faveur du secteur de la culture et de la communication
 
-| En millions d'euros (CP) et en % | En millions d'euros (CP) et en % | 2012 › Montant | 2012 › Part | 2013 › Montant | 2013 › Part | 2014 › Montant | 2014 › Part |
+| En millions d'euros (CP) et en % | + | 2012 › Montant | 2012 › Part | 2013 › Montant | 2013 › Part | 2014 › Montant | 2014 › Part |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la culture et de la communication | Mission "Culture" | 2 650,2 | 21% | 2 638,0 | 20% | 2 582,0 | 20% |
 |  | Mission "Médias" | 1 158,3 | 9% | 966,8 | 7% | 815,9 | 6% |

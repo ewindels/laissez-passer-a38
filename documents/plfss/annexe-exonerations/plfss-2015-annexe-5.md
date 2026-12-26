@@ -1463,7 +1463,7 @@ Les cotisations et contributions dues par l’employeur ou l’apprenti sont cal
 <!-- tableau id=p047-t397 pages=47 -->
 Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
 
-| Avant 18 ans | Avant 18 ans | De 18 à 20 ans | 21 ans et plus |
+| Avant 18 ans | + | De 18 à 20 ans | 21 ans et plus |
 | --- | --- | --- | --- |
 | 1ère année d’apprentissage |  |  |  |
 | › Rémunération | 25 % du SMIC | 41 % du SMIC | 53 % du SMIC |
@@ -2773,7 +2773,7 @@ B. Employeurs éligibles au CICE ; 1/ Pour les employeurs de onze salariés et p
 3/ Pour les entreprises éligibles au régime bonifié (employeurs respectant certaines conditions relatives au lieu d’implantation, au secteur d’activité, au montant du chiffre d’affaires… dont le champ est défini au IV de l’article L. 752-3-2) : exonération totale des cotisations patronales de sécurité sociale, sauf ATMP, jusqu’à 1,6 Smic ; pour les rémunérations supérieures à 1,6 Smic mais inférieures à 2 Smic, exonération totale des cotisations patronales de sécurité sociale, sauf ATMP, sur la partie du salaire égale à 1,6 Smic (« plateau d’exonération », ou « franchise d’exonération ») ; pour les rémunérations égales ou supérieures à 2 Smic, cette exonération est ensuite dégressive et s’annule à 3 Smic. Quelle que soit la forme de l’exonération, le montant de l’exonération est calculé chaque mois civil, pour chaque salarié, en fonction du nombre d’heures de travail rémunérées au cours du mois.
 
 <!-- tableau id=p087-t214 pages=87 -->
-| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2014, pour les employeurs pouvant bénéficier du CICE |
+| Seuils de salaire horaire brut déterminant le montant de l’exonération (en fonction du Smic) | + | Pour les employeurs ne pouvant pas bénéficier du CICE | A compter du 1er janvier 2014, pour les employeurs pouvant bénéficier du CICE |
 | --- | --- | --- | --- |
 | Exonération de droit commun | Seuil d’exonération totale Seuil à partir duquel l’exonération devient dégressive Seuil à partir duquel l'exonération devient nulle | 1,4 Smic 1,4 Smic 3,8 Smic | 1,4 Smic 1,4 Smic 2,6 Smic |
 | › Employeurs de moins de 11 salariés | Seuil d’exonération totale et niveau de la franchise d’exonération Seuil à partir duquel l’exonération devient dégressive Seuil à partir duquel l'exonération devient nulle | 1,4 Smic 2,2 Smic 3,8 Smic | 1,4 Smic 1,8 Smic 2.8 Smic |

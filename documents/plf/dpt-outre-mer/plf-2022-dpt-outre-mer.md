@@ -13384,7 +13384,7 @@ métropole.
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p364-t235 pages=364-367 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 110302 | Réduction, dans la limite d’un certain montant, pour les contribuables des départements d’outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane et à Mayotte) et de la retenue à la source sur les traitements, salaires, pensions et rentes viagères, servis à des personnes domiciliées fiscalement hors de France lorsque ces revenus proviennent de ces départements (8 % et 14,4 % au lieu de 12 % et 20 %) Bénéficiaires 2020 : 360314 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1960 - Dernière modification : 2018 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 197-I-3 et 182 A-III dernier alinéa | 382 | 353 | 353 |
 | 710107 | Exonération de TVA des ventes et importations de riz à La Réunion Bénéficiaires 2020 : 520000 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1954 - Dernière modification : 1954 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 295-1 2° | 1 | 1 | 1 |
@@ -13969,7 +13969,7 @@ Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), not
 <!-- tableau id=p388-t140 pages=388-389 -->
 Tableau A – Compléments de rémunération 2020 dans les DOM par missions et programmes
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | Guadeloupe | Guyane | Martinique | Mayotte | Réunion | Total DOM |
+| Numéro et intitulé du programme | + | Guadeloupe | Guyane | Martinique | Mayotte | Réunion | Total DOM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde |  |  |  |  |  | - |
 | 151 | Français à l'étranger et affaires consulaires |  |  |  |  |  | - |
@@ -14024,7 +14024,7 @@ Tableau A – Compléments de rémunération 2020 dans les DOM par missions et p
 <!-- tableau id=p389-t526 pages=389-390 -->
 Tableau B – Compléments de rémunération 2020 dans les COM par missions et programmes
 
-| Numéro et intitulé du programme | Numéro et intitulé du programme | Nouvelle-Calédonie | Polynésie | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
+| Numéro et intitulé du programme | + | Nouvelle-Calédonie | Polynésie | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
 | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde | 93 938 |  |  |  | 93 938 |
 | 354 | Administration territoriale de l'État | 3 636 122 | 3 989 361 | 877 368 | 2 271 270 | 10 774 121 |

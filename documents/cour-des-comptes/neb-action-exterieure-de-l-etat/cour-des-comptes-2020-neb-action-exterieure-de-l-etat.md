@@ -1728,7 +1728,7 @@ Source : données MEAE et Chorus, présentation Cour
 <!-- tableau id=p091-t190 pages=91 -->
 4- Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso/crédits disponibles. | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. |
+| M€ | + | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso/crédits disponibles. | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | AE | 1 780,9 | 1 749,8 | 98,3 % | 1 835,6 | 1 778,6 | 96,9% |
 | › | CP | 1 775,4 | 1 750,0 | 98,6 % | 1 821,6 | 1 764,9 | 98,0% |

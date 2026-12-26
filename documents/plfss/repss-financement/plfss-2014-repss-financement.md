@@ -2454,7 +2454,7 @@ ou en moins induits par le non respect de la neutralité financière par le part
 La loi organique n°2010-1380 du 13 novembre 2010 relative à la gestion de la dette sociale a autorisé, à titre dérogatoire, la LFSS pour 2011 à porter un schéma de reprise de dette susceptible de repousser de quatre années la date prévisionnelle de fin de vie de la CADES. La loi de financement pour 2011 a ainsi prévu d’une part, le transfert à la CADES en 2011 d’un montant maximum 68 Md€, au titre des déficits cumulés 2009-2010 du régime général (hors branche AT-MP) et du fonds de solidarité vieillesse ainsi que des déficits 2011 des branches maladie et famille, et d’autre part le transfert progressif à la Caisse des déficits « vieillesse » (CNAV + FSV) 2011-2018 dans la limite globale de 62 Md€. En application de ces dispositions, le montant de la dette restant à amortir à fin 2013 devrait être de 132,6 Md€ (sous-indicateur n° 1). Sachant par ailleurs que les ressources de la Caisse ont quasiment doublé suite aux mesures prises en LFSS, et que les charges d’intérêts se maintiennent à un niveau bas, le ratio dette amortie/ressources affectées (sous-indicateur n°2) atteint, pour les exercices postérieurs à 2010, un niveau nettement supérieur à celui observé précédemment. Les perspectives d’extinction de la dette s’établissent quant à elles entre 2023 et 2026 (sous-indicateur n°3). Sous-indicateur n°1-6-1 : Montant de la dette reprise par la CADES et montant restant à amortir Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats :
 
 <!-- tableau id=p092-t401 pages=92 -->
-| Année | Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (p) | Objectif |
+| Année | + | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant total de la dette transférée à la | en Md€ | 117,6 | 134,6 | 134,6 | 202,4 | 209,0 | 216,7 |  |
 | CADES | en pts de PIB | 6 | 7,1 | 6,9 | 10,1 | 10,1 | 10,4 |  |
@@ -2526,7 +2526,7 @@ Construction de l’indicateur : le montant de la dette sociale portée par la C
 Finalité : les ressources propres de la CADES lui permettent d’une part de payer les intérêts dus sur la dette reprise et, d’autre part, d’amortir progressivement le principal. Cet indicateur a pour objet d’apprécier l’effectivité de l’amortissement de la dette sociale, en rapprochant les montants amortis au cours d’un exercice et le montant des intérêts versés par la CADES au cours de ce même exercice. Résultats : les montants de la dette amortie par la CADES et des intérêts versés sont présentés dans le tableau suivant :
 
 <!-- tableau id=p094-t199 pages=94 -->
-| Année | Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (p) | Objectif |
+| Année | + | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources affectées | en Md€ | 6,0 | 8,1 | 8,2 | 15,5 | 16,0 | 16,0 | Augmentation du ratio dette amortie / ressources |
 | Intérêts versés par la CADES | en Md€ | 3,1 | 2,8 | 3,0 | 3,8 | 4,1 | 3,4 |  |

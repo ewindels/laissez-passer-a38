@@ -367,7 +367,7 @@ Aides aux personnes physiques :
 - 300M€ pour l’accompagnement des salariés en difficulté.
 
 <!-- tableau id=p012-t468 pages=12-13 -->
-| Montants en M€ | Montants en M€ | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
+| Montants en M€ | + | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ANRU (Subventions) | 324 | 400 | 400 | 530 | 546 |  |
 |  | ANRU (Prêts) | 350 | 450 | 280 | 260 | 260 | 3 800 |
@@ -446,7 +446,7 @@ En 2025, Action Logement a également émis 1 Md€ d’émissions obligataires,
 Les emplois réalisés en 2025 s’élèvent à 3 145M€.  Ils représentent 104 % de l’objectif annuel de 2 911 M€ retenu pour l’exercice 2025 et 112% de l’objectif 2025 retenu dans la convention quinquennale.
 
 <!-- tableau id=p014-t563 pages=14-15 -->
-| Montants en M€ | Montants en M€ | 2024 | 2025 | Objectifs 2025 (CQ) | Objectifs 2025 (révisés) | Atteinte des objectifs 2025 |
+| Montants en M€ | + | 2024 | 2025 | Objectifs 2025 (CQ) | Objectifs 2025 (révisés) | Atteinte des objectifs 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | ANRU (Subventions) | 400 | 400 | 400 | 400 | 100% |
 |  | ANRU (Prêts) | 600 | 341 | 280 | 340 | 122% |

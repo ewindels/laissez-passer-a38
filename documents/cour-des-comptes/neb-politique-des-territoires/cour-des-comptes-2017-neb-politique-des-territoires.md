@@ -860,7 +860,7 @@ En 2017, le rythme de déploiement du dispositif des maisons de service au publi
 <!-- tableau id=p041-t378 pages=41 -->
 Tableau n° 16 : Dépenses d’intervention du programme 112
 
-| (en M€) | (en M€) | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
+| (en M€) | + | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- | --- | --- | --- |
 | PAT |  | 20,00 | 19,00 | 18,50 | 17,98 |
 | CPER |  | 127,97 | 100,81 | 90,16 | 96,43 |

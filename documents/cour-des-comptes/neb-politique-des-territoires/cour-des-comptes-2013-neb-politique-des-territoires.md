@@ -320,7 +320,7 @@ Le renforcement du suivi de l’exécution des dispositifs et du dialogue de ges
 <!-- tableau id=p013-t281 pages=13 -->
 Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
-| M€ | M€ | Programme 112 › AE | Programme 112 › CP | Programme 162 › AE | Programme 162 › CP | Mission › AE | Mission › CP |
+| M€ | + | Programme 112 › AE | Programme 112 › CP | Programme 162 › AE | Programme 162 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | LFI | 262,34 | 279,78 | 41,19 | 41,08 | 303,53 | 320,86 |
 |  | LFR | -10,83 | -16,54 | -3,47 | -3,47 | -14,30 | -20,00 |
@@ -360,7 +360,7 @@ En ce qui concerne le PITE, les crédits votés en LFI ont été abondés par le
 <!-- tableau id=p014-t270 pages=14 -->
 Evolution des crédits de 2011 à 2013
 
-| M€ | M€ | AE › 2011 | AE › 2012 | AE › 2013 | CP › 2011 | CP › 2012 | CP › 2013 |
+| M€ | + | AE › 2011 | AE › 2012 | AE › 2013 | CP › 2011 | CP › 2012 | CP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Crédits ouverts | 302,6 | 282,8 | 262,34 | 286,8 | 300,5 | 279,78 |
 | › Programme 112 | Crédits disponibles | 328,5 | 266,0 | 296,31 | 278,4 | 254,3 | 268,98 |
@@ -412,7 +412,7 @@ Des discordances de données d’exécution, notamment en matière d’engagemen
 <!-- tableau id=p016-t476 pages=16 -->
 Ecart sur les crédits consommés en AE entre les données de consommation réelles et celles restituées par Chorus
 
-| AE M€ | AE M€ | Programme | Programme | Mission |
+| AE M€ | + | Programme | Programme | Mission |
 | --- | --- | --- | --- | --- |
 |  |  | 112 | 162 |  |
 | 2011 | Crédits consommés DATAR et M Intérieur | 326,99 | 90,57 | 417,56 |
@@ -562,7 +562,7 @@ Les dépenses de la mission sont principalement des dépenses d’intervention (
 <!-- tableau id=p022-t256 pages=22 -->
 Décomposition de la dépense par titre en 2013
 
-| M€ | M€ | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Mission | Mission |
+| M€ | + | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Titre 2 | 9,44 | 3,8% | - | - | 9,48 | 3,1% |
 |  | Titre 3 | 17,12 | 7,0% | 3,59 | 6,4% | 20,78 | 6,9% |

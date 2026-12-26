@@ -17212,7 +17212,7 @@ Par ailleurs, l’article 55 de la loi n° 2022-1726 du 30 décembre 2022 de fin
 L’ensemble des dispositions susmentionnées a été modifié par l’article 136 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 (« contemporanéisation » au mois le mois du versement des fractions prévue à partir de 2026), l’article 109 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 (gel en valeur susmentionné) et l’article 131 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 (abrogation de la « contemporanéisation » au mois le mois du versement des fractions initialement prévu à partir de 2026, suppression contraire à l’intention du législateur de la base de calcul de la TVA ex-CVAE des régions).
 
 <!-- tableau id=p395-t351 pages=395 -->
-| Fractions légales ou parts fixes | Fractions légales ou parts fixes | Base légale | Champ du dispositif |
+| Fractions légales ou parts fixes | + | Base légale | Champ du dispositif |
 | --- | --- | --- | --- |
 | TVA | TVA des régions (ex-DGF) | Art. 149 de la loi de finances pour 2017 | Fraction non visée |
 | › | TVA des communes et EPCI (ex-CVAE) | Art. 55 de la loi de finances pour 2023 | Fraction visée |

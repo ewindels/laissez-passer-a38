@@ -247,7 +247,7 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- tableau id=p015-t254 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 873 617 | 9 995 116 | 17 386 422 | 11 293 537 | 71 548 692 | 71 748 692 |
 | 02 | Coordination de la sécurité et de la défense | 27 845 719 | 64 319 498 | 25 932 720 | 2 681 061 | 120 778 998 | 120 778 998 |
@@ -279,7 +279,7 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- tableau id=p016-t131 pages=16 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 873 617 | 9 995 116 | 21 262 422 | 11 293 537 | 75 424 692 | 75 624 692 |
 | 02 | Coordination de la sécurité et de la défense | 27 845 719 | 64 190 427 | 25 031 791 | 2 601 061 | 119 668 998 | 119 668 998 |
@@ -313,7 +313,7 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 591 517 | 10 032 519 | 38 218 638 | 11 871 250 | 91 713 924 |
 | 02 | Coordination de la sécurité et de la défense | 23 002 249 | 68 030 845 | 14 478 133 | 2 099 787 | 107 611 014 |
@@ -334,7 +334,7 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- tableau id=p017-t522 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 591 517 | 8 011 785 | 22 148 310 | 11 887 500 | 73 639 112 |
 | 02 | Coordination de la sécurité et de la défense | 23 002 249 | 64 544 799 | 10 607 544 | 1 849 787 | 100 004 379 |
@@ -360,7 +360,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p018-t378 pages=18 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 59 398 274 |
 | 02 | Coordination de la sécurité et de la défense | 90 722 086 |
@@ -386,7 +386,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p019-t335 pages=19 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 21 487 295 | 11 067 810 | 20 003 104 | 11 470 195 | 64 028 404 |
 | 02 | Coordination de la sécurité et de la défense | 16 883 650 | 85 462 324 | 7 523 298 | 2 169 142 | 112 038 414 |
@@ -552,7 +552,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 91 713 924 | 73 639 112 |
 | 02 | Coordination de la sécurité et de la défense | 107 611 014 | 100 004 379 |
@@ -802,7 +802,7 @@ Commentaires techniques : Cet indicateur est mesuré par le quotient de l’effe
 <!-- tableau id=p031-t252 pages=31 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 873 617 | 38 675 075 | 71 748 692 | 32 873 617 | 42 551 075 | 75 624 692 |
 | 02 | Coordination de la sécurité et de la défense | 27 845 719 | 92 933 279 | 120 778 998 | 27 845 719 | 91 823 279 | 119 668 998 |
@@ -836,7 +836,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p032-t131 pages=32 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 31 591 517 | 60 122 407 | 91 713 924 | 31 591 517 | 42 047 595 | 73 639 112 |
 | 02 | Coordination de la sécurité et de la défense | 23 002 249 | 84 608 765 | 107 611 014 | 23 002 249 | 77 002 130 | 100 004 379 |
@@ -944,7 +944,7 @@ Les sorties ont été conformes aux prévisions. Concernant les entrées, l'éca
 <!-- tableau id=p034-t546 pages=34 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 499 |  | 541 |
 | 02 | Coordination de la sécurité et de la défense | 359 |  | 363 |
@@ -966,7 +966,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 <!-- tableau id=p035-t113 pages=35 -->
-| ARTICLE D’EXÉCUTION ET INTITULÉ DE L’ACTION | ARTICLE D’EXÉCUTION ET INTITULÉ DE L’ACTION | LFI 2006 (ETPT) | TRANSFERT DE GESTION (ETPT) | RÉALISATION 2006 (ETPT) |
+| ARTICLE D’EXÉCUTION ET INTITULÉ DE L’ACTION | + | LFI 2006 (ETPT) | TRANSFERT DE GESTION (ETPT) | RÉALISATION 2006 (ETPT) |
 | --- | --- | --- | --- | --- |
 | 10 | CABINET DU PREMIER MINISTRE ET MINISTRES RATTACHÉS | 300 |  | 319,66 |
 | 11 | SECRÉTARIAT GÉNÉRAL DU GOUVERNEMENT | 97 |  | 93,89 |
@@ -2126,7 +2126,7 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- tableau id=p071-t254 pages=71 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | 02 | Action sociale interministérielle | 65 838 286 | 2 000 000 |  | 67 838 286 | 67 838 286 |
@@ -2146,7 +2146,7 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- tableau id=p071-t464 pages=71 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | 02 | Action sociale interministérielle | 65 838 286 | 2 000 000 |  | 67 838 286 | 67 838 286 |
@@ -2171,7 +2171,7 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- tableau id=p072-t255 pages=72 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 66 845 265 |  | 2 178 207 | 69 023 472 |
 | 02 | Action sociale interministérielle | 57 610 824 |  | 234 452 | 57 845 276 |
@@ -2183,7 +2183,7 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- tableau id=p072-t385 pages=72 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 65 857 369 |  | 2 178 207 | 68 035 576 |
 | 02 | Action sociale interministérielle | 55 943 610 | 14 314 | 242 719 | 56 200 643 |
@@ -2200,7 +2200,7 @@ Avertissement
 Sont reportés dans le tableau ci-dessous les coûts directs par action arrêtés en mars 2007 par le département comptable ministériel, en liaison avec le ministère concerné. Les coûts directs comprennent les charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), le rattachement de charges à l’exercice et les charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). L’attention est appelée sur le caractère encore lacunaire de ces données. En effet, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. Les dotations aux amortissements et les variations de stocks, ainsi que dans une moindre mesure les dotations aux provisions (nettes des reprises), ne sont donc pas exhaustives. Ces montants sont repris et retraités dans le cadre de l’analyse des coûts des actions (partie dans laquelle est précisé le périmètre de charges couvert).
 
 <!-- tableau id=p073-t378 pages=73 -->
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Total |
+| Numéro et intitulé de l’action | + | Total |
 | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 68 443 336 |
 | 02 | Action sociale interministérielle | 72 043 739 |
@@ -2217,7 +2217,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p074-t335 pages=74 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 63 619 480 | 2 698 427 | 66 317 907 |
 | 02 | Action sociale interministérielle | 41 337 553 | 137 000 | 41 474 553 |
@@ -2321,7 +2321,7 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- tableau id=p077-t236 pages=77 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 69 023 472 | 68 035 576 |
 | 02 | Action sociale interministérielle | 57 845 276 | 56 200 643 |
@@ -2568,7 +2568,7 @@ En 2006, les frais de gestion versés par l’Etat à MFP Services représentent
 <!-- tableau id=p087-t252 pages=87 -->
 LOI DE FINANCES INITIALE
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires |  | 69 836 072 | 69 836 072 |  | 69 836 072 | 69 836 072 |
 | 02 | Action sociale interministérielle |  | 67 838 286 | 67 838 286 |  | 67 838 286 | 67 838 286 |
@@ -2590,7 +2590,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p087-t553 pages=87 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires |  | 69 023 472 | 69 023 472 |  | 68 035 576 | 68 035 576 |
 | 02 | Action sociale interministérielle |  | 57 845 276 | 57 845 276 |  | 56 200 643 | 56 200 643 |

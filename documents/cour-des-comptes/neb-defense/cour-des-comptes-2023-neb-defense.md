@@ -708,7 +708,7 @@ en charge d’aléas et de révisions de prix. La mission Défense a également 
 <!-- tableau id=p031-t203 pages=31 -->
 Tableau n° 5 : crédits consommés par le ministère des armées dans le cadre des plans de relance et de résilience (M€)
 
-| Programme | Programme | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Reste à payer |
+| Programme | + | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Reste à payer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 362 – Écologie | 196,6 | 54,3 | -0,2 | 62,6 | -0,1 | 44,2 | 35,2 |
 |  | 363 – Compétitivité | 158,2 | 150,5 | 157,4 | 154,8 | - | 7,1 | 3,2 |
@@ -1703,7 +1703,7 @@ La disponibilité des principales capacités militaires a quant à elle connu un
 <!-- tableau id=p066-t146 pages=66 -->
 Tableau n° 15 :  indicateurs d’activité opérationnelle et de disponibilité des principaux équipements des armées (programme 178)
 
-| Indicateur | Indicateur | Norme LPM 2019-2025 | 2019 (r.) | 2020 (r.) | 2021 (r.) | 2022 (r.) | 2023 (p.) |
+| Indicateur | + | Norme LPM 2019-2025 | 2019 (r.) | 2020 (r.) | 2021 (r.) | 2022 (r.) | 2023 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Journées de préparation opérationnelle (terre) | 90 jours | 82 | 79 | 83 | 78 | 83 |
 | › Activité opérationnelle | Pilote d’hélicoptère hors forces spéciales (terre) | 200 heures de vol | 173 | 163 | 178 | 184 | 144 |
@@ -1734,7 +1734,7 @@ En ce qui concerne le programme 146, les commandes et livraisons des principaux 
 <!-- tableau id=p067-t374 pages=67 -->
 Tableau n° 16 :  indicateurs de réalisation des équipements par système de force (programme 146)
 
-| Taux de réalisation | Taux de réalisation | 2019 (r.) | 2020 (r.) | 2021 (r.) | 2022 (r.) | 2023 (p.) | 2023 (r.) |
+| Taux de réalisation | + | 2019 (r.) | 2020 (r.) | 2021 (r.) | 2022 (r.) | 2023 (p.) | 2023 (r.) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Commandement et maîtrise de l’information | 43,2 % | 47,7 % | 63,4 % | 97,6 % | 80 % | 46,7 % |
 | › Système de forces | Projection-mobilité-soutien | 84,9 % | 80,5 % | 70,5 % | 42,2 % | 80 % | 59,0 % |
@@ -1946,7 +1946,7 @@ Les opérateurs ont néanmoins été confrontés à un impact de l’inflation s
 <!-- tableau id=p078-t133 pages=78 -->
 Tableau n° 19 : évolution des SCSP (en M€)
 
-| Opérateur | Opérateur | COP | LFI | Versées |
+| Opérateur | + | COP | LFI | Versées |
 | --- | --- | --- | --- | --- |
 |  | ISAE | 39,2 | 40,9 | 41,3 |
 |  | École polytechnique | 96,8 | 101,1 | 103,4 |

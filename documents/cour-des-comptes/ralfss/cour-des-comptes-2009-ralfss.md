@@ -912,7 +912,7 @@ Résultats du FFIPSA
 <!-- tableau id=p036-t198 pages=36 -->
 En M€
 
-| Branches | Branches | 2008 | 2007 | Variation |
+| Branches | + | 2008 | 2007 | Variation |
 | --- | --- | --- | --- | --- |
 |  | Produits | 6 774,3 | 6 395,2 | 379,1 |
 | Maladie | Charges | -8 305,0 | -7 592,2 | -712,8 |

@@ -2278,7 +2278,7 @@ Il convient également de souligner que 73% en valeur de ces contributions (y co
 <!-- tableau id=p066-t278 pages=66 -->
 Les taux de change retenus pour l’élaboration du PLF 2021 sont les suivants :
 
-| Taux de change retenus pour l’élaboration du PLF 2021 | Taux de change retenus pour l’élaboration du PLF 2021 | €/1DEV | DEV/1€ |
+| Taux de change retenus pour l’élaboration du PLF 2021 | + | €/1DEV | DEV/1€ |
 | --- | --- | --- | --- |
 | Couronnes danoises | DKK | 0,135 | 7,407 |
 | Dollars américains | USD | 0,859 | 1,165 |
@@ -2308,7 +2308,7 @@ Les tableaux ci-dessous présentent l’ensemble des contributions par unité de
 Toutes les contributions payables en devises ont été valorisées en euros aux taux indiqués ci-dessus. Les contributions internationales en devises hors OMP représentent 29% de la dotation des CIOMP. Les OMP représentent encore 44% de l'action 4, malgré la baisse continue de leur budget.
 
 <!-- tableau id=p066-t688 pages=66-67 -->
-| (1) Opérations de maintien de la paix (OMP) | (1) Opérations de maintien de la paix (OMP) | 293 885 884 |
+| (1) Opérations de maintien de la paix (OMP) | + | 293 885 884 |
 | --- | --- | --- |
 | (ces chiffres relèvent d’estimations à la date du PLF 2021) |  |  |
 | Crédits affectés aux différentes catégories de contributions, en € |  | AE = CP |

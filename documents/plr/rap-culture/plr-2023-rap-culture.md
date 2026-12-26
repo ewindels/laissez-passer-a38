@@ -18157,7 +18157,7 @@ Ce plafond a été respecté, avec une consommation à hauteur de 8 959 ETPT, so
 <!-- tableau id=p429-t664 pages=429 -->
 Ventilation détaillée de la répartition du plafond d’emplois par service :
 
-| Service | Service | LFI 2023 | Réalisation 2023 | Écart à la LFI |
+| Service | + | LFI 2023 | Réalisation 2023 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
 | Administration centrale |  | 1 474,80 | 1 464,25 | -10,55 |
 | Services régionaux - Directions régionales des affaires culturelles |  | 2 399,00 | 2 398,93 | -0,07 |

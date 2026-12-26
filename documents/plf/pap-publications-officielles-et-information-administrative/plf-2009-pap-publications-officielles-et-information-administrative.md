@@ -222,7 +222,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 <!-- tableau id=p013-t186 pages=13 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2008 | 2009 | Différence entre 2008 et 2009 |
+| Numéro des lignes et désignation des recettes | + | 2008 | 2009 | Différence entre 2008 et 2009 |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 196 783 500 | 190 552 689 | -6 230 811 |
 | 7100 | Variation des stocks (production stockée) | 0 | 0 | 0 |
@@ -241,7 +241,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p013-t400 pages=13 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2008 | 2009 | Différence entre 2008 et 2009 |
+| Numéro des lignes et désignation des recettes | + | 2008 | 2009 | Différence entre 2008 et 2009 |
 | --- | --- | --- | --- | --- |
 | Reprise du résultat d’exploitation |  | 15 868 944 | 10 810 971 | -5 057 973 |
 | 9800 | Dotations aux amortissements | 0 | 0 | 0 |
@@ -550,7 +550,7 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- tableau id=p025-t254 pages=25 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 57 934 922 | 700 000 | 58 634 922 |  |
 | 02 | Diffusion des données | 47 314 780 | 2 440 000 | 49 754 780 |  |
@@ -563,7 +563,7 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 <!-- tableau id=p025-t423 pages=25 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 702 754 | 1 550 000 | 60 252 754 |  |
 | 02 | Diffusion des données | 46 369 864 | 4 705 000 | 51 074 864 |  |
@@ -732,7 +732,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 58 634 922 | 60 252 754 |
 | 02 | Diffusion des données | 49 754 780 | 51 074 864 |
@@ -979,7 +979,7 @@ Précisions méthodologiques : Effectifs gérants (en ETPT) consacrant la majeur
 <!-- tableau id=p041-t221 pages=41 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 10 592 063 | 48 042 859 | 58 634 922 | 10 592 063 | 49 660 691 | 60 252 754 |
 | 02 | Diffusion des données | 16 959 867 | 32 794 913 | 49 754 780 | 16 959 867 | 34 114 997 | 51 074 864 |
@@ -1026,7 +1026,7 @@ Le coût moyen par catégorie d’emploi indiqué ci-dessous intègre les rémun
 <!-- tableau id=p042-t271 pages=42 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Intégration et édition des données | 158 |
 | 02 | Diffusion des données | 253 |
@@ -1321,7 +1321,7 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- tableau id=p053-t254 pages=53 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 483 000 |  | 30 483 000 |  |
 | 02 | Renseignement administratif | 9 211 000 |  | 9 211 000 |  |
@@ -1334,7 +1334,7 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 <!-- tableau id=p053-t415 pages=53 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 29 683 000 |  | 29 683 000 |  |
 | 02 | Renseignement administratif | 9 211 000 |  | 9 211 000 |  |
@@ -1483,7 +1483,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p058-t236 pages=58 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 30 483 000 | 29 683 000 |
 | 02 | Renseignement administratif | 9 211 000 | 9 211 000 |
@@ -1674,7 +1674,7 @@ Précisions méthodologiques : Numérateur : nombre des gestionnaires RH à la d
 <!-- tableau id=p066-t221 pages=66 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 15 692 000 | 14 791 000 | 30 483 000 | 15 692 000 | 13 991 000 | 29 683 000 |
 | 02 | Renseignement administratif | 2 393 800 | 6 817 200 | 9 211 000 | 2 393 800 | 6 817 200 | 9 211 000 |
@@ -1747,7 +1747,7 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- tableau id=p067-t708 pages=67 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 275 |
 | 02 | Renseignement administratif | 49 |

@@ -1288,7 +1288,7 @@ En 2019, comme les deux années précédentes, la documentation budgétaire asso
 <!-- tableau id=p082-t200 pages=82 -->
 Tableau n°7 : Retours financiers par nature : réalisation et prévision
 
-| Natures de retours | Natures de retours | Retours réalisés 2011 - 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › À partir de 2024 | Total en M€ |
+| Natures de retours | + | Retours réalisés 2011 - 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › À partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et produits assimilés |  | 90 | 22 |  | 0 | 1 | 2 | 0 | 115 |
 | Reversement de la rémunération (intérêts, redevances et autres recettes) |  | 409 | 122 | 138 | 130 | 119 | 196 | 2 145 | 3 259 |
@@ -1585,7 +1585,7 @@ Source : LFI 2019 et PAP 2020 de la mission. La répartition en % se lit sur l�
 <!-- tableau id=p095-t215 pages=95 -->
 Annexe 7 - Écart budgétisation/consommation 2019 par programme et action (CP en M€)
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | CP LFI 2019 | CP LFI 2019 | CP consommés 2019 | CP consommés 2019 |
+| Numéro et intitulé du programme et de l’action | + | CP LFI 2019 | CP LFI 2019 | CP consommés 2019 | CP consommés 2019 |
 | --- | --- | --- | --- | --- | --- |
 |  | 421 – soutien des progrès de l’enseignement supérieur et de la recherche | 212,5 |  | 212,5 |  |
 | 01- Nouveaux cursus à l’université |  |  | 12,5 |  | 29,5 |

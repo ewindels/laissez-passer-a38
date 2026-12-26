@@ -1505,7 +1505,7 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 79
 <!-- tableau id=p079-t192 pages=79 -->
 \405. Le compte de résultat de 2009 : Tableau des charges nettes.
 
-| En millions € | En millions € |  | 2009 | 2008 (*) | 2007 |
+| En millions € | + |  | 2009 | 2008 (*) | 2007 |
 | --- | --- | --- | --- | --- | --- |
 |  | Charges de personnel |  | 133 094 | 132 692 | 131 762 |
 | › CHARGES DE FONCTIONNEMENT NETTES | Achats, variations de stocks et prestations externes |  | 20 404 | 19 271 | 18 203 |

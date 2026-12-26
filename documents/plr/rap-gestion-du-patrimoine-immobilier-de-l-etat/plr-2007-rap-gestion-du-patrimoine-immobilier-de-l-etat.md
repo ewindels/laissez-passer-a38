@@ -550,7 +550,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p022-t255 pages=22 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de | 139 000 000 |  | 139 000 000 | 139 000 000 |
 |  | l’État | 68 376 856 | 136 997 |  | 68 513 853 |
@@ -564,7 +564,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- tableau id=p022-t418 pages=22 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de | 139 000 000 |  | 139 000 000 | 139 000 000 |
 |  | l’État | 68 376 856 |  |  | 68 376 856 |
@@ -644,7 +644,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p025-t236 pages=25 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | 175 121 748 | 175 121 748 | 175 121 748 |  |  |
 | Totaux |  | 175 121 748 | 175 121 748 | 175 121 748 |  |  |
@@ -1028,7 +1028,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p038-t236 pages=38 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses immobilières (nouveau) | 753 125 852 | 684 478 870 | 684 478 870 |  |  |
 | Totaux |  | 753 125 852 | 684 478 870 | 684 478 870 |  |  |

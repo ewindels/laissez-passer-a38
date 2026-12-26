@@ -10160,7 +10160,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- /tableau -->
 
 <!-- tableau id=p291-t677 pages=291 -->
-| UO Guadeloupe | UO Guadeloupe | AE PITE | CP PITE |
+| UO Guadeloupe | + | AE PITE | CP PITE |
 | --- | --- | --- | --- |
 | Axe 1 | Actions préventives | 268 619,85 € | 134 309,85 € |
 | › Axe 2 | Réponse opérationnelle | 206 150,00 € | 164 920,00 € |
@@ -10178,7 +10178,7 @@ En ce qui concerne la réponse opérationnelle, deux études ont été lancées 
 Enfin, au niveau de la gouvernance, le soutien au processus de collecte a concentré la majorité des dépenses (financement des opérations de collecte des communes et entretien des barrages déviants expérimentaux). L’étude de préfiguration d’un syndicat mixte ouvert, qui aurait pour mission la gestion des sargasses, a également été lancée en fin d’année. Les conclusions sont attendues pour le second semestre 2025.
 
 <!-- tableau id=p292-t216 pages=292 -->
-| UO Martinique | UO Martinique | AE PITE | CP PITE |
+| UO Martinique | + | AE PITE | CP PITE |
 | --- | --- | --- | --- |
 | Axe 1 | Actions préventives | 503 400,00 € | 294 220,00 € |
 | › Axe 2 | Réponse opérationnelle | 1 039 857,70 € | 771 565,20 € |
@@ -10191,7 +10191,7 @@ Le premier semestre 2024 a été relativement calme en matière d’échouage de
 <!-- tableau id=p292-t367 pages=292 -->
 Budgétairement cela s’est traduit par un démarrage tardif des consommations à partir du mois de juin. Pour autant, le niveau de consommation atteint à la clôture est de 100 % en AE et 97 % en CP.
 
-| UO Saint-Martin | UO Saint-Martin | AE PITE | CP PITE |
+| UO Saint-Martin | + | AE PITE | CP PITE |
 | --- | --- | --- | --- |
 | Axe 3 | Gouvernance | 635 300,34 € | 433 734,86 € |
 | TOTAL |  | 635 300,34 € | 1 034 628,05 € |

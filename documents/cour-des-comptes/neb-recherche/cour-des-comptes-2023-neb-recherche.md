@@ -1033,7 +1033,7 @@ En conséquence, les crédits programmés en 2023 sur le programme sont reporté
 <!-- tableau id=p050-t285 pages=50 -->
 Tableau n° 11 : suivi de l’exécution des dépenses relatives au Campus hospitalo- universitaire Grand-Paris-Nord sur le programme 150 - Formations supérieures
 
-| En M€ | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| En M€ | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (nette de la réserve) | AE |  | 28,0 | 8,0 | 2,3 | 6,4 | 12,9 | 302,6 |
 |  | CP |  |  | 12,5 |  | 3,5 | 11,2 | 12,1 |
@@ -2099,7 +2099,7 @@ L’analyse des balances comptables sur un périmètre de 194 opérateurs de 201
 <!-- tableau id=p092-t151 pages=92 -->
 Tableau n° 33 :  évolution des charges d’électricité des opérateurs sur la période 2019- 2022 au regard de l’évolution de la SCSP
 
-| En M€ | En M€ | 2019 | 2020 | 2021 | 2022 | Evolution 2019 - 2022 |
+| En M€ | + | 2019 | 2020 | 2021 | 2022 | Evolution 2019 - 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | SCSP | 34,7 M€ | 35,2 M€ | 45,6 M€ | 61,4 M€ | 77 % |
 | › 142 | Electricité | 3,7 M€ | 4,5 M€ | 4,7 M€ | 6,5 M€ | 78 % |
@@ -2126,7 +2126,7 @@ Cette analyse peut être étendue avec prudence à 2023, mais sur un périmètre
 <!-- tableau id=p092-t507 pages=92 -->
 Tableau n° 34 :  évolution des charges d’électricité des opérateurs sur la période 2019- 2023 au regard de l’évolution de la SCSP
 
-| En M€ | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2019 - 2023 |
+| En M€ | + | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2019 - 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | SCSP | 33,0 M€ | 33,5 M€ | 43,7 M€ | 59,7 M€ | 61,7 M€ | 87 % |
 | › 142 | Electricité | 3,6 M€ | 4,5 M€ | 4,7 M€ | 6,5 M€ | 11,3 M€ | 211 % |

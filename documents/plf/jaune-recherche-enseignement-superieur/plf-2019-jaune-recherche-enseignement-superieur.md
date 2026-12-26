@@ -2932,7 +2932,7 @@ a) des revalorisations indiciaires : tous les échelons de tous les corps sont p
 - Attachés d’administration de l’Etat (création 10e échelon APAE), - Bibliothécaires (création 10e échelon bibliothécaires hors classe), - Ingénieurs d’études (filières ITRF et ITA) (création 10e échelon IGE/IE hors classe), - Corps de C-type (création d’un 12e échelon en C1). Les mesures statutaires et indiciaires entrées en vigueur avant le 1er janvier 2018 ne sont pas remises en cause par le décalage d’une année du protocole. S’agissant des agents relevant des organismes de recherche, le coût cumulé de la mise en œuvre du protocole est évalué à 98,88 M€ pour la période 2016-2020.
 
 <!-- tableau id=p117-t521 pages=117 -->
-| CNRS INRA INSERM INRIA IRSTEA INED | CNRS INRA INSERM INRIA IRSTEA INED | cumul 2016-2020 | cumul 2016-2020 |
+| CNRS INRA INSERM INRIA IRSTEA INED | + | cumul 2016-2020 | cumul 2016-2020 |
 | --- | --- | --- | --- |
 |  |  | 60 269 844 |  |
 |  |  | 16 740 667 |  |

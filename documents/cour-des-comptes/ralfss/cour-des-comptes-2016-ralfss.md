@@ -1546,7 +1546,7 @@ Les autres mesures nouvelles en recettes affectant le solde atteignent un montan
 <!-- tableau id=p065-t300 pages=65 -->
 En Md€
 
-| Intitulé de la mesure | Intitulé de la mesure | Impact en recettes |
+| Intitulé de la mesure | + | Impact en recettes |
 | --- | --- | --- |
 |  | Mesures liées au Pacte de responsabilité | -4,3 |
 | › Poursuite de la réduction des cotisations familles |  | -2,9 |
@@ -1700,7 +1700,7 @@ En effet, ces nouvelles hypothèses, reprises par la commission des comptes de l
 <!-- tableau id=p071-t348 pages=71 -->
 En Md€ sauf indication contraire
 
-| 2016 | 2016 | 2017 | 2018 | 2019 |
+| 2016 | + | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Soldes LFSS 2016 -9,7 |  | -6,9 | -4,1 | -1,0 |
 |  | Effet base lié à l’exécution 2016* | -0,1 | -0,1 | -0,1 |

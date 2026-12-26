@@ -8821,7 +8821,7 @@ QS) car chaque classement utilise son propre jeu de critères : suivre un seul d
 <!-- tableau id=p298-t638 pages=298 -->
 Valeur en 2020 : 6 établissements classés dans le top 100 de grands classements internationaux
 
-| Regroupements Etablissements-composantes | Regroupements Etablissements-composantes | ARWU août-20 | THE sept-20 | LEIDEN² juin-20 | QS juin-20 |
+| Regroupements Etablissements-composantes | + | ARWU août-20 | THE sept-20 | LEIDEN² juin-20 | QS juin-20 |
 | --- | --- | --- | --- | --- | --- |
 | Université Paris-Saclay |  | 14 |  | 94 |  |
 | Sorbonne Université |  | 39 | 87 | 89 | 83 |

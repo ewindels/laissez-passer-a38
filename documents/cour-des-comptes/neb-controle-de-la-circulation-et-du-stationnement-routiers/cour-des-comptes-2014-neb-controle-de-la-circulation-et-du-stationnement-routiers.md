@@ -44,7 +44,7 @@ errata: []
 <!-- tableau id=p002-t468 pages=2 -->
 Programme 755 – Désendettement de l’Etat
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 1,4 Md€ 1,4 Md€ | 2 Md€ 2,1 Md€ | 1,3 Md€ 1,3 Md€ |
 <!-- /tableau -->

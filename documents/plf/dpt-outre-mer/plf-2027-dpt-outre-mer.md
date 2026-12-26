@@ -413,7 +413,7 @@ du ratio coût total projet - dotation de soutien à l'investissement et concent
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p019-t213 pages=19-22 unite="(en millions d'euros)" -->
-| Dépenses fiscales concourant à la politique transversale | Dépenses fiscales concourant à la politique transversale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 210322 | Abattement applicable aux bénéfices des entreprises provenant d'exploitations situées dans les zones franches d’activité nouvelle génération (ZFANG) dans les départements d'outre-mer Bénéficiaires 2025 : 9700 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2009 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 44 quaterdecies | 126 | 137 | 137 |
 | 710105 | Non applicabilité de la TVA en Guyane et à Mayotte Bénéficiaires 2025 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1948 - Dernière modification : 2026 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code des impositions sur les biens et les services : L. 211-7 | 155 | 155 | 170 |

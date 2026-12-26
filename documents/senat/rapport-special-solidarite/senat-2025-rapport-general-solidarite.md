@@ -303,7 +303,7 @@ Cette somme, qui correspond aux seuls crédits annulés sur les trois programmes
 <!-- tableau id=p014-t238 pages=14 unite="(en millions d’euros)" -->
 Récapitulatif de l’exécution du premier semestre 2024
 
-| Programme | Programme | LFI 2024 | Reports entrants de 2023 | Annulations premier semestre | Crédits gelés premier semestre | Autres mouvements premier semestre | Crédits engagés au 30 juin | Crédits disponibles au 30 juin |
+| Programme | + | LFI 2024 | Reports entrants de 2023 | Annulations premier semestre | Crédits gelés premier semestre | Autres mouvements premier semestre | Crédits engagés au 30 juin | Crédits disponibles au 30 juin |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 304 | AE | 14 283,9 | 55,8 | 50,0 | 241,0 | - 17,1 | 12 972,5 | 1 059,1 |
 |  | CP | 14 285,1 | 87,2 | 50,0 | 241,0 | - 17,1 | 7 449,8 | 6 614,4 |
@@ -372,7 +372,7 @@ Récapitulatif des mises en réserve, hors titre 2, appliquées en 2024
 <!-- tableau id=p016-t150 pages=16 unite="(en millions d’euros et en pourcentages)" -->
 sur les trois programmes restants de la mission
 
-| Programme | Programme | LFI 2024 | Réserve initiale | Réserve au 8 avril 2024 | Réserve au 14 août 2024 | Part des crédits initialement budgétés mis en réserve |
+| Programme | + | LFI 2024 | Réserve initiale | Réserve au 8 avril 2024 | Réserve au 14 août 2024 | Part des crédits initialement budgétés mis en réserve |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 14 283,9 | 71,4 | 244,3 | 539,6 | 3,8 % |
 | › 304 | CP | 14 285,1 | 71,4 | 244,3 | 539,6 | 3,8 % |

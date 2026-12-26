@@ -2439,7 +2439,7 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- entete-page: - 111 - -->
 
 <!-- tableau id=p111-t101 pages=111 -->
-| d’emprisonnement et | d’emprisonnement et | modification) |
+| d’emprisonnement et | + | modification) |
 | --- | --- | --- |
 | 45 000 € d’amende lorsque : | 45 000 € d’amende lorsque : |  |
 | › « 1° Le conducteur a commis une violation | « 1° Le conducteur a commis une violation | « 1° (Sans modification). |
@@ -4204,7 +4204,7 @@ Art. L. 325-3. —  Un décret en Conseil d’État détermine les conditions d�
 Il détermine notamment les clauses devant obligatoirement figurer dans le contrat type susceptible d’être passé entre les collectivités publiques intéressées et les entreprises aptes à effectuer la démolition des véhicules à moteur.
 
 <!-- tableau id=p184-t598 pages=184 -->
-| « En l’absence de remise du certificat d’immatriculation, le préfet | « En l’absence de remise du certificat d’immatriculation, le préfet | (Alinéa modification) | sans |
+| « En l’absence de remise du certificat d’immatriculation, le préfet | + | (Alinéa modification) | sans |
 | --- | --- | --- | --- |
 | ou, à Paris, le préfet de police, avise le propriétaire de l’interdiction de | ou, à Paris, le préfet de police, avise le propriétaire de l’interdiction de |  |  |
 | › circulation de son véhicule et | circulation de son véhicule et |  |  |
@@ -4220,7 +4220,7 @@ Il détermine notamment les clauses devant obligatoirement figurer dans le contr
 <!-- entete-page: - 185 - -->
 
 <!-- tableau id=p185-t101 pages=185 -->
-| du rapport d’un expert en | du rapport d’un expert en | automobile certifiant que |
+| du rapport d’un expert en | + | automobile certifiant que |
 | --- | --- | --- |
 | automobile. | automobile. | ledit véhicule est en état de circuler dans des conditions normales de sécurité. |
 | › « Art. L. 327-5. — | « Art. L. 327-5. — | « Art. L. 327-5. — |
@@ -4755,7 +4755,7 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- entete-page: - 205 - -->
 
 <!-- tableau id=p205-t101 pages=205 -->
-| du permis de conduire avec | du permis de conduire avec |  |
+| du permis de conduire avec | + |  |
 | --- | --- | --- |
 | interdiction de solliciter un | interdiction de solliciter un |  |
 | › nouveau permis pendant dix | nouveau permis pendant dix |  |

@@ -179,7 +179,7 @@ La mission est affectée de façon majeure par les évolutions de la demande d�
 <!-- tableau id=p012-t526 pages=12 -->
 Aperçu général de l'exécution 2011
 
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n° 104 | accueil, intégration et citoyenneté | 72,84 | 80,59 | 78,13 |
 | n° 303 | immigration et asile | 490,88 | 682,23 | 646,66 |
@@ -192,7 +192,7 @@ Aperçu général de l'exécution 2011
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 13 -->
 
 <!-- tableau id=p013-t173 pages=13 -->
-| Programmes | Programmes | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
+| Programmes | + | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n° 104 | accueil, intégration et citoyenneté | 72,84 | 81,07 | 77,43 |
 | n° 303 | immigration et asile | 488,63 | 660,65 | 646,33 |

@@ -431,7 +431,7 @@ En application de la loi de programmation des finances publiques pour les année
 <!-- tableau id=p020-t390 pages=20 -->
 Tableau n° 4 :  Respect de la norme de dépenses (LPFP 2014- 2019)
 
-| En CP (Md€) | En CP (Md€) | 2016 |
+| En CP (Md€) | + | 2016 |
 | --- | --- | --- |
 | Norme LPFP (a) |  | 8,32 |
 | Périmètre et transferts (b) |  | -0,05 |

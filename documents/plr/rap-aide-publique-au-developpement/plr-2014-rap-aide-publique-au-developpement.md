@@ -2840,7 +2840,7 @@ Cette diminution de 195 ETPT se répartit par catégorie, comme suit :
 La consommation exprimée en ETPT, qui reflète une moyenne annuelle, ne prend en compte qu’à raison d’un tiers environ l’effet des suppressions d’ETP qui interviennent principalement à l’automne, au moment des mouvements entre administration centrale et étranger. Le schéma d’emplois réalisé en 2014, toutes catégories et tous programmes confondus, s’établit à -201 ETP, contre -196 ETP prévus en PAP 2014, comme l’indique le tableau ci-après.
 
 <!-- tableau id=p078-t194 pages=78 -->
-| Catégories d'emplois | Catégories d'emplois | Schéma d'emplois initial | Schéma d'emplois réalisé |
+| Catégories d'emplois | + | Schéma d'emplois initial | Schéma d'emplois réalisé |
 | --- | --- | --- | --- |
 | G1 | titulaires/CDI Centrale | -25 | -38 |
 | G2 | titulaires/CDI étranger | -13 | -12 |

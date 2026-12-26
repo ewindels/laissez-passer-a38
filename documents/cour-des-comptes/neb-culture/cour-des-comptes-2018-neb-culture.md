@@ -2258,7 +2258,7 @@ Exécution des mesures catégorielles 2018
 
 L’enveloppe de crédits disponibles en 2018 pour le financement des mesures catégorielles s’élevait à 8,36 M€. Les principales mesures sont présentées ci-dessous :
 
-| Intitulé de la mesure | Intitulé de la mesure | Catégorie et corps concernés | Coût 2018 | Total 2018 |
+| Intitulé de la mesure | + | Catégorie et corps concernés | Coût 2018 | Total 2018 |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 765 000 € | 765 000 € |
 | › | Refonte de grilles et réformes de modalités d'avancement | AUE, IGAC, ISCP | 175 000 € | 175 000 € |

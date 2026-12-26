@@ -4506,7 +4506,7 @@ Les dépenses de personnel forment, logiquement pour un secteur de service, 78% 
 <!-- tableau id=p107-t054 pages=107 -->
 Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
-| Les délais de traitement | Les délais de traitement | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maladie | Délais de remboursement aux assurés (en jours calendaires) de 90% des feuilles de soins électroniques | 6,5 | 6,6 | 6,7 | 6,5 | 6,5 | 6,4 | 6,4 | 6,4 |
 | Famille | Délai de traitement des pièces relatives aux minima sociaux traitées dans un délai inférieur à 10 jours ouvrés (en %) | 93,2 | 96,6 | 95,2 | 92 | 94 | 95 | 93,1 | 95,9 |
@@ -10982,7 +10982,7 @@ Le contexte financier qui prévaut depuis la fin 2015 a fortement modifié les c
 <!-- tableau id=p261-t087 pages=261 -->
 Tableau 1 ● Principales données de trésorerie de l’Urssaf caisse nationale depuis 2013 (besoin de financement du seul régime général)
 
-| En Md€ | En Md€ |  | 2013 | 2014 2015 2016 2017 | 2018 2019 2020 | 2021 (p) |  |
+| En Md€ | + |  | 2013 | 2014 2015 2016 2017 | 2018 2019 2020 | 2021 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Solde net moyen de trésorerie |  | -19,0 Md€ | -22,2 Md€ -26,4 Md€ -19,9 Md€ -19,1 Md€ | -18,2 Md€ -18,9 Md€ -42,5 Md€ |  | -44,8 Md€ |
 | › | Point haut annuel net | -6,1 Md€ le 6 février |  | -11,5 Md€ -11,1 Md€ -16,2 Md€ -7,3 Md€ le 6 le 7 février le 6 août le 7 février octobre | -4,5 Md€ -9,0 Md€ -11,6 Md€ le 7 le 6 août le 6 mars novembre | -32,4 Md€ le 8 décembre |  |
@@ -12311,7 +12311,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 <!-- tableau id=p297-t454 pages=297 -->
 Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
 
-| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | Taux des cotisations |
+| Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | + | Taux des cotisations |
 | --- | --- | --- |
 | Régime ARRCO - salarié non cadre et cadre Régime ARRCO - salarié non cadre | Revenu dans la limite de 1 PSS Revenu compris entre 1 et 3 PSS | 4,65%* 3,10%* 12,15%** 8,10%** |
 | › Régime AGIRC - salarié cadre | Revenu compris entre 1 et 4 PSS Revenu compris entre 4 et 8 PSS | 12,75%* 7,80%* 12,75%* 7,80%* |
@@ -12327,7 +12327,7 @@ le 1er janvier 2019
 <!-- tableau id=p297-t645 pages=297 -->
 Employeur Salarié
 
-| Revenu dans la limite de 1 PSS Régime AGIRC-ARCCO - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS › Revenu dans la limite de 1 PSS Contribution d’équilibre générale (CEG) - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS | Revenu dans la limite de 1 PSS Régime AGIRC-ARCCO - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS › Revenu dans la limite de 1 PSS Contribution d’équilibre générale (CEG) - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS | 4,72%* 12,95%* › 1,29% 1,62% | 3,15%* 8,64%* › 0,86% 1,08% |
+| Revenu dans la limite de 1 PSS Régime AGIRC-ARCCO - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS › Revenu dans la limite de 1 PSS Contribution d’équilibre générale (CEG) - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS | + | 4,72%* 12,95%* › 1,29% 1,62% | 3,15%* 8,64%* › 0,86% 1,08% |
 | --- | --- | --- | --- |
 | Contribution d’équilibre technique (CET) - cadre et non cadre | Revenu dans la limite de 8 PSS pour les salariés dont le revenu est > à 1 PSS | 0,21% | 0,14% |
 | › APEC - salarié cadre uniquement | Revenu dans la limite de 8 PSS | 0,036% | 0,024% |

@@ -50,7 +50,7 @@ errata: []
 <!-- tableau id=p002-t418 pages=2 -->
 Programme 407 - Économie numérique
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 3,64 Md€ 3,65 Md€ | 3,82 Md€ 3,96 Md€ | 3,65 Md€ 3,80 Md€ |
 <!-- /tableau -->

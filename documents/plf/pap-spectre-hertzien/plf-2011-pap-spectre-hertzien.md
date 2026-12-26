@@ -233,7 +233,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t254 pages=15 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -244,7 +244,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p015-t372 pages=15 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -260,7 +260,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t255 pages=16 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -271,7 +271,7 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- tableau id=p016-t372 pages=16 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État | 0 |  |
 | Total |  | 0 |  |
@@ -378,7 +378,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p025-t254 pages=25 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 324 248 680 | 349 627 475 | 673 876 155 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 32 000 000 | 144 123 845 | 176 123 845 |  |
@@ -390,7 +390,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p025-t400 pages=25 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 324 248 680 | 349 627 475 | 673 876 155 |  |
 | 02 | Interception et traitement des émissions électromagnétiques | 32 000 000 | 144 123 845 | 176 123 845 |  |
@@ -407,7 +407,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p026-t255 pages=26 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 107 000 000 | 358 000 000 | 465 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 135 000 000 | 135 000 000 |  |
@@ -419,7 +419,7 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- tableau id=p026-t401 pages=26 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 107 000 000 | 358 000 000 | 465 000 000 |  |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 135 000 000 | 135 000 000 |  |
@@ -453,7 +453,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p028-t236 pages=28 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien | 673 876 155 | 673 876 155 |
 | 02 | Interception et traitement des émissions électromagnétiques | 176 123 845 | 176 123 845 |
@@ -534,7 +534,7 @@ Cette action concerne des dépenses d’investissement portant sur :
 <!-- tableau id=p031-t221 pages=31 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’usage du spectre hertzien |  | 673 876 155 | 673 876 155 |  | 673 876 155 | 673 876 155 |
 | 02 | Interception et traitement des émissions électromagnétiques |  | 176 123 845 | 176 123 845 |  | 176 123 845 | 176 123 845 |

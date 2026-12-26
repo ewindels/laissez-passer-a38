@@ -2910,7 +2910,7 @@ Le résultat du retraitement des données est recensé dans le tableau ci-après
 <!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p088-t114 pages=88 -->
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégories | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 (Chorus retraité) › AE | Exécution 2014 (Chorus retraité) › CP | Exécution 2014 (farandole) › AE | Exécution 2014 (farandole) › CP |
+| Numéro et intitulé de l'action | + | Catégories | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 (Chorus retraité) › AE | Exécution 2014 (Chorus retraité) › CP | Exécution 2014 (farandole) › AE | Exécution 2014 (farandole) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Transfert aux ménages | 52 000 000 | 58 000 000 | 49 377 905 | 53 946 346 | 38 477 928 | 68 766 917 |
 | › |  | Transfert aux entreprises | 156 000 000 | 129 500 000 | 125 964 035 | 125 102 063 | 141 969 937 | 149 764 427 |

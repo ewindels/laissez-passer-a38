@@ -2087,7 +2087,7 @@ De leur côté, les dépenses liées au mécanisme d'ajustement fiscal connaisse
 En outre, s'agissant du Conseil de l'Europe, il est prévu pour le budget un retour à la croissance réelle zéro afin de tenir compte des évolutions conjoncturelles. Il est également prévu des crédits additionnels pour la prise de mesures correctives dans le domaine des ressources humaines.
 
 <!-- tableau id=p059-t685 pages=59 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE = CP |
 | --- | --- | --- |
 | CE | Conseil de l'Europe | 40 500 769 |
 | AFETI | Expertise France (Agence Française d’Expertise Technique Internationale) | 1 200 000 |
@@ -2145,7 +2145,7 @@ Il convient également de souligner que 75 % en valeur de ces contributions (y c
 <!-- tableau id=p061-t178 pages=61 -->
 Les taux de change retenus pour l’élaboration du PLF 2020 sont les suivants :
 
-| Taux de change retenus pour l’élaboration du PLF 2020 | Taux de change retenus pour l’élaboration du PLF 2020 | €/1 DEV | DEV/1€ |
+| Taux de change retenus pour l’élaboration du PLF 2020 | + | €/1 DEV | DEV/1€ |
 | --- | --- | --- | --- |
 | Couronne danoise | DKK | 0,136 | 7,05 |
 | Dollar américain | USD | 0,88 | 1,13 |

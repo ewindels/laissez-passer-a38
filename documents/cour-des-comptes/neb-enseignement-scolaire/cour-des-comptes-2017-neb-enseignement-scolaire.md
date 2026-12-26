@@ -417,7 +417,7 @@ La liste des mouvements de crédits pris par décret de transfert, de virement e
 <!-- tableau id=p023-t232 pages=23 unite="(en euros)" -->
 Tableau n° 5 : Mouvements de fongibilité asymétrique
 
-| Programme | Programme | Montant | Motif |
+| Programme | + | Montant | Motif |
 | --- | --- | --- | --- |
 | n°140 | 1er degré public | 861 654 | Financement du droit d'accueil pour les élèves des écoles primaires en application de la loi n°2008-790 du 20 août 2008 |
 | + |  | 75 000 | Financement de la rémunération d'un enseignant détaché auprès de la fondation pour l'éducation à la science |
@@ -462,7 +462,7 @@ Le ministère n’a pas apporté de réponse sur ce point.
 <!-- tableau id=p025-t225 pages=25 -->
 Tableau n° 6 :  Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 21 525,73 | 21 583,72 | 21 573,81 |
 | n°141 | 2nd degré public | 32 440,92 | 32 539,33 | 32 436,81 |
@@ -475,7 +475,7 @@ Tableau n° 6 :  Exécution budgétaire en AE/CP
 <!-- /tableau -->
 
 <!-- tableau id=p025-t342 pages=25 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
+| Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Crédits de paiement (CP) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 21 525,73 | 21 584,11 | 21 573,75 |
 | n°141 | 2nd degré public | 32 440,92 | 32 540,22 | 32 436,32 |
@@ -501,7 +501,7 @@ Au titre de l’exercice 2017, les AE ont été abondées de 572,2 M€ et les C
 <!-- tableau id=p026-t194 pages=26 -->
 Tableau n° 7 : Évolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI 2016 | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2016 | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI 2016 | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2016 | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 193,35 | 21 525,73 | 6,6% | 20 443,76 | 21 573,81 | 5,5% |
 | n°141 | 2nd degré public | 31 273,07 | 32 440,92 | 3,7% | 31 467,07 | 32 436,81 | 3,1% |

@@ -1850,7 +1850,7 @@ Source : Cour des comptes d’après les DRICE
 <!-- tableau id=p103-t267 pages=103 -->
 Tableau n° 16 : Évolution des conditions d’éligibilité aux aides exceptionnelles à l’emploi
 
-| Aide exceptionnelle aux contrats d'apprentissage et aux contrats de professionnalisation | Aide exceptionnelle aux contrats d'apprentissage et aux contrats de professionnalisation | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des travailleurs handicapés | Aide à l'embauche des travailleurs handicapés |
+| Aide exceptionnelle aux contrats d'apprentissage et aux contrats de professionnalisation | + | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des travailleurs handicapés | Aide à l'embauche des travailleurs handicapés |
 | --- | --- | --- | --- | --- | --- |
 | LFR du 30 juillet 2021 et décret n°2020-1085 du 24 août 2020 | Contrats conclus entre le 1er juillet 2020 et le 28 février 2021 | Décret n° 2020-982 du 5 août 2020 | Contrats conclus entre le 1er août 2020 et le 31 janvier 2021 | Décret n°2020-1223 du 6 octobre 2020 | Contrats conclus entre le 1er août 2020 et le 31 janvier 2021 |
 | › Décret n°2021-224 du 26 février 2021 | 31 mars 2021 | Décret n° 2021-94 du 30 janvier 2021 | 31 mars 2021 | Décret n° 2021-198 du 23 février 2021 | 30 juin 2021 |

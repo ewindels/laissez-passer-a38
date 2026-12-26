@@ -664,7 +664,7 @@ Au-delà du schéma d’emploi, le plafond d’emplois18, qui est lui limitatif,
 <!-- tableau id=p027-t136 pages=27 -->
 Tableau n° 6 : évolution du plafond d’emplois (2020-2025 – en ETPT)
 
-| En ETPT | En ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| En ETPT | + | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P 152 | 100 428 | 101 449 | 101 348 | 102 162 | 102 623 | 103 077 |
 | › Plafond LFI | P 176 | 147 398 | 148 571 | 149 686 | 151 020 | 151 959 | 152690 |

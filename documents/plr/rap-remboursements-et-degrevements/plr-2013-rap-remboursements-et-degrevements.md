@@ -385,7 +385,7 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- tableau id=p019-t254 pages=19-20 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2013 |  | 65 050 000 000 | 65 050 000 000 | 65 050 000 000 |
 | + |  | Consommation 2013 |  | 57 862 980 728 | 57 862 980 728 |  |
@@ -447,7 +447,7 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- tableau id=p021-t254 pages=21-22 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2013 |  | 65 050 000 000 | 65 050 000 000 | 65 050 000 000 |
 | + |  | Consommation 2013 |  | 57 867 814 413 | 57 867 814 413 |  |
@@ -511,7 +511,7 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- tableau id=p023-t255 pages=23-24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2012 |  | 59 723 098 000 | 59 723 098 000 | 59 723 098 000 |
 | + |  | Consommation 2012 |  | 61 800 330 942 |  | 61 800 330 942 |
@@ -565,7 +565,7 @@ Pour ce qui concerne les données afférentes à la CAP, 98,47 % des réclamatio
 <!-- tableau id=p024-t275 pages=24-25 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2012 |  | 59 723 098 000 | 59 723 098 000 | 59 723 098 000 |
 | + |  | Consommation 2012 |  | 61 800 655 927 |  | 61 800 655 927 |
@@ -674,7 +674,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI |  | 65 050 000 000 | 65 050 000 000 |  | 65 050 000 000 | 65 050 000 000 |
 | + |  | Consommation |  | 57 862 980 728 | 57 862 980 728 |  | 57 867 814 413 | 57 867 814 413 |
@@ -1122,7 +1122,7 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
 | + |  | Consommation 2013 | 6 868 738 857 |  |
@@ -1144,7 +1144,7 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- tableau id=p042-t538 pages=42 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
 | + |  | Consommation 2013 | 6 868 385 435 |  |
@@ -1171,7 +1171,7 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- tableau id=p043-t255 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 828 502 306 | 6 828 502 306 |
@@ -1190,7 +1190,7 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 <!-- tableau id=p043-t494 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 829 144 917 | 6 829 144 917 |

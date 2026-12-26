@@ -3605,7 +3605,7 @@ La sous-action 01 finance les aires de contrôle des véhicules de transport rou
 <!-- tableau id=p091-t419 pages=91 -->
 Les consommations de l’action 50 par sous-action se présentent de la manière suivante et restent importantes, malgré les effets de la crise sanitaire :
 
-| Action 50 - Sous-actions | Action 50 - Sous-actions | AE consommées | CP consommés |
+| Action 50 - Sous-actions | + | AE consommées | CP consommés |
 | --- | --- | --- | --- |
 | 0203-50-01 | Aires de contrôle routier | 719 993 | 577 569 |
 | 0203-50-02 | Soutien transport routier | 1 634 051 | 1 626 185 |
@@ -7022,7 +7022,7 @@ Loi de finances rectificative : Par ailleurs, 2,9 M€ en AE et 13,5 M€ en C
 <!-- tableau id=p169-t187 pages=169 -->
 Le programme 113 dans le cadre de la mise en œuvre des politiques dont il a la responsabilité a reçu de la part de tiers les contributions suivantes (en €) :
 
-| Fonds de concours et objet | Fonds de concours et objet | Financeur | AE | CP |
+| Fonds de concours et objet | + | Financeur | AE | CP |
 | --- | --- | --- | --- | --- |
 | 1-2-00163 – Participation a des operations d’aménagement dans le domaine du ittoral et des cours d'eau | Continuité écologique des cours d'eau | Agence de l'eau Loire-Bretagne | 5 000 | 402 600 |
 |  |  | Agence de l'eau Seine-Normandie |  | 5 220 |
@@ -13654,7 +13654,7 @@ Les activités de l'ASN ne permettent pas d’accueillir des apprentis.
 <!-- tableau id=p340-t371 pages=340 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| (Effectifs physiques ou ETP) | (Effectifs physiques ou ETP) | G 437,6 ETP |
+| (Effectifs physiques ou ETP) | + | G 437,6 ETP |
 | --- | --- | --- |
 | Effectifs gérants | T=a+b+c+d 10 | T / G 2,29 % |
 | › administrant et gérant | a 6 | a / G 1,37 % |

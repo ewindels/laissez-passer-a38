@@ -299,7 +299,7 @@ Source : DEPAFI, février 2014 On note une baisse très faible des crédits fina
 <!-- tableau id=p013-t209 pages=13 -->
 Répartition des crédits par programme et par action en M€
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | AE 2013 | CP 2013 |
+| Numéro et intitulé du programme et de l’action | + | AE 2013 | CP 2013 |
 | --- | --- | --- | --- |
 | Pg 303 | Immigration et asile | 596,673 | 604,473 |
 | 1 | Circulation des étrangers et politique des visas | 1,50 | 1,50 |

@@ -287,7 +287,7 @@ Recommandation n°3 : Organiser à moyen terme, comme cela est fait pour l'ensei
 <!-- tableau id=p017-t567 pages=17 unite="(En euros)" -->
 Exécution budgétaire en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 041 381 861 | 18 088 374 815 | 18 083 627 917 |
 | n°141 | 2nd degré public | 29 414 678 794 | 29 343 199 938 | 29 340 516 732 |
@@ -302,7 +302,7 @@ Exécution budgétaire en AE/CP
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t182 pages=18 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
+| Programmes | + | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 041 378 200 | 18 088 806 946 | 18 084 134 165 |
 | n°141 | 2nd degré public | 29 414 667 497 | 29 343 188 641 | 29 340 311 748 |
@@ -324,7 +324,7 @@ Alors que la gestion 2010 avait nécessité l’ouverture de crédits de titre 2
 <!-- tableau id=p018-t509 pages=18 unite="(En Euros)" -->
 Evolution des dépenses en AE/CP
 
-| Programmes | Programmes | Autorisations d'engagement (AE) en M€ › Exécution 2010 | Autorisations d'engagement (AE) en M€ › Exécution 2011 | Autorisations d'engagement (AE) en M€ › Evolution |
+| Programmes | + | Autorisations d'engagement (AE) en M€ › Exécution 2010 | Autorisations d'engagement (AE) en M€ › Exécution 2011 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 17 822 892 632 | 18 083 627 917 | 1,46 % |
 | n°141 | 2nd degré public | 29 061 308 173 | 29 340 516 732 | 0,96 % |
@@ -339,7 +339,7 @@ Evolution des dépenses en AE/CP
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 <!-- tableau id=p019-t173 pages=19 -->
-| Programmes | Programmes | Crédits de paiement (CP) en M€ › Exécution 2010 | Crédits de paiement (CP) en M€ › Exécution 2011 | Crédits de paiement (CP) en M€ › Evolution |
+| Programmes | + | Crédits de paiement (CP) en M€ › Exécution 2010 | Crédits de paiement (CP) en M€ › Exécution 2011 | Crédits de paiement (CP) en M€ › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 17 823 336 776 | 18 084 134 165 | 1,46 % |
 | n°141 | 2nd degré public | 29 062 030 702 | 29 340 311 748 | 0,96 % |
@@ -1317,7 +1317,7 @@ Source : Légifrance
 <!-- tableau id=p057-t164 pages=57 -->
 57 Exécution détaillée par programme et par titre 2007-2011 en AE
 
-| AE en € | AE en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
+| AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 140 1er degré public | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 16 057 908 808 70 821 647 17 998 18 578 249 0 | 16 705 626 170 63 433 644 225 680 4 237 122 0 | 17 174 345 615 54 042 327 65 676 16 081 537 0 | 17 754 791 762 45 384 790 103 376 22 612 704 0 | 18 030 426 904 36 260 087 0 16 940 926 0 | 1 972 518 096 12,3 % -34 561 560 -48,8 % -17 998 - -1 637 323 -8,8 % 0 - |
 | › Programme 141 2nd degré public | Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 | 27 517 919 027 50 146 609 249 034 159 932 100 0 | 28 141 622 630 40 585 149 1 312 666 138 130 445 0 | 28 433 223 893 40 691 055 554 390 130 138 076 0 | 28 913 428 132 40 453 551 614 895 106 811 595 0 | 29 193 843 702 41 472 380 214 540 104 986 112 0 | 1 675 924 675 6,1 % -8 674 229 -17,3 % -34 494 -13,9 % -54 945 988 -34,4 % 0 - |
@@ -1342,7 +1342,7 @@ Source : Légifrance
 ##### Exécution détaillée par programme et par titre 2007-2011 en CP
 
 <!-- tableau id=p059-t157 pages=59 -->
-| CP en € | CP en € | Exécution | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 |
+| CP en € | + | Exécution | Exécution | Exécution | Exécution | Exécution | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 140 1er degré public | Titre Titre Titre Titre Titre | 16 057 908 69 413 875 879 007 18 778 877 0 | 16 705 626 62 328 312 887 161 4 801 753 0 | 17 174 345 52 595 097 528 187 16 618 677 0 | 17 754 791 46 031 528 146 982 22 366 504 0 | 18 030 332 36 569 892 42 529 17 094 838 0 | 1 972 423 582 12,3 % -32 843 983 -47,3 % -836 478 -95,2 % -1 684 039 -9,0 % 0 - |
 | › Programme 141 2nd degré public | Titre Titre Titre Titre Titre | 27 517 919 47 509 959 235 829 162 430 427 0 | 28 141 622 39 496 420 1 276 392 139 510 338 0 | 28 433 223 36 436 648 1 077 483 133 576 007 0 | 28 913 428 40 969 673 691 939 106 940 958 0 | 29 193 841 41 284 082 214 769 104 969 211 0 | 1 675 922 503 6,1 % -6 225 877 -13,1 % -21 060 -8,9 % -57 461 216 -35,4 % 0 - |

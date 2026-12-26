@@ -1431,7 +1431,7 @@ Cour des comptes, Le budget de l’État en 2019, rapport annuel prévu par le 4
 ##### commission des finances du Sénat)
 
 <!-- tableau id=p082-t252 pages=82 -->
-| Dette | Dette | Déficit budgétaire | Déficit budgétaire |  | Déficit |
+| Dette | + | Déficit budgétaire | Déficit budgétaire |  | Déficit |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | maastrichtien |
 | › | Impact lors du |  | Lors de l’inscription des | 100 % au décaissement |  |

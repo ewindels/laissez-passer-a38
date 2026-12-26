@@ -2490,7 +2490,7 @@ programme (555,1M€).
 <!-- tableau id=p080-t102 pages=80 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en euros) | Organisations internationales › (en euros) | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) |
+| Organisations internationales › (en euros) | + | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) |
 | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) |  | 60 000,00 € | 60 000,00 € | 120 000,00 € |
@@ -2525,7 +2525,7 @@ Associations Exécution 2025 Prévision 2026
 <!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t071 pages=81 -->
-| en euros | en euros | (AE=CP) | (AE=CP) | (AE = CP) | (AE = CP) |
+| en euros | + | (AE=CP) | (AE=CP) | (AE = CP) | (AE = CP) |
 | --- | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |
 | EVEIL - Atelier "Identité et diversité culturelle en Europe" |  |  | 5 000,00 € |  | 5 000,00 € |

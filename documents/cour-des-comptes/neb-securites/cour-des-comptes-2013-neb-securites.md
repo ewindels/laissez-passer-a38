@@ -552,7 +552,7 @@ Proportion des crédits gelés en 2013 par rapport à la loi de finances
 <!-- tableau id=p027-t296 pages=27 -->
 initiale (hors surgel de février 2013)
 
-| Programmes | Programmes | Proportion de la réserve initiale par rapport à la LFI › T2 | Proportion de la réserve initiale par rapport à la LFI › HT2 | Proportion du gel IPH par rapport à la LFI › T2 | Proportion du gel IPH par rapport à la LFI › HT2 | Proportion de la réserve totale par rapport à la LFI › T2 | Proportion de la réserve totale par rapport à la LFI › HT2 |
+| Programmes | + | Proportion de la réserve initiale par rapport à la LFI › T2 | Proportion de la réserve initiale par rapport à la LFI › HT2 | Proportion du gel IPH par rapport à la LFI › T2 | Proportion du gel IPH par rapport à la LFI › HT2 | Proportion de la réserve totale par rapport à la LFI › T2 | Proportion de la réserve totale par rapport à la LFI › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 | AE | 0,50% | 5,90% | 0,00% | 0,09% | 0,50% | 5,98% |
 | › Police nationale | CP | 0,50% | 5,89% | 0,00% | 0,10% | 0,50% | 5,98% |
@@ -1211,7 +1211,7 @@ MISSION SERCURITE 53
 <!-- tableau id=p053-t224 pages=53 -->
 Prévision et exécution 2013 des dépenses du titre 5 du programme 152
 
-| En M€ | En M€ | Prévision en début d’exécution › AE | Prévision en début d’exécution › CP | Crédits exécutés › AE | Crédits exécutés › CP |
+| En M€ | + | Prévision en début d’exécution › AE | Prévision en début d’exécution › CP | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- | --- |
 | Moyens mobiles | Acquisition de véhicules légers et 2 roues | 23,3 | 4,1 | 26,9 | 24,9 |
 |  | Acquisition de véhicules lourds et spéciaux | 0 | 0,9 | 0,2 | 0,9 |
@@ -1300,7 +1300,7 @@ Evolution des crédits du titre 6 autorisés et exécutés pour le programme
 <!-- tableau id=p056-t521 pages=56 -->
 152, de 2009 à 2013
 
-| En M€ | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
+| En M€ | + | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 15 | 15 | 14,7 | 15,3 | 0,0 |
 | LFI |  |  |  |  |  |  |

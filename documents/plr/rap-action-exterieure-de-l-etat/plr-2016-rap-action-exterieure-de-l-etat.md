@@ -5597,7 +5597,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p142-t511 pages=142 -->
 Après retraitement des erreurs d’imputation entre titres et activités, la consommation s’établit comme suit :
 
-| Transferts aux entreprises › Transferts aux autres collectivités | Transferts aux entreprises › Transferts aux autres collectivités | Catégorie › Transferts aux entreprises › Transferts aux autres collectivités |  | Autorisations d’engagement Crédits de paiement › Prévision LFI Consommation Prévision LFI Consommation | Autorisations d’engagement Crédits de paiement › Prévision LFI Consommation Prévision LFI Consommation › 0 0 |
+| Transferts aux entreprises › Transferts aux autres collectivités | + | Catégorie › Transferts aux entreprises › Transferts aux autres collectivités |  | Autorisations d’engagement Crédits de paiement › Prévision LFI Consommation Prévision LFI Consommation | Autorisations d’engagement Crédits de paiement › Prévision LFI Consommation Prévision LFI Consommation › 0 0 |
 | --- | --- | --- | --- | --- | --- |
 | Autres moyens bilatéraux d'influence |  |  |  |  |  |
 |  | LFI 2016 | Consommation 2016 |  | Consommation 2016 |  |

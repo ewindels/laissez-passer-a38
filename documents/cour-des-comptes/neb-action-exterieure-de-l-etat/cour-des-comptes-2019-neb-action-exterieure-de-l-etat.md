@@ -1237,7 +1237,7 @@ l’État). La saisie de la programmation prévisionnelle sur OPB est réalisée
 <!-- tableau id=p067-t222 pages=67 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 776,0 | 1 774,4 | 699,6 | 699,6 | 374,2 | 374,2 | 22,0 | 24,4 | 2 871,8 | 2 872,6 |
 | LFR | Ouverture Annulations | -30,0 | -30,0 | -13,9 | -13,9 | -10,6 | -10,6 | -17,9 | -17,9 | -72,4 | -72,4 |
@@ -1289,7 +1289,7 @@ Source : MEAE, Chorus présentation Cour.
 <!-- tableau id=p068-t339 pages=68-69 -->
 \3. Exécution par action et sous-action en hors titre 2
 
-| (HT2) M€ | (HT2) M€ | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › AE | Evolution › CP |
+| (HT2) M€ | + | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 105 |  | 1 230 | 1 230 | 1 077 | 1 077 | -12,4% | -12,4% |
 | Action 1 | Coord. de l’action diplo. | 18,1 | 18,5 | 22,5 | 21,9 | 24,3% | 18,4% |
@@ -1326,7 +1326,7 @@ Source : MEAE.
 <!-- tableau id=p069-t351 pages=69 -->
 \4. Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2018 › Crédits disponibles | Gestion 2018 › Crédits consommés | Gestion 2018 › Conso./crédits disp. | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso./crédits disp. |
+| M€ | + | Gestion 2018 › Crédits disponibles | Gestion 2018 › Crédits consommés | Gestion 2018 › Conso./crédits disp. | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | AE | 1 897,3 | 1 880 | 99,1% | 1 780,9 | 1 749,8 | 98,3% |
 | P.105 |  |  |  |  |  |  |  |

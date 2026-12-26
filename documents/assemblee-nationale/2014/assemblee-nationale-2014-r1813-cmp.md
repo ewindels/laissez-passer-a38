@@ -2569,7 +2569,7 @@ c) Sont ajoutés des articles L. 214-16-1 et L. 214-16-2 ainsi rédigés :
 <!-- entete-page: Texte de l’Assemblée nationale ___ — 111 — Texte du Sénat ___ -->
 
 <!-- tableau id=p111-t097 pages=111 -->
-| ___ | ___ |  |  |  |
+| ___ | + |  |  |  |
 | --- | --- | --- | --- | --- |
 | assure la mise en réseau de tous les services, structures et dispositifs qui concourent sur son territoire à la mise en œuvre de ce service public. |  |  |  |  |
 | › « Art. L. 214-16-2. – Le représentant de l’État dans la région et le président du conseil régional déterminent, par convention, les services de l’État concourant à la mise en œuvre de la compétence prévue à l’article L. 214-16-1. » ; |  |  |  |  |

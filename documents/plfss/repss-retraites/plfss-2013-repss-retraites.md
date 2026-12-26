@@ -1737,7 +1737,7 @@ Principe général de l’indicateur : L’indicateur est fondé sur les comptes
 <!-- tableau id=p070-t453 pages=70 -->
 Sous-indicateur n° 22-1 : taux d’adéquation des cotisations avec les prestations des principaux régimes de base
 
-| En millions d’euros | En millions d’euros | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVPL |
+| En millions d’euros | + | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | Produits | 83 825 | 2 800 | 1 128 | 10 208 | 15 224 | 67 | 2 553 | 1 959 | 165 | 1 502 | 1 643 | 1 496 |
 |  | Charges | 92 825 | 5 716 | 8 903 | 42 891 | 12 898 | 1 849 | 3 721 | 5 051 | 1 110 | 3 741 | 3 131 | 921 |
@@ -1765,7 +1765,7 @@ Précisions méthodologiques sur l’indicateur n° 22-1 : Le total des produits
 <!-- tableau id=p072-t104 pages=72 -->
 Sous-indicateur n° 22-2 : effets de l’intégration des transferts de compensation
 
-| En millions d’euros | En millions d’euros | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVPL |
+| En millions d’euros | + | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | Produits | 83 825 | 5 042 | 5 176 | 10 382 | 15 333 | 892 | 2 553 | 2 114 | 376 | 2 345 | 2 064 | 1 496 |
 |  | Charges | 97 646 | 5 716 | 8 925 | 43 960 | 15 452 | 1 849 | 3 848 | 5 051 | 1 110 | 3 741 | 3 131 | 1 408 |
@@ -1790,7 +1790,7 @@ Précisions méthodologiques sur l’indicateur n° 22-2 : Les produits et charg
 <!-- tableau id=p073-t117 pages=73 -->
 Sous-indicateur n° 22-3 : effets de l’intégration des recettes fiscales
 
-| En millions d’euros | En millions d’euros | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVP L |
+| En millions d’euros | + | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVP L |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | Produits | 91 412 | 5 373 | 8 113 | 10 623 | 15 640 | 918 | 5 958 | 2 115 | 381 | 2 532 | 2 206 | 1 498 |
 |  | Charges | 98 108 | 5 721 | 9 300 | 44 257 | 15 625 | 1 852 | 6 042 | 5 053 | 1 115 | 3 791 | 3 164 | 1 413 |
@@ -1827,7 +1827,7 @@ Précisions méthodologiques sur l’indicateur n° 22-3 : Les produits et les c
 <!-- tableau id=p074-t115 pages=74 -->
 Sous-indicateur n° 22-4 : effets de l’intégration des autres transferts et des mécanismes d’équilibrage
 
-| En millions d’euros | En millions d’euros | CNAV | SA | EA | Fonct | CNRACL | CANSS M | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVP L |
+| En millions d’euros | + | CNAV | SA | EA | Fonct | CNRACL | CANSS M | IEG | SNCF | ENIM | RSI-AVIC | RSI-AVA | CNAVP L |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2009 | Produits | 91 427 | 5 727 | 8 113 | 44 257 | 15 640 | 1 506 | 5 958 | 5 055 | 1 121 | 3 559 | 2 958 | 1 498 |
 |  | Charges | 98 652 | 5 721 | 9 300 | 44 257 | 15 625 | 1 852 | 6 042 | 5 053 | 1 115 | 3 791 | 3 164 | 1 413 |
@@ -2194,7 +2194,7 @@ Objectif 3 : Augmenter progressivement la durée d’activité et accroître l�
 Finalité : La nouvelle stratégie « Europe 2020 » pour l'emploi et la croissance succédant à la stratégie de Lisbonne (2000-2010), se fixe comme objectif de porter à 75 % le taux d'emploi des femmes et des hommes âgés de 20 à 64 ans, notamment grâce à une plus grande participation des travailleurs âgés (cf. indicateur « objectifs / résultats » n° 3-4). La réalisation de cet objectif peut s’apprécier au moyen de l’indicateur structurel de durée de vie au travail, calculé par Eurostat, et que l’organisme statistique européen a substitué à l’âge moyen de sortie du marché du travail, indicateur qui présentait une trop faible robustesse statistique. Résultats : la durée moyenne de vie au travail en France et dans l’Union Européenne évolue comme suit (en années) :
 
 <!-- tableau id=p096-t258 pages=96 -->
-| Année | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | Objectif |
+| Année | + | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | France | 32,7 | 32,8 | 33,1 | 33,2 | 33,5 | 33,7 | 34,1 | 34,2 |  |
 | › | UE 27 | 33,2 | 33,3 | 33,6 | 33,9 | 34,1 | 34,4 | 34,5 | 34,5 |  |

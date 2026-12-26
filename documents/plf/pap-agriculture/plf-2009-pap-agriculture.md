@@ -271,7 +271,7 @@ D'autres modifications de périmètre des crédits de la mission, plus mineures,
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p018-t242 pages=18-19 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 154 | Économie et développement durable de l’agriculture, de la pêche et des territoires (libellé modifié) (LFI 2008 retraitée) | 1 896 595 032 | 1 582 458 949 | 6 750 000 | 1 669 605 032 | 1 761 044 943 | 6 750 000 |
 | › 11 | Adaptation des filières à l’évolution des marchés (nouveau) | 402 852 927 | 417 373 728 |  | 396 772 927 | 415 960 962 |  |
@@ -557,7 +557,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p030-t342 pages=30-33 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (28)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 800107 | Exonération plafonnée de taxe intérieure de consommation pour les esters méthyliques d’huiles végétales, les esters méthyliques d’huile animale, les biogazoles de synthèse, les esters éthyliques d’huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l’alcool éthylique et l’alcool éthylique d’origine agricole incorporé directement aux supercarburants ou au superéthanol E85 | 500 | 939 | 1 052 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -708,7 +708,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (28)
 <!-- tableau id=p033-t545 pages=33-34 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 060101 | Exonération des parts départementales et régionales en faveur des terres agricoles | 315 | 266 | 266 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -828,7 +828,7 @@ Il convient de rappeler qu’au-delà des arguments liés à la faible efficienc
 <!-- tableau id=p038-t236 pages=38 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés (nouveau) | 417 373 728 | 415 960 962 |
 | 12 | Gestion des crises et des aléas de la production (nouveau) | 44 000 000 | 74 600 000 |
@@ -1382,7 +1382,7 @@ Précisions méthodologiques : Sources des données : DGPAAT Explications sur la
 <!-- tableau id=p056-t221 pages=56 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés |  | 417 373 728 | 417 373 728 |  | 415 960 962 | 415 960 962 |
 | 12 | Gestion des crises et des aléas de la production |  | 44 000 000 | 44 000 000 |  | 74 600 000 | 74 600 000 |
@@ -3035,7 +3035,7 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- tableau id=p108-t254 pages=108 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 262 436 |  | 23 752 629 | 37 015 065 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 162 613 999 |  |  | 162 613 999 | 350 000 |
@@ -3049,7 +3049,7 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- tableau id=p108-t442 pages=108 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 508 653 |  | 23 442 591 | 36 951 244 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 162 613 999 | 1 040 863 | 8 800 000 | 172 454 862 | 350 000 |
@@ -3068,7 +3068,7 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- tableau id=p109-t255 pages=109 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 14 004 929 |  | 22 667 795 | 36 672 724 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 168 154 755 | 564 538 |  | 168 719 293 | 350 000 |
@@ -3082,7 +3082,7 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- tableau id=p109-t442 pages=109 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 13 696 473 |  | 20 781 089 | 34 477 562 |  |
 | 02 | Régime forestier et patrimoine forestier domanial | 168 154 755 | 957 206 | 8 800 000 | 177 911 961 | 350 000 |
@@ -3129,7 +3129,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p111-t342 pages=111-112 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 400108 | Exonération partielle des bois et forêts et des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA | 45 | 45 | 45 |
 |  | Impôt de solidarité sur la fortune |  |  |  |
@@ -3187,7 +3187,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p112-t360 pages=112 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 060103 | Exonération en faveur des terrains plantés en bois | 7 | 8 | 8 |
 |  | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -3210,7 +3210,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p113-t236 pages=113 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois | 37 015 065 | 36 951 244 |
 | 02 | Régime forestier et patrimoine forestier domanial | 162 613 999 | 172 454 862 |
@@ -3378,7 +3378,7 @@ Précisions méthodologiques :
 <!-- tableau id=p121-t221 pages=121 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement économique de la filière forêt – bois |  | 37 015 065 | 37 015 065 |  | 36 951 244 | 36 951 244 |
 | 02 | Régime forestier et patrimoine forestier domanial |  | 162 613 999 | 162 613 999 |  | 172 454 862 | 172 454 862 |
@@ -4259,7 +4259,7 @@ Cette même volonté inspire le pilotage du programme « sécurité et qualité 
 -s’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement ; - s’assurer que les conditions de vie et d’utilisation des animaux soient conformes aux normes de santé publique vétérinaire ; - améliorer et préserver l’état sanitaire du cheptel dans l’intérêt de la santé publique tout en maîtrisant les dépenses publiques dans les filières animales ; - réduire les facteurs de risque des maladies transmises par les aliments d’origine animale ; - s’assurer de la fiabilité des systèmes d’inspection dans le cadre d’une organisation efficiente. Mais désormais il faut voir l’alimentation dans un ensemble plus vaste : la sécurité sanitaire ne peut être dissociée de l’accès à une alimentation diversifiée et de bonne qualité gustative, équilibrée et répondant aux exigences nutritionnelles. La modification du présent programme, conséquence des réflexions de la révision générale des politiques publiques, intègre plus clairement cette mission qui devra faire l’objet de la définition d’objectifs et d’indicateurs associés.
 
 <!-- tableau id=p149-t355 pages=149 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | OBJECTIF 1 | S’assurer que les conditions de production des |  |  | végétaux garantissent la santé |
 | › publique et la protection de l’environnement |  |  |  |  |  |
@@ -4404,7 +4404,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p153-t342 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
 | 180307 | Provision pour dépenses de mise en conformité en matière de sécurité alimentaire et pour mise aux normes dans les hôtels, cafés et restaurants | ε | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -4425,7 +4425,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p154-t236 pages=154 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 16 544 911 | 19 495 827 |
 | 02 | Lutte contre les maladies animales et protection des animaux | 106 038 728 | 106 935 395 |
@@ -4782,7 +4782,7 @@ La prévision 2009 ne pourra être obtenue qu’en fin d’année 2008, les prem
 <!-- tableau id=p169-t221 pages=169 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 16 544 911 | 16 544 911 |  | 19 495 827 | 19 495 827 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 106 038 728 | 106 038 728 |  | 106 935 395 | 106 935 395 |
@@ -4881,7 +4881,7 @@ Le GVT solde est estimé à 0,55% en 2009, dont +1,93 % de GVT positif, et -1,38
 <!-- tableau id=p171-t137 pages=171 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 5 279 |
 | Total |  | 5 279 |
@@ -6263,7 +6263,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p212-t254 pages=212 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 168 343 655 | 52 218 449 | 300 000 | 150 000 | 221 012 104 | 260 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 16 271 460 | 9 961 266 | 220 000 |  | 26 452 726 | 2 099 000 |
@@ -6277,7 +6277,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p212-t490 pages=212 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 168 343 655 | 41 672 115 | 300 000 | 150 000 | 210 465 770 | 260 000 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 16 271 460 | 8 383 686 | 220 000 |  | 24 875 146 | 2 099 000 |
@@ -6296,7 +6296,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p213-t255 pages=213 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 41 670 358 | 310 000 | 150 000 | 204 289 300 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 934 186 |  |  | 21 674 486 | 2 109 000 |
@@ -6310,7 +6310,7 @@ Un grand chantier de réorganisation des services du ministère de l’agricultu
 <!-- tableau id=p213-t482 pages=213 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 162 158 942 | 39 040 623 | 310 000 | 150 000 | 201 659 565 | 98 500 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 15 740 300 | 5 284 186 |  |  | 21 024 486 | 2 109 000 |
@@ -6359,7 +6359,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p215-t236 pages=215 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 221 012 104 | 210 465 770 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 26 452 726 | 24 875 146 |
@@ -6697,7 +6697,7 @@ Données de base :
 <!-- tableau id=p227-t221 pages=227 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 168 343 655 | 52 668 449 | 221 012 104 | 168 343 655 | 42 122 115 | 210 465 770 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 16 271 460 | 10 181 266 | 26 452 726 | 16 271 460 | 8 603 686 | 24 875 146 |
@@ -6789,7 +6789,7 @@ Le GVT solde est estimé à 0,55% en 2009, dont +1,93 % de GVT positif, et -1,38
 <!-- tableau id=p229-t150 pages=229 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 2 129 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 145 |

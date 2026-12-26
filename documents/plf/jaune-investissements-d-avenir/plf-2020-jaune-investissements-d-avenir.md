@@ -1694,7 +1694,7 @@ Compte tenu des résultats et de la dynamique générale mise en place par le CV
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 49 -->
 
 <!-- tableau id=p049-t114 pages=49 -->
-| Indicateur | Indicateur |  | Valeur mesurée au |
+| Indicateur | + |  | Valeur mesurée au |
 | --- | --- | --- | --- |
 | 31/12/2018 (en flux sur la période entre 01/01/2018 |  |  |  |
 | ET 31/12/2018) |  |  |  |
@@ -2734,7 +2734,7 @@ L’évaluation du programme se déroulait en deux étapes :
 <!-- tableau id=p073-t218 pages=73 -->
 Indicateurs de résultat au 30 juin 2019
 
-| Indicateur | Indicateur | Valeur mesurée au 30/06/2019 | Valeur cible |
+| Indicateur | + | Valeur mesurée au 30/06/2019 | Valeur cible |
 | --- | --- | --- | --- |
 | Action formation | Nombre de formations ouvertes par niveau et filière | 1 276 | ∑ des formations nouvelles ou présentant un contenu enrichi, prévues dans les projets contractualisés |
 | › | Nombre d’inscrits en apprentissage supplémentaires accueillis | 14 938 | ∑ des inscrits en apprentissage supplémentaires prévus dans les projets contractualisés |

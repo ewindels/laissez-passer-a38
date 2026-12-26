@@ -198,7 +198,7 @@ Les comptes d’opérations monétaires présentent un solde excédentaire de 0,
 <!-- tableau id=p011-t169 pages=11 unite="(En millions €)" -->
 RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
 
-| Désignation des recettes | Désignation des recettes | Loi de finances initiale | Loi de finances initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 |  | Loide finances rectificativen° › 2009-1674du › 30décembre | Total des prévisions au 31-12-2009 | Total des prévisions au 31-12-2009 | Projet de loi de règlement | Projet de loi de règlement | Écart PLR-loi de finances initiale rectifiée | Écart PLR-loi de finances initiale rectifiée |
+| Désignation des recettes | + | Loi de finances initiale | Loi de finances initiale | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-122 du 4 février 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 | Loi de finances rectificative n° 2009-431 du 20 avril 2009 |  | Loide finances rectificativen° › 2009-1674du › 30décembre | Total des prévisions au 31-12-2009 | Total des prévisions au 31-12-2009 | Projet de loi de règlement | Projet de loi de règlement | Écart PLR-loi de finances initiale rectifiée | Écart PLR-loi de finances initiale rectifiée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | 2009 |  | [I+II+III+IV] |  |  |  | [VI-V] |
 |  |  | (I) |  | (II) |  | (III) |  | (IV) |  | (V ) |  | (VI) |  | (VII) |  |
@@ -951,7 +951,7 @@ S’agissant des budgets annexes, on note des ouvertures de crédits de 111 mill
 (En euros)
 
 <!-- tableau id=p031-t144 pages=31 -->
-| Désignation des missions | Désignation des missions | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Crédits de paiement | Ouvertures de crédits complémentaires › Crédits de paiement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Crédits de paiement | Annulations de crédits non consommés › Crédits de paiement | Autorisations de découvert complémentaires | Autorisations de découvert complémentaires |
+| Désignation des missions | + | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Crédits de paiement | Ouvertures de crédits complémentaires › Crédits de paiement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Crédits de paiement | Annulations de crédits non consommés › Crédits de paiement | Autorisations de découvert complémentaires | Autorisations de découvert complémentaires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C. Comptes spéciaux Comptes d'affectation spéciale Contrôle et sanction automatisés des infractions au code de la route Développement agricole et rural Gestion du patrimoine immobilier de l'État Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien Participations financières de l'État Pensions Total des comptes d'affectation spéciale Comptes de concours financiers Accords monétaires internationaux Avances à divers services de l'État ou organismes gérant des services publics Avances à l'audiovisuel public Avances au fonds d'aide à l'acquisition de véhicules propres Avances aux collectivités territoriales Prêts à des États étrangers Prêts et avances à des particuliers ou à des organismes privés Total des comptes de concours financiers Comptes de commerce Approvisionnement des armées en produits pétroliers Cantine et travail des détenus dans le cadre pénitentiaire Constructions navales de la marine militaire Couverture des risques financiers de l'État Exploitations industrielles des ateliers aéronautiques de l'État Gestion de la dette et de la trésorerie de l'État Gestion des actifs carbone de l'État Lancement de certains matériels aéronautiques et de certains matériels d'armement complexes Liquidation d'établissements publics de l'État et liquidations diverses Opérations commerciales des domaines Opérations industrielles et commerciales des directions départementales et régionales de l'Équipement Régie industrielle des établissements pénitentiaires Total des comptes de commerce Comptes d'opérations monétaires Émission des monnaies métalliques Opérations avec le Fonds monétaire international Pertes et bénéfices de change Total des comptes d'opérations monétaires |  |  |  | 5 278,58 |  | 2,81 2 943 221,49 582 660 454,32 544 811 360,04 42 926 997,68 |  | 0,65 2 943 221,78 225 294 428,62 544 811 360,04 43 085 297,96 |  |  |  |
 |  |  |  |  | 5 278,58 |  | 1 173 342 036,34 |  | 816 134 309,05 |  |  |  |
@@ -1487,7 +1487,7 @@ Charges nettes
 2
 
 <!-- tableau id=p055-t253 pages=55 -->
-| En millions € › Charges de personnel Achats, variations de stocks et prestations externes NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement | En millions € › Charges de personnel Achats, variations de stocks et prestations externes NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement | 2009 › 133 094 20 404 54 315 14 339 |
+| En millions € › Charges de personnel Achats, variations de stocks et prestations externes NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement | + | 2009 › 133 094 20 404 54 315 14 339 |
 | --- | --- | --- |
 | ENT | Total des charges de fonctionnement direct (I) | 222 152 |
 | Subventions pour charges de service public ONNEM Dotations aux provisions |  | 20 144 14 |
@@ -1647,7 +1647,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 2
 
 <!-- tableau id=p059-t254 pages=59-63 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 713 270 354,80 |  |  | 10 762 420,20 |
 | › | - Action de la France en Europe et dans le monde |  | 1 806 198 856,49 |  |  | 9 804 027,51 |
@@ -2037,7 +2037,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 2
 
 <!-- tableau id=p070-t265 pages=70 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
+| Désignation des budgets annexes | + | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens | 1 836 359 392,61 |  |  |  | 67 718 190,92 |
 | - Soutien aux prestations de l'aviation civile - Navigation aérienne - Surveillance et certification - Formation aéronautique |  | 1 228 556 858,53 457 673 222,06 79 796 968,00 70 332 344,02 |  |  | 38 275 562,47 20 402 584,94 5 868 885,04 3 171 158,47 |  |

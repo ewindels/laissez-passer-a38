@@ -2006,7 +2006,7 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 ### A. RÉSULTATS DU CONTRÔLE FISCAL
 
 <!-- tableau id=p062-t124 pages=62 -->
-| A. Contrôle sur place | A. Contrôle sur place |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | % Evolution 2020/2019 |
+| A. Contrôle sur place | + |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | % Evolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I. Vérification de comptabilité : |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Nombre d'opérations : |  |  |  |  |  |  |  |  |  |  |  |  |

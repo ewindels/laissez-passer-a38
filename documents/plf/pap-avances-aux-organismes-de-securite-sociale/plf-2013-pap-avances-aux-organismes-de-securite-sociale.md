@@ -229,7 +229,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t254 pages=16 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -242,7 +242,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t395 pages=16 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -297,7 +297,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t221 pages=19 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale |  | 8 803 340 000 | 8 803 340 000 |  | 8 803 340 000 | 8 803 340 000 |
 | Total |  |  | 8 803 340 000 | 8 803 340 000 |  | 8 803 340 000 | 8 803 340 000 |
@@ -510,7 +510,7 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- tableau id=p026-t254 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -523,7 +523,7 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- tableau id=p026-t419 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -556,7 +556,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p028-t221 pages=28 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
 | Total |  |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |

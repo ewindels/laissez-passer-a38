@@ -327,7 +327,7 @@ Le détail du schéma de financement des besoins additionnels est fourni dans le
 <!-- tableau id=p017-t190 pages=17 -->
 Tableau n° 2 : schéma de financement des besoins de financements additionnels OPEX-MISSINT en 2019
 
-| Nature des redéploiements ou ouvertures de crédits | Nature des redéploiements ou ouvertures de crédits |  | Montant (M€ de CP) |
+| Nature des redéploiements ou ouvertures de crédits | + |  | Montant (M€ de CP) |
 | --- | --- | --- | --- |
 | Redéploiements de crédits de titre 2 | Virement de crédits de titre 2 (P212) au profit du P178 (HT2) | 112 |  |
 |  | Redéploiement interne de crédits de titre 2 (P212) pour couvrir les surcoûts titre 2 OPEX | 24 |  |

@@ -1460,7 +1460,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p052-t425 pages=52-53 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 730224 | Taux de 5,5 % des droits d’entrée aux réunions sportives Assiette et taux Bénéficiaires 2018 : 17 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2014 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : J de l'article 278-0 bis | 90 | 92 | 94 |
 | 160205 | Exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs Bénéfices non commerciaux Bénéficiaires 2018 : (nombre non déterminé) Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2006 - Dernière modification : 2006 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 93-10 | 22 | 22 | 22 |
@@ -3491,7 +3491,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p111-t425 pages=111-112 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d'impôt au titre des dons Calcul de l'impôt Bénéficiaires 2018 : 54662.11 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1948 - Dernière modification : 2017 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 200 | 1 518 | 1 500 | 1 500 |
 | 740105 | Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année (61 145 € pour 2017) Régimes particuliers Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1975 - Dernière modification : 2014 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 261-7-1° | 175 | 175 | 175 |
@@ -3518,7 +3518,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 <!-- tableau id=p113-t150 pages=113 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 920101 | Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales Taxes sur le chiffre d'affaires des opérateurs du secteur audiovisuel et de communications électroniques Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Création : 1981 - Dernière modification : 2018 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - code général des impôts : 302 bis KA | nc | nc | nc |
 | Total |  |  |  |  |
@@ -4475,7 +4475,7 @@ Héritage des jeux olympiques et paralympiques
 Un plan "héritage" de l'Etat dans la perspective des Jeux olympiques et paralympiques de 2024 a été arrêté. Le suivi de la mise en oeuvre de ce plan sera assuré par la délégation interministérielle aux Jeux olympiques et paralympiques.
 
 <!-- tableau id=p145-t608 pages=145 -->
-| L’architecture | L’architecture | de |  | ce plan | a été construite en | quatre axes | : |
+| L’architecture | + | de |  | ce plan | a été construite en | quatre axes | : |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - | Les jeux | au | service du développement de la pratique et de |  |  | l’ambition sportives | ; |
 | - | Les | jeux, |  | facteur | de cohésion sociale et | d’inclusion | ; |

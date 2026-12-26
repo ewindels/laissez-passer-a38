@@ -1778,7 +1778,7 @@ Les crédits alloués aux contributions européennes pour 2026 sont en hausse pa
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t113 pages=51 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE=CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE=CP |
 | --- | --- | --- |
 | CdE | Conseil de l’Europe | 55 968 370 |
 | AFETI | Expertise France ou Agence Française d’Expertise Technique Internationale | 1 300 000 |
@@ -1885,7 +1885,7 @@ Crédits affectés aux différentes catégories de contributions, en euros AE= C
 Cette sous-action présente les efforts consentis par la France pour maintenir la paix et renforcer la sécurité internationale. Elle offre une image détaillée des participations en euros ou en devises aux organisations, institutions, programmes ou conventions internationales liés à la sécurité, au désarmement et au contrôle des armements (hors OMP).
 
 <!-- tableau id=p053-t426 pages=53 -->
-| Crédits affectés aux différentes catégories de contributions PSI, | Crédits affectés aux différentes catégories de contributions PSI, | AE = CP |
+| Crédits affectés aux différentes catégories de contributions PSI, | + | AE = CP |
 | --- | --- | --- |
 | AIEA-EUR | Agence internationale de l’énergie atomique | 14 565 307 |
 | AIEA FCT | Agence internationale de l’énergie atomique - Fonds de coopération technique en euros | 3 636 780 |
@@ -1913,7 +1913,7 @@ Les contributions à l’Organisation du Traité de l’Atlantique Nord (OTAN) s
 La promotion du multilatéralisme présente les autres contributions versées, notamment aux structures spécialisées dans la protection des droits humains, la justice internationale, le développement, la protection de l’environnement et la régulation économique.
 
 <!-- tableau id=p054-t165 pages=54 -->
-| Crédits affectés aux différentes catégories de contributions PM | Crédits affectés aux différentes catégories de contributions PM | AE = CP |
+| Crédits affectés aux différentes catégories de contributions PM | + | AE = CP |
 | --- | --- | --- |
 | CPI | Cour Pénale Internationale | 17 360 278 |
 | OAA-EUR | Organisation des NU pour l’alimentation et l’agriculture | 7 850 000 |
@@ -4691,7 +4691,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p133-t413 pages=133 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2024 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | nc | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |
@@ -4702,7 +4702,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 <!-- tableau id=p133-t578 pages=133 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2024 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | nc | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |

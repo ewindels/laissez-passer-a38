@@ -242,7 +242,7 @@ Les écarts entre la prévision de la LFI et l’exécution ainsi que les mouvem
 <!-- tableau id=p014-t191 pages=14 -->
 Exécution des crédits de la mission (AE=CP)
 
-| Programme (en €) | Programme (en €) | LFI | Crédits ouverts | Dépenses |
+| Programme (en €) | + | LFI | Crédits ouverts | Dépenses |
 | --- | --- | --- | --- | --- |
 | n° 117 | Charge de la dette et trésorerie de l'Etat | 45 382 000 000 | 46 396 000 000 | 46 255 585 969 |
 | n° 114 | Appels en garantie | 227 300 000 | 661 300 000 | 598 642 430 |
@@ -320,7 +320,7 @@ prévu de 0,2 Md€. Le solde de trésorerie s’établit à -474 M€ en 2011 a
 <!-- tableau id=p016-t402 pages=16 -->
 Aperçu général de l'exécution 2011 (AE=CP) en €
 
-| Action | Action | LFI | Crédits ouverts | Dépenses |
+| Action | + | LFI | Crédits ouverts | Dépenses |
 | --- | --- | --- | --- | --- |
 | n°1 | Dette négociable | 44 718 000 000 |  | 45 780 783 149 |
 | n°2 | Dette non négociable | 3 000 000 |  | 1 157 917 |

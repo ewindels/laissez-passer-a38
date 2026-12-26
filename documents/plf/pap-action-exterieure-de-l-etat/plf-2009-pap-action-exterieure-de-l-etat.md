@@ -215,7 +215,7 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | Action de la France en Europe et dans le monde (LFI 2008 retraitée) | 1 571 822 943 | 1 597 003 802 | 7 400 000 | 1 555 600 397 | 1 615 424 112 | 7 400 000 |
 | › 01 | Coordination de l’action diplomatique | 73 811 225 | 105 103 998 |  | 71 722 205 | 104 683 998 |  |
@@ -372,7 +372,7 @@ INDICATEUR 4.2 Évaluation des principales réformes apportées au fonctionnemen
 <!-- tableau id=p021-t254 pages=21 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 500 448 | 42 617 947 |  | 2 985 603 | 105 103 998 |  |
 | 02 | Action européenne | 3 844 091 | 825 767 |  | 43 623 457 | 48 293 315 |  |
@@ -388,7 +388,7 @@ INDICATEUR 4.2 Évaluation des principales réformes apportées au fonctionnemen
 <!-- tableau id=p021-t442 pages=21 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 500 448 | 42 197 947 |  | 2 985 603 | 104 683 998 |  |
 | 02 | Action européenne | 3 844 091 | 825 767 |  | 48 203 457 | 52 873 315 |  |
@@ -409,7 +409,7 @@ INDICATEUR 4.2 Évaluation des principales réformes apportées au fonctionnemen
 <!-- tableau id=p022-t255 pages=22 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 48 348 865 | 21 868 808 |  | 3 593 552 | 73 811 225 |  |
 | 02 | Action européenne | 3 760 981 | 1 305 381 |  | 44 075 211 | 49 141 573 |  |
@@ -425,7 +425,7 @@ INDICATEUR 4.2 Évaluation des principales réformes apportées au fonctionnemen
 <!-- tableau id=p022-t443 pages=22 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 48 348 865 | 19 779 788 |  | 3 593 552 | 71 722 205 |  |
 | 02 | Action européenne | 3 760 981 | 1 305 381 |  | 48 630 011 | 53 696 373 |  |
@@ -473,7 +473,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 105 103 998 | 104 683 998 |
 | 02 | Action européenne | 48 293 315 | 52 873 315 |
@@ -1181,7 +1181,7 @@ La gestion administrative des agents MAEE est très centralisée, et s’opère 
 <!-- tableau id=p047-t221 pages=47 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 59 500 448 | 45 603 550 | 105 103 998 | 59 500 448 | 45 183 550 | 104 683 998 |
 | 02 | Action européenne | 3 844 091 | 44 449 224 | 48 293 315 | 3 844 091 | 49 029 224 | 52 873 315 |
@@ -1385,7 +1385,7 @@ Le GVT négatif du ministère a une incidence totale en crédits de –3,59 M€
 <!-- tableau id=p051-t638 pages=51 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Coordination de l’action diplomatique | 984 |
 | 02 | Action européenne | 29 |
@@ -2839,7 +2839,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p093-t254 pages=93 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 36 359 134 | 29 725 550 |  | 66 084 684 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 37 485 192 |  | 23 131 585 | 60 616 777 | 150 000 |
@@ -2853,7 +2853,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p093-t434 pages=93 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 36 359 134 | 29 725 550 |  | 66 084 684 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 37 485 192 |  | 23 131 585 | 60 616 777 | 150 000 |
@@ -2872,7 +2872,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p094-t255 pages=94 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 41 628 177 | 30 301 060 | 7 500 | 71 936 737 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 37 168 888 |  | 33 537 769 | 70 706 657 | 110 000 |
@@ -2886,7 +2886,7 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- tableau id=p094-t434 pages=94 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 41 628 177 | 30 301 060 | 7 500 | 71 936 737 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 37 168 888 |  | 33 537 769 | 70 706 657 | 110 000 |
@@ -2932,7 +2932,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p096-t236 pages=96 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Animation du réseau | 66 084 684 | 66 084 684 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 60 616 777 | 60 616 777 |
@@ -3396,7 +3396,7 @@ Sources des données : AEFE / MAEE Précisions méthodologiques : Formule de cal
 <!-- tableau id=p113-t221 pages=113 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 36 359 134 | 29 725 550 | 66 084 684 | 36 359 134 | 29 725 550 | 66 084 684 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 37 485 192 | 23 131 585 | 60 616 777 | 37 485 192 | 23 131 585 | 60 616 777 |
@@ -3500,7 +3500,7 @@ L’impact du GVT solde pour le ministère est estimé à - 1,67 M€, dont - 0,
 <!-- tableau id=p115-t646 pages=115 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Animation du réseau | 607 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | 458 |
@@ -4699,7 +4699,7 @@ Piloté par la Direction des Français à l’étranger et des étrangers en Fra
 <!-- tableau id=p158-t254 pages=158 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 149 690 710 | 16 520 000 | 19 080 000 | 185 290 710 | 170 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 86 100 000 | 86 100 000 |  |
@@ -4712,7 +4712,7 @@ Piloté par la Direction des Français à l’étranger et des étrangers en Fra
 <!-- tableau id=p158-t413 pages=158 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 149 690 710 | 16 520 000 | 19 080 000 | 185 290 710 | 170 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  | 86 100 000 | 86 100 000 |  |
@@ -4730,7 +4730,7 @@ Piloté par la Direction des Français à l’étranger et des étrangers en Fra
 <!-- tableau id=p159-t255 pages=159 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 150 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  |  | 67 067 500 | 67 067 500 |  |
@@ -4743,7 +4743,7 @@ Piloté par la Direction des Français à l’étranger et des étrangers en Fra
 <!-- tableau id=p159-t413 pages=159 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 150 000 |
 | 02 | Accès des élèves français au réseau AEFE |  |  |  | 67 067 500 | 67 067 500 |  |
@@ -4787,7 +4787,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p161-t236 pages=161 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 185 290 710 | 185 290 710 |
 | 02 | Accès des élèves français au réseau AEFE | 86 100 000 | 86 100 000 |
@@ -5114,7 +5114,7 @@ Jusqu’à présent, l’indicateur 1.4 était calculé sur la base des recours 
 <!-- tableau id=p170-t221 pages=170 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 149 690 710 | 35 600 000 | 185 290 710 | 149 690 710 | 35 600 000 | 185 290 710 |
 | 02 | Accès des élèves français au réseau AEFE |  | 86 100 000 | 86 100 000 |  | 86 100 000 | 86 100 000 |
@@ -5223,7 +5223,7 @@ Le GVT négatif du ministère a une incidence totale en crédits de –3,59 M€
 <!-- tableau id=p172-t643 pages=172 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | 2 634 |
 | 03 | Instruction des demandes de visa | 831 |
@@ -5430,7 +5430,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p178-t606 pages=178-179 -->
 SOUS-ACTION : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANCAIS
 
-| Activité | Activité | Unité | Volume | Dotation 2009 AE=CP Titre 3 |
+| Activité | + | Unité | Volume | Dotation 2009 AE=CP Titre 3 |
 | --- | --- | --- | --- | --- |
 | Assemblée des Français de l’étranger |  |  |  | 3.530.000 |
 | Organisation des élections de l’AFE |  |  |  | 2.300.000 |

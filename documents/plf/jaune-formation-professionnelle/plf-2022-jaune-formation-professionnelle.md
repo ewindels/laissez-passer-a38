@@ -4560,7 +4560,7 @@ En 2019, 111 groupements d’établissements et 30 GIP FCIP (Groupement d’int�
 <!-- entete-page: 180 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2022 -->
 
 <!-- tableau id=p180-t114 pages=180 -->
-| Région | Région | Académie | Total produits financiers (en M€) | Total produits financiers (en M€) | Part des fonds publics (en %) | Part des fonds publics (en %) | Stagiaires (en milliers) | Stagiaires (en milliers) |
+| Région | + | Académie | Total produits financiers (en M€) | Total produits financiers (en M€) | Part des fonds publics (en %) | Part des fonds publics (en %) | Stagiaires (en milliers) | Stagiaires (en milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Auvergne-Rhône-Alpes | Clermont-Ferrand |  | 18,7 |  | 66,8 |  | 10,2 |
 | Auvergne-Rhône-Alpes Grenoble |  |  | 32,5 |  | 58,3 |  | 16,5 |  |

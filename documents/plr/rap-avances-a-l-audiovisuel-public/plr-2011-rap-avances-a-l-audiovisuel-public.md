@@ -361,7 +361,7 @@ France Télévisions assure depuis février 2010 le sous-titrage de l'intégrali
 Les indicateurs de gestion, qui doivent être désormais appréhendés à la lumière de la trajectoire financière du COM 2011-2015 et dont les données correspondent à la dernière reprévision budgétaire 2011, dans l'attente de la clôture définitive des comptes sociaux, sont conformes aux objectifs.
 
 <!-- tableau id=p017-t333 pages=17 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
+| RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |
 | --- | --- | --- |
 |  | OBJECTIF 1 | Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global |
 | › INDICATEUR 1.1 |  | Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles |
@@ -425,7 +425,7 @@ Les indicateurs de gestion, qui doivent être désormais appréhendés à la lum
 <!-- tableau id=p019-t255 pages=19 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -440,7 +440,7 @@ Les indicateurs de gestion, qui doivent être désormais appréhendés à la lum
 <!-- tableau id=p019-t402 pages=19 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -501,7 +501,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p022-t342 pages=22 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 950101 | Dégrèvement en faveur des personnes de condition modeste | 429 | 487 | 446 |
 |  | Redevance audiovisuelle |  |  |  |
@@ -539,7 +539,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- tableau id=p023-t236 pages=23 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions | 2 146 460 743 | 2 146 460 743 | 2 146 460 743 |  |  |
 | Total |  | 2 146 460 743 | 2 146 460 743 | 2 146 460 743 |  |  |
@@ -1249,7 +1249,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p045-t255 pages=45 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -1264,7 +1264,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p045-t402 pages=45 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -1321,7 +1321,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p048-t236 pages=48 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | ARTE France | 251 809 230 | 251 809 230 | 251 809 230 |  |  |
 | Total |  | 251 809 230 | 251 809 230 | 251 809 230 |  |  |
@@ -1819,7 +1819,7 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
-| C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | EXERCICE 2011 › FRANCE | EXPORT | EXERCICE 2011 › TOTAL | 2010 › TOTAL |
+| C O M P T E D E R E S U L T A T | + | EXERCICE 2011 › FRANCE | EXPORT | EXERCICE 2011 › TOTAL | 2010 › TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | E | Redevance d'exploitation | 147 651 563 | 0 | 147 651 563 | 139 975 394 |
 |  | Ventes de programmes | 851 686 | 2 273 266 | 3 124 952 | 2 752 144 |
@@ -1900,7 +1900,7 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 63 -->
 
 <!-- tableau id=p063-t114 pages=63 -->
-| A C T I F 2011 | A C T I F 2011 | A C T I F 2011 › BRUT | A C T I F 2011 › AMORT. ET PROV. | A C T I F 2011 › NET | 2010 › NET |
+| A C T I F 2011 | + | A C T I F 2011 › BRUT | A C T I F 2011 › AMORT. ET PROV. | A C T I F 2011 › NET | 2010 › NET |
 | --- | --- | --- | --- | --- | --- |
 |  | IMMOBILISATIONS INCORPORELLES | 15 081 362 | 10 145 561 | 4 935 801 | 3 968 175 |
 | › A | Frais d'établissement | 0 | 0 |  |  |
@@ -1965,7 +1965,7 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 <!-- entete-page: 64 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
-| P A S S I F | P A S S I F | 2011 | 2010 |
+| P A S S I F | + | 2011 | 2010 |
 | --- | --- | --- | --- |
 | C | CAPITAUX PROPRES | 137 354 781 | 133 640 480 |
 | › | Capital social (dont versé : 9 147 315 Euros) | 9 147 315 | 9 147 315 |
@@ -2146,7 +2146,7 @@ Enfin, les travaux du chantier de réhabilitation, engagés en juin 2008, se son
 <!-- tableau id=p071-t255 pages=71 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -2161,7 +2161,7 @@ Enfin, les travaux du chantier de réhabilitation, engagés en juin 2008, se son
 <!-- tableau id=p071-t402 pages=71 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -2222,7 +2222,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p074-t342 pages=74 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 180 | 170 | 190 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -2245,7 +2245,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p075-t236 pages=75 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radio France | 606 591 415 | 606 591 415 | 606 591 415 |  |  |
 | Total |  | 606 591 415 | 606 591 415 | 606 591 415 |  |  |
@@ -2930,7 +2930,7 @@ L'année 2011 a également permis au groupe AEF de préparer la réalisation de 
 <!-- tableau id=p094-t255 pages=94 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -2945,7 +2945,7 @@ L'année 2011 a également permis au groupe AEF de préparer la réalisation de 
 <!-- tableau id=p094-t402 pages=94 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -3002,7 +3002,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p097-t236 pages=97 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 125 197 562 | 125 197 562 | 125 197 562 |  |  |
 | Total |  | 125 197 562 | 125 197 562 | 125 197 562 |  |  |
@@ -3560,7 +3560,7 @@ En matière de gestion, l'INA a globalement maîtrisé l'évolution de ses charg
 <!-- tableau id=p113-t255 pages=113 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -3575,7 +3575,7 @@ En matière de gestion, l'INA a globalement maîtrisé l'évolution de ses charg
 <!-- tableau id=p113-t402 pages=113 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -3636,7 +3636,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p116-t342 pages=116 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 180 | 170 | 190 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -3659,7 +3659,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p117-t236 pages=117 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Institut national de l’audiovisuel | 91 941 050 | 91 941 050 | 91 941 050 |  |  |
 | Total |  | 91 941 050 | 91 941 050 | 91 941 050 |  |  |

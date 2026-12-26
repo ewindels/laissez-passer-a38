@@ -512,7 +512,7 @@ Le ministère des armées est en tout état de cause confronté à la nécessit�
 <!-- tableau id=p030-t193 pages=30 -->
 Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
 
-| Répercussion sur les crédits et l'effort de défense | Répercussion sur les crédits et l'effort de défense | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| Répercussion sur les crédits et l'effort de défense | + | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effort de défense - croissance LPM | Crédits LPM (structure LFI 2021)- Md€ | 35,9 | 37,5 | 39,2 | 40,9 | 43,9 | 46,9 | 50,0 |
 | › | Marche annuelle - Md€ |  | 1,6 | 1,7 | 1,7 | 3,0 | 3,0 | 3,0 |

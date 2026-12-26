@@ -182,7 +182,7 @@ Indicateur P104.1.1 : Taux d’étrangers (non francophones) bénéficiaires d�
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 | Immigration et asile | 586 657 000 | 596 882 140 | 23 251 740 | 597 457 000 | 606 456 140 | 23 251 740 |
 | › 01 | Circulation des étrangers et politique des visas | 1 495 000 | 1 420 000 |  | 1 495 000 | 1 420 000 |  |
@@ -426,7 +426,7 @@ La prévision actualisée 2014 de la part des retours hors UE est supérieure au
 <!-- tableau id=p022-t254 pages=22 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 1 420 000 |  |  | 1 420 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile | 46 000 000 |  | 463 731 000 | 509 731 000 | 5 500 455 |
@@ -440,7 +440,7 @@ La prévision actualisée 2014 de la part des retours hors UE est supérieure au
 <!-- tableau id=p022-t434 pages=22 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 1 420 000 |  |  | 1 420 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile | 46 000 000 |  | 463 731 000 | 509 731 000 | 5 500 455 |
@@ -459,7 +459,7 @@ La prévision actualisée 2014 de la part des retours hors UE est supérieure au
 <!-- tableau id=p023-t255 pages=23 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 1 490 000 |  | 5 000 | 1 495 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile | 39 300 000 |  | 459 247 000 | 498 547 000 | 7 002 359 |
@@ -473,7 +473,7 @@ La prévision actualisée 2014 de la part des retours hors UE est supérieure au
 <!-- tableau id=p023-t434 pages=23 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas | 1 490 000 |  | 5 000 | 1 495 000 |  |
 | 02 | Garantie de l’exercice du droit d’asile | 39 300 000 |  | 459 247 000 | 498 547 000 | 7 002 359 |
@@ -517,7 +517,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers et politique des visas |  | 1 420 000 | 1 420 000 |  | 1 420 000 | 1 420 000 |
 | 02 | Garantie de l’exercice du droit d’asile |  | 509 731 000 | 509 731 000 |  | 509 731 000 | 509 731 000 |
@@ -1419,7 +1419,7 @@ L'expérimentation de plateformes régionales d'instruction des dossiers, lancé
 <!-- tableau id=p057-t254 pages=57 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil des étrangers primo arrivants (libellé modifié) | 10 765 594 |  | 10 765 594 | 4 546 000 |
 | 12 | Accompagnement des étrangers primo-arrivants (libellé modifié) |  | 30 985 478 | 30 985 478 | 5 876 384 |
@@ -1433,7 +1433,7 @@ L'expérimentation de plateformes régionales d'instruction des dossiers, lancé
 <!-- tableau id=p057-t442 pages=57 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil des étrangers primo arrivants (libellé modifié) | 10 765 594 |  | 10 765 594 | 4 546 000 |
 | 12 | Accompagnement des étrangers primo-arrivants (libellé modifié) |  | 30 985 478 | 30 985 478 | 5 876 384 |
@@ -1452,7 +1452,7 @@ L'expérimentation de plateformes régionales d'instruction des dossiers, lancé
 <!-- tableau id=p058-t255 pages=58 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 10 985 300 |  | 10 985 300 | 1 450 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière | 2 409 500 | 31 968 834 | 34 378 334 | 3 100 000 |
@@ -1466,7 +1466,7 @@ L'expérimentation de plateformes régionales d'instruction des dossiers, lancé
 <!-- tableau id=p058-t442 pages=58 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique | 10 985 300 |  | 10 985 300 | 1 450 000 |
 | 12 | Actions d’intégration des étrangers en situation régulière | 2 409 500 | 31 968 834 | 34 378 334 | 3 100 000 |
@@ -1512,7 +1512,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p060-t342 pages=60 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | 0 | 0 | - |
 | › | Impôt sur le revenu |  |  |  |
@@ -1533,7 +1533,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p061-t221 pages=61 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil des étrangers primo arrivants (libellé modifié) |  | 10 765 594 | 10 765 594 |  | 10 765 594 | 10 765 594 |
 | 12 | Accompagnement des étrangers primo-arrivants (libellé modifié) |  | 30 985 478 | 30 985 478 |  | 30 985 478 | 30 985 478 |

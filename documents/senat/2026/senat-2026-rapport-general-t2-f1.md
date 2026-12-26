@@ -9507,7 +9507,7 @@ Organisation des redevances de l’eau avant et après la réforme
 <!-- tableau id=p423-t132 pages=423 -->
 de la loi de finances initiale pour 2024
 
-| Avant la réforme | Avant la réforme | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
+| Avant la réforme | + | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
 | --- | --- | --- | --- |
 | Redevance | Référence juridique (code de l’environnement) | Redevance | Référence juridique (code de l’environnement) |
 | › Pollution non domestique | L. 213-10-2 | Pollution non domestique | L. 213-10-2 |
@@ -11830,7 +11830,7 @@ Les conséquences de ce dispositif pour les différentes activités concernées 
 <!-- tableau id=p520-t410 pages=520 unite="(en euros)" -->
 Seuils de chiffre d’affaires annuel applicables avant et après la révision du régime de la franchise en base de TVA proposée par le PLF 2026
 
-| Franchises en base de droit commun | Franchises en base de droit commun | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Autres prestations de services |
+| Franchises en base de droit commun | + | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Autres prestations de services |
 | --- | --- | --- | --- | --- |
 | Droit existant | Année N -1 | 85 000 |  | 37 500 |
 | › | Année N | 93 500 |  | 41 250 |
@@ -16014,7 +16014,7 @@ Organisation des redevances de l’eau avant et après la réforme
 <!-- tableau id=p707-t420 pages=707 -->
 de la loi de finances initiale pour 2024
 
-| Avant la réforme | Avant la réforme | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
+| Avant la réforme | + | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
 | --- | --- | --- | --- |
 | Redevance | Référence juridique (code de l’environnement) | Redevance | Référence juridique (code de l’environnement) |
 | › Pollution non domestique | L. 213-10-2 | Pollution non domestique | L. 213-10-2 |

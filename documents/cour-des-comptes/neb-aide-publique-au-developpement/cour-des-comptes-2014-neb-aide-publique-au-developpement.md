@@ -42,7 +42,7 @@ errata: []
 <!-- tableau id=p002-t410 pages=2 -->
 Programme 209 – Solidarité à l’égard des pays en développement
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 4,1 Md€ 2,9 Md€ | 3,9 Md€ 2,8 Md€ | 3,7 Md€ 2,7,9 Md€ |
 <!-- /tableau -->

@@ -979,7 +979,7 @@ La corrélation entre portefeuille coté de l’État et CAC 40 a été plus im
 <!-- tableau id=p042-t142 pages=42 -->
 Figure  6. Performance des entreprises du portefeuille coté au 30 juin 2026
 
-| 30-juin-26 | 30-juin-26 | 30-juin-26 › % du capital détenu par l’État | 30-juin-26 › % des droits de vote théoriques | Valeur de participa­ tion (M€) | déc. 2025 - juin 2026 › Variation du titre en % | déc. 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* | juin 2025 - juin 2026 › Variation du titre en % | juin 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* |
+| 30-juin-26 | + | 30-juin-26 › % du capital détenu par l’État | 30-juin-26 › % des droits de vote théoriques | Valeur de participa­ tion (M€) | déc. 2025 - juin 2026 › Variation du titre en % | déc. 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* | juin 2025 - juin 2026 › Variation du titre en % | juin 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CAC 40 |  |  |  |  | \+3,1% | - | \+9,6% | - |
 | EURO STOXX 50 |  |  |  |  | \+9,3% | - | \+19,3% | - |

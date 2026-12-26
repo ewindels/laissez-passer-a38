@@ -5534,7 +5534,7 @@ Le document transmis au Parlement, conformément au nouvel article L. 111-10-1 d
 <!-- tableau id=p179-t196 pages=179 -->
 Tableau 1 : Coût des exonérations - Synthèse par dispositif
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES COMPENSEES EXISTANTES AU 31/12/2005 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5570,7 +5570,7 @@ Source :données des régimes pour 2006 et 2007 - Prévision du gouvernement pou
 <!-- tableau id=p180-t133 pages=180 -->
 Tableau 1 : Coût des exonérations - Synthèse par dispositif
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES NOUVELLES 2007-2008 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5595,7 +5595,7 @@ Tableau 1 : Coût des exonérations - Synthèse par dispositif
 <!-- tableau id=p181-t133 pages=181 -->
 Tableau 2.1 : Coût des exonérations - Branche Maladie
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES COMPENSEES EXISTANTES AU 31/12/2005 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5631,7 +5631,7 @@ Source : données des régimes pour 2006 et 2007 - Prévision du gouvernement po
 <!-- tableau id=p182-t133 pages=182 -->
 Tableau 2.1 : Coût des exonérations - Branche Maladie
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES NOUVELLES 2007-2008 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5656,7 +5656,7 @@ Tableau 2.1 : Coût des exonérations - Branche Maladie
 <!-- tableau id=p183-t133 pages=183 -->
 Tableau 2.2 : Coût des exonérations - Branche AT-MP
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES COMPENSEES EXISTANTES AU 31/12/2005 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5692,7 +5692,7 @@ Source :données des régimes pour 2006 et 2007 - Prévision du gouvernement pou
 <!-- tableau id=p184-t133 pages=184 -->
 Tableau 2.2 : Coût des exonérations - Branche AT-MP
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES NOUVELLES 2007-2008 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |
@@ -5717,7 +5717,7 @@ Tableau 2.2 : Coût des exonérations - Branche AT-MP
 <!-- tableau id=p185-t133 pages=185 -->
 Tableau 2.3 : Coût des exonérations - Branche Vieillesse
 
-| En millions d'euros › DISPOSITIFS | En millions d'euros › DISPOSITIFS | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
+| En millions d'euros › DISPOSITIFS | + | 2006 › Coût * | 2007 › Coût * | 2007 › Evolution 2007/2006 | 2008 › Coût * | 2008 › Evolution 2008/2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MESURES COMPENSEES EXISTANTES AU 31/12/2005 |  |  |  |  |  |  |
 | › n° de fiche | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |

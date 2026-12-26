@@ -612,7 +612,7 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 <!-- tableau id=p024-t151 pages=24 -->
 La couverture des engagements antérieurs et nouveaux en 2019 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
 
-| en € | en € | Montants des engagements | CP 2019 | Couverture des engagements › CP 2020 | CP 2021 |
+| en € | + | Montants des engagements | CP 2019 | Couverture des engagements › CP 2020 | CP 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Engagements non couverts par des paiements au 31/12/2018 | DETR | 1 913 618 263 | 677 019 296 | 412 116 869 | 185 977 518 |
 | › | DPV | 360 003 028 | 90 098 562 | 55 069 756 | 31 404 378 |

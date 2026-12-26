@@ -411,7 +411,7 @@ Pour le programme 333, les dépenses de nature incompressible à court terme, qu
 <!-- tableau id=p026-t293 pages=26 -->
 Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 
-| en ETPT | en ETPT | 2015 | 2016 | 2017 |
+| en ETPT | + | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 |  | Schéma d'emploi | 84,8 | 103 | 127 |
 | › Programme 129 | Plafond d'emploi (ETPT) | 2 500 * | 2639 | 2862 |

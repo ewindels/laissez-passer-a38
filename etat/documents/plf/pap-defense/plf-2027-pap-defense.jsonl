@@ -183,14 +183,10 @@
 {"controle": "contradiction", "tableaux": ["plf-2027-pap-defense#p015-t169", "plf-2027-pap-defense#p318-t267", "plf-2027-pap-defense#p327-t254"]}
 {"controle": "contradiction", "tableaux": ["plf-2027-pap-defense#p015-t169", "plf-2027-pap-defense#p321-t310", "plf-2027-pap-defense#p327-t254"]}
 {"controle": "en-tete-repete", "tableau": "p069-t259"}
-{"controle": "en-tete-repete", "tableau": "p114-t427"}
 {"controle": "en-tete-repete", "tableau": "p123-t249"}
 {"controle": "en-tete-repete", "tableau": "p191-t617"}
-{"controle": "en-tete-repete", "tableau": "p230-t427"}
 {"controle": "en-tete-repete", "tableau": "p244-t156"}
 {"controle": "en-tete-repete", "tableau": "p257-t736"}
-{"controle": "en-tete-repete", "tableau": "p371-t570"}
-{"controle": "en-tete-repete", "tableau": "p435-t597"}
 {"controle": "en-tete-repete", "tableau": "p546-t203"}
 {"controle": "plusieurs-montants", "tableau": "p015-t169"}
 {"controle": "plusieurs-montants", "tableau": "p397-t119"}

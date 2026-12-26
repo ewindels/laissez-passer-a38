@@ -680,7 +680,7 @@ Le rendement des redevances perçues par les agences de l’eau se décompose de
 TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 11es programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p027-t107 pages=27 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 23,0 | 22,5 | 25,0 | 27,1 | 33,9 | 27,4 | 33,4 | 158,4 |
 | 42 | Immobilisations | 13,5 | 12,6 | 20,0 | 63,8 | 26,2 | 18,2 | 39,5 | 167,7 |
@@ -1159,7 +1159,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p038-t102 pages=38 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 2,4 | 2,7 | 2,6 | 3,6 | 5,6 | 4,4 | 5,7 | 21,4 |
 | 42 | Immobilisations | 1,6 | 1,8 | 2,8 | 1,7 | 2,7 | 1,7 | 7,9 | 17,5 |
@@ -1550,7 +1550,7 @@ Par ailleurs, le recours à la télé-déclaration demeure très élevé sur le 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p047-t101 pages=47 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 2,3 | 1,7 | 2,8 | 2,6 | 3,7 | 2,6 | 3,6 | 15,7 |
 | 42 | Immobilisations | 1,3 | 1,1 | 0,5 | 0,7 | 1,9 | 1,4 | 6,4 | 11,4 |
@@ -1933,7 +1933,7 @@ Par ailleurs, le recours à la télé déclaration demeure très élevé sur le 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p055-t115 pages=55 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BR) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 2,9 | 3,0 | 3,0 | 3,8 | 4,4 | 3,9 | 4,5 | 21,1 |
 | 42 | Immobilisations | 1,9 | 1,9 | 1,7 | 1,3 | 2,3 | 2,1 | 5,7 | 14,5 |
@@ -1977,7 +1977,7 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- tableau id=p056-t111 pages=56 -->
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Loire-Bretagne au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
-| DESTINATION | DESTINATION | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme - ET Plan Relance 2021 › A = 6 ans | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Arrêté du 12 janvier 2024 › B = 6 ans | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K | Restes à payer › Situation au 31/12/2023 › M = E-I-L |
+| DESTINATION | + | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme - ET Plan Relance 2021 › A = 6 ans | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Arrêté du 12 janvier 2024 › B = 6 ans | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K | Restes à payer › Situation au 31/12/2023 › M = E-I-L |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 22,2 | 22,3 | 12,7 | 3,9 | 16,6 | 74,4% | 0,3 | 0,0 | 0,3 | 12,1 | 3,9 | 16,0 | 0,3 |
 | 42 | Immobilisations | 17,4 | 16,9 | 6,7 | 2,1 | 8,8 | 52,2% | 0,0 | 0,0 | 0,0 | 6,5 | 2,1 | 8,5 | 0,2 |
@@ -2213,7 +2213,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p063-t115 pages=63 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 2,6 | 2,3 | 2,7 | 3,4 | 3,3 | 2,8 | 3,7 | 17,5 |
 | 42 | Immobilisations | 0,8 | 0,5 | 1,8 | 0,5 | 2,4 | 1,3 | 3,0 | 7,8 |
@@ -2543,7 +2543,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p072-t116 pages=72 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 5,5 | 4,6 | 6,4 | 6,0 | 6,7 | 6,0 | 6,7 | 35,2 |
 | 42 | Immobilisations | 2,9 | 1,7 | 3,6 | 3,0 | 12,3 | 8,7 | 9,2 | 29,0 |
@@ -2607,7 +2607,7 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhône-Méditerranée-Corse au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p073-t106 pages=73 -->
-| DESTINATION | DESTINATION | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme › A = 6 ans | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Plan eau 2024 › B = 6 ans | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K | Restes à payer › Situation au 31/12/2023 › M = E-I-L |
+| DESTINATION | + | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme › A = 6 ans | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Plan eau 2024 › B = 6 ans | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K | Restes à payer › Situation au 31/12/2023 › M = E-I-L |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 37,9 | 35,7 | 22,5 | 6,0 | 28,5 | 79,9% | 0,2 | 0,2 | 0,4 | 19,4 | 7,0 | 26,4 | 1,7 |
 | 42 | Immobilisations | 14,3 | 30,8 | 11,2 | 8,7 | 19,8 | 64,3% | 0,0 | 0,0 | 0,0 | 8,9 | 4,6 | 13,5 | 6,3 |
@@ -2851,7 +2851,7 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p081-t113 pages=81 -->
-| DESTINATION | DESTINATION | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
+| DESTINATION | + | 2019 (exécution) › AE | 2020 (exécution) › AE | 2021 (exécution) › AE | 2022 (exécution) › AE | 2023 (projection) › AE | 2023 (exécution) › AE | 2024 (projection BI) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 41 | Fonctionnement, hors amortissements, hors personnel | 7,3 | 8,3 | 7,5 | 7,8 | 10,0 | 7,6 | 9,0 | 47,5 |
 | 42 | Immobilisations | 5,1 | 5,7 | 9,5 | 56,6 | 4,5 | 3,1 | 7,4 | 87,4 |
@@ -2998,7 +2998,7 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 <!-- pied-page: 86 -->
 
 <!-- tableau id=p086-t078 pages=86 -->
-| Lignes Programme | Lignes Programme | Contenu (items principaux) |
+| Lignes Programme | + | Contenu (items principaux) |
 | --- | --- | --- |
 | Domaine 0 : Dépenses | propres des agences de l'eau relatives à leur fonctionnement, au personnel et à leurs investissements. |  |
 | › | 41 : Dépenses de fonctionnement, | Conforme au périmètre de la masse budgétaire fonctionnement Hors charges de |

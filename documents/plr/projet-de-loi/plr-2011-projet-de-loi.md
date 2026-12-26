@@ -1452,7 +1452,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p051-t224 pages=51-55 -->
 2
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État |  | 2 955 845 865,21 |  |  | 21 038 269,79 |
 | › | - Action de la France en Europe et dans le monde | 1 795 665 629,99 |  |  | 9 532 606,01 |
@@ -1609,7 +1609,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- tableau id=p055-t547 pages=55-57 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l'État |  | 2 975 875 027,22 |  |  | 8 495 714,78 |
 | › - | - Action de la France en Europe et dans le monde | 1 822 092 858,03 |  |  | 270 894,97 |
@@ -2114,7 +2114,7 @@ Les résultats de l’année et le solde du compte spécial « Opérations indus
 2
 
 <!-- tableau id=p070-t256 pages=70 -->
-| Désignation du compte spécial | Désignation du compte spécial | Opérations de l'année › Dépenses › (en euros) | Opérations de l'année › Recettes › (en euros) | Solde au 31 décembre 2011 | Solde au 31 décembre 2011 › Débiteur › (en euros) | Solde au 31 décembre 2011 › Créditeur › (en euros) |
+| Désignation du compte spécial | + | Opérations de l'année › Dépenses › (en euros) | Opérations de l'année › Recettes › (en euros) | Solde au 31 décembre 2011 | Solde au 31 décembre 2011 › Débiteur › (en euros) | Solde au 31 décembre 2011 › Créditeur › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Compte de commerce Opérations industrielles et commerciales des directions départementales et régionales de l'Équipement |  | 131 514 685,32 | 89 911 199,96 |  | 20 658 747,45 |  |
 |  | TOTAL | 131 514 685,32 | 89 911 199,96 |  | 20 658 747,45 |  |

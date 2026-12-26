@@ -5068,7 +5068,7 @@ Depuis 2014, à la suite de la mutualisation des directions support d’administ
 Il vise à couvrir l’ensemble des dépenses de fonctionnement courant, d’immobilier, de bureautique, d’infrastructures informatiques ainsi que les projets et la maintenance applicative destinés aux directions supports, pour les directions d’administration centrale et les cabinets. En 2017, ce transfert, réalisé par le décret n° 2017-459 du 30 mars 2017, s’élève à 24 164 993 € en AE et 36 486 085 € en CP. La répartition par action est la suivante :
 
 <!-- tableau id=p147-t176 pages=147 -->
-| Actions du P 124 | Actions du P 124 | AE | CP |
+| Actions du P 124 | + | AE | CP |
 | --- | --- | --- | --- |
 | 10 | Fonctionnement des services | 4 855 619 | 4 963 250 |
 | › | Fonctionnement courant - administration centrale | 4 698 006 | 4 804 089 |
@@ -5089,7 +5089,7 @@ Il vise à couvrir l’ensemble des dépenses de fonctionnement courant, d’imm
 En 2017 a été menée une expérimentation en Martinique pour l’ensemble des services déconcentrés des directions ministérielles relevant du périmètre du programme 333 « Moyen mutualisés des administrations déconcentrées ». Ainsi, les crédits de fonctionnement courant, de formations ainsi que l’ensemble des dépenses immobilières de la DJSCS de Martinique ont été transférés en gestion au programme 333 par décret n° 2017-1425 du 2 octobre 2017 pour un montant total de 583 583 € en AE et 1 077 507 en CP. La répartition par action est la suivante :
 
 <!-- tableau id=p147-t448 pages=147 -->
-| Actions du P 124 | Actions du P 124 | AE | CP |
+| Actions du P 124 | + | AE | CP |
 | --- | --- | --- | --- |
 | 10 | Fonctionnement des services | 276 433 | 276 433 |
 | 12 | Affaires immobilières | 299 863 | 793 787 |

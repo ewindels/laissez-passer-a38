@@ -684,7 +684,7 @@ par an depuis le 1er janvier 2018, soit 131,5 M€ déduction faite des frais d�
 <!-- tableau id=p038-t142 pages=38 -->
 A – Mesures d’acquisition de biens
 
-| Type de mesure | Type de mesure | Rappel 2018 | 2019 | T2 2019 | T3 2019 | T4 2019 | 2020 |
+| Type de mesure | + | Rappel 2018 | 2019 | T2 2019 | T3 2019 | T4 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses | 1,7 | 2 | 0 | 1 | 1 | 3 |
 | › Expropriations | Dont Xynthia | 0 | 0 | 0 | 0 | 0 | 0 |

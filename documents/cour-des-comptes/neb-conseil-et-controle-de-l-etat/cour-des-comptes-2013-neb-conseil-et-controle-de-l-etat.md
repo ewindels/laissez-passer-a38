@@ -140,7 +140,7 @@ Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et
 <!-- tableau id=p007-t288 pages=7 -->
 des crédits consommés
 
-| en M€ | en M€ | Programme 165 › AE | Programme 165 › CP | Programme 126 › AE | Programme 126 › CP | Programme 164 › AE | Programme 164 › CP | Programme 340 › AE | Programme 340 › CP | Mission › AE | Mission › CP |
+| en M€ | + | Programme 165 › AE | Programme 165 › CP | Programme 126 › AE | Programme 126 › CP | Programme 164 › AE | Programme 164 › CP | Programme 340 › AE | Programme 340 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 396,79 | 369,59 | 38,66 | 38,66 | 218,96 | 218,31 | 0,00 | 0,00 | 654,41 | 626,56 |
 | LFR |  | -5,62 | -3,22 | 0 | 0 | -1,58 | -1,58 | -0,17 | -0,17 | -7,37 | -4,97 |
@@ -192,7 +192,7 @@ La dépense exécutée de ce programme s’élève à 0,36 M€ en AE et et 0,35
 <!-- tableau id=p009-t239 pages=9 -->
 Tableau 2. Evolution des crédits consommés entre 2013 et 2012
 
-| en € | en € | Gestion 2012 › AE | Gestion 2012 › CP | Gestion 2013 › AE | Gestion 2013 › CP | Ecart › AE | Ecart › CP |
+| en € | + | Gestion 2012 › AE | Gestion 2012 › CP | Gestion 2013 › AE | Gestion 2013 › CP | Ecart › AE | Ecart › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 165 | Titre 2 | 289,25 | 289,25 | 298,13 | 298,13 | 8,93 | 8,93 |
 | › | Hors titre 2 | 58,5 | 75,14 | 86,7 | 65,68 | 28,2 | -9,46 |
@@ -438,7 +438,7 @@ Les opérations d’investissements financées par les programmes de la mission 
 <!-- tableau id=p020-t294 pages=20 -->
 Tableau 6. L’évolution des dépenses d’investissement
 
-| en M€ | en M€ | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
+| en M€ | + | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 165 | Immobilisations corporelles | 5,44 | 8,91 | 10 | 9 | 3,57 | 6,42 |
 |  | Immobilisations incorporelles | 1,04 | 1,2 | 2 | 1,5 | 0,29 | 0,29 |

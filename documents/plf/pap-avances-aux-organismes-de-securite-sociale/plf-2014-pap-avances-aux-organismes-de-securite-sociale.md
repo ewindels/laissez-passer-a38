@@ -250,7 +250,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t254 pages=16 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 11 962 400 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -263,7 +263,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t395 pages=16 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 11 962 400 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -281,7 +281,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p017-t255 pages=17 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -294,7 +294,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p017-t395 pages=17 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -327,7 +327,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t221 pages=19 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale |  | 11 962 400 000 | 11 962 400 000 |  | 11 962 400 000 | 11 962 400 000 |
 | Total |  |  | 11 962 400 000 | 11 962 400 000 |  | 11 962 400 000 | 11 962 400 000 |
@@ -470,7 +470,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p026-t254 pages=26 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 516 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -482,7 +482,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p026-t411 pages=26 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 516 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -499,7 +499,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p027-t255 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -511,7 +511,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p027-t411 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -543,7 +543,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  | 516 800 000 | 516 800 000 |  | 516 800 000 | 516 800 000 |
 | Total |  |  | 516 800 000 | 516 800 000 |  | 516 800 000 | 516 800 000 |
@@ -690,7 +690,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p036-t254 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 212 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -702,7 +702,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p036-t419 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 212 800 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -719,7 +719,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p037-t255 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 190 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -731,7 +731,7 @@ L’article 53 de la loi n°2012-1509 de loi de finances pour 2013 prévoit l’
 <!-- tableau id=p037-t419 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 190 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  |  |
@@ -763,7 +763,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p039-t221 pages=39 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  | 212 800 000 | 212 800 000 |  | 212 800 000 | 212 800 000 |
 | Total |  |  | 212 800 000 | 212 800 000 |  | 212 800 000 | 212 800 000 |

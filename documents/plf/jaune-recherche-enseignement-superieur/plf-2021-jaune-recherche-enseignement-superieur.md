@@ -4038,7 +4038,7 @@ L’action « Nouveaux cursus à l’université », qui vise à soutenir des pr
 - aux établissements, de sortir d’une logique subventionnelle au profit d’une logique d’investisseur. L’action « Programmes prioritaires de recherche », dotée de 400 M€, permet notamment le financement de projets tels que « Make our planet great again », « Sports de très haute performance » ou encore les « Instituts interdisciplinaires d’intelligence artificielle ».
 
 <!-- tableau id=p198-t617 pages=198 -->
-| PIA 3 | PIA 3 | Enveloppe (DC + DD) | Total autorisé (DD+i-DNC) | Total engagé [conventions] (DD) | Total décaissé (DD) | Prévision de décaissements 2020 |
+| PIA 3 | + | Enveloppe (DC + DD) | Total autorisé (DD+i-DNC) | Total engagé [conventions] (DD) | Total décaissé (DD) | Prévision de décaissements 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Nouveaux cursus à l'université | 250 M€ | 296 M€ | 296 M€ | 50 M€ | 0 M€ |
 | › | Programmes prioritaires de recherche | 400 M€ | 37 M€ | 26 M€ | 10 M€ | 4 M€ |

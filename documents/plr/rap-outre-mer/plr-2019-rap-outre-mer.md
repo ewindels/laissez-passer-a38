@@ -3222,7 +3222,7 @@ Les BOP ayant procédé aux opérations les plus importantes de nettoyage des EJ
 Le résultat du retraitement de ces données, tant en imputation qu’en montant, est recensé dans le tableau ci-après et permet de distinguer, pour l’ensemble du programme, les consommations 2019 au regard des crédits ouverts en loi de finances initiale pour 2019, déclinées par catégories de dépenses :
 
 <!-- tableau id=p091-t164 pages=91-92 -->
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégorie budgétaire | Catégorie budgétaire | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 réelle (Données Chorus) › AE | Exécution 2019 réelle (Données Chorus) › CP | Exécution 2019 retraitée (engagements 2019 uniquement) › AE | Exécution 2019 retraitée (engagements 2019 uniquement) › CP |
+| Numéro et intitulé de l'action | + | Catégorie budgétaire | Catégorie budgétaire | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 réelle (Données Chorus) › AE | Exécution 2019 réelle (Données Chorus) › CP | Exécution 2019 retraitée (engagements 2019 uniquement) › AE | Exécution 2019 retraitée (engagements 2019 uniquement) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | 31 | Dépenses de fonctionnement | 0 | 0 | 597 797 | 521 349 | 674 158 | 521 349 |
 | + |  | 61 | Transferts aux ménages | 10 500 000 | 10 390 153 | 13 608 065 | 20 322 023 | 25 290 141 | 20 322 023 |

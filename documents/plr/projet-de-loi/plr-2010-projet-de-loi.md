@@ -1646,7 +1646,7 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 5
 
 <!-- tableau id=p057-t138 pages=57 -->
-| En millions € | En millions € | 31/12/2010 › Brut | 31/12/2010 › Brut | 31/12/2010 › Amortissements › Dépréciations | 31/12/2010 › Amortissements › Dépréciations | 31/12/2010 › Net |
+| En millions € | + | 31/12/2010 › Brut | 31/12/2010 › Brut | 31/12/2010 › Amortissements › Dépréciations | 31/12/2010 › Amortissements › Dépréciations | 31/12/2010 › Net |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACTIF IMMOBILISE |  |  |  |  |  |  |
 | › Immobilisations incorporelles |  | 47 391 |  | 14 327 |  | 33 064 |
@@ -1726,7 +1726,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p059-t265 pages=59 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 728 270 407,12 |  |  | 52 831 745,88 |
 | › | - Action de la France en Europe et dans le monde |  | 1 792 757 161,57 |  |  | 50 555 170,43 |
@@ -1761,7 +1761,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: 60 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p060-t114 pages=60 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Culture |  | 2 915 646 499,72 |  |  | 120 188 888,28 |
 | › | - Patrimoines |  | 1 214 654 204,77 |  |  | 110 274 398,23 |
@@ -1817,7 +1817,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- |
 | Gestion des finances publiques et des ressources humaines |  | 11 565 229 172,09 |  | 152 419 629,91 |
 |  | - Gestion fiscale et financière de l'État et du secteur public local | 8 387 707 689,64 |  | 118 640 580,36 |
@@ -1868,7 +1868,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: 62 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t128 pages=62 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagéesetnon reportées |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagéesetnon reportées |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (en euros) |
 |  | Provisions |  | 0,00 |  |  | 41 824 000,00 |
@@ -1917,7 +1917,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 63 -->
 
 <!-- tableau id=p063-t125 pages=63 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Sécurité civile |  | 451 750 203,37 |  |  | 7 100 872,63 |
 | › | - Interventions des services opérationnels |  | 234 574 953,78 |  |  | 77 998,22 |
@@ -1959,7 +1959,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- tableau id=p064-t180 pages=64-68 -->
 4
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 750 822 266,45 |  |  |  | 785 464,55 |
 | › | - Action de la France en Europe et dans le monde |  | 1 815 626 135,31 |  |  |  | 359 507,69 |
@@ -2174,7 +2174,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 2
 
 <!-- tableau id=p070-t236 pages=70 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
+| Désignation des budgets annexes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens |  | 1 910 982 397,11 |  | 0,00 |  | 96 695 235,82 |
 | - Soutien aux prestations de l'aviation civile - Navigation aérienne - Surveillance et certification - Formation aéronautique |  | 1 303 174 035,15 454 660 309,78 77 968 317,38 75 179 734,80 |  |  |  | 34 406 544,78 55 157 027,22 4 492 893,62 2 638 770,20 |  |

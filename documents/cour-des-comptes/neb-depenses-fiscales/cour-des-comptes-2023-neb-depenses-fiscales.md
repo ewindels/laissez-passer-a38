@@ -984,7 +984,7 @@ La Cour avait formulé quatre recommandations au titre de l’année 2022.
 <!-- entete-page: ANNEXES 51 -->
 
 <!-- tableau id=p051-t075 pages=51 -->
-| Dépense fiscale | Dépense fiscale | Dépense fiscale › Tarif réduit pour l’électricité consommée par les | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 |
+| Dépense fiscale | + | Dépense fiscale › Tarif réduit pour l’électricité consommée par les | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 820203 | Accise sur les énergies | installations industrielles situées au sein de sites industriels électro-intensifs ou d'entreprises industrielles électro-intensives | 0 | 0 | 16 | 16 | 16 |
 |  | Accise sur | Tarif réduit pour l’électricité consommée par les |  |  |  |  |  |

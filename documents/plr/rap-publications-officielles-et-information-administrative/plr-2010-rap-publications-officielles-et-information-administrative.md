@@ -192,7 +192,7 @@ Les préconisations du rapport Riester sur la rationalisation des sites internet
 <!-- tableau id=p011-t186 pages=11 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 191 935 124 | 204 553 822 | \+12 618 698 |
 | 7100 | Variation des stocks (production stockée) |  |  |  |
@@ -211,7 +211,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p011-t400 pages=11 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Dotations aux amortissements |  |  |  |
 | 9300 | Diminution de stocks constatée en fin de gestion |  |  |  |
@@ -610,7 +610,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p024-t481 pages=24 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 38 244 663 |  | 38 244 663 |  |
 | 02 | Edition et information administratives (nouveau) | 50 674 805 | 10 673 958 | 61 348 763 |  |
@@ -635,7 +635,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p025-t255 pages=25 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 30 714 095 |  | 30 714 095 |
 | 02 | Edition et information administratives (nouveau) | 51 446 142 | 16 867 791 | 68 313 933 |
@@ -647,7 +647,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p025-t395 pages=25 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 29 323 861 |  | 29 323 861 |
 | 02 | Edition et information administratives (nouveau) | 47 748 074 | 10 834 893 | 58 582 967 |
@@ -664,7 +664,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p026-t255 pages=26 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 16 498 960 |  | 16 498 960 |
 | 02 | Edition et information administratives (nouveau) | 46 994 699 | 2 742 254 | 49 736 953 |
@@ -676,7 +676,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p026-t395 pages=26 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 14 487 383 |  | 14 487 383 |
 | 02 | Edition et information administratives (nouveau) | 42 813 665 | 2 657 854 | 45 471 519 |
@@ -763,7 +763,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 30 714 095 | 29 323 861 | 29 323 861 |  |  |
 | 02 | Edition et information administratives (nouveau) | 68 313 933 | 58 582 967 | 58 582 967 |  |  |
@@ -1036,7 +1036,7 @@ Les effectifs réalisés en 2010 sur le programme 623 sont de 439 ETPT pour un p
 <!-- tableau id=p037-t349 pages=37 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 115 | 100 |
 | 02 | Edition et information administratives (nouveau) | 344 | 339 |
@@ -1490,7 +1490,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p050-t254 pages=50 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 74 707 569 | 6 370 000 | 81 077 569 |  |
 | 02 | Promotion et distribution des publications (nouveau) | 17 316 686 |  | 17 316 686 |  |
@@ -1510,7 +1510,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p050-t489 pages=50 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 71 558 051 | 4 328 042 | 75 886 093 |  |
 | 02 | Promotion et distribution des publications (nouveau) | 17 386 686 |  | 17 386 686 |  |
@@ -1535,7 +1535,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p051-t255 pages=51 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 69 151 318 | 5 121 724 | 74 273 042 |
 | 02 | Promotion et distribution des publications (nouveau) | 15 712 814 |  | 15 712 814 |
@@ -1547,7 +1547,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p051-t403 pages=51 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 65 437 226 | 3 295 620 | 68 732 846 |
 | 02 | Promotion et distribution des publications (nouveau) | 14 573 888 |  | 14 573 888 |
@@ -1564,7 +1564,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p052-t255 pages=52 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 91 485 896 | 3 613 526 | 95 099 422 |
 | 02 | Promotion et distribution des publications (nouveau) | 16 303 432 |  | 16 303 432 |
@@ -1576,7 +1576,7 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- tableau id=p052-t403 pages=52 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 89 352 265 | 3 608 279 | 92 960 544 |
 | 02 | Promotion et distribution des publications (nouveau) | 16 364 817 |  | 16 364 817 |
@@ -1664,7 +1664,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 74 273 042 | 68 732 846 | 68 732 846 |  |  |
 | 02 | Promotion et distribution des publications (nouveau) | 15 712 814 | 14 573 888 | 14 573 888 |  |  |
@@ -1842,7 +1842,7 @@ Les effectifs réalisés sur le programme 624 sont de 372 ETPT pour un plafond d
 <!-- tableau id=p061-t362 pages=61 -->
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision › ETPT | Réalisation › ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 304 | 266 |
 | 02 | Promotion et distribution des publications (nouveau) | 135 | 106 |

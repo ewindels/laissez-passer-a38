@@ -2757,7 +2757,7 @@ Champ : Pour le FSPOEIE, pensions payées en titre définitif et pensions payée
 <!-- tableau id=p071-t194 pages=71 -->
 2.2 Les départs à la retraite dans la fonction publique 2
 
-| Encadré 2 : Les principaux points des réformes des retraites depuis 2003 | Encadré 2 : Les principaux points des réformes des retraites depuis 2003 |  |
+| Encadré 2 : Les principaux points des réformes des retraites depuis 2003 | + |  |
 | --- | --- | --- |
 | Le 18 juillet 2019, le haut-commissaire à la réforme des retraites a présenté ses préconisations pour la création d’un régime universel des retraites par points aux partenaires sociaux avant de les remettre au Premier ministre. |  |  |
 | Le programme, voulu par le candidat élu à l’élection présidentielle de mai 2017 s’étale sur 15 ans. Les générations d’actifs nés à partir de 1963 seraient intégrées dans le nouveau régime à compter de 2025. |  |  |
@@ -16879,7 +16879,7 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 <!-- tableau id=p361-t207 pages=361 -->
 Figure 5.4-1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
 
-| Montants (en millions d’euros) | Montants (en millions d’euros) | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
+| Montants (en millions d’euros) | + | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- |
 | RE onction publique e l’État)(1) | Pensions civiles y compris La Poste et Orange et allocations temporaires d’invalidité (ATI) | 43 155 | 44 080 | 2,1 | 2,9 |
 | › | Pensions militaires | 49 611 | 49 660 | 0,5 | 1,1 |
@@ -18673,7 +18673,7 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 <!-- tableau id=p400-t231 pages=400 -->
 Figures 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros courants) des agents de l’État (et des ministères) en France (en %)
 
-| Années | Années | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
+| Années | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En glissement annuel au ernier trimestre (en %) | Prix hors tabac | 2,4 | 1,2 | 0,6 | 0,0 | 0,2 | 0,5 | 1,1 |
 | › | Mesures générales : valeur du point et points uniformes | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,6 | 0,6 |
@@ -23248,7 +23248,7 @@ Champ : France métropolitaine, femmes salariées âgées de 45 ans à 49 ans,
 <!-- tableau id=p498-t443 pages=498 unite="(en %)" -->
 Figure 10.3-4 : Répartition des enfants de moins de trois ans des agents de la fonction publique selon le mode de garde principal en semaine (*)
 
-| Mode de garde | Mode de garde | Grands- Assistante Garde à Parents parents maternelle Crèche École Autre domicile ou autre agréée |
+| Mode de garde | + | Grands- Assistante Garde à Parents parents maternelle Crèche École Autre domicile ou autre agréée |
 | --- | --- | --- |
 | Type de ménage | Couple Personne seule | 53 2 30 14 0 1 0 47 1 21 29 3 0 0 |
 | › Nombre d’enfants présents dans le ménage | Un Deux Trois ou plus | 46 2 31 20 0 1 0 50 1 33 15 1 0 0 68 2 20 9 0 0 0 |

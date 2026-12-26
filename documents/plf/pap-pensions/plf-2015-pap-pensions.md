@@ -1220,7 +1220,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p039-t254 pages=39 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 582 500 000 | 300 000 | 42 582 800 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 062 400 000 | 100 000 | 10 062 500 000 |  |
@@ -1233,7 +1233,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p039-t429 pages=39 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 582 500 000 | 300 000 | 42 582 800 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 062 400 000 | 100 000 | 10 062 500 000 |  |
@@ -1251,7 +1251,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p040-t255 pages=40 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 050 700 000 | 400 000 | 42 051 100 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 119 300 000 | 100 000 | 10 119 400 000 |  |
@@ -1264,7 +1264,7 @@ Sources des données : DGFiP - Service des retraites de l’État, bases de flux
 <!-- tableau id=p040-t429 pages=40 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 050 700 000 | 400 000 | 42 051 100 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 119 300 000 | 100 000 | 10 119 400 000 |  |
@@ -1299,7 +1299,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p042-t221 pages=42 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 42 582 500 000 | 300 000 | 42 582 800 000 | 42 582 500 000 | 300 000 | 42 582 800 000 |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 062 400 000 | 100 000 | 10 062 500 000 | 10 062 400 000 | 100 000 | 10 062 500 000 |
@@ -1445,7 +1445,7 @@ Les dépenses de pensions civiles, y compris pensionnés du secteur de l’ex-PT
 - effets cumulés de la réforme des retraites de 2010 et du décret du 2 juillet 2012 sur l’extension de l’accès à la retraite anticipée pour carrières longues : - 262 M€.
 
 <!-- tableau id=p044-t540 pages=44 -->
-| en M€ | en M€ | N = 2013 (RAP) | N = 2014 (prévision actualisée) | N = 2015 (PAP) |
+| en M€ | + | N = 2013 (RAP) | N = 2014 (prévision actualisée) | N = 2015 (PAP) |
 | --- | --- | --- | --- | --- |
 |  | Dépenses N-1 | 39 328 | 40 501 | 41 300 |
 |  | Dépenses non reconduites : sortants N-1 et rappels au titre des révisions N-1 | - 552 | - 550 | - 593 |
@@ -1510,7 +1510,7 @@ Les dépenses de pensions militaires, sont estimées à 9 577 M€ pour 2014 (co
 - supplément de dépenses au titre de la poursuite en 2015 de la décristallisation des pensions militaires de retraite, et dans une moindre mesure, de l’impact de la suppression du traitement continué consécutif à la réforme de 2010 : + 8 M€.
 
 <!-- tableau id=p046-t412 pages=46 -->
-| en M€ | en M€ | N = 2013 (RAP) | N = 2013 (RAP) | N = 2013 (RAP) |  | N = 2014 | N = 2015 (PAP) | N = 2015 (PAP) |
+| en M€ | + | N = 2013 (RAP) | N = 2013 (RAP) | N = 2013 (RAP) |  | N = 2014 | N = 2015 (PAP) | N = 2015 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (prévision actualisée) |  |  |  |  |  |  |  |  |
 | › | Dépenses N-1 |  | 9 39 | 3 |  | 9 533 |  | 9 577 |
@@ -1764,7 +1764,7 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- tableau id=p055-t254 pages=55 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 860 200 000 |  | 1 860 200 000 |  |
 | 03 | Autres dépenses spécifiques | 1 410 000 |  | 1 410 000 |  |
@@ -1778,7 +1778,7 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- tableau id=p055-t426 pages=55 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 860 200 000 |  | 1 860 200 000 |  |
 | 03 | Autres dépenses spécifiques | 1 410 000 |  | 1 410 000 |  |
@@ -1797,7 +1797,7 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- tableau id=p056-t255 pages=56 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 836 500 000 |  | 1 836 500 000 |  |
 | 03 | Autres dépenses spécifiques | 1 600 000 |  | 1 600 000 |  |
@@ -1811,7 +1811,7 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- tableau id=p056-t426 pages=56 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 836 500 000 |  | 1 836 500 000 |  |
 | 03 | Autres dépenses spécifiques | 1 600 000 |  | 1 600 000 |  |
@@ -1847,7 +1847,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p058-t221 pages=58 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 860 200 000 | 0 | 1 860 200 000 | 1 860 200 000 | 0 | 1 860 200 000 |
 | 03 | Autres dépenses spécifiques | 1 410 000 | 0 | 1 410 000 | 1 410 000 | 0 | 1 410 000 |
@@ -2164,7 +2164,7 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- tableau id=p066-t254 pages=66 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 785 464 000 | 785 464 000 |  |
 | 02 | Réparation |  | 1 295 550 000 | 1 295 550 000 |  |
@@ -2181,7 +2181,7 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- tableau id=p066-t479 pages=66 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 785 464 000 | 785 464 000 |  |
 | 02 | Réparation |  | 1 295 550 000 | 1 295 550 000 |  |
@@ -2203,7 +2203,7 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- tableau id=p067-t255 pages=67 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 808 703 500 | 808 703 500 |  |
 | 02 | Réparation |  | 1 426 030 000 | 1 426 030 000 |  |
@@ -2220,7 +2220,7 @@ Compte tenu de sa nature, le programme n° 743 ne comporte ni objectif ni indica
 <!-- tableau id=p067-t480 pages=67 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 808 703 500 | 808 703 500 |  |
 | 02 | Réparation |  | 1 426 030 000 | 1 426 030 000 |  |
@@ -2259,7 +2259,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p069-t221 pages=69 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation |  | 785 464 000 | 785 464 000 |  | 785 464 000 | 785 464 000 |
 | 02 | Réparation |  | 1 295 550 000 | 1 295 550 000 |  | 1 295 550 000 | 1 295 550 000 |

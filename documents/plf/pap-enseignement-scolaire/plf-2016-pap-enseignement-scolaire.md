@@ -4552,7 +4552,7 @@ Les enseignements post-baccalauréat assurés dans les lycées sont organisés d
 <!-- tableau id=p131-t588 pages=131 -->
 Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics sous tutelle du ministère de l’éducation nationale
 
-| Années scolaires | Années scolaires | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 |
+| Années scolaires | + | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves |  | 219 058 | 219 059 | 221 748 | 225 120 | 225 083 | 227 404 | 233 090 | 235 437 | 236 311 |
 | › dont | CPGE | 62 904 | 64 157 | 66 021 | 66 652 | 65 403 | 66 013 | 67 262 | 67 883 | 68 169 |
@@ -8466,7 +8466,7 @@ Pour cette action, 2 038 enseignants sont mobilisés.
 <!-- tableau id=p236-t598 pages=236 -->
 Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
-| Années scolaires | Années scolaires | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 |
+| Années scolaires | + | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'élèves |  | 60 001 | 62 682 | 63 031 | 64 662 | 67 212 | 67 998 | 68 989 |
 | › dont | CPGE | 11 458 | 11 698 | 11 646 | 11 714 | 12 004 | 12 397 | 12 613 |

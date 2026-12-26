@@ -2888,7 +2888,7 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 <!-- tableau id=p089-t603 pages=89 -->
 Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les générations nées avant 1958 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | ≤ 1943 | 1944 |  | 1945 |  | 1946 |  | 1947 | 1948 | 1949 |
+| Année de naissance | + | ≤ 1943 | 1944 |  | 1945 |  | 1946 |  | 1947 | 1948 | 1949 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée minimale | en annuités | 37,5 | 38 |  | 38,5 |  | 39 |  | 39,5 | 40 | 40,25 |
 |  | en trimestres | 150 | 152 |  | 154 |  | 156 |  | 158 | 160 | 161 |
@@ -2912,7 +2912,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p090-t282 pages=90 -->
 Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | De 1958 à 1960 | Du 1er janvier 1961 au 31 août › 1961 | Du 1er septembre › 1961 au 31 décembre 1962 | Du 1er Janvier 1963 au 31 mars 1965 | Du 1er avril 1965 au 31 décembre › 1965 | 1966 et suivantes |
+| Année de naissance | + | De 1958 à 1960 | Du 1er janvier 1961 au 31 août › 1961 | Du 1er septembre › 1961 au 31 décembre 1962 | Du 1er Janvier 1963 au 31 mars 1965 | Du 1er avril 1965 au 31 décembre › 1965 | 1966 et suivantes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée minimale | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
 | › | en trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
@@ -3945,7 +3945,7 @@ Arrco), qui ne doit pas être omis dans les comparaisons entre fonctionnaires et
 <!-- tableau id=p116-t295 pages=116 -->
 Tableau 43 : La condition d’âge pour bénéficier du minimum garanti, comparée avec l’âge d’ouverture des droits et l’âge d’annulation de la décote
 
-| Agents sédentaires nés | Agents sédentaires nés | Âge d’ouverture | Âge de bénéfice du MIGA | Âge d’annulation de la décote |
+| Agents sédentaires nés | + | Âge d’ouverture | Âge de bénéfice du MIGA | Âge d’annulation de la décote |
 | --- | --- | --- | --- | --- |
 |  |  | des droits |  |  |
 |  | entre le 01/01/1951 et le 30/06/1951 | 60 ans | 60 ans 6 mois | 62 ans 9 mois |
@@ -5311,7 +5311,7 @@ Note : La légende est commune aux deux graphes.
 <!-- tableau id=p154-t568 pages=154 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2025
 
-| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
+| Année | + | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  | 1 438 € | 1 092 € |  | 913 € |  | 977 € | 942 € |  | 1 069 € |
 | › 2000 (en € 2025) |  | 2 133 € | 1 619 € |  | 1 354 € |  | 1 449 € | 1 397 € |  | 1 585 € |
@@ -6455,7 +6455,7 @@ Source : DGFiP (Service des retraites de l'État). Champ : Flux de nouveaux retr
 <!-- tableau id=p183-t354 pages=183 -->
 Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidation des nouvelles pensions de droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
+| Versant/ Catégorie statutaire | + | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 47 104 | 2 453 | 67,1% | 65,5% |
 | › | Catégorie A | 26 714 | 2 948 | 66,4% | 65,2% |
@@ -7019,7 +7019,7 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p202-t103 pages=202 -->
 Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2025
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE - Pensions civiles hors La Poste et Orange | Droit direct | 37 | 105 | 351 | 989 | 3 123 | 18 615 | 109 091 | 249 406 | 279 272 | 317 476 | 187 727 | 114 493 | 47 412 | 15 021 | 1 343 118 |
 | › | Hommes | 15 | 29 | 124 | 337 | 1 037 | 8 891 | 41 049 | 97 527 | 113 020 | 127 652 | 73 047 | 41 991 | 16 024 | 3 816 | 524 559 |
@@ -8564,7 +8564,7 @@ Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaqu
 <!-- tableau id=p225-t103 pages=225 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2025
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Poste et |  |  |  |  |  |  |
 | Orange |  |  |  |  |  |  |

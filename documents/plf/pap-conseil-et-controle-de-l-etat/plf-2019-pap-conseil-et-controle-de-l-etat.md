@@ -2781,7 +2781,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 <!-- tableau id=p083-t127 pages=83 -->
-| Effectifs inclus dans le plafond d’emplois | Effectifs inclus dans le plafond d’emplois | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
+| Effectifs inclus dans le plafond d’emplois | + | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
 | --- | --- | --- | --- |
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | › 64,82 % (1 310 effectifs physiques) | 23,26 % (470 effectifs physiques) | 2,82 % (57 effectifs physiques) | 9,10 % (184 effectifs physiques) |

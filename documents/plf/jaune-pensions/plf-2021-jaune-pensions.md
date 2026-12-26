@@ -2190,7 +2190,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p066-t283 pages=66 -->
 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
+| Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | en | 37,5 | 38 | 38,5 | 39 | 39,5 | 40 | 40,25 | 40,5 | 40,75 | 41 | 41,25 | 41,25 | 41,5 | 41,5 | 41,5 |
 | Durée | annuités |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4433,7 +4433,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 <!-- tableau id=p128-t198 pages=128 -->
 -Tableau 83 : Durée validée sur le flux de liquidations 2019105
 
-| En années | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État |
+| En années | + | Fonctionnaires civils de l’État | Militaires | Fonctionnaires › territoriaux | Fonctionnaires › hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services effectifs |  | 35 ans et 4 | 23 ans et 10 | 27 ans et 4 | 31 ans et 2 | 28 ans et 8 mois | n.d. |
 | › |  | mois | mois | mois | mois |  |  |
@@ -6654,7 +6654,7 @@ Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRAC
 <!-- tableau id=p165-t160 pages=165 -->
 Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2019
 
-| Tranches d'âge (en années) | Tranches d'âge (en années) | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
+| Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE - Pensions civiles hors La Poste et Orange | Droit direct | 24 | 121 | 411 | 1 908 | 5 948 | 32 728 | 158 471 | 296 340 | 326 557 | 206 365 | 145 088 | 86 367 | 46 264 | 16 536 | 1 323 128 |
 | › | Hommes | 7 | 48 | 158 | 448 | 1 228 | 13 265 | 62 336 | 120 553 | 136 758 | 83 175 | 58 800 | 34 963 | 15 615 | 4 749 | 532 103 |
@@ -6853,7 +6853,7 @@ n.c. : non communiqué
 <!-- tableau id=p168-t160 pages=168 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2019
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif total du régime bonifications pour services hors d'Europe ("de dépaysement") |  | 1 323 128 | 1 605 504 | 394 730 | 651 681 | 571 232 |
 |  | bénéficiaires | 173 575 | 187 697 | 734 | 47 677 | 26 765 |
@@ -7795,7 +7795,7 @@ Sources : DGFiP  -  Service des retraites de l'État, CNRACL et FSPOEIE. Les don
 <!-- tableau id=p188-t171 pages=188 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2019
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de dépaysement") |  | 42 463 | 55 770 | 13 070 | 43 583 | 24 702 |
 |  | bénéficiaires | 4 677 | 5 159 | 1 | 981 | 584 |

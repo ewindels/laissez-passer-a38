@@ -5388,7 +5388,7 @@ Par ailleurs, un mouvement sortant a été opéré par décret de transfert n° 
 Ainsi, les crédits inscrits aux actions 10 « Fonctionnement courant », 12 « Affaires immobilières » et 23 « Autres dépenses de personnel » ont été exécutés sur le P333. Le tableau ci-dessous récapitule par actions les montants transférés au P333.
 
 <!-- tableau id=p165-t590 pages=165 -->
-| Actions | Actions | Montant transféré au P333 › AE | Montant transféré au P333 › CP |
+| Actions | + | Montant transféré au P333 › AE | Montant transféré au P333 › CP |
 | --- | --- | --- | --- |
 | 10 | Fonctionnement des services | 4 562 492 | 4 562 492 |
 | 12 | Affaires immobilières | 905 628 | 905 628 |
@@ -5455,7 +5455,7 @@ Le détail par fonds de concours est précisé dans la partie « origine et empl
 <!-- tableau id=p167-t216 pages=167 -->
 Ont été rattachés par voie de fonds de concours des crédits d’une somme de 72 002 € en AE et CP,
 
-| Nature des mouvements | Nature des mouvements | AE | CP |
+| Nature des mouvements | + | AE | CP |
 | --- | --- | --- | --- |
 | 1-1-00444 | Contribution de la Commission Européenne au financement d'actions à destination de la jeunesse et du sport - Projet Youthwiki | 43 800 | 43 800 |
 | 1-2-00267 | Participation du Fonds d'insertion des personnes handicapées | 28 202 | 28 202 |
@@ -5467,7 +5467,7 @@ Ont été rattachés par voie de fonds de concours des crédits d’une somme de
 Ont été rattachés par voie de fonds de concours un total de 10,8 M€ en AE et CP, dont 8,7 M€ dans le cadre du plan d’investissement d’avenir (PIA) pour financer des projets comme l’Industrialisation de la déclaration sociale nominative (DSN) ou la mise en œuvre de « France Connect » pour l’identification et la fédération d’identités numériques. Ces rattachements sont détaillés dans le tableau ci-dessous :
 
 <!-- tableau id=p167-t394 pages=167 -->
-| Nature des mouvements | Nature des mouvements | AE | CP |
+| Nature des mouvements | + | AE | CP |
 | --- | --- | --- | --- |
 | -1-00926 | Contribution de la Commission européenne au financement d’actions en matière sociale ou de santé | 150 343 | 150 343 |
 | -2-00074 | Participation des parents au fonctionnement des crèches, du jardin d’enfants et du centre de loisirs | 176 433 | 176 433 |

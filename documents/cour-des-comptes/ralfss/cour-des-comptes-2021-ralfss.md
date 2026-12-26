@@ -4816,7 +4816,7 @@ Dans le secteur médico-social, les dépenses de l’assurance maladie atteignai
 <!-- tableau id=p272-t210 pages=272 -->
 Tableau n° 27 : dépenses publiques pour les établissements médico-sociaux (2011-2019)
 
-| En M€ | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2011-19 |
+| En M€ | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2011-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EHPAD | Total | 9482 | 10261 | 10675 | 10990 | 11288 | 11543 | 11828 | 12097 | 12514 | 3,0 % |
 |  | ARS | 6595 | 6935 | 7271 | 7520 | 7702 | 7899 | 8124 | 8383 | 8790 | 3,7 % |

@@ -851,7 +851,7 @@ Afin de contrer le risque systémique sur l’ensemble de la filière presse, l�
 <!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t143 pages=42 -->
-| Tableau n° 13 : Coût 2020, pour l’État, de Presstalis et de sa faillite | Tableau n° 13 : Coût 2020, pour l’État, de Presstalis et de sa faillite |  |
+| Tableau n° 13 : Coût 2020, pour l’État, de Presstalis et de sa faillite | + |  |
 | --- | --- | --- |
 | Aide exceptionnelle – Aide à la distribution (avril 2020) |  | 17 M€ |
 | › Aide exceptionnelle – Chèques de qualification diffuseurs de presse au titre du 2nd sem. 2019 | 16,23 M€ (redéploiement crédits P180 puis « remboursements » par crédits ouverts en LFR) |  |

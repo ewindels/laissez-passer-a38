@@ -241,7 +241,7 @@ Le contrat de professionnalisation se recentre sur sa fonction historique.
 ###### 2. LE COÛT UNITAIRE, UN REFLET DES CONDITIONS DE PRISE EN CHARGE DES ACTIONS FINANCÉES Composition des coûts unitaires de cinq des catégories d’action selon les huit natures de coûts suivies
 
 <!-- tableau id=p008-t105 pages=8 -->
-| Année 2023 | Année 2023 | Fonds engagés | Nombre d’entrées | Coût unitaire | Durée moyenne |
+| Année 2023 | + | Fonds engagés | Nombre d’entrées | Coût unitaire | Durée moyenne |
 | --- | --- | --- | --- | --- | --- |
 | p.92 | Formation des salariés dans le cadre du plan de développement des compétences* | 2 663 M€ | 4 483 700 | 609 € | 19 heures |
 | p.64 | Compte personnel de formation | 2 157 M€ | 1 339 800 | 1 610 € | 61 heures |

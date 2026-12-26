@@ -1414,7 +1414,7 @@ I. – Le compte de résultat de l’exercice 2007 est approuvé tel que présen
 <!-- tableau id=p053-t286 pages=53 -->
 Charges nettes
 
-| En millions € | En millions € | 2007 | 2006 |
+| En millions € | + | 2007 | 2006 |
 | --- | --- | --- | --- |
 |  | Charges de personnel | 131 762 | 126 454 |
 | › CHARGES DE FONCTIONNEMENT NETTES | Achats, variations de stocks et prestations externes | 18 203 | 17 138 |
@@ -1604,7 +1604,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p057-t277 pages=57-61 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 446 484 860,52 |  | 1 375,45 |  | 76 117 050,93 |
 | › | 105- Action de la France en Europe et dans le monde |  | 1 636 694 287,96 |  | 0,00 |  | 71 854 197,04 |
@@ -1786,7 +1786,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 2
 
 <!-- tableau id=p062-t172 pages=62-66 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommésetnon reportés › (en euros) |
+| Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommésetnon reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 367 890 832,47 |  | 0,41 |  | 22 280 241,94 |
 | › | 105- Action de la France en Europe et dans le monde |  | 1 560 156 869,95 |  | 0,40 |  | 18 429 082,45 |
@@ -1999,7 +1999,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 1
 
 <!-- tableau id=p070-t277 pages=70 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
+| Désignation des budgets annexes | + | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens | 1 629 549 224,43 |  | 0,00 |  | 157 275 390,57 |
 | 613- Soutien aux prestations de l'aviation civile 612- Navigation aérienne 614- Surveillance et certification 611- Formation aéronautique |  | 293 029 395,43 1 185 388 682,00 84 033 087,00 67 098 060,00 | 0,00 0,00 0,00 0,00 |  | 15 893 602,57 138 230 511,00 2 911 204,00 240 073,00 |  |
@@ -2013,7 +2013,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2007 sont
 2
 
 <!-- tableau id=p070-t538 pages=70 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes › (en euros) |
+| Désignation des budgets annexes | + | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens |  | 1 693 770 423,31 |  | 1 693 770 423,31 |  | 0,00 |  | 29 009 632,97 |
 | › | 613- Soutien aux prestations de l'aviation civile |  | 296 476 986,94 |  |  |  | 0,00 |  | 16 529 735,06 |
@@ -2130,7 +2130,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- tableau id=p074-t160 pages=74-75 -->
 2
 
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| Désignation des comptes spéciaux | + | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale A. COMPTES À CREDITS |  |  |  |  |  |  |  |  |  |
 | › Cinéma, audiovisuel et expression radiophonique locale |  | 561 353 454,92 |  | 534 060 063,67 |  | 9 159 608,94 |  | 4 768 545,02 |  |

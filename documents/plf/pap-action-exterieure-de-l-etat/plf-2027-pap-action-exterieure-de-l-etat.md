@@ -1707,7 +1707,7 @@ En 2027, le dispositif des experts nationaux détachés (END) non titulaires aup
 <!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t140 pages=52 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE=CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE=CP |
 | --- | --- | --- |
 | CdE | Conseil de l’Europe | 53 875 675 |
 | AFETI | Expertise France ou Agence Française d’Expertise Technique Internationale | 2 000 000 |
@@ -1765,7 +1765,7 @@ Liban (FINUL) attendue au 31 décembre 2026. Entre les exercices 2025 et 2026, u
 Les contributions aux OMP étant payables en dollars des États-Unis, des ordres d’achat à terme (OAT) de devises ont été passés entre le ministère et l’Agence France Trésor à hauteur de 85 % des dépenses en devises pour couvrir le risque de change. Une grande partie des contributions OMP sera payée au taux de l’OAT dont l’échéance correspond à la date de paiement de celles-ci.
 
 <!-- tableau id=p053-t230 pages=53 -->
-| Crédits affectés aux différentes catégories de contributions, en euros | Crédits affectés aux différentes catégories de contributions, en euros | AE= CP |
+| Crédits affectés aux différentes catégories de contributions, en euros | + | AE= CP |
 | --- | --- | --- |
 | BANUS | Bureau d’appui des Nations unies à la Somalie | 20 063 471 |
 | FINUL | Force intérimaire des Nations unies au Liban | 20 254 750 |
@@ -4281,7 +4281,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p131-t427 pages=131 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2025 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | nc | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |
@@ -4292,7 +4292,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 <!-- tableau id=p131-t591 pages=131 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2025 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | nc | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |

@@ -5612,7 +5612,7 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- tableau id=p151-t245 pages=151-155 -->
 (recettes nettes en milliers d'euros)
 
-| Loi fixant le plafonnement Taxe et bénéficiaire | Loi fixant le plafonnement Taxe et bénéficiaire | Produit | 2020 Plafond | Reverse-ment | Produit | 2021 Plafond | Reverse-ment |
+| Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2020 Plafond | Reverse-ment | Produit | 2021 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2012 |  | 2 460 148 | 1 853 950 | 508 298 | 2 523 689 | 2 065 117 | 499 222 |
 | 14 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale | 92 ANSP - Agence nationale de santé publique | 5 000 | 5 000 |  | 5 000 | 5 000 |  |

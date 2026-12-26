@@ -1887,7 +1887,7 @@ Le maintien des crédits alloués au Fonds européen pour la démocratie (FEDEM)
 Le second pilier de l’instrument, adopté en mars 2021, devait consacrer en très grande majorité des crédits au financement de mesures d’assistance à caractère non létal, prises en charge par le MEAE. La guerre d’agression russe en Ukraine ayant renforcé la part létale de ces mesures, la participation du MEAE est estimée pour 2025 à 104 M€, en baisse de 40 M€ par rapport à la LFI 2024
 
 <!-- tableau id=p053-t490 pages=53 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE=CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE=CP |
 | --- | --- | --- |
 | CdE | Conseil de l’Europe | 49 001 656 |
 | AFETI | Expertise France ou Agence Française d’Expertise Technique Internationale | 2 300 000 |
@@ -1958,7 +1958,7 @@ Les contributions aux OMP étant payables en dollars des États-Unis, des ordres
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
-| Crédits affectés aux différentes catégories de contributions, en euros | Crédits affectés aux différentes catégories de contributions, en euros | AE= CP |
+| Crédits affectés aux différentes catégories de contributions, en euros | + | AE= CP |
 | --- | --- | --- |
 | BANUS | Bureau d’appui des Nations unies à la Somalie | 22 199 625 |
 | FINUL | Force intérimaire des Nations unies au Liban | 24 097 189 |
@@ -2004,7 +2004,7 @@ Cette contribution aux Nations unies est mandatée par une résolution de l’as
 En complément des crédits destinés à l’organisation de l’événement qui sont budgétés sur l’action 01 « Coordination de l’action diplomatique »,, une contribution, estimée à 4 M€, doit être versée afin de couvrir les dépenses réalisées par l’ONU dans le cadre de ce sommet.
 
 <!-- tableau id=p056-t295 pages=56 -->
-| Crédits affectés aux différentes catégories de contributions, en euros | Crédits affectés aux différentes catégories de contributions, en euros | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en euros | + | AE = CP |
 | --- | --- | --- |
 | AIEA-EUR | Agence internationale de l’énergie atomique | 15 716 746 |
 | AIEA FCT | Agence internationale de l’énergie atomique - Fonds de coopération technique en euros | 3 987 840 |
@@ -2055,7 +2055,7 @@ Comme pour les opérations de maintien de la paix, la quote-part des États au b
 Pour couvrir le risque de change affectant les contributions internationales payables en devises, des ordres d’achat à terme de devises (dollars américains et francs suisses) ont été passés entre le MEAE et l’Agence France Trésor à hauteur de 85 % des dépenses.
 
 <!-- tableau id=p057-t392 pages=57 -->
-| Crédits affectés aux différentes catégories de contributions, en euros | Crédits affectés aux différentes catégories de contributions, en euros | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en euros | + | AE = CP |
 | --- | --- | --- |
 | AIEA-USD | Agence internationale de l’énergie atomique | 2 320 201 |
 | MTPI | « Mécanisme » ou Mécanisme pour les Tribunaux pénaux internationaux (UN Mechanism for International Criminal Tribunals). Intitulé complet : Mécanisme international appelé à exercer les fonctions résiduelles des tribunaux pénaux | 2 759 572 |
@@ -5292,7 +5292,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p151-t361 pages=151 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2023 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | - | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |
@@ -5303,7 +5303,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 <!-- tableau id=p151-t526 pages=151 unite="(en millions d'euros)" -->
 DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 070205 | Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé Taxe d'habitation Bénéficiaires 2023 : (nombre non déterminé) Ménages - Création : 2024 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414 A | - | nc | nc |
 | Coût total des dépenses fiscales |  |  |  |  |

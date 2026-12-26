@@ -107,7 +107,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
+| Programme | + | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patrimoines |  | Ministre de la culture et de la communication | 1 131 146 255 |  | 1 040 710 317 |  | 3 225 |  |
 | › Création |  | Ministre de la culture et de la communication | 793 696 828 |  | 800 579 037 |  | 1 084 |  |
@@ -122,7 +122,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 | Patrimoines | 1 079 811 299 | 1 131 146 255 | 16 353 500 | 973 847 801 | 1 040 710 317 | 151 853 500 |
 | › 01 | Patrimoine monumental et archéologique | 284 329 191 | 332 916 412 | 15 203 500 | 259 663 147 | 277 269 261 | 150 703 500 |
@@ -244,7 +244,7 @@ La notion de  patrimoine concerne les monuments historiques, l'archéologie, les
 <!-- tableau id=p016-t255 pages=16 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 27 279 484 | 58 546 741 | 82 167 362 | 164 922 825 | 332 916 412 | 15 203 500 |
 | 02 | Architecture | 2 588 273 | 14 745 402 | 2 399 000 | 5 680 000 | 25 412 675 |  |
@@ -262,7 +262,7 @@ La notion de  patrimoine concerne les monuments historiques, l'archéologie, les
 <!-- tableau id=p016-t490 pages=16 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 27 279 484 | 63 046 741 | 85 714 566 | 101 228 470 | 277 269 261 | 150 703 500 |
 | 02 | Architecture | 2 588 273 | 14 745 402 | 3 250 000 | 5 280 000 | 25 863 675 |  |
@@ -285,7 +285,7 @@ La notion de  patrimoine concerne les monuments historiques, l'archéologie, les
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 17 709 290 | 29 735 821 | 113 358 904 | 123 525 176 | 284 329 191 | 36 509 700 |
 | 02 | Architecture | 586 918 | 14 265 989 | 2 740 207 | 12 679 214 | 30 272 328 |  |
@@ -303,7 +303,7 @@ La notion de  patrimoine concerne les monuments historiques, l'archéologie, les
 <!-- tableau id=p017-t489 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 17 709 290 | 29 681 921 | 88 065 749 | 124 206 187 | 259 663 147 | 24 209 700 |
 | 02 | Architecture | 586 918 | 14 235 329 | 3 378 874 | 12 368 842 | 30 569 963 |  |
@@ -356,7 +356,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques | 10 | 10 | 10 |
 | 130207 | Déduction des dépenses exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager : dispositif MALRAUX | 50 | 50 | 50 |
@@ -383,7 +383,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 332 916 412 | 277 269 261 |
 | 02 | Architecture | 25 412 675 | 25 863 675 |
@@ -911,7 +911,7 @@ Précisions méthodologiques : Sources de données : 1ère ligne : Comptes finan
 <!-- tableau id=p042-t221 pages=42 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 27 279 484 | 305 636 928 | 332 916 412 | 27 279 484 | 249 989 777 | 277 269 261 |
 | 02 | Architecture | 2 588 273 | 22 824 402 | 25 412 675 | 2 588 273 | 23 275 402 | 25 863 675 |
@@ -989,7 +989,7 @@ Une enveloppe pour les mesures catégorielles de 0,6 M€ hors CAS pensions, com
 <!-- tableau id=p044-t651 pages=44 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | ETPT |
+| Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
 | 01 | Patrimoine monumental et archéologique | 550 |
 | 02 | Architecture | 46 |
@@ -2162,7 +2162,7 @@ Les crédits d’investissement s’élèvent à 10 351 165 € en AE=CP. Ces cr
 <!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p074-t113 pages=74 -->
-| Bénéficiaire/projet | Bénéficiaire/projet | PLF 2007 › AE | PLF 2007 › CP |
+| Bénéficiaire/projet | + | PLF 2007 › AE | PLF 2007 › CP |
 | --- | --- | --- | --- |
 | Patrimoine monumental | Centre des monuments nationaux (CMN) | 0,61 | 0,61 |
 | Architecture | Cité de l’architecture et du patrimoine (CAPA) | 0,60 | 0,60 |
@@ -2979,7 +2979,7 @@ La vitalité artistique d’un pays traduit sa force et son audace et renforce s
 <!-- tableau id=p100-t255 pages=100 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 9 014 443 | 290 130 451 | 8 900 000 | 336 211 297 | 644 256 191 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 29 086 545 | 11 731 486 | 11 213 116 | 27 292 450 | 79 323 597 | 1 796 000 |
@@ -2993,7 +2993,7 @@ La vitalité artistique d’un pays traduit sa force et son audace et renforce s
 <!-- tableau id=p100-t472 pages=100 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 9 014 443 | 289 341 188 | 7 999 300 | 344 381 297 | 650 736 228 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 29 086 545 | 11 806 486 | 13 123 116 | 25 370 000 | 79 386 147 | 1 796 000 |
@@ -3012,7 +3012,7 @@ La vitalité artistique d’un pays traduit sa force et son audace et renforce s
 <!-- tableau id=p101-t255 pages=101 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 7 182 795 | 279 174 463 | 8 608 000 | 300 733 012 | 595 698 270 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 28 221 347 | 11 368 544 | 11 388 116 | 52 651 114 | 103 629 121 | 1 520 000 |
@@ -3026,7 +3026,7 @@ La vitalité artistique d’un pays traduit sa force et son audace et renforce s
 <!-- tableau id=p101-t471 pages=101 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 7 182 795 | 280 851 963 | 6 158 146 | 310 830 045 | 605 022 949 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 28 221 347 | 11 530 694 | 13 423 366 | 50 823 133 | 103 998 540 | 1 520 000 |
@@ -3073,7 +3073,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p103-t254 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110307 | Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale | nc | nc | nc |
 | 160201 | Exonération des prix littéraires, artistiques et scientifiques | nc | nc | nc |
@@ -3091,7 +3091,7 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- tableau id=p103-t507 pages=103 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-| Numéro et intitulé de la mesure | Numéro et intitulé de la mesure | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
+| Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100106 | Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d’oeuvres cinématographiques ou audiovisuelles | 20 | 20 | 20 |
 | 310201 | Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de titres de sociétés anonymes dont l’activité exclusive est le financement en capital de certaines oeuvres cinématographiques ou audiovisuelles | ε | ε | ε |
@@ -3111,7 +3111,7 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 <!-- tableau id=p104-t236 pages=104 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 644 256 191 | 650 736 228 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 79 323 597 | 79 386 147 |
@@ -3461,7 +3461,7 @@ Précisions méthodologiques : Le mode de calcul du second sous-indicateur a ét
 <!-- tableau id=p120-t221 pages=120 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 9 014 443 | 635 241 748 | 644 256 191 | 9 014 443 | 641 721 785 | 650 736 228 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 29 086 545 | 50 237 052 | 79 323 597 | 29 086 545 | 50 299 602 | 79 386 147 |
@@ -4921,7 +4921,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p165-t255 pages=165 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 107 367 417 | 132 850 525 | 11 501 000 | 73 529 121 | 325 248 063 | 4 358 000 |
 | 02 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 825 731 | 650 000 |  | 28 938 834 | 30 414 565 |  |
@@ -4938,7 +4938,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p165-t509 pages=165 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 107 367 417 | 133 228 469 | 14 910 000 | 71 344 504 | 326 850 390 | 4 358 000 |
 | 02 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 825 731 | 650 000 |  | 28 938 834 | 30 414 565 |  |
@@ -4960,7 +4960,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p166-t255 pages=166 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 121 912 705 | 129 079 320 | 13 697 265 | 67 153 103 | 331 842 393 |  |
 | 02 | Soutien à l’éducation artistique | 2 321 066 | 650 000 |  | 28 438 834 | 31 409 900 |  |
@@ -4977,7 +4977,7 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- tableau id=p166-t501 pages=166 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 121 912 705 | 130 543 264 | 19 439 995 | 66 789 223 | 338 685 187 | 762 245 |
 | 02 | Soutien à l’éducation artistique | 2 321 066 | 650 000 |  | 28 438 834 | 31 409 900 |  |
@@ -5029,7 +5029,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p168-t236 pages=168 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 325 248 063 | 326 850 390 |
 | 02 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 30 414 565 | 30 414 565 |
@@ -5325,7 +5325,7 @@ Précisions méthodologiques : Les agents du ministère consacrés à la GRH son
 <!-- tableau id=p183-t221 pages=183 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 107 367 417 | 217 880 646 | 325 248 063 | 107 367 417 | 219 482 973 | 326 850 390 |
 | 02 | Soutien à l’éducation artistique et culturelle (libellé modifié) | 825 731 | 29 588 834 | 30 414 565 | 825 731 | 29 588 834 | 30 414 565 |

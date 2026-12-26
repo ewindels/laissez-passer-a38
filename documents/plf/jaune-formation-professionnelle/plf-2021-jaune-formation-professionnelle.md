@@ -768,7 +768,7 @@ Enfin, la dépense en faveur des dispositifs ciblés sur les personnes en recher
 <!-- tableau id=p030-t133 pages=30 -->
 Tableau 4. Dépense de l’État par public bénéficiaire
 
-| En millions d'euros | En millions d'euros | Montant des dépenses en 2017 | Montant des dépenses en 2018 | Structure 2018 (en %) | Évolution 2017 / 2018 (en %) |
+| En millions d'euros | + | Montant des dépenses en 2017 | Montant des dépenses en 2018 | Structure 2018 (en %) | Évolution 2017 / 2018 (en %) |
 | --- | --- | --- | --- | --- | --- |
 |  | Pour les dispositifs ciblés sur les jeunes | 2 373 | 2 408 | 37,8 | 1,5 |
 |  | Dont : apprentissage | 2 299 | 2 332 | 36,6 | 1,4 |
@@ -2449,7 +2449,7 @@ Pour les contrats de professionnalisation, le décompte des nouveaux contrats en
 La loi NOTRe de 2015 donne compétences aux régions en matière de définition et de mise en œuvre de la politique d’apprentissage et de formation professionnelle en direction des jeunes et des adultes à la recherche d’un emploi ou d’une nouvelle orientation professionnelle. Les régions ciblent particulièrement leur action de formation en faveur des jeunes : 35 % des formations qu’elles ont commandées ont été suivies par des jeunes de moins de 26 ans contre 20 % pour l’ensemble des autres commanditaires. En 2019 au total, ce sont plus de 130 000 jeunes de moins de 26 ans qui ont participé à une formation commandée par un Conseil régional, soit un peu plus de la moitié (54 %) de tous les jeunes en recherche d’emploi entrés en formation. Entrées en formation, ensemble et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2019
 
 <!-- tableau id=p079-t329 pages=79 -->
-| TOTAL des entrées en formation commanditées par les conseils régionaux en 2019 (1) | TOTAL des entrées en formation commanditées par les conseils régionaux en 2019 (1) | Total des entrées | Entrées en formation en 2019 › Total des entrées › Effectif | Entrées en formation en 2019 › DONT moins de 26 ans | Entrées en formation en 2019 › DONT moins de 26 ans › Effectif | Entrées en formation en 2019 › DONT moins de 26 ans › % ligne |
+| TOTAL des entrées en formation commanditées par les conseils régionaux en 2019 (1) | + | Total des entrées | Entrées en formation en 2019 › Total des entrées › Effectif | Entrées en formation en 2019 › DONT moins de 26 ans | Entrées en formation en 2019 › DONT moins de 26 ans › Effectif | Entrées en formation en 2019 › DONT moins de 26 ans › % ligne |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Auvergne-Rhône-Alpes |  | 13 500 |  | 6 000 | 44,4 |
 |  | Bourgogne-Franche-Comté |  | 26 300 |  | 8 700 | 33,3 |
@@ -3917,7 +3917,7 @@ Pour les personnes en recherche d’emploi ayant travaillé au moins six mois, c
 <!-- tableau id=p116-t341 pages=116 -->
 par les Conseils régionaux en 2019
 
-| TOTAL des entrées en formation commandées par les régions en 2019 (1) | TOTAL des entrées en formation commandées par les régions en 2019 (1) | Effectif | 2019 › Effectif | 2019 › Rémunération publique de stage versée par les régions | 2019 › Rémunération publique de stage versée par les régions › Effectif | 2019 › Rémunération publique de stage versée par les régions › % ligne | 2019 › Prise en charge de la protection sociale par les régions | 2019 › Prise en charge de la protection sociale par les régions › Effectif | 2019 › Prise en charge de la protection sociale par les régions › % ligne |
+| TOTAL des entrées en formation commandées par les régions en 2019 (1) | + | Effectif | 2019 › Effectif | 2019 › Rémunération publique de stage versée par les régions | 2019 › Rémunération publique de stage versée par les régions › Effectif | 2019 › Rémunération publique de stage versée par les régions › % ligne | 2019 › Prise en charge de la protection sociale par les régions | 2019 › Prise en charge de la protection sociale par les régions › Effectif | 2019 › Prise en charge de la protection sociale par les régions › % ligne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Auvergne-Rhône-Alpes |  | 7 200 |  | 6 400 | 89,2 |  | 800 | 10,8 |
 |  | Bourgogne-Franche-Comté |  | 18 500 |  | 17 600 | 95,2 |  | 900 | 4,8 |

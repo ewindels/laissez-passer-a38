@@ -866,7 +866,7 @@ Un écart entre les valeurs CHORUS et celles de la DGOM et pour des montants qui
 <!-- tableau id=p044-t458 pages=44 -->
 mission Outre-mer
 
-| En M€ | En M€ | Exécution 2015 | Exécution 2016 | LFI 2017* | Exécution 2017 | Var. 2017/2016 | Var. LFI/Exéc |
+| En M€ | + | Exécution 2015 | Exécution 2016 | LFI 2017* | Exécution 2017 | Var. 2017/2016 | Var. LFI/Exéc |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 138 - Emploi outre-mer | AE | 64,28 | 60,57 | 41,05 | 61,17 | 1% | 49% |
 | › | CP | 69,30 | 60,23 | 41,05 | 61,63 | 2% | 50% |
@@ -896,7 +896,7 @@ S’agissant du programme 123 – Conditions de vie outre-mer, un dispositif d�
 <!-- tableau id=p045-t257 pages=45 -->
 Tableau n° 12 : Évolution des crédits de titre 6 de la mission
 
-| En M€ | En M€ | Exécution 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017* | Var 2017/2016 | Var LFI/Exéc. |
+| En M€ | + | Exécution 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017* | Var 2017/2016 | Var LFI/Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 123 - Conditions | AE | 648,54 | 683,43 | 847,60 | 767,60 | 12,3% | -9,4% |
 |  | CP | 618,79 | 651,65 | 786,49 | 729,86 | 12,0% | -7,2% |
@@ -1051,7 +1051,7 @@ Le décret n° 2002-666 du 29 avril 2002 relatif aux fonds régionaux d'aménage
 <!-- tableau id=p050-t473 pages=50 -->
 Tableau n° 15 :  Présentation du solde de chaque fonds fin 2017
 
-| en € | en € | LFI › AE | LFI › CP | Exécution provisoire › AE | Exécution provisoire › CP | Solde › AE | Solde › CP |
+| en € | + | LFI › AE | LFI › CP | Exécution provisoire › AE | Exécution provisoire › CP | Solde › AE | Solde › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 - Logement | fonds régional d'aménagement foncier urbain | 25,75 | 23,07 | 13,60 | 16,09 | 12,15 | 6,98 |
 | Action 2 - Aménagement du territoire | fonds mahorais de développement économique, social et culturel |  | 6,31 |  | 1,46 |  | 4,86 |
@@ -1098,7 +1098,7 @@ En comparaison avec l’exercice 2016, l’ensemble des crédits d’investissem
 <!-- tableau id=p052-t206 pages=52 -->
 mission Outre-mer
 
-| En M€ | En M€ | Exécution 2015 | Exécution 2016 | LFI 2017* | Exécution 2017 | Exé. 2017/2016 |
+| En M€ | + | Exécution 2015 | Exécution 2016 | LFI 2017* | Exécution 2017 | Exé. 2017/2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses SMA | AE | 22,22 | 25,09 | 16,55 | 18,93 | -24,6% |
 | › | CP | 25,50 | 22,66 | 17,09 | 24,07 | 6,2% |

@@ -3074,7 +3074,7 @@ Le COM 2017-2019 a adapté ces priorités pour prendre en compte les orientation
 <!-- tableau id=p107-t194 pages=107 -->
 Les tableaux ci-après présentent (i) les ressources propres et les ressources de marché de l’AFD depuis 2012 et (ii) les ressources (budgétaires et hors budget) apportées par l’État.
 
-| Ressources | Ressources | 2012 | 2013 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 |  | 2019 | 2020 | Prévisions 2021 |
+| Ressources | + | 2012 | 2013 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 |  | 2019 | 2020 | Prévisions 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emprunts nets sur les marchés au titre des activités pour compte propre de l'AFD |  | 2 892 | 3 004 | 3 364 |  | 2 327 |  | 2 408 |  | 3 279 | 2 694 |  | 2 370 | 5 163 | 3 893 |
 |  | Emission sénior | 4 978 | 4 837 | 4 787 | 5 128 |  | 4 892 |  | 6 233 |  | 6 463 |  | 6 439 | 9 912 | 9 000 |
@@ -3770,7 +3770,7 @@ Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza,
 <!-- entete-page: PLF 2022 Politique française en faveur du développement ANNEXES 127 DPT -->
 
 <!-- tableau id=p127-t140 pages=127 -->
-| Pays fragiles : APD nette en millions d'euros | Pays fragiles : APD nette en millions d'euros |  | 2018 (ED) | 2019 (ED) | 2020 (ED) |
+| Pays fragiles : APD nette en millions d'euros | + |  | 2018 (ED) | 2019 (ED) | 2020 (ED) |
 | --- | --- | --- | --- | --- | --- |
 |  | Dons hors annulation de | Total | 1 160 | 1 259 | 1 147 |
 |  | dette | Dont subvention | 340 | 406 | ND |
@@ -3789,7 +3789,7 @@ N D
 <!-- tableau id=p127-t330 pages=127 -->
 Liste des pays fragiles de l’OCDE.
 
-| Pays du Sahel : APD nette en millions d'euros | Pays du Sahel : APD nette en millions d'euros | 2018 (ED) | 2019 (ED) | 2020 (ED) |
+| Pays du Sahel : APD nette en millions d'euros | + | 2018 (ED) | 2019 (ED) | 2020 (ED) |
 | --- | --- | --- | --- | --- |
 |  | Total Dons hors annulation de | 217 | 286 | 322 |
 |  | dette Dont subvention | 134 | 173 | ND |
@@ -3811,7 +3811,7 @@ Source: Site OCDE/ CAD 2a et DG Trésor ; les données 2019 sont en cours de val
 <!-- tableau id=p127-t592 pages=127 -->
 Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
-| PMA et autres PFR : APD nette en millions d'euros | PMA et autres PFR : APD nette en millions d'euros | 2015 | 2016 | 2017 | 2018 (ED) | 2019 (ED) | 2020 (ED) |
+| PMA et autres PFR : APD nette en millions d'euros | + | 2015 | 2016 | 2017 | 2018 (ED) | 2019 (ED) | 2020 (ED) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total | 659 | 654 | 672 | 734 | 785 | 872 |
 |  | Dons hors annulation de dette Dont subvention | 240 | 213 | 234 | 305 | 338 | ND |

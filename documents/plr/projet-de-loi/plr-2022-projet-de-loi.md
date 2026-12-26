@@ -1604,7 +1604,7 @@ La situation nette de la mission « Cohésion des territoires », qui porte nota
 <!-- pied-page: 55 -->
 
 <!-- tableau id=p056-t149 pages=56 -->
-| Solde État-sécurité sociale au 31 décembre 2021* | Solde État-sécurité sociale au 31 décembre 2021* |  | (en M€) |
+| Solde État-sécurité sociale au 31 décembre 2021* | + |  | (en M€) |
 | --- | --- | --- | --- |
 |  | Solde État-sécurité sociale au 31 décembre 2021 | -2 879,5 |  |
 | Situation nette au 31 décembre 2022 - au titre des exonérations |  | 22,0 |  |

@@ -3818,7 +3818,7 @@ De plus, pour 2015, les fonds et programmes de l’ONU bénéficiant de l’enve
 <!-- entete-page: PLR 2015 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 105 -->
 
 <!-- tableau id=p105-t152 pages=105 -->
-| Engagement présidentiel | Engagement présidentiel | Euros | % |
+| Engagement présidentiel | + | Euros | % |
 | --- | --- | --- | --- |
 | HCR | Haut-Commissariat aux Réfugiés | 18 000 000 | 38% |
 | PAM | Programme Alimentaire Mondial (WFP) | 17 000 000 | 36% |

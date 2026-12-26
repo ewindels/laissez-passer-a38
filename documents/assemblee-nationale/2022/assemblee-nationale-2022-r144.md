@@ -1985,7 +1985,7 @@ Lors des auditions menées par votre rapporteure, les positions ont divergé sur
 <!-- tableau id=p089-t122 pages=89 -->
 INDICES PUBLIÉS PAR L’INSEE DEPUIS 2017
 
-| Année, trimestre et date de l’avis de l’Insee | Année, trimestre et date de l’avis de l’Insee | Niveau | Évolution T/T-4 (en %) |
+| Année, trimestre et date de l’avis de l’Insee | + | Niveau | Évolution T/T-4 (en %) |
 | --- | --- | --- | --- |
 |  | T2 (Insee du 13.07.22 / JO du 14.07.22) | 135,84 | \+ 3,60 |
 | 2022 | T1 (Insee du 15.04.22 / JO du 16.04.22) | 133,93 | \+ 2,48 |

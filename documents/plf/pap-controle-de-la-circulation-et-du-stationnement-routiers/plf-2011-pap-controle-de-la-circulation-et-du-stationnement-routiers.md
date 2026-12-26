@@ -320,7 +320,7 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- tableau id=p016-t254 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 82 380 000 | 23 270 000 | 105 650 000 |  |
 | 02 | Centre National de Traitement | 52 770 000 | 22 580 000 | 75 350 000 |  |
@@ -333,7 +333,7 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- tableau id=p016-t397 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 82 380 000 | 23 270 000 | 105 650 000 |  |
 | 02 | Centre National de Traitement | 52 770 000 | 22 580 000 | 75 350 000 |  |
@@ -351,7 +351,7 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- tableau id=p017-t255 pages=17 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 62 640 000 | 47 880 000 | 110 520 000 |  |
 | 02 | Centre National de Traitement | 50 070 000 | 29 210 000 | 79 280 000 |  |
@@ -364,7 +364,7 @@ Parallèlement, des dispositifs de contrôle de vitesses de nouvelles générati
 <!-- tableau id=p017-t397 pages=17 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 62 640 000 | 47 880 000 | 110 520 000 |  |
 | 02 | Centre National de Traitement | 50 070 000 | 29 210 000 | 79 280 000 |  |
@@ -400,7 +400,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p019-t236 pages=19 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | 105 650 000 | 105 650 000 |
 | 02 | Centre National de Traitement | 75 350 000 | 75 350 000 |
@@ -643,7 +643,7 @@ Source des données : DPICA.
 <!-- tableau id=p026-t221 pages=26 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle |  | 105 650 000 | 105 650 000 |  | 105 650 000 | 105 650 000 |
 | 02 | Centre National de Traitement |  | 75 350 000 | 75 350 000 |  | 75 350 000 | 75 350 000 |
@@ -1269,7 +1269,7 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- tableau id=p045-t254 pages=45 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1280,7 +1280,7 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- tableau id=p045-t380 pages=45 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 000 000 |  |
 | Total |  | 16 000 000 |  |
@@ -1296,7 +1296,7 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- tableau id=p046-t255 pages=46 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 050 000 |  |
 | Total |  | 16 050 000 |  |
@@ -1307,7 +1307,7 @@ La première section du CAS comprend un programme intitulé « fichier national 
 <!-- tableau id=p046-t380 pages=46 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire | 16 050 000 |  |
 | Total |  | 16 050 000 |  |
@@ -1425,7 +1425,7 @@ Le chiffre mentionné pour 2009 correspond donc à cette comptabilisation.
 <!-- tableau id=p052-t221 pages=52 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fichier national du permis de conduire |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
 | Total |  |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
@@ -1571,7 +1571,7 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 <!-- tableau id=p059-t254 pages=59 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique (nouveau) | 21 220 455 |  |
 | Total |  | 21 220 455 |  |
@@ -1582,7 +1582,7 @@ Dans la continuité du système de traitement des radars automatisés, le budget
 <!-- tableau id=p059-t380 pages=59 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique (nouveau) | 21 220 455 |  |
 | Total |  | 21 220 455 |  |
@@ -1736,7 +1736,7 @@ Source des données : Direction générale des collectivités territoriales (DGC
 <!-- tableau id=p065-t221 pages=65 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Déploiement du procès-verbal électronique |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
 | Total |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
@@ -1942,7 +1942,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p075-t236 pages=75 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 627 091 719 | 627 091 719 |
 | Total |  | 627 091 719 | 627 091 719 |
@@ -1994,7 +1994,7 @@ Par ailleurs, une fraction d’un montant de 130 M€ du produit des amendes « 
 <!-- tableau id=p078-t221 pages=78 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières |  | 627 091 719 | 627 091 719 |  | 627 091 719 | 627 091 719 |
 | Total |  |  | 627 091 719 | 627 091 719 |  | 627 091 719 | 627 091 719 |
@@ -2119,7 +2119,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p085-t254 pages=85 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État (nouveau) | 440 817 185 |  |
 | Total |  | 440 817 185 |  |
@@ -2130,7 +2130,7 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- tableau id=p085-t372 pages=85 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État (nouveau) | 440 817 185 |  |
 | Total |  | 440 817 185 |  |
@@ -2197,7 +2197,7 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 <!-- tableau id=p090-t221 pages=90 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Désendettement de l’État |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |
 | Total |  |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |

@@ -45,7 +45,7 @@ errata: []
 <!-- tableau id=p002-t356 pages=2 -->
 Programme 198 – Régimes sociaux et de retraite des transports terrestres
 
-| LFI | LFI | Crédits ouverts | Exécution |
+| LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 6,51 Md€ 6,51 Md€ | 6,51 Md€ 6,51 Md€ | 6,51 Md€ 6,51 Md€ |
 <!-- /tableau -->

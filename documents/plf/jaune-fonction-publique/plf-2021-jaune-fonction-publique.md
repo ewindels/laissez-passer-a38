@@ -17831,7 +17831,7 @@ Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions
 <!-- tableau id=p385-t126 pages=385 -->
 Figure 5.4‑1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
 
-| Montants (en millions d’euros) | Montants (en millions d’euros) | 2018 | 2019 | Évolution 2019/2018 (en %) | Évolution annuelle moyenne 2019/2009 (en %) |
+| Montants (en millions d’euros) | + | 2018 | 2019 | Évolution 2019/2018 (en %) | Évolution annuelle moyenne 2019/2009 (en %) |
 | --- | --- | --- | --- | --- | --- |
 | RE onction publique e l’État) | Pensions civiles y compris La Poste et Orange et allocations temporaires d’invalidité (ATI) | 44 080 | 44 793 | 1,6 | 2,6 |
 | › | Pensions militaires | 9 660 | 9 726 | 0,7 | 1,0 |

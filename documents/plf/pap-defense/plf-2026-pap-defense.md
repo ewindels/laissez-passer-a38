@@ -3909,7 +3909,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p104-t151 pages=104 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat Traitements, salaires, pensions et rentes viagères Bénéficiaires 2024 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 2000 - Dernière modification : 2010 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-17°, DM | 109 | 126 | 126 |
 | 120144 | Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 Traitements, salaires, pensions et rentes viagères Bénéficiaires 2024 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-23° bis | 12 | 8 | 8 |
@@ -8764,7 +8764,7 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- tableau id=p215-t205 pages=215 unite="(en millions d'euros)" -->
 DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d'incitation au départ des militaires Traitements, salaires, pensions et rentes viagères Bénéficiaires 2024 : (nombre non déterminé) Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2008 - Dernière modification : 2019 - Dernière incidence budgétaire : 2031 - Fin du fait générateur : 2030 - code général des impôts : 81-30° | 2 | 3 | 3 |
 | 230605 | Exonération du bénéfice réalisé par les entreprises créées en zones de restructuration de la défense (ZRD) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés Bénéficiaires 2024 : 190 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2008 - Dernière modification : 2020 - Dernière incidence budgétaire : 2034 - Fin du fait générateur : 2027 - code général des impôts : 44 terdecies | 2 | 1 | 1 |
@@ -14823,7 +14823,7 @@ L’incrément 3 du programme sera lancé en 2026.
 <!-- tableau id=p353-t584 pages=353 -->
 II – CIBLE
 
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | CONTACT étape 1 | Postes portatifs | 2 000 | 2 000 |  |
 |  | Postes véhicule | 2 750 | 2 750 |  |
@@ -17798,7 +17798,7 @@ Ce contrat bénéficie également à la gendarmerie et aux forces belges.
 L’opération ATEF vise à répondre au besoin de l’armée de l’Air et de l’Espace et de la Marine nationale pour le renouvellement des moyens de formation (avions et simulateurs) de l’École d’aviation de transport située sur la base aérienne d’Avord. Elle doit permettre le remplacement des avions Xingu, utilisés pour la spécialisation transport des pilotes et dont le retrait de service est prévu à l’horizon 2029-2030, ainsi que les travaux d’infrastructure directement nécessaires à la formation des stagiaires. II – CIBLE
 
 <!-- tableau id=p416-t506 pages=416 -->
-| Matériels | Matériels | Initiale | Actuelle | Raison de la modification |
+| Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
 | FOMEDEC | Avions Pilatus PC-21 | 17 | 17 |  |
 | › | Simulateurs FMS* | 2 | 2 |  |

@@ -579,7 +579,7 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 <!-- tableau id=p029-t211 pages=29 -->
 Tableau n° 4 : exécution budgétaire en AE/CP
 
-| Programmes | Programmes | LFI | Autorisations d'engagement (AE) en M€ | Autorisations d'engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits › consommés (b) |
+| Programmes | + | LFI | Autorisations d'engagement (AE) en M€ | Autorisations d'engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits › consommés (b) |
 | --- | --- | --- | --- | --- | --- |
 | 150 | Formations supérieures et recherche universitaire |  | 14 160 | 14 459 | 14 267 |
 | 231 | Vie étudiante |  | 3 089 | 3 034 | 2 965 |
@@ -743,7 +743,7 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 <!-- tableau id=p035-t134 pages=35 -->
 Tableau n° 7 : exécution des mesures RH de la LPR sur le programme 150 HT2 (en M€)
 
-| LPR : MESURES RH (en M€) - Dépenses cumulées | LPR : MESURES RH (en M€) - Dépenses cumulées | 2021 | 2022 |
+| LPR : MESURES RH (en M€) - Dépenses cumulées | + | 2021 | 2022 |
 | --- | --- | --- | --- |
 |  | RIPEC26 (dont ESAS27) | 52,9 | 105,6 |
 | › Refonte des régimes indemnitaires | PU-PH28 | - | 4,8 |
@@ -1418,7 +1418,7 @@ Lancé en 2018 pour une durée d'investissement de cinq années, le plan « Nano
 <!-- tableau id=p058-t244 pages=58 -->
 Tableau n° 18 : financement et exécution du plan « Nano 2022 »
 
-| Source de financement | Source de financement | Type de fonds | Type de fonds | Montant prévisionnel | Exécution fin 2022 (AE) | Exécution fin 2022 (AE) |  | Exécution fin 2022 (CP) |
+| Source de financement | + | Type de fonds | Type de fonds | Montant prévisionnel | Exécution fin 2022 (AE) | Exécution fin 2022 (AE) |  | Exécution fin 2022 (CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FII |  |  | Fonds de concours | 125 M€ | 125 M€ |  | 125 M€ |  |
 | › PIA 3 |  | Fonds de concours |  | 368 M€ |  | 172,9 M€ | 172,9 M€ |  |

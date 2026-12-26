@@ -4197,7 +4197,7 @@ Le dispositif se présente sous la forme d’une aide versée a posteriori et en
 <!-- tableau id=p237-t279 pages=237 -->
 Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des factures d’énergie
 
-| 2022 | 2022 | 2023 | 2023 |
+| 2022 | + | 2023 | 2023 |
 | --- | --- | --- | --- |
 | Période de demande | Dates de dépôt du dossier | Période de demande | Dates de dépôt du dossier (étendues) |
 | › |  | Septembre-Décembre 2022 (pour aides « nouvelles entreprises » et « situations atypiques ») Janvier et février 2023 | Du 20 mars 2023 au 30 juin 2023 |

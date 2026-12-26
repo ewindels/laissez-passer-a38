@@ -574,7 +574,7 @@ Contrairement à 2023, la sécurité civile n’atteint pas son plafond avec un 
 <!-- tableau id=p025-t498 pages=25 -->
 Tableau n° 7 :  évolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2018 | 2019 | 2019 (format 2020*) | 2020 | 2021 | 2022 | 2023 | 2024 |
+| En ETPT | + | 2018 | 2019 | 2019 (format 2020*) | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P 152 | 100 768 | 100 491 | 100 271 | 100 428 | 101 449 | 101 348 | 102 162 | 102 623 |
 | › Plafond | P 176 | 150 708 | 151 532 | 147 483 | 147 398 | 148 571 | 149 686 | 151 020 | 151 959 |

@@ -913,7 +913,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 43
 <!-- tableau id=p043-t218 pages=43 -->
 F - Dotation d’équipement des territoires ruraux 2011-2013
 
-| Départements | Départements | Population 2013 DGF | Richesse fiscale 2013 | Montants consommés en CP (milliers d'euros) › DETR 2011 | Montants consommés en CP (milliers d'euros) › DETR 2012 | Montants consommés en CP (milliers d'euros) › DETR 2013 | Montant par habitant (€) › 2011 | Montant par habitant (€) › 2012 | Montant par habitant (€) › 2013 | Montant par habitant (€) › Moyenne |
+| Départements | + | Population 2013 DGF | Richesse fiscale 2013 | Montants consommés en CP (milliers d'euros) › DETR 2011 | Montants consommés en CP (milliers d'euros) › DETR 2012 | Montants consommés en CP (milliers d'euros) › DETR 2013 | Montant par habitant (€) › 2011 | Montant par habitant (€) › 2012 | Montant par habitant (€) › 2013 | Montant par habitant (€) › Moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ain | 614 226 | 579,3 | 6 315 | 5 080 | 5 851 | 10,1 | 8,1 | 9,5 | 9,2 |
 | 02 | Aisne | 550 533 | 498,2 | 8 232 | 7 982 | 6 921 | 14,6 | 14,1 | 12,6 | 13,8 |

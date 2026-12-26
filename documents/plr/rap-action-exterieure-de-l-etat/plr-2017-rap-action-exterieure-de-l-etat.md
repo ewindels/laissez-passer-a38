@@ -2568,7 +2568,7 @@ Contributions internationales payables en devises Consommation (AE et CP) : 210,
 - OIT (- 2,8 MCHF) en raison de l’application du nouveau barème. La quote-part française à l’OIT est passée à 4,861% dès 2017 (contre 5,596 %) et non à partir du biennium 2018-2019.
 
 <!-- tableau id=p069-t546 pages=69 -->
-| Contributions internationales payables en devises (en M€) | Contributions internationales payables en devises (en M€) | LFI 2017 AE = CP | Exécution 2017 AE = CP |
+| Contributions internationales payables en devises (en M€) | + | LFI 2017 AE = CP | Exécution 2017 AE = CP |
 | --- | --- | --- | --- |
 | ONU | Organisation des Nations unies (USD) | 110,64 | 109,25 |
 | OIT | Bureau international du travail (CHF) | 20,37 | 16,91 |

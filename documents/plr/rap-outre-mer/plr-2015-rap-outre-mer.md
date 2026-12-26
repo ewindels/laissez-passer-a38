@@ -3094,7 +3094,7 @@ Le montant des retraits effectués en 2015 sur les AE engagées lors des années
 <!-- tableau id=p093-t132 pages=93 -->
 Le résultat du retraitement des données, tant en imputation qu’en montant, est recensé dans le tableau ci-après :
 
-| Numéro et intitulé de l'action | Numéro et intitulé de l'action | Catégories | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 (Chorus retraité) › AE | Exécution 2015 (Chorus retraité) › CP | Exécution 2015 (farandole) › AE | Exécution 2015 (farandole) › CP |
+| Numéro et intitulé de l'action | + | Catégories | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 (Chorus retraité) › AE | Exécution 2015 (Chorus retraité) › CP | Exécution 2015 (farandole) › AE | Exécution 2015 (farandole) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Logement | Transfert aux ménages | 37 000 000 | 56 300 000 | 49 496 775 | 51 423 666 | 36 867 211 | 55 758 093 |
 | › |  | Transfert aux entreprises | 154 000 000 | 132 438 461 | 135 209 378 | 110 470 008 | 130 125 737 | 133 279 608 |

@@ -133,7 +133,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p008-t187 pages=8 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 79 704 614 | 85 579 545 | \+5 874 931 |
 | 7100 | Variation des stocks (production stockée) | 5 000 000 | -11 653 211 | -16 653 211 |
@@ -152,7 +152,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p008-t400 pages=8 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
+| Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
 | 9800 | Amortissements | 10 865 000 | 9 862 077 | -1 002 923 |
 | 9300 | Diminution de stocks constatée en fin de gestion | 13 000 000 | 19 436 148 | \+6 436 148 |
@@ -419,7 +419,7 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- tableau id=p021-t254 pages=21 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 33 885 614 | 6 780 000 | 40 665 614 |  |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 852 000 | 200 000 | 1 052 000 |  |
@@ -447,7 +447,7 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- tableau id=p022-t280 pages=22 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 33 885 614 | 6 780 000 | 40 665 614 |  |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 852 000 | 200 000 | 1 052 000 |  |
@@ -477,7 +477,7 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- tableau id=p023-t255 pages=23 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 34 051 202 | 6 279 524 | 40 330 726 |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 1 020 849 | 250 000 | 1 270 849 |
@@ -494,7 +494,7 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- tableau id=p023-t532 pages=23 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 33 923 429 | 6 279 524 | 40 202 953 |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 921 777 | 250 000 | 1 171 777 |
@@ -586,7 +586,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 40 330 726 | 40 202 953 |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 1 270 849 | 1 171 777 |
@@ -762,7 +762,7 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 <!-- tableau id=p033-t150 pages=33 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 216 |  | 214 |
 | 02 | Frappe des monnaies métalliques pour les autres collectivités d’outre-mer | 5 |  | 5 |
@@ -1240,7 +1240,7 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- tableau id=p048-t254 pages=48 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 13 424 000 | 4 690 000 | 18 114 000 |  |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 18 348 000 | 4 450 000 | 22 798 000 |  |
@@ -1266,7 +1266,7 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- tableau id=p049-t280 pages=49 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 13 424 000 | 4 690 000 | 18 114 000 |  |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 18 348 000 | 4 250 000 | 22 598 000 |  |
@@ -1294,7 +1294,7 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- tableau id=p050-t255 pages=50 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 20 671 913 | 2 911 376 | 23 583 289 |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 16 016 158 | 2 130 909 | 18 147 067 |
@@ -1309,7 +1309,7 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- tableau id=p050-t483 pages=50 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
+| Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 19 640 146 | 2 911 376 | 22 551 522 |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 14 987 142 | 2 130 909 | 17 118 051 |
@@ -1384,7 +1384,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p053-t236 pages=53 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 23 583 289 | 22 551 522 |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 18 147 067 | 17 118 051 |
@@ -1571,7 +1571,7 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 <!-- tableau id=p059-t631 pages=59 -->
 EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
+| Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
 | 01 | Frappe de monnaies métalliques pour le compte d’États étrangers | 54 |  | 60 |
 | 02 | Frappe de monnaies de collection, françaises et étrangères | 151 |  | 145 |

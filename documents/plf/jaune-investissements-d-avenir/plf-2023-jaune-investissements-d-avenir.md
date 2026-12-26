@@ -2199,7 +2199,7 @@ Ils proposent des services de valorisation sur une thématique donnée (énergie
 Les CVT présentent des résultats nuancés et peu satisfaisants. Le financement s’effectue dorénavant par versement annuel dont la poursuite est conditionnée par un bilan effectué par l’ANR et après avis du COPIL et du SGPI. Pour mémoire, en 2018, il a été décidé de mettre fin au CVT Valorisation Sud. Le projet CVstène est également clos. Les CVT Athena, AVIESAN et ANCRE ont été mis en extinction en 2021. Le CVT Allenvi est le seul CVT encore en activité en 2021. Pour sa troisième tranche, deux versements étaient prévus, l’un d’un montant de 1,45M€ à la signature de l’avenant au contrat, l’autre d’un montant d’1 M€ dans un délai de 18 mois après avis du comité technique. Les indicateurs de performance définis pour ce CVT ont été atteints à l’exception de ceux directement liés à l’organisation de séminaires qui n’ont pas été possibles en raison de la crise sanitaire. Les résultats obtenus démontrent la pertinence des services proposées et la capacité de l’équipe à répondre aux besoins des partenaires.
 
 <!-- tableau id=p075-t376 pages=75 -->
-| Indicateur | Indicateur |  | Valeur mesurée au |
+| Indicateur | + |  | Valeur mesurée au |
 | --- | --- | --- | --- |
 | 31/12/2020 (en flux) |  |  |  |
 | › | Les valeurs ci-dessous concernent exclusivement le CVT Allenvi |  |  |

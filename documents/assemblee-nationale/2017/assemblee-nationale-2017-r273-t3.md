@@ -6149,7 +6149,7 @@ CONSOMMATION DES CRÉANCES DES CICE 2013 À 2016
 <!-- tableau id=p189-t158 pages=189 unite="(en milliards d’euros)" -->
 (situation au 5 août 2017)
 
-| Millésime | Millésime | Restitutions | Imputations | Total des consommations | Total des créances |
+| Millésime | + | Restitutions | Imputations | Total des consommations | Total des créances |
 | --- | --- | --- | --- | --- | --- |
 | 2013 | IS | 4,28 | 5,055 | 9,335 | 11,218 |
 | › | IR | 0,076 | 0,294 | 0,370 | 0,373 |

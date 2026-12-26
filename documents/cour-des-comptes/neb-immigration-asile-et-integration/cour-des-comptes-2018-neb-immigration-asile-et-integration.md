@@ -495,7 +495,7 @@ Tableau n° 6 : Programme 303 – LFI et Exécution 2018 (en  M€)
 <!-- tableau id=p027-t439 pages=27 -->
 Tableau n° 7 :  Action 01 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en € › AE | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
+| En M€ | + | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en € › AE | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Circulation des étrangers et |  | 0,5 |  |  | - 0,5 |  |  | -99% |
 | Action 1 | politiques des visas | 0,5 |  | 0,0 | 0,0 |  | - 0,5 | -99% |  |
@@ -559,7 +559,7 @@ La sous-exécution des autres UB de l’action 02 résulte pour l’essentiel de
 <!-- tableau id=p030-t222 pages=30 -->
 Tableau n° 9 :  Action 03 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
+| En M€ | + | LFI 201818 | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 3 | Lutte contre l'immigration irrégulière |  | 111,9 | 112,1 | 104,9 | 100,09 |  | -7,0 | -11,2 |  | -6% | -10% |
 | Action 3 (HFDC) | Lutte contre l'immigration irrégulière |  | 82,5 | 82,7 | 83,1 | 79,1 |  | 0,6 | -3,6 |  | 1% | -4% |
@@ -591,7 +591,7 @@ Les ressources issues des fonds de concours rattachés à l’action 03 sont sou
 <!-- tableau id=p031-t412 pages=31 -->
 Tableau n° 10 :  Action 04 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ |  | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Écart en € | Exécution 2018 › AE | Exécution 2018 › Écart en € | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
+| En M€ | + |  | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Écart en € | Exécution 2018 › AE | Exécution 2018 › Écart en € | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 4 | Soutien |  | 43,8 | 46,0 |  | 39,3 | 41,4 |  | - 4,5 |  | - 4,7 |  | -10% |  | -10% |  |
 | Action 4 (HFDC) | Soutien |  | 33,6 | 31,8 |  | 32,0 | 33,0 |  | - 1,6 |  | 1,2 |  | -5% |  | 4% |  |
@@ -656,7 +656,7 @@ Le programme 104 est sous-exécuté à hauteur de 12,8 M€ en AE et 12,6 M€ e
 <!-- tableau id=p033-t271 pages=33 -->
 Tableau n° 13 :  Action 11 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP |  | AE | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE |  | Exécution 2018 › Écart en % › CP |  |
+| En M€ | + | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP |  | AE | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE |  | Exécution 2018 › Écart en % › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 11 | Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique | 197,8 | 197,8 | 190,7 | 190,7 |  | - 7,2 |  | - 7,2 | -4% |  | -4% |  |
 | Action 11 (HFDC) | Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique | 190,5 | 190,5 | 184,1 | 184,1 |  | - 6,4 |  | - 6,4 | -3% |  | -3% |  |
@@ -710,7 +710,7 @@ L’action 15 a également le niveau le plus important de sous-exécution des re
 <!-- tableau id=p035-t222 pages=35 -->
 Tableau n° 15 :  Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
 
-| En M€ | En M€ | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
+| En M€ | + | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 12 | Action d'intégration des étrangers en situation régulière | 51,8 | 51,8 |  | 45,6 | 45,7 |  | - 6,2 |  | - 6,1 |  | -12% |  | -12% |  |
 | Action 12 (HFDC) | Action d'intégration des étrangers en situation régulière | 38,4 | 38,4 |  | 35,7 | 35,9 |  | - 2,7 |  | - 2,5 |  | -7% |  | -7% |  |

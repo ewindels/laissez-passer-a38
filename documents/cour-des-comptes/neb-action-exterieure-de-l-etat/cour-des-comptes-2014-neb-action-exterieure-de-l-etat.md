@@ -44,7 +44,7 @@ Programme 185 – Diplomatie culturelle et d’influence
 <!-- tableau id=p002-t337 pages=2 -->
 Programme 151 – Français à l’étranger et affaires consulaires
 
-| LFI | LFI | Crédits disponibles | Exécution |
+| LFI | + | Crédits disponibles | Exécution |
 | --- | --- | --- | --- |
 | AE CP | 2,94 Md€ 2,95 Md€ | 2,92 Md€ 2,93 Md€ | 2,76 Md€ 2,78 Md€ |
 <!-- /tableau -->
@@ -758,7 +758,7 @@ Source : MAEDI, retraité Cour
 <!-- tableau id=p035-t191 pages=35 -->
 Ecarts entre crédits disponibles et crédits consommés
 
-| M€ | M€ | Gestion 2013 › Crédits disponibles | Gestion 2013 › Crédits consommés | Gestion 2013 › Ecart % | Gestion 2014 › Crédits disponibles | Gestion 2014 › Crédits consommés | Gestion 2014 › Ecart % |
+| M€ | + | Gestion 2013 › Crédits disponibles | Gestion 2013 › Crédits consommés | Gestion 2013 › Ecart % | Gestion 2014 › Crédits disponibles | Gestion 2014 › Crédits consommés | Gestion 2014 › Ecart % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | AE | 1400,41 | 1319,39 | 94 | 1271,5 | 1123,55 | 88,4 |
 |  | CP | 1380,64 | 1317,24 | 95,4 | 1273,3 | 1139,8 | 89,5 |
@@ -994,7 +994,7 @@ Source : CHORUS Retraité Cour, en M€.
 <!-- tableau id=p041-t199 pages=41 -->
 \3. Dépenses des opérateurs
 
-| Programme (…) | Programme (…) | En M€ |  |  |
+| Programme (…) | + | En M€ |  |  |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | En % du montant total théorique des |
 | › |  |  |  | SCSP |

@@ -1950,7 +1950,7 @@ Les crédits de titre 6 programmés permettent de financer la subvention alloué
 <!-- tableau id=p057-t621 pages=57-58 -->
 La prévision des fonds de concours (FDC) et attributions de produits (ADP) s'établit comme suit :
 
-| FDC ou ADP | FDC ou ADP | Titre | Objet | Montant AE=CP |
+| FDC ou ADP | + | Titre | Objet | Montant AE=CP |
 | --- | --- | --- | --- | --- |
 | Participation aux dépenses des tribunaux de commerce | FDC | 3 | Subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou parapublics au titre des « participations diverses aux dépenses de réception, de formation et de fonctionnement courant des tribunaux de commerce » | 260 000 |
 | Participation à des projets initiés par les services judiciaires (Eurojust) | FDC | 3 | Participation de la Commission européenne au financement de projets initiés par les services judiciaires aux fins de remboursement par Eurojust, agence européenne chargée de renforcer la coopération judiciaire entre les États membres et d'apporter son soutien aux opérations effectuées dans le cadre d’équipes communes d’enquêtes | 20 000 |
@@ -5972,7 +5972,7 @@ Un CEF nécessite donc une dépense budgétaire annuelle moyenne de 200 333 eur
 <!-- /tableau -->
 
 <!-- tableau id=p160-t616 pages=160-161 -->
-| Prévisions de charges rattachées à 2020 | Prévisions de charges rattachées à 2020 | CEF › Estimé 2020* | CEF › Part en % |
+| Prévisions de charges rattachées à 2020 | + | CEF › Estimé 2020* | CEF › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 23 370 481 | 87,2% |
 |  | Dépenses éducatives | 1 186 673 | 34,5% |
@@ -6020,7 +6020,7 @@ Un CEF nécessite donc une dépense budgétaire annuelle moyenne de 200 333 eur
 <!-- /tableau -->
 
 <!-- tableau id=p161-t517 pages=161 -->
-| Prévisions de charges rattachées à 2020 | Prévisions de charges rattachées à 2020 | CER › Estimé 2020* | CER › Part en % |
+| Prévisions de charges rattachées à 2020 | + | CER › Estimé 2020* | CER › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 2 453 045 | 87,2% |
 |  | Dépenses éducatives | 159 132 | 44,2% |
@@ -6071,7 +6071,7 @@ Une UEHC coûte donc en moyenne 161 045 euros en HT2 et 1 066 599 euros en T2
 <!-- /tableau -->
 
 <!-- tableau id=p162-t476 pages=162 -->
-| Prévisions de charges rattachées à 2020 | Prévisions de charges rattachées à 2020 | UEHC › Estimé 2020* | UEHC › Part en % |
+| Prévisions de charges rattachées à 2020 | + | UEHC › Estimé 2020* | UEHC › Part en % |
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 74 655 186 | 86,9% |
 |  | Dépenses éducatives | 4 419 646 | 39,4% |
@@ -7442,7 +7442,7 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- tableau id=p199-t425 pages=199 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
-| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI Régimes particuliers Bénéficiaires 2018 : (nombre non déterminé) Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1990 - Dernière modification : 2011 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 293 B-III-1° | 14 | 15 | 15 |
 | 110308 | Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Calcul de l'impôt Bénéficiaires 2018 : 0.07 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2016 - Dernière modification : 2016 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1691 ter | ε | nc | nc |
@@ -7459,7 +7459,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- tableau id=p200-t150 pages=200 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2018 : 0.1 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2020 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | ε | nc | nc |
 | Total |  |  |  |  |
@@ -7470,7 +7470,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- tableau id=p200-t343 pages=200 unite="(en millions d'euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
 
-| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
+| Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
 | 070204 | Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation Taxe d'habitation Bénéficiaires 2018 : 0.1 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 2016 - Dernière modification : 2020 - Dernière incidence budgétaire : 2024 - Fin du fait générateur : 2023 - code général des impôts : 1691 ter | ε | nc | nc |
 | Total |  |  |  |  |

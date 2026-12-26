@@ -1279,7 +1279,7 @@ l’Immobilier de l’État). La saisie de la programmation prévisionnelle est 
 <!-- tableau id=p067-t227 pages=67 -->
 \1. Exécution générale de la mission
 
-| En M€ | En M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total Mission › AE | Total Mission › CP |
+| En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 898,7 | 1 901,7 | 718,5 | 718,5 | 368,7 | 368,7 | 14,4 | 12 | 3 000,3 | 3 000,9 |
 | LFR | Ouverture Annulations | -34,6 | -36 | -9,6 | -9,6 | -11,4 | -11,8 |  |  | -55,6 | -57,4 |
@@ -1332,7 +1332,7 @@ Source : MEAE, Chorus présentation Cour.
 <!-- tableau id=p068-t366 pages=68 -->
 \3. Exécution par action et sous-action en hors titre 2
 
-| (HT2) M€ | (HT2) M€ | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Evolution › AE | Evolution › CP |
+| (HT2) M€ | + | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 105 |  | 1 147,72 | 1 147,04 | 1 230 | 1 230 | 7,2% | 7,2% |
 | Action 1 | Coord. de l’action diplo. | 19,4 | 21,68 | 18,1 | 18,5 | -6,7% | -14,7% |
@@ -1377,7 +1377,7 @@ Source : MEAE.
 <!-- tableau id=p069-t315 pages=69 -->
 \4. Taux d’exécution des crédits disponibles
 
-| M€ | M€ | Gestion 2017 › Crédits disponibles | Gestion 2017 › Crédits consommés | Gestion 2017 › Conso./crédits disp. | Gestion 2018 › Crédits disponibles | Gestion 2018 › Crédits consommés | Gestion 2018 › Conso./crédits disp. |
+| M€ | + | Gestion 2017 › Crédits disponibles | Gestion 2017 › Crédits consommés | Gestion 2017 › Conso./crédits disp. | Gestion 2018 › Crédits disponibles | Gestion 2018 › Crédits consommés | Gestion 2018 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P.105 | AE | 1 811,55 | 1 789,63 | 98,79% | 1 897,3 | 1 880 | 99,1% |
 | › | CP | 1 803,35 | 1 788,95 | 99,20% | 1 893 | 1 880 | 99,3% |

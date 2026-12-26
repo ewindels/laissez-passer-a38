@@ -777,7 +777,7 @@ Le plan de lutte contre le terrorisme (PLAT), annoncé en avril 2015, le plan de
 <!-- tableau id=p040-t381 pages=40 -->
 Tableau 15 : Suivi des crédits du PLAT, du PLIC et du PDS en 2016
 
-| En CP et en M€ | En CP et en M€ | PLAT › T2** | PLAT › HT2 | PLIC › T2** | PLIC › HT2 | PDS › T2** | PDS › HT2 |
+| En CP et en M€ | + | PLAT › T2** | PLAT › HT2 | PLIC › T2** | PLIC › HT2 | PDS › T2** | PDS › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | P161 | / | / | / | / | 1,0 | 10,7 |
 | › Crédits fléchés pour 2016* | P152 | 21 | 5,2 | 12,7 | 7,2 | 67,1 | 93,4 |
@@ -893,7 +893,7 @@ Le plafond d’emplois de la mission Sécurités exécuté, de 243 985 ETPT, res
 <!-- tableau id=p044-t358 pages=44 -->
 Tableau 19 : Evolution du plafond d’emplois
 
-| En ETPT | En ETPT | 2012 | 2013 | 2014 | 2015 | 2016 |
+| En ETPT | + | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond LFI | P 152 | 95 858 | 97 093 | 97 167 | 97 215 | 99 790 |
 |  | P 176 | 143 689 | 142 317 | 143 606 | 145 197 | 147 076 |

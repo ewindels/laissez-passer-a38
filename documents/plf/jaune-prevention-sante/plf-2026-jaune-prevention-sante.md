@@ -580,7 +580,7 @@ La CNRACL, au travers de son action sociale, a très tôt développé un disposi
 <!-- tableau id=p030-t124 pages=30-31 -->
 3.1.3. Les dispositifs de prévention relatifs aux déterminants comportementaux financés par le budget de l’État
 
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de l’Aménagement du territoire et de la Décentralisation | 0,6 M€ |  | 0,4 M€ |  | 1,0 M€ |  | 1,0 M€ |  | 0,0 M€ |  | 0,0 M€ |  |
 | › | Direction générale de l’alimentation |  | 0,6 M€ |  | 0,4 M€ |  | 1,0 M€ |  | 1,0 M€ |  | 0,0 M€ |  | 0,0 M€ |
@@ -1157,7 +1157,7 @@ Conformément à l’arrêté du 16 janvier 2024 relatif aux programmes de dépi
 <!-- tableau id=p075-t575 pages=75 -->
 3.2.3. Les dispositifs de prévention relatifs à la détection précoce des maladies financés par le budget de l’État
 
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de la Santé, des Familles, de | 6,1 M€ |  | 6,1 M€ |  | 4,6 M€ | 4,6 M€ | 4,6 M€ | 4,6 M€ |
 | › l’Autonomie et des Personnes handicapées |  |  |  |  |  |  |  |  |  |
@@ -1364,7 +1364,7 @@ La mutualité sociale agricole (MSA) déploie le programme Instants santé (adul
 <!-- tableau id=p085-t101 pages=85 -->
 3.4.3. Les dispositifs de prévention relatifs aux consultations de prévention financés par le budget de l’État (hors santé au travail)
 
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de l’Aménagement du | 70,0 M€ |  | 70,0 M€ |  | 160,7 M€ |  | 160,7 M€ |  | 214,0 M€ |  | 214,0 M€ |  |
 | › territoire et de la Décentralisation |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1637,7 +1637,7 @@ La CNRACL, au travers du Fonds national de prévention (FNP), accompagne et orie
 <!-- tableau id=p102-t113 pages=102-104 -->
 Les dispositifs de santé au travail et de prévention des risques professionnels financés par le budget de l’État
 
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de l’Action publique, de la | 0,8 M€ |  | 0,8 M€ |  | 0,2 M€ |  | 0,2 M€ |  | 0,0 M€ |  | 0,0 M€ |  |
 |  | Fonction publique et de la |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2026,7 +2026,7 @@ Présentation des crédits et des dispositifs, Les déterminants environnementau
 <!-- p. 133 -->
 
 <!-- tableau id=p133-t047 pages=133 -->
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 190 - Recherche dans les |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | domaines de l’énergie, du développement et de la mobilité |  | 10,5 M€ |  | 10,5 M€ |  | 10,3 M€ |  | 10,3 M€ |  | 10,7 M€ |  | 10,7 M€ |
@@ -2332,7 +2332,7 @@ Des aménagements de certains outils ont notamment été réalisés en 2024, en 
 <!-- tableau id=p151-t362 pages=151 -->
 3.6.2. Les dispositifs de prévention relatifs à la veille et à la sécurité sanitaires financés par le budget de l’État
 
-| Ministère, Direction, Programme budgétaire | Ministère, Direction, Programme budgétaire |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
+| Ministère, Direction, Programme budgétaire | + |  | 2024 (Exécution, › AE) |  | 2024 (Exécution, › CP) | 2025 (LFI, AE) | 2025 (LFI, AE) | 2025 (LFI, CP) | 2025 (LFI, CP) | 2026 (PLF, AE) | 2026 (PLF, AE) | 2026 (PLF, CP) | 2026 (PLF, CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de l’Intérieur |  | 1,2 M€ |  | 0,7 M€ |  | 0,2 M€ |  | 0,2 M€ |  | 0,5 M€ |  | 0,5 M€ |
 | › | Direction générale de la sécurité civile et de la gestion des crises |  | 1,2 M€ |  | 0,7 M€ |  | 0,2 M€ |  | 0,2 M€ |  | 0,5 M€ |  | 0,5 M€ |

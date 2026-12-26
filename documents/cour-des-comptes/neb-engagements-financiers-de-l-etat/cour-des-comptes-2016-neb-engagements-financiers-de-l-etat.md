@@ -545,7 +545,7 @@ Du point de vue budgétaire, les dépenses concernent principalement les encours
 <!-- tableau id=p026-t206 pages=26 -->
 Tableau n° 10 : Évolution des encours des procédures publiques gérées par la Coface
 
-| Encours M€ au 31.12 | Encours M€ au 31.12 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+| Encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 | Encours d’assurance-crédit (hors promesses) | 59 459 | 64 200 | 63 917 | 61 245 | 65 329 | 75 047 | 68 696 |
 | 04 | Encours en garantie de change | 1 400 | 1 880 | 970 | 900 | 941 | 629 | 423 |
@@ -623,7 +623,7 @@ Le budget accordé à l’assurance prospection est ainsi passé de 271 M€ en 
 <!-- tableau id=p029-t206 pages=29 -->
 Tableau n° 12 : Exécution de l’action n° 4 du programme 114 sur la période 2011-2016
 
-| AE-CP/ exécution M€ au 31.12 | AE-CP/ exécution M€ au 31.12 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+| AE-CP/ exécution M€ au 31.12 | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04.01 | Assurance-crédit | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04.02 | Assurance-prospection | 92,1 | 101,3 | 95,1 | 106,1 | 111,2 | 79,4 |
@@ -806,7 +806,7 @@ La dépense budgétaire du programme 145 poursuit sa diminution rapide engagée 
 <!-- tableau id=p036-t194 pages=36 -->
 Tableau n° 17 :  Exécution du programme 145
 
-| Mds € | Mds € | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 |
+| Mds € | + | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01. Épargne logement | AE | 1 332,4 | 692,6 | 650,1 | 572,8 | 382,8 | 251,3 | 121,4 |
 | › | CP | 1 332,4 | 692,6 | 650,1 | 572,8 | 382,8 | 251,3 | 121,4 |
@@ -1473,7 +1473,7 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 <!-- tableau id=p061-t222 pages=61 -->
 Tableau n° 24 : Évolution des encours des procédures publiques gérées par la Coface
 
-| Encours M€ au 31.12 | Encours M€ au 31.12 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+| Encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Encours d’assurance-crédit | 59 459 | 64 200 | 63 917 | 61 245 | 65 329 | 75 047 | 68 698 |
 | 04 |  |  |  |  |  |  |  |  |
@@ -1500,7 +1500,7 @@ COUR DES COMPTES
 <!-- tableau id=p062-t211 pages=62 -->
 Tableau n° 25 : Budget accordé en assurance-prospection
 
-| M € au 31.12 | M € au 31.12 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+| M € au 31.12 | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 | Budget accordé en assurance-prospection | 225 | 230 | 224 | 271 | 235 | 196 |
 | 04 | dont assurance prospection premiers pas | n/a | 35 | 56 | 47 | 31,2 | 26 |
@@ -1600,7 +1600,7 @@ Tableau n° 29 : Rémunération de Natixis (en M€)
 <!-- tableau id=p065-t233 pages=65 -->
 Annexe n° 4 : Programme 114 – Indicateurs de performance
 
-| Indicateur | Indicateur | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé *2016 | Prévision 2017 |
+| Indicateur | + | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé *2016 | Prévision 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |  |
 | › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,81 | 2,83 | 2,80 | 2,83 | 2,71 | 3,04 | 3,43 | 3,4 |
@@ -1715,7 +1715,7 @@ COUR DES COMPTES
 <!-- tableau id=p069-t216 pages=69 -->
 Annexe n° 7 : Programme 145 - indicateurs de performance
 
-| Indicateur | Indicateur | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Cible 2017 (1) |
+| Indicateur | + | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Cible 2017 (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Montant de l’exonération d’impôt sur le revenu et de prélèvements sociaux du livret A et du LDD (M €) | n/a | n/a | n/a | 1 635 | 1 730 | 1 598 | 1 189 | 914 | 1 622 |

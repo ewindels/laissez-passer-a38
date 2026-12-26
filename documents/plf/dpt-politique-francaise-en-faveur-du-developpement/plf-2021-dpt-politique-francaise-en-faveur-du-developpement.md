@@ -3036,7 +3036,7 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 <!-- entete-page: PLF 2021 Politique française en faveur du développement ANNEXES 101 DPT -->
 
 <!-- tableau id=p101-t114 pages=101 -->
-| Ressources | Ressources | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Prévisions 2020 |
+| Ressources | + | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Prévisions 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emprunts nets sur les marchés au titre des activités pour compte propre de l'AFD |  | 2 892 | 3 004 | 3 364 | 2 327 | 2 408 | 3 279 | 2 694 | 2 370 | 3 826 |
 |  | Emission sénior | 4 978 | 4 837 | 4 787 | 5 128 | 4 892 | 6 233 | 6 463 | 6 439 | 8 576 (2) |
@@ -3744,7 +3744,7 @@ N D
 Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza, Egypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Turquie ; pays d’Afrique du nord et du proche et moyen orient à partir de 2018 : Algérie, Cisjordanie et bande de Gaza, Egypte, Jordanie, Liban, Libye, Maroc, Syrie, Tunisie, Yémen, Irak.
 
 <!-- tableau id=p119-t647 pages=119 -->
-| Pays fragiles : APD nette en millions d'euros | Pays fragiles : APD nette en millions d'euros |  | 2018 (ED) | 2019 (ED) |
+| Pays fragiles : APD nette en millions d'euros | + |  | 2018 (ED) | 2019 (ED) |
 | --- | --- | --- | --- | --- |
 |  | Dons hors annulation de | Total | 1 160 | 1 259 |
 |  | dette | Dont subvention | 340 | 406 |
@@ -3766,7 +3766,7 @@ N D
 <!-- tableau id=p120-t126 pages=120 -->
 Liste des pays fragiles de l’OCDE.
 
-| Pays du Sahel : APD nette en millions d'euros | Pays du Sahel : APD nette en millions d'euros |  | 2018 (ED) | 2019 (ED) |
+| Pays du Sahel : APD nette en millions d'euros | + |  | 2018 (ED) | 2019 (ED) |
 | --- | --- | --- | --- | --- |
 |  | Dons hors annulation de | Total | 217 | 286 |
 |  | dette | Dont subvention | 134 | 173 |

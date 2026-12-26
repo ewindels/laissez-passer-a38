@@ -1088,7 +1088,7 @@ Objectif n°3 : Concilier vie familiale et vie professionnelle. Indicateur n°3-
 Finalité : le taux d’effort et le reste à charge des familles reflètent le coût associé à la garde d’un enfant demeurant à la charge des parents une fois déduites les aides publiques. Ils décrivent le poids financier pour les familles de plusieurs modes de garde dans une optique de conciliation entre leurs vies professionnelle et familiale. Ces indicateurs permettent aussi de rendre compte de l’impact des récentes modifications de législation. Résultats : les indicateurs de reste à charge et de taux d’effort sont les suivants pour une famille dont un seul enfant de moins de 3 ans est gardé :
 
 <!-- tableau id=p064-t288 pages=64 -->
-| garde effectuée en… | garde effectuée en… | 2004 | 2005 | 2006 | 2007 | 2008 | Objectif |
+| garde effectuée en… | + | 2004 | 2005 | 2006 | 2007 | 2008 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 885€ en 2008) |  |  |  |  |  |  |  |
 | › 1 SMIC | taux d'effort | 11,7% | 11,9% | 9,1% | 9,1% | 8,0% |  |

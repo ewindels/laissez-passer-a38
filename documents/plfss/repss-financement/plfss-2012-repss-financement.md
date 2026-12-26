@@ -1804,7 +1804,7 @@ La loi organique n°2010-1380 du 13 novembre 2010 relative à la gestion de la d
 Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats : les montants de la dette transférée à la CADES et ceux restant à amortir sont présentés dans le tableau suivant :
 
 <!-- tableau id=p084-t501 pages=84 -->
-| Année | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011(p) | Objectif |
+| Année | + | 2006 | 2007 | 2008 | 2009 | 2010 | 2011(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette transférée à la CADES | en Md€ | 107,7 | 107,6* | 117,6 | 134,6 | 134,6 | 199,9 |  |
 | › | en pts de PIB | 6 | 5,7 | 6,0 | 7,1 | 6,9 | 9,9 |  |
@@ -1862,7 +1862,7 @@ Finalité : les ressources propres de la CADES lui permettent, d’une part, de 
 <!-- tableau id=p086-t258 pages=86 -->
 Résultats : les montants de la dette amortie pat la CADES et des intérêts versés sont suivis dans le tableau suivant :
 
-| Année | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 (p) | Objectif |
+| Année | + | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources affectées | en Md€ | 5,5 | 5,7 | 6.0 | 8,0 | 8,2 | 15,1 | Augmentation du ratio dette |
 | Intérêts versés par la CADES | en Md€ | 2,7 | 3,1 | 3.1 | 2.8 | 3,0 | 3,8 |  |

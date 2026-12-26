@@ -2085,7 +2085,7 @@ Les contributions aux OMP apparaissent stables grâce au maintien du barème de 
 Les contributions aux OMP étant payables en dollars des États-Unis, des ordres d’achat à terme (OAT) de devises ont été passés entre le ministère et l’Agence France Trésor à hauteur de 85 % des dépenses en devises pour couvrir le risque de change. Une grande partie des contributions OMP sera payée au taux de l’OAT dont l’échéance correspond à la date de paiement de celles-ci et dont le taux est de 1 €/1,09457 USD. Le solde a été budgétisé au taux de change euro/dollar retenu dans le cadre des travaux sur le projet de loi de finances (1 €/1,07 USD) et sera payé au taux de chancellerie en vigueur au moment du paiement.
 
 <!-- tableau id=p060-t631 pages=60-61 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE= CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE= CP |
 | --- | --- | --- |
 | BANUS | Bureau d’appui des Nations unies à la Somalie | 26 592 239 |
 | FINUL | Force intérimaire des Nations unies au Liban | 24 614 524 |
@@ -2179,7 +2179,7 @@ Crédits affectés aux différentes catégories de contributions, en €
 Une mesure nouvelle de 1 M€ est prévue pour rester sur une trajectoire ascendante des recrutements de jeunes experts associés (JEA), tout en prenant en compte l’inflation des coûts facturés par les Nations unies (identiques pour tous les pays donateurs). Pour couvrir le risque de change affectant les contributions internationales payables en devises, des ordres d’achat à terme de devises ont été passés entre le ministère et l’Agence France Trésor à hauteur de 90 % des dépenses en devises. Le solde s’appuie sur les taux de change retenus dans le cadre de la budgétisation, notamment le dollar (1 €/1,07 USD) et le franc suisse (1 €/0,99 CHF) et sera payé au taux de chancellerie en vigueur.
 
 <!-- tableau id=p063-t265 pages=63 -->
-| Crédits affectés aux différentes catégories de contributions, en € | Crédits affectés aux différentes catégories de contributions, en € | AE = CP |
+| Crédits affectés aux différentes catégories de contributions, en € | + | AE = CP |
 | --- | --- | --- |
 | AIEA-USD | Agence internationale de l’énergie atomique | 2 274 045 |
 | MTPI | « Mécanisme » ou Mécanisme pour les Tribunaux pénaux internationaux (UN Mechanism for International Criminal Tribunals). Intitulé complet : Mécanisme international appelé à exercer les fonctions résiduelles des tribunaux pénaux | 2 918 376 |

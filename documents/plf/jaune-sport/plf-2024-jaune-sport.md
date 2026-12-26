@@ -2868,7 +2868,7 @@ Toutefois, eu égard au chiffre d’affaires et aux marges prédictibles du chro
 <!-- tableau id=p133-t136 pages=133 -->
 Annexe : Tableau récapitulatif - crédits du budget général de l’Etat consacrés au sport
 
-| En M€ | En M€ | Exécution 2022 › AE | Exécution 2022 › AE | CP | CP | LFI 2023 › AE | LFI 2023 › AE | CP | CP | PLF 2024 › AE | PLF 2024 › AE | CP | CP |
+| En M€ | + | Exécution 2022 › AE | Exécution 2022 › AE | CP | CP | LFI 2023 › AE | LFI 2023 › AE | CP | CP | PLF 2024 › AE | PLF 2024 › AE | CP | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ministère de l'intérieur et des outre-mer |  | 13,72 |  | 8,70 |  | 11,46 |  | 4,60 |  | 11,46 |  | 4,90 |
 | Programme 123 - Conditions de vie outre-mer |  |  | 13,72 |  | 8,70 |  | 11,46 |  | 4,60 |  | 11,46 |  | 4,90 |
