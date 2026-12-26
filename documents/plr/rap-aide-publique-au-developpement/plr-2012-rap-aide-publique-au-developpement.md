@@ -3239,12 +3239,19 @@ En 2012, les versements opérés par l'AFD ont bénéficié à 53 pays. Les Terr
 <!-- tableau id=p089-t170 pages=89 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2012 (*) (E1) | 1 712 318 162 | CP ouverts en 2012 (*) (P1) | 1 655 558 481 |
+| AE engagées en 2012 (E2) | 1 630 230 176 | Total des CP consommés en 2012 (P2) | 1 654 317 905 |
+| AE affectées non engagées au 31/12/2012 (E3) | 544 708 | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 326 661 548 |
+| AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 81 543 278 | dont CP consommés en 2012 sur engagements 2012 (P4) | 1 327 656 357 |
+<!-- /tableau -->
+
+<!-- tableau id=p089-t409 pages=89 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2012 (*) (E1) | 1 712 318 162 | CRÉDITS DE PAIEMENT CP ouverts en 2012 (*) (P1) | 1 655 558 481 |  |  |  |  |
-|  |  | AE engagées en 2012 (E2) | 1 630 230 176 | Total des CP consommés en 2012 (P2) | 1 654 317 905 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2012 (E3) | 544 708 | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 326 661 548 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 81 543 278 | dont CP consommés en 2012 sur engagements 2012 (P4) | 1 327 656 357 |  |  |  |  |
 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 brut (R1) | 1 027 416 408 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2011 (R2) | -2 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 net (R3) = (R1) + (R2) | 1 027 416 406 | CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 326 661 548 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2012 (R4) = (R3) - (P3) | 700 754 858 |  |  |
@@ -3254,13 +3261,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2012 (P6) = (R6) - (P5) | 516 605 709 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -5275,12 +5282,19 @@ La consommation 2012 s'établit à 20,51 M€ en AE et à 17,75 M€ en CP. Les 
 <!-- tableau id=p139-t170 pages=139 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2012 (*) (E1) | 20 527 081 | CP ouverts en 2012 (*) (P1) | 17 920 509 |
+| AE engagées en 2012 (E2) | 4 365 975 | Total des CP consommés en 2012 (P2) | 17 780 031 |
+| AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 5 168 502 |
+| AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 16 161 106 | dont CP consommés en 2012 sur engagements 2012 (P4) | 12 611 529 |
+<!-- /tableau -->
+
+<!-- tableau id=p139-t409 pages=139 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2012 (*) (E1) | 20 527 081 | CRÉDITS DE PAIEMENT CP ouverts en 2012 (*) (P1) | 17 920 509 |  |  |  |  |
-|  |  | AE engagées en 2012 (E2) | 4 365 975 | Total des CP consommés en 2012 (P2) | 17 780 031 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 5 168 502 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 16 161 106 | dont CP consommés en 2012 sur engagements 2012 (P4) | 12 611 529 |  |  |  |  |
 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 brut (R1) | 15 725 907 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2011 (R2) | 0 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 net (R3) = (R1) + (R2) | 15 725 907 | CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 5 168 502 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2012 (R4) = (R3) - (P3) | 10 557 405 |  |  |
@@ -5290,13 +5304,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2012 (P6) = (R6) - (P5) | -12 373 672 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2012 -->

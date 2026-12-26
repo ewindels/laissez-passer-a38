@@ -403,12 +403,19 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 <!-- tableau id=p023-t170 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2011 (*) (E1) | 30 000 000 | CP ouverts en 2011 (*) (P1) | 30 000 000 |
+| AE engagées en 2011 (E2) |  | Total des CP consommés en 2011 (P2) |  |
+| AE affectées non engagées au 31/12/2011 (E3) |  | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) |  |
+| AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 30 000 000 | dont CP consommés en 2011 sur engagements 2011 (P4) |  |
+<!-- /tableau -->
+
+<!-- tableau id=p023-t409 pages=23 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2011 (*) (E1) | 30 000 000 | CRÉDITS DE PAIEMENT CP ouverts en 2011 (*) (P1) | 30 000 000 |  |  |  |  |
-|  |  | AE engagées en 2011 (E2) |  | Total des CP consommés en 2011 (P2) |  |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2011 (E3) |  | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) |  |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 30 000 000 | dont CP consommés en 2011 sur engagements 2011 (P4) |  |  |  |  |  |
 | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 brut (R1) |  |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2010 (R2) | 0 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 net (R3) = (R1) + (R2) | 0 | CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) |  | Engagements ≤ 2010 non couverts par des paiements au 31/12/2011 (R4) = (R3) - (P3) | 0 |  |  |
@@ -418,13 +425,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2011 (P6) = (R6) - (P5) | 0 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
@@ -644,12 +651,19 @@ ACTION n° 02 : Actions menées par le Fonds pour l’environnement mondial (FEM
 <!-- tableau id=p035-t170 pages=35 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2011 (*) (E1) | 75 000 000 | CP ouverts en 2011 (*) (P1) | 75 000 000 |
+| AE engagées en 2011 (E2) |  | Total des CP consommés en 2011 (P2) |  |
+| AE affectées non engagées au 31/12/2011 (E3) |  | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 0 |
+| AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 75 000 000 | dont CP consommés en 2011 sur engagements 2011 (P4) | 0 |
+<!-- /tableau -->
+
+<!-- tableau id=p035-t409 pages=35 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2011 (*) (E1) | 75 000 000 | CRÉDITS DE PAIEMENT CP ouverts en 2011 (*) (P1) | 75 000 000 |  |  |  |  |
-|  |  | AE engagées en 2011 (E2) |  | Total des CP consommés en 2011 (P2) |  |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2011 (E3) |  | dont CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 0 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2011 (E4) = (E1) - (E2) - (E3) | 75 000 000 | dont CP consommés en 2011 sur engagements 2011 (P4) | 0 |  |  |  |  |
 | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 brut (R1) |  |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2010 (R2) | 0 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2010 non couverts par des paiements au 31/12/2010 net (R3) = (R1) + (R2) | 0 | CP consommés en 2011 sur engagements antérieurs à 2011 (P3) = (P2) - (P4) | 0 | Engagements ≤ 2010 non couverts par des paiements au 31/12/2011 (R4) = (R3) - (P3) | 0 |  |  |
@@ -659,13 +673,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2011 (P6) = (R6) - (P5) | 0 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 JUSTIFICATION AU PREMIER EURO PLR 2011 -->

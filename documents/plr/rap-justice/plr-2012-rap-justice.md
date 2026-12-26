@@ -2463,12 +2463,19 @@ Au regard de la prévision en PAP 2012, la baisse est encore plus marquée (-1,1
 <!-- tableau id=p065-t170 pages=65 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2012 (*) (E1) | 2 546 292 929 | CP ouverts en 2012 (*) (P1) | 963 973 045 |
+| AE engagées en 2012 (E2) | 2 253 725 994 | Total des CP consommés en 2012 (P2) | 952 227 278 |
+| AE affectées non engagées au 31/12/2012 (E3) | 155 806 930 | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 358 632 916 |
+| AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 136 760 005 | dont CP consommés en 2012 sur engagements 2012 (P4) | 593 594 362 |
+<!-- /tableau -->
+
+<!-- tableau id=p065-t409 pages=65 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2012 (*) (E1) | 2 546 292 929 | CRÉDITS DE PAIEMENT CP ouverts en 2012 (*) (P1) | 963 973 045 |  |  |  |  |
-|  |  | AE engagées en 2012 (E2) | 2 253 725 994 | Total des CP consommés en 2012 (P2) | 952 227 278 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2012 (E3) | 155 806 930 | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 358 632 916 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 136 760 005 | dont CP consommés en 2012 sur engagements 2012 (P4) | 593 594 362 |  |  |  |  |
 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 brut (R1) | 810 435 900 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2011 (R2) | -308 712 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 net (R3) = (R1) + (R2) | 810 127 188 | CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 358 632 916 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2012 (R4) = (R3) - (P3) | 451 494 272 |  |  |
@@ -2478,13 +2485,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2012 (P6) = (R6) - (P5) | 1 662 018 887 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -8888,12 +8895,19 @@ Les crédits du programme ont été consommés à hauteur de 99,9 % en AE (311 0
 <!-- tableau id=p225-t170 pages=225 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2012 (*) (E1) | 311 523 143 | CP ouverts en 2012 (*) (P1) | 311 500 000 |
+| AE engagées en 2012 (E2) | 311 068 988 | Total des CP consommés en 2012 (P2) | 311 098 772 |
+| AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 96 183 |
+| AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 454 155 | dont CP consommés en 2012 sur engagements 2012 (P4) | 311 002 589 |
+<!-- /tableau -->
+
+<!-- tableau id=p225-t409 pages=225 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2012 (*) (E1) | 311 523 143 | CRÉDITS DE PAIEMENT CP ouverts en 2012 (*) (P1) | 311 500 000 |  |  |  |  |
-|  |  | AE engagées en 2012 (E2) | 311 068 988 | Total des CP consommés en 2012 (P2) | 311 098 772 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 96 183 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 454 155 | dont CP consommés en 2012 sur engagements 2012 (P4) | 311 002 589 |  |  |  |  |
 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 brut (R1) | 162 518 |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2011 (R2) | -1 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 net (R3) = (R1) + (R2) | 162 517 | CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 96 183 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2012 (R4) = (R3) - (P3) | 66 334 |  |  |
@@ -8903,13 +8917,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2012 (P6) = (R6) - (P5) | 91 498 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 226 -->
 <!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -12087,12 +12101,19 @@ PRESTATIONS SOCIALES
 <!-- tableau id=p315-t170 pages=315 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2012 (*) (E1) | 1 163 005 | CP ouverts en 2012 (*) (P1) | 1 299 677 |
+| AE engagées en 2012 (E2) | 476 703 | Total des CP consommés en 2012 (P2) | 579 460 |
+| AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 155 059 |
+| AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 686 302 | dont CP consommés en 2012 sur engagements 2012 (P4) | 424 401 |
+<!-- /tableau -->
+
+<!-- tableau id=p315-t409 pages=315 -->
+RESTES À PAYER
+
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | AUTORISATIONS D'ENGAGEMENT AE ouvertes en 2012 (*) (E1) | 1 163 005 | CRÉDITS DE PAIEMENT CP ouverts en 2012 (*) (P1) | 1 299 677 |  |  |  |  |
-|  |  | AE engagées en 2012 (E2) | 476 703 | Total des CP consommés en 2012 (P2) | 579 460 |  |  |  |  |
-|  |  | AE affectées non engagées au 31/12/2012 (E3) |  | dont CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 155 059 |  |  |  |  |
-|  |  | AE non affectées non engagées au 31/12/2012 (E4) = (E1) - (E2) - (E3) | 686 302 | dont CP consommés en 2012 sur engagements 2012 (P4) | 424 401 |  |  |  |  |
 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 brut (R1) |  |  |  |  |  |  |  |  |  |
 | Travaux de fin de gestion postérieurs au RAP 2011 (R2) | 280 216 |  |  |  |  |  |  |  |  |
 |  |  | Engagements ≤ 2011 non couverts par des paiements au 31/12/2011 net (R3) = (R1) + (R2) | 280 216 | CP consommés en 2012 sur engagements antérieurs à 2012 (P3) = (P2) - (P4) | 155 059 | Engagements ≤ 2011 non couverts par des paiements au 31/12/2012 (R4) = (R3) - (P3) | 125 157 |  |  |
@@ -12102,13 +12123,13 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2012 (P6) = (R6) - (P5) | 127 592 |
 <!-- /tableau -->
 
-RESTES À PAYER
-
 -=
 
 -=
 
-NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 316 -->
 <!-- entete-page: 316 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
