@@ -8,7 +8,7 @@ l'atelier (`a38md.etat`), jamais à la main, et se met à jour dans chaque *pull
   `documents/`. Une ligne par anomalie, triée par détecteur et par `id`. Une anomalie qui touche deux documents
   (une contradiction) est dans les deux fichiers, avec le même `id`. Un document sans anomalie n'a pas de fichier.
 
-L'`id` d'une anomalie est stable : il ne dépend que du détecteur et de ce qu'elle désigne. Les points eux-mêmes
+L'`id` d'une anomalie est stable : il ne dépend que du détecteur et de ce qu'elle désigne (pour une ligne de texte, son contenu, pas son numéro). Les points eux-mêmes
 ne sont pas ici : chaque valeur d'un tableau, avec ses tags (`referentiels/vocabulaires/`).
 
 ## État ou issue
@@ -31,6 +31,8 @@ resserre le détecteur, et sa *pull request* montre les anomalies qu'il perd.
 | `cellules-indiscernables` | deux cellules d'un même tableau ont les mêmes tags de sens : un tag manque (atelier) | exacte par construction |
 | `contradiction` | la même valeur (mêmes tags de sens), imprimée dans deux tableaux, n'a pas la même valeur à l'arrondi imprimé près : un défaut d'extraction (le document), une erreur de la source ou un tag faux (l'atelier) | 50 sur 50 (26 décembre 2026) : 10 défauts du texte (montants collés, étiquettes interverties), 40 tags faux ou manquants de l'atelier |
 | `somme-des-actions` | dans un tableau, le total d'un programme n'est pas la somme de ses actions (le texte du document) | 50 sur 50 (26 décembre 2026) : rangées coupées, montants collés, étiquettes interverties |
+| `caractere-prive` | sur le texte de tous les documents : un caractère de la zone d'usage privé (U+E000 à U+F8FF), qui ne dit aucun signe (le document) | exacte par construction |
+| `titre-ministre-colle` | sur le texte de tous les documents : un titre qui porte aussi « MINISTRE CONCERNÉ », qui s'écrit en deux titres (le document) | exacte par construction ; 15 sur 15 relus |
 
 Écarté : le contrôle des totaux de l'atelier, qui devine les termes d'un total d'après la mise en page. Sur tout
 le corpus, il trouve 10 698 écarts, mais sur 14 tirés au hasard, deux ou trois seulement sont des défauts : il additionne des pourcentages,
