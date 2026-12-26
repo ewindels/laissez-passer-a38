@@ -1,0 +1,18 @@
+cle: administration
+sens: l'administration publique qui reçoit la recette ou porte la dépense
+absent: toutes administrations (le produit total d'un impôt partagé)
+# Remplace part : la « part de l'État » d'un impôt est la recette de l'État.
+valeurs:
+  etat:
+    nom: État
+    motifs:
+    - \bpart (de l )?etat\b
+    - \betat\b
+  collectivites-locales:
+    nom: Collectivités locales
+    motifs:
+    - \btransferts? aux collectivites\b
+  securite-sociale:
+    nom: Sécurité sociale
+    motifs:
+    - \btransferts? a la securite sociale\b

@@ -1,0 +1,11 @@
+cle: statut
+sens: si la valeur est prévue ou constatée
+# Déduite de l'étape quand il y en a une. Ancienne clé nature, renommée : « nature » désigne déjà
+# la nature d'une dépense ou d'une recette (titre, comptes M57).
+valeurs:
+  prevision:
+    nom: Prévision
+  realisation:
+    nom: Réalisation
+  objectif:
+    nom: Objectif

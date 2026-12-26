@@ -1,4 +1,0 @@
-cle: action-rd
-sens: action du programme 200 qui porte un remboursement (code imprimé)
-ouvert: true
-forme: 20[01]-\d{2}

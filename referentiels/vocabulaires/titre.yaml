@@ -1,10 +1,15 @@
 cle: titre
-sens: titre de dépense (nature économique)
+sens: titre de la dépense, au sens de l'article 5 de la LOLF
+absent: tous titres
 valeurs:
+  t1:
+    nom: Dotations des pouvoirs publics
   t2:
     nom: Dépenses de personnel
   t3:
     nom: Dépenses de fonctionnement
+  t4:
+    nom: Charges de la dette de l'État
   t5:
     nom: Dépenses d'investissement
   t6:
@@ -13,5 +18,3 @@ valeurs:
     nom: Dépenses d'opérations financières
   hors-t2:
     nom: Autres titres que le titre 2
-  total:
-    nom: Tous titres

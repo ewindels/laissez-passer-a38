@@ -1,5 +1,10 @@
 cle: mission
 sens: mission budgétaire
+# Sur un programme, la mission est un rattachement : on la cherche, mais elle n'entre pas dans
+# l'identité du point, car 402 programmes ont changé de mission d'une édition à l'autre.
+rattachement-avec:
+- programme
+# Ids : ceux de referentiels/entites/nomenclature-budgetaire.json (mission:<slug>).
 valeurs:
   justice:
     nom: Justice

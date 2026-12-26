@@ -1,5 +1,14 @@
 cle: unite
-sens: l'unité de la valeur normalisée
+sens: l'unité de la valeur, après conversion (sans facteur d'échelle)
+# Toujours présente. La valeur est ramenée à l'unité de base : 1,2 Md€ s'écrit 1 200 000 000 euro.
+# L'échelle imprimée (k€, M€, Md€) reste dans le point (provenance).
 valeurs:
-  millions-euros:
-    nom: millions d'euros
+  euro:
+    nom: Euro
+  etpt:
+    nom: Équivalent temps plein travaillé
+  etp:
+    nom: Équivalent temps plein
+  pourcentage:
+    nom: Pourcentage
+    # la valeur est celle imprimée : 12,5 % s'écrit 12.5

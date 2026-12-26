@@ -1,0 +1,26 @@
+cle: etape
+sens: l'étape du cycle budgétaire à laquelle la valeur est arrêtée
+# « etape » plutôt que « phase », que referentiels/composants.json de l'atelier emploie déjà pour propose, vote, execute.
+absent: valeur hors cycle budgétaire (statistique, compte constaté)
+# Une valeur par texte ou par étape, pas plus. Le périmètre (y compris fonds de concours),
+# le scénario (tendanciel, hypothèse basse) et la méthode n'y vont pas : ce sont d'autres axes.
+valeurs:
+  plf:
+    nom: Projet de loi de finances
+    implique:
+      statut: prevision
+  lfi:
+    nom: Loi de finances initiale
+    implique:
+      statut: prevision
+  prevision-revisee:
+    nom: Prévision révisée
+    par-edition: true
+    implique:
+      statut: prevision
+  execution:
+    nom: Exécution
+    implique:
+      statut: realisation
+  # Pour ne pas bloquer les autres familles : plfr, lfr, plfss, lfss, execution-provisoire,
+  # cible (indicateurs, par-edition, statut objectif).

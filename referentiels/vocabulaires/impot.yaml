@@ -1,33 +1,45 @@
 cle: impot
-sens: l'impôt
+sens: l'impôt ou la taxe
+# Id = slug du nom canonique. Motifs ancrés au début du libellé : « Retenues à la source […] et de
+# l'impôt sur le revenu » (ligne 1401) n'est pas l'impôt sur le revenu.
 valeurs:
   impot-sur-le-revenu:
     nom: Impôt sur le revenu
     motifs:
-    - \bimpot (brut |net )?sur le revenu\b
-    - \bir\b
+    - ^impot (brut |net )?sur le revenu\b
+    - ^ir\b
   impot-sur-les-societes:
     nom: Impôt sur les sociétés
     motifs:
-    - \bimpot (brut |net )?sur les societes\b
-    - \bis\b
+    - ^impot (brut |net )?sur les societes\b
+    - ^is\b
   taxe-sur-la-valeur-ajoutee:
     nom: Taxe sur la valeur ajoutée
     motifs:
-    - \btaxe sur la valeur ajoutee\b
-    - \btva\b
-  accise-produits-energetiques:
-    nom: Accise sur les produits énergétiques (ex-TICPE)
+    - ^taxe sur la valeur ajoutee\b
+    - ^tva\b
+  accise-sur-les-energies:
+    nom: Accise sur les énergies
+    # l'ensemble des fractions ci-dessous ; nommée ainsi par le code des impositions sur les biens
+    # et services depuis 2022
     motifs:
-    - \bticpe\b
-    - \btaxe interieure de consommation sur les produits energetiques\b
-    - \baccise (brute |nette )?(totale )?sur les (produits energetiques|carburants)\b
-    - \baccise sur les produits energetiques\b
-  accise-electricite:
+    - ^accises? sur les energies\b
+  accise-sur-les-produits-energetiques:
+    nom: Accise sur les produits énergétiques
+    motifs:
+    - ^ticpe\b
+    - ^taxe interieure de consommation sur les produits energetiques\b
+    - ^accise (brute |nette )?(totale )?sur les (produits energetiques|carburants)\b
+  accise-sur-l-electricite:
     nom: Accise sur l'électricité
     motifs:
-    - \belectricite\b
-  accise-gaz-naturels:
+    - ^accise (brute |nette )?sur l electricite\b
+    - ^fraction percue sur l electricite\b
+    - ^electricite\b
+  accise-sur-les-gaz-naturels:
     nom: Accise sur les gaz naturels
     motifs:
-    - \bgaz\b
+    - ^accise (brute |nette )?sur les gaz naturels\b
+    - ^accise (brute |nette )?sur le gaz\b
+    - ^fraction percue sur les gaz naturels\b
+    - ^gaz\b

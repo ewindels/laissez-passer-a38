@@ -12,8 +12,9 @@ import yaml
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-CHAMPS_CLE = {"cle", "sens", "valeurs", "ouvert", "forme", "regles"}
-CHAMPS_VALEUR = {"nom", "motifs", "implique"}
+CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec"}
+CHAMPS_VALEUR = {"nom", "motifs", "implique", "par-edition"}
+CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque"}
 
 
 def lire(textes):
@@ -81,6 +82,8 @@ def forme(nom, v):
             or not r.get("pourquoi")
         ):
             es.append("une règle a un `motif` valide, un `implique` et un `pourquoi`")
+        elif set(r) - CHAMPS_REGLE:
+            es.append(f"règle {r['motif']} : champ inconnu : {', '.join(sorted(set(r) - CHAMPS_REGLE))}")
     return es
 
 
@@ -103,7 +106,9 @@ def impliques(v, vocs):
         (f"règle {r.get('motif')}", r.get("implique"))
         for r in v.get("regles", []) or []
     ]
-    es = []
+    es = [
+        f"rattachement-avec : aucune clé {c}" for c in v.get("rattachement-avec", []) or [] if c not in vocs
+    ]
     for qui, imp in sources:
         for cle, vid in (imp or {}).items():
             cible = vocs.get(cle)
