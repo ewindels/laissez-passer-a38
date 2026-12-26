@@ -2858,7 +2858,11 @@ Les opérations en compte de tiers correspondent aux flux financiers générés 
 <!-- tableau id=p089-t167 pages=89 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 217 1 217 | 1 217 1 217 |
+| Emplois rémunérés par l'opérateur : | 1 217 | 1 217 |
+| › – sous plafond | 1 217 | 1 217 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -4018,7 +4018,11 @@ Egalement, l’Anah voit le plafond de recettes issues de la mise aux enchères 
 <!-- tableau id=p126-t553 pages=126 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 207 207 | 232 232 |
+| Emplois rémunérés par l'opérateur : | 207 | 232 |
+| › – sous plafond | 207 | 232 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4159,7 +4163,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p130-t187 pages=130 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 136 136 | 136 136 |
+| Emplois rémunérés par l'opérateur : | 136 | 136 |
+| › – sous plafond | 136 | 136 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4273,7 +4281,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p133-t539 pages=133 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 28 28 | 29 29 |
+| Emplois rémunérés par l'opérateur : | 28 | 29 |
+| › – sous plafond | 28 | 29 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4357,7 +4369,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p136-t167 pages=136 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

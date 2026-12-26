@@ -3031,7 +3031,11 @@ La différence du montant de la subvention pour charges de service public entre 
 <!-- tableau id=p083-t552 pages=83 unite="(en ETPT)" -->
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 870,00 | 869,00 |
 | › – rémunérés par l'État par ce programme | 870,00 | 869,00 |
 | › – rémunérés par l'État par d’autres programmes |  |  |

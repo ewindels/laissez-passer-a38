@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-61518 anomalies dans 3132 documents.
+61315 anomalies dans 3127 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -22,7 +22,7 @@
 | `en-tete-repete` | 26037 | 2371 |
 | `hors-vocabulaire` | 505 | 27 |
 | `masse-salariale-en-texte` | 43 | 23 |
-| `montant-en-double` | 1369 | 640 |
+| `montant-en-double` | 1166 | 549 |
 | `nombres-isoles` | 9328 | 1382 |
 | `plusieurs-montants` | 4988 | 1194 |
 | `rangee-coupee` | 988 | 512 |

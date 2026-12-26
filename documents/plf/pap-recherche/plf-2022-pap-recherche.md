@@ -15717,7 +15717,11 @@ L'écart entre la subvention pour charges de service public inscrite dans le tab
 <!-- tableau id=p453-t167 pages=453 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

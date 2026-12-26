@@ -3305,7 +3305,11 @@ En 2022, le montant brut de subvention pour charges de service public prévu pou
 <!-- tableau id=p092-t167 pages=92 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 233 233 | 233 233 |
+| Emplois rémunérés par l'opérateur : | 233 | 233 |
+| › – sous plafond | 233 | 233 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3367,7 +3371,11 @@ Les crédits de transferts d'un montant de 86,1 M€ en AE et CP intègrent les
 <!-- tableau id=p093-t459 pages=93 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 41 41 | 41 41 |
+| Emplois rémunérés par l'opérateur : | 41 | 41 |
+| › – sous plafond | 41 | 41 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

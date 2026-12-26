@@ -2411,7 +2411,11 @@ Le PLF 2025 prévoit sur le programme 102 :
 <!-- tableau id=p070-t344 pages=70 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 142 1 142 | 1 142 1 142 |
+| Emplois rémunérés par l'opérateur : | 1 142 | 1 142 |
+| › – sous plafond | 1 142 | 1 142 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2586,7 +2590,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p074-t566 pages=74 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 35 35 | 35 35 |
+| Emplois rémunérés par l'opérateur : | 35 | 35 |
+| › – sous plafond | 35 | 35 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4558,7 +4566,11 @@ Les crédits renseignés sur la ligne « Transferts » en PLF 2025 sont chiffré
 <!-- tableau id=p131-t626 pages=131 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 5 487 5 487 | 5 355 5 355 |
+| Emplois rémunérés par l'opérateur : | 5 487 | 5 355 |
+| › – sous plafond | 5 487 | 5 355 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4616,7 +4628,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p133-t418 pages=133 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 72 72 | 72 72 |
+| Emplois rémunérés par l'opérateur : | 72 | 72 |
+| › – sous plafond | 72 | 72 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4686,7 +4702,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p135-t418 pages=135 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 91 91 | 91 91 |
+| Emplois rémunérés par l'opérateur : | 91 | 91 |
+| › – sous plafond | 91 | 91 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4750,7 +4770,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p137-t172 pages=137 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 11 11 | 11 11 |
+| Emplois rémunérés par l'opérateur : | 11 | 11 |
+| › – sous plafond | 11 | 11 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7867,7 +7891,11 @@ En dehors de la subvention pour charges de service public versée par le program
 <!-- tableau id=p227-t172 pages=227 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 342 8 342 | 8 273 8 273 |
+| Emplois rémunérés par l'opérateur : | 8 342 | 8 273 |
+| › – sous plafond | 8 342 | 8 273 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

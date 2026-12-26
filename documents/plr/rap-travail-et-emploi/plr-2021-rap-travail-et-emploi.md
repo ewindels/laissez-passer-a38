@@ -3096,7 +3096,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 053 1 053 | 1 090 1 090 | 1 065 1 065 |
+| Emplois rémunérés par l'opérateur : | 1 053 | 1 090 | 1 065 |
+| › – sous plafond | 1 053 | 1 090 | 1 065 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -6323,7 +6327,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 71 71 | 75 75 | 66 66 |
+| Emplois rémunérés par l'opérateur : | 71 | 75 | 66 |
+| › – sous plafond | 71 | 75 | 66 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -6500,7 +6508,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 69 69 | 74 74 | 74 74 |
+| Emplois rémunérés par l'opérateur : | 69 | 74 | 74 |
+| › – sous plafond | 69 | 74 | 74 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 

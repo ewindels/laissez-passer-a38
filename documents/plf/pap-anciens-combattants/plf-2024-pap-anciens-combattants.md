@@ -2347,7 +2347,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p061-t591 pages=61 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 16 16 | 16 16 |
+| Emplois rémunérés par l'opérateur : | 16 | 16 |
+| › – sous plafond | 16 | 16 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

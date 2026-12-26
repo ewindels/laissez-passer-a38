@@ -5,12 +5,5 @@
 {"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p181-t266", "plf-2025-pap-travail-et-emploi#p184-t148"]}
 {"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p182-t310", "plf-2025-pap-travail-et-emploi#p185-t136"]}
 {"controle": "en-tete-repete", "tableau": "p197-t119"}
-{"controle": "montant-en-double", "tableau": "p070-t344"}
-{"controle": "montant-en-double", "tableau": "p074-t566"}
-{"controle": "montant-en-double", "tableau": "p131-t626"}
-{"controle": "montant-en-double", "tableau": "p133-t418"}
-{"controle": "montant-en-double", "tableau": "p135-t418"}
-{"controle": "montant-en-double", "tableau": "p137-t172"}
-{"controle": "montant-en-double", "tableau": "p227-t172"}
 {"controle": "plusieurs-montants", "tableau": "p200-t413"}
 {"controle": "somme-des-actions", "tableau": "p184-t148"}

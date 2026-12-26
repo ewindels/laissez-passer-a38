@@ -3103,7 +3103,11 @@ Il est prévu en 2026 une contribution de la mission « Relance » d’environ 0
 <!-- tableau id=p087-t401 pages=87 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3153,7 +3157,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p089-t172 pages=89 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 106 106 | 106 106 |
+| Emplois rémunérés par l'opérateur : | 106 | 106 |
+| › – sous plafond | 106 | 106 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6106,7 +6114,11 @@ Par ailleurs l’établissement perçoit une contribution annuelle à son foncti
 <!-- tableau id=p178-t502 pages=178 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 9 9 | 8 8 |
+| Emplois rémunérés par l'opérateur : | 9 | 8 |
+| › – sous plafond | 9 | 8 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -10043,7 +10055,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p295-t303 pages=295 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 22 | 22 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

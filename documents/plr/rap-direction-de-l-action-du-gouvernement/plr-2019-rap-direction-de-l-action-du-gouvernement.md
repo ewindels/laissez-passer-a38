@@ -4038,7 +4038,11 @@ CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 347 347 | 405 405 | 341 341 |
+| Emplois rémunérés par l'opérateur : | 347 | 405 | 341 |
+| › – sous plafond | 347 | 405 | 341 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -4260,7 +4264,11 @@ CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 84 84 | 92 92 | 84 84 |
+| Emplois rémunérés par l'opérateur : | 84 | 92 | 84 |
+| › – sous plafond | 84 | 92 | 84 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 

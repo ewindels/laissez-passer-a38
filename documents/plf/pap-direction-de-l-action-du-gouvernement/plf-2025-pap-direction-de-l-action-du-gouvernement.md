@@ -3573,7 +3573,11 @@ L’écart constaté avec le montant du « Financement de l’actif par l’Éta
 <!-- tableau id=p099-t252 pages=99 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 363 363 | 363 363 |
+| Emplois rémunérés par l'opérateur : | 363 | 363 |
+| › – sous plafond | 363 | 363 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 5 | 3 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 5 | 3 |

@@ -3924,7 +3924,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 285 285 | 287 287 |
+| Emplois rémunérés par l'opérateur : | 285 | 287 |
+| › – sous plafond | 285 | 287 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4046,7 +4050,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 136 136 | 133 133 |
+| Emplois rémunérés par l'opérateur : | 136 | 133 |
+| › – sous plafond | 136 | 133 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4157,7 +4165,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 29 29 | 29 29 |
+| Emplois rémunérés par l'opérateur : | 29 | 29 |
+| › – sous plafond | 29 | 29 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4219,7 +4231,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

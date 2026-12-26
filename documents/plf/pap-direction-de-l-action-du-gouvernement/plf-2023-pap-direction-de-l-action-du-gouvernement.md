@@ -3410,7 +3410,11 @@ La grande chancellerie, qui dispose d’un bureau des bâtiments, des jardins et
 <!-- tableau id=p093-t167 pages=93 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 405 405 | 377 377 |
+| Emplois rémunérés par l'opérateur : | 405 | 377 |
+| › – sous plafond | 405 | 377 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 5 | 5 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 5 | 5 |

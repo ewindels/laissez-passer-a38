@@ -3274,7 +3274,11 @@ La subvention pour charges d’investissement (285 k€ en AE=CP) est en recond
 <!-- tableau id=p088-t278 pages=88 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 250 250 | 250 250 |
+| Emplois rémunérés par l'opérateur : | 250 | 250 |
+| › – sous plafond | 250 | 250 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6096,7 +6100,11 @@ Les subventions pour charges d’investissement sont quant à elles reconduites 
 <!-- tableau id=p168-t596 pages=168 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 47 47 | 47 47 |
+| Emplois rémunérés par l'opérateur : | 47 | 47 |
+| › – sous plafond | 47 | 47 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6376,7 +6384,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 556�
 <!-- tableau id=p176-t167 pages=176 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 399 399 | 399 399 |
+| Emplois rémunérés par l'opérateur : | 399 | 399 |
+| › – sous plafond | 399 | 399 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6576,7 +6588,11 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 <!-- tableau id=p181-t441 pages=181 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 481 481 | 489 489 |
+| Emplois rémunérés par l'opérateur : | 481 | 489 |
+| › – sous plafond | 481 | 489 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6640,7 +6656,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 5 0
 <!-- tableau id=p183-t304 pages=183 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 206 206 | 206 206 |
+| Emplois rémunérés par l'opérateur : | 206 | 206 |
+| › – sous plafond | 206 | 206 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6726,7 +6746,11 @@ La subvention pour charges d’investissement s’élève quant à elle à 2 41
 <!-- tableau id=p185-t370 pages=185 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 10 10 | 348 348 |
+| Emplois rémunérés par l'opérateur : | 10 | 348 |
+| › – sous plafond | 10 | 348 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 338 |  |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 338 |  |
@@ -6797,7 +6821,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 400�
 <!-- tableau id=p187-t278 pages=187 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 92 92 | 92 92 |
+| Emplois rémunérés par l'opérateur : | 92 | 92 |
+| › – sous plafond | 92 | 92 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -9448,7 +9476,11 @@ La subvention pour charges d’investissement augmente de 1 M€ en PLF 2023 po
 <!-- tableau id=p261-t631 pages=261 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 808 808 | 791 791 |
+| Emplois rémunérés par l'opérateur : | 808 | 791 |
+| › – sous plafond | 808 | 791 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 1 878 | 1 894 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 1 878 | 1 894 |
@@ -9539,7 +9571,11 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 <!-- tableau id=p263-t637 pages=263 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 101 101 | 102 102 |
+| Emplois rémunérés par l'opérateur : | 101 | 102 |
+| › – sous plafond | 101 | 102 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 265 | 265 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 265 | 265 |
@@ -9825,7 +9861,11 @@ Ses subventions de fonctionnement et d’investissement sont versées par le Cen
 <!-- tableau id=p271-t190 pages=271 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 62 62 | 62 62 |
+| Emplois rémunérés par l'opérateur : | 62 | 62 |
+| › – sous plafond | 62 | 62 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -9903,7 +9943,11 @@ La subvention pour charges d’investissement (98 k€ en AE=CP) est en recondu
 <!-- tableau id=p273-t306 pages=273 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 67 67 | 67 67 |
+| Emplois rémunérés par l'opérateur : | 67 | 67 |
+| › – sous plafond | 67 | 67 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -9979,7 +10023,11 @@ Par ailleurs, un mouvement de sincérisation d’imputation entre la subvention 
 <!-- tableau id=p275-t484 pages=275 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 034 1 034 | 1 034 1 034 |
+| Emplois rémunérés par l'opérateur : | 1 034 | 1 034 |
+| › – sous plafond | 1 034 | 1 034 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

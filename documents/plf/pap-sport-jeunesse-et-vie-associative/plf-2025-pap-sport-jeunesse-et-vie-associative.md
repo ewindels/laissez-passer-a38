@@ -2140,7 +2140,11 @@ Le montant des taxes affectées perçues par l’ANS, est fixé à 160,1 M€ av
 <!-- tableau id=p066-t172 pages=66 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 71 71 | 71 71 |
+| Emplois rémunérés par l'opérateur : | 71 | 71 |
+| › – sous plafond | 71 | 71 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4201,7 +4205,11 @@ Le montant de crédits de paiement du PLF 25 est agrémenté de 9 M€ de subven
 <!-- tableau id=p132-t172 pages=132 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 114 114 | 33 33 |
+| Emplois rémunérés par l'opérateur : | 114 | 33 |
+| › – sous plafond | 114 | 33 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

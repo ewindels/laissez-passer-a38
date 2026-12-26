@@ -5570,7 +5570,11 @@ La prévision 2024 de la SCSP (36,6 M€) augmente de 0,7 M€ par rapport à 
 <!-- tableau id=p151-t185 pages=151 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 267 267 | 270 270 |
+| Emplois rémunérés par l'opérateur : | 267 | 270 |
+| › – sous plafond | 267 | 270 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -11326,7 +11330,11 @@ L’AGRASC voit sa dotation 2024 revue à la hausse de 1,1 M€ pour être port
 <!-- tableau id=p295-t457 pages=295 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 69 69 | 69 69 |
+| Emplois rémunérés par l'opérateur : | 69 | 69 |
+| › – sous plafond | 69 | 69 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

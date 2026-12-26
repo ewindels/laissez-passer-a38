@@ -2753,7 +2753,11 @@ Deux subventions pour charges de service public sont versées annuellement à l�
 <!-- tableau id=p086-t172 pages=86 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 433 1 433 | 1 423 1 423 |
+| Emplois rémunérés par l'opérateur : | 1 433 | 1 423 |
+| › – sous plafond | 1 433 | 1 423 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

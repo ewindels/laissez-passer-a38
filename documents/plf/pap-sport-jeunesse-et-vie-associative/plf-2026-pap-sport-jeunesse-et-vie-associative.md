@@ -2087,7 +2087,11 @@ Le montant des taxes affectées perçues par l’ANS est fixé à 240,1 M€ ava
 <!-- tableau id=p066-t172 pages=66 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 71 71 | 67 67 |
+| Emplois rémunérés par l'opérateur : | 71 | 67 |
+| › – sous plafond | 71 | 67 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3938,7 +3942,11 @@ Le montant de la subvention pour charges de service public (SCSP) prévu en 2026
 <!-- tableau id=p124-t172 pages=124 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  | 51 51 |
+| Emplois rémunérés par l'opérateur : |  | 51 |
+| › – sous plafond |  | 51 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -3712,7 +3712,11 @@ La subvention pour charges d’investissement constitue une ressource minimale p
 <!-- tableau id=p098-t319 pages=98 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 377 377 | 377 377 |
+| Emplois rémunérés par l'opérateur : | 377 | 377 |
+| › – sous plafond | 377 | 377 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 5 | 5 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 5 | 5 |

@@ -1891,7 +1891,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 812 812 | 1 005 1 005 | 911 911 |
+| Emplois rémunérés par l'opérateur : | 812 | 1 005 | 911 |
+| › – sous plafond | 812 | 1 005 | 911 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : |  | 16 | 15 |
 | › – rémunérés par l'État par ce programme |  |  |  |
 | › – rémunérés par l'État par d'autres programmes |  | 16 | 15 |
@@ -3263,7 +3267,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 134 1 134 | 1 168 1 168 | 1 144 1 144 |
+| Emplois rémunérés par l'opérateur : | 1 134 | 1 168 | 1 144 |
+| › – sous plafond | 1 134 | 1 168 | 1 144 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 

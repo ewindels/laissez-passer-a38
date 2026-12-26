@@ -2500,7 +2500,11 @@ Enfin, pour la construction d’un nouveau site de conservation pour pallier la 
 <!-- tableau id=p084-t613 pages=84 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 2 212 2 212 | 2 212 2 212 |
+| Emplois rémunérés par l'opérateur : | 2 212 | 2 212 |
+| › – sous plafond | 2 212 | 2 212 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2640,7 +2644,11 @@ La Cinémathèque française ne perçoit pas de subvention pour charges de servi
 <!-- tableau id=p088-t505 pages=88 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 213 213 | 213 213 |
+| Emplois rémunérés par l'opérateur : | 213 | 213 |
+| › – sous plafond | 213 | 213 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2702,7 +2710,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p091-t167 pages=91 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 460 460 | 460 460 |
+| Emplois rémunérés par l'opérateur : | 460 | 460 |
+| › – sous plafond | 460 | 460 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2862,7 +2874,11 @@ La perte très importante prévue en 2022 de même que la forte diminution de la
 <!-- tableau id=p095-t505 pages=95 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 111 111 | 111 111 |
+| Emplois rémunérés par l'opérateur : | 111 | 111 |
+| › – sous plafond | 111 | 111 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

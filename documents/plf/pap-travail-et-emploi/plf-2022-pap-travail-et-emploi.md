@@ -2584,7 +2584,11 @@ Le PLF 2022 prévoit une subvention pour charge de service public (SCSP) de 62,4
 <!-- tableau id=p072-t167 pages=72 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 090 1 090 | 1 090 1 090 |
+| Emplois rémunérés par l'opérateur : | 1 090 | 1 090 |
+| › – sous plafond | 1 090 | 1 090 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4790,7 +4794,11 @@ Les transferts prévus en 2022 correspondent à des actions de formation financ�
 <!-- tableau id=p130-t167 pages=130 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 5 742 5 742 | 5 548 5 548 |
+| Emplois rémunérés par l'opérateur : | 5 742 | 5 548 |
+| › – sous plafond | 5 742 | 5 548 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4834,7 +4842,11 @@ La subvention pour charges de service public de l’État à Centre INFFO s’é
 <!-- tableau id=p131-t252 pages=131 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 75 75 | 72 72 |
+| Emplois rémunérés par l'opérateur : | 75 | 72 |
+| › – sous plafond | 75 | 72 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4915,7 +4927,11 @@ Le programme 103 ne prévoit pas de financement de l'État à l'opérateur en 20
 <!-- tableau id=p133-t423 pages=133 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 74 74 | 86 86 |
+| Emplois rémunérés par l'opérateur : | 74 | 86 |
+| › – sous plafond | 74 | 86 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

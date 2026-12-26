@@ -11813,7 +11813,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2021 (1) | Prévision 2022 (2) | Réalisation 2022 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 207 207 | 206 206 | 206 206 |
+| Emplois rémunérés par l'opérateur : | 207 | 206 | 206 |
+| › – sous plafond | 207 | 206 | 206 |
+| › – hors plafond |  |  |  |
+| › dont contrats aidés |  |  |  |
+| › dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -17458,7 +17462,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2021 (1) | Prévision 2022 (2) | Réalisation 2022 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 832 832 | 808 808 | 805 805 |
+| Emplois rémunérés par l'opérateur : | 832 | 808 | 805 |
+| › – sous plafond | 832 | 808 | 805 |
+| › – hors plafond |  |  |  |
+| › dont contrats aidés |  |  |  |
+| › dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : | 1 795 | 1 878 | 1 812 |
 | › – rémunérés par l'État par d'autres programmes | 1 795 | 1 878 | 1 812 |
 | – rémunérés par d'autres collectivités ou organismes |  |  |  |

@@ -2661,7 +2661,11 @@ La Cinémathèque française ne perçoit pas de subvention pour charges de servi
 <!-- tableau id=p089-t240 pages=89 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 213 213 | 213 213 |
+| Emplois rémunérés par l'opérateur : | 213 | 213 |
+| › – sous plafond | 213 | 213 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

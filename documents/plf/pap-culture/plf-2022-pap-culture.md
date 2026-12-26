@@ -2839,7 +2839,11 @@ En PLF 2022, la subvention pour charges de service public (22 659 k€) et la d
 <!-- tableau id=p083-t603 pages=83 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 250 250 | 250 250 |
+| Emplois rémunérés par l'opérateur : | 250 | 250 |
+| › – sous plafond | 250 | 250 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5462,7 +5466,11 @@ Les crédits budgétaires du programme 361 « Transmission des savoirs et démoc
 <!-- tableau id=p163-t167 pages=163 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 47 47 | 47 47 |
+| Emplois rémunérés par l'opérateur : | 47 | 47 |
+| › – sous plafond | 47 | 47 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5563,7 +5571,11 @@ Le montant de la subvention pour charges de service public est reconduit au PLF 
 <!-- tableau id=p166-t167 pages=166 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 481 481 | 481 481 |
+| Emplois rémunérés par l'opérateur : | 481 | 481 |
+| › – sous plafond | 481 | 481 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5660,7 +5672,11 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 25 40
 <!-- tableau id=p169-t167 pages=169 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 399 399 | 399 399 |
+| Emplois rémunérés par l'opérateur : | 399 | 399 |
+| › – sous plafond | 399 | 399 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5761,7 +5777,11 @@ La subvention pour charges de service public est reconduite au PLF 2022. Elle s�
 <!-- tableau id=p172-t167 pages=172 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 206 206 | 206 206 |
+| Emplois rémunérés par l'opérateur : | 206 | 206 |
+| › – sous plafond | 206 | 206 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5903,7 +5923,11 @@ Au PLF 2022, la subvention pour charges de service public s’établit à 12 410
 <!-- tableau id=p175-t575 pages=175 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 92 92 | 92 92 |
+| Emplois rémunérés par l'opérateur : | 92 | 92 |
+| › – sous plafond | 92 | 92 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -8568,7 +8592,11 @@ La subvention pour charges de service public intègre une subvention au titre de
 <!-- tableau id=p251-t167 pages=251 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 837 837 | 808 808 |
+| Emplois rémunérés par l'opérateur : | 837 | 808 |
+| › – sous plafond | 837 | 808 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 1 844 | 1 873 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 1 844 | 1 873 |
@@ -8619,7 +8647,11 @@ La dotation en fonds propres relative aux investissements est quant à elle main
 <!-- tableau id=p252-t226 pages=252 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 95 95 | 101 101 |
+| Emplois rémunérés par l'opérateur : | 95 | 101 |
+| › – sous plafond | 95 | 101 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 271 | 265 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 271 | 265 |
@@ -8821,7 +8853,11 @@ L’ENSMIS ne perçoit pas de subvention pour charges de service public.Ses subv
 <!-- tableau id=p257-t167 pages=257 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 62 62 | 62 62 |
+| Emplois rémunérés par l'opérateur : | 62 | 62 |
+| › – sous plafond | 62 | 62 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -8946,7 +8982,11 @@ En PLF 2022, la subvention d’investissement courant de l’opérateur Universc
 <!-- tableau id=p260-t517 pages=260 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 034 1 034 | 1 034 1 034 |
+| Emplois rémunérés par l'opérateur : | 1 034 | 1 034 |
+| › – sous plafond | 1 034 | 1 034 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

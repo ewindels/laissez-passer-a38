@@ -2840,7 +2840,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 283 283 | 283 283 |
+| Emplois rémunérés par l'opérateur : | 283 | 283 |
+| › – sous plafond | 283 | 283 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 1 298 | 1 317 |
 | › – rémunérés par l'État par ce programme | 1 298 | 1 317 |
 | › – rémunérés par l'État par d’autres programmes |  |  |
@@ -4974,7 +4978,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 275 275 | 275 275 |
+| Emplois rémunérés par l'opérateur : | 275 | 275 |
+| › – sous plafond | 275 | 275 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

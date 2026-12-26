@@ -3603,7 +3603,11 @@ L'AFITF n'est pas financée par une subvention de l'Etat mais par une taxe affec
 <!-- tableau id=p101-t379 pages=101 unite="(en ETPT)" -->
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -12352,7 +12356,11 @@ La subvention est inscrite TTC dans le tableau de financement de l’État, alor
 <!-- tableau id=p348-t167 pages=348 unite="(en ETPT)" -->
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 24,00 | 24,00 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

@@ -3909,7 +3909,11 @@ La situation tout à fait particulière de l’année 2020 avec les impacts de l
 <!-- tableau id=p105-t497 pages=105 unite="(en ETPT)" -->
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -12129,7 +12133,11 @@ L'écart entre les montants de subvention pour charges de service public (SCSP) 
 <!-- tableau id=p336-t226 pages=336 unite="(en ETPT)" -->
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 24 | 23 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

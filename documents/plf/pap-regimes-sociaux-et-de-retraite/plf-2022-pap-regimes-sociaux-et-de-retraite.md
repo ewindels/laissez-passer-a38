@@ -1733,7 +1733,11 @@ Le montant de la SCSP de l’ENIM a évolué entre PLF et la LFI 2021. Au titre 
 <!-- tableau id=p056-t167 pages=56 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 293 293 | 293 293 |
+| Emplois rémunérés par l'opérateur : | 293 | 293 |
+| › – sous plafond | 293 | 293 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

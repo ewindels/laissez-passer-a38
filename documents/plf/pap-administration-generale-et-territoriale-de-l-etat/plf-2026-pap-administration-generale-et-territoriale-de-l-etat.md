@@ -5092,7 +5092,11 @@ Le montant global de la dotation au CNAPS reste ainsi stable pour 2026. Le besoi
 <!-- tableau id=p140-t172 pages=140 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 217 217 | 217 217 |
+| Emplois rémunérés par l'opérateur : | 217 | 217 |
+| › – sous plafond | 217 | 217 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -4001,7 +4001,11 @@ L'écart en matière de transferts entre le tableau de financement de l'État a
 <!-- tableau id=p106-t357 pages=106 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 106 106 | 106 106 |
+| Emplois rémunérés par l'opérateur : | 106 | 106 |
+| › – sous plafond | 106 | 106 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4177,7 +4181,11 @@ La SGP a reçu 1,23 M€ de subventions (financement fléché de l’État) au t
 <!-- tableau id=p110-t167 pages=110 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 875 875 | 1 025 1 025 |
+| Emplois rémunérés par l'opérateur : | 875 | 1 025 |
+| › – sous plafond | 875 | 1 025 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7626,7 +7634,11 @@ Par ailleurs l'établissement perçoit une contribution annuelle à son fonction
 <!-- tableau id=p215-t167 pages=215 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 8 | 8 8 |
+| Emplois rémunérés par l'opérateur : | 8 | 8 |
+| › – sous plafond | 8 | 8 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -12505,7 +12517,11 @@ L'écart entre la SCSP inscrite en LFI 2021 et le BI 2021 s'explique notamment p
 <!-- tableau id=p348-t167 pages=348 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 23 | 22 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

@@ -2732,7 +2732,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p076-t172 pages=76 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 283 283 | 283 283 |
+| Emplois rémunérés par l'opérateur : | 283 | 283 |
+| › – sous plafond | 283 | 283 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 1 009 | 1 298 |
 | › – rémunérés par l'État par ce programme | 1 009 | 1 298 |
 | › – rémunérés par l'État par d’autres programmes |  |  |
@@ -4924,7 +4928,11 @@ La subvention pour charges de service public couvre les dépenses de fonctionnem
 <!-- tableau id=p136-t557 pages=136 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 275 275 | 275 275 |
+| Emplois rémunérés par l'opérateur : | 275 | 275 |
+| › – sous plafond | 275 | 275 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -9847,7 +9855,11 @@ L’AGRASC voit ses dotations 2025 maintenue à un niveau identique à celui de 
 <!-- tableau id=p272-t391 pages=272 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 69 69 | 69 69 |
+| Emplois rémunérés par l'opérateur : | 69 | 69 |
+| › – sous plafond | 69 | 69 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

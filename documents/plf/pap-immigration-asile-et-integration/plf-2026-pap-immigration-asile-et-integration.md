@@ -1795,7 +1795,11 @@ Pour 2026, la dotation programmée en PLF s’élève à 122 994 945 €. La dot
 <!-- tableau id=p057-t264 pages=57 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 065 1 065 | 1 113 1 113 |
+| Emplois rémunérés par l'opérateur : | 1 065 | 1 113 |
+| › – sous plafond | 1 065 | 1 113 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2655,7 +2659,11 @@ Les crédits de transfert du programme 303 (294 M€) sont comptabilisés en op�
 <!-- tableau id=p087-t172 pages=87 unite="(en ETPT)" -->
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 193 1 193 | 1 195 1 195 |
+| Emplois rémunérés par l'opérateur : | 1 193 | 1 195 |
+| › – sous plafond | 1 193 | 1 195 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

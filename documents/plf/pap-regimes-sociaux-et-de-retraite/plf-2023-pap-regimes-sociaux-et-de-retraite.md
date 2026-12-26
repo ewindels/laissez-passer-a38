@@ -1777,7 +1777,11 @@ Ainsi, les crédits perçus par l’Énim via le programme 197 d’un montant de
 <!-- tableau id=p053-t521 pages=53 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 293 293 | 290 290 |
+| Emplois rémunérés par l'opérateur : | 293 | 290 |
+| › – sous plafond | 293 | 290 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -2431,7 +2431,11 @@ Le PLF 2022 prévoit un plafonnement de ces redevances affectées à l'INPI à h
 <!-- tableau id=p075-t167 pages=75 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 735 735 | 749 749 |
+| Emplois rémunérés par l'opérateur : | 735 | 749 |
+| › – sous plafond | 735 | 749 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2535,7 +2539,11 @@ Enfin, au titre des autres financements de l'État, Business France bénéficie 
 <!-- tableau id=p078-t167 pages=78 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 503 1 503 | 1 483 1 483 |
+| Emplois rémunérés par l'opérateur : | 1 503 | 1 483 |
+| › – sous plafond | 1 503 | 1 483 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

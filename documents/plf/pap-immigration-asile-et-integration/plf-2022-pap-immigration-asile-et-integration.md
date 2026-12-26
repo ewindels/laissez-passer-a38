@@ -2755,7 +2755,11 @@ Le tableau de financement au titre de l’année 2021 et le BI 2021 présentent 
 <!-- tableau id=p083-t530 pages=83 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 168 1 168 | 1 187 1 187 |
+| Emplois rémunérés par l'opérateur : | 1 168 | 1 187 |
+| › – sous plafond | 1 168 | 1 187 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
