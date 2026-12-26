@@ -1493,7 +1493,8 @@ ARTE France
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 280 011 969 280 011 969 | 280 011 969 280 011 969 |
+| Dépenses d'opérations financières | 280 011 969 | 280 011 969 |
+| › Prêts et avances | 280 011 969 | 280 011 969 |
 | Total | 280 011 969 | 280 011 969 |
 <!-- /tableau -->
 
@@ -2099,7 +2100,8 @@ Radio France
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 625 112 736 625 112 736 | 625 112 736 625 112 736 |
+| Dépenses d'opérations financières | 625 112 736 | 625 112 736 |
+| › Prêts et avances | 625 112 736 | 625 112 736 |
 | Total | 625 112 736 | 625 112 736 |
 <!-- /tableau -->
 
@@ -2850,7 +2852,8 @@ France Médias Monde Compte de résultat analytique (base PLF 2017)
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 256 811 872 256 811 872 | 256 811 872 256 811 872 |
+| Dépenses d'opérations financières | 256 811 872 | 256 811 872 |
+| › Prêts et avances | 256 811 872 | 256 811 872 |
 | Total | 256 811 872 | 256 811 872 |
 <!-- /tableau -->
 

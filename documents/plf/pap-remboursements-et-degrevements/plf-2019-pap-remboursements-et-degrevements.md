@@ -1305,7 +1305,8 @@ Cette action concerne les trois taxes locales (CET, TH, et TF), le mode actuel d
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 513 000 000 513 000 000 | 513 000 000 513 000 000 |
+| Dépenses d'intervention | 513 000 000 | 513 000 000 |
+| › Transferts aux collectivités territoriales | 513 000 000 | 513 000 000 |
 | Total | 513 000 000 | 513 000 000 |
 <!-- /tableau -->
 

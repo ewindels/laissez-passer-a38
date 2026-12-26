@@ -1874,7 +1874,8 @@ Contribution à l'équipement des collectivités territoriales pour l'améliorat
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 664 790 165 664 790 165 | 664 790 165 664 790 165 |
+| Dépenses d'intervention | 664 790 165 | 664 790 165 |
+| › Transferts aux collectivités territoriales | 664 790 165 | 664 790 165 |
 | Total | 664 790 165 | 664 790 165 |
 <!-- /tableau -->
 
@@ -2072,6 +2073,7 @@ La prévision de recettes 2017 a été effectuée sur la base des données connu
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 438 776 184 438 776 184 | 438 776 184 438 776 184 |
+| Dépenses de fonctionnement | 438 776 184 | 438 776 184 |
+| › Dépenses de fonctionnement autres que celles de personnel | 438 776 184 | 438 776 184 |
 | Total | 438 776 184 | 438 776 184 |
 <!-- /tableau -->

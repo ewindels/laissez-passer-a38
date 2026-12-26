@@ -1244,7 +1244,8 @@ Afin d’ajuster la couverture financière entre fonds publics et privés tout e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 668 261 317 668 261 317 | 668 261 317 668 261 317 |
+| Dépenses d'intervention | 668 261 317 | 668 261 317 |
+| › Transferts aux autres collectivités | 668 261 317 | 668 261 317 |
 | Total | 668 261 317 | 668 261 317 |
 <!-- /tableau -->
 
@@ -4305,7 +4306,8 @@ Cette action recouvre la subvention pour charges de service public versée aux a
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 591 028 018 591 028 018 | 591 028 018 591 028 018 |
+| Dépenses de fonctionnement | 591 028 018 | 591 028 018 |
+| › Subventions pour charges de service public | 591 028 018 | 591 028 018 |
 | Total | 591 028 018 | 591 028 018 |
 <!-- /tableau -->
 

@@ -8420,7 +8420,8 @@ Le Cérema est un établissement public à caractère administratif créé le 1 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 213 193 528 213 193 528 | 213 193 528 213 193 528 |
+| Dépenses de fonctionnement | 213 193 528 | 213 193 528 |
+| › Subventions pour charges de service public | 213 193 528 | 213 193 528 |
 | Total | 213 193 528 | 213 193 528 |
 <!-- /tableau -->
 
@@ -8629,7 +8630,8 @@ Actuellement, les principaux axes de recherche menés par Météo-France sont le
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 195 241 019 195 241 019 | 195 241 019 195 241 019 |
+| Dépenses de fonctionnement | 195 241 019 | 195 241 019 |
+| › Subventions pour charges de service public | 195 241 019 | 195 241 019 |
 | Total | 195 241 019 | 195 241 019 |
 <!-- /tableau -->
 
@@ -14066,7 +14068,8 @@ Le soutien transitoire aux installations de cogénération, évalué à 60 M€,
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 565 600 000 565 600 000 | 565 600 000 565 600 000 |
+| Dépenses d'intervention | 565 600 000 | 565 600 000 |
+| › Transferts aux entreprises | 565 600 000 | 565 600 000 |
 | Total | 565 600 000 | 565 600 000 |
 <!-- /tableau -->
 

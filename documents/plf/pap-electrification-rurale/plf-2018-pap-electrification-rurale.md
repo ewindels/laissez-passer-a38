@@ -520,7 +520,8 @@ Les aides relevant de cette action visent à l’amélioration de la qualité de
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 164 200 000 164 200 000 | 164 200 000 164 200 000 |
+| Dépenses d'intervention | 164 200 000 | 164 200 000 |
+| › Transferts aux autres collectivités | 164 200 000 | 164 200 000 |
 | Total | 164 200 000 | 164 200 000 |
 <!-- /tableau -->
 

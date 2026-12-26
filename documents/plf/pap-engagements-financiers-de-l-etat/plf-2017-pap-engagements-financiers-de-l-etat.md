@@ -1060,7 +1060,8 @@ Pour 2016 les montants seront revus lors du collectif de fin d’année. Les op�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dettes Charges financières diverses | 948 000 000 948 000 000 | 948 000 000 948 000 000 |
+| Dettes | 948 000 000 | 948 000 000 |
+| › Charges financières diverses | 948 000 000 | 948 000 000 |
 | Total | 948 000 000 | 948 000 000 |
 <!-- /tableau -->
 

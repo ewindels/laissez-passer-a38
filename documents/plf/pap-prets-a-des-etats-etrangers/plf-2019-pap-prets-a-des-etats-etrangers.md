@@ -783,7 +783,8 @@ Les prévisions de dépenses sont établies à partir des hypothèses de traitem
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 245 350 000 245 350 000 | 245 350 000 245 350 000 |
+| Dépenses d'opérations financières | 245 350 000 | 245 350 000 |
+| › Prêts et avances | 245 350 000 | 245 350 000 |
 | Total | 245 350 000 | 245 350 000 |
 <!-- /tableau -->
 

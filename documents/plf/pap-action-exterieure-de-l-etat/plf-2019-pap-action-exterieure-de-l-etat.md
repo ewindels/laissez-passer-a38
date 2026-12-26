@@ -1816,7 +1816,8 @@ Les taux de change retenus pour l’élaboration du PLF 2019 sont les suivants :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 682 841 551 682 841 551 | 683 841 551 683 841 551 |
+| Dépenses d'intervention | 682 841 551 | 683 841 551 |
+| › Transferts aux ménages | 682 841 551 | 683 841 551 |
 | Total | 682 841 551 | 683 841 551 |
 <!-- /tableau -->
 
@@ -4098,7 +4099,8 @@ Une présentation complète de l'opérateur est réalisée dans la partie « op�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 384 006 841 384 006 841 | 384 006 841 384 006 841 |
+| Dépenses de fonctionnement | 384 006 841 | 384 006 841 |
+| › Subventions pour charges de service public | 384 006 841 | 384 006 841 |
 | Total | 384 006 841 | 384 006 841 |
 <!-- /tableau -->
 
@@ -5441,7 +5443,8 @@ L’action 2 « Accès des élèves français au réseau de l’Agence pour l’
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 105 300 000 105 300 000 | 105 300 000 105 300 000 |
+| Dépenses d'intervention | 105 300 000 | 105 300 000 |
+| › Transferts aux ménages | 105 300 000 | 105 300 000 |
 | Total | 105 300 000 | 105 300 000 |
 <!-- /tableau -->
 

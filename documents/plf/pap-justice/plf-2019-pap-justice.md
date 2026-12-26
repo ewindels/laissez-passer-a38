@@ -2719,7 +2719,8 @@ Les crédits hors titre 2 ne comprennent que les frais de justice. Les frais de 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 446 875 995 446 875 995 | 446 875 993 446 875 993 |
+| Dépenses de fonctionnement | 446 875 995 | 446 875 993 |
+| › Dépenses de fonctionnement autres que celles de personnel | 446 875 995 | 446 875 993 |
 | Total | 446 875 995 | 446 875 993 |
 <!-- /tableau -->
 
@@ -4515,8 +4516,10 @@ La répartition par brique au sein de cette action est la suivante :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 224 380 000 224 380 000 | 231 680 000 231 680 000 |
-| Dépenses d'investissement Dépenses pour immobilisations corporelles de l’État | 116 500 000 116 500 000 | 308 227 751 308 227 751 |
+| Dépenses de fonctionnement | 224 380 000 | 231 680 000 |
+| › Dépenses de fonctionnement autres que celles de personnel | 224 380 000 | 231 680 000 |
+| Dépenses d'investissement | 116 500 000 | 308 227 751 |
+| › Dépenses pour immobilisations corporelles de l’État | 116 500 000 | 308 227 751 |
 | Total | 340 880 000 | 539 907 751 |
 <!-- /tableau -->
 

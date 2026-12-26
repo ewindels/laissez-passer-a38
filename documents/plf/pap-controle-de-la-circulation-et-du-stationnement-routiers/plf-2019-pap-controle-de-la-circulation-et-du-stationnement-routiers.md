@@ -1689,7 +1689,8 @@ Contribution à l'équipement des collectivités territoriales pour l'améliorat
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 478 065 823 478 065 823 | 478 065 823 478 065 823 |
+| Dépenses d'intervention | 478 065 823 | 478 065 823 |
+| › Transferts aux collectivités territoriales | 478 065 823 | 478 065 823 |
 | Total | 478 065 823 | 478 065 823 |
 <!-- /tableau -->
 
@@ -1887,7 +1888,8 @@ Désendettement de l'État
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 452 435 730 452 435 730 | 452 435 730 452 435 730 |
+| Dépenses de fonctionnement | 452 435 730 | 452 435 730 |
+| › Dépenses de fonctionnement autres que celles de personnel | 452 435 730 | 452 435 730 |
 | Total | 452 435 730 | 452 435 730 |
 <!-- /tableau -->
 

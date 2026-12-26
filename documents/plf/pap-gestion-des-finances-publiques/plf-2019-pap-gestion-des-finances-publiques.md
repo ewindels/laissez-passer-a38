@@ -6549,7 +6549,8 @@ Cette nouvelle action regroupe l’ensemble des crédits d’intervention versé
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 111 087 809 111 087 809 | 111 087 809 111 087 809 |
+| Dépenses d'intervention | 111 087 809 | 111 087 809 |
+| › Transferts aux entreprises | 111 087 809 | 111 087 809 |
 | Total | 111 087 809 | 111 087 809 |
 <!-- /tableau -->
 

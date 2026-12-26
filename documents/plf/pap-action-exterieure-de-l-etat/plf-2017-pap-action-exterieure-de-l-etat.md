@@ -2169,7 +2169,8 @@ Un mécanisme de couverture des risques de change a été mis en place en août 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 795 244 298 795 244 298 | 795 244 298 795 244 298 |
+| Dépenses d'intervention | 795 244 298 | 795 244 298 |
+| › Transferts aux ménages | 795 244 298 | 795 244 298 |
 | Total | 795 244 298 | 795 244 298 |
 <!-- /tableau -->
 
@@ -2426,7 +2427,8 @@ Des fonds de concours et attributions de produits sont attendus à hauteur de 0,
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Dépenses de fonctionnement autres que celles de personnel | 119 205 279 119 205 279 | 124 343 243 124 343 243 |
+| Dépenses de fonctionnement | 119 205 279 | 124 343 243 |
+| › Dépenses de fonctionnement autres que celles de personnel | 119 205 279 | 124 343 243 |
 | Dépenses d'investissement Dépenses pour immobilisations corporelles de l’État | 200 000 200 000 | 200 000 200 000 |
 | Total | 119 405 279 | 124 543 243 |
 <!-- /tableau -->
@@ -4143,7 +4145,8 @@ Une présentation complète de l'opérateur est réalisée dans la partie « op�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 396 113 143 396 113 143 | 396 113 143 396 113 143 |
+| Dépenses de fonctionnement | 396 113 143 | 396 113 143 |
+| › Subventions pour charges de service public | 396 113 143 | 396 113 143 |
 | Total | 396 113 143 | 396 113 143 |
 <!-- /tableau -->
 
@@ -5740,7 +5743,8 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE » est cons
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 110 000 000 110 000 000 | 110 000 000 110 000 000 |
+| Dépenses d'intervention | 110 000 000 | 110 000 000 |
+| › Transferts aux ménages | 110 000 000 | 110 000 000 |
 | Total | 110 000 000 | 110 000 000 |
 <!-- /tableau -->
 

@@ -2286,7 +2286,8 @@ Afin de renforcer l’efficience de la gestion de l’AME, les trois caisses d�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 934 900 000 934 900 000 | 934 900 000 934 900 000 |
+| Dépenses d'intervention | 934 900 000 | 934 900 000 |
+| › Transferts aux ménages | 934 900 000 | 934 900 000 |
 | Total | 934 900 000 | 934 900 000 |
 <!-- /tableau -->
 

@@ -431,7 +431,8 @@ La prévision de dépenses s’appuie par ailleurs sur des hypothèses de ventes
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 320 000 000 320 000 000 | 320 000 000 320 000 000 |
+| Dépenses d'intervention | 320 000 000 | 320 000 000 |
+| › Transferts aux ménages | 320 000 000 | 320 000 000 |
 | Total | 320 000 000 | 320 000 000 |
 <!-- /tableau -->
 

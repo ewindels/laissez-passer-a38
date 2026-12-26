@@ -2807,7 +2807,8 @@ Afin de renforcer l’efficience de la gestion de l’AME, les trois caisses d�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 923 703 824 923 703 824 | 923 703 824 923 703 824 |
+| Dépenses d'intervention | 923 703 824 | 923 703 824 |
+| › Transferts aux ménages | 923 703 824 | 923 703 824 |
 | Total | 923 703 824 | 923 703 824 |
 <!-- /tableau -->
 

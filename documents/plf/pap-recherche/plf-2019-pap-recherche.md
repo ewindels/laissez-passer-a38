@@ -6790,7 +6790,8 @@ Afin d’accompagner le développement de l’Open Science au niveau national, e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 149 019 948 149 019 948 | 149 019 948 149 019 948 |
+| Dépenses de fonctionnement | 149 019 948 | 149 019 948 |
+| › Subventions pour charges de service public | 149 019 948 | 149 019 948 |
 | Total | 149 019 948 | 149 019 948 |
 <!-- /tableau -->
 
@@ -6927,7 +6928,8 @@ Cette action concerne les moyens que les opérateurs de recherche doivent admini
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 917 134 836 917 134 836 | 917 134 836 917 134 836 |
+| Dépenses de fonctionnement | 917 134 836 | 917 134 836 |
+| › Subventions pour charges de service public | 917 134 836 | 917 134 836 |
 | Total | 917 134 836 | 917 134 836 |
 <!-- /tableau -->
 
@@ -7022,7 +7024,8 @@ Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, pa
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 981 985 219 981 985 219 | 981 985 219 981 985 219 |
+| Dépenses de fonctionnement | 981 985 219 | 981 985 219 |
+| › Subventions pour charges de service public | 981 985 219 | 981 985 219 |
 | Dépenses d'intervention Transferts aux autres collectivités | 642 000 642 000 | 642 000 642 000 |
 | Total | 982 627 219 | 982 627 219 |
 <!-- /tableau -->
@@ -7054,8 +7057,10 @@ Cette action a pour objectifs tout autant le développement des connaissances su
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 368 539 059 368 539 059 | 368 539 059 368 539 059 |
-| Dépenses d'intervention Transferts aux autres collectivités | 375 302 402 375 302 402 | 381 136 402 381 136 402 |
+| Dépenses de fonctionnement | 368 539 059 | 368 539 059 |
+| › Subventions pour charges de service public | 368 539 059 | 368 539 059 |
+| Dépenses d'intervention | 375 302 402 | 381 136 402 |
+| › Transferts aux autres collectivités | 375 302 402 | 381 136 402 |
 | Total | 743 841 461 | 749 675 461 |
 <!-- /tableau -->
 
@@ -9081,8 +9086,10 @@ Une nouvelle thématique forte porte sur la compréhension et le suivi du change
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 166 752 423 166 752 423 | 166 752 423 166 752 423 |
-| Dépenses d'intervention Transferts aux autres collectivités | 159 800 000 159 800 000 | 159 800 000 159 800 000 |
+| Dépenses de fonctionnement | 166 752 423 | 166 752 423 |
+| › Subventions pour charges de service public | 166 752 423 | 166 752 423 |
+| Dépenses d'intervention | 159 800 000 | 159 800 000 |
+| › Transferts aux autres collectivités | 159 800 000 | 159 800 000 |
 | Total | 326 552 423 | 326 552 423 |
 <!-- /tableau -->
 
@@ -9180,8 +9187,10 @@ L’enjeu actuel est double :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 134 551 954 134 551 954 | 134 551 954 134 551 954 |
-| Dépenses d'intervention Transferts aux autres collectivités | 539 325 000 539 325 000 | 539 325 000 539 325 000 |
+| Dépenses de fonctionnement | 134 551 954 | 134 551 954 |
+| › Subventions pour charges de service public | 134 551 954 | 134 551 954 |
+| Dépenses d'intervention | 539 325 000 | 539 325 000 |
+| › Transferts aux autres collectivités | 539 325 000 | 539 325 000 |
 | Total | 673 876 954 | 673 876 954 |
 <!-- /tableau -->
 
@@ -9230,8 +9239,10 @@ Hormis la station spatiale internationale, qui est un programme international au
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 115 001 670 115 001 670 | 115 001 670 115 001 670 |
-| Dépenses d'intervention Transferts aux autres collectivités | 152 750 000 152 750 000 | 152 750 000 152 750 000 |
+| Dépenses de fonctionnement | 115 001 670 | 115 001 670 |
+| › Subventions pour charges de service public | 115 001 670 | 115 001 670 |
+| Dépenses d'intervention | 152 750 000 | 152 750 000 |
+| › Transferts aux autres collectivités | 152 750 000 | 152 750 000 |
 | Total | 267 751 670 | 267 751 670 |
 <!-- /tableau -->
 
@@ -10412,7 +10423,8 @@ Cette action a pour but de développer la connaissance des risques industriels t
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 178 006 300 178 006 300 | 178 006 300 178 006 300 |
+| Dépenses de fonctionnement | 178 006 300 | 178 006 300 |
+| › Subventions pour charges de service public | 178 006 300 | 178 006 300 |
 | Total | 178 006 300 | 178 006 300 |
 <!-- /tableau -->
 
@@ -10772,7 +10784,8 @@ L’action 15 « Charges nucléaires de long terme des installations du CEA » e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 740 000 000 740 000 000 | 740 000 000 740 000 000 |
+| Dépenses de fonctionnement | 740 000 000 | 740 000 000 |
+| › Subventions pour charges de service public | 740 000 000 | 740 000 000 |
 | Total | 740 000 000 | 740 000 000 |
 <!-- /tableau -->
 
@@ -10823,7 +10836,8 @@ Cette action a pour principal objectif de financer les activités de recherche d
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 432 869 182 432 869 182 | 432 869 182 432 869 182 |
+| Dépenses de fonctionnement | 432 869 182 | 432 869 182 |
+| › Subventions pour charges de service public | 432 869 182 | 432 869 182 |
 | Dépenses d'intervention Transferts aux entreprises | 500 000 500 000 | 500 000 500 000 |
 | Total | 433 369 182 | 433 369 182 |
 <!-- /tableau -->
@@ -10883,7 +10897,8 @@ L’action 17 « Recherche dans le domaine des nouvelles technologies de l’én
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 176 939 936 176 939 936 | 176 939 936 176 939 936 |
+| Dépenses de fonctionnement | 176 939 936 | 176 939 936 |
+| › Subventions pour charges de service public | 176 939 936 | 176 939 936 |
 | Total | 176 939 936 | 176 939 936 |
 <!-- /tableau -->
 

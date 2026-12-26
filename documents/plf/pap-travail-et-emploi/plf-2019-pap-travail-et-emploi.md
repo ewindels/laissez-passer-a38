@@ -4029,7 +4029,8 @@ Le Plan d’investissement dans les compétences est co-financé par l’État e
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 848 669 179 848 669 179 | 387 707 859 387 707 859 |
+| Dépenses d'intervention | 848 669 179 | 387 707 859 |
+| › Transferts aux collectivités territoriales | 848 669 179 | 387 707 859 |
 | Total | 848 669 179 | 387 707 859 |
 <!-- /tableau -->
 

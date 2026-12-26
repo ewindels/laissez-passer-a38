@@ -1279,7 +1279,8 @@ N.B. : le tableau budgétaire ci-dessous est présenté à titre indicatif, le b
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 285 372 563 285 372 563 | 285 372 563 285 372 563 |
+| Dépenses d'opérations financières | 285 372 563 | 285 372 563 |
+| › Prêts et avances | 285 372 563 | 285 372 563 |
 | Total | 285 372 563 | 285 372 563 |
 <!-- /tableau -->
 
@@ -1851,7 +1852,8 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 608 791 670 608 791 670 | 608 791 670 608 791 670 |
+| Dépenses d'opérations financières | 608 791 670 | 608 791 670 |
+| › Prêts et avances | 608 791 670 | 608 791 670 |
 | Total | 608 791 670 | 608 791 670 |
 <!-- /tableau -->
 
@@ -2533,7 +2535,8 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 263 162 750 263 162 750 | 263 162 750 263 162 750 |
+| Dépenses d'opérations financières | 263 162 750 | 263 162 750 |
+| › Prêts et avances | 263 162 750 | 263 162 750 |
 | Total | 263 162 750 | 263 162 750 |
 <!-- /tableau -->
 

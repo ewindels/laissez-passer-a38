@@ -10883,7 +10883,8 @@ La finalité de cette action est d’offrir aux établissements les conditions l
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 154 191 475 154 191 475 | 154 191 475 154 191 475 |
+| Dépenses de fonctionnement | 154 191 475 | 154 191 475 |
+| › Subventions pour charges de service public | 154 191 475 | 154 191 475 |
 | Total | 154 191 475 | 154 191 475 |
 <!-- /tableau -->
 
@@ -13065,7 +13066,8 @@ Ces moyens se répartissent principalement en :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 346 648 745 346 648 745 | 346 648 745 346 648 745 |
+| Dépenses d'intervention | 346 648 745 | 346 648 745 |
+| › Transferts aux autres collectivités | 346 648 745 | 346 648 745 |
 | Total | 346 648 745 | 346 648 745 |
 <!-- /tableau -->
 

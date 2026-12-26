@@ -674,6 +674,7 @@ Pour 2018, le montant prévisionnel de la part dynamique est de 242,79 M€.
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux collectivités territoriales | 242 794 452 242 794 452 | 242 794 452 242 794 452 |
+| Dépenses d'intervention | 242 794 452 | 242 794 452 |
+| › Transferts aux collectivités territoriales | 242 794 452 | 242 794 452 |
 | Total | 242 794 452 | 242 794 452 |
 <!-- /tableau -->

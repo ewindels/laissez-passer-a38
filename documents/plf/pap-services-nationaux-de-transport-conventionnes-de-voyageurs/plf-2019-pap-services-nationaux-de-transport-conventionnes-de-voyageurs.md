@@ -553,7 +553,8 @@ Les travaux de révision de la trajectoire financière de la convention conclue 
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 197 000 000 197 000 000 | 197 000 000 197 000 000 |
+| Dépenses d'intervention | 197 000 000 | 197 000 000 |
+| › Transferts aux entreprises | 197 000 000 | 197 000 000 |
 | Total | 197 000 000 | 197 000 000 |
 <!-- /tableau -->
 

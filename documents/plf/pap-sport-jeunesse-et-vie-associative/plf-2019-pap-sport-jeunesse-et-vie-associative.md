@@ -3074,7 +3074,8 @@ Cette action a pour objectif de promouvoir le volontariat, notamment celui des j
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 496 996 118 496 996 118 | 496 996 118 496 996 118 |
+| Dépenses de fonctionnement | 496 996 118 | 496 996 118 |
+| › Subventions pour charges de service public | 496 996 118 | 496 996 118 |
 | Total | 496 996 118 | 496 996 118 |
 <!-- /tableau -->
 

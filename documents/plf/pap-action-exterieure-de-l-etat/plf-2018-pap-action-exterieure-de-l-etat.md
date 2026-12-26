@@ -2070,7 +2070,8 @@ Un mécanisme de couverture du risque de change pour 2018 est mis en place par l
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 757 561 767 757 561 767 | 757 561 767 757 561 767 |
+| Dépenses d'intervention | 757 561 767 | 757 561 767 |
+| › Transferts aux ménages | 757 561 767 | 757 561 767 |
 | Total | 757 561 767 | 757 561 767 |
 <!-- /tableau -->
 
@@ -4216,7 +4217,8 @@ Une présentation complète de l'opérateur est réalisée dans la partie « op�
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses de fonctionnement Subventions pour charges de service public | 398 706 841 398 706 841 | 398 706 841 398 706 841 |
+| Dépenses de fonctionnement | 398 706 841 | 398 706 841 |
+| › Subventions pour charges de service public | 398 706 841 | 398 706 841 |
 | Total | 398 706 841 | 398 706 841 |
 <!-- /tableau -->
 
@@ -5751,7 +5753,8 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE » est cons
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 110 000 000 110 000 000 | 110 000 000 110 000 000 |
+| Dépenses d'intervention | 110 000 000 | 110 000 000 |
+| › Transferts aux ménages | 110 000 000 | 110 000 000 |
 | Total | 110 000 000 | 110 000 000 |
 <!-- /tableau -->
 

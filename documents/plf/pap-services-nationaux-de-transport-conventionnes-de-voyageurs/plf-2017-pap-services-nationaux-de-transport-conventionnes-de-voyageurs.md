@@ -516,7 +516,8 @@ Ils correspondent à la part de la compensation nécessaire pour couvrir le déf
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 257 000 000 257 000 000 | 257 000 000 257 000 000 |
+| Dépenses d'intervention | 257 000 000 | 257 000 000 |
+| › Transferts aux entreprises | 257 000 000 | 257 000 000 |
 | Total | 257 000 000 | 257 000 000 |
 <!-- /tableau -->
 
@@ -838,7 +839,8 @@ Elle retrace plus précisément en dépenses la part de la compensation nécessa
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux entreprises | 100 000 000 100 000 000 | 100 000 000 100 000 000 |
+| Dépenses d'intervention | 100 000 000 | 100 000 000 |
+| › Transferts aux entreprises | 100 000 000 | 100 000 000 |
 | Total | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 

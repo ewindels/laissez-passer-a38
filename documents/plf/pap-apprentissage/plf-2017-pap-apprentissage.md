@@ -735,6 +735,7 @@ Pour 2017, le montant de la part dynamique est de 179,67 M€.
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d’intervention Transferts aux collectivités territoriales | 179 689 222 179 689 222 | 179 689 222 179 689 222 |
+| Dépenses d’intervention | 179 689 222 | 179 689 222 |
+| › Transferts aux collectivités territoriales | 179 689 222 | 179 689 222 |
 | Total | 179 689 222 | 179 689 222 |
 <!-- /tableau -->

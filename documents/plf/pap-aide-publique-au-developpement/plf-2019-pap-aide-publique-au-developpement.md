@@ -2922,7 +2922,8 @@ Les principaux secteurs de concentration des PIN sont: la gouvernance, l’agric
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 878 033 740 878 033 740 | 878 033 740 878 033 740 |
+| Dépenses d'intervention | 878 033 740 | 878 033 740 |
+| › Transferts aux autres collectivités | 878 033 740 | 878 033 740 |
 | Total | 878 033 740 | 878 033 740 |
 <!-- /tableau -->
 

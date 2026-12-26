@@ -1843,7 +1843,8 @@ L'action 25 finance aussi des actions relatives à la réglementation et la séc
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 480 392 865 480 392 865 | 480 392 865 480 392 865 |
+| Dépenses d'intervention | 480 392 865 | 480 392 865 |
+| › Transferts aux autres collectivités | 480 392 865 | 480 392 865 |
 | Total | 480 392 865 | 480 392 865 |
 <!-- /tableau -->
 

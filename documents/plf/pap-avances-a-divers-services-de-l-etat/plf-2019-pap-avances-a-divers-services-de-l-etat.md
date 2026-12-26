@@ -734,7 +734,8 @@ Ainsi qu’exposé dans la présentation stratégique du présent programme, les
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'opérations financières Prêts et avances | 268 800 000 268 800 000 | 268 800 000 268 800 000 |
+| Dépenses d'opérations financières | 268 800 000 | 268 800 000 |
+| › Prêts et avances | 268 800 000 | 268 800 000 |
 | Total | 268 800 000 | 268 800 000 |
 <!-- /tableau -->
 

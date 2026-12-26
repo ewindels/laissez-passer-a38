@@ -482,7 +482,8 @@ Le niveau des aides sera maintenu en 2019 par rapport à 2018 :
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 264 000 000 264 000 000 | 264 000 000 264 000 000 |
+| Dépenses d'intervention | 264 000 000 | 264 000 000 |
+| › Transferts aux ménages | 264 000 000 | 264 000 000 |
 | Total | 264 000 000 | 264 000 000 |
 <!-- /tableau -->
 
@@ -691,7 +692,8 @@ Les dépenses de prime à la conversion pour 2019 sont évaluées à 306 M€. C
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux ménages | 306 000 000 306 000 000 | 306 000 000 306 000 000 |
+| Dépenses d'intervention | 306 000 000 | 306 000 000 |
+| › Transferts aux ménages | 306 000 000 | 306 000 000 |
 | Total | 306 000 000 | 306 000 000 |
 <!-- /tableau -->
 

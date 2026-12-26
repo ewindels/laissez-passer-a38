@@ -2700,7 +2700,8 @@ Soixante-quatorze PIN[2] ont déjà été approuvés par les États membres pour
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
-| Dépenses d'intervention Transferts aux autres collectivités | 849 852 395 849 852 395 | 849 852 395 849 852 395 |
+| Dépenses d'intervention | 849 852 395 | 849 852 395 |
+| › Transferts aux autres collectivités | 849 852 395 | 849 852 395 |
 | Total | 849 852 395 | 849 852 395 |
 <!-- /tableau -->
 
