@@ -1,0 +1,17 @@
+cle: titre
+sens: titre de dépense (nature économique)
+valeurs:
+  t2:
+    nom: Dépenses de personnel
+  t3:
+    nom: Dépenses de fonctionnement
+  t5:
+    nom: Dépenses d'investissement
+  t6:
+    nom: Dépenses d'intervention
+  t7:
+    nom: Dépenses d'opérations financières
+  hors-t2:
+    nom: Autres titres que le titre 2
+  total:
+    nom: Tous titres

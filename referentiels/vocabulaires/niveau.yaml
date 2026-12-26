@@ -1,0 +1,9 @@
+cle: niveau
+sens: le niveau d'un crédit dans la nomenclature
+valeurs:
+  programme:
+    nom: Programme
+  action:
+    nom: Action
+  sous-action:
+    nom: Sous-action

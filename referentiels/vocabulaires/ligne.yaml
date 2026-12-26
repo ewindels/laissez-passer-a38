@@ -1,0 +1,15 @@
+cle: ligne
+sens: code imprimé d'une ligne de recette du budget général, ou d'un programme, d'une action ou d'une sous-action
+  de remboursements (200, 200-11, 200-11-05)
+ouvert: true
+forme: \d{2,4}|20[01](-\d{2}){0,2}
+regles:
+- motif: 1\d{3}
+  implique:
+    mesure: brut
+    part: etat
+  pourquoi: une ligne de recette fiscale de l'état A est un produit brut, pour l'État
+- motif: 20[01](-\d\d){0,2}
+  implique:
+    mesure: remboursements-degrevements
+  pourquoi: les programmes 200 et 201 portent des remboursements et dégrèvements

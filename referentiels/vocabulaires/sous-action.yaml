@@ -1,0 +1,4 @@
+cle: sous-action
+sens: sous-action d'une action (code imprimé)
+ouvert: true
+forme: p\d{3}-\d{2}-\d{2}

@@ -1,0 +1,19 @@
+cle: reference
+sens: le moment du cycle budgétaire
+valeurs:
+  plf:
+    nom: Projet de loi de finances
+    implique:
+      nature: prevision
+  lfi:
+    nom: Loi de finances initiale
+    implique:
+      nature: prevision
+  revise:
+    nom: Évaluation révisée
+    implique:
+      nature: prevision
+  execution:
+    nom: Exécution
+    implique:
+      nature: realisation

@@ -1,0 +1,11 @@
+cle: mission
+sens: mission budgétaire
+valeurs:
+  justice:
+    nom: Justice
+    motifs:
+    - ^justice$
+  defense:
+    nom: Défense
+    motifs:
+    - ^defense$

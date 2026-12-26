@@ -1,0 +1,5 @@
+cle: budget
+sens: le budget qui porte le montant
+valeurs:
+  etat:
+    nom: Budget de l'État
