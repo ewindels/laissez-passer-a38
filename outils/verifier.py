@@ -19,7 +19,7 @@ import subprocess
 import sys
 
 from outils import format as fmt
-from outils import etat, vocabulaires
+from outils import etat, points, vocabulaires
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOCUMENTS = RACINE / "documents"
@@ -106,7 +106,8 @@ def corpus(metas):
 
 
 def a_verifier(depuis):
-    """Les documents qu'une modification depuis `depuis` touche (tous, si elle touche le lecteur)."""
+    """Les documents et fichiers de points qu'une modification depuis `depuis` touche (tous, si elle touche un
+    lecteur ou le vérificateur)."""
     sortie = subprocess.run(
         ["git", "diff", "--name-only", "--diff-filter=d", f"{depuis}...HEAD"],
         cwd=RACINE,
@@ -114,11 +115,20 @@ def a_verifier(depuis):
         capture_output=True,
         text=True,
     ).stdout.split()
-    if "outils/format.py" in sortie or "outils/verifier.py" in sortie:
-        return None
-    return [
+    if any(f in sortie for f in ("outils/format.py", "outils/verifier.py", "outils/points.py")):
+        return None, None
+    docs = [
         RACINE / f for f in sortie if f.startswith("documents/") and f.endswith(".md")
     ]
+    pts = {
+        RACINE / f for f in sortie if f.startswith("points/") and f.endswith(".tsv")
+    }
+    # un Markdown modifié peut désynchroniser son fichier de points
+    for d in docs:
+        p = RACINE / "points" / d.relative_to(DOCUMENTS).with_suffix(".tsv")
+        if p.exists():
+            pts.add(p)
+    return docs, sorted(pts)
 
 
 def verifier(fichiers=None):
@@ -168,21 +178,25 @@ def main(argv=None):
         "--depuis", help="lire en entier les documents changés depuis ce commit"
     )
     args = p.parse_args(argv)
-    fichiers = (
-        None if args.tout else a_verifier(args.depuis) if args.depuis else args.fichiers
-    )
+    if args.tout:
+        fichiers, fichiers_points = None, None
+    elif args.depuis:
+        fichiers, fichiers_points = a_verifier(args.depuis)
+    else:
+        fichiers = [f for f in args.fichiers if not str(f).endswith(".tsv")]
+        fichiers_points = [f for f in args.fichiers if str(f).endswith(".tsv")]
     erreurs, n = verifier(fichiers)
     for rel, es in sorted(erreurs.items()):
         for e in es:
             print(f"documents/{rel}: {e}")
-    voc = vocabulaires.verifier() | etat.verifier()
+    voc = vocabulaires.verifier() | etat.verifier() | points.verifier(fichiers_points)
     for chemin, es in sorted(voc.items()):
         for e in es:
             print(f"{chemin}: {e}")
     lus = n if fichiers is None else len(fichiers)
     print(
         f"{n} en-tête(s), {lus} document(s) lu(s) en entier, {sum(map(len, erreurs.values()))} erreur(s) ; "
-        f"vocabulaires et état : {sum(map(len, voc.values()))} erreur(s)",
+        f"vocabulaires, état et points : {sum(map(len, voc.values()))} erreur(s)",
         file=sys.stderr,
     )
     return 1 if erreurs or voc else 0
