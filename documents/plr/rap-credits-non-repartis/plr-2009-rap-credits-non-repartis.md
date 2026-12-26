@@ -112,7 +112,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 551
 
-### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 12
@@ -290,7 +292,9 @@ Ces surcoûts n’ont pas donné lieu à un abondement de crédits à partir de 
 
 ### PROGRAMME 552
 
-### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation des crédits et des dépenses fiscales — p. 20

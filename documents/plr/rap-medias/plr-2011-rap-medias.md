@@ -3604,7 +3604,9 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 
 ### PROGRAMME 115
 
-### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 124

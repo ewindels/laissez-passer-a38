@@ -2053,7 +2053,9 @@ En 2011, ces dépenses, d’un montant de 627,09 M€, se décomposent comme sui
 
 ### PROGRAMME 755
 
-### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 84

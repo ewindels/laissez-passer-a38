@@ -1468,7 +1468,9 @@ Les crédits déversés par le programme « Coordination du travail gouvernement
 
 ### PROGRAMME 162
 
-### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58

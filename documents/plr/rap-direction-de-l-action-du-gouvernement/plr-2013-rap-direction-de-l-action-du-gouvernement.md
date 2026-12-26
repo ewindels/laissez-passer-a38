@@ -3940,7 +3940,9 @@ Les coûts complets sont constitués des charges (hors immobilisation), des char
 
 ### PROGRAMME 308
 
-### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### PROTECTION DES DROITS ET LIBERTÉS
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 112
@@ -5864,7 +5866,9 @@ Les coûts complets sont constitués des charges (hors immobilisation), des char
 
 ### PROGRAMME 333
 
-### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 166

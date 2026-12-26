@@ -336,7 +336,9 @@ L’indicateur 1.1 « Production intellectuelle du CESE » représente le cœur 
 
 ### PROGRAMME 165
 
-### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -2200,7 +2202,9 @@ Les crédits de fonctionnement sont estimés à 460 000€. Ils sont destinés a
 
 ### PROGRAMME 164
 
-### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 68

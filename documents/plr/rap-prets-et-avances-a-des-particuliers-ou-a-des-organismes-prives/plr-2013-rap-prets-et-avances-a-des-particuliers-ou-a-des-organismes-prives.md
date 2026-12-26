@@ -255,7 +255,9 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 
 ### PROGRAMME 861
 
-### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -549,7 +551,9 @@ La hausse constatée dès le second semestre 2012 au titre des dépenses s’est
 
 ### PROGRAMME 862
 
-### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
@@ -847,7 +851,9 @@ Les prêts du fonds de développement économique et social sont octroyés par l
 
 ### PROGRAMME 863
 
-### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS À LA FILIÈRE AUTOMOBILE
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40

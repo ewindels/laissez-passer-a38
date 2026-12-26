@@ -182,7 +182,9 @@ Le déséquilibre entre recettes et dépenses, soit 5 M€, résulte de l’ouve
 
 ### PROGRAMME 775
 
-### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
+### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
+
+### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -550,7 +552,9 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique inhé
 
 ### PROGRAMME 776
 
-### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
+### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
+
+### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 28

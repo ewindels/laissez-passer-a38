@@ -403,7 +403,9 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PROGRAMME 623
 
-### ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### ÉDITION ET DIFFUSION
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 20
@@ -1040,7 +1042,9 @@ La répartition des crédits entre actions du programme 623 passe respectivement
 
 ### PROGRAMME 624
 
-### PILOTAGE ET RESSOURCES HUMAINES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### PILOTAGE ET RESSOURCES HUMAINES
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 42

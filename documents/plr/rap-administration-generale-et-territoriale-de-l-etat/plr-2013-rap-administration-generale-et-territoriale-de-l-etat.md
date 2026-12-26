@@ -2065,7 +2065,9 @@ Le coût complet du programme « Administration territoriale » après prise en 
 
 ### PROGRAMME 232
 
-### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
+### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : MANUEL VALLS, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64

@@ -1756,7 +1756,9 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 60

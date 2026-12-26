@@ -318,7 +318,9 @@ Indicateur 115-2.1 : Audience réelle
 
 ### PROGRAMME 180
 
-### PRESSE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### PRESSE
+
+### MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -2475,7 +2477,9 @@ Les rémunérations des agents comptabilisés en dépenses directes sur l’acti
 
 ### PROGRAMME 313
 
-### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
+
+### MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 84
@@ -2959,7 +2963,9 @@ Les déversements externes sur l'action 01 « France Télévisions » du program
 
 ### PROGRAMME 115
 
-### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 102

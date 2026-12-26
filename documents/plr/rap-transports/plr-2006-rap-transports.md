@@ -4194,7 +4194,9 @@ Le déversement des coûts depuis le programme support du ministère illustre la
 
 #### PROGRAMME 173
 
-#### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
+#### PASSIFS FINANCIERS FERROVIAIRES
+
+#### MINISTRE CONCERNÉ : DOMINIQUE PERBEN, MINISTRE DES TRANSPORTS, DE L’ÉQUIPEMENT, DU TOURISME ET DE LA MER
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 140

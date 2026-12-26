@@ -286,7 +286,9 @@ Indicateur 128-2.2 : Taux d’adhésion des SDIS à l’infrastructure compléme
 
 ### PROGRAMME 161
 
-### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### INTERVENTION DES SERVICES OPÉRATIONNELS
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
@@ -1646,7 +1648,9 @@ nombre d’ETPT par action. Le programme « Intervention des services opération
 
 ### PROGRAMME 128
 
-### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### COORDINATION DES MOYENS DE SECOURS
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 50

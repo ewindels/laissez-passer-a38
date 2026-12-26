@@ -245,7 +245,9 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 
 ### PROGRAMME 180
 
-### PRESSE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### PRESSE
+
+### MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
@@ -2531,7 +2533,9 @@ L’écart entre les crédits directs et les crédits complets s’élève à 11
 
 ### PROGRAMME 313
 
-### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
+
+### MINISTRE CONCERNÉ : FLEUR PELLERIN, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 92

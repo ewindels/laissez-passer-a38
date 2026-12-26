@@ -3299,7 +3299,9 @@ Par ailleurs, confortant les enseignements de l’exercice précédent, le respo
 
 #### PROGRAMME 168
 
-#### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
+#### MAJORATION DE RENTES
+
+#### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 124

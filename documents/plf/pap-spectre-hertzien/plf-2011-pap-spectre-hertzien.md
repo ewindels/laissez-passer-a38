@@ -196,7 +196,9 @@ Une recette globale de 850 M€ a été inscrite pour l’année 2011. Ce montan
 
 ### PROGRAMME 761
 
-### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -336,7 +338,9 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 
 ### PROGRAMME 762
 
-### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : HERVÉ MORIN, MINISTRE DE LA DÉFENSE
+### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN
+
+### MINISTRE CONCERNÉ : HERVÉ MORIN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24

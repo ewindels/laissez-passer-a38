@@ -196,7 +196,9 @@ Une recette globale de 900 M€ a été inscrite pour l’année 2012. Ce montan
 
 ### PROGRAMME 761
 
-### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
+### DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVERNEMENT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -336,7 +338,9 @@ La présentation du programme vaut pour l’unique action qui lui est rattachée
 
 ### PROGRAMME 762
 
-### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : GÉRARD LONGUET, MINISTRE DE LA DÉFENSE ET DES ANCIENS COMBATTANTS
+### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN
+
+### MINISTRE CONCERNÉ : GÉRARD LONGUET, MINISTRE DE LA DÉFENSE ET DES ANCIENS COMBATTANTS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24

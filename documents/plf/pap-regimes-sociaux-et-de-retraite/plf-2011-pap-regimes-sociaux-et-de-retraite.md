@@ -1734,7 +1734,9 @@ Programme ministériel de soutien « Conduite et  pilotage des politiques de l�
 
 #### PROGRAMME 195
 
-#### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+#### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
+
+#### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 62

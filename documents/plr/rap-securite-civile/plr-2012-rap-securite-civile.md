@@ -330,7 +330,9 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PROGRAMME 161
 
-### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### INTERVENTION DES SERVICES OPÉRATIONNELS
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -2055,7 +2057,9 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 
 ### PROGRAMME 128
 
-### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### COORDINATION DES MOYENS DE SECOURS
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60

@@ -347,7 +347,9 @@ Indicateur 157-1.1 : Qualité des processus de décision des maisons départemen
 
 ### PROGRAMME 304
 
-### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
+### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES
+
+### MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -2239,7 +2241,9 @@ L’écart de +20,6 % entre les coûts directs et les coûts complets du program
 
 ### PROGRAMME 157
 
-### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
+### HANDICAP ET DÉPENDANCE
+
+### MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
@@ -3459,7 +3463,9 @@ L’écart de +0,9 % entre les coûts directs et les coûts complets traduit les
 
 ### PROGRAMME 137
 
-### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
+### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+
+### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 114

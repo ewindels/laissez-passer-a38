@@ -3790,7 +3790,9 @@ Il s'agit de deux transferts de l'action 15 du programme 124 vers :
 
 ### PROGRAMME 183
 
-### PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
+### PROTECTION MALADIE
+
+### MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 110

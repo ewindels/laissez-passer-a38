@@ -237,7 +237,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 315
 
-### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -2386,7 +2388,9 @@ En 2009, les trois établissements publics susvisés ont bénéficié de crédit
 
 ### PROGRAMME 316
 
-### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
@@ -3879,7 +3883,9 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 
 ### PROGRAMME 317
 
-### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 116

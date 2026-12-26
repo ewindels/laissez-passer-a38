@@ -2320,7 +2320,9 @@ Le programme « Police nationale » est à l’origine du déversement des créd
 
 ### PROGRAMME 152
 
-### GENDARMERIE NATIONALE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### GENDARMERIE NATIONALE
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 74
@@ -3990,7 +3992,9 @@ Le programme « Gendarmerie nationale » n’est à l’origine d’aucun déver
 
 ### PROGRAMME 207
 
-### SÉCURITÉ ET ÉDUCATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 122

@@ -342,7 +342,9 @@ La réforme de l’audiovisuel extérieur décidée en 2007 constitue une évolu
 
 ### PROGRAMME 180
 
-### PRESSE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### PRESSE
+
+### MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
@@ -2928,7 +2930,9 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### PROGRAMME 313
 
-### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### CONTRIBUTION À L’AUDIOVISUEL ET À LA DIVERSITÉ RADIOPHONIQUE
+
+### MINISTRE CONCERNÉ : AURÉLIE FILIPPETTI, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 100
@@ -3702,7 +3706,9 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ### PROGRAMME 115
 
-### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 122

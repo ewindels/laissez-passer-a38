@@ -1791,7 +1791,9 @@ Les modalités de déversement pour le calcul des coûts complets du programme s
 
 ### PROGRAMME 195
 
-### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62

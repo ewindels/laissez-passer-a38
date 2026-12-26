@@ -3323,7 +3323,9 @@ Les coûts directs du programme s’établissent à 915,6 millions € contre 1 
 
 #### PROGRAMME 168
 
-#### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+#### MAJORATION DE RENTES
+
+#### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 114

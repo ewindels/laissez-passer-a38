@@ -3826,7 +3826,9 @@ La comptabilité d’analyse des coûts du programme est impactée par les modif
 
 ### PROGRAMME 220
 
-### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 114
@@ -4971,7 +4973,9 @@ Comme les années précédentes, la part relative des crédits de soutien repré
 
 ### PROGRAMME 305
 
-### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### STRATÉGIE ÉCONOMIQUE ET FISCALE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 146

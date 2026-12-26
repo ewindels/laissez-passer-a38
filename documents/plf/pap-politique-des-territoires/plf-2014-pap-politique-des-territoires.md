@@ -1652,7 +1652,9 @@ Après ventilation des crédits indirects, les crédits relevant des actions 01 
 
 ### PROGRAMME 162
 
-### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 62

@@ -3383,7 +3383,9 @@ L’écart entre les crédits directs et les crédits complets s’élève à -0
 
 ### PROGRAMME 308
 
-### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### PROTECTION DES DROITS ET LIBERTÉS
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 102
@@ -5224,7 +5226,9 @@ L’écart entre les crédits directs et les crédits complets s’élève à 2,
 
 ### PROGRAMME 333
 
-### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
+### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 156

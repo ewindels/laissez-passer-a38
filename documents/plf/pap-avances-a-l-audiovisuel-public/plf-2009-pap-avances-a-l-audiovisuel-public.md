@@ -263,7 +263,9 @@ Le montant des recettes prévues pour 2009 provient des recettes nettes de redev
 
 ### PROGRAMME 841
 
-### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### FRANCE TÉLÉVISIONS
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
@@ -895,7 +897,9 @@ La dotation publique prévue pour France Télévisions en 2009 est présentée c
 
 ### PROGRAMME 842
 
-### ARTE FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### ARTE FRANCE
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 38
@@ -1372,7 +1376,9 @@ Le budget 2009 présenté ci-dessous est modifié par rapport aux lignes financi
 
 ### PROGRAMME 843
 
-### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### RADIO FRANCE
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
@@ -1979,7 +1985,9 @@ L’évolution de la ressource publique de Radio France est présentée ci-desso
 
 ### PROGRAMME 844
 
-### CONTRIBUTION AU FINANCEMENT D’AUDIOVISUEL EXTÉRIEUR DE LA FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### CONTRIBUTION AU FINANCEMENT D’AUDIOVISUEL EXTÉRIEUR DE LA FRANCE
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 78
@@ -2340,7 +2348,9 @@ Dans le cadre de son nouveau plan d’action stratégique 2009-2012, TV5 Monde a
 
 ### PROGRAMME 845
 
-### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### INSTITUT NATIONAL DE L’AUDIOVISUEL
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 94
@@ -2839,7 +2849,9 @@ Le budget 2009 de l’INA devrait donc se composer comme suit (avec pour mémoir
 
 ### PROGRAMME 846
 
-### PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 112

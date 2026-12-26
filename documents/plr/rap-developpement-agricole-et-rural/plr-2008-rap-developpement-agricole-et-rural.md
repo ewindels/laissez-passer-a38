@@ -223,7 +223,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 775
 
-### DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
+### DÉVELOPPEMENT AGRICOLE ET RURAL PLURIANNUEL
+
+### MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -670,7 +672,9 @@ Cela explique que la totalité des crédits n’ait pas été utilisée comme pr
 
 ### PROGRAMME 776
 
-### INNOVATION ET PARTENARIAT MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
+### INNOVATION ET PARTENARIAT
+
+### MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 32

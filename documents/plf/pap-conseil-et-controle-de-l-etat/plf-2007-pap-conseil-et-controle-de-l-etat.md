@@ -1258,7 +1258,9 @@ Entre 2006 et 2007, les modalités de ventilation des crédits par action n’on
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 48

@@ -116,7 +116,9 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## PROGRAMME 551
 
-## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
+## PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES
+
+## MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation des crédits du programme et des dépenses fiscales associées — p. 14

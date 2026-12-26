@@ -339,7 +339,9 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PROGRAMME 129
 
-### COORDINATION DU TRAVAIL GOUVERNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### COORDINATION DU TRAVAIL GOUVERNEMENTAL
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- tableau id=p015-t383 pages=15 -->
 |  |  |
@@ -4052,7 +4054,9 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 
 ### PROGRAMME 308
 
-### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### PROTECTION DES DROITS ET LIBERTÉS
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104
@@ -5996,7 +6000,9 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 
 ### PROGRAMME 333
 
-### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 162

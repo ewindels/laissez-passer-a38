@@ -387,7 +387,9 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PROGRAMME 623
 
-### EDITION ET DIFFUSION MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### EDITION ET DIFFUSION
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 22
@@ -1003,7 +1005,9 @@ La poursuite de l’opération de fiabilisation du courant  commencée dès 2006
 
 ### PROGRAMME 624
 
-### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 48

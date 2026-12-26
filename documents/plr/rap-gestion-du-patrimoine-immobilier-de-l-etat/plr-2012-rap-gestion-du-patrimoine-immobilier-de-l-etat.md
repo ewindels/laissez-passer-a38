@@ -299,7 +299,9 @@ L’écart entre prévision et exécution est en 2012 le plus faible enregistré
 
 ### PROGRAMME 721
 
-### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 18
@@ -608,7 +610,9 @@ Le tableau ci-dessous recense les cessions ayant donné lieu à une contribution
 
 ### PROGRAMME 723
 
-### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 30

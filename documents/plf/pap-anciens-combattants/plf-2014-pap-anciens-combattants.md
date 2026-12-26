@@ -265,7 +265,9 @@ Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension milita
 
 ### PROGRAMME 167
 
-### LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### LIENS ENTRE LA NATION ET SON ARMÉE
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -3148,7 +3150,9 @@ Seule l’action de politique publique 01 « Administration de la dette viagère
 
 ### PROGRAMME 158
 
-### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 94

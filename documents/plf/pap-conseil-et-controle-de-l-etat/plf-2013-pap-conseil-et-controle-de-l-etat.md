@@ -325,7 +325,9 @@ Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chamb
 
 ### PROGRAMME 165
 
-### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -1561,7 +1563,9 @@ Entre la LFI 2012 et le PLF 2013, la forte progression des crédits affectés à
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 50
@@ -2221,7 +2225,9 @@ Les crédits de fonctionnement sont estimés à 500 000 €. Ils sont destinés 
 
 ### PROGRAMME 164
 
-### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 70

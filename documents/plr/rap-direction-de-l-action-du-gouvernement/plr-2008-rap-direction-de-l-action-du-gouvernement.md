@@ -3018,7 +3018,9 @@ L’écart avant déversement entre les dépenses constatées en 2008 et les cha
 
 ### PROGRAMME 306
 
-### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 94

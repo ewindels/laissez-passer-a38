@@ -284,7 +284,9 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 
 ### PROGRAMME 841
 
-### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### FRANCE TÉLÉVISIONS
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -1088,7 +1090,9 @@ Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à
 
 ### PROGRAMME 842
 
-### ARTE FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### ARTE FRANCE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 40
@@ -1967,7 +1971,9 @@ Les comptes sociaux ne seront définitivement approuvés qu'en juin 2013. En voi
 
 ### PROGRAMME 843
 
-### RADIO FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### RADIO FRANCE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 64
@@ -2743,7 +2749,9 @@ BILAN - PASSIF
 
 ### PROGRAMME 844
 
-### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 86
@@ -3362,7 +3370,9 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 
 ### PROGRAMME 845
 
-### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### INSTITUT NATIONAL DE L’AUDIOVISUEL
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 104

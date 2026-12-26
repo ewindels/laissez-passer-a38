@@ -2768,7 +2768,9 @@ Il convient en outre de souligner que les crédits de transfert provenant du SGD
 
 #### PROGRAMME 306
 
-#### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+#### PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE
+
+#### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 84

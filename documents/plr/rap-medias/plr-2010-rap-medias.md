@@ -1929,7 +1929,9 @@ Les coûts directs du programme 312 « Soutien à l’expression radiophonique l
 
 #### PROGRAMME 313
 
-#### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+#### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL
+
+#### MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 74
@@ -2421,7 +2423,9 @@ La dotation de 40 M€  en 2010 pour l’action « Passage à la télévision to
 
 #### PROGRAMME 115
 
-#### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+#### ACTION AUDIOVISUELLE EXTÉRIEURE
+
+#### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 90

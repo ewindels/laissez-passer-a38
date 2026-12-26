@@ -191,7 +191,9 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 
 ### PROGRAMME 793
 
-### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
+### ÉLECTRIFICATION RURALE
+
+### MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14

@@ -192,7 +192,9 @@ Le déséquilibre entre recettes et dépenses, soit 5,00 M€, résulte de l’o
 
 ### PROGRAMME 775
 
-### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
+### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
+
+### MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -548,7 +550,9 @@ Les crédits de l’action 2  permettent de couvrir les frais de logistique inh�
 
 ### PROGRAMME 776
 
-### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
+### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
+
+### MINISTRE CONCERNÉ : MICHEL BARNIER, MINISTRE DE L’AGRICULTURE ET DE LA PÊCHE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 30

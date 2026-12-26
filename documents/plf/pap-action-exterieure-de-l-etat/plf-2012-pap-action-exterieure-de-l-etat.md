@@ -6823,7 +6823,9 @@ La ventilation des crédits de pilotage sont à la baisse par rapport au PLF 201
 
 ### PROGRAMME 332
 
-### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8 MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
+### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
+
+### MINISTRE CONCERNÉ : ALAIN JUPPÉ, MINISTRE D’ÉTAT, MINISTRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 202

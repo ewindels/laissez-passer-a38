@@ -193,7 +193,9 @@ Le taux de la contribution est fixé annuellement par un arrêté des ministres 
 
 ### PROGRAMME 793
 
-### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
+### ÉLECTRIFICATION RURALE
+
+### MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14

@@ -1320,7 +1320,9 @@ Entre la LFI 2007 et le PLF 2008, les modalités d’imputation des crédits par
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 48

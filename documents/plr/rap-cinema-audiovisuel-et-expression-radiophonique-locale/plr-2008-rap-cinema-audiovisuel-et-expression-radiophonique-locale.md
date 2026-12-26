@@ -325,7 +325,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 711
 
-### INDUSTRIES CINÉMATOGRAPHIQUES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### INDUSTRIES CINÉMATOGRAPHIQUES
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -1324,7 +1326,9 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 
 ### PROGRAMME 712
 
-### INDUSTRIES AUDIOVISUELLES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### INDUSTRIES AUDIOVISUELLES
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48
@@ -2062,7 +2066,9 @@ En 2008, la subvention de fonctionnement auparavant versée par le ministère de
 
 ### PROGRAMME 713
 
-### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 70

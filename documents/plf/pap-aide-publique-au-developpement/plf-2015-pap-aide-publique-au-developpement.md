@@ -213,7 +213,9 @@ S’agissant du programme 209, l’indicateur retenu, intitulé « Concentration
 
 ### PROGRAMME 110
 
-### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14

@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-63872 anomalies dans 3243 documents.
+62960 anomalies dans 3212 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -32,7 +32,6 @@
 | `suivi-cp-en-grille` | 1024 | 367 |
 | `tableau-une-colonne` | 106 | 73 |
 | `titre-courant-en-texte` | 227 | 227 |
-| `titre-ministre-colle` | 912 | 418 |
 | `titre-numero` | 638 | 10 |
 
 Clés des tags hors vocabulaire : `composante` (500), `mission` (5)
