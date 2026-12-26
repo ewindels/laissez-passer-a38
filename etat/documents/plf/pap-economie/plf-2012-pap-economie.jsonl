@@ -1,2 +1,6 @@
 {"cellule": "120 835 252 120 835 252", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "4580837f0d5a06df", "ligne": 2605, "tableau": "p082-t421"}
 {"cellule": "120 835 252 120 835 252", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "db8c8ff62bf848df", "ligne": 2605, "tableau": "p082-t421"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "609d1480a11c1e38", "ligne": 2109, "tableau": "p069-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "7a2ac93e0f3ee669", "ligne": 4805, "tableau": "p139-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "a9c12943a3fbffa8", "ligne": 6086, "tableau": "p176-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-economie", "documents": ["plf-2012-pap-economie"], "id": "fccda0ff132c6db5", "ligne": 7447, "tableau": "p214-t173"}

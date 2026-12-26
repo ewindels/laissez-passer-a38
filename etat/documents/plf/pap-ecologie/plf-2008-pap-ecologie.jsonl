@@ -2,4 +2,20 @@
 {"cellule": "1 770 000 1 770 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "2967fb56d9adc060", "ligne": 10799, "tableau": "p365-t529"}
 {"cellule": "2 000 000 2 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "369258f897d92f1c", "ligne": 10800, "tableau": "p365-t529"}
 {"cellule": "1 740 000 1 740 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "fd861d3325e8609b", "ligne": 10799, "tableau": "p365-t529"}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "27bcfd81dab78775", "ligne": 9799, "page": 335, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "2e57bba8024dcdea", "ligne": 15033, "page": 488, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "418ecf4cacad01a9", "ligne": 6873, "page": 238, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "cbd7af8d76246db6", "ligne": 1427, "page": 56, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "dd71500403262309", "ligne": 12739, "page": 422, "paragraphes": 5}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "03b93570861a131f", "ligne": 3959, "tableau": "p143-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "15701bdc276e7af8", "ligne": 13004, "tableau": "p429-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "1df51b39aa90bab9", "ligne": 2809, "tableau": "p107-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "3e1d30c61dba7687", "ligne": 830, "tableau": "p035-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "5ce6b86a390478d1", "ligne": 8914, "tableau": "p305-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "6bc6edaede8fc2aa", "ligne": 15525, "tableau": "p507-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "a4f8f53bd5a4695c", "ligne": 8088, "tableau": "p278-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "ac7945bc6a140737", "ligne": 5916, "tableau": "p207-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "c708cbff210f224b", "ligne": 7039, "tableau": "p244-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "e335763cc54fa277", "ligne": 1683, "tableau": "p065-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "fe7e8f8e1b9d619d", "ligne": 10114, "tableau": "p347-t173"}
 {"controle": "titre-ministre-colle", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "82a31b508db8b33d", "ligne": 3686, "texte": "### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES"}

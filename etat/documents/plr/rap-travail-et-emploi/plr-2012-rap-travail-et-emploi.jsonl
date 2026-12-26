@@ -1,3 +1,4 @@
+{"controle": "nombres-isoles", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "053efb06729eea7d", "ligne": 1200, "page": 38, "paragraphes": 3}
 {"cellule": "0 100 000 000 100 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "07014f01231d518e", "ligne": 2588, "tableau": "p072-t220"}
 {"cellule": "0 100 000 000 100 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "08601e174a39d347", "ligne": 2587, "tableau": "p072-t220"}
 {"cellule": "324 783 229 783 032 154 796 752 550", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "1d6a59d0f7ff2b83", "ligne": 2626, "tableau": "p072-t220"}
@@ -16,3 +17,4 @@
 {"cellule": "179 050 000 316 046 737 329 762 864", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "cbb4d578b8bbf921", "ligne": 2594, "tableau": "p072-t220"}
 {"cellule": "179 050 000 227 391 024 241 107 151", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "ce5a2eb137028449", "ligne": 2596, "tableau": "p072-t220"}
 {"cellule": "12 285 242 145 918 589 145 918 589", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "d3dbbcb27b4334ae", "ligne": 2575, "tableau": "p072-t220"}
+{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "148c965853fa077a", "ligne": 8066, "tableau": "p213-t170"}

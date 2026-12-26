@@ -2,3 +2,5 @@
 {"cellule": "683 913 771 692 929 700", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2009-rap-outre-mer", "documents": ["plr-2009-rap-outre-mer"], "id": "675614af41f7f3cd", "ligne": 3494, "tableau": "p117-t375"}
 {"cellule": "149 611 314 151 583 616", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2009-rap-outre-mer", "documents": ["plr-2009-rap-outre-mer"], "id": "a5f2ab72adda6db8", "ligne": 3488, "tableau": "p117-t375"}
 {"cellule": "221 281 298 224 198 415", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2009-rap-outre-mer", "documents": ["plr-2009-rap-outre-mer"], "id": "b449bac34935ad8c", "ligne": 3491, "tableau": "p117-t375"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-outre-mer", "documents": ["plr-2009-rap-outre-mer"], "id": "a2df3b77e37f56f6", "ligne": 2578, "tableau": "p087-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-outre-mer", "documents": ["plr-2009-rap-outre-mer"], "id": "b0f435a04288070d", "ligne": 949, "tableau": "p037-t184"}

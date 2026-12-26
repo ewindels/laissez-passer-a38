@@ -16,5 +16,14 @@
 {"cellule": "841 635 435 841 635 435", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "f222650a77827c87", "ligne": 15522, "tableau": "p437-t358"}
 {"cellule": "1 000 000 000 1 000 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "fd93e1213f3f42e1", "ligne": 21419, "tableau": "p590-t358-x292"}
 {"cellule": "1 000 000 000 1 000 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "fd9e43153459ceea", "ligne": 21413, "tableau": "p590-t358"}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "1ec53e4139dec114", "ligne": 14238, "page": 399, "paragraphes": 10}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "0e7123842cea1510", "ligne": 4509, "tableau": "p122-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "16c1d1fb32490016", "ligne": 12904, "tableau": "p362-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "87393aa82846a898", "ligne": 2299, "tableau": "p067-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "8e01bf553c5aa097", "ligne": 7610, "tableau": "p203-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "b4d3bd8180a766d8", "ligne": 18537, "tableau": "p517-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "ccfa71f441480ddd", "ligne": 11358, "tableau": "p317-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "d31bb9f258596436", "ligne": 6246, "tableau": "p165-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "f9a44242bbc51d65", "ligne": 8857, "tableau": "p243-t184"}
 {"controle": "titre-ministre-colle", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "30b0b2b8181e5157", "ligne": 21477, "texte": "#### VÉHICULE DU FUTUR MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT"}
 {"controle": "titre-ministre-colle", "doc": "plr-2010-rap-ecologie", "documents": ["plr-2010-rap-ecologie"], "id": "3449260c23ce5b6c", "ligne": 21025, "texte": "#### TRANSPORT ET URBANISME DURABLES MINISTRE CONCERNÉ : NATHALIE KOSCIUSKO-MORIZET, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE, DES TRANSPORTS ET DU LOGEMENT"}

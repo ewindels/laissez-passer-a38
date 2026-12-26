@@ -1,7 +1,17 @@
 {"cellule": "12 12", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "3cac19ce8455deca", "ligne": 10599, "tableau": "p299-t182"}
 {"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "96fc7a974ab7298a", "ligne": 10599, "tableau": "p299-t182"}
 {"cellule": "13 13", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "ec53a763df7f1ce1", "ligne": 10599, "tableau": "p299-t182"}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "1d0da6e68088ba25", "ligne": 6844, "page": 192, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "1da2d70189f9e39a", "ligne": 6059, "page": 172, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "46f5fb397af4d9f2", "ligne": 9795, "page": 274, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "4a39a97387efece4", "ligne": 3159, "page": 84, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "8c61f7b476f1d247", "ligne": 1842, "page": 51, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "b1a462c75e8cf090", "ligne": 11316, "page": 320, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "c34dda94dc2fddb5", "ligne": 2936, "page": 78, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "e054f74c61055d2c", "ligne": 2331, "page": 64, "paragraphes": 6}
 {"cellule": "Crédits de paiement 381 894 513 611 206 061 ÉLÉMENTS DE LA DÉPENSE PAR NATURE", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "3d7816415b9b18d6", "ligne": 5245, "tableau": "p147-t548"}
+{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "396b349d51883bf5", "ligne": 8177, "tableau": "p229-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "f5b10b7151760b20", "ligne": 5010, "tableau": "p139-t170"}
 {"controle": "titre-ministre-colle", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "087f68f07ec6eca6", "ligne": 5745, "texte": "### PROTECTION JUDICIAIRE DE LA JEUNESSE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE"}
 {"controle": "titre-ministre-colle", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "53c8b8dd1dcbec36", "ligne": 7666, "texte": "### ACCÈS AU DROIT ET À LA JUSTICE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE"}
 {"controle": "titre-ministre-colle", "doc": "plr-2013-rap-justice", "documents": ["plr-2013-rap-justice"], "id": "a1881bdfb1d88a74", "ligne": 10851, "texte": "### CONSEIL SUPÉRIEUR DE LA MAGISTRATURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : CHRISTIANE TAUBIRA, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE"}

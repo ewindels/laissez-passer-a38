@@ -1,2 +1,11 @@
 {"cellule": "1 020 000 000 1 020 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "08300e929dd27cf6", "ligne": 2692, "tableau": "p112-t274"}
 {"cellule": "1 020 000 000 1 020 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "7504a71cfcf64670", "ligne": 2692, "tableau": "p112-t274"}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "6e3e86ea96934fa8", "ligne": 6427, "page": 240, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "70f247fd9bef03bf", "ligne": 6398, "page": 239, "paragraphes": 3}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "0e17674347528822", "ligne": 2622, "tableau": "p110-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "1a3e488c373eba92", "ligne": 5744, "tableau": "p219-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "5552c9397bffc71a", "ligne": 1817, "tableau": "p080-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "59c34c16279b9e38", "ligne": 4703, "tableau": "p184-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "68dcbd2b62df0651", "ligne": 1073, "tableau": "p049-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "9c4007cccc4c1162", "ligne": 6950, "tableau": "p258-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-solidarite", "documents": ["plf-2008-pap-solidarite"], "id": "e841e712b5a84271", "ligne": 3723, "tableau": "p150-t173"}

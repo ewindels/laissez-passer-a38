@@ -1,3 +1,6 @@
 {"cellule": "92 92", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "057e0db78bb9bba4", "ligne": 4472, "tableau": "p133-t574"}
 {"cellule": "94 94", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "58ea2d06dcc1c8d3", "ligne": 4472, "tableau": "p133-t574"}
 {"cellule": "96 96", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "dad97bf1c70a01f1", "ligne": 4472, "tableau": "p133-t574"}
+{"controle": "nombres-isoles", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "33d79008dfb7c12e", "ligne": 6224, "page": 189, "paragraphes": 4}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "7d0140ad5178eaac", "ligne": 5412, "tableau": "p164-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-travail-et-emploi", "documents": ["plf-2012-pap-travail-et-emploi"], "id": "8c0f6c00546deb12", "ligne": 1231, "tableau": "p042-t173"}

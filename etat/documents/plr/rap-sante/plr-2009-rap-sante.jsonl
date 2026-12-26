@@ -5,3 +5,5 @@
 {"cellule": "798 406 980 798 406 980", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-sante", "documents": ["plr-2009-rap-sante"], "id": "ee9fd1b5c040d791", "ligne": 1459, "tableau": "p050-t358-x292"}
 {"cellule": "116 683 342 116 683 342", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-sante", "documents": ["plr-2009-rap-sante"], "id": "f3176edeaadf32dd", "ligne": 1459, "tableau": "p050-t358-x292"}
 {"cellule": "806 802 379 806 802 379", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-sante", "documents": ["plr-2009-rap-sante"], "id": "f837d93508b43f11", "ligne": 1453, "tableau": "p050-t358"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-sante", "documents": ["plr-2009-rap-sante"], "id": "35b161953f197847", "ligne": 3845, "tableau": "p124-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-sante", "documents": ["plr-2009-rap-sante"], "id": "c37698ccd5f5b363", "ligne": 5070, "tableau": "p160-t184"}

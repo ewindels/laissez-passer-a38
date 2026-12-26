@@ -12,6 +12,17 @@
 {"cellule": "10,17 10,17", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "d767d0e38e56207f", "ligne": 16850, "tableau": "p441-t436"}
 {"cellule": "125,29 125,29", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "dda9326620df1903", "ligne": 15269, "tableau": "p408-t313"}
 {"cellule": "3,20 3,20", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "e2151c71b878f461", "ligne": 17713, "tableau": "p460-t198"}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "136425651b0d1c49", "ligne": 3995, "page": 120, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "201a47f1f8f6af00", "ligne": 1030, "page": 39, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "2379840264d921e1", "ligne": 9963, "page": 270, "paragraphes": 14}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "29fadeb743c9a6f0", "ligne": 9059, "page": 245, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "43a8f4bee3ce42ea", "ligne": 14336, "page": 386, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "447d2fdbdd383300", "ligne": 797, "page": 34, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "4918a1c0e2ec2a0b", "ligne": 14629, "page": 394, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "50c7a2e75bfd339a", "ligne": 14240, "page": 385, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "6f465b0e56eb9e8b", "ligne": 9038, "page": 244, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "7981e9aee3dcc3c4", "ligne": 9403, "page": 257, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "bd17dd5e85520487", "ligne": 4367, "page": 128, "paragraphes": 6}
 {"cellule": "1 622 801 52 000 11 349 1 394 952 50 000 59 000 155 538 160 000 66 000 123 905 740 509 40 000 23 000 141 500", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "1b42551200b503c4", "ligne": 12659, "tableau": "p337-t139"}
 {"cellule": "1 334 965 632 900 203 658", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "217e443106705da3", "ligne": 18010, "tableau": "p467-t203"}
 {"cellule": "884 300 640 000 244 300", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "631b8f60ed3d745b", "ligne": 2597, "tableau": "p076-t165"}
@@ -20,3 +31,7 @@
 {"cellule": "2 253 930 662 630 700 000 240 000 44 900 606 400", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "92ea82a5deaba988", "ligne": 2614, "tableau": "p076-t361"}
 {"cellule": "1 334 965 632 900 203 658", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "aa3868c0118b1a93", "ligne": 18010, "tableau": "p467-t203"}
 {"cellule": "884 300 640 000 244 300", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "b3e557b355eae15d", "ligne": 2597, "tableau": "p076-t165"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "21ce42e5f2a73ab2", "ligne": 10155, "tableau": "p274-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "2a9f66832089cb50", "ligne": 1499, "tableau": "p049-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "9445f757bf6a0f08", "ligne": 15072, "tableau": "p404-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-defense", "documents": ["plf-2009-pap-defense"], "id": "bf62081d3cd00ae6", "ligne": 4971, "tableau": "p141-t173"}

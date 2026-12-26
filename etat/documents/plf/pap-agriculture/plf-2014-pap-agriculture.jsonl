@@ -2,3 +2,4 @@
 {"cellule": "14 14", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2014-pap-agriculture", "documents": ["plf-2014-pap-agriculture"], "id": "8fad65f06febcf09", "ligne": 2227, "tableau": "p065-t626"}
 {"cellule": "15 15", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2014-pap-agriculture", "documents": ["plf-2014-pap-agriculture"], "id": "951eb52c4d5c000a", "ligne": 2227, "tableau": "p065-t626"}
 {"cellule": "14 14", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2014-pap-agriculture", "documents": ["plf-2014-pap-agriculture"], "id": "d29319580faed532", "ligne": 2227, "tableau": "p065-t626"}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-agriculture", "documents": ["plf-2014-pap-agriculture"], "id": "821a81f03167f9cb", "ligne": 1030, "page": 33, "paragraphes": 3}

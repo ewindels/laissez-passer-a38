@@ -38,3 +38,5 @@
 {"controle": "hors-vocabulaire", "doc": "plf-2009-vm-t1", "documents": ["plf-2009-vm-t1"], "exemple": "plf-2009-vm-t1#p015-t198:r21c1", "id": "e01946c5ee7ebf49", "libelle": "E. Prélèvements sur les recettes de l’État", "points": 4, "tag": "composante:e-prelevements-sur-les-recettes-de-l-etat"}
 {"controle": "hors-vocabulaire", "doc": "plf-2009-vm-t1", "documents": ["plf-2009-vm-t1"], "exemple": "plf-2009-vm-t1#p015-t198:r3c1", "id": "e0290d1f797fc937", "libelle": "3 Impôt sur les sociétés", "points": 4, "tag": "composante:3-impot-sur-les-societes"}
 {"controle": "hors-vocabulaire", "doc": "plf-2009-vm-t1", "documents": ["plf-2009-vm-t1"], "exemple": "plf-2009-vm-t1#p015-t198:r6c1", "id": "e146c8dea562af17", "libelle": "6 Taxe sur la valeur ajoutée", "points": 4, "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
+{"controle": "nombres-isoles", "doc": "plf-2009-vm-t1", "documents": ["plf-2009-vm-t1"], "id": "5a2be3540fef3f35", "ligne": 839, "page": 32, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2009-vm-t1", "documents": ["plf-2009-vm-t1"], "id": "d84fcf5acebfe12e", "ligne": 1121, "page": 39, "paragraphes": 4}

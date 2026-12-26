@@ -6,3 +6,4 @@
 {"cellule": "27 389 849 6 045 132 504 038 535 758 34 474 778", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "485588cbe4849cfd", "ligne": 1300, "tableau": "p043-t597"}
 {"cellule": "304 770 231 281 440 705", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "51c379cc0b6fb5d2", "ligne": 2773, "tableau": "p083-t358"}
 {"cellule": "183 351 203 160 021 677", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "7c4840edf3a37b8d", "ligne": 2779, "tableau": "p083-t358-x309"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-securite-civile", "documents": ["plr-2009-rap-securite-civile"], "id": "b62407d7dc67a857", "ligne": 1286, "tableau": "p043-t184"}

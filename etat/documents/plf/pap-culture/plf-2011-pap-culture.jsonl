@@ -4,3 +4,6 @@
 {"cellule": "29 458 000 29 458 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "3104118ebbd8c8e6", "ligne": 8687, "tableau": "p253-t160"}
 {"cellule": "80 80", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "86179c817728a887", "ligne": 9437, "tableau": "p272-t536"}
 {"cellule": "1 565 1 565", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "a2683d22bee609ea", "ligne": 9911, "tableau": "p283-t216"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "b508548a80a01dc4", "ligne": 5026, "tableau": "p147-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "e810165921a1c04c", "ligne": 8296, "tableau": "p242-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-culture", "documents": ["plf-2011-pap-culture"], "id": "fee752b959d15045", "ligne": 1385, "tableau": "p051-t173"}

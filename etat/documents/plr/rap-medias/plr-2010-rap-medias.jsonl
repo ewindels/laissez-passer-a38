@@ -6,5 +6,7 @@
 {"cellule": "28 673 162 28 673 162", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "b37e33d41c2ecc07", "ligne": 1702, "tableau": "p065-t358"}
 {"cellule": "28 673 587 28 673 587", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "b64f74926bcc9e36", "ligne": 1702, "tableau": "p065-t358"}
 {"cellule": "28 667 900 28 667 900", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "e8edd8697742e701", "ligne": 1708, "tableau": "p065-t358-x309"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "5ee84b960c70fab0", "ligne": 2334, "tableau": "p085-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "8b2f4d283be037eb", "ligne": 847, "tableau": "p035-t184"}
 {"controle": "titre-ministre-colle", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "441346d765a427fb", "ligne": 1932, "texte": "#### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION"}
 {"controle": "titre-ministre-colle", "doc": "plr-2010-rap-medias", "documents": ["plr-2010-rap-medias"], "id": "a9c7139cae26cefb", "ligne": 2426, "texte": "#### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}

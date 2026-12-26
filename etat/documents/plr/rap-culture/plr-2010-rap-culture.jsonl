@@ -1,4 +1,9 @@
 {"cellule": "-24 000 732 -24 000 732", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "0cfb87579b769281", "ligne": 1829, "tableau": "p062-t358"}
 {"cellule": "716 630 266 716 630 266", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "b25c792e24821d1f", "ligne": 1829, "tableau": "p062-t358"}
 {"cellule": "321 349 290 321 349 290", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "b77a69f358f1c736", "ligne": 1835, "tableau": "p062-t358-x292"}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "97b483a2ebe97fe7", "ligne": 5774, "page": 168, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "cbe1489a6f71aeec", "ligne": 8684, "page": 250, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "e9d119a57449e0e6", "ligne": 7764, "page": 224, "paragraphes": 3}
 {"cellule": "978 842 325 829 138 271", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "2f40a86c7bce689d", "ligne": 1835, "tableau": "p062-t358-x292"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "14b4cf65b044a267", "ligne": 7895, "tableau": "p228-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-culture", "documents": ["plr-2010-rap-culture"], "id": "54a35f84ba68555a", "ligne": 5035, "tableau": "p151-t184"}

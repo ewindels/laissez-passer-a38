@@ -2,4 +2,7 @@
 {"cellule": "66 66", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "4adb8eabf1809999", "ligne": 2233, "tableau": "p069-t536"}
 {"cellule": "64 64", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "961302090ec78f3c", "ligne": 2233, "tableau": "p069-t536"}
 {"cellule": "64 64", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "ae8ed7dd59a6feab", "ligne": 2233, "tableau": "p069-t536"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "4b11396c95829db5", "ligne": 1042, "tableau": "p042-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "606aa1a6ec558940", "ligne": 3111, "tableau": "p097-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "8062c75e8b6cbc43", "ligne": 4025, "tableau": "p126-t173"}
 {"controle": "titre-ministre-colle", "doc": "plf-2011-pap-medias", "documents": ["plf-2011-pap-medias"], "id": "d8d2e723c2f61d18", "ligne": 3437, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}

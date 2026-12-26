@@ -1,2 +1,5 @@
 {"cellule": "1 568 1 568", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-culture", "documents": ["plf-2010-pap-culture"], "id": "6ab70ba79267370d", "ligne": 8490, "tableau": "p263-t598"}
 {"cellule": "1 568 1 568", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2010-pap-culture", "documents": ["plf-2010-pap-culture"], "id": "818eb9926b7003d3", "ligne": 8490, "tableau": "p263-t598"}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-culture", "documents": ["plf-2010-pap-culture"], "id": "eab4dc3c17716989", "ligne": 1223, "page": 49, "paragraphes": 3}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-culture", "documents": ["plf-2010-pap-culture"], "id": "2e79b5fa2785297d", "ligne": 4665, "tableau": "p146-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-culture", "documents": ["plf-2010-pap-culture"], "id": "d321f1c4f176a750", "ligne": 7240, "tableau": "p231-t173"}

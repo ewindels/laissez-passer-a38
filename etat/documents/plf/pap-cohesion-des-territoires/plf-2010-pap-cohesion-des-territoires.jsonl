@@ -1,2 +1,5 @@
 {"cellule": "20 000 000 20 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-cohesion-des-territoires", "documents": ["plf-2010-pap-cohesion-des-territoires"], "id": "0a8d6c1e136878d6", "ligne": 1134, "tableau": "p044-t199"}
 {"cellule": "20 000 000 20 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-cohesion-des-territoires", "documents": ["plf-2010-pap-cohesion-des-territoires"], "id": "b7972ec3e360616c", "ligne": 1134, "tableau": "p044-t199"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-cohesion-des-territoires", "documents": ["plf-2010-pap-cohesion-des-territoires"], "id": "35221d5a9e88b222", "ligne": 3030, "tableau": "p107-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-cohesion-des-territoires", "documents": ["plf-2010-pap-cohesion-des-territoires"], "id": "4f29a0612690808c", "ligne": 874, "tableau": "p036-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-cohesion-des-territoires", "documents": ["plf-2010-pap-cohesion-des-territoires"], "id": "c08d2d696adbb8e8", "ligne": 4715, "tableau": "p161-t173"}

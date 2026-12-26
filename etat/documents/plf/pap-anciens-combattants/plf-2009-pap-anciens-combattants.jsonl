@@ -2,3 +2,7 @@
 {"cellule": "14 200 14 200", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "980ae10cae321a9d", "ligne": 895, "tableau": "p035-t420"}
 {"cellule": "78 777 78 777", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "a5e9b024d7085584", "ligne": 887, "tableau": "p035-t346"}
 {"cellule": "1 500 000 1 500 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "bc27458899367854", "ligne": 895, "tableau": "p035-t420"}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "0f1362fa605e61c3", "ligne": 541, "page": 28, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "7ba1616392c6f456", "ligne": 2355, "page": 76, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "e7ab20f8fd30cbc6", "ligne": 2617, "page": 82, "paragraphes": 5}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-anciens-combattants", "documents": ["plf-2009-pap-anciens-combattants"], "id": "67c73e33cf55d91b", "ligne": 1044, "tableau": "p038-t173"}

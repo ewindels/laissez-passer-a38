@@ -49,3 +49,5 @@
 {"cellule": "8 260 000 8 260 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2015-vm-t1", "documents": ["plf-2015-vm-t1"], "id": "9cdedc1a412dc3c2", "ligne": 4392, "tableau": "p133-t187"}
 {"cellule": "11 500 000 11 500 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2015-vm-t1", "documents": ["plf-2015-vm-t1"], "id": "a0426c276c56ce69", "ligne": 4393, "tableau": "p133-t187"}
 {"cellule": "10 000 000 10 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-vm-t1", "documents": ["plf-2015-vm-t1"], "id": "aff2bf4b2a4f3f6b", "ligne": 4448, "tableau": "p133-t187"}
+{"controle": "nombres-isoles", "doc": "plf-2015-vm-t1", "documents": ["plf-2015-vm-t1"], "id": "99c0ba5da22cc7fd", "ligne": 2619, "page": 79, "paragraphes": 13}
+{"controle": "nombres-isoles", "doc": "plf-2015-vm-t1", "documents": ["plf-2015-vm-t1"], "id": "bb0dd37db4e62db3", "ligne": 2560, "page": 78, "paragraphes": 12}

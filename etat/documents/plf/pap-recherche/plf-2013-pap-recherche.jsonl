@@ -5,5 +5,21 @@
 {"cellule": "976 115 101 976 115 101", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "b35ce93f9cb2ca7a", "ligne": 3213, "tableau": "p085-t413"}
 {"cellule": "109 581 132 109 581 132", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "d169b68ee458b8e5", "ligne": 3337, "tableau": "p088-t458"}
 {"cellule": "25 850 511 25 850 511", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "e400db65985bb77a", "ligne": 3213, "tableau": "p085-t413"}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "0a166c8c2a9045dd", "ligne": 1522, "page": 43, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "1832c83f1468c324", "ligne": 1251, "page": 38, "paragraphes": 11}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "1ecfbc11282f42be", "ligne": 6300, "page": 142, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "3ccba3be0d54e19c", "ligne": 5718, "page": 132, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "3e356450c7de20cc", "ligne": 1403, "page": 41, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "48012b1c3a13dffe", "ligne": 1319, "page": 39, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "4a9f51df21294881", "ligne": 4455, "page": 111, "paragraphes": 10}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "52a752876b1a829a", "ligne": 5515, "page": 129, "paragraphes": 10}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "5690a7abff31d470", "ligne": 5163, "page": 123, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "752237c7be246062", "ligne": 6521, "page": 145, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "7a1295aa291c1569", "ligne": 6040, "page": 138, "paragraphes": 19}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "81446aa141dee255", "ligne": 3848, "page": 101, "paragraphes": 32}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "8b9a8bcb6f276239", "ligne": 5314, "page": 126, "paragraphes": 10}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "9b1dedad20949933", "ligne": 6853, "page": 151, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "b287aad11314f396", "ligne": 4868, "page": 118, "paragraphes": 18}
+{"controle": "nombres-isoles", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "fbbe7e605a81a6fa", "ligne": 7272, "page": 159, "paragraphes": 20}
 {"cellule": "1 415 1 255 920 929 495 326", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "2e97c4ee39a5d445", "ligne": 22713, "tableau": "p591-t518"}
 {"controle": "tableau-une-colonne", "doc": "plf-2013-pap-recherche", "documents": ["plf-2013-pap-recherche"], "id": "687eb6f1c68bc342", "ligne": 1406, "tableau": "p041-t381"}

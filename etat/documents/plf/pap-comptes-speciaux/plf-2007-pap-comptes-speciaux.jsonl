@@ -3,3 +3,10 @@
 {"cellule": "576 589 000 576 589 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "a615d988bc5c45cf", "ligne": 9528, "tableau": "p403-t231"}
 {"cellule": "269 816 000 269 816 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "bac092ee7e894781", "ligne": 462, "tableau": "p023-t231"}
 {"cellule": "103 700 000 103 700 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "cf3a8051a720eb47", "ligne": 8581, "tableau": "p355-t231"}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "2d7ce88d8171da75", "ligne": 2638, "page": 107, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "3915b8b1e6bbe82d", "ligne": 5196, "page": 216, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "53bc127064684006", "ligne": 6765, "page": 274, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "6c225a7655940093", "ligne": 7376, "page": 296, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "738bf3edcde29880", "ligne": 2680, "page": 108, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "83e09fc936f3fb29", "ligne": 1662, "page": 66, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2007-pap-comptes-speciaux", "documents": ["plf-2007-pap-comptes-speciaux"], "id": "f42da5ef088f6f0d", "ligne": 5563, "page": 231, "paragraphes": 7}

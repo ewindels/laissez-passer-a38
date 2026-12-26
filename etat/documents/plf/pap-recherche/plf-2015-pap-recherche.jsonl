@@ -27,5 +27,13 @@
 {"cellule": "61 61", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "c5ccf98c2f654049", "ligne": 12324, "tableau": "p382-t490"}
 {"cellule": "10 584 10 584", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "d68ceacd85539963", "ligne": 3607, "tableau": "p107-t618"}
 {"cellule": "84 84", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "e37b4c0e908199b5", "ligne": 14095, "tableau": "p432-t483"}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "0499eec77d02f873", "ligne": 17259, "page": 531, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "20a2e3195eb55e3d", "ligne": 1183, "page": 43, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "2bf1fdb83a3224a1", "ligne": 1291, "page": 45, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "3d76e20e2fada0c9", "ligne": 16151, "page": 497, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "5f63a854fb643a37", "ligne": 3471, "page": 107, "paragraphes": 21}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "6f216d5e91d4d0a2", "ligne": 5686, "page": 167, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "948be0b8e1486ccc", "ligne": 3422, "page": 106, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "a3373af089dae435", "ligne": 1650, "page": 56, "paragraphes": 11}
 {"cellule": "192 074 745 192 074 745 en M€ (AE=CP) Recherche duale / Total R&D duaux (1)", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "aa2c1f29f0d7d223", "ligne": 15072, "tableau": "p461-t224"}
 {"cellule": "192 074 745 192 074 745 Recherche duale Recherche duale / Recherche duale / / Sciences du vivant Information Aérospatial Communication", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2015-pap-recherche", "documents": ["plf-2015-pap-recherche"], "id": "d0f8102a5a4280ac", "ligne": 15072, "tableau": "p461-t224"}

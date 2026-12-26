@@ -12,4 +12,8 @@
 {"cellule": "2 680 2 680", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "d91f2295af5809cb", "ligne": 2095, "tableau": "p063-t428"}
 {"cellule": "2 680 2 680", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "db88c77e178c9ac8", "ligne": 2093, "tableau": "p063-t428"}
 {"cellule": "46 094 46 094", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "deda2668b2ef5d23", "ligne": 2093, "tableau": "p063-t428"}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "21bc2cbde83dfe67", "ligne": 604, "page": 24, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "2aa2e5b4305e92ee", "ligne": 1037, "page": 33, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "7fe4fe9e6d82a8d3", "ligne": 3317, "page": 103, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "e0565cb270802df1", "ligne": 683, "page": 25, "paragraphes": 10}
 {"controle": "tableau-une-colonne", "doc": "plf-2015-pap-travail-et-emploi", "documents": ["plf-2015-pap-travail-et-emploi"], "id": "8dcecb8a3737416c", "ligne": 3491, "tableau": "p108-t130"}

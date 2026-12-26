@@ -2,5 +2,8 @@
 {"cellule": "14 000 000 14 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "ba7e623b85c7465d", "ligne": 2659, "tableau": "p094-t119"}
 {"cellule": "28 500 000 28 500 000", "colonne": 1, "controle": "montant-en-double", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "e410c7b6c7cea5cd", "ligne": 3957, "tableau": "p128-t080"}
 {"cellule": "385 685 000 385 685 000", "colonne": 2, "controle": "montant-en-double", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "ed0daaf6a147f352", "ligne": 1824, "tableau": "p070-t110"}
+{"controle": "nombres-isoles", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "015b154c2c72adb2", "ligne": 2049, "page": 77, "paragraphes": 12}
+{"controle": "nombres-isoles", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "6d74052253ad050e", "ligne": 2723, "page": 95, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "a5bfef70ffd4cd81", "ligne": 4374, "page": 136, "paragraphes": 3}
 {"cellule": "Totaux pour les comptes d'affectation spéciale 9 523 375 000 104 265 510 9 627 640 510", "colonne": 1, "controle": "plusieurs-montants", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "1dc41fb0c552b13b", "ligne": 2862, "tableau": "p097-t111"}
 {"cellule": "162 000 000 144 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "senat-1982-pl94-plf1983", "documents": ["senat-1982-pl94-plf1983"], "id": "708258dd4d381e6d", "ligne": 3956, "tableau": "p128-t080"}

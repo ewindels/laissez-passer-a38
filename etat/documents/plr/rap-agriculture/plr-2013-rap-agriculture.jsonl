@@ -1,3 +1,7 @@
 {"cellule": "1 175 1 175", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "0305d23c2b22cc23", "ligne": 2715, "tableau": "p074-t610"}
 {"cellule": "1 216 1 216", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "1b60f8103eefb8b3", "ligne": 2715, "tableau": "p074-t610"}
 {"cellule": "1 175 1 175", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "6d2e2b5abcd03d7f", "ligne": 2715, "tableau": "p074-t610"}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "23cc3160b947f2bb", "ligne": 1161, "page": 40, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "6cc5341e3d992905", "ligne": 5627, "page": 152, "paragraphes": 6}
+{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "2f3da05efecaa001", "ligne": 3828, "tableau": "p105-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-agriculture", "documents": ["plr-2013-rap-agriculture"], "id": "5c86ed3ce2f0dc2b", "ligne": 8024, "tableau": "p213-t170"}

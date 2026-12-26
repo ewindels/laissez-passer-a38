@@ -29,6 +29,20 @@
 {"cellule": "2 902 2 902", "colonne": 11, "controle": "montant-en-double", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "f617ccbf99041d6c", "ligne": 4260, "tableau": "p111-t495"}
 {"cellule": "17 510 17 510", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "fbafe61b21056b4b", "ligne": 4258, "tableau": "p111-t495"}
 {"cellule": "17 182 17 182", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "fd91b4554de9762c", "ligne": 4258, "tableau": "p111-t495"}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "041058ceb6088fd6", "ligne": 1219, "page": 40, "paragraphes": 11}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "0dfeef8f9bd1fe2c", "ligne": 4797, "page": 124, "paragraphes": 10}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "1340e03fea7846d9", "ligne": 1746, "page": 50, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "169c00100d69541e", "ligne": 2007, "page": 56, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "33b95ce226482a7f", "ligne": 5025, "page": 128, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "61df869c7dbe440d", "ligne": 1651, "page": 49, "paragraphes": 11}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "8e7ec7d600b6b6e6", "ligne": 1489, "page": 45, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "9a67841217d02ce0", "ligne": 4551, "page": 119, "paragraphes": 10}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "a4d339a17f5edc8f", "ligne": 4059, "page": 110, "paragraphes": 14}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "a7497f1863da464f", "ligne": 4154, "page": 111, "paragraphes": 18}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "aa909704ffa3cc04", "ligne": 5211, "page": 132, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "bc6923aaf41c94f2", "ligne": 1113, "page": 37, "paragraphes": 11}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "dca3cb90b48a6d57", "ligne": 1862, "page": 53, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "ec6a81a6f24b0dbd", "ligne": 1416, "page": 43, "paragraphes": 6}
 {"cellule": "192 868 745 192 868 745 Recherche duale Recherche duale / Recherche duale / / Sciences du vivant Information Aérospatial Communication", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "9522859f442fb2d1", "ligne": 18691, "tableau": "p544-t224"}
 {"controle": "tableau-une-colonne", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "0790d68530d1580e", "ligne": 1865, "tableau": "p053-t465"}
 {"controle": "titre-ministre-colle", "doc": "plf-2014-pap-recherche", "documents": ["plf-2014-pap-recherche"], "id": "1e77dd1952f74fcb", "ligne": 16374, "texte": "### RECHERCHE DANS LE DOMAINE DE L’AÉRONAUTIQUE MINISTRE CONCERNÉ : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
