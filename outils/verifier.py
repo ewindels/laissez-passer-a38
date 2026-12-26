@@ -8,7 +8,8 @@ Deux passes. Les documents nommés (ou changés depuis `--depuis`, ou tous avec 
 `format.lire`. Les en-têtes de tout le corpus sont lus pour ce qu'un fichier seul ne dit pas : un `id` unique,
 des relations vers des documents qui existent, une série par dossier, une édition par série et par année.
 Une modification du lecteur ou du vérificateur fait lire tout le corpus. Les vocabulaires des tags
-(`referentiels/vocabulaires/`) sont toujours vérifiés (`outils/vocabulaires.py`). Code de sortie 1 s'il y a une erreur.
+(`referentiels/vocabulaires/`) et la forme de l'état (`etat/`) sont toujours vérifiés (`outils/vocabulaires.py`,
+`outils/etat.py`). Code de sortie 1 s'il y a une erreur.
 """
 
 import argparse
@@ -18,7 +19,7 @@ import subprocess
 import sys
 
 from outils import format as fmt
-from outils import vocabulaires
+from outils import etat, vocabulaires
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOCUMENTS = RACINE / "documents"
@@ -174,14 +175,14 @@ def main(argv=None):
     for rel, es in sorted(erreurs.items()):
         for e in es:
             print(f"documents/{rel}: {e}")
-    voc = vocabulaires.verifier()
+    voc = vocabulaires.verifier() | etat.verifier()
     for chemin, es in sorted(voc.items()):
         for e in es:
             print(f"{chemin}: {e}")
     lus = n if fichiers is None else len(fichiers)
     print(
         f"{n} en-tête(s), {lus} document(s) lu(s) en entier, {sum(map(len, erreurs.values()))} erreur(s) ; "
-        f"vocabulaires : {sum(map(len, voc.values()))} erreur(s)",
+        f"vocabulaires et état : {sum(map(len, voc.values()))} erreur(s)",
         file=sys.stderr,
     )
     return 1 if erreurs or voc else 0
