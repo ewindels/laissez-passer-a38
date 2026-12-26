@@ -15,13 +15,15 @@
 
 ## Anomalies
 
-1522 anomalies dans 97 documents.
+2886 anomalies dans 579 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
+| `caractere-prive` | 452 | 69 |
 | `cellules-indiscernables` | 390 | 18 |
 | `contradiction` | 253 | 54 |
 | `hors-vocabulaire` | 499 | 27 |
 | `somme-des-actions` | 380 | 37 |
+| `titre-ministre-colle` | 912 | 418 |
 
 Clés des tags hors vocabulaire : `composante` (494), `mission` (5)
