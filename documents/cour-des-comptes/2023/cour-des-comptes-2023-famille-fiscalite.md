@@ -18,7 +18,7 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13, rue Cambon  75100 PARIS CEDEX 01  T +33 1 42 98 95 00 www.ccomptes.fr -->
+<!-- pied-page: 13, rue Cambon ■ 75100 PARIS CEDEX 01 ■ T +33 1 42 98 95 00 ■ www.ccomptes.fr -->
 
 PREMIÈRE CHAMBRE S2023-0839
 

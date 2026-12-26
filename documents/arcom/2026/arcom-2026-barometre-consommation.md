@@ -25,7 +25,7 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: EVOLUTION DE LA CONSOMMATION GLOBALE DES CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS -->
-<!-- pied-page: Q1 - Parmi les produits ou services culturels suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? /Evolutions significatives à 95 % avec la vague précédente 2 -->
+<!-- pied-page: Q1 - Parmi les produits ou services culturels suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? ↗/↘Evolutions significatives à 95 % avec la vague précédente 2 -->
 
 ### La consommation globale des contenus culturels et sportifs dématérialisés se maintient à un niveau élevé en 2026. 47,6 millions des internautes français sont consommateurs.
 
@@ -75,7 +75,7 @@ sportifs (Millions)
 
 <!-- p. 3 -->
 <!-- entete-page: CONSOMMATION DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS AU COURS DES 12 DERNIERS MOIS -->
-<!-- pied-page: Q1. Parmi les contenus culturels et sportifs suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? /Evolutions significatives à 95 % avec la vague précédente 3 -->
+<!-- pied-page: Q1. Parmi les contenus culturels et sportifs suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? ↗/↘Evolutions significatives à 95 % avec la vague précédente 3 -->
 
 ### La consommation par contenu est majoritairement stable ces dernières années. Les séries, les podcasts et les logiciels ont vu leur consommation diminuer en 2026.
 
@@ -343,7 +343,7 @@ Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
 
 <!-- p. 5 -->
 <!-- entete-page: TAUX DE CONSOMMATION ILLICITE PAR CONTENUS CULTURELS ET SPORTIFS SUR LES 5 DERNIÈRES ANNÉES -->
-<!-- pied-page: Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez…. /Evolutions significatives à 95 % avec la vague précédente 5 -->
+<!-- pied-page: Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez…. ↗/↘Evolutions significatives à 95 % avec la vague précédente 5 -->
 
 ### Comme les années précédentes, les contenus les plus consommés de manière illicite par les internautes sont les films, les séries, la musique et les jeux vidéo.
 
@@ -617,7 +617,7 @@ derniers mois
 
 <!-- p. 7 -->
 <!-- entete-page: PÉNÉTRATION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES CONSOMMATEURS ILLICITES -->
-<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. /Evolutions significatives à 95 % avec la vague précédente 7 -->
+<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. ↗/↘Evolutions significatives à 95 % avec la vague précédente 7 -->
 
 ### Combinés, les réseaux sociaux et les plateformes de partage de vidéo sont le premier moyen de consommation illicite, et sont utilisés par 56 % des consommateurs illicites.
 
@@ -819,7 +819,7 @@ D'autres moyens illégaux
 
 <!-- p. 8 -->
 <!-- entete-page: MOYENS DE CONSOMMATION ILLICITE – SELON LE PROFIL DES CONSOMMATEURS ILLICITES Nouvelle question -->
-<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. . xx/xx Ecarts significatifs positifs/négatifs à 95 % par rapport à l’ensemble des consommateurs illicites /Evolutions significatives à 95 % avec la vague précédente 8 -->
+<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. . xx/xx Ecarts significatifs positifs/négatifs à 95 % par rapport à l’ensemble des consommateurs illicites ↗/↘Evolutions significatives à 95 % avec la vague précédente 8 -->
 
 ### Plus de la moitié des moins de 40 ans utilisent les réseaux sociaux et plateformes de partage vidéo à des fins illicites. • On note un usage du pair à pair particulièrement élevé chez les 25 - 39 ans.
 

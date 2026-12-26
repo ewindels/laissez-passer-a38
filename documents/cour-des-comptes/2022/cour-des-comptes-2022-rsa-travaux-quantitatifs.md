@@ -20,7 +20,7 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13, rue Cambon  75100 PARIS CEDEX 01  T +33 1 42 98 95 00 www.ccomptes.fr -->
+<!-- pied-page: 13, rue Cambon ■ 75100 PARIS CEDEX 01 ■ T +33 1 42 98 95 00 ■ www.ccomptes.fr -->
 
 Formation commune à la Cour et aux chambres régionales des comptes relative à une évaluation du revenu de solidarité active (RSA)
 

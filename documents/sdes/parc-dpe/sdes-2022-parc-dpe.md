@@ -31,7 +31,7 @@ errata: []
 Observatoire national de la rénovation énergétique
 
 <!-- p. 2 -->
-<!-- pied-page:  2 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 2 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ### Résumé
 
@@ -52,7 +52,7 @@ Jean-Philippe RATHLE (SDES)
 La rédaction de ce document a été rendue possible par la mise à disposition des données par l’Ademe. Des échanges sur la qualité des données et les résultats ont été effectués avec le CSTB et la DHUP. Nous les remercions pour leurs apports.
 
 <!-- p. 3 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 3  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 3 ■ -->
 
 # Sommaire
 
@@ -63,7 +63,7 @@ Annexe 1 – Tableaux détaillés ..............................................
 Annexe 2 – Méthodologie d’estimation de l’état du parc .............................................................. 26
 
 <!-- p. 4 -->
-<!-- pied-page:  4 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 4 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 # Synthèse
 
@@ -78,7 +78,7 @@ Au total, sur les 30 millions de résidences principales que compte la France au
 La nouvelle méthodologie du DPE, en particulier sa nouvelle échelle de classement des logements, combinant des critères de consommations énergétiques conventionnelles et d’émissions induites de gaz à effet de serre, conduit à une plus grande part de logements chauffés aux énergies fossiles parmi les passoires énergétiques.
 
 <!-- p. 5 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 5  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 5 ■ -->
 
 # Introduction
 
@@ -93,7 +93,7 @@ L’observation de ces performances est aujourd’hui rendue possible par la col
 Cette publication fournit des distributions de classes de performance énergétique suivant différentes caractéristiques des logements ou des occupants. Les classes sont celles définies réglementairement aujourd’hui, fondées sur la consommation d’énergie primaire et les émissions de gaz à effet de serre par mètre carré et par an pour les usages de chauffage, de production d’eau chaude sanitaire, de refroidissement, d’éclairage et des auxiliaires (par exemple la ventilation mécanique contrôlée et les brûleurs pour chaudière). Ces chiffres donnent une estimation de l’état du parc au 1er janvier 2022.
 
 <!-- p. 6 -->
-<!-- pied-page:  6 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 6 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ## LE DIAGNOSTIC DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -112,7 +112,7 @@ Les logements classés A et B sont qualifiés de peu énergivores, alors que les
 [^1]: 1 L’énergie primaire est l'énergie à l'état brut non transformée. L’énergie finale correspond à l’énergie disponible à la consommation. Pour produire de l’électricité, d’autres énergies primaires sont utilisées avec des pertes associées. Il y a alors une différence entre consommation d’énergie primaire et finale. Pour les autres énergies, on considère les consommations d’énergie primaire et finale identiques.
 
 <!-- p. 7 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 7  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 7 ■ -->
 
 Un DPE doit être établi à l’occasion de la vente de tout logement, ainsi que de sa mise en location et lors de sa construction. Sauf cas particuliers, un DPE est valable 10 ans. Le diagnostic de performance énergétique doit être établi par un professionnel indépendant satisfaisant à des critères de compétence. Depuis la réforme de 2021, seules trois méthodes différentes sont utilisées pour établir un DPE :
 
@@ -125,7 +125,7 @@ Un DPE doit être établi à l’occasion de la vente de tout logement, ainsi qu
 Dans la suite du document, on nomme « passoires énergétiques » (ou de manière abrégée « passoires ») les logements classés F et G. On nomme « logements très énergivores » les logements dont la consommation (conventionnelle) d’énergie finale est supérieure à 450 KWh/m²/an (logements qualifiés d’indécents dans la législation).
 
 <!-- p. 8 -->
-<!-- pied-page:  8 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 8 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ## ÉTAT DU PARC DE LOGEMENTS PAR CLASSE DE
 
@@ -166,7 +166,7 @@ Graphique 1 : répartition des étiquettes DPE des résidences principales En %
 Note : passoires = logements classés F ou G. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 9 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 9  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 9 ■ -->
 
 Par rapport à la précédente estimation portant sur le parc des résidences principales au 1er janvier 20182, la part des passoires thermiques apparaît un peu plus élevée (17,3 %, soit 5,2 millions de logements au 1er janvier 2022 contre 16,7 %, soit 4,8 millions de logements au 1er janvier 2018) alors que la part des résidences principales très performantes (étiquettes A et B) est plus faible (5,0 % contre 6,6 % précédemment) - (graphique 2).
 
@@ -199,7 +199,7 @@ Note : passoires = logements classés F ou G. Champ : ensemble des résidences p
 [^2]: 2 Le parc de logements par classe de consommation énergétique au 1er janvier 2018, septembre 2020, ONRE
 
 <!-- p. 10 -->
-<!-- pied-page:  10 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 10 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ### Ensemble du parc de logements
 
@@ -240,7 +240,7 @@ DPE 2022 - Résidences secondaires DPE 2022 - Logements vacants
 Note : passoires = logements classés F ou G. Champ : ensemble des logements au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 11 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 11  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 11 ■ -->
 
 ## PERFORMANCE ÉNERGÉTIQUE SELON LES CARACTÉRISTIQUES DES RÉSIDENCES PRINCIPALES
 
@@ -281,7 +281,7 @@ Ensemble Appartement Maison Très énergivores
 Notes : passoires = logements classés F ou G ; très énergivores : logements dont la consommation d’énergie finale est supérieure à 450kWh/m²/an. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 12 -->
-<!-- pied-page:  12 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 12 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ### Performance énergétique selon la surface du logement
 
@@ -322,7 +322,7 @@ Ensemble Moins de 30 m² De 30 à moins de 60 m² De 60 à moins de 100 m² Plus
 Note : passoires = logements classés F ou G. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 13 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 13  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 13 ■ -->
 
 ### Performance énergétique selon l’énergie de chauffage
 
@@ -367,7 +367,7 @@ Note : passoires = logements classés F ou G. Champ : ensemble des résidences p
 [^3]: 3 Un logement étant classé selon sa plus mauvaise performance, en énergie primaire ou en gaz à effet de serre (GES), il est possible d’observer si une étiquette provient de sa consommation d’énergie ou de ses émissions de GES. Pour les logements chauffés à l’électricité, au bois ou par un réseau de chaleur, l’étiquette DPE est presque toujours celle correspondante à sa consommation d’énergie. Pour les logements chauffés au fioul, l’étiquette est dans 55 % des cas celle correspondante au seuil d’émissions de GES. Dans seulement 5 % des cas, elle correspond au seuil de consommation d’énergie et dans 45 % des cas, les seuils sont identiques selon les deux critères. Pour les logements chauffés au gaz, l’étiquette est dans 21 % des cas celle correspondante au seuil d’émissions de GES, et seulement dans 10 % celle correspondante au seuil de consommation d’énergie (et dans 69 % des cas, les seuils sont identiques selon les deux critères).
 
 <!-- p. 14 -->
-<!-- pied-page:  14 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 14 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ### Performance énergétique selon la période de construction
 
@@ -398,7 +398,7 @@ A B C D E F G
 Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 15 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 15  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 15 ■ -->
 
 ## PERFORMANCE ÉNERGÉTIQUE SELON LES CARACTÉRISTIQUES DES OCCUPANTS DE RÉSIDENCES PRINCIPALES
 
@@ -437,7 +437,7 @@ Ensemble Locataire (parc privé) Locataire (parc social) Propriétaire
 Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 16 -->
-<!-- pied-page:  16 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 16 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ### B. Performance énergétique selon le revenu des occupants des résidences
 
@@ -474,7 +474,7 @@ Ensemble Locataire (parc privé) Locataire (parc social) Propriétaire
 Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Les logements mis à disposition gratuitement sont inclus dans le parc locatif privé. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 17 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 17  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 17 ■ -->
 
 ## PERFORMANCE ÉNERGETIQUE DES RÉSIDENCES
 
@@ -487,7 +487,7 @@ Carte 1 : proportion des résidences principales dont l’étiquette DPE est F o
 Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 18 -->
-<!-- pied-page:  18 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 18 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 L’analyse de la distribution des étiquettes énergétiques par zone de tension immobilière4 montre un taux de passoires élevé, 29 % en zone A bis (Paris et petite couronne) et également une part des logements très énergivores (plus de 450 kWh/m2/an) plus forte qu’ailleurs. Le taux de passoires est également élevé en zone peu tendue C (20 %). Dans les autres zones (A, B1, B2), les taux de passoires sont moindres (graphique 10). L’analyse par catégorie urbaine (annexe 1) confirme la particularité de l’agglomération parisienne.
 
@@ -522,12 +522,12 @@ Note : passoires = logements classés F ou G. Champ : ensemble des résidences p
 [^4]: 4 Défini à l’article D.304-1 du Code de la construction et de l’habitation, le zonage conventionnellement appelé ABC effectue un « classement des communes du territoire national en zones géographiques en fonction du déséquilibre entre l'offre et de la demande de logements ». Par ordre décroissant de tension, les zones géographiques sont : A bis, A, B1, B2 et C.
 
 <!-- p. 19 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 19  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 19 ■ -->
 
 # Annexes
 
 <!-- p. 20 -->
-<!-- pied-page:  20 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 20 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ## ANNEXE 1 – TABLEAUX DÉTAILLÉS
 
@@ -601,12 +601,12 @@ En milliers de logements
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 21  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 21 ■ -->
 
 Notes : passoires = logements classés F ou G ; très énergivores : logements dont la consommation d’énergie finale est supérieure à 450kWh/m²/an. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 22 -->
-<!-- pied-page:  22 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 22 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 Tableau 2 : résidences principales par classe de performance énergétique selon le statut d’occupation, au 1er janvier 2022
 
@@ -641,7 +641,7 @@ En milliers de logements
 Notes : passoires : logements classés F ou G ; très énergivores : logements dont la consommation d’énergie finale est supérieure à 450kWh/m²/an. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 23 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 23  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 23 ■ -->
 
 Tableau 3 : résidences principales par classe de performance énergétique selon le revenu des occupants, au 1er janvier 2022
 
@@ -707,12 +707,12 @@ En milliers de logements
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- pied-page:  24 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 24 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 Notes : passoires = logements classés F ou G ; très énergivores : logements dont la consommation d’énergie finale est supérieure à 450kWh/m²/an. Champ : ensemble des résidences principales au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 25 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 25  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 25 ■ -->
 
 Tableau 4 : résidences secondaires et logements vacants par classe de performance énergétique, au 1er janvier 2022
 
@@ -742,7 +742,7 @@ Notes : passoires = logements classés F ou G ; très énergivores : logements d
 Champ : ensemble des résidences secondaires et logements vacants au 1er janvier 2022, France métropolitaine. Sources : Fidéli 2020 ; base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 26 -->
-<!-- pied-page:  26 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 26 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 ## ANNEXE 2 – MÉTHODOLOGIE D’ESTIMATION DE L’ÉTAT DU PARC
 
@@ -771,7 +771,7 @@ Un appariement entre les observations DPE réalisées entre décembre 2021 et ma
 [^5]: 5 Fichiers démographiques sur les logements et les individus : ce répertoire, constitué par l’Insee, regroupe diverses données, notamment d’origine fiscale, afin d’améliorer la connaissance du parc de logement et de la démographique résidente.
 
 <!-- p. 27 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 27  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 27 ■ -->
 
 Cette étape d’appariement permet également d’identifier si un logement en 2019 était une résidence principale, secondaire ou un logement vacant.
 
@@ -810,7 +810,7 @@ Le nombre de passoires énergétiques est alors calculé comme la somme des prob
 [^6]: 6 Contre trois énergies principales de chauffage dans l’estimation effectuée à partir des DPE 2018, qui regroupait fioul, EnR et réseau de chaleur pour des raisons techniques.
 
 <!-- p. 28 -->
-<!-- pied-page:  28 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
+<!-- pied-page: ■ 28 - Le parc de logements par classe de performance énergétique au 1er janvier 2022 -->
 
 Pour obtenir une image du parc au 1er janvier 2022, des hypothèses de vieillissement du parc sont définies, en considérant que les ré-allocations de logements entre le parc des résidences principales, secondaires et les logements sont neutres, qu’il y a 40 000 destructions nettes de résidences principales par an (réparties de manière uniforme sur les logements construits avant 1948) et 290 000 résidences principales neuves par an (dont les étiquettes A, B et C sont réparties selon la distribution observée des DPE réalisés entre décembre 2021 et mars 2022 pour les logements construits en 2021 et 2022). On considère également qu’il y a 50 000 résidences secondaires et 40 000 logements vacants en plus par an, répartis de manière uniforme sur l’ensemble des étiquettes.
 
@@ -827,7 +827,7 @@ Graphique 11 : consommation d’énergie primaire Par m² des DPE exploités
 Source : base des DPE décembre 2021-mars 2022 de l’Ademe. Calculs SDES
 
 <!-- p. 29 -->
-<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 29  -->
+<!-- pied-page: Le parc de logements par classe de performance énergétique au 1er janvier 2022 - 29 ■ -->
 
 Par ailleurs, la distribution estimée sur le parc des résidences principales au 1er janvier 2022 est difficilement comparable à la précédente estimation portant sur le parc au 1er janvier 2018 7. En effet, plusieurs facteurs rendent difficiles les comparaisons entre les deux périodes : modifications des règles de calcul des DPE (en particulier, intégration des émissions de gaz à effet de serre dans le calcul) ; changements de la méthodologie d’évaluation des DPE (3 CL, RT 2012 ou RE 2020, logement collectif) ; ajustements dans la méthode d’estimation statistique ; évolutions du parc de logements. En particulier, s’agissant des logements récents (moins de 10 ans), les estimations actuelles mobilisent différents concepts (DPE évalués selon la méthode 3CL pour les logements construits entre 2013 et 2019, méthodes RT 2012 ou RE 2020 pour l’estimation des étiquettes des logements construits en 2020 et 2021) alors que l’estimation antérieure modélisait les classes énergétiques des logements construits après 2012 à l’aide de l’ensemble des DPE évalués avec la méthode RT 2012.
 
