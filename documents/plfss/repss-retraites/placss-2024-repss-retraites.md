@@ -1298,14 +1298,16 @@ n’a pas encore pu être calculé pour de nombreux assurés partis cette année
 ###### Tableau 6 ● Nouveaux retraités potentiellement bénéficiaires du minimum contributif
 
 <!-- tableau id=p056-t269 pages=56 -->
-2012 2013 2014 2015 2016 2017 2018 2019 2020* 2021 2022 2023
-
-|  |
-| --- |
-| e nouveaux retraités potentiellement bénéficiaires du MICO 255 000 290 200 275 200 237 500 233 900 232 500 239 200 226 100 213 700 216 300 227 800 217 500 énéficiaires percevant réellement le MICO 67% 65% 65% 67% 62% 60% 61% 58% 52% 55% 51% 44% |
-| e bénéficiaires percevant réellement le MICO 170 700 189 000 178 100 159 200 145 700 139 500 146 600 132 000 110 600 118 100 116 100 95 900 |
-| Source : Cnav constaté, situation fin 2023 (échantillon 1/20e). Note : Au régime général, à partir de 2020*, sont comptabilisés les retraités anciens travailleurs salariés et indépendants. Graphique 1 ● Nouveaux retraités dont la pension est portée au minimum contributif (MICO) du régime général |
+|  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020* | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| e nouveaux retraités potentiellement bénéficiaires du MICO | 255 000 | 290 200 | 275 200 | 237 500 | 233 900 | 232 500 | 239 200 | 226 100 | 213 700 | 216 300 | 227 800 | 217 500 |
+| énéficiaires percevant réellement le MICO | 67% | 65% | 65% | 67% | 62% | 60% | 61% | 58% | 52% | 55% | 51% | 44% |
+| e bénéficiaires percevant réellement le MICO | 170 700 | 189 000 | 178 100 | 159 200 | 145 700 | 139 500 | 146 600 | 132 000 | 110 600 | 118 100 | 116 100 | 95 900 |
 <!-- /tableau -->
+
+Source : Cnav constaté, situation fin 2023 (échantillon 1/20e). Note : Au régime général, à partir de 2020*, sont comptabilisés les retraités anciens travailleurs salariés et indépendants.
+
+###### Graphique 1 ● Nouveaux retraités dont la pension est portée au minimum contributif (MICO) du régime général
 
 ###### Effectif
 

@@ -972,7 +972,7 @@ Tableau 1 ● Nouveaux retraités potentiellement bénéficiaires du minimum con
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2019* | 2020* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Effectifs de nouveaux retraités potentiellement bénéficiaires du MICO | 254 900 | 290 200 | 275 200 | 237 800 | 234 400 | 232 600 | 238 200 223 700 |  | 254 700 199 800 |  |
+| Effectifs de nouveaux retraités potentiellement bénéficiaires du MICO | 254 900 | 290 200 | 275 200 | 237 800 | 234 400 | 232 600 | 238 200 | 223 700 | 254 700 | 199 800 |
 | Part de femmes | 67% | 66% | 65% | 66% | 64% | 64% | 67% | 66% | 62% | 64% |
 | Part des bénéficiaires percevant réellement le MICO | 64% | 61% | 61% | 63% | 58% | 55% | 57% | 54% | 48% | 42% |
 | Part de femmes | 77% | 76% | 76% | 77% | 75% | 75% | 77% | 75% | 75% | 76% |

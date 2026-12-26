@@ -1446,12 +1446,15 @@ l’indexation du montant du Mico sur le Smic, plus dynamique que celle sur l’
 <!-- tableau id=p060-t296 pages=60 -->
 Tableau 3 ● Evolution des effectifs de nouveaux bénéficiaires des minima de pension
 
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2012 166 200 16 600 11 900 2 800 | 2013 182 000 17 200 14 800 3 500 | 2015 155 000 20 200 3 000 14 000 4 600 4 000 | 2017 136 000 16 300 2 700 14 500 4 800 5 700 | 2019 131 600 9 700 2 600 16 400 2 500 4 400 | 2020* 117 200 10 400 2 300 16 400 3 400 5 100 | 2021 122 800 10 400 2 600 17 100 4 700 5 900 | 2022 126 800 12 400 2 500 18 300 6 100 5 700 | 2023 125 400 12 600 2 400 17 800 5 900 5 100 | 2024 87 500 13 000 2 500 18 300 5 400 4 000 |
+|  | 2012 | 2013 | 2015 | 2017 | 2019 | 2020* | 2021 | 2022 | 2023 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mico (RG) | 166 200 | 182 000 | 155 000 | 136 000 | 131 600 | 117 200 | 122 800 | 126 800 | 125 400 | 87 500 |
+| Mico (MSA) | 16 600 | 17 200 | 20 200 | 16 300 | 9 700 | 10 400 | 10 400 | 12 400 | 12 600 | 13 000 |
+| Miga (SRE) |  |  | 3 000 | 2 700 | 2 600 | 2 300 | 2 600 | 2 500 | 2 400 | 2 500 |
+| Miga (CNRACL) | 11 900 | 14 800 | 14 000 | 14 500 | 16 400 | 16 400 | 17 100 | 18 300 | 17 800 | 18 300 |
+| PMR (MSA) | 2 800 | 3 500 | 4 600 | 4 800 | 2 500 | 3 400 | 4 700 | 6 100 | 5 900 | 5 400 |
+| CD-RCO (MSA) |  |  | 4 000 | 5 700 | 4 400 | 5 100 | 5 900 | 5 700 | 5 100 | 4 000 |
 <!-- /tableau -->
-
-Mico (RG) Mico (MSA) Miga (SRE) Miga (CNRACL) PMR (MSA) CD-RCO (MSA)
 
 Champ : Au régime général, à partir de 2020*, sont comptabilisés les retraités anciens travailleurs salariés et indépendants. Pensions civiles au SRE. Source : Cnav constaté, situation fin 2024 (échantillon 1/20e), MSA, SRE, CNRACL.
 
