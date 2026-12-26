@@ -6438,7 +6438,9 @@ Les ventilations internes et externes ont été opérées selon les mêmes règl
 
 ### PROGRAMME 162
 
-### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+### INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 214

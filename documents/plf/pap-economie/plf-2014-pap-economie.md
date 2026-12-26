@@ -435,7 +435,9 @@ Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de rec
 
 ### PROGRAMME 134
 
-### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- tableau id=p017-t370 pages=17 -->
 DÉVELOPPEMENT DES ENTREPRISES ET DU TOURISME MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
@@ -3638,7 +3640,9 @@ Conventionnellement, et dans la mesure où la plupart des agents de la DGCIS exe
 
 ### PROGRAMME 220
 
-### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### STATISTIQUES ET ÉTUDES ÉCONOMIQUES
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 110
@@ -4773,7 +4777,9 @@ Ce résultat s’explique par l’importance des moyens indivis qui couvrent pou
 
 ### PROGRAMME 305
 
-### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### STRATÉGIE ÉCONOMIQUE ET FISCALE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 140
@@ -5944,7 +5950,9 @@ L’ensemble des déversements externes de ces deux programmes s’élèvent à 
 
 ### PROGRAMME 405
 
-### PROJETS INDUSTRIELS MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF
+### PROJETS INDUSTRIELS
+
+### MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 174
@@ -6272,7 +6280,9 @@ Des conventions spécifiques seront signées entre l’État et l’EPIC BPI-Gro
 
 ### PROGRAMME 406
 
-### INNOVATION MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
+### INNOVATION
+
+### MINISTRE CONCERNÉ : ARNAUD MONTEBOURG, MINISTRE DU REDRESSEMENT PRODUCTIF,
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 186

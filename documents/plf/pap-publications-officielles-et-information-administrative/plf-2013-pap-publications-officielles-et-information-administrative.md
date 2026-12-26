@@ -409,7 +409,9 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PROGRAMME 623
 
-### ÉDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### ÉDITION ET DIFFUSION
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -1346,7 +1348,9 @@ Le total des crédits hors fonds de concours par action augmente de 6,75 M€ en
 
 ### PROGRAMME 624
 
-### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 44

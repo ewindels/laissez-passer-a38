@@ -274,7 +274,9 @@ L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à
 
 ### PROGRAMME 861
 
-### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
@@ -672,7 +674,9 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 
 ### PROGRAMME 862
 
-### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 32
@@ -952,7 +956,9 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite re
 
 ### PROGRAMME 863
 
-### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### PRÊTS À LA FILIÈRE AUTOMOBILE
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 46

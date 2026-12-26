@@ -244,7 +244,9 @@ Ce nouveau programme est créé dans le cadre des nouveaux investissements d’a
 
 ### PROGRAMME 861
 
-### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS ET AVANCES POUR LE LOGEMENT DES AGENTS DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -459,7 +461,9 @@ Afin de faciliter et d’accélérer la prise de fonction des agents de l’Éta
 
 ### PROGRAMME 862
 
-### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 24
@@ -762,7 +766,9 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite ma
 
 ### PROGRAMME 863
 
-### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### PRÊTS À LA FILIÈRE AUTOMOBILE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 34

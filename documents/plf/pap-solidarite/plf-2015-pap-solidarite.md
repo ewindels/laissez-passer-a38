@@ -1643,7 +1643,9 @@ L’écart de +68,5 M€ entre les crédits directs et les crédits complets (so
 
 ### PROGRAMME 157
 
-### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
+### HANDICAP ET DÉPENDANCE
+
+### MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 62
@@ -2751,7 +2753,9 @@ L’écart de +95,1 M€ entre les crédits directs et les crédits complets (so
 
 ### PROGRAMME 137
 
-### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
+### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+
+### MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 98

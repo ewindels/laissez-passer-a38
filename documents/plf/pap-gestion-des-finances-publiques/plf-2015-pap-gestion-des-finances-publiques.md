@@ -355,7 +355,9 @@ Indicateur P302.2.1 : Part du commerce extérieur bénéficiant de la certificat
 
 ### PROGRAMME 156
 
-### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -2687,7 +2689,9 @@ Le fonctionnement de la direction de la législation fiscale, qui participe au p
 
 ### PROGRAMME 218
 
-### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 82
@@ -4756,7 +4760,9 @@ Au PLF 2015, les crédits déversés en externe représentent 41 % des crédits 
 
 ### PROGRAMME 302
 
-### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### FACILITATION ET SÉCURISATION DES ÉCHANGES
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 138
@@ -6406,7 +6412,9 @@ Le programme 302 concentre en son sein la majorité des crédits nécessaires à
 
 ### PROGRAMME 309
 
-### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 192

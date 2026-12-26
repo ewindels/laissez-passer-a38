@@ -512,7 +512,9 @@ Compte tenu du niveau relativement stable des aides directes versées par l’Un
 
 ### PROGRAMME 823
 
-### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 28
@@ -832,7 +834,9 @@ Aucun besoin n’est actuellement planifié pour l’année 2011 ; il est cepend
 
 ### PROGRAMME 824
 
-### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### AVANCES À DES SERVICES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 42

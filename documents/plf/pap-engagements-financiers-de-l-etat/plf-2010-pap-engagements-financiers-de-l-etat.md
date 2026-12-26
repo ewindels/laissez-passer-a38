@@ -3335,7 +3335,9 @@ Par ailleurs il peut être remarqué que, confortant les enseignements de l’ex
 
 #### PROGRAMME 168
 
-#### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+#### MAJORATION DE RENTES
+
+#### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 126

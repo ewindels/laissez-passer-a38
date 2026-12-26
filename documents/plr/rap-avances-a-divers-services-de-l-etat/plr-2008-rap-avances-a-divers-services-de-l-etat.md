@@ -565,7 +565,9 @@ La prévision de dépenses inscrite en LFI est déterminée chaque année sur la
 
 ### PROGRAMME 823
 
-### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 28
@@ -909,7 +911,9 @@ La situation financière des producteurs de bananes antillais étant encore frag
 
 ### PROGRAMME 824
 
-### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### AVANCES À DES SERVICES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42

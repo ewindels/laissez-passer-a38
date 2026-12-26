@@ -3308,7 +3308,9 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 
 #### PROGRAMME 168
 
-#### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+#### MAJORATION DE RENTES
+
+#### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 112

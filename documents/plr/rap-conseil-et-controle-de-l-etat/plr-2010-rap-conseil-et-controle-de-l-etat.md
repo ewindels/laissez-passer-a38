@@ -2005,7 +2005,9 @@ La ventilation de l’action « soutien » a été réalisée selon les mêmes r
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 60

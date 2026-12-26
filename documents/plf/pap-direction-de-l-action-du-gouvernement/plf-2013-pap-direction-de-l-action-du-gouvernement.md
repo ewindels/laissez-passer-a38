@@ -3591,7 +3591,9 @@ Comparés aux crédits inscrits en LFI 2012 après ventilation, les crédits fig
 
 ### PROGRAMME 308
 
-### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### PROTECTION DES DROITS ET LIBERTÉS
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 94
@@ -5476,7 +5478,9 @@ S'agissant de l'action 09 « Défenseur des droits », l’écart après ventila
 
 ### PROGRAMME 333
 
-### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 144

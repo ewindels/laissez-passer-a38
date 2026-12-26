@@ -451,7 +451,9 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### PROGRAMME 623
 
-##### EDITION ET DIFFUSION MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+##### EDITION ET DIFFUSION
+
+##### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -1430,7 +1432,9 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 
 ##### PROGRAMME 624
 
-##### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+##### PILOTAGE ET ACTIVITÉS DE DÉVELOPPEMENT DES PUBLICATIONS
+
+##### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 48

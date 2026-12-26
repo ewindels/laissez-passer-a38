@@ -235,7 +235,9 @@ La baisse des recettes est due à la diminution des encours de prêts pour le d�
 
 ### PROGRAMME 861
 
-### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 16
@@ -639,7 +641,9 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 
 ### PROGRAMME 862
 
-### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 32

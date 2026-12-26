@@ -2424,7 +2424,9 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### PROGRAMME 232
 
-### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68

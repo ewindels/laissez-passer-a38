@@ -464,7 +464,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 721
 
-### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -837,7 +839,9 @@ La contribution au désendettement, ventilée par ministère, apparaît dans le 
 
 ### PROGRAMME 722
 
-### DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+### DÉPENSES IMMOBILIÈRES
+
+### MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 34

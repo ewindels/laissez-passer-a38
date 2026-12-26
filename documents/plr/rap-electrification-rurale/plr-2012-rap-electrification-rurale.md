@@ -207,7 +207,9 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 
 ### PROGRAMME 793
 
-### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
+### ÉLECTRIFICATION RURALE
+
+### MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16

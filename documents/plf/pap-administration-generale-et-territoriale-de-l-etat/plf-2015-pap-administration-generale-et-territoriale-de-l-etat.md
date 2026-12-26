@@ -1624,7 +1624,9 @@ Ainsi, le montant total des crédits du programme « Administration territoriale
 
 ### PROGRAMME 232
 
-### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
+### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+
+### MINISTRE CONCERNÉ : BERNARD CAZENEUVE, MINISTRE DE L’INTERIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 52

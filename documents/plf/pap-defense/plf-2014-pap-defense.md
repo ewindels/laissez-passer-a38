@@ -3215,7 +3215,9 @@ Les actions 07 « Prospective de défense » et 08 « Relations internationales 
 
 ### PROGRAMME 178
 
-### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### PRÉPARATION ET EMPLOI DES FORCES
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 88
@@ -14722,7 +14724,9 @@ L’action 05 « Systèmes d'information, d'administration et de gestion » regr
 
 ### PROGRAMME 146
 
-### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### ÉQUIPEMENT DES FORCES
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 370

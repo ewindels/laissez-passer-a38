@@ -332,7 +332,9 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### PROGRAMME 110
 
-#### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+#### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+
+#### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -4906,7 +4908,9 @@ Les principaux postes de charges sont les suivants :
 
 #### PROGRAMME 301
 
-#### DÉVELOPPEMENT SOLIDAIRE ET MIGRATIONS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+#### DÉVELOPPEMENT SOLIDAIRE ET MIGRATIONS
+
+#### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 128

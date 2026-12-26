@@ -4797,7 +4797,9 @@ Après application du schéma et des règles de déversement analytique, l’act
 
 ## PROGRAMME 162
 
-## INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
+## INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+## MINISTRE CONCERNÉ : DOMINIQUE DE VILLEPIN, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 158

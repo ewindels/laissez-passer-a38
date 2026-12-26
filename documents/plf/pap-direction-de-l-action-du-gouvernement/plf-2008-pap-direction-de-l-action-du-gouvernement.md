@@ -2697,7 +2697,9 @@ Les crédits après ventilation sont globalement supérieurs de 42,9 M€ à ceu
 
 ## PROGRAMME 306
 
-## PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+## PRÉSIDENCE FRANÇAISE DE L’UNION EUROPÉENNE
+
+## MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 86

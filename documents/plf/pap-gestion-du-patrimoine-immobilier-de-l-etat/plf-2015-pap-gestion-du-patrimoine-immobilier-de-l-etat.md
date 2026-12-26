@@ -197,7 +197,9 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 
 ### PROGRAMME 721
 
-### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -455,7 +457,9 @@ ACTION n° 01 Contribution au désendettement de l’État
 
 ### PROGRAMME 723
 
-### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 26

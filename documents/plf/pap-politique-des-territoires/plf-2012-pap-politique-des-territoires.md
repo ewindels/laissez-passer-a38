@@ -1770,7 +1770,9 @@ S’agissant de la répartition des coûts en interne, les crédits de l’actio
 
 ### PROGRAMME 162
 
-### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
+### INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58

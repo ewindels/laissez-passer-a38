@@ -3638,7 +3638,9 @@ Cette ventilation secondaire fait apparaître les résultats suivants :
 
 ### PROGRAMME 308
 
-### PROTECTION DES DROITS ET LIBERTÉS MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### PROTECTION DES DROITS ET LIBERTÉS
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 100
@@ -5621,7 +5623,9 @@ Commission consultative du secret de la défense nationale, justifiant une hauss
 
 ### PROGRAMME 333
 
-### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 152
@@ -6642,7 +6646,9 @@ S’agissant d’un programme dédié aux fonctions support, l’intégralité d
 
 ### PROGRAMME 401
 
-### TRANSITION NUMÉRIQUE DE L’ÉTAT ET MODERNISATION DE L’ACTION PUBLIQUE MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### TRANSITION NUMÉRIQUE DE L’ÉTAT ET MODERNISATION DE L’ACTION PUBLIQUE
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 182

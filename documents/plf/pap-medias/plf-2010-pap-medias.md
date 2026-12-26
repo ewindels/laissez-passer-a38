@@ -1390,7 +1390,9 @@ Il n'existe pas de retraitement pour la LFI 2009 et donc pas de déversement cor
 
 #### PROGRAMME 313
 
-#### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+#### CONTRIBUTION AU FINANCEMENT DE L’AUDIOVISUEL
+
+#### MINISTRE CONCERNÉ : FRÉDÉRIC MITTERRAND, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 70
@@ -1879,7 +1881,9 @@ Ce financement permettra ainsi la mise en œuvre par France Télé Numérique  d
 
 #### PROGRAMME 115
 
-#### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+#### ACTION AUDIOVISUELLE EXTÉRIEURE
+
+#### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 88

@@ -260,7 +260,9 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 
 ### PROGRAMME 721
 
-### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AU DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -580,7 +582,9 @@ ACTION n° 01 Contribution au désendettement de l’État
 
 ### PROGRAMME 723
 
-### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AUX DÉPENSES IMMOBILIÈRES
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 30

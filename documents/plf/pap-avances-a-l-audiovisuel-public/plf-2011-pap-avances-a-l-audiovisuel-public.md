@@ -238,7 +238,9 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 
 ### PROGRAMME 841
 
-### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### FRANCE TÉLÉVISIONS
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -912,7 +914,9 @@ La dotation publique allouée à France Télévisions via le programme 841 s’�
 
 ### PROGRAMME 842
 
-### ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### ARTE FRANCE
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 38
@@ -1468,7 +1472,9 @@ Au total, les charges d’ARTE France devraient augmenter de 2,8 %, soit 6,8 M�
 
 ### PROGRAMME 843
 
-### RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### RADIO FRANCE
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 58
@@ -2084,7 +2090,9 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### PROGRAMME 844
 
-### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 80
@@ -2421,7 +2429,9 @@ TV5MONDE poursuivra en 2011 la mise en œuvre des mesures de son Plan stratégiq
 
 ### PROGRAMME 845
 
-### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
+### INSTITUT NATIONAL DE L’AUDIOVISUEL
+
+### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 96

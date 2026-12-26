@@ -3798,7 +3798,9 @@ Les dépenses complètes (1 944 M€) et les coûts complets (1 768 M€) sont c
 
 ### PROGRAMME 178
 
-### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### PRÉPARATION ET EMPLOI DES FORCES
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 98
@@ -15064,7 +15066,9 @@ Globalement, 92 % des coûts du programme 212 « Soutien de la politique de la d
 
 ### PROGRAMME 146
 
-### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### ÉQUIPEMENT DES FORCES
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 382

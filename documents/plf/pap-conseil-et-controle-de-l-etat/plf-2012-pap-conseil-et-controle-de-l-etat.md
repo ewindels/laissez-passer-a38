@@ -1869,7 +1869,9 @@ Les évolutions constatées des crédits après ventilation sont liées pour l�
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 60

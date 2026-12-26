@@ -260,7 +260,9 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 
 ### PROGRAMME 841
 
-### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### FRANCE TÉLÉVISIONS
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -888,7 +890,9 @@ Le coût des programmes nationaux devrait être inférieur de 18 M€ au montant
 
 ### PROGRAMME 842
 
-### ARTE FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### ARTE FRANCE
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 44
@@ -1442,7 +1446,9 @@ La masse salariale s'élève à 23,1 M€ pour un effectif de 265 équivalents t
 
 ### PROGRAMME 843
 
-### RADIO FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### RADIO FRANCE
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 68
@@ -2131,7 +2137,9 @@ S’agissant du financement de l’investissement nécessaire à la réhabilitat
 
 ### PROGRAMME 844
 
-### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 92
@@ -2396,7 +2404,9 @@ Les produits d’exploitation de France Médias Monde sont en recul de 0,5 M€ 
 
 ### PROGRAMME 845
 
-### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### INSTITUT NATIONAL DE L’AUDIOVISUEL
+
+### MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 106

@@ -292,7 +292,9 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 
 ### PROGRAMME 117
 
-### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS)
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 14
@@ -1601,7 +1603,9 @@ Les coûts en provenance du programme 305 sont prépondérants et représentent 
 
 ### PROGRAMME 114
 
-### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS)
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 46
@@ -2454,7 +2458,9 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### PROGRAMME 145
 
-### ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### ÉPARGNE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 76
@@ -3418,7 +3424,9 @@ Les charges comptabilisées en coûts directs sont issues des restitutions de Ch
 
 ### PROGRAMME 168
 
-### MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### MAJORATION DE RENTES
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 102
@@ -3630,7 +3638,9 @@ Le montant des remboursements aux sociétés d’assurance et aux mutuelles a é
 
 ### PROGRAMME 336
 
-### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 110

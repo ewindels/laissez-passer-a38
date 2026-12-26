@@ -393,7 +393,9 @@ Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chamb
 
 ### PROGRAMME 165
 
-### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 18
@@ -1661,7 +1663,9 @@ La CNDA présente l’évolution la plus marquée (+52 %) en raison de l’inté
 
 ### PROGRAMME 126
 
-### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 52
@@ -2417,7 +2421,9 @@ Effectifs Les crédits de l’action 3 sont fixés à hauteur de 725 361 € au 
 
 ### PROGRAMME 164
 
-### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 70
@@ -3702,7 +3708,9 @@ Après ventilation des crédits indirects (55,52 M€) selon la clé déterminé
 
 ### PROGRAMME 340
 
-### HAUT CONSEIL DES FINANCES PUBLIQUES MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
+### HAUT CONSEIL DES FINANCES PUBLIQUES
+
+### MINISTRE CONCERNÉ : JEAN-MARC AYRAULT, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 104

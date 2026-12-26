@@ -1523,7 +1523,9 @@ Les crédits déversés par le programme « Entretien des bâtiments de l’Éta
 
 ### PROGRAMME 162
 
-### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
+### INTERVENTIONS TERRITORIALES DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : FRANCOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56

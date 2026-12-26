@@ -216,7 +216,9 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 
 ### PROGRAMME 761
 
-### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### DÉSENDETTEMENT DE L’ÉTAT
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- tableau id=p015-t407 pages=15 -->
 |  |  |
@@ -315,7 +317,9 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 
 ### PROGRAMME 762
 
-### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
+### OPTIMISATION DE L’USAGE DU SPECTRE HERTZIEN
+
+### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20

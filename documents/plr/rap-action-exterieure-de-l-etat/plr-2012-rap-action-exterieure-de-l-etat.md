@@ -482,7 +482,9 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### PROGRAMME 105
 
-### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
+### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+
+### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 20
@@ -6314,7 +6316,9 @@ L’analyse des coûts directs par action « se calque » sur l’analyse des d�
 
 ### PROGRAMME 151
 
-### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
+### FRANÇAIS À L’ÉTRANGER ET AFFAIRES CONSULAIRES
+
+### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 196
@@ -7637,7 +7641,9 @@ Les coûts directs du programme comprennent des charges décaissées (personnel,
 
 ### PROGRAMME 332
 
-### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8 MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
+### PRÉSIDENCE FRANÇAISE DU G20 ET DU G8
+
+### MINISTRE CONCERNÉ : LAURENT FABIUS, MINISTRE DES AFFAIRES ÉTRANGÈRES
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 240

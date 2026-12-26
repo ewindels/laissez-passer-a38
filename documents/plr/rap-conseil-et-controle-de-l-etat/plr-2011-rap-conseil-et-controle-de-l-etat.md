@@ -2080,7 +2080,9 @@ Les coûts directs du programme comprennent des charges de personnel et de fonct
 
 ##### PROGRAMME 126
 
-##### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
+##### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+
+##### MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 66

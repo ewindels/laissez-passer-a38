@@ -237,7 +237,9 @@ Indicateur 841-2.1 : Audience des chaînes
 
 ### PROGRAMME 841
 
-### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### FRANCE TÉLÉVISIONS
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -957,7 +959,9 @@ Les ressources publiques s’établiraient en 2014 à 2 495,1 M€, à un niveau
 
 ### PROGRAMME 842
 
-### ARTE FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### ARTE FRANCE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 38
@@ -1447,7 +1451,9 @@ Pour 2014, il est proposé d’allouer à ARTE France une dotation totale de res
 
 ### PROGRAMME 843
 
-### RADIO FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### RADIO FRANCE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
@@ -2061,7 +2067,9 @@ Le chantier de réhabilitation de la Maison de Radio France se poursuivra en 201
 
 ### PROGRAMME 844
 
-### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
@@ -2308,7 +2316,9 @@ Les produits d’exploitation de l’exercice 2014 sont attendus à 251,8 M€, 
 
 ### PROGRAMME 845
 
-### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+### INSTITUT NATIONAL DE L’AUDIOVISUEL
+
+### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 90

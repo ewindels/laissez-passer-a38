@@ -3387,7 +3387,9 @@ Le programme 157 représente ainsi 13,2 % de l’ensemble des crédits déversé
 
 ### PROGRAMME 137
 
-### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
+### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+
+### MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 108

@@ -275,7 +275,9 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 
 ### PROGRAMME 117
 
-### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS)
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 14
@@ -1323,7 +1325,9 @@ La part de la masse salariale de la direction générale du Trésor (DG Trésor)
 
 ### PROGRAMME 114
 
-### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS)
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 40
@@ -2249,7 +2253,9 @@ Le programme 114 est caractérisé par la diversité des intervenants prenant pa
 
 ### PROGRAMME 145
 
-### ÉPARGNE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### ÉPARGNE
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 76
@@ -3075,7 +3081,9 @@ La part de la masse salariale de la direction générale du Trésor (DG Trésor)
 
 ### PROGRAMME 168
 
-### MAJORATION DE RENTES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### MAJORATION DE RENTES
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 106
@@ -3320,7 +3328,9 @@ Le dispositif des majorations légales est appelé à s’éteindre progressivem
 
 ### PROGRAMME 336
 
-### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 116
@@ -3616,7 +3626,9 @@ La souscription de la France aux parts libérées du capital autorisé du MES, d
 
 ### PROGRAMME 338
 
-### AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 128
@@ -3817,7 +3829,9 @@ Sans objet puisque le programme n'a pas lieu d'être doté en 2015, l'augmentati
 
 ### PROGRAMME 344
 
-### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
+### FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
+
+### MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 136

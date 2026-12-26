@@ -3597,7 +3597,9 @@ Il peut, par ailleurs, être noté que les dépenses de soutien ne représentent
 
 #### PROGRAMME 168
 
-#### MAJORATION DE RENTES MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
+#### MAJORATION DE RENTES
+
+#### MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 120

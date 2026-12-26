@@ -319,7 +319,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### PROGRAMME 711
 
-### INDUSTRIES CINÉMATOGRAPHIQUES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### INDUSTRIES CINÉMATOGRAPHIQUES
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 16
@@ -1143,7 +1145,9 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 
 ### PROGRAMME 712
 
-### INDUSTRIES AUDIOVISUELLES MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### INDUSTRIES AUDIOVISUELLES
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 42
@@ -1767,7 +1771,9 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 
 ### PROGRAMME 713
 
-### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
+### SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
+
+### MINISTRE CONCERNÉ : CHRISTINE ALBANEL, MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 62

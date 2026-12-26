@@ -1957,7 +1957,9 @@ La ventilation externe des coûts de soutien a été réalisée selon les mêmes
 
 ### PROGRAMME 109
 
-### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
+### AIDE À L’ACCÈS AU LOGEMENT
+
+### MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 66

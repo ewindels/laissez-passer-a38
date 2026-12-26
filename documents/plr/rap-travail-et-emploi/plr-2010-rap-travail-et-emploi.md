@@ -9262,7 +9262,9 @@ Le coût direct est composé de l’exécution budgétaire à laquelle s’ajout
 
 ### PROGRAMME 330
 
-### INVESTISSEMENTS DANS LA FORMATION EN ALTERNANCE MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
+### INVESTISSEMENTS DANS LA FORMATION EN ALTERNANCE
+
+### MINISTRE CONCERNÉ : XAVIER BERTRAND, MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA SANTÉ
 
 <!-- sommaire -->
 - Bilan stratégique du rapport annuel de performances — p. 276

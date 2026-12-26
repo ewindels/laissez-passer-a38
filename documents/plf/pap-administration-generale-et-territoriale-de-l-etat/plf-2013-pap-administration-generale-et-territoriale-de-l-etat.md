@@ -1797,7 +1797,9 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 
 ### PROGRAMME 232
 
-### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
+### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+
+### MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR
 
 <!-- sommaire -->
 - Présentation stratégique du projet annuel de performances — p. 56
